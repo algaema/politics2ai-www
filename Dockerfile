@@ -10,6 +10,8 @@ COPY . .
 RUN npm run build
 
 FROM nginx:stable-alpine-slim@sha256:e9eaa7298465eab06d618c51556fdcf3fb5061f9ff40bd28ee898fbd7ee7f900
+# Alpine fixes newer than the base image. nginx itself comes from nginx.org, so leave it alone.
+RUN apk upgrade --no-cache $(apk info -q | grep -v '^nginx')
 COPY nginx/nginx.conf /etc/nginx/nginx.conf
 COPY nginx/default.conf /etc/nginx/conf.d/default.conf
 COPY nginx/security-headers.conf /etc/nginx/snippets/security-headers.conf
