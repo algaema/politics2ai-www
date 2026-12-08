@@ -47,6 +47,7 @@ export function Comparison({ e, content }: { e: Election; content: Content }) {
       {!isTranslated(e.id, lang) && <Note colour={t.warn}><T>{u('partial')}</T></Note>}
       <H level={1}>{str('title')}</H>
       <T muted>{str('sub')}</T>
+      {!!str('notice') && <Note colour={t.warn}><T>{str('notice')}</T></Note>}
       <T small muted>
         {u('aiView')}: {SITE.providers[content.provider]} ({content.model ?? u('modelUnknown')}) · {u('updated')}: {formatDate(content.updated_at)}
       </T>
@@ -94,7 +95,7 @@ export function Comparison({ e, content }: { e: Election; content: Content }) {
                   {p && <H level={3}>{str(`pn_${p}`)}</H>}
                   <View role="list">
                     {inTopic.filter((b) => b.party === p).map((b) => (
-                      <Item key={b.id} b={b} election={e.id} refs={refs(b.source_ids)} />
+                      <Item key={b.id} b={b} e={e} refs={refs(b.source_ids)} />
                     ))}
                   </View>
                 </View>
@@ -138,9 +139,14 @@ function Term({ e }: { e: Election }) {
   );
 }
 
-function Item({ b, election, refs }: { b: Bullet; election: string; refs: React.ReactNode }) {
+function Item({ b, e, refs }: { b: Bullet; e: Election; refs: React.ReactNode }) {
   const t = useTheme();
+  const election = e.id;
   const { bullet, u, lang } = useI18n(election);
+  const when = [
+    e.term_start && u(b.phase).replace('{d}', formatDate(e.term_start)),
+    b.dated ? u('dated').replace('{d}', formatDate(b.dated)) : b.retrieved_at && u('checked').replace('{d}', formatDate(b.retrieved_at)),
+  ].filter(Boolean).join(' · ');
   const [copied, setCopied] = useState(false);
   const url = `${SITE.site_url}/au/${election}#${lang === 'en' ? '' : `lang-${lang}&`}${b.id}`;
   const share = async () => {
@@ -161,6 +167,7 @@ function Item({ b, election, refs }: { b: Bullet; election: string; refs: React.
   return (
     <View role="listitem" id={b.id} style={st.item}>
       <T muted={missing} style={missing && { fontStyle: 'italic' }}>• {bullet(b.id, b.text)}{refs}</T>
+      {!!when && <T small muted>{when}</T>}
       <View style={st.actions}>
         <Pressable role="button" onPress={share}>
           <Text style={[st.action, { color: t.mut }]}>{copied ? u('copied') : u(WEB ? 'share' : 'shareApp')}</Text>

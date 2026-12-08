@@ -49,6 +49,8 @@ for (const e of elections) {
       check(e.topics.includes(b.topic), `${b.id}: unknown topic ${b.topic}`);
       check(b.topic === 'polls' ? b.party === null : e.parties.includes(b.party), `${b.id}: unknown party ${b.party}`);
       check((b.claim_type === 'not_found') === (b.source_ids.length === 0), `${b.id}: every bullet needs a source unless it is not_found`);
+      check(b.phase === 'since' || e.term_start, `${b.id}: phase "before" needs term_start in the config`);
+      check(!b.dated || !e.term_start || b.phase === 'before' || b.dated >= e.term_start.slice(0, 10), `${b.id}: said since the election but dated before it`);
       used.push(...b.source_ids);
     }
     used.forEach((s) => check(sources[s], `${file}: unknown source ${s}`));
