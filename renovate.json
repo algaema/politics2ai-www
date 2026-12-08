@@ -20,6 +20,11 @@
     {
       "matchUpdateTypes": ["major"],
       "automerge": false
+    },
+    {
+      "description": "Our own image: deploy/base has a placeholder tag. CI writes the tested digest to the deploy branch, so there is nothing to update here.",
+      "matchPackageNames": ["ghcr.io/algaema/politics2ai-www"],
+      "enabled": false
     }
   ]
 }
