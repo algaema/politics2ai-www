@@ -1,29 +1,74 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended", "helpers:pinGitHubActionDigests", "docker:pinDigests"],
+  "extends": [
+    "config:recommended",
+    "helpers:pinGitHubActionDigests",
+    "docker:pinDigests"
+  ],
   "timezone": "Australia/Melbourne",
-  "schedule": ["* 0-11 * * 1"],
-  "vulnerabilityAlerts": {"enabled": true, "labels": ["security"], "schedule": ["at any time"]},
+  "schedule": [
+    "* 0-11 * * 1"
+  ],
+  "vulnerabilityAlerts": {
+    "enabled": true,
+    "labels": [
+      "security"
+    ],
+    "schedule": [
+      "at any time"
+    ]
+  },
   "packageRules": [
     {
       "description": "Patch and minor updates merge themselves once CI passes",
-      "matchUpdateTypes": ["patch", "minor", "digest", "pin"],
+      "matchUpdateTypes": [
+        "patch",
+        "minor",
+        "digest",
+        "pin"
+      ],
       "automerge": true
     },
     {
-      "description": "Expo, React and React Native move together in SDK steps. Run `npx expo install --fix` in app/ and test by hand.",
-      "matchFileNames": ["app/package.json"],
-      "matchPackageNames": ["expo", "expo-**", "@expo/**", "react", "react-dom", "react-native", "react-native-**", "@react-native-async-storage/**", "@types/react", "typescript"],
+      "description": "A new Expo SDK is a single PR for expo itself. On that branch run `npx expo install --fix` in app/ and test by hand.",
+      "matchFileNames": [
+        "app/package.json"
+      ],
+      "matchPackageNames": [
+        "expo"
+      ],
       "groupName": "Expo SDK",
       "automerge": false
     },
     {
-      "matchUpdateTypes": ["major"],
+      "description": "Expo sets the versions of these packages for each SDK, so they are updated with `npx expo install --fix`, not one by one.",
+      "matchFileNames": [
+        "app/package.json"
+      ],
+      "matchPackageNames": [
+        "expo-**",
+        "@expo/**",
+        "react",
+        "react-dom",
+        "react-native",
+        "react-native-**",
+        "@react-native-async-storage/**",
+        "@types/react",
+        "typescript"
+      ],
+      "enabled": false
+    },
+    {
+      "matchUpdateTypes": [
+        "major"
+      ],
       "automerge": false
     },
     {
       "description": "Our own image: deploy/base has a placeholder tag. CI writes the tested digest to the deploy branch, so there is nothing to update here.",
-      "matchPackageNames": ["ghcr.io/algaema/politics2ai-www"],
+      "matchPackageNames": [
+        "ghcr.io/algaema/politics2ai-www"
+      ],
       "enabled": false
     }
   ]
