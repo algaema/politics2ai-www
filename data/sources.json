@@ -364,5 +364,89 @@
     "url": "https://en.wikipedia.org/wiki/Greens_New_South_Wales",
     "retrieved_at": "2026-12-08",
     "archived_url": null
+  },
+  "vic.crikeyQA": {
+    "title": "Crikey: Debt, crime, taxes: Victoria's leaders answer Crikey's questions about their policies (27 Nov 2026)",
+    "url": "https://www.crikey.com.au/2026/11/27/victorian-state-election-labor-liberals-greens-nationals-policy/",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "vic.crikeyON": {
+    "title": "Crikey (opinion): Of course One Nation's policies for Victoria don't add up (3 Nov 2026)",
+    "url": "https://www.crikey.com.au/2026/11/03/one-nation-victorian-state-election-pauline-hanson-policies/",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "vic.sbsGrn": {
+    "title": "SBS NITV: Victorian Greens pledge to defend Treaty as they seize Opposition from Labor (4 Dec 2026)",
+    "url": "https://www.sbs.com.au/nitv/article/victorian-greens-seize-opposition-status-pledge-to-defend-treaty/eyvvddf14",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "vic.sbsDept": {
+    "title": "SBS NITV: First Nations Department to go ahead, as Victorian government prepares to repeal Treaty (1 Dec 2026)",
+    "url": "https://www.sbs.com.au/nitv/article/first-nations-department-to-go-ahead-as-victorian-government-prepares-to-repeal-treaty/rdytm9o0y",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "vic.sbsWilson": {
+    "title": "SBS News (from The Conversation): Who is Jess Wilson, Victoria's new premier? (29 Nov 2026)",
+    "url": "https://www.sbs.com.au/news/article/who-is-jess-wilson-victorias-new-premier/keim9np1i",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "vic.libGas": {
+    "title": "Liberal Victoria: More gas, fewer poles and wires (19 Aug 2026; party statement)",
+    "url": "https://vicliberal.org.au/media-releases/2026-08-19-more-gas-fewer-poles-and-wires-our-plan-to-keep-the-lights-on-and-prices-low",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "vic.natPol": {
+    "title": "The Nationals Victoria: Policies for Regional Victoria (party statement)",
+    "url": "https://vic.nationals.org.au/policies/",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "vic.grnPlat": {
+    "title": "Victorian Greens: The Greens plan for Victoria (party statement)",
+    "url": "https://greens.org.au/vic/platform",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "vic.grnHousing": {
+    "title": "Victorian Greens: Housing platform (party statement)",
+    "url": "https://greens.org.au/vic/platform/housing",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "vic.grnTransport": {
+    "title": "Victorian Greens: Transport platform (party statement)",
+    "url": "https://greens.org.au/vic/platform/transport",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "vic.grnClimate": {
+    "title": "Victorian Greens: Climate platform (party statement)",
+    "url": "https://greens.org.au/vic/platform/climate",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "vic.grnDental": {
+    "title": "Victorian Greens: Victorian Greens to make gambling giants pay to fix your teeth (11 Sep 2026; party statement)",
+    "url": "https://cdn.greens.org.au/vic/news/media-release/victorian-greens-make-gambling-giants-pay-fix-your-teeth",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "vic.grnPT": {
+    "title": "Victorian Greens: Why stop at $30? Greens say lets make public transport permanently free (19 Oct 2026; party statement)",
+    "url": "https://greens.org.au/vic/news/media-release/why-stop-30-greens-say-lets-make-public-transport-permanently-free",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "vic.onPol": {
+    "title": "One Nation Victoria: Policies (party statement)",
+    "url": "https://vic.onenation.org.au/policies",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
   }
 }

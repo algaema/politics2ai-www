@@ -3,7 +3,7 @@
   "jurisdiction": "au",
   "election": "vic",
   "election_date": "2030-11-30",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "provider": "claude",
   "model": "claude-opus-5-5",
   "party_sources": {
@@ -73,9 +73,13 @@
       "text": "Campaign pledges: repeal the ban on gas in homes, allow new gas projects and restore a 2km buffer around wind turbines.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.crikeyQA",
+        "vic.sbsWilson",
+        "vic.libGas",
+        "vic.natPol"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.energy.lib.3",
@@ -107,9 +111,11 @@
       "text": "Campaign pledges: $2bn for the State Electricity Commission to put public solar on schools, public housing and government buildings, and no new fossil fuel projects.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.grnPlat",
+        "vic.grnClimate"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.energy.grn.3",
@@ -118,9 +124,11 @@
       "text": "Campaign pledge: a moratorium on AI data centres.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.crikeyQA",
+        "vic.grnPlat"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.energy.on.1",
@@ -129,9 +137,10 @@
       "text": "Campaign pledges: scrap net zero targets and subsidies, and repeal the state ban on nuclear energy.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.crikeyON"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.energy.on.2",
@@ -162,9 +171,10 @@
       "text": "Campaign pledge: 25,600 new homes reserved for first home buyers at market prices.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.crikeyQA"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.housing.lab.2",
@@ -181,12 +191,13 @@
       "id": "vic.housing.lab.3",
       "topic": "housing",
       "party": "lab",
-      "text": "Return land tax to previous levels over six years.",
+      "text": "Campaign pledge: restore the land tax threshold to $300,000, phased in over six years.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.crikeyQA"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.housing.lib.1",
@@ -195,20 +206,23 @@
       "text": "Campaign pledges: scrap the Activity Centres and expand the Capital City Zone to Fishermans Bend, North Melbourne, Fitzroy and Collingwood.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.crikeyQA"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.housing.lib.2",
       "topic": "housing",
       "party": "lib",
-      "text": "Return the land tax threshold to 2023 levels.",
+      "text": "Campaign pledge: lift the land tax threshold from $50,000 back to $300,000 (its 2023 level) over five years.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.crikeyQA",
+        "vic.natPol"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.housing.lib.3",
@@ -228,20 +242,23 @@
       "text": "Campaign pledges: $4bn to build 88,000 public homes and upgrade existing ones, and block the demolition of public housing towers.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.crikeyQA",
+        "vic.grnPlat"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.housing.grn.2",
       "topic": "housing",
       "party": "grn",
-      "text": "A two-year rent freeze, then rent rises tied to wages or inflation.",
+      "text": "A rent freeze, then caps so rents never rise faster than wages.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.grnPlat"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.housing.grn.3",
@@ -250,9 +267,11 @@
       "text": "Abolish stamp duty on homes under $1.1m and discount it under $1.6m.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.crikeyQA",
+        "vic.grnHousing"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.housing.on.1",
@@ -338,9 +357,11 @@
       "text": "Campaign pledges: $5bn for road repairs, including one million potholes, and $1.7bn for 25 trains on the Melton and Wyndham Vale lines.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.crikeyQA",
+        "vic.natPol"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.transport.lib.3",
@@ -357,12 +378,15 @@
       "id": "vic.transport.grn.1",
       "topic": "transport",
       "party": "grn",
-      "text": "Campaign pledges: permanently free public transport, with trams and trains at least every 10 minutes from 7am to 10pm.",
+      "text": "Campaign pledges: permanently free public transport, with trams and trains at least every 10 minutes from 7am to 10pm across most of the network.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.crikeyQA",
+        "vic.grnPT",
+        "vic.grnTransport"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.transport.grn.2",
@@ -371,9 +395,10 @@
       "text": "Supports a second Melbourne Metro tunnel and electrifying the Melton line.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.grnTransport"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.transport.grn.3",
@@ -382,9 +407,10 @@
       "text": "Return VicRoads to government hands and put the savings into road repairs.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.grnPlat"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.transport.on.1",
@@ -393,9 +419,10 @@
       "text": "Campaign pledge: cancel the Suburban Rail Loop and redirect funds, including to the Melton line and the Airport Rail Link.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.crikeyON"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.transport.on.2",
@@ -449,9 +476,11 @@
       "claim_type": "party_claim",
       "source_ids": [
         "vic.nov26",
-        "vic.aap8"
+        "vic.aap8",
+        "vic.crikeyQA",
+        "vic.natPol"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.budget.lib.2",
@@ -460,31 +489,34 @@
       "text": "Campaign costings: a 90-year private lease of Melbourne's sewerage facilities, worth $9.2bn, and debt of $176bn by 2030-31.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.nov26"
+        "vic.nov26",
+        "vic.sbsWilson"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.budget.lib.3",
       "topic": "budget",
       "party": "lib",
-      "text": "Plans a hiring freeze across several government departments.",
+      "text": "Plans a hiring freeze on back-office public service roles (2.5 years, according to the Nationals).",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.change"
+        "vic.change",
+        "vic.natPol"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.budget.grn.1",
       "topic": "budget",
       "party": "grn",
-      "text": "$18bn \"Fair Share Plan\": higher taxes on big banks, gambling companies, fossil fuel companies and wealthy property developers.",
+      "text": "$18bn \"Fair Share Plan\": higher taxes on big banks, gambling companies and ultra-wealthy property investors, and higher royalties on coal and gas companies.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.fair"
+        "vic.fair",
+        "vic.grnPlat"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.budget.grn.2",
@@ -535,12 +567,13 @@
       "id": "vic.services.lab.2",
       "topic": "services",
       "party": "lab",
-      "text": "Health: $230m for 10 free public dental clinics.",
+      "text": "Health: free public dental clinics. The ABC reported $230m for 10 clinics; Labor told Crikey on 27 November it would open 20, six of them regional.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.crikeyQA"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.services.lab.3",
@@ -561,9 +594,10 @@
       "claim_type": "party_claim",
       "source_ids": [
         "vic.dec3",
-        "vic.min"
+        "vic.min",
+        "vic.natPol"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.services.lib.2",
@@ -584,9 +618,10 @@
       "claim_type": "party_claim",
       "source_ids": [
         "vic.track",
-        "vic.nov26"
+        "vic.nov26",
+        "vic.crikeyQA"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.services.grn.1",
@@ -596,20 +631,23 @@
       "claim_type": "party_claim",
       "source_ids": [
         "vic.aap3",
-        "vic.track"
+        "vic.track",
+        "vic.crikeyQA"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.services.grn.2",
       "topic": "services",
       "party": "grn",
-      "text": "Health: $3bn for 20 public dental clinics and free dental care for all Victorians.",
+      "text": "Health: $3bn over ten years for public dental care, starting with 20 free public dental clinics, and free dental care for all Victorians.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.grnDental",
+        "vic.grnPlat"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.services.grn.3",
@@ -626,12 +664,13 @@
       "id": "vic.services.on.1",
       "topic": "services",
       "party": "on",
-      "text": "Police: a 24/7 bail court, a presumption against bail for repeat offenders, and children charged as adults for serious violent offences.",
+      "text": "Police: a 24/7 bail court, a presumption against bail for repeat offenders, and adult sentencing for children who commit serious violent offences.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.onPol"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.services.on.2",
@@ -640,9 +679,10 @@
       "text": "Health: less hospital administration, more doctors and nurses, and 24/7 emergency departments in regional areas.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.track",
+        "vic.onPol"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.services.on.3",
@@ -673,9 +713,11 @@
       "text": "Treaty: plans to introduce laws to repeal it within 100 days, and is setting up a department called First Nations Victoria.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.treaty"
+        "vic.treaty",
+        "vic.sbsDept",
+        "vic.sbsGrn"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.other.grn.1",
@@ -684,9 +726,11 @@
       "text": "Treaty: says defending it is a priority in opposition.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.aap3"
+        "vic.aap3",
+        "vic.sbsGrn",
+        "vic.sbsDept"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.other.on.1",
@@ -695,9 +739,10 @@
       "text": "Treaty: wants it repealed, including changes to education and multicultural laws.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.nov30"
+        "vic.nov30",
+        "vic.sbsDept"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.polls.1",
@@ -730,9 +775,10 @@
       "claim_type": "fact",
       "source_ids": [
         "vic.sandell",
-        "vic.aap3"
+        "vic.aap3",
+        "vic.sbsGrn"
       ],
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-09"
     },
     {
       "id": "vic.polls.4",
