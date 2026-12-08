@@ -1,0 +1,12 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: politics2ai
+labels:
+  - pairs: {app.kubernetes.io/part-of: politics2ai}
+resources:
+  - site.yaml
+  - networkpolicy.yaml
+images:
+  # Placeholder: scripts/deploy-branch.sh writes the tested digest into the deploy branch.
+  - name: ghcr.io/algaema/politics2ai-www
+    newTag: dev

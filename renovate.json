@@ -1,0 +1,25 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended", "helpers:pinGitHubActionDigests", "docker:pinDigests"],
+  "timezone": "Australia/Melbourne",
+  "schedule": ["* 0-11 * * 1"],
+  "vulnerabilityAlerts": {"enabled": true, "labels": ["security"], "schedule": ["at any time"]},
+  "packageRules": [
+    {
+      "description": "Patch and minor updates merge themselves once CI passes",
+      "matchUpdateTypes": ["patch", "minor", "digest", "pin"],
+      "automerge": true
+    },
+    {
+      "description": "Expo, React and React Native move together in SDK steps. Run `npx expo install --fix` in app/ and test by hand.",
+      "matchFileNames": ["app/package.json"],
+      "matchPackageNames": ["expo", "expo-**", "@expo/**", "react", "react-dom", "react-native", "react-native-**", "@react-native-async-storage/**", "@types/react", "typescript"],
+      "groupName": "Expo SDK",
+      "automerge": false
+    },
+    {
+      "matchUpdateTypes": ["major"],
+      "automerge": false
+    }
+  ]
+}

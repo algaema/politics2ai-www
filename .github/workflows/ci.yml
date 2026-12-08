@@ -1,0 +1,90 @@
+name: ci
+
+# Pull requests (forks included) get a GitHub-hosted runner, a read-only token and no secrets.
+# Only pushes to main publish an image and update the lab manifests.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  IMAGE: ghcr.io/algaema/politics2ai-www
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: "**/package-lock.json"
+      - run: npm ci && npm --prefix app ci
+      - name: Validate content, unit tests, type check
+        run: npm run validate && npm run content && npm test && npm run typecheck
+      - name: Render manifests
+        run: kubectl kustomize deploy/base > /dev/null
+      - name: Build image
+        run: docker build -t "$IMAGE:ci" .
+      - name: Browser, accessibility and right-to-left checks on the image
+        run: |
+          docker run -d --name site --read-only --tmpfs /tmp --cap-drop ALL -p 8080:8080 "$IMAGE:ci"
+          timeout 30 sh -c 'until curl -fs localhost:8080/healthz; do sleep 1; done'
+          npm run smoke || { docker logs site; exit 1; }
+      - name: Scan image
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          image-ref: ghcr.io/algaema/politics2ai-www:ci
+          severity: HIGH,CRITICAL
+          ignore-unfixed: true
+          exit-code: 1
+      - if: github.event_name == 'push'
+        run: docker save "$IMAGE:ci" | gzip > image.tar.gz
+      - if: github.event_name == 'push'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: {name: image, path: image.tar.gz, retention-days: 1}
+
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: {node-version: 26}
+      - run: npm ci && npm run links
+
+  publish:
+    if: github.event_name == 'push'
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write   # the deploy branch
+      packages: write
+    concurrency: deploy-branch
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: {name: image}
+      - name: Push the tested image
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gunzip -c image.tar.gz | docker load
+          echo "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker tag "$IMAGE:ci" "$IMAGE:sha-$GITHUB_SHA"
+          docker push "$IMAGE:sha-$GITHUB_SHA"
+          echo "REF=$(docker inspect --format '{{index .RepoDigests 0}}' "$IMAGE:sha-$GITHUB_SHA")" >> "$GITHUB_ENV"
+      - name: Update lab on the deploy branch
+        run: scripts/deploy-branch.sh lab "$REF"

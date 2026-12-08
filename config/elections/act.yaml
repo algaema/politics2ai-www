@@ -1,0 +1,12 @@
+id: act
+name: Australian Capital Territory
+title: ACT Election 2028
+election_date: "2028-10-21"
+polls_open: "2028-10-21T08:00:00+11:00"
+date_basis: official
+date_note: null
+date_source: https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution
+date_source_checked: page_read   # 8 Dec 2026: "the 21 October 2028 ACT Legislative Assembly election"
+commission: {name: Elections ACT, url: https://www.elections.act.gov.au/}
+refresh: weekly
+authorisation_rules: null

@@ -1,0 +1,20 @@
+# Default deny. nginx serves files only: in from the Cloudflare tunnel and kubelet probes, no egress.
+apiVersion: cilium.io/v2
+kind: CiliumNetworkPolicy
+metadata:
+  name: politics2ai
+spec:
+  endpointSelector: {}
+  enableDefaultDeny: {ingress: true, egress: true}
+  ingress:
+    - fromEndpoints:
+        - matchLabels:
+            k8s:io.kubernetes.pod.namespace: cloudflared
+            app.kubernetes.io/name: cloudflared
+      toPorts:
+        - ports:
+            - {port: "8080", protocol: TCP}
+    - fromEntities: [host]
+      toPorts:
+        - ports:
+            - {port: "8080", protocol: TCP}

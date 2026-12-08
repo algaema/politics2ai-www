@@ -1,0 +1,12 @@
+id: qld
+name: Queensland
+title: Queensland Election 2028
+election_date: "2028-10-28"
+polls_open: "2028-10-28T08:00:00+10:00"
+date_basis: statutory_assumed
+date_note: "Assumed: last Saturday in October 2028, under Queensland's fixed-term rule."
+date_source: https://www.parliament.qld.gov.au/Global/FAQs/Frequently-Asked-Questions-during-an-election-period/Dates-of-the-Writ
+date_source_checked: search_result
+commission: {name: Electoral Commission of Queensland, url: https://www.ecq.qld.gov.au/}
+refresh: weekly
+authorisation_rules: null

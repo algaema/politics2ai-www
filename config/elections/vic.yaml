@@ -1,0 +1,16 @@
+id: vic
+name: Victoria
+title: Victorian Election 2030
+# The 2026 election was held on 28 November 2026, so the next is due on the last Saturday in November 2030.
+election_date: "2030-11-30"
+polls_open: "2030-11-30T08:00:00+11:00"
+term_start: "2026-11-28T08:00:00+11:00"
+date_basis: statutory_assumed
+date_note: "Assumed: last Saturday in November 2030, under Victoria's fixed-term rule."
+date_source: https://www.vec.vic.gov.au/voting/2026-state-election
+date_source_checked: page_read   # confirms the 28 Nov 2026 election day only, not the 2030 date
+commission: {name: Victorian Electoral Commission, url: https://www.vec.vic.gov.au/}
+parties: [lab, lib, grn, on]
+topics: [energy, housing, transport, budget, services, other, polls]
+refresh: weekly
+authorisation_rules: "VEC: electoral material must be authorised; exclusion for educational material not intended or likely to affect voting. No authorisation line is published (handover decision 15)."

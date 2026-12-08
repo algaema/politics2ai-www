@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "Uchaguzi wa NSW 2027: Ulinganisho wa Sera za Vyama",
+      "src_hash": "ba17a56f618e"
+    },
+    "sub": {
+      "text": "Labor, Muungano wa Liberal-National, Wanamazingira (Greens), One Nation. Kila jambo lina chanzo chenye namba; «halikupatikana» humaanisha vyanzo vilivyotafutwa havilitaji. Ilisasishwa mara ya mwisho: 3 Desemba 2026.",
+      "src_hash": "1cecdc1dc207"
+    },
+    "cdLabel": {
+      "text": "Hesabu ya kurudi nyuma hadi siku ya kupiga kura, Jumamosi 13 Machi 2027 (saa 2:00 asubuhi, majira ya joto Australia Mashariki)",
+      "src_hash": "5be36b21020e"
+    },
+    "termLine": {
+      "text": "Muhula: 25 Machi 2023 – 13 Machi 2027. {p}% imepita.",
+      "src_hash": "ef8c0e4bc362"
+    },
+    "polled": {
+      "text": "Siku ya kupiga kura imefika au imepita. Tazama matokeo kwenye Tume ya Uchaguzi ya NSW.",
+      "src_hash": "51468ec63037"
+    },
+    "noteB": {
+      "text": "Kauli kuhusu wapinzani zinaonyeshwa kama madai ya chama husika chenyewe. Kurasa nyingi za Greens zilizopatikana hazina tarehe na baadhi zina alama ya kampeni ya 2023; zichukulie kama sera za sasa, si mpango uliothibitishwa wa 2027. Ukurasa wa sera wa One Nation kwa NSW pia hauna tarehe. Angalia tovuti ya kila chama kabla ya kupiga kura.",
+      "src_hash": "b1b538ba4a87"
+    },
+    "pn_lab": {
+      "text": "Labor NSW",
+      "src_hash": "76912e21e676"
+    },
+    "pn_lib": {
+      "text": "Muungano (Liberal na National)",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Greens NSW",
+      "src_hash": "af528be2ce8f"
+    },
+    "pn_on": {
+      "text": "One Nation (NSW)",
+      "src_hash": "ae317434edbc"
+    },
+    "pd_lab": {
+      "text": "Chris Minns, Premia wa jimbo, anaongoza serikali ya wachache",
+      "src_hash": "5c7472a1e843"
+    },
+    "pd_lib": {
+      "text": "Kellie Sloane (kiongozi wa Liberal na wa upinzani) na Gurmesh Singh (kiongozi wa National)",
+      "src_hash": "1714dbc10c51"
+    },
+    "pd_grn": {
+      "text": "Hakuna kiongozi mmoja wa jimbo (uongozi wa pamoja, kulingana na waraka wa mtu wa tatu)",
+      "src_hash": "b848e389047c"
+    },
+    "pd_on": {
+      "text": "Mike Newman, kiongozi wa jimbo na mgombea wa Cessnock",
+      "src_hash": "616a0ccde2bc"
+    },
+    "ctx": {
+      "text": "Uchaguzi uliopita wa NSW ulifanyika tarehe 25 Machi 2023{1}. Unaofuata umewekwa tarehe 13 Machi 2027, wiki mbili kabla ya tarehe 27 Machi iliyopangwa, ili kuepuka wikendi ya Pasaka{2}. Ukurasa huu unahusu kipindi kati ya tarehe hizo mbili. Saa za kupiga kura (saa 2 asubuhi hadi saa 12 jioni) ni za kawaida NSW na hakuna chanzo kilichotajwa hapa; thibitisha kwenye tovuti ya Tume ya Uchaguzi ya NSW.",
+      "src_hash": "b100bb176f74"
+    }
+  },
+  "bullets": {
+    "nsw.energy.lab.1": {
+      "text": "Mpango wa Home Energy Saver wa dola milioni 557: paneli za jua juu ya paa na betri za nyumbani kwa kaya za kipato cha chini hadi cha kati (bajeti 2026-27).",
+      "src_hash": "71c2d8e59e50"
+    },
+    "nsw.energy.lab.2": {
+      "text": "Hutumia hisa za jimbo katika Ausgrid na Endeavour Energy kwa madeni ya pensheni ya muda mrefu, kama sehemu ya mpango wake wa deni.",
+      "src_hash": "5212fd581b60"
+    },
+    "nsw.energy.lab.3": {
+      "text": "Minns anasema mpango wa Muungano utafukuza uwekezaji binafsi; serikali inatarajia takriban dola bilioni 77 za uwekezaji binafsi wa nishati safi ifikapo 2035 (madai ya serikali).",
+      "src_hash": "66df5eaf5aba"
+    },
+    "nsw.energy.lib.1": {
+      "text": "Ilitangazwa tarehe 24 Juni 2026: kufuta njia ya umeme ya 500kV iliyopangwa kutoka Bayswater hadi Walcha na kupunguza eneo la nishati jadidifu la New England. Sloane: «We wouldn't stop the REZ, but we would scale it back».",
+      "src_hash": "f6a6440d211f"
+    },
+    "nsw.energy.lib.2": {
+      "text": "Maeneo ya nishati jadidifu ya mijini Sydney, Newcastle na Wollongong, pamoja na kuunga mkono eneo moja magharibi ya mbali au bara.",
+      "src_hash": "a2737b6f77d5"
+    },
+    "nsw.energy.lib.3": {
+      "text": "Sifuri halisi ifikapo 2050: Liberal wa NSW walihifadhi lengo; National waliliacha mwishoni mwa 2025.",
+      "src_hash": "da3c6904d8c7"
+    },
+    "nsw.energy.grn.1": {
+      "text": "Umiliki wa umma wa wengi katika Ausgrid na wamiliki wengine wa mtandao, na umiliki wa umma wa wengi wa usafirishaji mpya wa umeme.",
+      "src_hash": "866a245dc7f0"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Paneli za jua na maboresho ya ufanisi katika makazi yote ya kijamii na ya jamii; kupanua ufanisi wa nishati katika kaya.",
+      "src_hash": "19db55ff927d"
+    },
+    "nsw.energy.on.1": {
+      "text": "Newman anasema makaa ya mawe na nyuklia vinapaswa kuwa sehemu ya mchanganyiko wa nishati, na yeye atakaribisha kinu cha nyuklia na eneo la taka katika eneo lake.",
+      "src_hash": "3317ef8c5b43"
+    },
+    "nsw.energy.on.2": {
+      "text": "Ukurasa wa zamani wa sera ya chama: kufuta programu za nishati ya kijani za dola bilioni 10 na kutenga bilioni 5 kwa uzalishaji wa msingi unaomilikiwa na serikali (nyuklia, makaa, gesi). Hakuna tarehe.",
+      "src_hash": "2ace63a15515"
+    },
+    "nsw.housing.lab.1": {
+      "text": "Serikali itadhamini hadi dola bilioni 1 za miradi mipya ya makazi kwa mzunguko na kuharakisha hadi nyumba 15,000 za soko ndani ya miaka mitano (bajeti 2025-26).",
+      "src_hash": "67f7e4e7a90f"
+    },
+    "nsw.housing.lab.2": {
+      "text": "NSW iko njiani kukosa lengo la nyumba 377,000 ifikapo 2029 chini ya makubaliano ya taifa ya makazi (ripoti ya AAP).",
+      "src_hash": "10c6f09b32a0"
+    },
+    "nsw.housing.lib.1": {
+      "text": "Kuongeza usambazaji wa makazi kwa kupunguza urasimu na kushusha kodi (taarifa ya chama).",
+      "src_hash": "e58f49e850b9"
+    },
+    "nsw.housing.lib.2": {
+      "text": "Kuanzisha upya mara moja mabadiliko ya matumizi ya ardhi ya Camellia-Rosehill (taarifa ya chama).",
+      "src_hash": "890c2dd1398e"
+    },
+    "nsw.housing.lib.3": {
+      "text": "Wizara kivuli ya makazi na mipango ilikwenda kwa Chris Rath; kuhamia mtazamo wa «Yes In My Backyard» kuliripotiwa.",
+      "src_hash": "bab34eabcd01"
+    },
+    "nsw.housing.lib.4": {
+      "text": "Anasema Labor iko nyuma kwa zaidi ya 40% katika malengo ya makazi (dai la chama).",
+      "src_hash": "4e0784e74a98"
+    },
+    "nsw.housing.grn.1": {
+      "text": "Ukurasa wa ahadi «nyumba mpya 100,000» na «mapinduzi ya makazi»; maelezo hayakuweza kupatikana.",
+      "src_hash": "129d21f2e97f"
+    },
+    "nsw.housing.grn.2": {
+      "text": "Inaunga mkono Housing First na kuongeza makazi ya umma na ya kijamii hadi 10% ya nyumba zote.",
+      "src_hash": "1546e1ef54fc"
+    },
+    "nsw.housing.on.1": {
+      "text": "Newman anasema kampeni itaangazia gharama za maisha, mgogoro wa makazi na kutelekezwa kwa mikoa. Hakuna sera mahususi ya makazi iliyopatikana.",
+      "src_hash": "6250150917f6"
+    },
+    "nsw.transport.lab.1": {
+      "text": "Mpango wa reli ya Pwani ya Kusini wa dola bilioni 6.8 ikichaguliwa tena: kuweka umeme Kiama–Bomaderry; kupanga kuanzia 2027, kukamilika katikati hadi mwishoni mwa miaka ya 2030.",
+      "src_hash": "94e1e634e74b"
+    },
+    "nsw.transport.lab.2": {
+      "text": "Kusimamisha nauli za Opal kwa mwaka mmoja (bajeti 2026-27).",
+      "src_hash": "8a683de0508f"
+    },
+    "nsw.transport.lib.1": {
+      "text": "Jibu la bajeti la upinzani lilidai matumizi ya mtaji ya usafiri yatashuka kwa 23% kwa thamani halisi ikilinganishwa na 2024-25 (dai la upinzani).",
+      "src_hash": "0209fe794f3c"
+    },
+    "nsw.transport.lib.2": {
+      "text": "Hakuna ahadi mahususi ya usafiri iliyopatikana.",
+      "src_hash": "0647baab9ba2"
+    },
+    "nsw.transport.grn.1": {
+      "text": "Usafiri wa umma bila malipo kwenye mabasi, treni na vivuko vyote.",
+      "src_hash": "59a8309d01ae"
+    },
+    "nsw.transport.grn.2": {
+      "text": "Bajeti maalum ya usafiri wa kutembea na baiskeli, dola milioni 300 kwa mwaka na bilioni 1 kwa miaka kumi kwa mtandao mkuu wa baiskeli.",
+      "src_hash": "8a16137d0d4a"
+    },
+    "nsw.transport.on.1": {
+      "text": "Hakuna sera ya usafiri iliyopatikana.",
+      "src_hash": "abeaf705615b"
+    },
+    "nsw.budget.lab.1": {
+      "text": "Mpango wa Kupunguza Deni: kupunguza deni la jumla kwa dola bilioni 11 zaidi katika muongo ujao bila ubinafsishaji, kuwekwa kisheria ikichaguliwa tena.",
+      "src_hash": "8c5e36df1825"
+    },
+    "nsw.budget.lab.2": {
+      "text": "Bajeti ya 2025-26 ilitabiri deni la jumla la dola bilioni 178.8 ifikapo Juni 2026.",
+      "src_hash": "fab7ce07cd3e"
+    },
+    "nsw.budget.lib.1": {
+      "text": "Anasema kodi zimepanda 30% na biashara 6,200 zilifungwa mwaka wa fedha uliopita (dai la chama).",
+      "src_hash": "31d2f2bf2718"
+    },
+    "nsw.budget.lib.2": {
+      "text": "Upinzani unasema Labor haitawahi kuwa na ziada ya bajeti (dai la upinzani).",
+      "src_hash": "3e697f1866dd"
+    },
+    "nsw.budget.grn.1": {
+      "text": "Kufuta kikomo cha mishahara ya sekta ya umma.",
+      "src_hash": "6295ad60dec8"
+    },
+    "nsw.budget.grn.2": {
+      "text": "Katika sera yake ya baiskeli, inataja Kodi ya Faida ya Wasanidi (Developer Profits Tax) iliyopendekezwa.",
+      "src_hash": "b623e2fe7706"
+    },
+    "nsw.budget.on.1": {
+      "text": "Anasema ataokoa dola bilioni 9.2 katika miaka minne kwa kufunga idadi ya watumishi wa umma na kuunganisha mishahara na faharasa.",
+      "src_hash": "a9ee04374667"
+    },
+    "nsw.budget.on.2": {
+      "text": "Kupunguza sana kodi ya mishahara na kuifuta kabisa katika mikoa.",
+      "src_hash": "7d5099ebb637"
+    },
+    "nsw.budget.on.3": {
+      "text": "Imekataa kuwasilisha sera zake kwa Ofisi ya Bajeti ya Bunge; Labor inashinikiza ifanye hivyo.",
+      "src_hash": "d5df6e0e3532"
+    },
+    "nsw.services.lab.1": {
+      "text": "Polisi wamekuwa wanaolipwa zaidi nchini; nyongeza ilifadhiliwa kwa mageuzi ya bima ya polisi; maombi 4,296 ya kujiunga na Polisi wa NSW.",
+      "src_hash": "1571ee18eab9"
+    },
+    "nsw.services.lab.2": {
+      "text": "Huduma ya kiwango cha hospitali nyumbani kwa wagonjwa takriban 76,000 kwa mwaka ikichaguliwa tena.",
+      "src_hash": "d5529b126f03"
+    },
+    "nsw.services.lab.3": {
+      "text": "Dola bilioni 10.3 za afya katika miaka minne pamoja na serikali ya shirikisho na wafanyakazi 9,000 zaidi wa afya.",
+      "src_hash": "515abf8af835"
+    },
+    "nsw.services.lab.4": {
+      "text": "Zaidi ya walimu na wafanyakazi 3,000 wa muda wa TAFE walifanywa wa kudumu.",
+      "src_hash": "e56c1d4f9338"
+    },
+    "nsw.services.lib.1": {
+      "text": "Mark Speakman anashikilia wizara kivuli ya elimu. Hakuna sera mahususi ya polisi, afya au elimu iliyopatikana.",
+      "src_hash": "4b34ab7255e8"
+    },
+    "nsw.services.grn.1": {
+      "text": "Kufuta kikomo cha mishahara; shule za serikali «bure kweli».",
+      "src_hash": "dcd78a2cca43"
+    },
+    "nsw.services.on.1": {
+      "text": "Kusimamishwa kwa ajira katika sekta ya umma kulipingwa na chama cha wauguzi.",
+      "src_hash": "5d844a7a310d"
+    },
+    "nsw.services.on.2": {
+      "text": "Misimamo ya zamani ya chama: haki za wazazi shuleni na malipo ya walimu kwa utendaji (Wikipedia).",
+      "src_hash": "099aaa4c9913"
+    },
+    "nsw.other.lab.1": {
+      "text": "Halikupatikana katika vyanzo vilivyotafutwa.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.lib.1": {
+      "text": "Halikupatikana katika vyanzo vilivyotafutwa.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.grn.1": {
+      "text": "Halikupatikana katika vyanzo vilivyotafutwa.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.on.1": {
+      "text": "Ukurasa wa zamani wa sera wa NSW unasema Waaustralia wanapaswa kupewa kipaumbele katika nafasi za kazi. Hakuna tarehe; uhamiaji ni suala la shirikisho zaidi.",
+      "src_hash": "62d82a8a17e7"
+    },
+    "nsw.polls.1": {
+      "text": "Labor ina viti 46 kati ya 93, kimoja pungufu ya wengi.",
+      "src_hash": "6039917e1fe0"
+    },
+    "nsw.polls.2": {
+      "text": "Kura ya maoni ya Resolve (Julai 2026, kwa mujibu wa AAP): Labor 29, Muungano 23, One Nation 25 katika upendeleo wa kwanza.",
+      "src_hash": "8458a11e5d2f"
+    },
+    "nsw.polls.3": {
+      "text": "Kura ya maoni ya baadaye iliyotajwa na AAP (tarehe haijatajwa): Labor 32, Muungano 25, One Nation 23.",
+      "src_hash": "7673078110de"
+    },
+    "nsw.polls.4": {
+      "text": "Sloane alikataa makubaliano ya kugawana madaraka na One Nation.",
+      "src_hash": "933030acaf52"
+    },
+    "nsw.polls.5": {
+      "text": "Minns anasema Labor ikishindwa, itashindwa na One Nation.",
+      "src_hash": "a6167d2b52e6"
+    }
+  }
+}

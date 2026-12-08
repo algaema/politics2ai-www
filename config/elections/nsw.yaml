@@ -1,0 +1,15 @@
+id: nsw
+name: New South Wales
+title: NSW Election 2027
+election_date: "2027-03-13"
+polls_open: "2027-03-13T08:00:00+11:00"
+term_start: "2023-03-25T00:00:00+11:00"
+date_basis: official
+date_note: null
+date_source: https://elections.nsw.gov.au/elections/state-elections
+date_source_checked: page_read   # 8 Dec 2026: "2027 NSW State election ... 13 Mar 2027"
+commission: {name: NSW Electoral Commission, url: https://elections.nsw.gov.au/}
+parties: [lab, lib, grn, on]
+topics: [energy, housing, transport, budget, services, other, polls]
+refresh: daily
+authorisation_rules: "Electoral Act 2017 (NSW) ss 189A, 189B: disclosure on digitally generated material depicting real-seeming people, events or places in the regulated period. The statement is shown on every page, always."

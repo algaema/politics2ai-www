@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "Bầu cử NSW 2027: So sánh chính sách các đảng",
+      "src_hash": "ba17a56f618e"
+    },
+    "sub": {
+      "text": "Công đảng (Labor), Liên minh Tự do-Quốc gia, Đảng Xanh, One Nation. Mỗi điểm đều có nguồn được đánh số; «không tìm thấy» nghĩa là các nguồn đã tra cứu không nêu nội dung đó. Cập nhật lần cuối: 3 tháng 12 năm 2026.",
+      "src_hash": "1cecdc1dc207"
+    },
+    "cdLabel": {
+      "text": "Đếm ngược đến ngày bỏ phiếu, thứ Bảy 13 tháng 3 năm 2027 (8:00 sáng, giờ mùa hè miền Đông Úc)",
+      "src_hash": "5be36b21020e"
+    },
+    "termLine": {
+      "text": "Nhiệm kỳ: từ 25 tháng 3 năm 2023 đến 13 tháng 3 năm 2027. Đã trôi qua {p}%.",
+      "src_hash": "ef8c0e4bc362"
+    },
+    "polled": {
+      "text": "Ngày bỏ phiếu đã đến hoặc đã qua. Hãy xem kết quả trên trang của Ủy ban Bầu cử NSW.",
+      "src_hash": "51468ec63037"
+    },
+    "noteB": {
+      "text": "Các phát biểu về đối thủ được trình bày như tuyên bố của chính đảng đó. Phần lớn các trang của Đảng Xanh tìm được không ghi ngày và một số mang nhãn chiến dịch năm 2023, nên hãy coi đó là chính sách hiện hành, không phải cương lĩnh 2027 đã được xác nhận. Trang chính sách NSW của One Nation cũng không ghi ngày. Hãy xem trang web của từng đảng trước khi bỏ phiếu.",
+      "src_hash": "b1b538ba4a87"
+    },
+    "pn_lab": {
+      "text": "Công đảng NSW",
+      "src_hash": "76912e21e676"
+    },
+    "pn_lib": {
+      "text": "Liên minh Tự do-Quốc gia",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Đảng Xanh NSW",
+      "src_hash": "af528be2ce8f"
+    },
+    "pn_on": {
+      "text": "One Nation (NSW)",
+      "src_hash": "ae317434edbc"
+    },
+    "pd_lab": {
+      "text": "Thủ hiến Chris Minns lãnh đạo chính phủ thiểu số",
+      "src_hash": "5c7472a1e843"
+    },
+    "pd_lib": {
+      "text": "Kellie Sloane (lãnh đạo Đảng Tự do và lãnh đạo phe đối lập) và Gurmesh Singh (lãnh đạo Đảng Quốc gia)",
+      "src_hash": "1714dbc10c51"
+    },
+    "pd_grn": {
+      "text": "Không có một lãnh đạo bang duy nhất (lãnh đạo tập thể, theo một bài nghiên cứu của bên thứ ba)",
+      "src_hash": "b848e389047c"
+    },
+    "pd_on": {
+      "text": "Mike Newman, lãnh đạo bang và ứng viên tại Cessnock",
+      "src_hash": "616a0ccde2bc"
+    },
+    "ctx": {
+      "text": "Cuộc bầu cử NSW trước đó diễn ra vào ngày 25 tháng 3 năm 2023{1}. Cuộc bầu cử tới được ấn định vào ngày 13 tháng 3 năm 2027, sớm hơn hai tuần so với dự kiến 27 tháng 3 để tránh cuối tuần Lễ Phục sinh{2}. Trang này bao quát nhiệm kỳ giữa hai mốc đó. Giờ bỏ phiếu (8 giờ sáng đến 6 giờ chiều) là thông lệ ở NSW và không có chú thích nguồn ở đây; hãy xác nhận trên trang của Ủy ban Bầu cử NSW.",
+      "src_hash": "b100bb176f74"
+    }
+  },
+  "bullets": {
+    "nsw.energy.lab.1": {
+      "text": "Chương trình Home Energy Saver trị giá 557 triệu đô la cho điện mặt trời trên mái nhà và pin gia đình dành cho các gia đình thu nhập thấp đến trung bình (ngân sách 2026-27).",
+      "src_hash": "71c2d8e59e50"
+    },
+    "nsw.energy.lab.2": {
+      "text": "Sẽ dùng phần sở hữu của bang trong Ausgrid và Endeavour Energy để chi trả các khoản nợ lương hưu dài hạn, như một phần của kế hoạch nợ.",
+      "src_hash": "5212fd581b60"
+    },
+    "nsw.energy.lab.3": {
+      "text": "Ông Minns nói kế hoạch của Liên minh sẽ xua đuổi đầu tư tư nhân; chính phủ nói dự kiến có 77 tỷ đô la đầu tư tư nhân vào năng lượng sạch đến năm 2035 (tuyên bố của chính phủ).",
+      "src_hash": "66df5eaf5aba"
+    },
+    "nsw.energy.lib.1": {
+      "text": "Công bố ngày 24 tháng 6 năm 2026: hủy đường dây truyền tải 500kV dự kiến từ Bayswater đến Walcha và thu hẹp Khu Năng lượng Tái tạo New England. Bà Sloane: «We wouldn't stop the REZ, but we would scale it back».",
+      "src_hash": "f6a6440d211f"
+    },
+    "nsw.energy.lib.2": {
+      "text": "Các khu năng lượng tái tạo đô thị ở Sydney, Newcastle và Wollongong, cùng hỗ trợ một khu ở vùng viễn tây hoặc vùng hẻo lánh.",
+      "src_hash": "a2737b6f77d5"
+    },
+    "nsw.energy.lib.3": {
+      "text": "Phát thải ròng bằng không vào năm 2050: Đảng Tự do NSW giữ mục tiêu này; Đảng Quốc gia đã bỏ vào cuối năm 2025.",
+      "src_hash": "da3c6904d8c7"
+    },
+    "nsw.energy.grn.1": {
+      "text": "Nhà nước nắm cổ phần đa số trong Ausgrid và các chủ sở hữu lưới điện khác, và sở hữu công đa số đối với hệ thống truyền tải mới.",
+      "src_hash": "866a245dc7f0"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Điện mặt trời và nâng cấp hiệu quả năng lượng cho toàn bộ nhà ở xã hội và nhà ở cộng đồng; triển khai nâng cao hiệu quả năng lượng cho hộ gia đình.",
+      "src_hash": "19db55ff927d"
+    },
+    "nsw.energy.on.1": {
+      "text": "Ông Newman nói than và điện hạt nhân nên nằm trong cơ cấu năng lượng và ông sẵn sàng đón nhà máy điện hạt nhân và bãi chứa chất thải trong khu vực.",
+      "src_hash": "3317ef8c5b43"
+    },
+    "nsw.energy.on.2": {
+      "text": "Trang chính sách cũ hơn của đảng: bãi bỏ 10 tỷ đô la các chương trình năng lượng xanh và dành 5 tỷ đô la cho điện nền do nhà nước sở hữu (hạt nhân, than, khí). Không ghi ngày.",
+      "src_hash": "2ace63a15515"
+    },
+    "nsw.housing.lab.1": {
+      "text": "Chính phủ sẽ bảo lãnh tới 1 tỷ đô la cho các dự án nhà ở mới theo hình thức luân phiên, đẩy sớm tới 15.000 căn nhà thị trường trong năm năm (ngân sách 2025-26).",
+      "src_hash": "67f7e4e7a90f"
+    },
+    "nsw.housing.lab.2": {
+      "text": "NSW đang trên đà không đạt mục tiêu 377.000 căn nhà vào năm 2029 theo Thỏa thuận Nhà ở Quốc gia (báo cáo của AAP).",
+      "src_hash": "10c6f09b32a0"
+    },
+    "nsw.housing.lib.1": {
+      "text": "Tăng nguồn cung nhà ở bằng cách cắt giảm thủ tục rườm rà và giảm thuế (tuyên bố của đảng).",
+      "src_hash": "e58f49e850b9"
+    },
+    "nsw.housing.lib.2": {
+      "text": "Khởi động lại ngay việc điều chỉnh quy hoạch Camellia-Rosehill (tuyên bố của đảng).",
+      "src_hash": "890c2dd1398e"
+    },
+    "nsw.housing.lib.3": {
+      "text": "Danh mục bóng về nhà ở và quy hoạch chuyển sang ông Chris Rath; có thông tin về hướng tiếp cận «Yes In My Backyard».",
+      "src_hash": "bab34eabcd01"
+    },
+    "nsw.housing.lib.4": {
+      "text": "Cho rằng Công đảng chậm hơn hơn 40% so với mục tiêu nhà ở (tuyên bố của đảng).",
+      "src_hash": "4e0784e74a98"
+    },
+    "nsw.housing.grn.1": {
+      "text": "Trang cam kết có tên «100.000 căn nhà mới» và một «cuộc cách mạng nhà ở»; chưa lấy được chi tiết.",
+      "src_hash": "129d21f2e97f"
+    },
+    "nsw.housing.grn.2": {
+      "text": "Ủng hộ mô hình Housing First và nâng nhà ở công và nhà ở xã hội lên 10% tổng số nhà ở.",
+      "src_hash": "1546e1ef54fc"
+    },
+    "nsw.housing.on.1": {
+      "text": "Ông Newman nói chiến dịch sẽ tập trung vào chi phí sinh hoạt, khủng hoảng nhà ở và sự bỏ rơi các vùng. Không tìm thấy chính sách nhà ở cụ thể.",
+      "src_hash": "6250150917f6"
+    },
+    "nsw.transport.lab.1": {
+      "text": "Kế hoạch đường sắt Bờ Nam trị giá 6,8 tỷ đô la nếu tái đắc cử: điện khí hóa tuyến Kiama–Bomaderry; lập kế hoạch từ 2027, hoàn thành vào khoảng giữa đến cuối thập niên 2030.",
+      "src_hash": "94e1e634e74b"
+    },
+    "nsw.transport.lab.2": {
+      "text": "Đóng băng giá vé Opal trong một năm (ngân sách 2026-27).",
+      "src_hash": "8a683de0508f"
+    },
+    "nsw.transport.lib.1": {
+      "text": "Phần phản hồi ngân sách của phe đối lập cho rằng chi đầu tư giao thông sẽ giảm 23% theo giá trị thực so với 2024-25 (tuyên bố của phe đối lập).",
+      "src_hash": "0209fe794f3c"
+    },
+    "nsw.transport.lib.2": {
+      "text": "Không tìm thấy cam kết giao thông cụ thể.",
+      "src_hash": "0647baab9ba2"
+    },
+    "nsw.transport.grn.1": {
+      "text": "Giao thông công cộng miễn phí trên mọi xe buýt, tàu hỏa và phà.",
+      "src_hash": "59a8309d01ae"
+    },
+    "nsw.transport.grn.2": {
+      "text": "Ngân sách riêng cho giao thông chủ động là 300 triệu đô la mỗi năm và 1 tỷ đô la trong mười năm cho Mạng lưới Xe đạp Chính.",
+      "src_hash": "8a16137d0d4a"
+    },
+    "nsw.transport.on.1": {
+      "text": "Không tìm thấy chính sách giao thông.",
+      "src_hash": "abeaf705615b"
+    },
+    "nsw.budget.lab.1": {
+      "text": "Kế hoạch Giảm nợ: cắt giảm thêm 11 tỷ đô la nợ gộp trong thập niên tới mà không tư nhân hóa, sẽ được luật hóa nếu tái đắc cử.",
+      "src_hash": "8c5e36df1825"
+    },
+    "nsw.budget.lab.2": {
+      "text": "Ngân sách 2025-26 dự báo nợ gộp là 178,8 tỷ đô la vào tháng 6 năm 2026.",
+      "src_hash": "fab7ce07cd3e"
+    },
+    "nsw.budget.lib.1": {
+      "text": "Nói thuế đã tăng 30% và 6.200 doanh nghiệp đóng cửa trong năm tài chính vừa qua (tuyên bố của đảng).",
+      "src_hash": "31d2f2bf2718"
+    },
+    "nsw.budget.lib.2": {
+      "text": "Phe đối lập nói Công đảng sẽ không bao giờ có thặng dư ngân sách (tuyên bố của phe đối lập).",
+      "src_hash": "3e697f1866dd"
+    },
+    "nsw.budget.grn.1": {
+      "text": "Bãi bỏ trần lương khu vực công.",
+      "src_hash": "6295ad60dec8"
+    },
+    "nsw.budget.grn.2": {
+      "text": "Nhắc đến một loại thuế lợi nhuận nhà phát triển (Developer Profits Tax) được đề xuất trong chính sách xe đạp.",
+      "src_hash": "b623e2fe7706"
+    },
+    "nsw.budget.on.1": {
+      "text": "Nói sẽ tiết kiệm 9,2 tỷ đô la trong bốn năm bằng cách đóng băng số lượng nhân viên công chức và điều chỉnh lương theo chỉ số.",
+      "src_hash": "a9ee04374667"
+    },
+    "nsw.budget.on.2": {
+      "text": "Cắt giảm mạnh thuế bảng lương và bãi bỏ hoàn toàn ở các vùng.",
+      "src_hash": "7d5099ebb637"
+    },
+    "nsw.budget.on.3": {
+      "text": "Đã từ chối nộp chính sách cho Văn phòng Ngân sách Quốc hội; Công đảng đang thúc ép việc này.",
+      "src_hash": "d5df6e0e3532"
+    },
+    "nsw.services.lab.1": {
+      "text": "Cảnh sát được trả lương cao nhất cả nước; khoản tăng lương được tài trợ bằng cải cách bảo hiểm cảnh sát; 4.296 đơn xin gia nhập Cảnh sát NSW.",
+      "src_hash": "1571ee18eab9"
+    },
+    "nsw.services.lab.2": {
+      "text": "Chăm sóc ở mức bệnh viện tại nhà cho khoảng 76.000 bệnh nhân mỗi năm nếu tái đắc cử.",
+      "src_hash": "d5529b126f03"
+    },
+    "nsw.services.lab.3": {
+      "text": "10,3 tỷ đô la cho y tế trong bốn năm cùng chính phủ liên bang và thêm 9.000 nhân viên y tế.",
+      "src_hash": "515abf8af835"
+    },
+    "nsw.services.lab.4": {
+      "text": "Hơn 3.000 giáo viên và nhân viên TAFE hợp đồng thời vụ được chuyển thành biên chế chính thức.",
+      "src_hash": "e56c1d4f9338"
+    },
+    "nsw.services.lib.1": {
+      "text": "Ông Mark Speakman giữ danh mục bóng về giáo dục. Không tìm thấy chính sách cụ thể về cảnh sát, y tế hay giáo dục.",
+      "src_hash": "4b34ab7255e8"
+    },
+    "nsw.services.grn.1": {
+      "text": "Bãi bỏ trần lương; trường công «thực sự miễn phí».",
+      "src_hash": "dcd78a2cca43"
+    },
+    "nsw.services.on.1": {
+      "text": "Việc đóng băng tuyển dụng trong khu vực công đã bị công đoàn y tá thách thức.",
+      "src_hash": "5d844a7a310d"
+    },
+    "nsw.services.on.2": {
+      "text": "Lập trường cũ hơn của đảng: quyền của phụ huynh trong trường học và trả lương theo kết quả cho giáo viên (Wikipedia).",
+      "src_hash": "099aaa4c9913"
+    },
+    "nsw.other.lab.1": {
+      "text": "Không tìm thấy trong các nguồn đã tra cứu.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.lib.1": {
+      "text": "Không tìm thấy trong các nguồn đã tra cứu.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.grn.1": {
+      "text": "Không tìm thấy trong các nguồn đã tra cứu.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.on.1": {
+      "text": "Một trang chính sách NSW cũ hơn nói người Úc nên được ưu tiên các vị trí việc làm còn trống. Không ghi ngày; nhập cư chủ yếu là vấn đề liên bang.",
+      "src_hash": "62d82a8a17e7"
+    },
+    "nsw.polls.1": {
+      "text": "Công đảng nắm 46 trong 93 ghế, thiếu một ghế để đạt đa số.",
+      "src_hash": "6039917e1fe0"
+    },
+    "nsw.polls.2": {
+      "text": "Khảo sát Resolve (tháng 7 năm 2026, theo AAP): Công đảng 29, Liên minh 23, One Nation 25 về phiếu bầu chính.",
+      "src_hash": "8458a11e5d2f"
+    },
+    "nsw.polls.3": {
+      "text": "Một khảo sát sau đó do AAP trích dẫn (không nêu ngày): Công đảng 32, Liên minh 25, One Nation 23.",
+      "src_hash": "7673078110de"
+    },
+    "nsw.polls.4": {
+      "text": "Bà Sloane đã loại trừ thỏa thuận chia sẻ quyền lực với One Nation.",
+      "src_hash": "933030acaf52"
+    },
+    "nsw.polls.5": {
+      "text": "Ông Minns nói nếu Công đảng thua thì sẽ thua One Nation.",
+      "src_hash": "a6167d2b52e6"
+    }
+  }
+}

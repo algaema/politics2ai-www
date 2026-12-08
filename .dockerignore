@@ -1,0 +1,8 @@
+**/node_modules
+**/dist
+**/.expo
+.git
+handover
+app/src/generated
+app/public
+nginx/csp.generated.conf

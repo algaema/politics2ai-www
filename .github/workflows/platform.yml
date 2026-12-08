@@ -1,0 +1,73 @@
+name: platform
+
+# Agent 3, the scheduled half: scans the published image, checks sources and keeps one issue up to date.
+# Renovate (renovate.json) raises the update PRs. If the issue's date goes stale, schedules have stopped:
+# GitHub disables them after about 60 days without activity in a public repository.
+on:
+  schedule:
+    - cron: "17 20 * * 0"   # Monday morning in Melbourne
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      issues: write
+      packages: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: {node-version: 26}
+      - name: Find the image lab runs
+        run: |
+          git fetch -q origin deploy
+          echo "REF=$(git show FETCH_HEAD:lab/manifests.yaml | sed -nE 's/.*image: (ghcr\S+)/\1/p' | head -1)" >> "$GITHUB_ENV"
+      - name: Scan image
+        id: scan
+        continue-on-error: true
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          image-ref: ${{ env.REF }}
+          severity: HIGH,CRITICAL
+          ignore-unfixed: true
+          exit-code: 1
+          output: trivy.txt
+      - name: Check links
+        id: links
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          npm ci && npm run -s links | tee links.txt
+      - name: Update the issue
+        env:
+          SCAN: ${{ steps.scan.outcome }}
+          LINKS: ${{ steps.links.outcome }}
+        run: |
+          {
+            echo "Last run: $(date -u +%F). Updated weekly; a date more than a week old means the schedule has stopped."
+            echo
+            echo "| Component | Version |"
+            echo "|---|---|"
+            echo "| Image | \`$REF\` |"
+            sed -nE 's/^FROM ([^@ ]+)@(sha256:.{12}).*/| Base image | `\1` (\2) |/p' Dockerfile
+            node -p "const d=require('./app/package.json').dependencies; ['expo','react-native','react','react-native-web'].map(k=>'| '+k+' | '+d[k]+' |').join('\n')"
+            echo
+            echo "**Image scan (fixable HIGH and CRITICAL):** $SCAN"
+            [ "$SCAN" = success ] || { echo '```'; head -c 15000 trivy.txt; echo '```'; }
+            echo
+            echo "**Source links:** $LINKS"
+            echo '```'; head -c 15000 links.txt; echo '```'
+          } > body.md
+          n=$(gh issue list --state open --search 'in:title "Platform versions"' --json number -q '.[0].number')
+          if [ -n "$n" ]; then gh issue edit "$n" --body-file body.md; else gh issue create --title "Platform versions" --body-file body.md; fi
+      - name: Fail the run if the scan found something
+        if: steps.scan.outcome == 'failure'
+        run: exit 1

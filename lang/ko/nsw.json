@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "2027 NSW 주 선거: 정당별 정책 비교",
+      "src_hash": "ba17a56f618e"
+    },
+    "sub": {
+      "text": "노동당, 자유-국민 연합, 녹색당, 원 네이션. 모든 항목에 번호가 붙은 출처가 있으며, '찾지 못함'은 조사한 출처에 언급이 없다는 뜻입니다. 최종 업데이트: 2026년 12월 3일.",
+      "src_hash": "1cecdc1dc207"
+    },
+    "cdLabel": {
+      "text": "투표일까지 카운트다운: 2027년 3월 13일(토) 오전 8시 (호주 동부 서머타임)",
+      "src_hash": "5be36b21020e"
+    },
+    "termLine": {
+      "text": "임기: 2023년 3월 25일 ~ 2027년 3월 13일. {p}% 경과.",
+      "src_hash": "ef8c0e4bc362"
+    },
+    "polled": {
+      "text": "투표일이 되었거나 지났습니다. 결과는 NSW 선거관리위원회에서 확인하세요.",
+      "src_hash": "51468ec63037"
+    },
+    "noteB": {
+      "text": "상대 정당에 대한 발언은 해당 정당의 주장으로 표시했습니다. 찾은 녹색당 페이지는 대부분 날짜가 없고 일부는 2023년 선거운동 표시가 붙어 있으므로, 확정된 2027년 공약이 아니라 기존 정책으로 보시기 바랍니다. 원 네이션의 NSW 정책 페이지도 날짜가 없습니다. 투표 전에 각 정당의 공식 사이트를 확인하세요.",
+      "src_hash": "b1b538ba4a87"
+    },
+    "pn_lab": {
+      "text": "NSW 노동당",
+      "src_hash": "76912e21e676"
+    },
+    "pn_lib": {
+      "text": "자유-국민 연합",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "NSW 녹색당",
+      "src_hash": "af528be2ce8f"
+    },
+    "pn_on": {
+      "text": "원 네이션 (NSW)",
+      "src_hash": "ae317434edbc"
+    },
+    "pd_lab": {
+      "text": "크리스 민스 주총리가 소수 정부를 이끌고 있음",
+      "src_hash": "5c7472a1e843"
+    },
+    "pd_lib": {
+      "text": "켈리 슬로언(자유당 대표 겸 야당 대표)과 거메시 싱(국민당 대표)",
+      "src_hash": "1714dbc10c51"
+    },
+    "pd_grn": {
+      "text": "단일 주 대표 없음 (집단 지도체제, 제3자 논문에 따름)",
+      "src_hash": "b848e389047c"
+    },
+    "pd_on": {
+      "text": "마이크 뉴먼, 주 대표이자 세스녹 후보",
+      "src_hash": "616a0ccde2bc"
+    },
+    "ctx": {
+      "text": "직전 NSW 선거는 2023년 3월 25일에 치러졌습니다{1}. 다음 선거는 부활절 주말을 피하기 위해 예정되었던 3월 27일보다 2주 앞당겨 2027년 3월 13일로 정해졌습니다{2}. 이 페이지는 두 날짜 사이의 임기를 다룹니다. 투표 시간(오전 8시~오후 6시)은 NSW의 통상 관행이며 여기에는 출처 주석이 없습니다. NSW 선거관리위원회 사이트에서 확인하세요.",
+      "src_hash": "b100bb176f74"
+    }
+  },
+  "bullets": {
+    "nsw.energy.lab.1": {
+      "text": "저소득~중간소득 가구를 위한 옥상 태양광과 가정용 배터리 지원 프로그램 'Home Energy Saver', 5억 5,700만 달러 (2026-27 예산).",
+      "src_hash": "71c2d8e59e50"
+    },
+    "nsw.energy.lab.2": {
+      "text": "부채 계획의 일환으로 Ausgrid와 Endeavour Energy의 주정부 지분을 장기 연금 부채에 활용할 계획.",
+      "src_hash": "5212fd581b60"
+    },
+    "nsw.energy.lab.3": {
+      "text": "민스는 연합의 계획이 민간 투자를 막을 것이라고 말하며, 정부는 2035년까지 770억 달러의 민간 청정에너지 투자가 기대된다고 주장 (정부 주장).",
+      "src_hash": "66df5eaf5aba"
+    },
+    "nsw.energy.lib.1": {
+      "text": "2026년 6월 24일 발표: 베이스워터~월차 구간 500kV 송전선 계획을 취소하고 뉴잉글랜드 재생에너지구역을 축소. 슬로언: “We wouldn't stop the REZ, but we would scale it back”.",
+      "src_hash": "f6a6440d211f"
+    },
+    "nsw.energy.lib.2": {
+      "text": "시드니, 뉴캐슬, 울런공의 도시형 재생에너지구역과 서부 오지 구역 지원.",
+      "src_hash": "a2737b6f77d5"
+    },
+    "nsw.energy.lib.3": {
+      "text": "2050 탄소중립: NSW 자유당은 목표를 유지했고, 국민당은 2025년 말 포기.",
+      "src_hash": "da3c6904d8c7"
+    },
+    "nsw.energy.grn.1": {
+      "text": "Ausgrid 등 전력망 소유자의 과반 공공 지분, 신규 송전망의 과반 공공 소유.",
+      "src_hash": "866a245dc7f0"
+    },
+    "nsw.energy.grn.2": {
+      "text": "모든 사회주택과 공동체 주택에 태양광과 효율 개선 설치, 가정 에너지 효율 사업 확대.",
+      "src_hash": "19db55ff927d"
+    },
+    "nsw.energy.on.1": {
+      "text": "뉴먼은 석탄과 원자력이 에너지 구성에 포함되어야 하며 지역에 원전과 핵폐기물 처분장을 유치할 수 있다고 말함.",
+      "src_hash": "3317ef8c5b43"
+    },
+    "nsw.energy.on.2": {
+      "text": "당의 오래된 정책 페이지: 100억 달러 규모의 녹색 에너지 프로그램 폐지, 50억 달러를 정부 소유 기저부하 발전(원자력, 석탄, 가스)에 배정. 날짜 없음.",
+      "src_hash": "2ace63a15515"
+    },
+    "nsw.housing.lab.1": {
+      "text": "정부가 순환 방식으로 최대 10억 달러의 신규 주택 사업을 보증해 5년 안에 최대 1만 5,000채의 시장 주택 공급을 앞당김 (2025-26 예산).",
+      "src_hash": "67f7e4e7a90f"
+    },
+    "nsw.housing.lab.2": {
+      "text": "국가주택협약에 따른 2029년까지 37만 7,000채 목표에 NSW가 못 미칠 전망 (AAP 보도).",
+      "src_hash": "10c6f09b32a0"
+    },
+    "nsw.housing.lib.1": {
+      "text": "규제 완화와 세금 인하로 주택 공급 확대 (당 성명).",
+      "src_hash": "e58f49e850b9"
+    },
+    "nsw.housing.lib.2": {
+      "text": "Camellia-Rosehill 용도 변경을 즉시 재개 (당 성명).",
+      "src_hash": "890c2dd1398e"
+    },
+    "nsw.housing.lib.3": {
+      "text": "주택·계획 예비내각 직책이 크리스 래스에게 넘어감. 'Yes In My Backyard' 접근으로의 전환이 보도됨.",
+      "src_hash": "bab34eabcd01"
+    },
+    "nsw.housing.lib.4": {
+      "text": "노동당이 주택 목표에서 40% 넘게 뒤처져 있다고 주장 (당 주장).",
+      "src_hash": "4e0784e74a98"
+    },
+    "nsw.housing.grn.1": {
+      "text": "'신규 주택 10만 채'와 '주택 혁명'이라는 제목의 공약 페이지. 세부 내용은 확인하지 못함.",
+      "src_hash": "129d21f2e97f"
+    },
+    "nsw.housing.grn.2": {
+      "text": "Housing First를 지지하며 공공·사회 주택을 전체 주택의 10%까지 확대.",
+      "src_hash": "1546e1ef54fc"
+    },
+    "nsw.housing.on.1": {
+      "text": "뉴먼은 선거운동이 생활비, 주택 위기, 지방 소외에 집중될 것이라고 말함. 구체적인 주택 정책은 찾지 못함.",
+      "src_hash": "6250150917f6"
+    },
+    "nsw.transport.lab.1": {
+      "text": "재선 시 68억 달러 규모 사우스코스트 철도 계획: Kiama~Bomaderry 전철화, 2027년부터 계획 수립, 2030년대 중후반 완공.",
+      "src_hash": "94e1e634e74b"
+    },
+    "nsw.transport.lab.2": {
+      "text": "Opal 요금 1년 동결 (2026-27 예산).",
+      "src_hash": "8a683de0508f"
+    },
+    "nsw.transport.lib.1": {
+      "text": "야당의 예산 답변은 교통 자본 지출이 2024-25 대비 실질 23% 줄어들 것이라고 주장 (야당 주장).",
+      "src_hash": "0209fe794f3c"
+    },
+    "nsw.transport.lib.2": {
+      "text": "구체적인 교통 공약은 찾지 못함.",
+      "src_hash": "0647baab9ba2"
+    },
+    "nsw.transport.grn.1": {
+      "text": "모든 버스, 기차, 페리 무료 대중교통.",
+      "src_hash": "59a8309d01ae"
+    },
+    "nsw.transport.grn.2": {
+      "text": "주요 자전거 도로망을 위한 능동 교통 전용 예산, 연 3억 달러와 10년간 10억 달러.",
+      "src_hash": "8a16137d0d4a"
+    },
+    "nsw.transport.on.1": {
+      "text": "교통 정책은 찾지 못함.",
+      "src_hash": "abeaf705615b"
+    },
+    "nsw.budget.lab.1": {
+      "text": "부채 감축 계획: 민영화 없이 향후 10년간 총부채를 110억 달러 더 줄이며, 재선 시 법제화.",
+      "src_hash": "8c5e36df1825"
+    },
+    "nsw.budget.lab.2": {
+      "text": "2025-26 예산은 2026년 6월까지 총부채가 1,788억 달러가 될 것으로 전망.",
+      "src_hash": "fab7ce07cd3e"
+    },
+    "nsw.budget.lib.1": {
+      "text": "세금이 30% 올랐고 지난 회계연도에 6,200개 기업이 문을 닫았다고 주장 (당 주장).",
+      "src_hash": "31d2f2bf2718"
+    },
+    "nsw.budget.lib.2": {
+      "text": "야당은 노동당이 예산 흑자를 결코 내지 못할 것이라고 주장 (야당 주장).",
+      "src_hash": "3e697f1866dd"
+    },
+    "nsw.budget.grn.1": {
+      "text": "공공 부문 임금 상한 폐지.",
+      "src_hash": "6295ad60dec8"
+    },
+    "nsw.budget.grn.2": {
+      "text": "자전거 정책에서 개발업자 이익세(Developer Profits Tax) 제안을 언급.",
+      "src_hash": "b623e2fe7706"
+    },
+    "nsw.budget.on.1": {
+      "text": "공무원 수를 동결하고 임금을 물가에 연동해 4년간 92억 달러를 절감할 수 있다고 주장.",
+      "src_hash": "a9ee04374667"
+    },
+    "nsw.budget.on.2": {
+      "text": "급여세를 인하하고 지방에서는 완전히 폐지.",
+      "src_hash": "7d5099ebb637"
+    },
+    "nsw.budget.on.3": {
+      "text": "정책을 의회 예산처에 제출하는 것을 거부했으며, 노동당은 제출을 압박 중.",
+      "src_hash": "d5df6e0e3532"
+    },
+    "nsw.services.lab.1": {
+      "text": "경찰을 전국에서 가장 높은 보수로 만듦. 인상분은 경찰 보험 제도 개혁으로 충당. NSW 경찰 지원자 4,296명.",
+      "src_hash": "1571ee18eab9"
+    },
+    "nsw.services.lab.2": {
+      "text": "재선 시 연간 약 7만 6,000명의 환자에게 재택 병원급 치료 제공.",
+      "src_hash": "d5529b126f03"
+    },
+    "nsw.services.lab.3": {
+      "text": "연방정부와 함께 4년간 103억 달러 보건 예산, 보건 인력 9,000명 추가.",
+      "src_hash": "515abf8af835"
+    },
+    "nsw.services.lab.4": {
+      "text": "비정규직 TAFE 교사와 직원 3,000여 명을 정규직으로 전환.",
+      "src_hash": "e56c1d4f9338"
+    },
+    "nsw.services.lib.1": {
+      "text": "마크 스피크먼이 교육 예비내각 직책을 맡고 있음. 구체적인 경찰, 보건, 교육 정책은 찾지 못함.",
+      "src_hash": "4b34ab7255e8"
+    },
+    "nsw.services.grn.1": {
+      "text": "임금 상한 폐지, 공립학교 '진정한 무상'.",
+      "src_hash": "dcd78a2cca43"
+    },
+    "nsw.services.on.1": {
+      "text": "공공 부문 채용 동결은 간호사 노조의 도전을 받음.",
+      "src_hash": "5d844a7a310d"
+    },
+    "nsw.services.on.2": {
+      "text": "당의 오래된 입장: 학교에서의 학부모 권리와 교사 성과급 (위키백과).",
+      "src_hash": "099aaa4c9913"
+    },
+    "nsw.other.lab.1": {
+      "text": "조사한 출처에서 찾지 못함.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.lib.1": {
+      "text": "조사한 출처에서 찾지 못함.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.grn.1": {
+      "text": "조사한 출처에서 찾지 못함.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.on.1": {
+      "text": "오래된 NSW 정책 페이지는 호주인이 일자리 공석에 우선권을 가져야 한다고 함. 날짜 없음. 이민은 주로 연방 사안.",
+      "src_hash": "62d82a8a17e7"
+    },
+    "nsw.polls.1": {
+      "text": "노동당은 93석 중 46석으로 과반에 한 석 모자람.",
+      "src_hash": "6039917e1fe0"
+    },
+    "nsw.polls.2": {
+      "text": "Resolve 여론조사(2026년 7월, AAP 보도): 노동당 29, 연합 23, 원 네이션 25 (1차 투표).",
+      "src_hash": "8458a11e5d2f"
+    },
+    "nsw.polls.3": {
+      "text": "AAP가 인용한 이후 여론조사(날짜 미기재): 노동당 32, 연합 25, 원 네이션 23.",
+      "src_hash": "7673078110de"
+    },
+    "nsw.polls.4": {
+      "text": "슬로언은 원 네이션과의 권력 분점 합의를 배제함.",
+      "src_hash": "933030acaf52"
+    },
+    "nsw.polls.5": {
+      "text": "민스는 노동당이 패한다면 원 네이션에게 질 것이라고 말함.",
+      "src_hash": "a6167d2b52e6"
+    }
+  }
+}

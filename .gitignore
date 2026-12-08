@@ -1,0 +1,8 @@
+node_modules/
+/app/dist/
+/app/src/generated/
+/app/public/
+/nginx/csp.generated.conf
+.env*
+# Planning notes: not for the public repo
+/handover/

@@ -1,0 +1,12 @@
+id: nt
+name: Northern Territory
+title: Northern Territory Election 2028
+election_date: "2028-08-26"
+polls_open: "2028-08-26T08:00:00+09:30"
+date_basis: statutory_assumed
+date_note: "Assumed: fourth Saturday in August 2028, under the Northern Territory's fixed-term rule."
+date_source: https://en.wikipedia.org/wiki/2028_Northern_Territory_general_election
+date_source_checked: search_result   # secondary source; replace with NTEC or the Electoral Act
+commission: {name: Northern Territory Electoral Commission, url: https://ntec.nt.gov.au/}
+refresh: weekly
+authorisation_rules: null

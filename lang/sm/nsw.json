@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "Palota a NSW 2027: Fa'atusatusaga o Faiga Fa'avae a Pati",
+      "src_hash": "ba17a56f618e"
+    },
+    "sub": {
+      "text": "Labor, le Alāpotopotoga Liberal-National, Greens, One Nation. O mea ta'ito'atasi e iai se puna e numera; o le «e le'i maua» o lona uiga e le o taʻua i puna na su'esu'eina. Faafouina mulimuli: 3 Tesema 2026.",
+      "src_hash": "1cecdc1dc207"
+    },
+    "cdLabel": {
+      "text": "Faitau tuʻu i tua i le aso palota, Aso Toʻonaʻi 13 Mati 2027 (8:00 taeao, taimi mafanafana o Ausetalia i Sasaʻe)",
+      "src_hash": "5be36b21020e"
+    },
+    "termLine": {
+      "text": "Le vaitaimi: 25 Mati 2023 – 13 Mati 2027. {p}% ua teʻa.",
+      "src_hash": "ef8c0e4bc362"
+    },
+    "polled": {
+      "text": "Ua oʻo mai pe ua teʻa le aso palota. Va'ai i taunuuga i le Komisi o Palota a NSW.",
+      "src_hash": "51468ec63037"
+    },
+    "noteB": {
+      "text": "O fa'amatalaga e uiga i tagata tauva e fa'aalia o ni tuuaiga a le pati lava ia. O le tele o itulau a Greens na maua e leai se aso, ma o isi e iai le fa'ailoga o le tauvaga 2023; ia manatu i ai o se fa'avae o i ai nei, ae le o se fuafuaga fa'amaonia o le 2027. O le itulau o fa'avae a One Nation mo NSW e leai fo'i se aso. Va'ai i le uepisaite a pati ta'ito'atasi a'o le'i palota.",
+      "src_hash": "b1b538ba4a87"
+    },
+    "pn_lab": {
+      "text": "NSW Labor",
+      "src_hash": "76912e21e676"
+    },
+    "pn_lib": {
+      "text": "Alāpotopotoga (Liberal ma National)",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "NSW Greens",
+      "src_hash": "af528be2ce8f"
+    },
+    "pn_on": {
+      "text": "One Nation (NSW)",
+      "src_hash": "ae317434edbc"
+    },
+    "pd_lab": {
+      "text": "O Chris Minns, Palemia o le setete, o loʻo ta'ita'ia se malo vaivai",
+      "src_hash": "5c7472a1e843"
+    },
+    "pd_lib": {
+      "text": "Kellie Sloane (ta'ita'i o Liberal ma le itu tetee) ma Gurmesh Singh (ta'ita'i o National)",
+      "src_hash": "1714dbc10c51"
+    },
+    "pd_grn": {
+      "text": "E leai se ta'ita'i e tasi o le setete (ta'ita'iga fa'atasi, e tusa ai ma se pepa a se vaega lona tolu)",
+      "src_hash": "b848e389047c"
+    },
+    "pd_on": {
+      "text": "O Mike Newman, ta'ita'i o le setete ma le sui tauva o Cessnock",
+      "src_hash": "616a0ccde2bc"
+    },
+    "ctx": {
+      "text": "Na faia le palota muamua a NSW i le 25 Mati 2023{1}. O le isi palota ua tu'uina i le 13 Mati 2027, lua vaiaso i luma o le 27 Mati na fuafuaina, ina ia aua le fetaui ma le faaiuga o le vaiaso o le Eseta{2}. O lenei itulau e aofia ai le vaitaimi i le va o aso e lua. O itula o le palota (8 taeao–6 afiafi) e masani i NSW ma e leai se puna e taʻua i inei; siaki i le uepisaite a le Komisi o Palota a NSW.",
+      "src_hash": "b100bb176f74"
+    }
+  },
+  "bullets": {
+    "nsw.energy.lab.1": {
+      "text": "Polokalame Home Energy Saver e $557 miliona: pa'u la i luga o le taualuga ma ma'a eletise mo aiga e maualalo i le tulaga ogatotonu tupe maua (tala'iga tupe 2026-27).",
+      "src_hash": "71c2d8e59e50"
+    },
+    "nsw.energy.lab.2": {
+      "text": "E fa'aaoga ai sea a le setete i Ausgrid ma Endeavour Energy mo noataga o penisione umi, o se vaega o lana fuafuaga o aitalafu.",
+      "src_hash": "5212fd581b60"
+    },
+    "nsw.energy.lab.3": {
+      "text": "Fai mai Minns o le fuafuaga a le Alāpotopotoga o le a tuliesea ai tupe fa'afaigaluega a tagata; o le malo e fa'amoemoe i le $77 piliona e tusa ma tupe fa'afaigaluega a tagata i malosiaga mamā e oo i le 2035 (tuuaiga a le malo).",
+      "src_hash": "66df5eaf5aba"
+    },
+    "nsw.energy.lib.1": {
+      "text": "Fa'ailoa i le 24 Iuni 2026: fa'aleaga le uaea 500kV na fuafuaina mai Bayswater i Walcha ma fa'aitiitia le eria o malosiaga toe faafouina o New England. Sloane: «We wouldn't stop the REZ, but we would scale it back».",
+      "src_hash": "f6a6440d211f"
+    },
+    "nsw.energy.lib.2": {
+      "text": "Eria o malosiaga toe faafouina i taulaga i Sydney, Newcastle ma Wollongong, fa'atasi ai ma le lagolago i se eria e tasi i sisifo mamao po'o le totonu o le atunu'u.",
+      "src_hash": "a2737b6f77d5"
+    },
+    "nsw.energy.lib.3": {
+      "text": "Ole zero aoga i le 2050: na taofia e Liberal a NSW le sini; na lafoa e National i le fa'ai'uga o le 2025.",
+      "src_hash": "da3c6904d8c7"
+    },
+    "nsw.energy.grn.1": {
+      "text": "Sea a le lautele e tele i Ausgrid ma isi e ona le fesoasoani, ma le umia lautele e tele o le faasalalauga fou.",
+      "src_hash": "866a245dc7f0"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Pa'u la ma fa'aleleia o le aoga i fale faaleagaga uma ma fale a nu'u; fa'alauteleina le aoga o le malosiaga i aiga.",
+      "src_hash": "19db55ff927d"
+    },
+    "nsw.energy.on.1": {
+      "text": "Fai mai Newman e tatau ona avea malala ma le malosiaga faaniukilia o se vaega o le fa'afefiloi o malosiaga, ma o le a ia talia se fale faaniukilia ma se mea e lafoa ai otaota i le itulagi.",
+      "src_hash": "3317ef8c5b43"
+    },
+    "nsw.energy.on.2": {
+      "text": "Itulau tuai o faʻavae a le pati: faaleaga polokalame malosiaga lanu meamata e $10 piliona ma tuu e $5 piliona mo gaosiga faavae a le setete (niukilia, malala, kesi). E leai se aso.",
+      "src_hash": "2ace63a15515"
+    },
+    "nsw.housing.lab.1": {
+      "text": "O le malo e fa'amaonia ia $1 piliona o galuega fou o fale i se ala fa'ataamilo ma fa'avave i le 15,000 fale o le maketi i le lima tausaga (tala'iga tupe 2025-26).",
+      "src_hash": "67f7e4e7a90f"
+    },
+    "nsw.housing.lab.2": {
+      "text": "O NSW o loo agai atu e le o aoga le sini e 377,000 fale e oo i le 2029 i lalo o le maliega a le atunuu mo fale (lipoti a le AAP).",
+      "src_hash": "10c6f09b32a0"
+    },
+    "nsw.housing.lib.1": {
+      "text": "Fa'ateleina le tuuina atu o fale e ala i le fa'aitiitia o pepa ma le fa'aitiitia o lafoga (fa'ailoga a le pati).",
+      "src_hash": "e58f49e850b9"
+    },
+    "nsw.housing.lib.2": {
+      "text": "Amata fa'ato'a vave le toe fa'avaeina o Camellia-Rosehill (fa'ailoga a le pati).",
+      "src_hash": "890c2dd1398e"
+    },
+    "nsw.housing.lib.3": {
+      "text": "O le pulega paolo o fale ma fuafuaga na alu i Chris Rath; na lipotia le suiga i se taamilosaga «Yes In My Backyard».",
+      "src_hash": "bab34eabcd01"
+    },
+    "nsw.housing.lib.4": {
+      "text": "Fai mai Labor e mulimuli i le sili atu i le 40% mai sini o fale (tuuaiga a le pati).",
+      "src_hash": "4e0784e74a98"
+    },
+    "nsw.housing.grn.1": {
+      "text": "Itulau o folafolaga «100,000 fale fou» ma «suiga fou o fale»; e le'i maua auiliiliga.",
+      "src_hash": "129d21f2e97f"
+    },
+    "nsw.housing.grn.2": {
+      "text": "Lagolagoina Housing First ma le fa'ateleina o fale lautele ma fesoasoani i le 10% o fale uma.",
+      "src_hash": "1546e1ef54fc"
+    },
+    "nsw.housing.on.1": {
+      "text": "Fai mai Newman o le a taula'i le tauvaga i tau o le ola, le faalavelave o fale ma le le amanaiaina o itulagi. E leai se faʻavae faʻapitoa o fale na maua.",
+      "src_hash": "6250150917f6"
+    },
+    "nsw.transport.lab.1": {
+      "text": "Fuafuaga o le nofoaga o le Talafatai i Saute e $6.8 piliona pe a toe filifilia: fa'aeletise o Kiama–Bomaderry; fuafuaga amata mai le 2027, mae'a i le ogatotonu e oo i le tuai o le 2030.",
+      "src_hash": "94e1e634e74b"
+    },
+    "nsw.transport.lab.2": {
+      "text": "Taofia mo le tausaga e tasi o totogi o Opal (tala'iga tupe 2026-27).",
+      "src_hash": "8a683de0508f"
+    },
+    "nsw.transport.lib.1": {
+      "text": "O le tali a le itu tetee i le tala'iga tupe na fai mai o tupe faaalu o le felauaiga o le a to'omaga i le 23% i tulaga moni pe a faatusatusa i le 2024-25 (tuuaiga a le itu tetee).",
+      "src_hash": "0209fe794f3c"
+    },
+    "nsw.transport.lib.2": {
+      "text": "E leai se folafolaga faapitoa o felauaiga na maua.",
+      "src_hash": "0647baab9ba2"
+    },
+    "nsw.transport.grn.1": {
+      "text": "Felauaiga lautele e leai se totogi i pasi uma, nofoaga o nofoaafi ma vaa.",
+      "src_hash": "59a8309d01ae"
+    },
+    "nsw.transport.grn.2": {
+      "text": "Tala'iga tupe fa'apitoa mo felauaiga malosi, $300 miliona i le tausaga ma $1 piliona i le sefulu tausaga mo le fa'alapotopotoga autu o uila.",
+      "src_hash": "8a16137d0d4a"
+    },
+    "nsw.transport.on.1": {
+      "text": "E leai se faiga faavae o felauaiga na maua.",
+      "src_hash": "abeaf705615b"
+    },
+    "nsw.budget.lab.1": {
+      "text": "Fuafuaga o le fa'aitiitiga o aitalafu: $11 piliona atili o le fa'aitiitiga o aitalafu aofa'i i le sefulu tausaga e sosoo ai e aunoa ma le fa'atagaina o le tagata lava ia, tuuina i le tulafono pe a toe filifilia.",
+      "src_hash": "8c5e36df1825"
+    },
+    "nsw.budget.lab.2": {
+      "text": "Na vaʻaia e le tala'iga tupe 2025-26 le aitalafu aofa'i e $178.8 piliona e oo i Iuni 2026.",
+      "src_hash": "fab7ce07cd3e"
+    },
+    "nsw.budget.lib.1": {
+      "text": "Fai mai ua si'itia lafoga i le 30% ma 6,200 pisinisi na tapuni i le tausaga tupe na te'a (tuuaiga a le pati).",
+      "src_hash": "31d2f2bf2718"
+    },
+    "nsw.budget.lib.2": {
+      "text": "Fai mai le itu tetee e le gata ona maua e Labor se toe tupe fa'aoga (tuuaiga a le itu tetee).",
+      "src_hash": "3e697f1866dd"
+    },
+    "nsw.budget.grn.1": {
+      "text": "Aveese le tapuni o totogi o le matagaluega a le malo.",
+      "src_hash": "6295ad60dec8"
+    },
+    "nsw.budget.grn.2": {
+      "text": "I lana faiga faavae o uila, e taʻua ai le Lafoga o Tupe Maua a Tagata Atiaʻe (Developer Profits Tax) na fa'atoese.",
+      "src_hash": "b623e2fe7706"
+    },
+    "nsw.budget.on.1": {
+      "text": "Fai mai o le a ia fa'asaoina $9.2 piliona i le fa tausaga e ala i le taofia o le aofa'i o tagata faigaluega a le malo ma le fa'atatau o totogi.",
+      "src_hash": "a9ee04374667"
+    },
+    "nsw.budget.on.2": {
+      "text": "Fa'aitiitia tele le lafoga o totogi ma aveesea atoa i itulagi.",
+      "src_hash": "7d5099ebb637"
+    },
+    "nsw.budget.on.3": {
+      "text": "Na ia teena le tuuina atu o ana faiga faavae i le Ofisa Tala'iga Tupe a le Palemene; o loo faatonuina e Labor.",
+      "src_hash": "d5df6e0e3532"
+    },
+    "nsw.services.lab.1": {
+      "text": "Ua avea leoleo ma sili ona maualuga totogi i le atunuu; o le siitia o totogi na fa'atupeina e le toe fa'aleleia o le inisiua a leoleo; 4,296 talosaga e auai i leoleo a NSW.",
+      "src_hash": "1571ee18eab9"
+    },
+    "nsw.services.lab.2": {
+      "text": "Tausiga i le tulaga o falemai i le fale mo le 76,000 tagata gasegase i le tausaga pe a toe filifilia.",
+      "src_hash": "d5529b126f03"
+    },
+    "nsw.services.lab.3": {
+      "text": "$10.3 piliona o tupe mo le soifua maloloina i le fa tausaga fa'atasi ai ma le malo feterale ma 9,000 tagata faigaluega i le soifua maloloina.",
+      "src_hash": "515abf8af835"
+    },
+    "nsw.services.lab.4": {
+      "text": "E sili atu i le 3,000 faiaoga ma tagata faigaluega le tumau o TAFE na avea ma tumau.",
+      "src_hash": "e56c1d4f9338"
+    },
+    "nsw.services.lib.1": {
+      "text": "O Mark Speakman e umia le pulega paolo o a'oa'oga. E leai se faiga faavae faapitoa o leoleo, soifua maloloina po'o a'oa'oga na maua.",
+      "src_hash": "4b34ab7255e8"
+    },
+    "nsw.services.grn.1": {
+      "text": "Aveese le tapuni o totogi; a'oga a le malo «e leai lava se totogi moni».",
+      "src_hash": "dcd78a2cca43"
+    },
+    "nsw.services.on.1": {
+      "text": "Na feagai le taofia o le faigaluega i le matagaluega a le malo ma le tetee a le iuni o fa'a-nesi.",
+      "src_hash": "5d844a7a310d"
+    },
+    "nsw.services.on.2": {
+      "text": "Tulaga tuai a le pati: aia tatau a mātua i a'oga ma totogi o faiaoga e fa'avae i le fa'atinoga (Wikipedia).",
+      "src_hash": "099aaa4c9913"
+    },
+    "nsw.other.lab.1": {
+      "text": "E le'i maua i puna na su'esu'eina.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.lib.1": {
+      "text": "E le'i maua i puna na su'esu'eina.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.grn.1": {
+      "text": "E le'i maua i puna na su'esu'eina.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.on.1": {
+      "text": "O se itulau tuai o faiga faavae a NSW e fai mai e tatau ona muamua tagata Ausetalia i galuega avanoa. E leai se aso; o femalagaiga e tele lava o se mataupu a le feterale.",
+      "src_hash": "62d82a8a17e7"
+    },
+    "nsw.polls.1": {
+      "text": "O Labor e 46 o le 93 nofoa, e tasi e le atoa le tele.",
+      "src_hash": "6039917e1fe0"
+    },
+    "nsw.polls.2": {
+      "text": "Su'esu'ega a Resolve (Iulai 2026, e tusa ai ma le AAP): Labor 29, Alāpotopotoga 23, One Nation 25 i filifiliga muamua.",
+      "src_hash": "8458a11e5d2f"
+    },
+    "nsw.polls.3": {
+      "text": "Su'esu'ega mulimuli ane na taʻua e le AAP (e le'i taʻua le aso): Labor 32, Alāpotopotoga 25, One Nation 23.",
+      "src_hash": "7673078110de"
+    },
+    "nsw.polls.4": {
+      "text": "Na teena e Sloane se maliega e vaevae le pule ma One Nation.",
+      "src_hash": "933030acaf52"
+    },
+    "nsw.polls.5": {
+      "text": "Fai mai Minns afai e faia'ina Labor, o le a faia'ina ia One Nation.",
+      "src_hash": "a6167d2b52e6"
+    }
+  }
+}

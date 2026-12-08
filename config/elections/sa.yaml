@@ -1,0 +1,12 @@
+id: sa
+name: South Australia
+title: South Australian Election 2030
+election_date: "2030-03-16"
+polls_open: "2030-03-16T08:00:00+10:30"
+date_basis: statutory_assumed
+date_note: "Assumed: third Saturday in March 2030, under South Australia's fixed-term rule."
+date_source: https://en.wikipedia.org/wiki/2030_South_Australian_state_election
+date_source_checked: page_read   # secondary source; replace with the Constitution Act 1934 (SA) s 28 or ECSA
+commission: {name: Electoral Commission of South Australia, url: https://www.ecsa.sa.gov.au/}
+refresh: weekly
+authorisation_rules: null

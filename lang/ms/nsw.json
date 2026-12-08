@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "Pilihan Raya NSW 2027: Perbandingan Dasar Parti",
+      "src_hash": "ba17a56f618e"
+    },
+    "sub": {
+      "text": "Labor, Gabungan Liberal-Nasional, Parti Hijau, One Nation. Setiap perkara mempunyai sumber bernombor; «tidak ditemui» bermaksud sumber yang dicari tidak menyebutnya. Dikemas kini kali terakhir: 3 Disember 2026.",
+      "src_hash": "1cecdc1dc207"
+    },
+    "cdLabel": {
+      "text": "Kira detik ke hari mengundi, Sabtu 13 Mac 2027 (8:00 pagi, waktu siang Australia Timur)",
+      "src_hash": "5be36b21020e"
+    },
+    "termLine": {
+      "text": "Penggal: 25 Mac 2023 – 13 Mac 2027. {p}% telah berlalu.",
+      "src_hash": "ef8c0e4bc362"
+    },
+    "polled": {
+      "text": "Hari mengundi telah tiba atau berlalu. Lihat keputusan di Suruhanjaya Pilihan Raya NSW.",
+      "src_hash": "51468ec63037"
+    },
+    "noteB": {
+      "text": "Kenyataan tentang pesaing ditunjukkan sebagai dakwaan parti itu sendiri. Kebanyakan halaman Parti Hijau yang ditemui tiada tarikh dan sesetengahnya berlabel kempen 2023; anggaplah ia dasar semasa, bukan pelan 2027 yang disahkan. Halaman dasar NSW One Nation juga tiada tarikh. Semak laman web setiap parti sebelum mengundi.",
+      "src_hash": "b1b538ba4a87"
+    },
+    "pn_lab": {
+      "text": "Labor NSW",
+      "src_hash": "76912e21e676"
+    },
+    "pn_lib": {
+      "text": "Gabungan (Liberal dan Nasional)",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Parti Hijau NSW",
+      "src_hash": "af528be2ce8f"
+    },
+    "pn_on": {
+      "text": "One Nation (NSW)",
+      "src_hash": "ae317434edbc"
+    },
+    "pd_lab": {
+      "text": "Chris Minns, Premier negeri, mengetuai kerajaan minoriti",
+      "src_hash": "5c7472a1e843"
+    },
+    "pd_lib": {
+      "text": "Kellie Sloane (ketua Liberal dan ketua pembangkang) dan Gurmesh Singh (ketua Nasional)",
+      "src_hash": "1714dbc10c51"
+    },
+    "pd_grn": {
+      "text": "Tiada seorang ketua negeri (kepimpinan kolektif, menurut kertas pihak ketiga)",
+      "src_hash": "b848e389047c"
+    },
+    "pd_on": {
+      "text": "Mike Newman, ketua negeri dan calon Cessnock",
+      "src_hash": "616a0ccde2bc"
+    },
+    "ctx": {
+      "text": "Pilihan raya NSW yang lalu diadakan pada 25 Mac 2023{1}. Yang berikutnya ditetapkan pada 13 Mac 2027, dua minggu lebih awal daripada 27 Mac yang dirancang, bagi mengelakkan hujung minggu Paskah{2}. Halaman ini meliputi tempoh antara kedua-dua tarikh itu. Waktu mengundi (8 pagi–6 petang) lazim di NSW dan tiada sumber dinyatakan di sini; sahkan di laman web Suruhanjaya Pilihan Raya NSW.",
+      "src_hash": "b100bb176f74"
+    }
+  },
+  "bullets": {
+    "nsw.energy.lab.1": {
+      "text": "Program Home Energy Saver bernilai $557 juta: panel solar bumbung dan bateri rumah untuk isi rumah berpendapatan rendah hingga sederhana (bajet 2026-27).",
+      "src_hash": "71c2d8e59e50"
+    },
+    "nsw.energy.lab.2": {
+      "text": "Menggunakan pegangan saham negeri dalam Ausgrid dan Endeavour Energy untuk liabiliti pencen jangka panjang, sebagai sebahagian daripada pelan hutangnya.",
+      "src_hash": "5212fd581b60"
+    },
+    "nsw.energy.lab.3": {
+      "text": "Minns berkata pelan Gabungan akan menghalau pelaburan swasta; kerajaan menjangka kira-kira $77 bilion pelaburan tenaga bersih swasta menjelang 2035 (dakwaan kerajaan).",
+      "src_hash": "66df5eaf5aba"
+    },
+    "nsw.energy.lib.1": {
+      "text": "Diumumkan pada 24 Jun 2026: membatalkan talian penghantaran 500kV yang dirancang dari Bayswater ke Walcha dan mengecilkan zon tenaga boleh baharu New England. Sloane: «We wouldn't stop the REZ, but we would scale it back».",
+      "src_hash": "f6a6440d211f"
+    },
+    "nsw.energy.lib.2": {
+      "text": "Zon tenaga boleh baharu bandar di Sydney, Newcastle dan Wollongong, serta menyokong satu zon di barat jauh atau pedalaman.",
+      "src_hash": "a2737b6f77d5"
+    },
+    "nsw.energy.lib.3": {
+      "text": "Sifar bersih menjelang 2050: Liberal NSW mengekalkan sasaran; Nasional meninggalkannya pada akhir 2025.",
+      "src_hash": "da3c6904d8c7"
+    },
+    "nsw.energy.grn.1": {
+      "text": "Pegangan awam majoriti dalam Ausgrid dan pemilik rangkaian lain, dan pemilikan awam majoriti ke atas penghantaran baharu.",
+      "src_hash": "866a245dc7f0"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Panel solar dan penambahbaikan kecekapan dalam semua perumahan sosial dan komuniti; memperluas kecekapan tenaga isi rumah.",
+      "src_hash": "19db55ff927d"
+    },
+    "nsw.energy.on.1": {
+      "text": "Newman berkata arang batu dan nuklear patut menjadi sebahagian campuran tenaga, dan beliau akan menjadi hos loji nuklear dan tapak sisa di rantau itu.",
+      "src_hash": "3317ef8c5b43"
+    },
+    "nsw.energy.on.2": {
+      "text": "Halaman dasar parti yang lebih lama: membatalkan program tenaga hijau $10 bilion dan mengetepikan $5 bilion untuk penjanaan asas milik negeri (nuklear, arang batu, gas). Tiada tarikh.",
+      "src_hash": "2ace63a15515"
+    },
+    "nsw.housing.lab.1": {
+      "text": "Kerajaan menjamin sehingga $1 bilion projek perumahan baharu secara bergulir dan mempercepat sehingga 15,000 rumah pasaran dalam lima tahun (bajet 2025-26).",
+      "src_hash": "67f7e4e7a90f"
+    },
+    "nsw.housing.lab.2": {
+      "text": "NSW dijangka gagal mencapai sasaran 377,000 rumah menjelang 2029 di bawah perjanjian perumahan kebangsaan (laporan AAP).",
+      "src_hash": "10c6f09b32a0"
+    },
+    "nsw.housing.lib.1": {
+      "text": "Menambah bekalan perumahan dengan mengurangkan birokrasi dan merendahkan cukai (kenyataan parti).",
+      "src_hash": "e58f49e850b9"
+    },
+    "nsw.housing.lib.2": {
+      "text": "Memulakan semula penzonan semula Camellia-Rosehill dengan segera (kenyataan parti).",
+      "src_hash": "890c2dd1398e"
+    },
+    "nsw.housing.lib.3": {
+      "text": "Portfolio bayangan perumahan dan perancangan beralih kepada Chris Rath; dilaporkan beralih kepada pendekatan «Yes In My Backyard».",
+      "src_hash": "bab34eabcd01"
+    },
+    "nsw.housing.lib.4": {
+      "text": "Berkata Labor ketinggalan lebih 40% daripada sasaran perumahan (dakwaan parti).",
+      "src_hash": "4e0784e74a98"
+    },
+    "nsw.housing.grn.1": {
+      "text": "Halaman komitmen «100,000 rumah baharu» dan «revolusi perumahan»; butiran tidak dapat diambil.",
+      "src_hash": "129d21f2e97f"
+    },
+    "nsw.housing.grn.2": {
+      "text": "Menyokong Housing First dan meningkatkan perumahan awam dan sosial kepada 10% daripada semua rumah.",
+      "src_hash": "1546e1ef54fc"
+    },
+    "nsw.housing.on.1": {
+      "text": "Newman berkata kempen akan tertumpu pada kos sara hidup, krisis perumahan dan pengabaian wilayah. Tiada dasar perumahan khusus ditemui.",
+      "src_hash": "6250150917f6"
+    },
+    "nsw.transport.lab.1": {
+      "text": "Pelan kereta api Pantai Selatan $6.8 bilion jika dipilih semula: pengelektrikan Kiama–Bomaderry; perancangan dari 2027, siap pertengahan hingga akhir 2030-an.",
+      "src_hash": "94e1e634e74b"
+    },
+    "nsw.transport.lab.2": {
+      "text": "Pembekuan tambang Opal selama setahun (bajet 2026-27).",
+      "src_hash": "8a683de0508f"
+    },
+    "nsw.transport.lib.1": {
+      "text": "Jawapan bajet pembangkang mendakwa perbelanjaan modal pengangkutan akan jatuh 23% secara sebenar berbanding 2024-25 (dakwaan pembangkang).",
+      "src_hash": "0209fe794f3c"
+    },
+    "nsw.transport.lib.2": {
+      "text": "Tiada komitmen pengangkutan khusus ditemui.",
+      "src_hash": "0647baab9ba2"
+    },
+    "nsw.transport.grn.1": {
+      "text": "Pengangkutan awam percuma pada semua bas, kereta api dan feri.",
+      "src_hash": "59a8309d01ae"
+    },
+    "nsw.transport.grn.2": {
+      "text": "Bajet khusus untuk pengangkutan aktif, $300 juta setahun dan $1 bilion dalam sepuluh tahun untuk rangkaian basikal utama.",
+      "src_hash": "8a16137d0d4a"
+    },
+    "nsw.transport.on.1": {
+      "text": "Tiada dasar pengangkutan ditemui.",
+      "src_hash": "abeaf705615b"
+    },
+    "nsw.budget.lab.1": {
+      "text": "Pelan Pengurangan Hutang: $11 bilion lagi pengurangan hutang kasar dalam dekad akan datang tanpa penswastaan, dijadikan undang-undang jika dipilih semula.",
+      "src_hash": "8c5e36df1825"
+    },
+    "nsw.budget.lab.2": {
+      "text": "Bajet 2025-26 meramalkan hutang kasar $178.8 bilion menjelang Jun 2026.",
+      "src_hash": "fab7ce07cd3e"
+    },
+    "nsw.budget.lib.1": {
+      "text": "Berkata cukai naik 30% dan 6,200 perniagaan ditutup dalam tahun kewangan lalu (dakwaan parti).",
+      "src_hash": "31d2f2bf2718"
+    },
+    "nsw.budget.lib.2": {
+      "text": "Pembangkang berkata Labor tidak akan pernah mempunyai lebihan bajet (dakwaan pembangkang).",
+      "src_hash": "3e697f1866dd"
+    },
+    "nsw.budget.grn.1": {
+      "text": "Memansuhkan siling gaji sektor awam.",
+      "src_hash": "6295ad60dec8"
+    },
+    "nsw.budget.grn.2": {
+      "text": "Dalam dasar basikalnya, menyebut Cukai Keuntungan Pemaju (Developer Profits Tax) yang dicadangkan.",
+      "src_hash": "b623e2fe7706"
+    },
+    "nsw.budget.on.1": {
+      "text": "Berkata akan menjimatkan $9.2 bilion dalam empat tahun dengan membekukan bilangan penjawat awam dan mengindeks gaji.",
+      "src_hash": "a9ee04374667"
+    },
+    "nsw.budget.on.2": {
+      "text": "Memotong cukai gaji dengan banyak dan memansuhkannya sepenuhnya di wilayah.",
+      "src_hash": "7d5099ebb637"
+    },
+    "nsw.budget.on.3": {
+      "text": "Enggan menyerahkan dasarnya kepada Pejabat Bajet Parlimen; Labor menekannya berbuat demikian.",
+      "src_hash": "d5df6e0e3532"
+    },
+    "nsw.services.lab.1": {
+      "text": "Polis menjadi yang berbayar tertinggi di negara ini; kenaikan gaji dibiayai oleh pembaharuan insurans polis; 4,296 permohonan untuk menyertai Polis NSW.",
+      "src_hash": "1571ee18eab9"
+    },
+    "nsw.services.lab.2": {
+      "text": "Penjagaan peringkat hospital di rumah untuk kira-kira 76,000 pesakit setahun jika dipilih semula.",
+      "src_hash": "d5529b126f03"
+    },
+    "nsw.services.lab.3": {
+      "text": "$10.3 bilion pembiayaan kesihatan dalam empat tahun bersama kerajaan persekutuan dan 9,000 lagi pekerja kesihatan.",
+      "src_hash": "515abf8af835"
+    },
+    "nsw.services.lab.4": {
+      "text": "Lebih 3,000 guru dan kakitangan TAFE sementara dijadikan tetap.",
+      "src_hash": "e56c1d4f9338"
+    },
+    "nsw.services.lib.1": {
+      "text": "Mark Speakman memegang portfolio bayangan pendidikan. Tiada dasar khusus ditemui mengenai polis, kesihatan atau pendidikan.",
+      "src_hash": "4b34ab7255e8"
+    },
+    "nsw.services.grn.1": {
+      "text": "Memansuhkan siling gaji; sekolah kerajaan «benar-benar percuma».",
+      "src_hash": "dcd78a2cca43"
+    },
+    "nsw.services.on.1": {
+      "text": "Pembekuan pengambilan pekerja sektor awam mendapat tentangan kesatuan jururawat.",
+      "src_hash": "5d844a7a310d"
+    },
+    "nsw.services.on.2": {
+      "text": "Pendirian parti yang lebih lama: hak ibu bapa di sekolah dan bayaran guru berasaskan prestasi (Wikipedia).",
+      "src_hash": "099aaa4c9913"
+    },
+    "nsw.other.lab.1": {
+      "text": "Tidak ditemui dalam sumber yang dicari.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.lib.1": {
+      "text": "Tidak ditemui dalam sumber yang dicari.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.grn.1": {
+      "text": "Tidak ditemui dalam sumber yang dicari.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.on.1": {
+      "text": "Halaman dasar NSW yang lebih lama berkata rakyat Australia patut diberi keutamaan untuk jawatan kosong. Tiada tarikh; imigresen kebanyakannya isu persekutuan.",
+      "src_hash": "62d82a8a17e7"
+    },
+    "nsw.polls.1": {
+      "text": "Labor mempunyai 46 daripada 93 kerusi, kurang satu daripada majoriti.",
+      "src_hash": "6039917e1fe0"
+    },
+    "nsw.polls.2": {
+      "text": "Tinjauan Resolve (Julai 2026, menurut AAP): Labor 29, Gabungan 23, One Nation 25 dalam undi keutamaan pertama.",
+      "src_hash": "8458a11e5d2f"
+    },
+    "nsw.polls.3": {
+      "text": "Tinjauan kemudian yang disebut AAP (tarikh tidak dinyatakan): Labor 32, Gabungan 25, One Nation 23.",
+      "src_hash": "7673078110de"
+    },
+    "nsw.polls.4": {
+      "text": "Sloane menolak perjanjian perkongsian kuasa dengan One Nation.",
+      "src_hash": "933030acaf52"
+    },
+    "nsw.polls.5": {
+      "text": "Minns berkata jika Labor kalah, ia akan kalah kepada One Nation.",
+      "src_hash": "a6167d2b52e6"
+    }
+  }
+}

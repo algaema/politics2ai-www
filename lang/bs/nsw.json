@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "Izbori u NSW-u 2027.: poređenje politika stranaka",
+      "src_hash": "ba17a56f618e"
+    },
+    "sub": {
+      "text": "Laburisti (Labor), koalicija liberala i Nacionalne stranke, Zeleni, One Nation. Svaka stavka ima numerirani izvor; „nije pronađeno” znači da pretraženi izvori to ne navode. Posljednje ažuriranje: 3. decembra 2026.",
+      "src_hash": "1cecdc1dc207"
+    },
+    "cdLabel": {
+      "text": "Odbrojavanje do dana glasanja, subota 13. marta 2027. (8:00, ljetno vrijeme istočne Australije)",
+      "src_hash": "5be36b21020e"
+    },
+    "termLine": {
+      "text": "Mandat: 25. marta 2023. – 13. marta 2027. Prošlo je {p}%.",
+      "src_hash": "ef8c0e4bc362"
+    },
+    "polled": {
+      "text": "Dan glasanja je stigao ili prošao. Rezultate potražite kod Izborne komisije NSW-a.",
+      "src_hash": "51468ec63037"
+    },
+    "noteB": {
+      "text": "Izjave o protivnicima prikazane su kao tvrdnje same stranke. Većina pronađenih stranica Zelenih nema datum, a neke nose oznaku kampanje iz 2023.; smatrajte ih važećom politikom, a ne potvrđenim planom za 2027. Stranica politike stranke One Nation za NSW također nema datum. Prije glasanja pogledajte web-stranicu svake stranke.",
+      "src_hash": "b1b538ba4a87"
+    },
+    "pn_lab": {
+      "text": "NSW Laburisti",
+      "src_hash": "76912e21e676"
+    },
+    "pn_lib": {
+      "text": "Koalicija (liberali i Nacionalna stranka)",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "NSW Zeleni",
+      "src_hash": "af528be2ce8f"
+    },
+    "pn_on": {
+      "text": "One Nation (NSW)",
+      "src_hash": "ae317434edbc"
+    },
+    "pd_lab": {
+      "text": "Chris Minns, premijer savezne države, vodi manjinsku vladu",
+      "src_hash": "5c7472a1e843"
+    },
+    "pd_lib": {
+      "text": "Kellie Sloane (liderka liberala i opozicije) i Gurmesh Singh (lider Nacionalne stranke)",
+      "src_hash": "1714dbc10c51"
+    },
+    "pd_grn": {
+      "text": "Nema jedinstvenog državnog lidera (kolektivno vodstvo, prema radu treće strane)",
+      "src_hash": "b848e389047c"
+    },
+    "pd_on": {
+      "text": "Mike Newman, državni lider i kandidat za Cessnock",
+      "src_hash": "616a0ccde2bc"
+    },
+    "ctx": {
+      "text": "Prethodni izbori u NSW-u održani su 25. marta 2023.{1} Sljedeći su određeni za 13. mart 2027., dvije sedmice prije planiranog 27. marta, kako bi se izbjegao uskršnji vikend{2}. Ova stranica obuhvata period između ta dva datuma. Vrijeme glasanja (8:00–18:00) uobičajeno je u NSW-u i ovdje nema izvora; provjerite na stranici Izborne komisije NSW-a.",
+      "src_hash": "b100bb176f74"
+    }
+  },
+  "bullets": {
+    "nsw.energy.lab.1": {
+      "text": "Program Home Energy Saver vrijedan 557 mil. $: solarni paneli na krovu i kućne baterije za domaćinstva s niskim i srednjim primanjima (budžet 2026.–27.).",
+      "src_hash": "71c2d8e59e50"
+    },
+    "nsw.energy.lab.2": {
+      "text": "Koristi državne udjele u Ausgridu i Endeavour Energyju za dugoročne penzione obaveze kao dio svog plana duga.",
+      "src_hash": "5212fd581b60"
+    },
+    "nsw.energy.lab.3": {
+      "text": "Minns kaže da bi plan koalicije otjerao privatna ulaganja; vlada očekuje oko 77 mlrd. $ privatnih ulaganja u čistu energiju do 2035. (tvrdnje vlade).",
+      "src_hash": "66df5eaf5aba"
+    },
+    "nsw.energy.lib.1": {
+      "text": "Objavljeno 24. juna 2026.: otkazati planirani dalekovod od 500 kV od Bayswatera do Walche i smanjiti zonu obnovljive energije New England. Sloane: «We wouldn't stop the REZ, but we would scale it back».",
+      "src_hash": "f6a6440d211f"
+    },
+    "nsw.energy.lib.2": {
+      "text": "Urbane zone obnovljive energije u Sydneyju, Newcastleu i Wollongongu te podrška jednoj zoni na dalekom zapadu ili u unutrašnjosti.",
+      "src_hash": "a2737b6f77d5"
+    },
+    "nsw.energy.lib.3": {
+      "text": "Neto nula do 2050.: liberali NSW-a zadržali su cilj; Nacionalna stranka odustala je krajem 2025.",
+      "src_hash": "da3c6904d8c7"
+    },
+    "nsw.energy.grn.1": {
+      "text": "Javni većinski udio u Ausgridu i drugim vlasnicima mreže te javno većinsko vlasništvo nad novim prijenosom.",
+      "src_hash": "866a245dc7f0"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Solarni paneli i poboljšanja efikasnosti u svim socijalnim i društvenim stanovima; proširenje energetske efikasnosti u domaćinstvima.",
+      "src_hash": "19db55ff927d"
+    },
+    "nsw.energy.on.1": {
+      "text": "Newman kaže da ugalj i nuklearna energija trebaju biti dio energetskog miksa te da će u regiji ugostiti nuklearnu elektranu i odlagalište otpada.",
+      "src_hash": "3317ef8c5b43"
+    },
+    "nsw.energy.on.2": {
+      "text": "Starija stranica politike stranke: ukinuti programe zelene energije vrijedne 10 mlrd. $ i izdvojiti 5 mlrd. $ za državnu osnovnu proizvodnju (nuklearna, ugalj, plin). Bez datuma.",
+      "src_hash": "2ace63a15515"
+    },
+    "nsw.housing.lab.1": {
+      "text": "Vlada garantuje do 1 mlrd. $ novih stambenih projekata revolving načinom i ubrzat će do 15.000 tržišnih kuća u pet godina (budžet 2025.–26.).",
+      "src_hash": "67f7e4e7a90f"
+    },
+    "nsw.housing.lab.2": {
+      "text": "NSW je na putu da promaši cilj od 377.000 kuća do 2029. prema nacionalnom stambenom sporazumu (izvještaj AAP-a).",
+      "src_hash": "10c6f09b32a0"
+    },
+    "nsw.housing.lib.1": {
+      "text": "Povećati ponudu stanova smanjenjem birokratije i nižim porezima (izjava stranke).",
+      "src_hash": "e58f49e850b9"
+    },
+    "nsw.housing.lib.2": {
+      "text": "Odmah ponovo pokrenuti preoblikovanje zone Camellia-Rosehill (izjava stranke).",
+      "src_hash": "890c2dd1398e"
+    },
+    "nsw.housing.lib.3": {
+      "text": "Sjenovni portfelj stanovanja i planiranja prešao je Chrisu Rathu; zabilježen je zaokret prema pristupu «Yes In My Backyard».",
+      "src_hash": "bab34eabcd01"
+    },
+    "nsw.housing.lib.4": {
+      "text": "Kaže da laburisti kasne više od 40% za stambenim ciljevima (tvrdnja stranke).",
+      "src_hash": "4e0784e74a98"
+    },
+    "nsw.housing.grn.1": {
+      "text": "Stranica obaveza «100.000 novih domova» i «stambena revolucija»; detalje nije bilo moguće dohvatiti.",
+      "src_hash": "129d21f2e97f"
+    },
+    "nsw.housing.grn.2": {
+      "text": "Podržava Housing First i povećanje javnog i socijalnog stanovanja na 10% svih domova.",
+      "src_hash": "1546e1ef54fc"
+    },
+    "nsw.housing.on.1": {
+      "text": "Newman kaže da će se kampanja usmjeriti na troškove života, stambenu krizu i zanemarivanje regija. Nije pronađena konkretna stambena politika.",
+      "src_hash": "6250150917f6"
+    },
+    "nsw.transport.lab.1": {
+      "text": "Plan željeznice Južne obale vrijedan 6,8 mlrd. $ ako budu ponovo izabrani: elektrifikacija Kiama–Bomaderry; planiranje od 2027., završetak sredinom do kraja 2030-ih.",
+      "src_hash": "94e1e634e74b"
+    },
+    "nsw.transport.lab.2": {
+      "text": "Jednogodišnje zamrzavanje cijena Opal karata (budžet 2026.–27.).",
+      "src_hash": "8a683de0508f"
+    },
+    "nsw.transport.lib.1": {
+      "text": "Odgovor opozicije na budžet tvrdio je da će kapitalni izdaci za saobraćaj realno pasti za 23% u odnosu na 2024.–25. (tvrdnja opozicije).",
+      "src_hash": "0209fe794f3c"
+    },
+    "nsw.transport.lib.2": {
+      "text": "Nije pronađena konkretna obaveza o saobraćaju.",
+      "src_hash": "0647baab9ba2"
+    },
+    "nsw.transport.grn.1": {
+      "text": "Besplatan javni prijevoz u svim autobusima, vozovima i trajektima.",
+      "src_hash": "59a8309d01ae"
+    },
+    "nsw.transport.grn.2": {
+      "text": "Namjenski budžet za aktivni prijevoz, 300 mil. $ godišnje i 1 mlrd. $ u deset godina za glavnu biciklističku mrežu.",
+      "src_hash": "8a16137d0d4a"
+    },
+    "nsw.transport.on.1": {
+      "text": "Nije pronađena saobraćajna politika.",
+      "src_hash": "abeaf705615b"
+    },
+    "nsw.budget.lab.1": {
+      "text": "Plan smanjenja duga: dodatnih 11 mlrd. $ smanjenja bruto duga u sljedećoj deceniji bez privatizacije, zakonski utvrđeno ako budu ponovo izabrani.",
+      "src_hash": "8c5e36df1825"
+    },
+    "nsw.budget.lab.2": {
+      "text": "Budžet 2025.–26. predviđao je bruto dug od 178,8 mlrd. $ do juna 2026.",
+      "src_hash": "fab7ce07cd3e"
+    },
+    "nsw.budget.lib.1": {
+      "text": "Kaže da su porezi porasli 30% i da je prošle fiskalne godine zatvoreno 6.200 preduzeća (tvrdnja stranke).",
+      "src_hash": "31d2f2bf2718"
+    },
+    "nsw.budget.lib.2": {
+      "text": "Opozicija kaže da laburisti nikada neće imati budžetski višak (tvrdnja opozicije).",
+      "src_hash": "3e697f1866dd"
+    },
+    "nsw.budget.grn.1": {
+      "text": "Ukinuti gornju granicu plata u javnom sektoru.",
+      "src_hash": "6295ad60dec8"
+    },
+    "nsw.budget.grn.2": {
+      "text": "U politici o biciklizmu spominje predloženi porez na dobit graditelja (Developer Profits Tax).",
+      "src_hash": "b623e2fe7706"
+    },
+    "nsw.budget.on.1": {
+      "text": "Kaže da će u četiri godine uštedjeti 9,2 mlrd. $ zamrzavanjem broja javnih službenika i indeksiranjem plata.",
+      "src_hash": "a9ee04374667"
+    },
+    "nsw.budget.on.2": {
+      "text": "Oštro smanjiti porez na plate i potpuno ga ukinuti u regijama.",
+      "src_hash": "7d5099ebb637"
+    },
+    "nsw.budget.on.3": {
+      "text": "Odbila je dostaviti svoje politike Parlamentarnom budžetskom uredu; laburisti traže da to učini.",
+      "src_hash": "d5df6e0e3532"
+    },
+    "nsw.services.lab.1": {
+      "text": "Policija je postala najbolje plaćena u zemlji; povišica je finansirana reformom policijskog osiguranja; 4.296 prijava za pridruživanje policiji NSW-a.",
+      "src_hash": "1571ee18eab9"
+    },
+    "nsw.services.lab.2": {
+      "text": "Njega na bolničkom nivou kod kuće za oko 76.000 pacijenata godišnje ako budu ponovo izabrani.",
+      "src_hash": "d5529b126f03"
+    },
+    "nsw.services.lab.3": {
+      "text": "10,3 mlrd. $ za zdravstvo u četiri godine uz saveznu vladu i 9.000 dodatnih zdravstvenih radnika.",
+      "src_hash": "515abf8af835"
+    },
+    "nsw.services.lab.4": {
+      "text": "Više od 3.000 privremenih nastavnika i osoblja TAFE-a postalo je stalno zaposleno.",
+      "src_hash": "e56c1d4f9338"
+    },
+    "nsw.services.lib.1": {
+      "text": "Mark Speakman ima sjenovni portfelj obrazovanja. Nije pronađena konkretna politika o policiji, zdravstvu ili obrazovanju.",
+      "src_hash": "4b34ab7255e8"
+    },
+    "nsw.services.grn.1": {
+      "text": "Ukinuti gornju granicu plata; državne škole «zaista besplatne».",
+      "src_hash": "dcd78a2cca43"
+    },
+    "nsw.services.on.1": {
+      "text": "Zamrzavanje zapošljavanja u javnom sektoru naišlo je na protivljenje sindikata medicinskih sestara.",
+      "src_hash": "5d844a7a310d"
+    },
+    "nsw.services.on.2": {
+      "text": "Starija stajališta stranke: prava roditelja u školama i plate učitelja prema učinku (Wikipedija).",
+      "src_hash": "099aaa4c9913"
+    },
+    "nsw.other.lab.1": {
+      "text": "Nije pronađeno u pretraženim izvorima.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.lib.1": {
+      "text": "Nije pronađeno u pretraženim izvorima.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.grn.1": {
+      "text": "Nije pronađeno u pretraženim izvorima.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.on.1": {
+      "text": "Starija stranica politike za NSW kaže da Australijanci trebaju imati prednost pri slobodnim radnim mjestima. Bez datuma; imigracija je uglavnom savezno pitanje.",
+      "src_hash": "62d82a8a17e7"
+    },
+    "nsw.polls.1": {
+      "text": "Laburisti imaju 46 od 93 mjesta, jedno manje od većine.",
+      "src_hash": "6039917e1fe0"
+    },
+    "nsw.polls.2": {
+      "text": "Anketa Resolve (juli 2026., prema AAP-u): laburisti 29, koalicija 23, One Nation 25 u prvim preferencijama.",
+      "src_hash": "8458a11e5d2f"
+    },
+    "nsw.polls.3": {
+      "text": "Kasnija anketa koju spominje AAP (datum nije naveden): laburisti 32, koalicija 25, One Nation 23.",
+      "src_hash": "7673078110de"
+    },
+    "nsw.polls.4": {
+      "text": "Sloane je odbila sporazum o podjeli vlasti sa strankom One Nation.",
+      "src_hash": "933030acaf52"
+    },
+    "nsw.polls.5": {
+      "text": "Minns kaže da će, ako laburisti izgube, izgubiti od One Nationa.",
+      "src_hash": "a6167d2b52e6"
+    }
+  }
+}

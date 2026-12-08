@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "Halalan sa NSW 2027: Paghahambing ng mga Patakaran ng mga Partido",
+      "src_hash": "ba17a56f618e"
+    },
+    "sub": {
+      "text": "Labor, Liberal-National Coalition, Greens, One Nation. May numerong pinagmulan ang bawat punto; ang ibig sabihin ng «hindi natagpuan» ay hindi ito nakasaad sa mga pinagkunang hinanap. Huling na-update: 3 Disyembre 2026.",
+      "src_hash": "1cecdc1dc207"
+    },
+    "cdLabel": {
+      "text": "Countdown hanggang sa araw ng halalan, Sabado, 13 Marso 2027 (8:00 n.u., oras ng tag-init sa silangang Australia)",
+      "src_hash": "5be36b21020e"
+    },
+    "termLine": {
+      "text": "Termino: 25 Marso 2023 hanggang 13 Marso 2027. {p}% na ang lumipas.",
+      "src_hash": "ef8c0e4bc362"
+    },
+    "polled": {
+      "text": "Dumating o lumipas na ang araw ng halalan. Tingnan ang mga resulta sa NSW Electoral Commission.",
+      "src_hash": "51468ec63037"
+    },
+    "noteB": {
+      "text": "Ang mga pahayag tungkol sa mga kalaban ay ipinapakita bilang pahayag ng partidong iyon. Karamihan sa mga pahina ng Greens na natagpuan ay walang petsa at ang ilan ay may tatak ng kampanya noong 2023, kaya ituring ang mga ito bilang umiiral na patakaran at hindi kumpirmadong plataporma para sa 2027. Walang petsa rin ang pahina ng patakaran ng One Nation sa NSW. Tingnan ang sariling website ng bawat partido bago bumoto.",
+      "src_hash": "b1b538ba4a87"
+    },
+    "pn_lab": {
+      "text": "NSW Labor",
+      "src_hash": "76912e21e676"
+    },
+    "pn_lib": {
+      "text": "Liberal-National Coalition",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "NSW Greens",
+      "src_hash": "af528be2ce8f"
+    },
+    "pn_on": {
+      "text": "One Nation (NSW)",
+      "src_hash": "ae317434edbc"
+    },
+    "pd_lab": {
+      "text": "Pinamumunuan ni Premier Chris Minns ang isang minoryang gobyerno",
+      "src_hash": "5c7472a1e843"
+    },
+    "pd_lib": {
+      "text": "Si Kellie Sloane (lider ng Liberal at ng oposisyon) at si Gurmesh Singh (lider ng Nationals)",
+      "src_hash": "1714dbc10c51"
+    },
+    "pd_grn": {
+      "text": "Walang iisang lider ng estado (sama-samang pamumuno, ayon sa papel ng ikatlong panig)",
+      "src_hash": "b848e389047c"
+    },
+    "pd_on": {
+      "text": "Si Mike Newman, lider ng estado at kandidato sa Cessnock",
+      "src_hash": "616a0ccde2bc"
+    },
+    "ctx": {
+      "text": "Ginanap ang nakaraang halalan sa NSW noong 25 Marso 2023{1}. Itinakda ang susunod sa 13 Marso 2027, inilipat nang dalawang linggo mula sa nakatakdang 27 Marso upang maiwasan ang katapusan ng linggo ng Pasko ng Pagkabuhay{2}. Sinasaklaw ng pahinang ito ang termino sa pagitan ng dalawang petsa. Karaniwan sa NSW ang oras ng botohan (8 n.u. hanggang 6 n.g.) at walang tala ng pinagmulan dito; kumpirmahin sa website ng NSW Electoral Commission.",
+      "src_hash": "b100bb176f74"
+    }
+  },
+  "bullets": {
+    "nsw.energy.lab.1": {
+      "text": "Programang Home Energy Saver na nagkakahalaga ng $557 milyon para sa solar sa bubong at mga baterya sa bahay ng mga pamilyang mababa hanggang katamtaman ang kita (badyet 2026-27).",
+      "src_hash": "71c2d8e59e50"
+    },
+    "nsw.energy.lab.2": {
+      "text": "Gagamitin ang mga bahagi ng estado sa Ausgrid at Endeavour Energy para sa pangmatagalang obligasyon sa pensiyon, bilang bahagi ng plano nito sa utang.",
+      "src_hash": "5212fd581b60"
+    },
+    "nsw.energy.lab.3": {
+      "text": "Sinasabi ni Minns na itataboy ng plano ng Coalition ang pribadong pamumuhunan; sinasabi ng gobyerno na inaasahan ang $77 bilyong pribadong pamumuhunan sa malinis na enerhiya pagsapit ng 2035 (mga pahayag ng gobyerno).",
+      "src_hash": "66df5eaf5aba"
+    },
+    "nsw.energy.lib.1": {
+      "text": "Inanunsyo noong 24 Hunyo 2026: kanselahin ang planong 500kV na linya ng transmisyon mula Bayswater hanggang Walcha at paliitin ang New England Renewable Energy Zone. Sloane: «We wouldn't stop the REZ, but we would scale it back».",
+      "src_hash": "f6a6440d211f"
+    },
+    "nsw.energy.lib.2": {
+      "text": "Mga urban na renewable energy zone sa Sydney, Newcastle at Wollongong, at suporta sa isang zone sa malayong kanluran o outback.",
+      "src_hash": "a2737b6f77d5"
+    },
+    "nsw.energy.lib.3": {
+      "text": "Net zero pagsapit ng 2050: pinanatili ng NSW Liberals ang target; iniwan ito ng Nationals noong huling bahagi ng 2025.",
+      "src_hash": "da3c6904d8c7"
+    },
+    "nsw.energy.grn.1": {
+      "text": "Mayoryang pampublikong bahagi sa Ausgrid at iba pang may-ari ng network, at mayoryang pampublikong pagmamay-ari ng bagong transmisyon.",
+      "src_hash": "866a245dc7f0"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Solar at mga pagpapahusay sa kahusayan sa lahat ng pabahay na panlipunan at pangkomunidad; paglulunsad ng mga hakbang sa kahusayan sa mga tahanan.",
+      "src_hash": "19db55ff927d"
+    },
+    "nsw.energy.on.1": {
+      "text": "Sinabi ni Newman na dapat bahagi ng halo ng enerhiya ang uling at nukleyar, at handa siyang tumanggap sa rehiyon ng planta nukleyar at tapunan ng basura nito.",
+      "src_hash": "3317ef8c5b43"
+    },
+    "nsw.energy.on.2": {
+      "text": "Mas lumang pahina ng patakaran ng partido: tanggalin ang $10 bilyong programa sa berdeng enerhiya at maglaan ng $5 bilyon para sa baseload na pag-aari ng gobyerno (nukleyar, uling, gas). Walang petsa.",
+      "src_hash": "2ace63a15515"
+    },
+    "nsw.housing.lab.1": {
+      "text": "Gagarantiyahan ng gobyerno ang hanggang $1 bilyon ng mga bagong proyektong pabahay nang paikot, at pauunahin ang hanggang 15,000 bahay sa merkado sa loob ng limang taon (badyet 2025-26).",
+      "src_hash": "67f7e4e7a90f"
+    },
+    "nsw.housing.lab.2": {
+      "text": "Malamang na hindi maabot ng NSW ang target nitong 377,000 bahay pagsapit ng 2029 sa ilalim ng National Housing Accord (ulat ng AAP).",
+      "src_hash": "10c6f09b32a0"
+    },
+    "nsw.housing.lib.1": {
+      "text": "Dagdagan ang suplay ng pabahay sa pamamagitan ng pagbabawas ng burukrasya at pagpapababa ng buwis (pahayag ng partido).",
+      "src_hash": "e58f49e850b9"
+    },
+    "nsw.housing.lib.2": {
+      "text": "Agad na ipagpatuloy ang rezoning sa Camellia-Rosehill (pahayag ng partido).",
+      "src_hash": "890c2dd1398e"
+    },
+    "nsw.housing.lib.3": {
+      "text": "Napunta kay Chris Rath ang shadow portfolio sa pabahay at pagpaplano; iniulat ang paglipat sa pamamaraang «Yes In My Backyard».",
+      "src_hash": "bab34eabcd01"
+    },
+    "nsw.housing.lib.4": {
+      "text": "Sinasabing mahigit 40% ang atraso ng Labor sa mga target sa pabahay (pahayag ng partido).",
+      "src_hash": "4e0784e74a98"
+    },
+    "nsw.housing.grn.1": {
+      "text": "Pahina ng pangako na may pamagat na «100,000 bagong bahay» at isang «rebolusyon sa pabahay»; hindi nakuha ang detalye.",
+      "src_hash": "129d21f2e97f"
+    },
+    "nsw.housing.grn.2": {
+      "text": "Sinusuportahan ang Housing First at ang pagtaas ng pampubliko at panlipunang pabahay hanggang 10% ng lahat ng tirahan.",
+      "src_hash": "1546e1ef54fc"
+    },
+    "nsw.housing.on.1": {
+      "text": "Sinabi ni Newman na ang kampanya ay tututok sa halaga ng pamumuhay, krisis sa pabahay at pagpapabaya sa mga rehiyon. Walang tiyak na patakaran sa pabahay na natagpuan.",
+      "src_hash": "6250150917f6"
+    },
+    "nsw.transport.lab.1": {
+      "text": "$6.8 bilyong South Coast Rail Plan kung mahalal muli: i-electrify ang Kiama hanggang Bomaderry; pagpaplano mula 2027, matatapos sa kalagitnaan hanggang huling bahagi ng dekada 2030.",
+      "src_hash": "94e1e634e74b"
+    },
+    "nsw.transport.lab.2": {
+      "text": "Isang taong pag-freeze ng pamasahe sa Opal (badyet 2026-27).",
+      "src_hash": "8a683de0508f"
+    },
+    "nsw.transport.lib.1": {
+      "text": "Sinabi ng sagot ng oposisyon sa badyet na bababa ng 23% sa tunay na halaga ang paggasta sa kapital sa transportasyon kumpara sa 2024-25 (pahayag ng oposisyon).",
+      "src_hash": "0209fe794f3c"
+    },
+    "nsw.transport.lib.2": {
+      "text": "Walang tiyak na pangako sa transportasyon na natagpuan.",
+      "src_hash": "0647baab9ba2"
+    },
+    "nsw.transport.grn.1": {
+      "text": "Libreng pampublikong transportasyon sa lahat ng bus, tren at ferry.",
+      "src_hash": "59a8309d01ae"
+    },
+    "nsw.transport.grn.2": {
+      "text": "Nakalaang badyet para sa aktibong transportasyon na $300 milyon bawat taon at $1 bilyon sa loob ng sampung taon para sa Principal Bicycle Network.",
+      "src_hash": "8a16137d0d4a"
+    },
+    "nsw.transport.on.1": {
+      "text": "Walang patakaran sa transportasyon na natagpuan.",
+      "src_hash": "abeaf705615b"
+    },
+    "nsw.budget.lab.1": {
+      "text": "Debt Reduction Plan: bawasan pa ng $11 bilyon ang kabuuang utang sa susunod na dekada nang walang pagsasapribado, gagawing batas kung mahalal muli.",
+      "src_hash": "8c5e36df1825"
+    },
+    "nsw.budget.lab.2": {
+      "text": "Inaasahan ng badyet 2025-26 ang kabuuang utang na $178.8 bilyon pagsapit ng Hunyo 2026.",
+      "src_hash": "fab7ce07cd3e"
+    },
+    "nsw.budget.lib.1": {
+      "text": "Sinasabing tumaas ng 30% ang mga buwis at 6,200 negosyo ang nagsara noong nakaraang taon ng pananalapi (pahayag ng partido).",
+      "src_hash": "31d2f2bf2718"
+    },
+    "nsw.budget.lib.2": {
+      "text": "Sinasabi ng oposisyon na hindi kailanman makakapaghatid ng sobra sa badyet ang Labor (pahayag ng oposisyon).",
+      "src_hash": "3e697f1866dd"
+    },
+    "nsw.budget.grn.1": {
+      "text": "Alisin ang limitasyon sa sahod ng sektor publiko.",
+      "src_hash": "6295ad60dec8"
+    },
+    "nsw.budget.grn.2": {
+      "text": "Binabanggit ang iminungkahing Developer Profits Tax sa patakaran nito sa pagbibisikleta.",
+      "src_hash": "b623e2fe7706"
+    },
+    "nsw.budget.on.1": {
+      "text": "Sinasabing makakatipid ito ng $9.2 bilyon sa loob ng apat na taon sa pag-freeze ng bilang ng mga kawani ng publiko at pag-index ng sahod.",
+      "src_hash": "a9ee04374667"
+    },
+    "nsw.budget.on.2": {
+      "text": "Bawasan nang malaki ang payroll tax at tuluyang alisin ito sa mga rehiyon.",
+      "src_hash": "7d5099ebb637"
+    },
+    "nsw.budget.on.3": {
+      "text": "Tumangging isumite ang mga patakaran nito sa Parliamentary Budget Office; itinutulak ng Labor na gawin niya ito.",
+      "src_hash": "d5df6e0e3532"
+    },
+    "nsw.services.lab.1": {
+      "text": "Ginawang pinakamataas ang sahod ng pulis sa bansa; pinondohan ang dagdag-sahod sa pamamagitan ng pag-reporma sa insurance ng pulis; 4,296 aplikasyon para sumali sa NSW Police.",
+      "src_hash": "1571ee18eab9"
+    },
+    "nsw.services.lab.2": {
+      "text": "Pangangalagang antas-ospital sa bahay para sa tinatayang 76,000 pasyente bawat taon kung mahalal muli.",
+      "src_hash": "d5529b126f03"
+    },
+    "nsw.services.lab.3": {
+      "text": "$10.3 bilyong pondo sa kalusugan sa loob ng apat na taon kasama ang pederal na gobyerno, at 9,000 pang manggagawang pangkalusugan.",
+      "src_hash": "515abf8af835"
+    },
+    "nsw.services.lab.4": {
+      "text": "Mahigit 3,000 pansamantalang guro at kawani ng TAFE ang ginawang permanente.",
+      "src_hash": "e56c1d4f9338"
+    },
+    "nsw.services.lib.1": {
+      "text": "Hawak ni Mark Speakman ang shadow portfolio sa edukasyon. Walang tiyak na patakaran sa pulis, kalusugan o edukasyon na natagpuan.",
+      "src_hash": "4b34ab7255e8"
+    },
+    "nsw.services.grn.1": {
+      "text": "Alisin ang limitasyon sa sahod; mga pampublikong paaralang «tunay na libre».",
+      "src_hash": "dcd78a2cca43"
+    },
+    "nsw.services.on.1": {
+      "text": "Hinamon ng unyon ng mga nars ang pag-freeze ng pag-hire sa sektor publiko.",
+      "src_hash": "5d844a7a310d"
+    },
+    "nsw.services.on.2": {
+      "text": "Mas lumang posisyon ng partido: karapatan ng mga magulang sa mga paaralan at bayad batay sa pagganap para sa mga guro (Wikipedia).",
+      "src_hash": "099aaa4c9913"
+    },
+    "nsw.other.lab.1": {
+      "text": "Hindi natagpuan sa mga pinagkunang hinanap.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.lib.1": {
+      "text": "Hindi natagpuan sa mga pinagkunang hinanap.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.grn.1": {
+      "text": "Hindi natagpuan sa mga pinagkunang hinanap.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.on.1": {
+      "text": "Sinasabi ng mas lumang pahina ng patakaran sa NSW na dapat unahin ang mga Australyano sa mga bakanteng trabaho. Walang petsa; ang imigrasyon ay higit na usaping pederal.",
+      "src_hash": "62d82a8a17e7"
+    },
+    "nsw.polls.1": {
+      "text": "May hawak ang Labor na 46 sa 93 upuan, isang upuan na kulang sa mayorya.",
+      "src_hash": "6039917e1fe0"
+    },
+    "nsw.polls.2": {
+      "text": "Resolve poll (Hulyo 2026, ayon sa AAP): Labor 29, Coalition 23, One Nation 25 sa pangunahing boto.",
+      "src_hash": "8458a11e5d2f"
+    },
+    "nsw.polls.3": {
+      "text": "Isang mas huling poll na binanggit ng AAP (hindi nakasaad ang petsa): Labor 32, Coalition 25, One Nation 23.",
+      "src_hash": "7673078110de"
+    },
+    "nsw.polls.4": {
+      "text": "Tinanggihan ni Sloane ang kasunduang pagbabahagi ng kapangyarihan sa One Nation.",
+      "src_hash": "933030acaf52"
+    },
+    "nsw.polls.5": {
+      "text": "Sinabi ni Minns na kung matalo ang Labor, sa One Nation sila matatalo.",
+      "src_hash": "a6167d2b52e6"
+    }
+  }
+}

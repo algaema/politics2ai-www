@@ -1,0 +1,14 @@
+id: federal
+name: Federal
+title: Australian Federal Election
+# No fixed term, so no date and no countdown. The Parliamentary Library's latest dates are 20 May 2028 (House and
+# half-Senate together) and 23 September 2028 (House only).
+election_date: null
+polls_open: null
+date_basis: unverified
+date_note: "No date has been set. The Parliamentary Library gives 20 May 2028 as the latest date for a combined House and half-Senate election."
+date_source: https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Research/FlagPost/2025/August/When_is_the_next_federal_election
+date_source_checked: search_result   # the page did not load for an automated check on 8 Dec 2026
+commission: {name: Australian Electoral Commission, url: https://www.aec.gov.au/}
+refresh: weekly
+authorisation_rules: null   # check the AEC's rules before this page is published

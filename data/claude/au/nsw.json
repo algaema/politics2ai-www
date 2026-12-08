@@ -1,0 +1,605 @@
+{
+  "schema": 1,
+  "jurisdiction": "au",
+  "election": "nsw",
+  "election_date": "2027-03-13",
+  "updated_at": "2026-12-03",
+  "provider": "claude",
+  "model": null,
+  "party_sources": {
+    "lab": [
+      "nsw.wiki"
+    ],
+    "lib": [
+      "nsw.sloaneLead"
+    ],
+    "grn": [
+      "nsw.ecu",
+      "nsw.grnWiki"
+    ],
+    "on": [
+      "nsw.onCoal"
+    ]
+  },
+  "date_sources": [
+    "nsw.dateGov",
+    "nsw.ring"
+  ],
+  "context_sources": {
+    "1": [
+      "nsw.wiki"
+    ],
+    "2": [
+      "nsw.dateGov",
+      "nsw.ring"
+    ]
+  },
+  "bullets": [
+    {
+      "id": "nsw.energy.lab.1",
+      "topic": "energy",
+      "party": "lab",
+      "text": "Home Energy Saver program, $557m, for rooftop solar and home batteries for low-to-middle-income families (2026-27 budget).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.hes"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.energy.lab.2",
+      "topic": "energy",
+      "party": "lab",
+      "text": "Would use the state's Ausgrid and Endeavour Energy stakes for long-term superannuation liabilities, as part of its debt plan.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.debt"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.energy.lab.3",
+      "topic": "energy",
+      "party": "lab",
+      "text": "Minns says the Coalition plan would turn away private investment; the government says $77bn of private clean-energy investment is expected by 2035 (government claims).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.hesB"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.energy.lib.1",
+      "topic": "energy",
+      "party": "lib",
+      "text": "Announced 24 June 2026: scrap the planned 500kV Bayswater to Walcha transmission line and scale back the New England REZ. Sloane: \"We wouldn't stop the REZ, but we would scale it back\".",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.netimes"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.energy.lib.2",
+      "topic": "energy",
+      "party": "lib",
+      "text": "City or urban renewable energy zones in Sydney, Newcastle and Wollongong, plus support for a far-west/outback zone.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.renew",
+        "nsw.urbanRez"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.energy.lib.3",
+      "topic": "energy",
+      "party": "lib",
+      "text": "Net zero 2050: NSW Liberals kept the target; the Nationals dropped it in late 2025.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nsw.nz",
+        "nsw.nzNat"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.energy.grn.1",
+      "topic": "energy",
+      "party": "grn",
+      "text": "Majority public stake in Ausgrid and other network owners, and majority public ownership of new transmission.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.grnEn"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.energy.grn.2",
+      "topic": "energy",
+      "party": "grn",
+      "text": "Solar and efficiency upgrades on all social and community housing; household efficiency rollout.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.grnEn"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.energy.on.1",
+      "topic": "energy",
+      "party": "on",
+      "text": "Newman says coal and nuclear should be part of the energy mix and he would host a nuclear plant and waste dump in the region.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.onCoal"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.energy.on.2",
+      "topic": "energy",
+      "party": "on",
+      "text": "Party's older policy page: abolish $10bn of green energy programs and set aside $5bn for government-owned baseload (nuclear, coal, gas). Undated.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.onPol"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.housing.lab.1",
+      "topic": "housing",
+      "party": "lab",
+      "text": "Government to guarantee up to $1bn of new housing projects on a rolling basis, bringing forward up to 15,000 market homes over five years (2025-26 budget).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.budSp"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.housing.lab.2",
+      "topic": "housing",
+      "party": "lab",
+      "text": "NSW is on track to fall short of its 377,000-home target by 2029 under the National Housing Accord (AAP report).",
+      "claim_type": "fact",
+      "source_ids": [
+        "nsw.nzNat"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.housing.lib.1",
+      "topic": "housing",
+      "party": "lib",
+      "text": "Boost housing supply by cutting red tape and lowering taxes (party statement).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.libDes"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.housing.lib.2",
+      "topic": "housing",
+      "party": "lib",
+      "text": "Restart the Camellia-Rosehill rezoning immediately (party statement).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.cam"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.housing.lib.3",
+      "topic": "housing",
+      "party": "lib",
+      "text": "Housing and planning shadow portfolio moved to Chris Rath; reported shift to a \"Yes In My Backyard\" approach.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nsw.shadow"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.housing.lib.4",
+      "topic": "housing",
+      "party": "lib",
+      "text": "Says Labor is more than 40% behind on housing targets (party claim).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.libDes"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.housing.grn.1",
+      "topic": "housing",
+      "party": "grn",
+      "text": "Pledge page titled \"100,000 new homes\" and a \"housing revolution\"; detail not retrieved.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nsw.grnHouse"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.housing.grn.2",
+      "topic": "housing",
+      "party": "grn",
+      "text": "Supports Housing First and lifting public and social housing to 10% of all dwellings.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.grnHome"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.housing.on.1",
+      "topic": "housing",
+      "party": "on",
+      "text": "Newman says the campaign will focus on cost of living, the housing crisis and regional neglect. No specific housing policy found.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.onPay"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.transport.lab.1",
+      "topic": "transport",
+      "party": "lab",
+      "text": "$6.8bn South Coast Rail Plan if re-elected: electrify Kiama to Bomaderry; planning from 2027, completion mid-to-late 2030s.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.rail"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.transport.lab.2",
+      "topic": "transport",
+      "party": "lab",
+      "text": "One-year freeze on Opal fares (2026-27 budget).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.bud26"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.transport.lib.1",
+      "topic": "transport",
+      "party": "lib",
+      "text": "Opposition budget reply claimed capital spending on transport would fall 23% in real terms against 2024-25 (opposition claim).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.reply"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.transport.lib.2",
+      "topic": "transport",
+      "party": "lib",
+      "text": "No specific transport pledges found.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.transport.grn.1",
+      "topic": "transport",
+      "party": "grn",
+      "text": "Free public transport on all buses, trains and ferries.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.grnCol"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.transport.grn.2",
+      "topic": "transport",
+      "party": "grn",
+      "text": "Dedicated active transport budget of $300m a year and $1bn over ten years for the Principal Bicycle Network.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.grnCycle"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.transport.on.1",
+      "topic": "transport",
+      "party": "on",
+      "text": "No transport policy found.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.budget.lab.1",
+      "topic": "budget",
+      "party": "lab",
+      "text": "Debt Reduction Plan: cut gross debt by another $11bn over the next decade without privatisation, legislated if re-elected.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.debt"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.budget.lab.2",
+      "topic": "budget",
+      "party": "lab",
+      "text": "2025-26 budget projected gross debt of $178.8bn by June 2026.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.budRel"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.budget.lib.1",
+      "topic": "budget",
+      "party": "lib",
+      "text": "Says taxes have risen 30% and 6,200 businesses closed last financial year (party claim).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.libDes"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.budget.lib.2",
+      "topic": "budget",
+      "party": "lib",
+      "text": "Opposition says Labor will never deliver a surplus (opposition claim).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.reply"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.budget.grn.1",
+      "topic": "budget",
+      "party": "grn",
+      "text": "Scrap the public sector wages cap.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.grnCol"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.budget.grn.2",
+      "topic": "budget",
+      "party": "grn",
+      "text": "Refers to a proposed Developer Profits Tax in its cycling policy.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.grnCycle"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.budget.on.1",
+      "topic": "budget",
+      "party": "on",
+      "text": "Says it would save $9.2bn over four years by freezing public service numbers and indexing wages.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.onFreeze"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.budget.on.2",
+      "topic": "budget",
+      "party": "on",
+      "text": "Slash payroll tax and axe it completely in the regions.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.onPay"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.budget.on.3",
+      "topic": "budget",
+      "party": "on",
+      "text": "Has refused to submit policies to the Parliamentary Budget Office; Labor is pushing for it.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nsw.onFreeze",
+        "nsw.onCost"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.services.lab.1",
+      "topic": "services",
+      "party": "lab",
+      "text": "Police made best-paid in the nation; pay rise funded by reforming the police insurance scheme; 4,296 applications to join NSW Police.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.budSp"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.services.lab.2",
+      "topic": "services",
+      "party": "lab",
+      "text": "Hospital-level care at home for an estimated 76,000 patients a year if re-elected.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.hosp"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.services.lab.3",
+      "topic": "services",
+      "party": "lab",
+      "text": "$10.3bn health funding over four years with the Commonwealth, 9,000 more health workers.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.west"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.services.lab.4",
+      "topic": "services",
+      "party": "lab",
+      "text": "More than 3,000 casual TAFE staff made permanent.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.budSt"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.services.lib.1",
+      "topic": "services",
+      "party": "lib",
+      "text": "Mark Speakman holds the education shadow portfolio. No specific police, health or education policy found.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nsw.shadow"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.services.grn.1",
+      "topic": "services",
+      "party": "grn",
+      "text": "Scrap wages cap; public schools \"genuinely free\".",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.grnCol"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.services.on.1",
+      "topic": "services",
+      "party": "on",
+      "text": "Hiring freeze on public service has drawn a challenge from the nurses union.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nsw.onFreeze"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.services.on.2",
+      "topic": "services",
+      "party": "on",
+      "text": "Older party positions: parental rights in schools, performance pay for teachers (Wikipedia).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.onWiki"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.other.lab.1",
+      "topic": "other",
+      "party": "lab",
+      "text": "Not found in the sources searched.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.other.lib.1",
+      "topic": "other",
+      "party": "lib",
+      "text": "Not found in the sources searched.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.other.grn.1",
+      "topic": "other",
+      "party": "grn",
+      "text": "Not found in the sources searched.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.other.on.1",
+      "topic": "other",
+      "party": "on",
+      "text": "Older NSW policy page says Australians should get first call on job vacancies. Undated; immigration is mainly a federal matter.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.onPol"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.polls.1",
+      "topic": "polls",
+      "party": null,
+      "text": "Labor holds 46 of 93 seats, one short of a majority.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nsw.ring"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.polls.2",
+      "topic": "polls",
+      "party": null,
+      "text": "Resolve poll (July 2026, per AAP): Labor 29, Coalition 23, One Nation 25 on primary vote.",
+      "claim_type": "poll",
+      "source_ids": [
+        "nsw.resolve",
+        "nsw.resolve2"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.polls.3",
+      "topic": "polls",
+      "party": null,
+      "text": "A later poll cited by AAP (date not stated): Labor 32, Coalition 25, One Nation 23.",
+      "claim_type": "poll",
+      "source_ids": [
+        "nsw.poll3"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.polls.4",
+      "topic": "polls",
+      "party": null,
+      "text": "Sloane has ruled out a power-sharing deal with One Nation.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nsw.sloaneON"
+      ],
+      "retrieved_at": null
+    },
+    {
+      "id": "nsw.polls.5",
+      "topic": "polls",
+      "party": null,
+      "text": "Minns says that if Labor loses, it will lose to One Nation.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nsw.minnsON"
+      ],
+      "retrieved_at": null
+    }
+  ]
+}

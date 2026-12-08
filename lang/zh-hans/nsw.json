@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "2027年新州选举：各党政策比较",
+      "src_hash": "ba17a56f618e"
+    },
+    "sub": {
+      "text": "工党、自由党-国家党联盟、绿党、一国党。每一点都附有编号来源；“未找到”表示所查阅的来源没有说明。最后更新：2026年12月3日。",
+      "src_hash": "1cecdc1dc207"
+    },
+    "cdLabel": {
+      "text": "距投票日倒计时：2027年3月13日（星期六）上午8:00（澳大利亚东部夏令时）",
+      "src_hash": "5be36b21020e"
+    },
+    "termLine": {
+      "text": "任期：2023年3月25日至2027年3月13日。已过 {p}%。",
+      "src_hash": "ef8c0e4bc362"
+    },
+    "polled": {
+      "text": "投票日已到或已过。请到新州选举委员会查看结果。",
+      "src_hash": "51468ec63037"
+    },
+    "noteB": {
+      "text": "关于对手的说法均标明为该党自己的主张。找到的绿党页面大多没有日期，有些带有2023年竞选标签，因此应视为长期政策，而不是已确认的2027年纲领。一国党的新州政策页面同样没有日期。投票前请查看各党自己的网站。",
+      "src_hash": "b1b538ba4a87"
+    },
+    "pn_lab": {
+      "text": "新州工党",
+      "src_hash": "76912e21e676"
+    },
+    "pn_lib": {
+      "text": "自由党-国家党联盟",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "新州绿党",
+      "src_hash": "af528be2ce8f"
+    },
+    "pn_on": {
+      "text": "一国党（新州）",
+      "src_hash": "ae317434edbc"
+    },
+    "pd_lab": {
+      "text": "州长克里斯·明斯（Chris Minns）领导少数派政府",
+      "src_hash": "5c7472a1e843"
+    },
+    "pd_lib": {
+      "text": "凯莉·斯隆（Kellie Sloane，自由党领袖兼反对党领袖）和古尔梅什·辛格（Gurmesh Singh，国家党领袖）",
+      "src_hash": "1714dbc10c51"
+    },
+    "pd_grn": {
+      "text": "没有单一的州级领袖（集体领导，依据一篇第三方论文）",
+      "src_hash": "b848e389047c"
+    },
+    "pd_on": {
+      "text": "迈克·纽曼（Mike Newman），州领袖兼塞斯诺克（Cessnock）候选人",
+      "src_hash": "616a0ccde2bc"
+    },
+    "ctx": {
+      "text": "新州上一次选举于2023年3月25日举行{1}。下一次定于2027年3月13日，比原定的3月27日提前两周，以避开复活节周末{2}。本页涵盖这两个日期之间的任期。投票时间（上午8点至下午6点）是新州的惯例，此处未附来源；请到新州选举委员会网站确认。",
+      "src_hash": "b100bb176f74"
+    }
+  },
+  "bullets": {
+    "nsw.energy.lab.1": {
+      "text": "“Home Energy Saver”计划，5.57亿澳元，为中低收入家庭提供屋顶太阳能和家用电池（2026-27年度预算）。",
+      "src_hash": "71c2d8e59e50"
+    },
+    "nsw.energy.lab.2": {
+      "text": "将动用州政府在 Ausgrid 和 Endeavour Energy 的股权来支付长期退休金负债，作为其债务计划的一部分。",
+      "src_hash": "5212fd581b60"
+    },
+    "nsw.energy.lab.3": {
+      "text": "明斯称联盟的方案会把私人投资拒之门外；政府称到2035年预计可带来770亿澳元的私人清洁能源投资（政府主张）。",
+      "src_hash": "66df5eaf5aba"
+    },
+    "nsw.energy.lib.1": {
+      "text": "2026年6月24日宣布：取消规划中的拜斯沃特（Bayswater）至沃尔查（Walcha）500千伏输电线，并缩减新英格兰可再生能源区。斯隆称：“We wouldn't stop the REZ, but we would scale it back”。",
+      "src_hash": "f6a6440d211f"
+    },
+    "nsw.energy.lib.2": {
+      "text": "在悉尼、纽卡斯尔和卧龙岗设立城市可再生能源区，并支持在远西部或内陆设一个区。",
+      "src_hash": "a2737b6f77d5"
+    },
+    "nsw.energy.lib.3": {
+      "text": "2050年净零排放：新州自由党保留该目标；国家党于2025年底放弃。",
+      "src_hash": "da3c6904d8c7"
+    },
+    "nsw.energy.grn.1": {
+      "text": "持有 Ausgrid 及其他电网所有者的多数公共股权，新建输电设施由公共多数持有。",
+      "src_hash": "866a245dc7f0"
+    },
+    "nsw.energy.grn.2": {
+      "text": "所有社会住房和社区住房安装太阳能并提升能效；推行家庭能效升级。",
+      "src_hash": "19db55ff927d"
+    },
+    "nsw.energy.on.1": {
+      "text": "纽曼称煤炭和核能应属于能源结构的一部分，并表示愿意在当地接纳核电站和核废料场。",
+      "src_hash": "3317ef8c5b43"
+    },
+    "nsw.energy.on.2": {
+      "text": "该党较早的政策页面：取消100亿澳元的绿色能源计划，拨出50亿澳元用于政府所有的基荷电力（核能、煤炭、天然气）。无日期。",
+      "src_hash": "2ace63a15515"
+    },
+    "nsw.housing.lab.1": {
+      "text": "政府将以滚动方式担保最多10亿澳元的新住房项目，在五年内提前建成最多1.5万套市场住房（2025-26年度预算）。",
+      "src_hash": "67f7e4e7a90f"
+    },
+    "nsw.housing.lab.2": {
+      "text": "根据《国家住房协议》，新州有望无法在2029年前达成37.7万套住房的目标（澳联社报道）。",
+      "src_hash": "10c6f09b32a0"
+    },
+    "nsw.housing.lib.1": {
+      "text": "通过减少繁文缛节和降低税收来增加住房供应（该党声明）。",
+      "src_hash": "e58f49e850b9"
+    },
+    "nsw.housing.lib.2": {
+      "text": "立即重启 Camellia-Rosehill 的重新规划（该党声明）。",
+      "src_hash": "890c2dd1398e"
+    },
+    "nsw.housing.lib.3": {
+      "text": "住房与规划影子部长改由克里斯·拉思（Chris Rath）担任；据报道转向“Yes In My Backyard”的做法。",
+      "src_hash": "bab34eabcd01"
+    },
+    "nsw.housing.lib.4": {
+      "text": "称工党在住房目标上落后超过40%（该党主张）。",
+      "src_hash": "4e0784e74a98"
+    },
+    "nsw.housing.grn.1": {
+      "text": "承诺页面标题为“10万套新住房”和“住房革命”；未获取详细内容。",
+      "src_hash": "129d21f2e97f"
+    },
+    "nsw.housing.grn.2": {
+      "text": "支持“住房优先”（Housing First），并将公共和社会住房提高到全部住宅的10%。",
+      "src_hash": "1546e1ef54fc"
+    },
+    "nsw.housing.on.1": {
+      "text": "纽曼称竞选将聚焦生活成本、住房危机和地区被忽视的问题。未找到具体的住房政策。",
+      "src_hash": "6250150917f6"
+    },
+    "nsw.transport.lab.1": {
+      "text": "若连任，投入68亿澳元的南海岸铁路计划：电气化 Kiama 至 Bomaderry 段；2027年起开展规划，预计2030年代中后期完工。",
+      "src_hash": "94e1e634e74b"
+    },
+    "nsw.transport.lab.2": {
+      "text": "Opal 车费冻结一年（2026-27年度预算）。",
+      "src_hash": "8a683de0508f"
+    },
+    "nsw.transport.lib.1": {
+      "text": "反对党的预算答复称，与2024-25年度相比，交通资本支出按实际价值将下降23%（反对党主张）。",
+      "src_hash": "0209fe794f3c"
+    },
+    "nsw.transport.lib.2": {
+      "text": "未找到具体的交通承诺。",
+      "src_hash": "0647baab9ba2"
+    },
+    "nsw.transport.grn.1": {
+      "text": "所有公交车、火车和渡轮免费。",
+      "src_hash": "59a8309d01ae"
+    },
+    "nsw.transport.grn.2": {
+      "text": "设立专门的主动交通预算，每年3亿澳元，十年10亿澳元，用于主要自行车网络。",
+      "src_hash": "8a16137d0d4a"
+    },
+    "nsw.transport.on.1": {
+      "text": "未找到交通政策。",
+      "src_hash": "abeaf705615b"
+    },
+    "nsw.budget.lab.1": {
+      "text": "债务削减计划：未来十年再削减110亿澳元总债务，不进行私有化，连任后将立法。",
+      "src_hash": "8c5e36df1825"
+    },
+    "nsw.budget.lab.2": {
+      "text": "2025-26年度预算预测，到2026年6月总债务为1788亿澳元。",
+      "src_hash": "fab7ce07cd3e"
+    },
+    "nsw.budget.lib.1": {
+      "text": "称税收上涨了30%，上一财年有6200家企业倒闭（该党主张）。",
+      "src_hash": "31d2f2bf2718"
+    },
+    "nsw.budget.lib.2": {
+      "text": "反对党称工党永远不会实现预算盈余（反对党主张）。",
+      "src_hash": "3e697f1866dd"
+    },
+    "nsw.budget.grn.1": {
+      "text": "取消公共部门工资上限。",
+      "src_hash": "6295ad60dec8"
+    },
+    "nsw.budget.grn.2": {
+      "text": "在其自行车政策中提到拟议的开发商利润税（Developer Profits Tax）。",
+      "src_hash": "b623e2fe7706"
+    },
+    "nsw.budget.on.1": {
+      "text": "称通过冻结公务员人数并按指数调整工资，四年可节省92亿澳元。",
+      "src_hash": "a9ee04374667"
+    },
+    "nsw.budget.on.2": {
+      "text": "削减工资税，并在地区完全取消。",
+      "src_hash": "7d5099ebb637"
+    },
+    "nsw.budget.on.3": {
+      "text": "拒绝把政策提交议会预算办公室审核；工党正施压要求其提交。",
+      "src_hash": "d5df6e0e3532"
+    },
+    "nsw.services.lab.1": {
+      "text": "警察成为全国薪酬最高的警队；加薪资金来自改革警察保险计划；4296人申请加入新州警察。",
+      "src_hash": "1571ee18eab9"
+    },
+    "nsw.services.lab.2": {
+      "text": "若连任，每年为约7.6万名患者提供居家的医院级护理。",
+      "src_hash": "d5529b126f03"
+    },
+    "nsw.services.lab.3": {
+      "text": "与联邦政府共同在四年内投入103亿澳元用于医疗，新增9000名医护人员。",
+      "src_hash": "515abf8af835"
+    },
+    "nsw.services.lab.4": {
+      "text": "3000多名临时 TAFE 教师和职员转为正式员工。",
+      "src_hash": "e56c1d4f9338"
+    },
+    "nsw.services.lib.1": {
+      "text": "马克·斯皮克曼（Mark Speakman）担任教育影子部长。未找到具体的警务、医疗或教育政策。",
+      "src_hash": "4b34ab7255e8"
+    },
+    "nsw.services.grn.1": {
+      "text": "取消工资上限；公立学校“真正免费”。",
+      "src_hash": "dcd78a2cca43"
+    },
+    "nsw.services.on.1": {
+      "text": "公共部门冻结招聘的做法遭到护士工会的挑战。",
+      "src_hash": "5d844a7a310d"
+    },
+    "nsw.services.on.2": {
+      "text": "该党较早的立场：学校中的家长权利和教师绩效工资（维基百科）。",
+      "src_hash": "099aaa4c9913"
+    },
+    "nsw.other.lab.1": {
+      "text": "在所查阅的来源中未找到。",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.lib.1": {
+      "text": "在所查阅的来源中未找到。",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.grn.1": {
+      "text": "在所查阅的来源中未找到。",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.on.1": {
+      "text": "一份较早的新州政策页面称，澳大利亚人应优先获得职位空缺。无日期；移民主要是联邦事务。",
+      "src_hash": "62d82a8a17e7"
+    },
+    "nsw.polls.1": {
+      "text": "工党在93个席位中占46席，差一席过半。",
+      "src_hash": "6039917e1fe0"
+    },
+    "nsw.polls.2": {
+      "text": "Resolve 民调（2026年7月，据澳联社）：工党29，联盟23，一国党25（首选票）。",
+      "src_hash": "8458a11e5d2f"
+    },
+    "nsw.polls.3": {
+      "text": "澳联社引用的一次较晚的民调（未注明日期）：工党32，联盟25，一国党23。",
+      "src_hash": "7673078110de"
+    },
+    "nsw.polls.4": {
+      "text": "斯隆已排除与一国党分享权力的协议。",
+      "src_hash": "933030acaf52"
+    },
+    "nsw.polls.5": {
+      "text": "明斯称，如果工党落败，将败给一国党。",
+      "src_hash": "a6167d2b52e6"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "politics2ai-www",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "content": "node scripts/build-content.mjs",
+    "typecheck": "npm --prefix app run typecheck",
+    "build": "npm run validate && npm run content && npm --prefix app run export:web && node scripts/postbuild.mjs",
+    "test": "node --test scripts/",
+    "smoke": "node tests/smoke.mjs",
+    "links": "node scripts/check-links.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "axe-core": "^4.14.1",
+    "puppeteer-core": "^26.0.0",
+    "yaml": "^2.9.1"
+  }
+}

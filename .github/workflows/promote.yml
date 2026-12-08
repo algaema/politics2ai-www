@@ -1,0 +1,18 @@
+name: promote
+
+# Copies the manifests lab is running to prod. Manual only: check lab first.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  prod:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency: deploy-branch
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: scripts/deploy-branch.sh prod

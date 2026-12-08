@@ -1,0 +1,13 @@
+id: tas
+name: Tasmania
+title: Tasmanian Election
+# No fixed date: the House of Assembly expires four years after the return of the writs for the 19 July 2025 election.
+election_date: null
+polls_open: null
+date_basis: unverified
+date_note: "No date has been set. The last election was on 19 July 2025 and the House of Assembly has a four-year maximum term."
+date_source: https://www.tec.tas.gov.au/House_of_Assembly_Elections/index.html
+date_source_checked: page_read   # covers the four-year rule
+commission: {name: Tasmanian Electoral Commission, url: https://www.tec.tas.gov.au/}
+refresh: weekly
+authorisation_rules: null

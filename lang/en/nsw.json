@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "title": "NSW Election 2027: Party Policy Comparison",
+    "sub": "Labor, Liberal-National Coalition, Greens, One Nation. Every point carries a numbered source; “not found” means the sources searched did not state it. Last updated 3 Dec 2026.",
+    "cdLabel": "Countdown to polling day, Saturday 13 March 2027 (8:00 am AEDT)",
+    "termLine": "Term: 25 March 2023 to 13 March 2027. {p}% elapsed.",
+    "polled": "Polling day has arrived or passed. Check the NSW Electoral Commission for results.",
+    "noteB": "Statements about opponents are shown as that party’s claim. The Greens pages found are mostly undated and some carry 2023 campaign labels, so treat them as standing policy, not a confirmed 2027 platform. One Nation’s NSW policy page is also undated. Check each party’s own site before voting.",
+    "pn_lab": "NSW Labor",
+    "pn_lib": "Liberal-National Coalition",
+    "pn_grn": "NSW Greens",
+    "pn_on": "One Nation (NSW)",
+    "pd_lab": "Premier Chris Minns leads a minority government",
+    "pd_lib": "Kellie Sloane (Liberal leader, Opposition Leader) and Gurmesh Singh (Nationals leader)",
+    "pd_grn": "No single state leader (collective leadership, per a third-party paper)",
+    "pd_on": "Mike Newman, state leader and Cessnock candidate",
+    "ctx": "The previous NSW election was held on 25 March 2023{1}. The next is set for 13 March 2027, brought forward two weeks from the scheduled 27 March to avoid the Easter weekend{2}. This page covers the term between those dates. Polling hours (8 am to 6 pm) are standard NSW practice and are not footnoted here; confirm on the NSW Electoral Commission site."
+  }
+}

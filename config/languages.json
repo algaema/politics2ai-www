@@ -1,0 +1,320 @@
+[
+  {
+    "code": "en",
+    "label": "English",
+    "bcp47": "en",
+    "rtl": false
+  },
+  {
+    "code": "zh-hans",
+    "label": "简体中文 (Mandarin, Simplified)",
+    "bcp47": "zh-Hans",
+    "rtl": false
+  },
+  {
+    "code": "zh-hant",
+    "label": "繁體中文 (Cantonese, Traditional)",
+    "bcp47": "zh-Hant",
+    "rtl": false
+  },
+  {
+    "code": "ar",
+    "label": "العربية",
+    "bcp47": "ar",
+    "rtl": true
+  },
+  {
+    "code": "vi",
+    "label": "Tiếng Việt",
+    "bcp47": "vi",
+    "rtl": false
+  },
+  {
+    "code": "pa",
+    "label": "ਪੰਜਾਬੀ",
+    "bcp47": "pa",
+    "rtl": false
+  },
+  {
+    "code": "el",
+    "label": "Ελληνικά",
+    "bcp47": "el",
+    "rtl": false
+  },
+  {
+    "code": "it",
+    "label": "Italiano",
+    "bcp47": "it",
+    "rtl": false
+  },
+  {
+    "code": "fil",
+    "label": "Filipino",
+    "bcp47": "fil",
+    "rtl": false
+  },
+  {
+    "code": "hi",
+    "label": "हिन्दी",
+    "bcp47": "hi",
+    "rtl": false
+  },
+  {
+    "code": "es",
+    "label": "Español",
+    "bcp47": "es",
+    "rtl": false
+  },
+  {
+    "code": "ne",
+    "label": "नेपाली",
+    "bcp47": "ne",
+    "rtl": false
+  },
+  {
+    "code": "ko",
+    "label": "한국어",
+    "bcp47": "ko",
+    "rtl": false
+  },
+  {
+    "code": "ur",
+    "label": "اردو",
+    "bcp47": "ur",
+    "rtl": true
+  },
+  {
+    "code": "bn",
+    "label": "বাংলা",
+    "bcp47": "bn",
+    "rtl": false
+  },
+  {
+    "code": "ta",
+    "label": "தமிழ்",
+    "bcp47": "ta",
+    "rtl": false
+  },
+  {
+    "code": "syr",
+    "label": "ܐܬܘܪܝܐ (Assyrian)",
+    "bcp47": "syr",
+    "rtl": true
+  },
+  {
+    "code": "id",
+    "label": "Bahasa Indonesia",
+    "bcp47": "id",
+    "rtl": false
+  },
+  {
+    "code": "pt",
+    "label": "Português",
+    "bcp47": "pt",
+    "rtl": false
+  },
+  {
+    "code": "mk",
+    "label": "Македонски",
+    "bcp47": "mk",
+    "rtl": false
+  },
+  {
+    "code": "fa",
+    "label": "فارسی",
+    "bcp47": "fa",
+    "rtl": true
+  },
+  {
+    "code": "prs",
+    "label": "دری (Dari)",
+    "bcp47": "prs",
+    "rtl": true
+  },
+  {
+    "code": "tr",
+    "label": "Türkçe",
+    "bcp47": "tr",
+    "rtl": false
+  },
+  {
+    "code": "ru",
+    "label": "Русский",
+    "bcp47": "ru",
+    "rtl": false
+  },
+  {
+    "code": "uk",
+    "label": "Українська",
+    "bcp47": "uk",
+    "rtl": false
+  },
+  {
+    "code": "pl",
+    "label": "Polski",
+    "bcp47": "pl",
+    "rtl": false
+  },
+  {
+    "code": "de",
+    "label": "Deutsch",
+    "bcp47": "de",
+    "rtl": false
+  },
+  {
+    "code": "fr",
+    "label": "Français",
+    "bcp47": "fr",
+    "rtl": false
+  },
+  {
+    "code": "ja",
+    "label": "日本語",
+    "bcp47": "ja",
+    "rtl": false
+  },
+  {
+    "code": "th",
+    "label": "ไทย",
+    "bcp47": "th",
+    "rtl": false
+  },
+  {
+    "code": "km",
+    "label": "ខ្មែរ",
+    "bcp47": "km",
+    "rtl": false
+  },
+  {
+    "code": "my",
+    "label": "မြန်မာ",
+    "bcp47": "my",
+    "rtl": false
+  },
+  {
+    "code": "gu",
+    "label": "ગુજરાતી",
+    "bcp47": "gu",
+    "rtl": false
+  },
+  {
+    "code": "te",
+    "label": "తెలుగు",
+    "bcp47": "te",
+    "rtl": false
+  },
+  {
+    "code": "ml",
+    "label": "മലയാളം",
+    "bcp47": "ml",
+    "rtl": false
+  },
+  {
+    "code": "si",
+    "label": "සිංහල",
+    "bcp47": "si",
+    "rtl": false
+  },
+  {
+    "code": "sr",
+    "label": "Српски",
+    "bcp47": "sr",
+    "rtl": false
+  },
+  {
+    "code": "hr",
+    "label": "Hrvatski",
+    "bcp47": "hr",
+    "rtl": false
+  },
+  {
+    "code": "bs",
+    "label": "Bosanski",
+    "bcp47": "bs",
+    "rtl": false
+  },
+  {
+    "code": "nl",
+    "label": "Nederlands",
+    "bcp47": "nl",
+    "rtl": false
+  },
+  {
+    "code": "he",
+    "label": "עברית",
+    "bcp47": "he",
+    "rtl": true
+  },
+  {
+    "code": "hy",
+    "label": "Հայերեն",
+    "bcp47": "hy",
+    "rtl": false
+  },
+  {
+    "code": "mt",
+    "label": "Malti",
+    "bcp47": "mt",
+    "rtl": false
+  },
+  {
+    "code": "sw",
+    "label": "Kiswahili",
+    "bcp47": "sw",
+    "rtl": false
+  },
+  {
+    "code": "so",
+    "label": "Soomaali",
+    "bcp47": "so",
+    "rtl": false
+  },
+  {
+    "code": "am",
+    "label": "አማርኛ",
+    "bcp47": "am",
+    "rtl": false
+  },
+  {
+    "code": "ms",
+    "label": "Bahasa Melayu",
+    "bcp47": "ms",
+    "rtl": false
+  },
+  {
+    "code": "lo",
+    "label": "ລາວ",
+    "bcp47": "lo",
+    "rtl": false
+  },
+  {
+    "code": "mn",
+    "label": "Монгол",
+    "bcp47": "mn",
+    "rtl": false
+  },
+  {
+    "code": "ps",
+    "label": "پښتو",
+    "bcp47": "ps",
+    "rtl": true
+  },
+  {
+    "code": "ku",
+    "label": "کوردی (سۆرانی)",
+    "bcp47": "ckb",
+    "rtl": true
+  },
+  {
+    "code": "sm",
+    "label": "Gagana Samoa",
+    "bcp47": "sm",
+    "rtl": false
+  },
+  {
+    "code": "bo",
+    "label": "བོད་ཡིག",
+    "bcp47": "bo",
+    "rtl": false
+  }
+]

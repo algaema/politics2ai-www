@@ -1,0 +1,23 @@
+{
+  "ud": "gün",
+  "uh": "saat",
+  "um": "dakika",
+  "us": "saniye",
+  "noteH": "Bu sayfa nasıl okunur.",
+  "chipAll": "Tüm konular",
+  "t_energy": "Enerji ve iklim",
+  "t_housing": "Konut",
+  "t_transport": "Ulaşım ve altyapı",
+  "t_budget": "Bütçe, borç ve vergi",
+  "t_services": "Polis, sağlık ve eğitim",
+  "t_other": "Göç ve diğer",
+  "t_polls": "Anketler ve siyaset",
+  "ctxH": "Bağlam",
+  "refsH": "Kaynakça",
+  "refsNote": "Kaynakların başlıkları ve bağlantıları İngilizcedir.",
+  "trNote": "Bu çeviri Claude tarafından hazırlandı ve profesyonel bir çevirmen tarafından kontrol edilmedi. Başvuru metni İngilizce sürümdür.",
+  "langLabel": "Dil",
+  "aiNotice": "Yapay zekâ tarafından üretilmiş içerik. Hata veya eksik içerebilir. Güvenmeden önce bağlantısı verilen kaynakları ve resmî seçim komisyonunu kontrol edin.",
+  "digital": "Bu seçim materyali dijital olarak üretilmiştir.",
+  "purpose": "Bilgilendirme ve eğitim amaçlı karşılaştırma. Kimsenin oyunu etkilemeyi amaçlamaz."
+}

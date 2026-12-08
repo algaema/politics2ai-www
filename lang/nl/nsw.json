@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "Verkiezingen NSW 2027: vergelijking van partijbeleid",
+      "src_hash": "ba17a56f618e"
+    },
+    "sub": {
+      "text": "Labor, de coalitie van Liberalen en Nationals, de Groenen, One Nation. Elk punt heeft een genummerde bron; „niet gevonden” betekent dat de doorzochte bronnen het niet vermelden. Laatst bijgewerkt: 3 december 2026.",
+      "src_hash": "1cecdc1dc207"
+    },
+    "cdLabel": {
+      "text": "Aftellen naar de stemdag, zaterdag 13 maart 2027 (8:00 uur, zomertijd Oost-Australië)",
+      "src_hash": "5be36b21020e"
+    },
+    "termLine": {
+      "text": "Zittingsperiode: 25 maart 2023 – 13 maart 2027. {p}% verstreken.",
+      "src_hash": "ef8c0e4bc362"
+    },
+    "polled": {
+      "text": "De stemdag is aangebroken of voorbij. Zie de resultaten bij de NSW Electoral Commission.",
+      "src_hash": "51468ec63037"
+    },
+    "noteB": {
+      "text": "Uitspraken over rivalen worden getoond als beweringen van de partij zelf. De meeste gevonden pagina's van de Groenen hebben geen datum en sommige dragen het label van de campagne van 2023; beschouw ze als geldend beleid, niet als bevestigd plan voor 2027. De beleidspagina van One Nation voor NSW heeft ook geen datum. Bekijk vóór het stemmen de website van elke partij.",
+      "src_hash": "b1b538ba4a87"
+    },
+    "pn_lab": {
+      "text": "NSW Labor",
+      "src_hash": "76912e21e676"
+    },
+    "pn_lib": {
+      "text": "Coalitie (Liberalen en Nationals)",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "NSW Groenen",
+      "src_hash": "af528be2ce8f"
+    },
+    "pn_on": {
+      "text": "One Nation (NSW)",
+      "src_hash": "ae317434edbc"
+    },
+    "pd_lab": {
+      "text": "Chris Minns, premier van de staat, leidt een minderheidsregering",
+      "src_hash": "5c7472a1e843"
+    },
+    "pd_lib": {
+      "text": "Kellie Sloane (leider van de Liberalen en van de oppositie) en Gurmesh Singh (leider van de Nationals)",
+      "src_hash": "1714dbc10c51"
+    },
+    "pd_grn": {
+      "text": "Geen enkele staatsleider (collectief leiderschap, volgens een externe studie)",
+      "src_hash": "b848e389047c"
+    },
+    "pd_on": {
+      "text": "Mike Newman, staatsleider en kandidaat voor Cessnock",
+      "src_hash": "616a0ccde2bc"
+    },
+    "ctx": {
+      "text": "De vorige verkiezing in NSW was op 25 maart 2023{1}. De volgende is vastgesteld op 13 maart 2027, twee weken vóór de geplande 27 maart, om het paasweekend te vermijden{2}. Deze pagina beslaat de periode tussen beide data. De stemuren (8:00–18:00) zijn gebruikelijk in NSW en hier wordt geen bron genoemd; controleer dit bij de NSW Electoral Commission.",
+      "src_hash": "b100bb176f74"
+    }
+  },
+  "bullets": {
+    "nsw.energy.lab.1": {
+      "text": "Programma Home Energy Saver van 557 mln $: zonnepanelen op het dak en thuisbatterijen voor huishoudens met een laag tot middeninkomen (begroting 2026-27).",
+      "src_hash": "71c2d8e59e50"
+    },
+    "nsw.energy.lab.2": {
+      "text": "Gebruikt de aandelen van de staat in Ausgrid en Endeavour Energy voor langetermijnpensioenverplichtingen, als onderdeel van het schuldplan.",
+      "src_hash": "5212fd581b60"
+    },
+    "nsw.energy.lab.3": {
+      "text": "Minns zegt dat het plan van de coalitie particuliere investeringen verjaagt; de regering verwacht tegen 2035 circa 77 mld $ aan private investeringen in schone energie (beweringen van de regering).",
+      "src_hash": "66df5eaf5aba"
+    },
+    "nsw.energy.lib.1": {
+      "text": "Aangekondigd op 24 juni 2026: de geplande 500 kV-leiding van Bayswater naar Walcha schrappen en de hernieuwbare-energiezone New England verkleinen. Sloane: «We wouldn't stop the REZ, but we would scale it back».",
+      "src_hash": "f6a6440d211f"
+    },
+    "nsw.energy.lib.2": {
+      "text": "Stedelijke zones voor hernieuwbare energie in Sydney, Newcastle en Wollongong, plus steun voor één zone in het verre westen of het binnenland.",
+      "src_hash": "a2737b6f77d5"
+    },
+    "nsw.energy.lib.3": {
+      "text": "Netto nul in 2050: de Liberalen van NSW hielden het doel; de Nationals lieten het eind 2025 vallen.",
+      "src_hash": "da3c6904d8c7"
+    },
+    "nsw.energy.grn.1": {
+      "text": "Publiek meerderheidsbelang in Ausgrid en andere netwerkeigenaren, en publiek meerderheidseigendom van nieuwe transmissie.",
+      "src_hash": "866a245dc7f0"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Zonnepanelen en efficiëntieverbeteringen in alle sociale en gemeenschapswoningen; uitbreiding van energie-efficiëntie in huishoudens.",
+      "src_hash": "19db55ff927d"
+    },
+    "nsw.energy.on.1": {
+      "text": "Newman zegt dat kolen en kernenergie onderdeel van de mix moeten zijn en dat hij een kerncentrale en afvalopslag in de regio zal ontvangen.",
+      "src_hash": "3317ef8c5b43"
+    },
+    "nsw.energy.on.2": {
+      "text": "Oudere beleidspagina van de partij: groene-energieprogramma's van 10 mld $ schrappen en 5 mld $ reserveren voor staatsbezit basislastopwekking (kern, kolen, gas). Geen datum.",
+      "src_hash": "2ace63a15515"
+    },
+    "nsw.housing.lab.1": {
+      "text": "De regering staat revolverend garant voor maximaal 1 mld $ aan nieuwe woningprojecten en versnelt tot 15.000 marktwoningen in vijf jaar (begroting 2025-26).",
+      "src_hash": "67f7e4e7a90f"
+    },
+    "nsw.housing.lab.2": {
+      "text": "NSW dreigt het doel van 377.000 woningen in 2029 uit het nationale woonakkoord te missen (AAP-bericht).",
+      "src_hash": "10c6f09b32a0"
+    },
+    "nsw.housing.lib.1": {
+      "text": "Het woningaanbod vergroten door bureaucratie te verminderen en belastingen te verlagen (partijverklaring).",
+      "src_hash": "e58f49e850b9"
+    },
+    "nsw.housing.lib.2": {
+      "text": "De herbestemming van Camellia-Rosehill onmiddellijk hervatten (partijverklaring).",
+      "src_hash": "890c2dd1398e"
+    },
+    "nsw.housing.lib.3": {
+      "text": "Het schaduwportefeuille wonen en planning ging naar Chris Rath; een koerswijziging naar een «Yes In My Backyard»-aanpak werd gemeld.",
+      "src_hash": "bab34eabcd01"
+    },
+    "nsw.housing.lib.4": {
+      "text": "Zegt dat Labor meer dan 40% achterloopt op de woondoelen (bewering van de partij).",
+      "src_hash": "4e0784e74a98"
+    },
+    "nsw.housing.grn.1": {
+      "text": "Toezeggingspagina «100.000 nieuwe woningen» en «woonrevolutie»; details niet op te halen.",
+      "src_hash": "129d21f2e97f"
+    },
+    "nsw.housing.grn.2": {
+      "text": "Steunt Housing First en meer openbare en sociale woningen tot 10% van alle woningen.",
+      "src_hash": "1546e1ef54fc"
+    },
+    "nsw.housing.on.1": {
+      "text": "Newman zegt dat de campagne draait om kosten van levensonderhoud, de woningcrisis en verwaarlozing van de regio's. Geen specifiek woonbeleid gevonden.",
+      "src_hash": "6250150917f6"
+    },
+    "nsw.transport.lab.1": {
+      "text": "Spoorplan Zuidkust van 6,8 mld $ bij herverkiezing: elektrificatie van Kiama–Bomaderry; planning vanaf 2027, voltooiing midden tot eind jaren 2030.",
+      "src_hash": "94e1e634e74b"
+    },
+    "nsw.transport.lab.2": {
+      "text": "Een jaar bevriezing van de Opal-tarieven (begroting 2026-27).",
+      "src_hash": "8a683de0508f"
+    },
+    "nsw.transport.lib.1": {
+      "text": "De begrotingsreactie van de oppositie beweerde dat de kapitaaluitgaven voor vervoer reëel 23% dalen ten opzichte van 2024-25 (bewering van de oppositie).",
+      "src_hash": "0209fe794f3c"
+    },
+    "nsw.transport.lib.2": {
+      "text": "Geen specifieke vervoerstoezegging gevonden.",
+      "src_hash": "0647baab9ba2"
+    },
+    "nsw.transport.grn.1": {
+      "text": "Gratis openbaar vervoer in alle bussen, treinen en veerboten.",
+      "src_hash": "59a8309d01ae"
+    },
+    "nsw.transport.grn.2": {
+      "text": "Speciaal budget voor actief vervoer, 300 mln $ per jaar en 1 mld $ over tien jaar voor het hoofdfietsnetwerk.",
+      "src_hash": "8a16137d0d4a"
+    },
+    "nsw.transport.on.1": {
+      "text": "Geen vervoersbeleid gevonden.",
+      "src_hash": "abeaf705615b"
+    },
+    "nsw.budget.lab.1": {
+      "text": "Schuldverminderingsplan: nog eens 11 mld $ minder brutoschuld in het komende decennium zonder privatisering, bij herverkiezing wettelijk vastgelegd.",
+      "src_hash": "8c5e36df1825"
+    },
+    "nsw.budget.lab.2": {
+      "text": "De begroting 2025-26 voorspelde een brutoschuld van 178,8 mld $ in juni 2026.",
+      "src_hash": "fab7ce07cd3e"
+    },
+    "nsw.budget.lib.1": {
+      "text": "Zegt dat de belastingen met 30% zijn gestegen en dat vorig boekjaar 6.200 bedrijven zijn gesloten (bewering van de partij).",
+      "src_hash": "31d2f2bf2718"
+    },
+    "nsw.budget.lib.2": {
+      "text": "De oppositie zegt dat Labor nooit een begrotingsoverschot zal hebben (bewering van de oppositie).",
+      "src_hash": "3e697f1866dd"
+    },
+    "nsw.budget.grn.1": {
+      "text": "Het loonplafond in de publieke sector afschaffen.",
+      "src_hash": "6295ad60dec8"
+    },
+    "nsw.budget.grn.2": {
+      "text": "Noemt in het fietsbeleid de voorgestelde winstbelasting voor ontwikkelaars (Developer Profits Tax).",
+      "src_hash": "b623e2fe7706"
+    },
+    "nsw.budget.on.1": {
+      "text": "Zegt in vier jaar 9,2 mld $ te besparen door het aantal ambtenaren te bevriezen en lonen te indexeren.",
+      "src_hash": "a9ee04374667"
+    },
+    "nsw.budget.on.2": {
+      "text": "De loonbelasting fors verlagen en in de regio's helemaal afschaffen.",
+      "src_hash": "7d5099ebb637"
+    },
+    "nsw.budget.on.3": {
+      "text": "Weigerde haar beleid aan het Parlementaire Begrotingsbureau voor te leggen; Labor dringt daar op aan.",
+      "src_hash": "d5df6e0e3532"
+    },
+    "nsw.services.lab.1": {
+      "text": "De politie werd de best betaalde van het land; de verhoging werd betaald met een hervorming van de politieverzekering; 4.296 aanmeldingen bij de NSW-politie.",
+      "src_hash": "1571ee18eab9"
+    },
+    "nsw.services.lab.2": {
+      "text": "Zorg op ziekenhuisniveau thuis voor circa 76.000 patiënten per jaar bij herverkiezing.",
+      "src_hash": "d5529b126f03"
+    },
+    "nsw.services.lab.3": {
+      "text": "10,3 mld $ voor gezondheidszorg in vier jaar met de federale regering en 9.000 extra zorgmedewerkers.",
+      "src_hash": "515abf8af835"
+    },
+    "nsw.services.lab.4": {
+      "text": "Meer dan 3.000 tijdelijke TAFE-docenten en -medewerkers kregen een vast contract.",
+      "src_hash": "e56c1d4f9338"
+    },
+    "nsw.services.lib.1": {
+      "text": "Mark Speakman heeft het schaduwportefeuille onderwijs. Geen specifiek beleid over politie, gezondheidszorg of onderwijs gevonden.",
+      "src_hash": "4b34ab7255e8"
+    },
+    "nsw.services.grn.1": {
+      "text": "Het loonplafond afschaffen; openbare scholen «echt gratis».",
+      "src_hash": "dcd78a2cca43"
+    },
+    "nsw.services.on.1": {
+      "text": "De aanstellingsstop in de publieke sector kreeg verzet van de verpleegkundigenbond.",
+      "src_hash": "5d844a7a310d"
+    },
+    "nsw.services.on.2": {
+      "text": "Oudere standpunten van de partij: ouderrechten op school en prestatiebeloning voor leraren (Wikipedia).",
+      "src_hash": "099aaa4c9913"
+    },
+    "nsw.other.lab.1": {
+      "text": "Niet gevonden in de doorzochte bronnen.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.lib.1": {
+      "text": "Niet gevonden in de doorzochte bronnen.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.grn.1": {
+      "text": "Niet gevonden in de doorzochte bronnen.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.on.1": {
+      "text": "Een oudere beleidspagina voor NSW zegt dat Australiërs voorrang moeten krijgen bij vacatures. Geen datum; immigratie is vooral een federale kwestie.",
+      "src_hash": "62d82a8a17e7"
+    },
+    "nsw.polls.1": {
+      "text": "Labor heeft 46 van de 93 zetels, één minder dan een meerderheid.",
+      "src_hash": "6039917e1fe0"
+    },
+    "nsw.polls.2": {
+      "text": "Resolve-peiling (juli 2026, volgens AAP): Labor 29, coalitie 23, One Nation 25 in eerste voorkeuren.",
+      "src_hash": "8458a11e5d2f"
+    },
+    "nsw.polls.3": {
+      "text": "Latere peiling die AAP noemt (datum niet vermeld): Labor 32, coalitie 25, One Nation 23.",
+      "src_hash": "7673078110de"
+    },
+    "nsw.polls.4": {
+      "text": "Sloane wees een machtsdelingsakkoord met One Nation af.",
+      "src_hash": "933030acaf52"
+    },
+    "nsw.polls.5": {
+      "text": "Minns zegt dat als Labor verliest, het van One Nation verliest.",
+      "src_hash": "a6167d2b52e6"
+    }
+  }
+}

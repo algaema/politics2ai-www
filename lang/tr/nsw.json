@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "2027 NSW Seçimi: Partilerin Politika Karşılaştırması",
+      "src_hash": "ba17a56f618e"
+    },
+    "sub": {
+      "text": "İşçi Partisi (Labor), Liberal-Ulusal Koalisyonu, Yeşiller, One Nation. Her maddenin numaralı bir kaynağı vardır; «bulunamadı», taranan kaynaklarda belirtilmediği anlamına gelir. Son güncelleme: 3 Aralık 2026.",
+      "src_hash": "1cecdc1dc207"
+    },
+    "cdLabel": {
+      "text": "Oy verme gününe geri sayım, Cumartesi 13 Mart 2027 (08:00, Doğu Avustralya yaz saati)",
+      "src_hash": "5be36b21020e"
+    },
+    "termLine": {
+      "text": "Dönem: 25 Mart 2023 – 13 Mart 2027. %{p} geçti.",
+      "src_hash": "ef8c0e4bc362"
+    },
+    "polled": {
+      "text": "Oy verme günü geldi ya da geçti. Sonuçlar için NSW Seçim Komisyonu'na bakın.",
+      "src_hash": "51468ec63037"
+    },
+    "noteB": {
+      "text": "Rakipler hakkındaki ifadeler, o partinin kendi iddiası olarak gösterilmiştir. Bulunan Yeşiller sayfalarının çoğunda tarih yok ve bazılarında 2023 kampanyası etiketi var; bunları geçerli politika sayılan metinler olarak düşünün, doğrulanmış bir 2027 programı olarak değil. One Nation'ın NSW politika sayfasında da tarih yok. Oy vermeden önce her partinin kendi sitesine bakın.",
+      "src_hash": "b1b538ba4a87"
+    },
+    "pn_lab": {
+      "text": "NSW İşçi Partisi",
+      "src_hash": "76912e21e676"
+    },
+    "pn_lib": {
+      "text": "Liberal-Ulusal Koalisyonu",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "NSW Yeşilleri",
+      "src_hash": "af528be2ce8f"
+    },
+    "pn_on": {
+      "text": "One Nation (NSW)",
+      "src_hash": "ae317434edbc"
+    },
+    "pd_lab": {
+      "text": "Eyalet Başbakanı Chris Minns azınlık hükümetine liderlik ediyor",
+      "src_hash": "5c7472a1e843"
+    },
+    "pd_lib": {
+      "text": "Kellie Sloane (Liberal lider ve muhalefet lideri) ve Gurmesh Singh (Ulusal Parti lideri)",
+      "src_hash": "1714dbc10c51"
+    },
+    "pd_grn": {
+      "text": "Tek bir eyalet lideri yok (toplu liderlik, üçüncü taraf bir makaleye göre)",
+      "src_hash": "b848e389047c"
+    },
+    "pd_on": {
+      "text": "Mike Newman, eyalet lideri ve Cessnock adayı",
+      "src_hash": "616a0ccde2bc"
+    },
+    "ctx": {
+      "text": "NSW'deki önceki seçim 25 Mart 2023'te yapıldı{1}. Bir sonraki seçim, Paskalya hafta sonuyla çakışmaması için planlanan 27 Mart'tan iki hafta öne alınarak 13 Mart 2027'ye ayarlandı{2}. Bu sayfa, iki tarih arasındaki dönemi kapsar. Oy verme saatleri (08:00–18:00) NSW'de olağandır ve burada kaynak notu yoktur; NSW Seçim Komisyonu sitesinden doğrulayın.",
+      "src_hash": "b100bb176f74"
+    }
+  },
+  "bullets": {
+    "nsw.energy.lab.1": {
+      "text": "Düşük ve orta gelirli aileler için çatı güneş paneli ve ev bataryası sağlayan Home Energy Saver programı, 557 milyon dolar (2026-27 bütçesi).",
+      "src_hash": "71c2d8e59e50"
+    },
+    "nsw.energy.lab.2": {
+      "text": "Borç planının bir parçası olarak, uzun vadeli emeklilik yükümlülükleri için eyaletin Ausgrid ve Endeavour Energy'deki paylarını kullanacak.",
+      "src_hash": "5212fd581b60"
+    },
+    "nsw.energy.lab.3": {
+      "text": "Minns, Koalisyon'un planının özel yatırımı kaçıracağını söylüyor; hükümet 2035'e kadar 77 milyar dolarlık özel temiz enerji yatırımı beklendiğini söylüyor (hükümet iddiaları).",
+      "src_hash": "66df5eaf5aba"
+    },
+    "nsw.energy.lib.1": {
+      "text": "24 Haziran 2026'da açıklandı: Bayswater'dan Walcha'ya planlanan 500kV iletim hattını iptal etmek ve New England Yenilenebilir Enerji Bölgesi'ni küçültmek. Sloane: «We wouldn't stop the REZ, but we would scale it back».",
+      "src_hash": "f6a6440d211f"
+    },
+    "nsw.energy.lib.2": {
+      "text": "Sidney, Newcastle ve Wollongong'da kentsel yenilenebilir enerji bölgeleri, ayrıca uzak batıda veya iç bölgelerde bir bölgeye destek.",
+      "src_hash": "a2737b6f77d5"
+    },
+    "nsw.energy.lib.3": {
+      "text": "2050 net sıfır: NSW Liberalleri hedefi korudu; Ulusal Parti 2025 sonlarında vazgeçti.",
+      "src_hash": "da3c6904d8c7"
+    },
+    "nsw.energy.grn.1": {
+      "text": "Ausgrid ve diğer şebeke sahiplerinde çoğunluk kamu payı, yeni iletimde çoğunluk kamu mülkiyeti.",
+      "src_hash": "866a245dc7f0"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Tüm sosyal ve toplum konutlarında güneş enerjisi ve verimlilik iyileştirmeleri; hanelerde enerji verimliliği programı.",
+      "src_hash": "19db55ff927d"
+    },
+    "nsw.energy.on.1": {
+      "text": "Newman, kömür ve nükleerin enerji karışımının parçası olması gerektiğini ve bölgede bir nükleer santral ile atık depolama alanına ev sahipliği yapacağını söylüyor.",
+      "src_hash": "3317ef8c5b43"
+    },
+    "nsw.energy.on.2": {
+      "text": "Partinin daha eski politika sayfası: 10 milyar dolarlık yeşil enerji programlarını kaldırmak ve 5 milyar doları devlete ait baz yük üretimine (nükleer, kömür, gaz) ayırmak. Tarih yok.",
+      "src_hash": "2ace63a15515"
+    },
+    "nsw.housing.lab.1": {
+      "text": "Hükümet, devir esasıyla 1 milyar dolara kadar yeni konut projesini garanti edecek ve beş yılda 15.000'e kadar piyasa konutunu öne çekecek (2025-26 bütçesi).",
+      "src_hash": "67f7e4e7a90f"
+    },
+    "nsw.housing.lab.2": {
+      "text": "NSW, Ulusal Konut Mutabakatı kapsamında 2029'a kadar 377.000 konut hedefinin gerisinde kalma yolunda (AAP haberi).",
+      "src_hash": "10c6f09b32a0"
+    },
+    "nsw.housing.lib.1": {
+      "text": "Bürokrasiyi azaltarak ve vergileri düşürerek konut arzını artırmak (parti açıklaması).",
+      "src_hash": "e58f49e850b9"
+    },
+    "nsw.housing.lib.2": {
+      "text": "Camellia-Rosehill imar değişikliğini hemen yeniden başlatmak (parti açıklaması).",
+      "src_hash": "890c2dd1398e"
+    },
+    "nsw.housing.lib.3": {
+      "text": "Konut ve planlama gölge bakanlığı Chris Rath'a geçti; «Yes In My Backyard» yaklaşımına kayış bildirildi.",
+      "src_hash": "bab34eabcd01"
+    },
+    "nsw.housing.lib.4": {
+      "text": "İşçi Partisi'nin konut hedeflerinde %40'tan fazla geride olduğunu söylüyor (parti iddiası).",
+      "src_hash": "4e0784e74a98"
+    },
+    "nsw.housing.grn.1": {
+      "text": "«100.000 yeni konut» ve «konut devrimi» başlıklı taahhüt sayfası; ayrıntılara ulaşılamadı.",
+      "src_hash": "129d21f2e97f"
+    },
+    "nsw.housing.grn.2": {
+      "text": "Housing First'ü ve kamu ile sosyal konutu tüm konutların %10'una çıkarmayı destekliyor.",
+      "src_hash": "1546e1ef54fc"
+    },
+    "nsw.housing.on.1": {
+      "text": "Newman, kampanyanın geçim maliyeti, konut krizi ve bölgelerin ihmaline odaklanacağını söylüyor. Belirli bir konut politikası bulunamadı.",
+      "src_hash": "6250150917f6"
+    },
+    "nsw.transport.lab.1": {
+      "text": "Yeniden seçilirse 6,8 milyar dolarlık Güney Kıyısı Demiryolu Planı: Kiama–Bomaderry hattının elektrifikasyonu; planlama 2027'den, tamamlanma 2030'ların ortası-sonu.",
+      "src_hash": "94e1e634e74b"
+    },
+    "nsw.transport.lab.2": {
+      "text": "Opal ücretlerinde bir yıllık dondurma (2026-27 bütçesi).",
+      "src_hash": "8a683de0508f"
+    },
+    "nsw.transport.lib.1": {
+      "text": "Muhalefetin bütçe yanıtı, ulaşım sermaye harcamasının 2024-25'e göre reel olarak %23 düşeceğini iddia etti (muhalefet iddiası).",
+      "src_hash": "0209fe794f3c"
+    },
+    "nsw.transport.lib.2": {
+      "text": "Belirli bir ulaşım taahhüdü bulunamadı.",
+      "src_hash": "0647baab9ba2"
+    },
+    "nsw.transport.grn.1": {
+      "text": "Tüm otobüs, tren ve vapurlarda ücretsiz toplu taşıma.",
+      "src_hash": "59a8309d01ae"
+    },
+    "nsw.transport.grn.2": {
+      "text": "Ana Bisiklet Ağı için yılda 300 milyon dolar ve on yılda 1 milyar dolarlık özel aktif ulaşım bütçesi.",
+      "src_hash": "8a16137d0d4a"
+    },
+    "nsw.transport.on.1": {
+      "text": "Ulaşım politikası bulunamadı.",
+      "src_hash": "abeaf705615b"
+    },
+    "nsw.budget.lab.1": {
+      "text": "Borç Azaltma Planı: özelleştirme olmadan önümüzdeki on yılda brüt borcu 11 milyar dolar daha azaltmak; yeniden seçilirse yasalaştırılacak.",
+      "src_hash": "8c5e36df1825"
+    },
+    "nsw.budget.lab.2": {
+      "text": "2025-26 bütçesi, Haziran 2026'ya kadar brüt borcun 178,8 milyar dolar olacağını öngörmüştü.",
+      "src_hash": "fab7ce07cd3e"
+    },
+    "nsw.budget.lib.1": {
+      "text": "Vergilerin %30 arttığını ve geçen mali yılda 6.200 işletmenin kapandığını söylüyor (parti iddiası).",
+      "src_hash": "31d2f2bf2718"
+    },
+    "nsw.budget.lib.2": {
+      "text": "Muhalefet, İşçi Partisi'nin asla bütçe fazlası veremeyeceğini söylüyor (muhalefet iddiası).",
+      "src_hash": "3e697f1866dd"
+    },
+    "nsw.budget.grn.1": {
+      "text": "Kamu sektörü ücret tavanını kaldırmak.",
+      "src_hash": "6295ad60dec8"
+    },
+    "nsw.budget.grn.2": {
+      "text": "Bisiklet politikasında önerilen Geliştirici Kâr Vergisi'nden (Developer Profits Tax) söz ediyor.",
+      "src_hash": "b623e2fe7706"
+    },
+    "nsw.budget.on.1": {
+      "text": "Kamu çalışanı sayısını dondurup ücretleri endeksleyerek dört yılda 9,2 milyar dolar tasarruf edeceğini söylüyor.",
+      "src_hash": "a9ee04374667"
+    },
+    "nsw.budget.on.2": {
+      "text": "Bordro vergisini kesmek ve bölgelerde tamamen kaldırmak.",
+      "src_hash": "7d5099ebb637"
+    },
+    "nsw.budget.on.3": {
+      "text": "Politikalarını Parlamento Bütçe Ofisi'ne sunmayı reddetti; İşçi Partisi bunun için baskı yapıyor.",
+      "src_hash": "d5df6e0e3532"
+    },
+    "nsw.services.lab.1": {
+      "text": "Polis ülkenin en yüksek maaşlısı yapıldı; zam, polis sigortası şemasının reformuyla finanse edildi; NSW Polisi'ne katılmak için 4.296 başvuru.",
+      "src_hash": "1571ee18eab9"
+    },
+    "nsw.services.lab.2": {
+      "text": "Yeniden seçilirse yılda yaklaşık 76.000 hastaya evde hastane düzeyinde bakım.",
+      "src_hash": "d5529b126f03"
+    },
+    "nsw.services.lab.3": {
+      "text": "Federal hükümetle dört yılda 10,3 milyar dolar sağlık finansmanı ve 9.000 ek sağlık çalışanı.",
+      "src_hash": "515abf8af835"
+    },
+    "nsw.services.lab.4": {
+      "text": "3.000'den fazla geçici TAFE öğretmeni ve personeli kadroya alındı.",
+      "src_hash": "e56c1d4f9338"
+    },
+    "nsw.services.lib.1": {
+      "text": "Mark Speakman eğitim gölge bakanlığını yürütüyor. Polis, sağlık veya eğitim için belirli bir politika bulunamadı.",
+      "src_hash": "4b34ab7255e8"
+    },
+    "nsw.services.grn.1": {
+      "text": "Ücret tavanını kaldırmak; devlet okulları «gerçekten ücretsiz».",
+      "src_hash": "dcd78a2cca43"
+    },
+    "nsw.services.on.1": {
+      "text": "Kamu sektöründe işe alım dondurmasına hemşire sendikası itiraz etti.",
+      "src_hash": "5d844a7a310d"
+    },
+    "nsw.services.on.2": {
+      "text": "Partinin daha eski tutumları: okullarda ebeveyn hakları ve öğretmenler için performansa dayalı maaş (Vikipedi).",
+      "src_hash": "099aaa4c9913"
+    },
+    "nsw.other.lab.1": {
+      "text": "Taranan kaynaklarda bulunamadı.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.lib.1": {
+      "text": "Taranan kaynaklarda bulunamadı.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.grn.1": {
+      "text": "Taranan kaynaklarda bulunamadı.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.on.1": {
+      "text": "Daha eski bir NSW politika sayfası, boş iş ilanlarında Avustralyalılara öncelik verilmesi gerektiğini söylüyor. Tarih yok; göç büyük oranda federal bir konu.",
+      "src_hash": "62d82a8a17e7"
+    },
+    "nsw.polls.1": {
+      "text": "İşçi Partisi 93 sandalyenin 46'sına sahip, çoğunluğun bir eksiği.",
+      "src_hash": "6039917e1fe0"
+    },
+    "nsw.polls.2": {
+      "text": "Resolve anketi (Temmuz 2026, AAP'ye göre): İşçi 29, Koalisyon 23, One Nation 25 (birinci tercih oyu).",
+      "src_hash": "8458a11e5d2f"
+    },
+    "nsw.polls.3": {
+      "text": "AAP'nin andığı daha sonraki bir anket (tarih belirtilmemiş): İşçi 32, Koalisyon 25, One Nation 23.",
+      "src_hash": "7673078110de"
+    },
+    "nsw.polls.4": {
+      "text": "Sloane, One Nation ile iktidar paylaşımı anlaşmasını reddetti.",
+      "src_hash": "933030acaf52"
+    },
+    "nsw.polls.5": {
+      "text": "Minns, İşçi Partisi kaybederse One Nation'a kaybedeceğini söylüyor.",
+      "src_hash": "a6167d2b52e6"
+    }
+  }
+}

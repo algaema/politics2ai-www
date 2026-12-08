@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "Doorashada NSW 2027: Is-barbardhigga Siyaasadaha Xisbiyada",
+      "src_hash": "ba17a56f618e"
+    },
+    "sub": {
+      "text": "Labor, Isbahaysiga Liberal-National, Greens, One Nation. Shay kasta wuxuu leeyahay ilo tiro leh; «lama helin» micneheedu waa in ilaha la baadhay aysan sheegin. La cusboonaysiiyay markii ugu dambaysay: 3 Diseembar 2026.",
+      "src_hash": "1cecdc1dc207"
+    },
+    "cdLabel": {
+      "text": "Tirinta dib-u-dhaca ilaa maalinta codbixinta, Sabti 13 Maarso 2027 (8:00 subaxnimo, waqtiga xagaaga ee Bariga Australia)",
+      "src_hash": "5be36b21020e"
+    },
+    "termLine": {
+      "text": "Muddada: 25 Maarso 2023 – 13 Maarso 2027. {p}% ayaa dhaafay.",
+      "src_hash": "ef8c0e4bc362"
+    },
+    "polled": {
+      "text": "Maalinta codbixinta way timid ama way dhaaftay. Natiijooyinka ka eeg Guddiga Doorashooyinka NSW.",
+      "src_hash": "51468ec63037"
+    },
+    "noteB": {
+      "text": "Hadallada ku saabsan tartamayaasha waxaa loo muujiyay sidii eedeymo xisbigaas laftiisu sheegay. Inta badan boggagga Greens ee la helay taariikh ma laha, qaarna waxay wataan calaamadda ololaha 2023; u aqoonsada siyaasad hadda jirta, ma aha qorshe la xaqiijiyay oo 2027. Bogga siyaasadda NSW ee One Nation sidoo kale taariikh ma laha. Intaadan codayn eeg degelka xisbi kasta.",
+      "src_hash": "b1b538ba4a87"
+    },
+    "pn_lab": {
+      "text": "Labor NSW",
+      "src_hash": "76912e21e676"
+    },
+    "pn_lib": {
+      "text": "Isbahaysiga (Liberal iyo National)",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Greens NSW",
+      "src_hash": "af528be2ce8f"
+    },
+    "pn_on": {
+      "text": "One Nation (NSW)",
+      "src_hash": "ae317434edbc"
+    },
+    "pd_lab": {
+      "text": "Chris Minns, Premier-ka gobolka, wuxuu hogaamiyaa dawlad laga tirada badan yahay",
+      "src_hash": "5c7472a1e843"
+    },
+    "pd_lib": {
+      "text": "Kellie Sloane (hoggaamiyaha Liberal-ka iyo mucaaradka) iyo Gurmesh Singh (hoggaamiyaha National)",
+      "src_hash": "1714dbc10c51"
+    },
+    "pd_grn": {
+      "text": "Hoggaamiye gobol oo keliya ma jiro (hoggaan wadajir ah, sida warqad dhinac saddexaad ah sheegtay)",
+      "src_hash": "b848e389047c"
+    },
+    "pd_on": {
+      "text": "Mike Newman, hoggaamiyaha gobolka iyo musharaxa Cessnock",
+      "src_hash": "616a0ccde2bc"
+    },
+    "ctx": {
+      "text": "Doorashadii hore ee NSW waxay dhacday 25 Maarso 2023{1}. Tan xigta waxaa loo qabtay 13 Maarso 2027, laba usbuuc ka hor 27 Maarso ee qorshaysnaa, si looga fogaado dhammaadka toddobaadka Iiddii{2}. Boggan wuxuu daboolaa muddada u dhaxaysa labadaas taariikhood. Saacadaha codbixinta (8 subax–6 galab) caadi ayay ku tahay NSW, halkanna il lama sheegin; ka hubi degelka Guddiga Doorashooyinka NSW.",
+      "src_hash": "b100bb176f74"
+    }
+  },
+  "bullets": {
+    "nsw.energy.lab.1": {
+      "text": "Barnaamijka Home Energy Saver ee $557 milyan: guddiyada qoraxda ee saqafka iyo baytariyada guriga ee qoysaska dakhligoodu hooseeyo ilaa dhexe (miisaaniyadda 2026-27).",
+      "src_hash": "71c2d8e59e50"
+    },
+    "nsw.energy.lab.2": {
+      "text": "Wuxuu u isticmaalaa saamiyada gobolka ee Ausgrid iyo Endeavour Energy waajibaadka hawlgabnimada muddada dheer, isagoo qayb ka ah qorshaha daynta.",
+      "src_hash": "5212fd581b60"
+    },
+    "nsw.energy.lab.3": {
+      "text": "Minns wuxuu yidhi qorshaha Isbahaysigu wuxuu fogayn doonaa maalgelinta gaarka ah; dawladdu waxay filaysaa ilaa $77 bilyan maalgelin tamar nadiif ah oo gaar ah ilaa 2035 (sheegashooyinka dawladda).",
+      "src_hash": "66df5eaf5aba"
+    },
+    "nsw.energy.lib.1": {
+      "text": "Waxaa lagu dhawaaqay 24 Juun 2026: la tirtiray khadka gudbinta 500kV ee loo qorsheeyay Bayswater ilaa Walcha oo la yareeyay aagga tamarta cusboonaysiinta New England. Sloane: «We wouldn't stop the REZ, but we would scale it back».",
+      "src_hash": "f6a6440d211f"
+    },
+    "nsw.energy.lib.2": {
+      "text": "Aagagga tamarta cusboonaysiinta ee magaalooyinka Sydney, Newcastle iyo Wollongong, oo lagu daray taageero hal aag oo galbeedka fog ama gudaha ah.",
+      "src_hash": "a2737b6f77d5"
+    },
+    "nsw.energy.lib.3": {
+      "text": "Eber saafi ah ilaa 2050: Liberal-ka NSW wuxuu hayay yoolka; National-ku wuu ka tagay dabayaaqadii 2025.",
+      "src_hash": "da3c6904d8c7"
+    },
+    "nsw.energy.grn.1": {
+      "text": "Saami dadweyne oo badi ah Ausgrid iyo milkiilayaasha shabakadda kale, iyo lahaansho dadweyne oo badi ah oo gudbinta cusub.",
+      "src_hash": "866a245dc7f0"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Guddiyada qoraxda iyo hagaajinta waxtarka dhammaan guryaha bulshada iyo bulshooyinka; balaarinta waxtarka tamarta guryaha.",
+      "src_hash": "19db55ff927d"
+    },
+    "nsw.energy.on.1": {
+      "text": "Newman wuxuu yidhi dhuxulka iyo nukliyeerku waa inay qayb ka noqdaan isku-dhafka tamarta, isagana wuxuu martigelin doonaa warshad nukliyeer ah iyo goob qashin ah gobolka.",
+      "src_hash": "3317ef8c5b43"
+    },
+    "nsw.energy.on.2": {
+      "text": "Bog siyaasadeed oo hore oo xisbiga: la tirtiro barnaamijyada tamarta cagaaran ee $10 bilyan oo la dhigo $5 bilyan wax-soo-saarka aasaasiga ah ee dawladda (nukliyeer, dhuxul, gaas). Taariikh ma leh.",
+      "src_hash": "2ace63a15515"
+    },
+    "nsw.housing.lab.1": {
+      "text": "Dawladdu waxay dammaanad qaadaysaa ilaa $1 bilyan mashaariicda guryaha cusub qaab wareeg ah, waxayna dedejin doontaa ilaa 15,000 guri suuq shan sano gudahood (miisaaniyadda 2025-26).",
+      "src_hash": "67f7e4e7a90f"
+    },
+    "nsw.housing.lab.2": {
+      "text": "NSW wuxuu ku sii socdaa inuu seegi doono yoolka 377,000 guri ilaa 2029 heshiiska guryaha qaranka hoostiisa (warbixinta AAP).",
+      "src_hash": "10c6f09b32a0"
+    },
+    "nsw.housing.lib.1": {
+      "text": "Kordhi sahayda guryaha adigoo yareynaya xoogga xafiisyada oo hoos u dhigaya canshuuraha (bayaanka xisbiga).",
+      "src_hash": "e58f49e850b9"
+    },
+    "nsw.housing.lib.2": {
+      "text": "Isla markiiba dib u bilow dib-u-aagidda Camellia-Rosehill (bayaanka xisbiga).",
+      "src_hash": "890c2dd1398e"
+    },
+    "nsw.housing.lib.3": {
+      "text": "Boosaska hooska ee guryaha iyo qorshaynta waxay u wareegeen Chris Rath; waxaa la sheegay jiheyn ku wajahan habka «Yes In My Backyard».",
+      "src_hash": "bab34eabcd01"
+    },
+    "nsw.housing.lib.4": {
+      "text": "Wuxuu yidhi Labor wuxuu ka dambeeyaa in ka badan 40% yoolalka guryaha (sheegasho xisbi).",
+      "src_hash": "4e0784e74a98"
+    },
+    "nsw.housing.grn.1": {
+      "text": "Bogga ballanqaadyada «100,000 guri oo cusub» iyo «kacaanka guryaha»; faahfaahinta lama heli karin.",
+      "src_hash": "129d21f2e97f"
+    },
+    "nsw.housing.grn.2": {
+      "text": "Wuxuu taageeraa Housing First iyo kordhinta guryaha dadweynaha iyo bulshada ilaa 10% guryaha oo dhan.",
+      "src_hash": "1546e1ef54fc"
+    },
+    "nsw.housing.on.1": {
+      "text": "Newman wuxuu yidhi ololuhu wuxuu ku xoogsan doonaa kharashka nolosha, dhibaatada guryaha iyo ilaalin la'aanta gobollada. Siyaasad guri oo gaar ah lama helin.",
+      "src_hash": "6250150917f6"
+    },
+    "nsw.transport.lab.1": {
+      "text": "Qorshaha tareenka Xeebta Koonfureed ee $6.8 bilyan haddii dib loo doorto: korontayn Kiama–Bomaderry; qorsheyn laga bilaabo 2027, dhammaystir badhtamaha ilaa dabayaaqadii 2030-yada.",
+      "src_hash": "94e1e634e74b"
+    },
+    "nsw.transport.lab.2": {
+      "text": "Qaboojin hal sano ah oo qiimaha Opal (miisaaniyadda 2026-27).",
+      "src_hash": "8a683de0508f"
+    },
+    "nsw.transport.lib.1": {
+      "text": "Jawaabta miisaaniyadda mucaaradka waxay sheegtay in kharashka raasamaalka gaadiidku hoos u dhici doono 23% qiime dhab ah marka loo eego 2024-25 (sheegashada mucaaradka).",
+      "src_hash": "0209fe794f3c"
+    },
+    "nsw.transport.lib.2": {
+      "text": "Ballanqaad gaadiid oo gaar ah lama helin.",
+      "src_hash": "0647baab9ba2"
+    },
+    "nsw.transport.grn.1": {
+      "text": "Gaadiid dadweyne oo bilaash ah basaska, tareennada iyo doomaha oo dhan.",
+      "src_hash": "59a8309d01ae"
+    },
+    "nsw.transport.grn.2": {
+      "text": "Miisaaniyad gaar ah oo gaadiidka firfircoon, $300 milyan sannadkii iyo $1 bilyan toban sano gudahood shabakadda baaskiilada ugu weyn.",
+      "src_hash": "8a16137d0d4a"
+    },
+    "nsw.transport.on.1": {
+      "text": "Siyaasad gaadiid lama helin.",
+      "src_hash": "abeaf705615b"
+    },
+    "nsw.budget.lab.1": {
+      "text": "Qorshaha Yaraynta Daynta: $11 bilyan oo dheeraad ah oo yareyn daynta guud toban sano ee soo socda iyada oo aan gaarayn gaar-ka-dhigis, sharci laga dhigo haddii dib loo doorto.",
+      "src_hash": "8c5e36df1825"
+    },
+    "nsw.budget.lab.2": {
+      "text": "Miisaaniyadda 2025-26 waxay saadaaliyay daynta guud $178.8 bilyan ilaa Juun 2026.",
+      "src_hash": "fab7ce07cd3e"
+    },
+    "nsw.budget.lib.1": {
+      "text": "Wuxuu yidhi canshuuraha 30% ayay kordheen iyo 6,200 ganacsi ayaa xirmay sannadkii maaliyadeed ee la soo dhaafay (sheegasho xisbi).",
+      "src_hash": "31d2f2bf2718"
+    },
+    "nsw.budget.lib.2": {
+      "text": "Mucaaraddu waxay tidhi Labor weligiis ma yeelan doono miisaaniyad dheeraad ah (sheegashada mucaaradka).",
+      "src_hash": "3e697f1866dd"
+    },
+    "nsw.budget.grn.1": {
+      "text": "Meesha ka saar saqafka mushaharka waaxda dadweynaha.",
+      "src_hash": "6295ad60dec8"
+    },
+    "nsw.budget.grn.2": {
+      "text": "Siyaasaddiisa baaskiilka wuxuu ka sheegayaa Canshuurta Faa'iidada Horumariyayaasha (Developer Profits Tax) ee la soo jeediyay.",
+      "src_hash": "b623e2fe7706"
+    },
+    "nsw.budget.on.1": {
+      "text": "Wuxuu yidhi wuxuu ku keydin doonaa $9.2 bilyan afar sano gudahood isagoo qaboojinaya tirada shaqaalaha dawladda oo tusmeynaya mushaharka.",
+      "src_hash": "a9ee04374667"
+    },
+    "nsw.budget.on.2": {
+      "text": "Si weyn u yaree canshuurta mushaharka oo gabi ahaanba ka tirtir gobollada.",
+      "src_hash": "7d5099ebb637"
+    },
+    "nsw.budget.on.3": {
+      "text": "Waxay diiday inay siyaasadeeda gudbiso Xafiiska Miisaaniyadda Baarlamaanka; Labor ayaa ku riixaya inay sidaas sameyso.",
+      "src_hash": "d5df6e0e3532"
+    },
+    "nsw.services.lab.1": {
+      "text": "Booliisku wuxuu noqday kan ugu mushaharka badan dalka; kordhinta mushaharka waxaa lagu maalgeliyay dib-u-habayn caymiska booliska; 4,296 codsi oo ku biirista Booliska NSW.",
+      "src_hash": "1571ee18eab9"
+    },
+    "nsw.services.lab.2": {
+      "text": "Daryeel heerka isbitaalka ah oo guriga ah ilaa 76,000 bukaan sannadkii haddii dib loo doorto.",
+      "src_hash": "d5529b126f03"
+    },
+    "nsw.services.lab.3": {
+      "text": "$10.3 bilyan maalgelin caafimaad afar sano gudahood oo lala yeelanayo dawladda federaalka iyo 9,000 shaqaale caafimaad oo dheeraad ah.",
+      "src_hash": "515abf8af835"
+    },
+    "nsw.services.lab.4": {
+      "text": "In ka badan 3,000 macallin iyo shaqaale TAFE ah oo kumeelgaar ah ayaa lagu dhigay joogto.",
+      "src_hash": "e56c1d4f9338"
+    },
+    "nsw.services.lib.1": {
+      "text": "Mark Speakman wuxuu haystaa boosaska hooska ee waxbarashada. Siyaasad gaar ah oo ku saabsan booliska, caafimaadka ama waxbarashada lama helin.",
+      "src_hash": "4b34ab7255e8"
+    },
+    "nsw.services.grn.1": {
+      "text": "Ka saar saqafka mushaharka; dugsiyada dawladda «runtii bilaash».",
+      "src_hash": "dcd78a2cca43"
+    },
+    "nsw.services.on.1": {
+      "text": "Qaboojinta shaqaaleysiinta waaxda dadweynaha waxay la kulantay mucaaradka ururka kalkaaliyeyaasha.",
+      "src_hash": "5d844a7a310d"
+    },
+    "nsw.services.on.2": {
+      "text": "Mowqifyo hore oo xisbiga: xuquuqda waalidka dugsiyada iyo mushahar macallimiin oo ku salaysan waxqabadka (Wikipedia).",
+      "src_hash": "099aaa4c9913"
+    },
+    "nsw.other.lab.1": {
+      "text": "Lama helin ilaha la baadhay.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.lib.1": {
+      "text": "Lama helin ilaha la baadhay.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.grn.1": {
+      "text": "Lama helin ilaha la baadhay.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.on.1": {
+      "text": "Bog siyaasadeed oo NSW ah oo ka da'weyn wuxuu leeyahay Australiyaanka waa inay mudnaan ku yeeshaan shaqooyinka banaan. Taariikh ma leh; socdaalku inta badan waa arrin federaal ah.",
+      "src_hash": "62d82a8a17e7"
+    },
+    "nsw.polls.1": {
+      "text": "Labor wuxuu haystaa 46 kursi 93-ka kursi ka mid ah, mid ka yar inta badan.",
+      "src_hash": "6039917e1fe0"
+    },
+    "nsw.polls.2": {
+      "text": "Sahanka Resolve (Luulyo 2026, sida ay AAP sheegtay): Labor 29, Isbahaysi 23, One Nation 25 doorashada koowaad.",
+      "src_hash": "8458a11e5d2f"
+    },
+    "nsw.polls.3": {
+      "text": "Sahan dambe oo AAP tixraacday (taariikhda lama sheegin): Labor 32, Isbahaysi 25, One Nation 23.",
+      "src_hash": "7673078110de"
+    },
+    "nsw.polls.4": {
+      "text": "Sloane waxay diiday heshiis awood-qaybsi oo lala galo One Nation.",
+      "src_hash": "933030acaf52"
+    },
+    "nsw.polls.5": {
+      "text": "Minns wuxuu yidhi haddii Labor guuldaraysto, waxay ku guuldaraysan doontaa One Nation.",
+      "src_hash": "a6167d2b52e6"
+    }
+  }
+}

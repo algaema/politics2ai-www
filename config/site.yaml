@@ -1,0 +1,9 @@
+site_url: https://www.politics2ai.site
+site_name: Politics2AI
+# Used by the page, report links and footer. Change it here only.
+contact_email: enquiry@politics2ai.site
+# "Buy us a coffee" link (handover section 13). Empty = hidden. Needs legal and accounting advice before launch.
+support_url: ""
+default_provider: claude
+providers:
+  claude: Claude

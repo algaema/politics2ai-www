@@ -1,0 +1,12 @@
+id: wa
+name: Western Australia
+title: Western Australian Election 2029
+election_date: "2029-03-10"
+polls_open: "2029-03-10T08:00:00+08:00"
+date_basis: statutory_assumed
+date_note: "Assumed: second Saturday in March 2029, under Western Australia's fixed-term rule."
+date_source: https://en.wikipedia.org/wiki/2029_Western_Australian_state_election
+date_source_checked: page_read   # secondary source
+commission: {name: Western Australian Electoral Commission, url: https://www.elections.wa.gov.au/}
+refresh: weekly
+authorisation_rules: null

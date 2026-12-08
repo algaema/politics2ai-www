@@ -1,0 +1,23 @@
+{
+  "ud": "ngày",
+  "uh": "giờ",
+  "um": "phút",
+  "us": "giây",
+  "noteH": "Cách đọc trang này.",
+  "chipAll": "Tất cả chủ đề",
+  "t_energy": "Năng lượng và khí hậu",
+  "t_housing": "Nhà ở",
+  "t_transport": "Giao thông và hạ tầng",
+  "t_budget": "Ngân sách, nợ và thuế",
+  "t_services": "Cảnh sát, y tế và giáo dục",
+  "t_other": "Nhập cư và khác",
+  "t_polls": "Thăm dò và chính trị",
+  "ctxH": "Bối cảnh",
+  "refsH": "Tài liệu tham khảo",
+  "refsNote": "Tiêu đề và liên kết của tài liệu tham khảo bằng tiếng Anh.",
+  "trNote": "Bản dịch này do Claude tạo ra và chưa được biên dịch viên chuyên nghiệp kiểm tra. Bản tiếng Anh là bản tham chiếu.",
+  "langLabel": "Ngôn ngữ",
+  "aiNotice": "Nội dung do AI tạo ra, có thể có sai sót hoặc thiếu sót. Hãy kiểm tra các nguồn được dẫn và ủy ban bầu cử chính thức trước khi dựa vào nội dung này.",
+  "digital": "Tài liệu bầu cử này được tạo bằng kỹ thuật số.",
+  "purpose": "Bản so sánh nhằm mục đích thông tin và giáo dục. Không nhằm tác động đến cách bỏ phiếu của bất kỳ ai."
+}

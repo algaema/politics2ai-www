@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "L-Elezzjoni tan-NSW 2027: Tqabbil tal-Politika tal-Partiti",
+      "src_hash": "ba17a56f618e"
+    },
+    "sub": {
+      "text": "Labor, il-Koalizzjoni Liberali-Nazzjonali, il-Greens, One Nation. Kull punt għandu sors innumerat; «ma nstabx» ifisser li s-sorsi mfittxija ma jsemmuhx. Aġġornat l-aħħar: 3 ta' Diċembru 2026.",
+      "src_hash": "1cecdc1dc207"
+    },
+    "cdLabel": {
+      "text": "Għadd lura lejn il-jum tal-vot, is-Sibt 13 ta' Marzu 2027 (08:00, ħin tas-sajf tal-Lvant tal-Awstralja)",
+      "src_hash": "5be36b21020e"
+    },
+    "termLine": {
+      "text": "Terminu: 25 ta' Marzu 2023 – 13 ta' Marzu 2027. {p}% għadda.",
+      "src_hash": "ef8c0e4bc362"
+    },
+    "polled": {
+      "text": "Il-jum tal-vot wasal jew għadda. Ara r-riżultati mal-Kummissjoni Elettorali tan-NSW.",
+      "src_hash": "51468ec63037"
+    },
+    "noteB": {
+      "text": "Dikjarazzjonijiet dwar l-avversarji jidhru bħala pretensjonijiet tal-partit innifsu. Il-biċċa l-kbira tal-paġni tal-Greens li nstabu m'għandhomx data u wħud għandhom it-tikketta tal-kampanja tal-2023; qishom bħala politika kurrenti, mhux pjan ikkonfermat għall-2027. Il-paġna tal-politika tan-NSW ta' One Nation m'għandhiex data wkoll. Iċċekkja s-sit ta' kull partit qabel tivvota.",
+      "src_hash": "b1b538ba4a87"
+    },
+    "pn_lab": {
+      "text": "Labor tan-NSW",
+      "src_hash": "76912e21e676"
+    },
+    "pn_lib": {
+      "text": "Koalizzjoni (Liberali u Nazzjonali)",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Greens tan-NSW",
+      "src_hash": "af528be2ce8f"
+    },
+    "pn_on": {
+      "text": "One Nation (NSW)",
+      "src_hash": "ae317434edbc"
+    },
+    "pd_lab": {
+      "text": "Chris Minns, Premier tal-istat, imexxi gvern ta' minoranza",
+      "src_hash": "5c7472a1e843"
+    },
+    "pd_lib": {
+      "text": "Kellie Sloane (mexxejja tal-Liberali u tal-oppożizzjoni) u Gurmesh Singh (mexxej tan-Nazzjonali)",
+      "src_hash": "1714dbc10c51"
+    },
+    "pd_grn": {
+      "text": "M'hemmx mexxej statali wieħed (tmexxija kollettiva, skont studju ta' parti terza)",
+      "src_hash": "b848e389047c"
+    },
+    "pd_on": {
+      "text": "Mike Newman, mexxej statali u kandidat ta' Cessnock",
+      "src_hash": "616a0ccde2bc"
+    },
+    "ctx": {
+      "text": "L-elezzjoni preċedenti tan-NSW saret fil-25 ta' Marzu 2023{1}. L-elezzjoni li jmiss hija stabbilita għat-13 ta' Marzu 2027, ġimagħtejn qabel is-27 ta' Marzu ppjanat, biex jiġi evitat il-weekend tal-Għid{2}. Din il-paġna tkopri l-perjodu bejn iż-żewġ dati. Il-ħinijiet tal-vot (08:00–18:00) huma normali fin-NSW u hawn ma ssemma ebda sors; ivverifika mas-sit tal-Kummissjoni Elettorali tan-NSW.",
+      "src_hash": "b100bb176f74"
+    }
+  },
+  "bullets": {
+    "nsw.energy.lab.1": {
+      "text": "Programm Home Energy Saver ta' $557 miljun: pannelli solari fuq is-saqaf u batteriji tad-dar għal familji b'introjtu baxx sa medju (baġit 2026-27).",
+      "src_hash": "71c2d8e59e50"
+    },
+    "nsw.energy.lab.2": {
+      "text": "Juża l-ishma tal-istat f'Ausgrid u Endeavour Energy għal obbligi ta' pensjoni fit-tul, bħala parti mill-pjan tiegħu tad-dejn.",
+      "src_hash": "5212fd581b60"
+    },
+    "nsw.energy.lab.3": {
+      "text": "Minns jgħid li l-pjan tal-Koalizzjoni se jbeżża' l-investiment privat; il-gvern jistenna madwar $77 biljun ta' investiment privat f'enerġija nadifa sal-2035 (pretensjonijiet tal-gvern).",
+      "src_hash": "66df5eaf5aba"
+    },
+    "nsw.energy.lib.1": {
+      "text": "Imħabbar fl-24 ta' Ġunju 2026: tħassar il-linja tat-trasmissjoni ta' 500kV ippjanata minn Bayswater sa Walcha u tiċċekken iż-żona tal-enerġija rinnovabbli ta' New England. Sloane: «We wouldn't stop the REZ, but we would scale it back».",
+      "src_hash": "f6a6440d211f"
+    },
+    "nsw.energy.lib.2": {
+      "text": "Żoni urbani tal-enerġija rinnovabbli f'Sydney, Newcastle u Wollongong, flimkien ma' appoġġ għal żona waħda fil-Punent imbiegħed jew fil-pajjiż ta' ġewwa.",
+      "src_hash": "a2737b6f77d5"
+    },
+    "nsw.energy.lib.3": {
+      "text": "Żero nett sal-2050: il-Liberali tan-NSW żammew il-mira; in-Nazzjonali ċaħduha lejn tmiem l-2025.",
+      "src_hash": "da3c6904d8c7"
+    },
+    "nsw.energy.grn.1": {
+      "text": "Sehem pubbliku maġġoritarju f'Ausgrid u sidien oħra tan-netwerk, u sjieda pubblika maġġoritarja tat-trasmissjoni l-ġdida.",
+      "src_hash": "866a245dc7f0"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Pannelli solari u titjib fl-effiċjenza fl-akkomodazzjoni soċjali u komunitarja kollha; titwil tal-effiċjenza tal-enerġija fid-djar.",
+      "src_hash": "19db55ff927d"
+    },
+    "nsw.energy.on.1": {
+      "text": "Newman jgħid li l-faħam u n-nukleari għandhom ikunu parti mit-taħlita tal-enerġija, u li hu jospita impjant nukleari u sit tal-iskart fir-reġjun.",
+      "src_hash": "3317ef8c5b43"
+    },
+    "nsw.energy.on.2": {
+      "text": "Paġna ta' politika eqdem tal-partit: tħassar programmi ta' enerġija ħadra ta' $10 biljun u jitwarrbu $5 biljun għal ġenerazzjoni bażi tal-istat (nukleari, faħam, gass). Bla data.",
+      "src_hash": "2ace63a15515"
+    },
+    "nsw.housing.lab.1": {
+      "text": "Il-gvern jiggarantixxi sa $1 biljun ta' proġetti ġodda ta' akkomodazzjoni b'mod rotanti u jgħaġġel sa 15,000 dar tas-suq fi ħames snin (baġit 2025-26).",
+      "src_hash": "67f7e4e7a90f"
+    },
+    "nsw.housing.lab.2": {
+      "text": "In-NSW qed jitlef il-mira ta' 377,000 dar sal-2029 taħt il-ftehim nazzjonali dwar l-akkomodazzjoni (rapport tal-AAP).",
+      "src_hash": "10c6f09b32a0"
+    },
+    "nsw.housing.lib.1": {
+      "text": "Żieda fil-provvista tal-akkomodazzjoni billi titnaqqas il-burokrazija u jitbaxxew it-taxxi (dikjarazzjoni tal-partit).",
+      "src_hash": "e58f49e850b9"
+    },
+    "nsw.housing.lib.2": {
+      "text": "Jerġa' jibda mill-ewwel ir-riżonjar ta' Camellia-Rosehill (dikjarazzjoni tal-partit).",
+      "src_hash": "890c2dd1398e"
+    },
+    "nsw.housing.lib.3": {
+      "text": "Il-portafoll tad-dell tal-akkomodazzjoni u l-ippjanar mar għand Chris Rath; ġie rrappurtat mogħdija lejn approċċ «Yes In My Backyard».",
+      "src_hash": "bab34eabcd01"
+    },
+    "nsw.housing.lib.4": {
+      "text": "Jgħid li Labor huwa aktar minn 40% lura mill-miri tal-akkomodazzjoni (pretensjoni tal-partit).",
+      "src_hash": "4e0784e74a98"
+    },
+    "nsw.housing.grn.1": {
+      "text": "Paġna ta' impenji «100,000 dar ġdida» u «rivoluzzjoni tal-akkomodazzjoni»; id-dettalji ma setgħux jinġiebu.",
+      "src_hash": "129d21f2e97f"
+    },
+    "nsw.housing.grn.2": {
+      "text": "Jappoġġa Housing First u żieda fl-akkomodazzjoni pubblika u soċjali għal 10% tad-djar kollha.",
+      "src_hash": "1546e1ef54fc"
+    },
+    "nsw.housing.on.1": {
+      "text": "Newman jgħid li l-kampanja se tiffoka fuq l-ispiża tal-għajxien, il-kriżi tal-akkomodazzjoni u t-traskuraġni tar-reġjuni. Ma nstabet ebda politika speċifika dwar l-akkomodazzjoni.",
+      "src_hash": "6250150917f6"
+    },
+    "nsw.transport.lab.1": {
+      "text": "Pjan ferrovjarju tal-Kosta tan-Nofsinhar ta' $6.8 biljun jekk jerġgħu jiġu eletti: elettrifikazzjoni ta' Kiama–Bomaderry; ippjanar mill-2027, tlestija f'nofs sa tmiem is-snin 2030.",
+      "src_hash": "94e1e634e74b"
+    },
+    "nsw.transport.lab.2": {
+      "text": "Iffriżar għal sena tat-tariffi Opal (baġit 2026-27).",
+      "src_hash": "8a683de0508f"
+    },
+    "nsw.transport.lib.1": {
+      "text": "It-tweġiba tal-oppożizzjoni għall-baġit sostniet li l-infiq kapitali fuq it-trasport se jinżel b'23% f'termini reali meta mqabbel mal-2024-25 (pretensjoni tal-oppożizzjoni).",
+      "src_hash": "0209fe794f3c"
+    },
+    "nsw.transport.lib.2": {
+      "text": "Ma nstabet ebda wegħda speċifika dwar it-trasport.",
+      "src_hash": "0647baab9ba2"
+    },
+    "nsw.transport.grn.1": {
+      "text": "Trasport pubbliku b'xejn fuq l-karozzi tal-linja, ferroviji u vapuri kollha.",
+      "src_hash": "59a8309d01ae"
+    },
+    "nsw.transport.grn.2": {
+      "text": "Baġit iddedikat għat-trasport attiv, $300 miljun fis-sena u $1 biljun fl-għaxar snin għan-netwerk prinċipali tar-roti.",
+      "src_hash": "8a16137d0d4a"
+    },
+    "nsw.transport.on.1": {
+      "text": "Ma nstabet ebda politika dwar it-trasport.",
+      "src_hash": "abeaf705615b"
+    },
+    "nsw.budget.lab.1": {
+      "text": "Pjan ta' Tnaqqis tad-Dejn: $11 biljun oħra tnaqqis tad-dejn gross fl-għaxar snin li jmiss mingħajr privatizzazzjoni, bil-liġi jekk jerġgħu jiġu eletti.",
+      "src_hash": "8c5e36df1825"
+    },
+    "nsw.budget.lab.2": {
+      "text": "Il-baġit 2025-26 ipprevda dejn gross ta' $178.8 biljun sa Ġunju 2026.",
+      "src_hash": "fab7ce07cd3e"
+    },
+    "nsw.budget.lib.1": {
+      "text": "Jgħid li t-taxxi telgħu b'30% u 6,200 negozju għalqu fl-aħħar sena fiskali (pretensjoni tal-partit).",
+      "src_hash": "31d2f2bf2718"
+    },
+    "nsw.budget.lib.2": {
+      "text": "L-oppożizzjoni tgħid li Labor qatt mhu se jkollu surplus fil-baġit (pretensjoni tal-oppożizzjoni).",
+      "src_hash": "3e697f1866dd"
+    },
+    "nsw.budget.grn.1": {
+      "text": "Titneħħa l-limitu tal-pagi fis-settur pubbliku.",
+      "src_hash": "6295ad60dec8"
+    },
+    "nsw.budget.grn.2": {
+      "text": "Fil-politika tar-roti tiegħu jsemmi t-Taxxa fuq il-Profitti tal-Iżviluppaturi (Developer Profits Tax) proposta.",
+      "src_hash": "b623e2fe7706"
+    },
+    "nsw.budget.on.1": {
+      "text": "Jgħid li se jfaddal $9.2 biljun fi tliet snin billi jiffriża n-numru ta' impjegati pubbliċi u jindiċizza l-pagi.",
+      "src_hash": "a9ee04374667"
+    },
+    "nsw.budget.on.2": {
+      "text": "Titnaqqas bil-kbir it-taxxa fuq il-pagi u titneħħa għal kollox fir-reġjuni.",
+      "src_hash": "7d5099ebb637"
+    },
+    "nsw.budget.on.3": {
+      "text": "Irrifjutat li tressaq il-politiki tagħha lill-Uffiċċju tal-Baġit tal-Parlament; Labor qed jagħfas biex tagħmel dan.",
+      "src_hash": "d5df6e0e3532"
+    },
+    "nsw.services.lab.1": {
+      "text": "Il-pulizija saru l-aktar imħallsa fil-pajjiż; iż-żieda ġiet iffinanzjata b'riforma tal-assigurazzjoni tal-pulizija; 4,296 applikazzjoni biex wieħed jissieħeb mal-Pulizija tan-NSW.",
+      "src_hash": "1571ee18eab9"
+    },
+    "nsw.services.lab.2": {
+      "text": "Kura fil-livell tal-isptar id-dar għal madwar 76,000 pazjent fis-sena jekk jerġgħu jiġu eletti.",
+      "src_hash": "d5529b126f03"
+    },
+    "nsw.services.lab.3": {
+      "text": "$10.3 biljun fi finanzjament tas-saħħa fi ħames snin mal-gvern federali u 9,000 ħaddiem tas-saħħa żejjed.",
+      "src_hash": "515abf8af835"
+    },
+    "nsw.services.lab.4": {
+      "text": "Aktar minn 3,000 għalliem u persunal temporanju tat-TAFE saru permanenti.",
+      "src_hash": "e56c1d4f9338"
+    },
+    "nsw.services.lib.1": {
+      "text": "Mark Speakman għandu l-portafoll tad-dell tal-edukazzjoni. Ma nstabet ebda politika speċifika dwar il-pulizija, is-saħħa jew l-edukazzjoni.",
+      "src_hash": "4b34ab7255e8"
+    },
+    "nsw.services.grn.1": {
+      "text": "Titneħħa l-limitu tal-pagi; skejjel tal-gvern «tassew b'xejn».",
+      "src_hash": "dcd78a2cca43"
+    },
+    "nsw.services.on.1": {
+      "text": "L-iffriżar tar-reklutaġġ fis-settur pubbliku iltaqa' ma' oppożizzjoni mit-trade union tan-nurses.",
+      "src_hash": "5d844a7a310d"
+    },
+    "nsw.services.on.2": {
+      "text": "Pożizzjonijiet eqdem tal-partit: id-drittijiet tal-ġenituri fl-iskejjel u pagi tal-għalliema skont ir-rendiment (Wikipedia).",
+      "src_hash": "099aaa4c9913"
+    },
+    "nsw.other.lab.1": {
+      "text": "Ma nstabx fis-sorsi mfittxija.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.lib.1": {
+      "text": "Ma nstabx fis-sorsi mfittxija.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.grn.1": {
+      "text": "Ma nstabx fis-sorsi mfittxija.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.on.1": {
+      "text": "Paġna ta' politika eqdem tan-NSW tgħid li l-Awstraljani għandhom ikollhom prijorità fuq postijiet battala. Bla data; l-immigrazzjoni hija l-aktar kwistjoni federali.",
+      "src_hash": "62d82a8a17e7"
+    },
+    "nsw.polls.1": {
+      "text": "Labor għandu 46 mit-93 siġġu, wieħed inqas mill-maġġoranza.",
+      "src_hash": "6039917e1fe0"
+    },
+    "nsw.polls.2": {
+      "text": "Stħarriġ Resolve (Lulju 2026, skont l-AAP): Labor 29, Koalizzjoni 23, One Nation 25 fl-ewwel preferenzi.",
+      "src_hash": "8458a11e5d2f"
+    },
+    "nsw.polls.3": {
+      "text": "Stħarriġ aktar tard imsemmi mill-AAP (data mhux speċifikata): Labor 32, Koalizzjoni 25, One Nation 23.",
+      "src_hash": "7673078110de"
+    },
+    "nsw.polls.4": {
+      "text": "Sloane warbet ftehim ta' qsim tal-poter ma' One Nation.",
+      "src_hash": "933030acaf52"
+    },
+    "nsw.polls.5": {
+      "text": "Minns jgħid li jekk Labor jitlef, se jitlef kontra One Nation.",
+      "src_hash": "a6167d2b52e6"
+    }
+  }
+}

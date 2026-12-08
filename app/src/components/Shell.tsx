@@ -1,0 +1,76 @@
+import { useEffect, type ReactNode } from 'react';
+import { Platform, ScrollView, StyleSheet, View } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { A, Nav, Note, T } from '@/components/ui';
+import { LANGUAGES, SITE } from '@/content';
+import { useI18n } from '@/i18n';
+import { useTheme } from '@/theme';
+
+const WEB = Platform.OS === 'web';
+
+function LanguageSwitcher() {
+  const t = useTheme();
+  const { lang, setLang, u } = useI18n();
+  return (
+    <View style={s.lang}>
+      <label htmlFor="lang" style={{ color: t.mut, fontFamily: 'system-ui, sans-serif', fontSize: 14 }}>{u('langLabel')}</label>
+      <select
+        id="lang"
+        value={lang}
+        onChange={(e) => setLang(e.target.value)}
+        style={{ font: '15px system-ui, sans-serif', padding: '6px 10px', borderRadius: 8, border: `1px solid ${t.line}`, background: t.card, color: t.fg, maxWidth: '100%' }}
+      >
+        {LANGUAGES.map((l) => (
+          <option key={l.code} value={l.code}>{l.label}</option>
+        ))}
+      </select>
+    </View>
+  );
+}
+
+/** Shared by every page: statements, language switcher (web only) and footer. */
+export function Shell({ title, children, home }: { title: string; children: ReactNode; home?: boolean }) {
+  const t = useTheme();
+  const { u, lang, rtl, failed } = useI18n();
+  // The static HTML has the English title; this follows language changes and in-page navigation.
+  useEffect(() => {
+    if (WEB) document.title = title.replace(/[\u2068\u2069]/g, '');
+  }, [title]);
+  const body = (
+    <View style={s.page} {...(WEB ? ({ dir: rtl ? 'rtl' : 'ltr' } as object) : {})}>
+      <View role="banner">
+        <View style={s.top}>
+          {home ? <View /> : <Nav href="/au">{u('allElections')}</Nav>}
+          {WEB && <LanguageSwitcher />}
+        </View>
+        {failed && <Note colour={t.warn}><T>{u('trFailed')}</T></Note>}
+        {lang !== 'en' && <Note colour={t.warn}><T>{u('trNote')}</T></Note>}
+        <Note colour={t.warn}>
+          <T>{u('aiNotice')}</T>
+          <T>{u('digital')}</T>
+          <T>{u('purpose')}</T>
+        </Note>
+      </View>
+      <View role="main">{children}</View>
+      <View role="contentinfo" style={[s.footer, { borderColor: t.line }]}>
+        <T small muted>
+          {SITE.site_name} · {u('contact')}: <A href={`mailto:${SITE.contact_email}`}>{SITE.contact_email}</A>
+        </T>
+      </View>
+    </View>
+  );
+  // The web page scrolls the document itself, so #anchors and browser find work as usual.
+  if (WEB) return body;
+  return (
+    <SafeAreaView style={{ flex: 1, backgroundColor: t.bg }}>
+      <ScrollView>{body}</ScrollView>
+    </SafeAreaView>
+  );
+}
+
+const s = StyleSheet.create({
+  page: { width: '100%', maxWidth: 1180, alignSelf: 'center', padding: 16 },
+  top: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 8, marginBottom: 8 },
+  lang: { flexDirection: 'row', alignItems: 'center', gap: 8, maxWidth: '100%' },
+  footer: { borderTopWidth: 1, marginTop: 28, paddingTop: 12 },
+});

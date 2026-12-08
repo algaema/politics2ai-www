@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "title": "Victorian Election 2030: Party Policy Comparison",
+    "sub": "Labor, Liberal-National Coalition, Greens, One Nation. What each party took to the November 2026 election, and what has changed since. Every point carries a numbered source. Last updated 8 Dec 2026.",
+    "cdLabel": "Countdown to the next election: Saturday 30 November 2030, 8:00 am AEDT (assumed date)",
+    "termLine": "Term: 28 November 2026 to 30 November 2030 (assumed). {p}% elapsed.",
+    "polled": "Polling day has arrived or passed. Check the Victorian Electoral Commission for results.",
+    "noteB": "The Coalition formed government after the November 2026 election, so some of its entries are decisions and the rest are plans. “Campaign” marks what a party promised before that election; parties may change these positions before 2030. Statements about opponents are shown as that party’s claim. No Victorian immigration policies were found in the sources read; immigration is mainly a federal matter.",
+    "pn_lab": "Victorian Labor",
+    "pn_lib": "Liberal-National Coalition",
+    "pn_grn": "Victorian Greens",
+    "pn_on": "One Nation (Victoria)",
+    "pd_lab": "Lost government in November 2026. Leader Ben Carroll lost his seat; no successor found as at 8 December",
+    "pd_lib": "In government. Premier Jess Wilson (Liberal) and Deputy Premier Danny O’Brien (Nationals)",
+    "pd_grn": "Official opposition. Leader Ellen Sandell",
+    "pd_on": "Leader Colleen Harkin, appointed after the election",
+    "ctx": "The last Victorian election was held on 28 November 2026{1}, and counting was not finished on 8 December{2}. Victoria has fixed terms, so the next election is expected on the last Saturday in November 2030. That date is assumed, not announced; confirm it on the Victorian Electoral Commission site."
+  }
+}

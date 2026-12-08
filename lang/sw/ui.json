@@ -1,0 +1,23 @@
+{
+  "ud": "siku",
+  "uh": "saa",
+  "um": "dak.",
+  "us": "sek.",
+  "noteH": "Jinsi ya kusoma ukurasa huu.",
+  "chipAll": "Mada zote",
+  "t_energy": "Nishati na tabianchi",
+  "t_housing": "Makazi",
+  "t_transport": "Usafiri na miundombinu",
+  "t_budget": "Bajeti, deni na kodi",
+  "t_services": "Polisi, afya na elimu",
+  "t_other": "Uhamiaji na mengineyo",
+  "t_polls": "Kura za maoni na siasa",
+  "ctxH": "Mandharinyuma",
+  "refsH": "Vyanzo",
+  "refsNote": "Vichwa na viungo vya vyanzo viko kwa Kiingereza.",
+  "trNote": "Tafsiri hii imetengenezwa na Claude na haijakaguliwa na mfasiri kitaaluma. Toleo la Kiingereza ndilo rejea.",
+  "langLabel": "Lugha",
+  "aiNotice": "Maudhui yametengenezwa na AI. Yanaweza kuwa na makosa au mapungufu. Angalia vyanzo vilivyounganishwa na tume rasmi ya uchaguzi kabla ya kuyategemea.",
+  "digital": "Nyenzo hii ya uchaguzi ilitengenezwa kidijitali.",
+  "purpose": "Ulinganisho kwa ajili ya taarifa na elimu. Haukusudiwi kushawishi jinsi mtu yeyote anavyopiga kura."
+}

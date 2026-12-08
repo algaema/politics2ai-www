@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "Elezioni NSW 2027: confronto delle politiche dei partiti",
+      "src_hash": "ba17a56f618e"
+    },
+    "sub": {
+      "text": "Laburisti, Coalizione Liberale-Nazionale, Verdi, One Nation. Ogni punto riporta una fonte numerata; «non trovato» significa che le fonti consultate non lo indicavano. Ultimo aggiornamento: 3 dicembre 2026.",
+      "src_hash": "1cecdc1dc207"
+    },
+    "cdLabel": {
+      "text": "Conto alla rovescia fino al giorno del voto, sabato 13 marzo 2027 (ore 8:00, ora legale dell'Australia orientale)",
+      "src_hash": "5be36b21020e"
+    },
+    "termLine": {
+      "text": "Legislatura: dal 25 marzo 2023 al 13 marzo 2027. Trascorso: {p}%.",
+      "src_hash": "ef8c0e4bc362"
+    },
+    "polled": {
+      "text": "Il giorno del voto è arrivato o passato. Consulta i risultati sul sito della Commissione elettorale del NSW.",
+      "src_hash": "51468ec63037"
+    },
+    "noteB": {
+      "text": "Le affermazioni sugli avversari sono presentate come affermazioni del partito che le fa. Le pagine dei Verdi trovate sono per lo più senza data e alcune riportano etichette della campagna 2023: vanno intese come posizioni consolidate, non come un programma 2027 confermato. Anche la pagina programmatica di One Nation per il NSW non ha data. Prima di votare, controlla il sito di ciascun partito.",
+      "src_hash": "b1b538ba4a87"
+    },
+    "pn_lab": {
+      "text": "Laburisti del NSW",
+      "src_hash": "76912e21e676"
+    },
+    "pn_lib": {
+      "text": "Coalizione Liberale-Nazionale",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Verdi del NSW",
+      "src_hash": "af528be2ce8f"
+    },
+    "pn_on": {
+      "text": "One Nation (NSW)",
+      "src_hash": "ae317434edbc"
+    },
+    "pd_lab": {
+      "text": "Il premier Chris Minns guida un governo di minoranza",
+      "src_hash": "5c7472a1e843"
+    },
+    "pd_lib": {
+      "text": "Kellie Sloane (leader liberale e dell'opposizione) e Gurmesh Singh (leader dei Nazionali)",
+      "src_hash": "1714dbc10c51"
+    },
+    "pd_grn": {
+      "text": "Nessun leader statale unico (leadership collettiva, secondo uno studio di terzi)",
+      "src_hash": "b848e389047c"
+    },
+    "pd_on": {
+      "text": "Mike Newman, leader statale e candidato a Cessnock",
+      "src_hash": "616a0ccde2bc"
+    },
+    "ctx": {
+      "text": "Le precedenti elezioni del NSW si sono tenute il 25 marzo 2023{1}. Le prossime sono fissate per il 13 marzo 2027, anticipate di due settimane rispetto al 27 marzo previsto per evitare il fine settimana di Pasqua{2}. Questa pagina copre la legislatura tra le due date. Gli orari di voto (dalle 8:00 alle 18:00) sono quelli abituali nel NSW e qui non hanno una nota di fonte; verificali sul sito della Commissione elettorale del NSW.",
+      "src_hash": "b100bb176f74"
+    }
+  },
+  "bullets": {
+    "nsw.energy.lab.1": {
+      "text": "Programma Home Energy Saver da 557 milioni di dollari per pannelli solari sui tetti e batterie domestiche per famiglie a reddito basso e medio (bilancio 2026-27).",
+      "src_hash": "71c2d8e59e50"
+    },
+    "nsw.energy.lab.2": {
+      "text": "Userebbe le quote dello stato in Ausgrid ed Endeavour Energy per coprire gli impegni pensionistici a lungo termine, nell'ambito del suo piano sul debito.",
+      "src_hash": "5212fd581b60"
+    },
+    "nsw.energy.lab.3": {
+      "text": "Minns sostiene che il piano della Coalizione allontanerebbe gli investimenti privati; il governo afferma che entro il 2035 sono attesi 77 miliardi di dollari di investimenti privati nell'energia pulita (affermazioni del governo).",
+      "src_hash": "66df5eaf5aba"
+    },
+    "nsw.energy.lib.1": {
+      "text": "Annunciato il 24 giugno 2026: cancellare la linea di trasmissione da 500 kV prevista tra Bayswater e Walcha e ridimensionare la Zona di Energia Rinnovabile di New England. Sloane: «We wouldn't stop the REZ, but we would scale it back».",
+      "src_hash": "f6a6440d211f"
+    },
+    "nsw.energy.lib.2": {
+      "text": "Zone di energia rinnovabile urbane a Sydney, Newcastle e Wollongong, più sostegno a una zona nell'estremo ovest o nell'entroterra.",
+      "src_hash": "a2737b6f77d5"
+    },
+    "nsw.energy.lib.3": {
+      "text": "Zero emissioni nette al 2050: i Liberali del NSW hanno mantenuto l'obiettivo; i Nazionali lo hanno abbandonato alla fine del 2025.",
+      "src_hash": "da3c6904d8c7"
+    },
+    "nsw.energy.grn.1": {
+      "text": "Quota pubblica di maggioranza in Ausgrid e negli altri gestori di rete, e proprietà pubblica di maggioranza della nuova trasmissione.",
+      "src_hash": "866a245dc7f0"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Pannelli solari e interventi di efficienza su tutte le case popolari e comunitarie; piano di efficienza per le famiglie.",
+      "src_hash": "19db55ff927d"
+    },
+    "nsw.energy.on.1": {
+      "text": "Newman dice che carbone e nucleare devono far parte del mix energetico e che ospiterebbe nella regione una centrale nucleare e un deposito di scorie.",
+      "src_hash": "3317ef8c5b43"
+    },
+    "nsw.energy.on.2": {
+      "text": "Pagina programmatica più vecchia del partito: abolire 10 miliardi di dollari di programmi di energia verde e destinare 5 miliardi a una generazione di base di proprietà pubblica (nucleare, carbone, gas). Senza data.",
+      "src_hash": "2ace63a15515"
+    },
+    "nsw.housing.lab.1": {
+      "text": "Il governo garantirebbe fino a 1 miliardo di dollari di nuovi progetti abitativi in modo continuativo, anticipando fino a 15.000 case di mercato in cinque anni (bilancio 2025-26).",
+      "src_hash": "67f7e4e7a90f"
+    },
+    "nsw.housing.lab.2": {
+      "text": "Il NSW rischia di non raggiungere l'obiettivo di 377.000 abitazioni entro il 2029 previsto dall'Accordo nazionale sulla casa (rapporto AAP).",
+      "src_hash": "10c6f09b32a0"
+    },
+    "nsw.housing.lib.1": {
+      "text": "Aumentare l'offerta di case riducendo la burocrazia e abbassando le tasse (dichiarazione del partito).",
+      "src_hash": "e58f49e850b9"
+    },
+    "nsw.housing.lib.2": {
+      "text": "Riavviare subito la riqualificazione urbanistica di Camellia-Rosehill (dichiarazione del partito).",
+      "src_hash": "890c2dd1398e"
+    },
+    "nsw.housing.lib.3": {
+      "text": "Il portafoglio ombra di casa e pianificazione è passato a Chris Rath; si parla di un orientamento «Yes In My Backyard».",
+      "src_hash": "bab34eabcd01"
+    },
+    "nsw.housing.lib.4": {
+      "text": "Afferma che i Laburisti sono in ritardo di oltre il 40% sugli obiettivi abitativi (affermazione del partito).",
+      "src_hash": "4e0784e74a98"
+    },
+    "nsw.housing.grn.1": {
+      "text": "Pagina d'impegno intitolata «100.000 nuove case» e una «rivoluzione abitativa»; dettagli non reperiti.",
+      "src_hash": "129d21f2e97f"
+    },
+    "nsw.housing.grn.2": {
+      "text": "Sostiene il modello Housing First e l'aumento dell'edilizia pubblica e sociale fino al 10% di tutte le abitazioni.",
+      "src_hash": "1546e1ef54fc"
+    },
+    "nsw.housing.on.1": {
+      "text": "Newman dice che la campagna si concentrerà su costo della vita, crisi abitativa e trascuratezza delle regioni. Nessuna politica abitativa specifica trovata.",
+      "src_hash": "6250150917f6"
+    },
+    "nsw.transport.lab.1": {
+      "text": "Piano ferroviario della South Coast da 6,8 miliardi di dollari in caso di rielezione: elettrificare Kiama–Bomaderry; progettazione dal 2027, completamento a metà o fine anni 2030.",
+      "src_hash": "94e1e634e74b"
+    },
+    "nsw.transport.lab.2": {
+      "text": "Congelamento delle tariffe Opal per un anno (bilancio 2026-27).",
+      "src_hash": "8a683de0508f"
+    },
+    "nsw.transport.lib.1": {
+      "text": "La replica di bilancio dell'opposizione ha sostenuto che la spesa in conto capitale per i trasporti calerebbe del 23% in termini reali rispetto al 2024-25 (affermazione dell'opposizione).",
+      "src_hash": "0209fe794f3c"
+    },
+    "nsw.transport.lib.2": {
+      "text": "Nessun impegno specifico sui trasporti trovato.",
+      "src_hash": "0647baab9ba2"
+    },
+    "nsw.transport.grn.1": {
+      "text": "Trasporto pubblico gratuito su tutti gli autobus, treni e traghetti.",
+      "src_hash": "59a8309d01ae"
+    },
+    "nsw.transport.grn.2": {
+      "text": "Budget dedicato alla mobilità attiva di 300 milioni di dollari l'anno e 1 miliardo in dieci anni per la rete ciclabile principale.",
+      "src_hash": "8a16137d0d4a"
+    },
+    "nsw.transport.on.1": {
+      "text": "Nessuna politica sui trasporti trovata.",
+      "src_hash": "abeaf705615b"
+    },
+    "nsw.budget.lab.1": {
+      "text": "Piano di riduzione del debito: tagliare il debito lordo di altri 11 miliardi di dollari nel prossimo decennio senza privatizzare, con una legge in caso di rielezione.",
+      "src_hash": "8c5e36df1825"
+    },
+    "nsw.budget.lab.2": {
+      "text": "Il bilancio 2025-26 prevedeva un debito lordo di 178,8 miliardi di dollari a giugno 2026.",
+      "src_hash": "fab7ce07cd3e"
+    },
+    "nsw.budget.lib.1": {
+      "text": "Dice che le tasse sono aumentate del 30% e che 6.200 imprese hanno chiuso nell'ultimo anno finanziario (affermazione del partito).",
+      "src_hash": "31d2f2bf2718"
+    },
+    "nsw.budget.lib.2": {
+      "text": "L'opposizione dice che i Laburisti non otterranno mai un avanzo di bilancio (affermazione dell'opposizione).",
+      "src_hash": "3e697f1866dd"
+    },
+    "nsw.budget.grn.1": {
+      "text": "Abolire il tetto agli stipendi del settore pubblico.",
+      "src_hash": "6295ad60dec8"
+    },
+    "nsw.budget.grn.2": {
+      "text": "Cita una proposta di imposta sui profitti dei costruttori (Developer Profits Tax) nella sua politica sul ciclismo.",
+      "src_hash": "b623e2fe7706"
+    },
+    "nsw.budget.on.1": {
+      "text": "Dice che risparmierebbe 9,2 miliardi di dollari in quattro anni congelando il numero dei dipendenti pubblici e indicizzando i salari.",
+      "src_hash": "a9ee04374667"
+    },
+    "nsw.budget.on.2": {
+      "text": "Ridurre l'imposta sui salari e abolirla del tutto nelle regioni.",
+      "src_hash": "7d5099ebb637"
+    },
+    "nsw.budget.on.3": {
+      "text": "Si è rifiutato di sottoporre le proprie politiche all'Ufficio parlamentare del bilancio; i Laburisti spingono perché lo faccia.",
+      "src_hash": "d5df6e0e3532"
+    },
+    "nsw.services.lab.1": {
+      "text": "Polizia resa la meglio pagata del paese; l'aumento è finanziato riformando l'assicurazione della polizia; 4.296 domande per entrare nella Polizia del NSW.",
+      "src_hash": "1571ee18eab9"
+    },
+    "nsw.services.lab.2": {
+      "text": "Cure di livello ospedaliero a domicilio per circa 76.000 pazienti l'anno in caso di rielezione.",
+      "src_hash": "d5529b126f03"
+    },
+    "nsw.services.lab.3": {
+      "text": "10,3 miliardi di dollari per la sanità in quattro anni insieme al governo federale e 9.000 operatori sanitari in più.",
+      "src_hash": "515abf8af835"
+    },
+    "nsw.services.lab.4": {
+      "text": "Più di 3.000 docenti e addetti precari del TAFE resi stabili.",
+      "src_hash": "e56c1d4f9338"
+    },
+    "nsw.services.lib.1": {
+      "text": "Mark Speakman ha il portafoglio ombra dell'istruzione. Nessuna politica specifica su polizia, sanità o istruzione trovata.",
+      "src_hash": "4b34ab7255e8"
+    },
+    "nsw.services.grn.1": {
+      "text": "Eliminare il tetto agli stipendi; scuole pubbliche «davvero gratuite».",
+      "src_hash": "dcd78a2cca43"
+    },
+    "nsw.services.on.1": {
+      "text": "Il blocco delle assunzioni nel settore pubblico ha suscitato una sfida da parte del sindacato degli infermieri.",
+      "src_hash": "5d844a7a310d"
+    },
+    "nsw.services.on.2": {
+      "text": "Posizioni più vecchie del partito: diritti dei genitori nelle scuole e retribuzione legata al merito per gli insegnanti (Wikipedia).",
+      "src_hash": "099aaa4c9913"
+    },
+    "nsw.other.lab.1": {
+      "text": "Non trovato nelle fonti consultate.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.lib.1": {
+      "text": "Non trovato nelle fonti consultate.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.grn.1": {
+      "text": "Non trovato nelle fonti consultate.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.on.1": {
+      "text": "Una pagina programmatica più vecchia per il NSW dice che gli australiani devono avere la precedenza sui posti di lavoro vacanti. Senza data; l'immigrazione è in gran parte una materia federale.",
+      "src_hash": "62d82a8a17e7"
+    },
+    "nsw.polls.1": {
+      "text": "I Laburisti detengono 46 seggi su 93, uno in meno della maggioranza.",
+      "src_hash": "6039917e1fe0"
+    },
+    "nsw.polls.2": {
+      "text": "Sondaggio Resolve (luglio 2026, secondo AAP): Laburisti 29, Coalizione 23, One Nation 25 nel voto di lista.",
+      "src_hash": "8458a11e5d2f"
+    },
+    "nsw.polls.3": {
+      "text": "Un sondaggio successivo citato da AAP (data non indicata): Laburisti 32, Coalizione 25, One Nation 23.",
+      "src_hash": "7673078110de"
+    },
+    "nsw.polls.4": {
+      "text": "Sloane ha escluso un accordo di governo condiviso con One Nation.",
+      "src_hash": "933030acaf52"
+    },
+    "nsw.polls.5": {
+      "text": "Minns dice che, se i Laburisti perdono, perderanno contro One Nation.",
+      "src_hash": "a6167d2b52e6"
+    }
+  }
+}

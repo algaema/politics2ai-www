@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "Wybory w NSW 2027: porównanie polityki partii",
+      "src_hash": "ba17a56f618e"
+    },
+    "sub": {
+      "text": "Partia Pracy (Labor), koalicja Liberałów i Partii Narodowej, Zieloni, One Nation. Każdy punkt ma numerowane źródło; „nie znaleziono” oznacza, że przejrzane źródła tego nie podają. Ostatnia aktualizacja: 3 grudnia 2026.",
+      "src_hash": "1cecdc1dc207"
+    },
+    "cdLabel": {
+      "text": "Odliczanie do dnia głosowania, sobota 13 marca 2027 (8:00, czas letni wschodniej Australii)",
+      "src_hash": "5be36b21020e"
+    },
+    "termLine": {
+      "text": "Kadencja: 25 marca 2023 – 13 marca 2027. Upłynęło {p}%.",
+      "src_hash": "ef8c0e4bc362"
+    },
+    "polled": {
+      "text": "Dzień głosowania nadszedł lub minął. Wyniki znajdziesz w Komisji Wyborczej NSW.",
+      "src_hash": "51468ec63037"
+    },
+    "noteB": {
+      "text": "Wypowiedzi o rywalach są pokazane jako twierdzenia samej partii. Większość znalezionych stron Zielonych nie ma daty, a część nosi etykietę kampanii 2023; traktuj je jako obecną politykę, a nie potwierdzony program na 2027. Strona polityki One Nation dla NSW też nie ma daty. Przed głosowaniem sprawdź witrynę każdej partii.",
+      "src_hash": "b1b538ba4a87"
+    },
+    "pn_lab": {
+      "text": "Partia Pracy NSW",
+      "src_hash": "76912e21e676"
+    },
+    "pn_lib": {
+      "text": "Koalicja (Liberałowie i Partia Narodowa)",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Zieloni NSW",
+      "src_hash": "af528be2ce8f"
+    },
+    "pn_on": {
+      "text": "One Nation (NSW)",
+      "src_hash": "ae317434edbc"
+    },
+    "pd_lab": {
+      "text": "Chris Minns, premier stanu, kieruje rządem mniejszościowym",
+      "src_hash": "5c7472a1e843"
+    },
+    "pd_lib": {
+      "text": "Kellie Sloane (liderka Liberałów i opozycji) oraz Gurmesh Singh (lider Partii Narodowej)",
+      "src_hash": "1714dbc10c51"
+    },
+    "pd_grn": {
+      "text": "Brak jednego lidera stanowego (przywództwo kolektywne, według pracy osoby trzeciej)",
+      "src_hash": "b848e389047c"
+    },
+    "pd_on": {
+      "text": "Mike Newman, lider stanowy i kandydat w Cessnock",
+      "src_hash": "616a0ccde2bc"
+    },
+    "ctx": {
+      "text": "Poprzednie wybory w NSW odbyły się 25 marca 2023{1}. Następne wyznaczono na 13 marca 2027, dwa tygodnie wcześniej niż planowane 27 marca, aby uniknąć kolizji z weekendem wielkanocnym{2}. Ta strona obejmuje okres między tymi datami. Godziny głosowania (8:00–18:00) są w NSW typowe, a źródła tu nie podano; sprawdź w Komisji Wyborczej NSW.",
+      "src_hash": "b100bb176f74"
+    }
+  },
+  "bullets": {
+    "nsw.energy.lab.1": {
+      "text": "Program Home Energy Saver za 557 mln dol.: panele słoneczne na dachu i domowe baterie dla rodzin o niskich i średnich dochodach (budżet 2026–27).",
+      "src_hash": "71c2d8e59e50"
+    },
+    "nsw.energy.lab.2": {
+      "text": "Wykorzystuje udziały stanu w Ausgrid i Endeavour Energy na długoterminowe zobowiązania emerytalne w ramach planu dotyczącego długu.",
+      "src_hash": "5212fd581b60"
+    },
+    "nsw.energy.lab.3": {
+      "text": "Minns mówi, że plan koalicji odstraszy prywatne inwestycje; rząd oczekuje ok. 77 mld dol. prywatnych inwestycji w czystą energię do 2035 (twierdzenia rządu).",
+      "src_hash": "66df5eaf5aba"
+    },
+    "nsw.energy.lib.1": {
+      "text": "Ogłoszone 24 czerwca 2026: anulowanie planowanej linii 500 kV z Bayswater do Walcha i zmniejszenie strefy energii odnawialnej New England. Sloane: «We wouldn't stop the REZ, but we would scale it back».",
+      "src_hash": "f6a6440d211f"
+    },
+    "nsw.energy.lib.2": {
+      "text": "Miejskie strefy energii odnawialnej w Sydney, Newcastle i Wollongong oraz poparcie dla jednej strefy na dalekim zachodzie lub w głębi lądu.",
+      "src_hash": "a2737b6f77d5"
+    },
+    "nsw.energy.lib.3": {
+      "text": "Zero netto do 2050: liberałowie z NSW zachowali cel; Partia Narodowa porzuciła go pod koniec 2025.",
+      "src_hash": "da3c6904d8c7"
+    },
+    "nsw.energy.grn.1": {
+      "text": "Większościowy udział publiczny w Ausgrid i u innych właścicieli sieci oraz większościowa własność publiczna nowych linii przesyłowych.",
+      "src_hash": "866a245dc7f0"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Panele słoneczne i poprawa efektywności we wszystkich mieszkaniach socjalnych i komunalnych; rozszerzenie programu efektywności energetycznej domów.",
+      "src_hash": "19db55ff927d"
+    },
+    "nsw.energy.on.1": {
+      "text": "Newman mówi, że węgiel i energia jądrowa powinny być częścią miksu, a on przyjmie w regionie elektrownię jądrową i składowisko odpadów.",
+      "src_hash": "3317ef8c5b43"
+    },
+    "nsw.energy.on.2": {
+      "text": "Starsza strona polityki partii: skasować zielone programy energetyczne za 10 mld dol. i przeznaczyć 5 mld na państwową generację bazową (atom, węgiel, gaz). Bez daty.",
+      "src_hash": "2ace63a15515"
+    },
+    "nsw.housing.lab.1": {
+      "text": "Rząd poręczy do 1 mld dol. nowych projektów mieszkaniowych w trybie odnawialnym i przyspieszy do 15 000 domów rynkowych w pięć lat (budżet 2025–26).",
+      "src_hash": "67f7e4e7a90f"
+    },
+    "nsw.housing.lab.2": {
+      "text": "NSW zmierza do niewykonania celu 377 000 domów do 2029 w ramach krajowego porozumienia mieszkaniowego (doniesienie AAP).",
+      "src_hash": "10c6f09b32a0"
+    },
+    "nsw.housing.lib.1": {
+      "text": "Zwiększyć podaż mieszkań przez ograniczenie biurokracji i obniżenie podatków (oświadczenie partii).",
+      "src_hash": "e58f49e850b9"
+    },
+    "nsw.housing.lib.2": {
+      "text": "Natychmiast wznowić zmianę przeznaczenia terenu Camellia-Rosehill (oświadczenie partii).",
+      "src_hash": "890c2dd1398e"
+    },
+    "nsw.housing.lib.3": {
+      "text": "Cieniowy resort mieszkalnictwa i planowania przejął Chris Rath; zgłaszano zwrot ku podejściu „Yes In My Backyard”.",
+      "src_hash": "bab34eabcd01"
+    },
+    "nsw.housing.lib.4": {
+      "text": "Mówi, że Partia Pracy ma ponad 40% zaległości w celach mieszkaniowych (twierdzenie partii).",
+      "src_hash": "4e0784e74a98"
+    },
+    "nsw.housing.grn.1": {
+      "text": "Strona zobowiązań „100 000 nowych domów” i „rewolucja mieszkaniowa”; szczegółów nie udało się uzyskać.",
+      "src_hash": "129d21f2e97f"
+    },
+    "nsw.housing.grn.2": {
+      "text": "Popiera Housing First i zwiększenie mieszkań publicznych i socjalnych do 10% wszystkich domów.",
+      "src_hash": "1546e1ef54fc"
+    },
+    "nsw.housing.on.1": {
+      "text": "Newman mówi, że kampania skupi się na kosztach życia, kryzysie mieszkaniowym i zaniedbywaniu regionów. Nie znaleziono konkretnej polityki mieszkaniowej.",
+      "src_hash": "6250150917f6"
+    },
+    "nsw.transport.lab.1": {
+      "text": "Plan kolei Południowego Wybrzeża za 6,8 mld dol. w razie reelekcji: elektryfikacja Kiama–Bomaderry; planowanie od 2027, ukończenie w połowie–końcu lat 30.",
+      "src_hash": "94e1e634e74b"
+    },
+    "nsw.transport.lab.2": {
+      "text": "Roczne zamrożenie opłat Opal (budżet 2026–27).",
+      "src_hash": "8a683de0508f"
+    },
+    "nsw.transport.lib.1": {
+      "text": "Odpowiedź opozycji na budżet twierdziła, że nakłady kapitałowe na transport spadną realnie o 23% względem 2024–25 (twierdzenie opozycji).",
+      "src_hash": "0209fe794f3c"
+    },
+    "nsw.transport.lib.2": {
+      "text": "Nie znaleziono konkretnego zobowiązania dotyczącego transportu.",
+      "src_hash": "0647baab9ba2"
+    },
+    "nsw.transport.grn.1": {
+      "text": "Bezpłatny transport publiczny we wszystkich autobusach, pociągach i promach.",
+      "src_hash": "59a8309d01ae"
+    },
+    "nsw.transport.grn.2": {
+      "text": "Dedykowany budżet na transport aktywny: 300 mln dol. rocznie i 1 mld dol. w dziesięć lat na główną sieć rowerową.",
+      "src_hash": "8a16137d0d4a"
+    },
+    "nsw.transport.on.1": {
+      "text": "Nie znaleziono polityki transportowej.",
+      "src_hash": "abeaf705615b"
+    },
+    "nsw.budget.lab.1": {
+      "text": "Plan redukcji długu: kolejne 11 mld dol. redukcji długu brutto w następnej dekadzie bez prywatyzacji, zapisane w ustawie w razie reelekcji.",
+      "src_hash": "8c5e36df1825"
+    },
+    "nsw.budget.lab.2": {
+      "text": "Budżet 2025–26 prognozował dług brutto na 178,8 mld dol. do czerwca 2026.",
+      "src_hash": "fab7ce07cd3e"
+    },
+    "nsw.budget.lib.1": {
+      "text": "Mówi, że podatki wzrosły o 30%, a w ostatnim roku finansowym zamknęło się 6 200 firm (twierdzenie partii).",
+      "src_hash": "31d2f2bf2718"
+    },
+    "nsw.budget.lib.2": {
+      "text": "Opozycja mówi, że Partia Pracy nigdy nie osiągnie nadwyżki budżetowej (twierdzenie opozycji).",
+      "src_hash": "3e697f1866dd"
+    },
+    "nsw.budget.grn.1": {
+      "text": "Zlikwidować limit płac w sektorze publicznym.",
+      "src_hash": "6295ad60dec8"
+    },
+    "nsw.budget.grn.2": {
+      "text": "W polityce rowerowej wspomina o proponowanym podatku od zysków deweloperów (Developer Profits Tax).",
+      "src_hash": "b623e2fe7706"
+    },
+    "nsw.budget.on.1": {
+      "text": "Mówi, że zaoszczędzi 9,2 mld dol. w cztery lata, zamrażając liczbę urzędników i indeksując pensje.",
+      "src_hash": "a9ee04374667"
+    },
+    "nsw.budget.on.2": {
+      "text": "Mocno obniżyć podatek od wynagrodzeń i całkowicie znieść go w regionach.",
+      "src_hash": "7d5099ebb637"
+    },
+    "nsw.budget.on.3": {
+      "text": "Odmówiła przekazania swoich polityk Parlamentarnemu Biuru Budżetowemu; Partia Pracy naciska w tej sprawie.",
+      "src_hash": "d5df6e0e3532"
+    },
+    "nsw.services.lab.1": {
+      "text": "Policja stała się najlepiej opłacaną w kraju; podwyżkę sfinansowano reformą ubezpieczeń policji; 4 296 zgłoszeń do policji NSW.",
+      "src_hash": "1571ee18eab9"
+    },
+    "nsw.services.lab.2": {
+      "text": "Opieka na poziomie szpitalnym w domu dla ok. 76 000 pacjentów rocznie w razie reelekcji.",
+      "src_hash": "d5529b126f03"
+    },
+    "nsw.services.lab.3": {
+      "text": "10,3 mld dol. na zdrowie w cztery lata wraz z rządem federalnym i 9 000 dodatkowych pracowników ochrony zdrowia.",
+      "src_hash": "515abf8af835"
+    },
+    "nsw.services.lab.4": {
+      "text": "Ponad 3 000 tymczasowych nauczycieli i pracowników TAFE przeszło na stałe etaty.",
+      "src_hash": "e56c1d4f9338"
+    },
+    "nsw.services.lib.1": {
+      "text": "Cieniowy resort edukacji ma Mark Speakman. Nie znaleziono konkretnej polityki dotyczącej policji, zdrowia ani edukacji.",
+      "src_hash": "4b34ab7255e8"
+    },
+    "nsw.services.grn.1": {
+      "text": "Zlikwidować limit płac; szkoły publiczne „naprawdę bezpłatne”.",
+      "src_hash": "dcd78a2cca43"
+    },
+    "nsw.services.on.1": {
+      "text": "Zamrożenie zatrudnienia w sektorze publicznym napotkało sprzeciw związku pielęgniarek.",
+      "src_hash": "5d844a7a310d"
+    },
+    "nsw.services.on.2": {
+      "text": "Starsze stanowiska partii: prawa rodziców w szkołach i płace nauczycieli oparte na wynikach (Wikipedia).",
+      "src_hash": "099aaa4c9913"
+    },
+    "nsw.other.lab.1": {
+      "text": "Nie znaleziono w przejrzanych źródłach.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.lib.1": {
+      "text": "Nie znaleziono w przejrzanych źródłach.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.grn.1": {
+      "text": "Nie znaleziono w przejrzanych źródłach.",
+      "src_hash": "4fe4db624290"
+    },
+    "nsw.other.on.1": {
+      "text": "Starsza strona polityki NSW mówi, że Australijczycy powinni mieć pierwszeństwo przy wolnych miejscach pracy. Bez daty; imigracja to głównie sprawa federalna.",
+      "src_hash": "62d82a8a17e7"
+    },
+    "nsw.polls.1": {
+      "text": "Partia Pracy ma 46 z 93 mandatów, o jeden mniej niż większość.",
+      "src_hash": "6039917e1fe0"
+    },
+    "nsw.polls.2": {
+      "text": "Sondaż Resolve (lipiec 2026, wg AAP): Praca 29, koalicja 23, One Nation 25 w pierwszych preferencjach.",
+      "src_hash": "8458a11e5d2f"
+    },
+    "nsw.polls.3": {
+      "text": "Późniejszy sondaż przywołany przez AAP (bez daty): Praca 32, koalicja 25, One Nation 23.",
+      "src_hash": "7673078110de"
+    },
+    "nsw.polls.4": {
+      "text": "Sloane odrzuciła umowę o podziale władzy z One Nation.",
+      "src_hash": "933030acaf52"
+    },
+    "nsw.polls.5": {
+      "text": "Minns mówi, że jeśli Partia Pracy przegra, to przegra z One Nation.",
+      "src_hash": "a6167d2b52e6"
+    }
+  }
+}
