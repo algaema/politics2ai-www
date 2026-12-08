@@ -47,5 +47,11 @@
   "contact": "Contact",
   "notFound": "Page not found",
   "trFailed": "Translation could not be loaded. Showing English.",
-  "partial": "This comparison has not been translated yet, so most of this page is in English."
+  "partial": "This comparison has not been translated yet, so most of this page is in English.",
+  "orderNote": "Parties are shown in a fixed default order. The order is not a ranking and is not intended to influence how anyone votes. You can change it below.",
+  "orderLabel": "Party order",
+  "shuffle": "Shuffle",
+  "orderDefault": "Default order",
+  "moveEarlier": "Move {p} earlier",
+  "moveLater": "Move {p} later"
 }

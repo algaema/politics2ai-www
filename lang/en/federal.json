@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "title": "Australian Federal Election: Party Policy Comparison",
+    "sub": "Labor, Liberal-National Coalition, Greens, One Nation. What each party has done or proposed since the May 2025 election. Every point carries a numbered source. Last updated 9 Dec 2026.",
+    "notice": "No federal election has been called. Labor's entries are government decisions or budget measures; the other parties' entries are proposals and platform positions, and may change before the next election.",
+    "cdLabel": "No date has been set for the next federal election, so there is no countdown.",
+    "termLine": "",
+    "polled": "",
+    "noteB": "Labor is in government, so its entries are decisions and budget measures; the other entries are proposals. “Platform” marks a party's standing policy rather than a recent announcement. Statements about costs or effects are shown as that party's claim. One Nation's entries come from a summary of a June 2026 speech by Pauline Hanson, because the party's own website refused automated access.",
+    "pn_lab": "Australian Labor Party",
+    "pn_lib": "Liberal-National Coalition",
+    "pn_grn": "Australian Greens",
+    "pn_on": "Pauline Hanson's One Nation",
+    "pd_lab": "In government. Re-elected at the 3 May 2025 election. Prime Minister Anthony Albanese",
+    "pd_lib": "Opposition. Liberal leader Angus Taylor; Nationals leader Matt Canavan",
+    "pd_grn": "Leader David Shoebridge (since 30 September 2026)",
+    "pd_on": "Leader Pauline Hanson",
+    "ctx": "The last federal election was held on 3 May 2025{1}. Federal elections have no fixed date; the Parliamentary Library gives 20 May 2028 as the latest date for a combined House and half-Senate election{2}."
+  }
+}

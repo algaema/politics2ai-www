@@ -523,5 +523,152 @@
     "published": null,
     "retrieved_at": "2026-12-09",
     "archived_url": null
+  },
+  "fed.pmHomes": {
+    "title": "Prime Minister of Australia: More homes and a fair go for first home buyers (12 May 2026; government statement)",
+    "url": "https://www.pm.gov.au/media/more-homes-and-fair-go-first-home-buyers",
+    "published": "2026-05-12",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.budWiki": {
+    "title": "Wikipedia: 2026 Australian federal budget (secondary)",
+    "url": "https://en.wikipedia.org/wiki/2026_Australian_federal_budget",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.gasWiki": {
+    "title": "Wikipedia: Domestic Gas Reservation Scheme Australia 2027 (secondary)",
+    "url": "https://en.wikipedia.org/wiki/Domestic_Gas_Reservation_Scheme_Australia_2027",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.aapWar": {
+    "title": "AAP: Labor tucks away $77b war chest for further tax cuts (May 2026)",
+    "url": "https://aapnews.aap.com.au/news/chalmers-puckers-up-for-fight-over-investor-tax-stings",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.abcRepeal": {
+    "title": "ABC News: Coalition will repeal Labor's property tax changes and spend $22b on income tax cuts (15 May 2026)",
+    "url": "https://www.abc.net.au/news/2026-05-15/coalition-to-repeal-labor-property-tax-changes/106681866",
+    "published": "2026-05-15",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.abcLive": {
+    "title": "ABC News: Taylor details plans to cut migration, scrap net zero and tackle bracket creep, live blog (14 May 2026)",
+    "url": "https://www.abc.net.au/news/2026-05-14/federal-politics-live-blog-budget-reaction/106676514",
+    "published": "2026-05-14",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.adviser": {
+    "title": "The Adviser: Coalition vows to scrap housing tax reforms and limit migration to supply (15 May 2026)",
+    "url": "https://www.theadviser.com.au/borrower/48439-coalition-vows-to-scrap-housing-tax-reforms-and-limit-migration-to-supply",
+    "published": "2026-05-15",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.barton": {
+    "title": "Barton Deakin: 2026 Budget in Reply brief (15 May 2026; consultancy summary)",
+    "url": "https://bartondeakin.com/briefs/barton-deakin-brief-2026-budget-in-reply-a-coalition-vision-for-a-fairer-freer-and-better-australia/",
+    "published": "2026-05-15",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.grnClimate": {
+    "title": "Australian Greens: Climate change and energy policy (party platform, amended June 2026)",
+    "url": "https://greens.org.au/policies/climate-change-and-energy",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.grnHousing": {
+    "title": "Australian Greens: Housing and homelessness policy (party platform)",
+    "url": "https://greens.org.au/policies/housing-and-homelessness",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.grnHealth": {
+    "title": "Australian Greens: Health policy (party platform)",
+    "url": "https://greens.org.au/policies/health",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.grnImm": {
+    "title": "Australian Greens: Immigration and refugees policy (party platform)",
+    "url": "https://greens.org.au/policies/immigration-and-refugees",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.grnTax33": {
+    "title": "Australian Greens: Greens call on Labor to axe $33b in property baron tax handouts (13 Jun 2026; party statement)",
+    "url": "https://greens.org.au/news/media-release/greens-call-labor-axe-33b-property-baron-tax-handouts-deliver-relief-households",
+    "published": "2026-06-13",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.grnTaxPkg": {
+    "title": "Australian Greens: Greens will support amended tax package to pass parliament (23 Jun 2026; party statement)",
+    "url": "https://greens.org.au/news/media-release/greens-will-support-amended-tax-package-pass-parliament-close-loophole-self",
+    "published": "2026-06-23",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.tdaON": {
+    "title": "The Daily Aus: What are One Nation's policies? Pauline Hanson's speech explained (22 Jun 2026)",
+    "url": "https://www.thedailyaus.com.au/politics/one-nation-policies",
+    "published": "2026-06-22",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.tdaShoe": {
+    "title": "The Daily Aus: David Shoebridge named new Greens leader after Waters exit (30 Sep 2026)",
+    "url": "https://www.thedailyaus.com.au/politics/david-shoebridge-new-greens-leader-30-09-2026",
+    "published": "2026-09-30",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.convAug": {
+    "title": "The Conversation: Newspoll has combined right vote down, but Albanese's ratings slump (10 Aug 2026)",
+    "url": "https://theconversation.com/newspoll-has-combined-right-vote-down-but-albaneses-ratings-slump-289307",
+    "published": "2026-08-10",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.convNov": {
+    "title": "The Conversation: Albanese's ratings plunge to new low in Newspoll (22 Nov 2026)",
+    "url": "https://theconversation.com/albaneses-ratings-plunge-to-new-low-in-newspoll-victorian-coalition-set-to-win-election-297157",
+    "published": "2026-11-22",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.wiki2025": {
+    "title": "Wikipedia: 2025 Australian federal election (secondary; seat results)",
+    "url": "https://en.wikipedia.org/wiki/2025_Australian_federal_election",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.taylorWiki": {
+    "title": "Wikipedia: Angus Taylor (secondary; leader since February 2026)",
+    "url": "https://en.wikipedia.org/wiki/Angus_Taylor_(politician)",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "fed.aph": {
+    "title": "Parliamentary Library: When is the next federal election? (latest possible dates)",
+    "url": "https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Research/FlagPost/2025/August/When_is_the_next_federal_election",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
   }
 }
