@@ -47,6 +47,7 @@ export function Shell({ title, children, home }: { title: string; children: Reac
         {lang !== 'en' && <Note colour={t.warn}><T>{u('trNote')}</T></Note>}
         <Note colour={t.warn}>
           <T>{u('aiNotice')}</T>
+          <T>{u('sourceGap')}</T>
           <T>{u('digital')}</T>
           <T>{u('purpose')}</T>
         </Note>

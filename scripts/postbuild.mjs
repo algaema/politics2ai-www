@@ -20,7 +20,7 @@ const text = (f) => fs.readFileSync(file(f), 'utf8');
 for (const f of [hubPage, ...loadElections().map((e) => `au/${e.id}.html`), '404.html']) {
   if (!f || !pages.includes(f)) { errors.push(`missing page ${f ?? '/au'}`); continue; }
   const html = text(f);
-  for (const k of ['aiNotice', 'digital', 'purpose']) if (!html.includes(ui[k])) errors.push(`${f}: ${k} is not in the static HTML`);
+  for (const k of ['aiNotice', 'sourceGap', 'digital', 'purpose']) if (!html.includes(ui[k])) errors.push(`${f}: ${k} is not in the static HTML`);
   if ((html.match(/<title[ >]/g) ?? []).length !== 1) errors.push(`${f}: needs exactly one <title>`);
   if (f !== '404.html' && !html.includes('property="og:title"')) errors.push(`${f}: no Open Graph title`);
 }
