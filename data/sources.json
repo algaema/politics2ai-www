@@ -677,5 +677,96 @@
     "published": null,
     "retrieved_at": "2026-12-09",
     "archived_url": null
+  },
+  "qld.premierBudget": {
+    "title": "Premier of Queensland: Lower debt, no new or increased taxes and relief you can rely on (23 Jun 2026)",
+    "url": "https://thepremier.qld.gov.au/news-and-updates/lower-debt-no-new-or-increased-taxes-and-relief-you-can-rely-on.aspx",
+    "published": "2026-06-23",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "qld.rsmBudget": {
+    "title": "RSM Australia: Queensland State Budget 2026-27",
+    "url": "https://www.rsm.global/australia/insights/qld-state-budget-2026-27",
+    "published": "2026-06-26",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "qld.wiki58": {
+    "title": "Wikipedia: 58th Parliament of Queensland (last edited 5 Nov 2026)",
+    "url": "https://en.wikipedia.org/wiki/58th_Parliament_of_Queensland",
+    "published": "2026-11-05",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "qld.wiki2024": {
+    "title": "Wikipedia: 2024 Queensland state election",
+    "url": "https://en.wikipedia.org/wiki/2024_Queensland_state_election",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "qld.milesWiki": {
+    "title": "Wikipedia: Steven Miles and Leader of the Opposition (Queensland)",
+    "url": "https://en.wikipedia.org/wiki/Steven_Miles",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "qld.grnHousing": {
+    "title": "Queensland Greens: Cheaper rents and mortgages",
+    "url": "https://greens.org.au/qld/housing",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "qld.grnRent": {
+    "title": "Queensland Greens: Freeze rents and guarantee lease renewals",
+    "url": "https://greens.org.au/qld/rent-freeze",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "qld.berkCol": {
+    "title": "Michael Berkman MP: Tackling the cost of living",
+    "url": "https://www.michaelberkman.com.au/costofliving",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "qld.berkOly": {
+    "title": "Michael Berkman MP: Olympics for the People (2026 consultation)",
+    "url": "https://www.michaelberkman.com.au/olympics",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "qld.berkAir": {
+    "title": "Michael Berkman MP: Buy back the AirTrain (bill introduced August 2026)",
+    "url": "https://www.michaelberkman.com.au/airtrain",
+    "published": null,
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "qld.pbSep": {
+    "title": "Poll Bludger: DemosAU: 56-44 to LNP in Queensland (8 Sep 2026)",
+    "url": "https://www.pollbludger.net/2026/09/08/demosau-56-44-to-lnp-in-queensland/",
+    "published": "2026-09-08",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "qld.pbJun": {
+    "title": "Poll Bludger: DemosAU: LNP 34, Labor 25, One Nation 24 in Queensland (9 Jun 2026)",
+    "url": "https://www.pollbludger.net/2026/06/09/demosau-lnp-34-labor-25-one-nation-24-in-queensland/",
+    "published": "2026-06-09",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
+  },
+  "qld.pbApr": {
+    "title": "Poll Bludger: Resolve Strategic: LNP 30, Labor 28, One Nation 17 in Queensland (23 Apr 2026)",
+    "url": "https://www.pollbludger.net/2026/04/23/resolve-strategic-lnp-30-labor-28-one-nation-17-in-queensland/",
+    "published": "2026-04-23",
+    "retrieved_at": "2026-12-09",
+    "archived_url": null
   }
 }
