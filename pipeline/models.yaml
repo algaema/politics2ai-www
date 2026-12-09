@@ -1,0 +1,17 @@
+# Which model each stage uses, per provider. Values are LiteLLM model strings: change them here, not in code.
+# Providers other than claude are added when their dataset is switched on; a missing entry is an error, never a silent fallback.
+# Verifiers must never come from the author's provider (handover section 5): `verifiers` lists who checks whom.
+providers:
+  claude:
+    research: anthropic/claude-sonnet-5-5
+    verify: anthropic/claude-sonnet-5-5
+    write: anthropic/claude-haiku-5-5
+    translate: anthropic/claude-haiku-5-5
+verifiers:
+  claude: []        # add the other providers' names here once their models are set above
+limits:
+  max_usd_per_run: 5.00     # the run stops (fails closed) when the estimated cost reaches this
+  max_output_tokens: 4000   # per call
+  timeout_seconds: 120
+  unpriced_call_usd: 0.25   # counted per call when LiteLLM cannot price a model, so the cap still works
+  retries: 2

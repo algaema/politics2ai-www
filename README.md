@@ -46,3 +46,15 @@ Bullet IDs are permanent: they are used in shared links and will be used for com
 ## Licence
 
 Code: MIT (`LICENSE`). Content in `data/` and `lang/`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Research pipeline (`pipeline/`)
+
+Python, run by GitHub Actions (not yet wired up). The first piece is the model gateway and the extraction step of the researcher agent.
+
+- `pipeline/models.yaml`: the LiteLLM model string for each provider and stage, the cost cap and the verifier panel. Change models here, not in code.
+- `pipeline/gateway.py`: every model call goes through here. It stops the run when the cost cap is reached (an unpriced model counts a flat amount, so the cap still works) and never reads or stores API keys: LiteLLM takes them from the usual environment variables. Set `LITELLM_API_BASE` to go through a LiteLLM proxy instead.
+- `pipeline/extract.py`: one election, one party, one topic. The model sees only source text that was already fetched, labelled as untrusted data, and has no tools. Its reply is checked, then written in the published bullet schema; an empty or rejected result becomes a `not_found` bullet.
+- `pipeline/checks.py`: no-AI checks. Every number in a bullet must appear in a cited source, and quotations must be exact and at most 15 words.
+- `python -m pipeline.run --election qld --party lab --topic housing --sources sources.json --dry-run` prints the model and the exact messages without sending anything.
+
+Tests (`python3 -m pytest -q pipeline`) use a fake model, so they need no network and no keys.

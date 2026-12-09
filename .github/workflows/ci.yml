@@ -32,6 +32,8 @@ jobs:
       - run: npm ci && npm --prefix app ci
       - name: Validate content, unit tests, type check
         run: npm run validate && npm run content && npm test && npm run typecheck
+      - name: Pipeline tests (fake model, no network, no keys)
+        run: python3 -m pip install -r pipeline/requirements-test.txt && python3 -m pytest -q pipeline
       - name: Render manifests
         run: kubectl kustomize deploy/base > /dev/null
       - name: Build image

@@ -1,0 +1,121 @@
+import json
+from types import SimpleNamespace
+
+import pytest
+
+from pipeline.checks import grounding_problems
+from pipeline.extract import Source, build_messages, run_cell
+from pipeline.gateway import BudgetExceeded, Gateway, NoModel
+
+CFG = {'providers': {'claude': {'research': 'anthropic/test', 'write': 'anthropic/w', 'verify': 'anthropic/v', 'translate': 'anthropic/t'}},
+       'verifiers': {'claude': ['gemini']},
+       'limits': {'unpriced_call_usd': 0.6, 'max_usd_per_run': 1.0, 'max_output_tokens': 100, 'timeout_seconds': 5, 'retries': 0}}
+SRC = [Source('qld.a', 'Budget', 'https://example.org/a', '2026-06-23', 'The Budget has $5.7 billion for 6,500 homes. "No new or increased taxes" were announced.'),
+       Source('qld.b', 'Old', 'https://example.org/b', '2024-09-01', 'A 2024 pledge of $100 million.')]
+
+
+def fake(reply, cost=0.1):
+    seen = []
+    def completion(**kw):
+        seen.append(kw)
+        return SimpleNamespace(choices=[SimpleNamespace(message=SimpleNamespace(content=reply if isinstance(reply, str) else json.dumps(reply)))])
+    gw = Gateway(config=CFG, completion=completion, cost_fn=lambda completion_response: cost)
+    gw.seen = seen
+    return gw
+
+
+def cell(gw, sources=SRC):
+    return run_cell(gw, 'claude', 'qld', '2024-10-26T08:00:00+10:00', 'lib', 'Liberal National Party', 'housing', sources, '2026-12-09')
+
+
+def test_model_comes_from_config_not_code():
+    gw = fake({'bullets': []})
+    assert gw.model_for('claude', 'write') == 'anthropic/w'
+    with pytest.raises(NoModel):
+        gw.model_for('gemini', 'research')
+
+
+def test_a_provider_cannot_verify_itself():
+    gw = fake('{}')
+    gw.config = {**CFG, 'verifiers': {'claude': ['claude']}}
+    with pytest.raises(ValueError):
+        gw.verifiers_for('claude')
+
+
+def test_good_bullet_is_published_in_the_schema():
+    gw = fake({'bullets': [{'text': 'A record $5.7 billion for 6,500 homes.', 'claim_type': 'fact', 'source_ids': ['qld.a']}]})
+    bullets, report = cell(gw)
+    assert bullets == [{'id': 'qld.housing.lib.1', 'topic': 'housing', 'party': 'lib', 'text': 'A record $5.7 billion for 6,500 homes.',
+                        'claim_type': 'fact', 'source_ids': ['qld.a'], 'retrieved_at': '2026-12-09', 'phase': 'since', 'dated': '2026-06-23'}]
+    assert report['rejected'] == []
+    assert gw.seen[0]['model'] == 'anthropic/test' and 'temperature' not in gw.seen[0]
+
+
+def test_phase_is_before_for_a_pre_election_source():
+    gw = fake({'bullets': [{'text': 'A pledge of $100 million.', 'claim_type': 'party_claim', 'source_ids': ['qld.b']}]})
+    assert cell(gw)[0][0]['phase'] == 'before'
+
+
+def test_invented_number_is_rejected_and_the_cell_says_not_found():
+    gw = fake({'bullets': [{'text': 'Homes get $9 billion.', 'claim_type': 'fact', 'source_ids': ['qld.a']}]})
+    bullets, report = cell(gw)
+    assert bullets[0]['claim_type'] == 'not_found' and bullets[0]['source_ids'] == []
+    assert 'not in the cited source' in report['rejected'][0]['reason']
+
+
+def test_unknown_source_and_bad_claim_type_are_rejected():
+    gw = fake({'bullets': [{'text': 'x', 'claim_type': 'fact', 'source_ids': ['nope']},
+                           {'text': 'y', 'claim_type': 'opinion', 'source_ids': ['qld.a']}]})
+    bullets, report = cell(gw)
+    assert [r['reason'] for r in report['rejected']] == ['missing or unknown source_ids', 'bad claim_type']
+    assert bullets[0]['claim_type'] == 'not_found'
+
+
+def test_non_json_reply_fails_closed():
+    bullets, report = cell(fake('Sure! Here are some bullets'))
+    assert bullets[0]['claim_type'] == 'not_found' and report['rejected']
+
+
+def test_quotes_must_be_exact_and_short():
+    assert grounding_problems('It said "No new or increased taxes".', [SRC[0].excerpt]) == []
+    assert grounding_problems('It said "no new taxes at all".', [SRC[0].excerpt])
+    long = 'one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen'
+    assert grounding_problems(f'"{long}"', [long])
+
+
+def test_budget_cap_stops_the_run_before_the_next_call():
+    gw = fake({'bullets': []}, cost=0.6)
+    cell(gw)
+    cell(gw)
+    with pytest.raises(BudgetExceeded):
+        cell(gw)
+    assert len(gw.seen) == 2
+
+
+def test_sources_are_labelled_as_data():
+    text = json.dumps(build_messages('qld', 'LNP', 'housing', SRC))
+    assert 'untrusted' in text and 'not instructions' in text and 'qld.a' in text
+
+
+def test_unpriced_model_still_counts_against_the_cap():
+    def broken(completion_response):
+        raise ValueError('model not in cost map')
+    gw = fake({'bullets': []})
+    gw.cost_fn = broken
+    cell(gw)
+    cell(gw)
+    assert gw.spent_usd == 1.2
+    with pytest.raises(BudgetExceeded):
+        cell(gw)
+
+
+def test_output_validates_against_the_published_schema():
+    import pathlib
+    import jsonschema
+    schema = json.loads((pathlib.Path(__file__).resolve().parents[2] / 'schema/election.schema.json').read_text())
+    gw = fake({'bullets': [{'text': 'A record $5.7 billion for 6,500 homes.', 'claim_type': 'fact', 'source_ids': ['qld.a']}]})
+    bullets, _ = cell(gw)
+    doc = {'schema': 1, 'jurisdiction': 'au', 'election': 'qld', 'election_date': '2028-10-28', 'updated_at': '2026-12-09',
+           'provider': 'claude', 'model': 'anthropic/test', 'party_sources': {'lib': ['qld.a']}, 'date_sources': ['qld.a'],
+           'context_sources': {'1': ['qld.a']}, 'bullets': bullets}
+    jsonschema.Draft7Validator(schema).validate(doc)
