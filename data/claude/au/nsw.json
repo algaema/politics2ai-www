@@ -44,7 +44,9 @@
       "source_ids": [
         "nsw.hes"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-06-24"
     },
     {
       "id": "nsw.energy.lab.2",
@@ -55,7 +57,9 @@
       "source_ids": [
         "nsw.debt"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-10-16"
     },
     {
       "id": "nsw.energy.lab.3",
@@ -66,7 +70,9 @@
       "source_ids": [
         "nsw.hesB"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-06-24"
     },
     {
       "id": "nsw.energy.lib.1",
@@ -77,7 +83,9 @@
       "source_ids": [
         "nsw.netimes"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-06-24"
     },
     {
       "id": "nsw.energy.lib.2",
@@ -89,7 +97,9 @@
         "nsw.renew",
         "nsw.urbanRez"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-06-24"
     },
     {
       "id": "nsw.energy.lib.3",
@@ -101,7 +111,9 @@
         "nsw.nz",
         "nsw.nzNat"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2025-11-29"
     },
     {
       "id": "nsw.energy.grn.1",
@@ -112,7 +124,9 @@
       "source_ids": [
         "nsw.grnEn"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.energy.grn.2",
@@ -123,7 +137,9 @@
       "source_ids": [
         "nsw.grnEn"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.energy.on.1",
@@ -134,7 +150,9 @@
       "source_ids": [
         "nsw.onCoal"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-08-28"
     },
     {
       "id": "nsw.energy.on.2",
@@ -145,7 +163,9 @@
       "source_ids": [
         "nsw.onPol"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.housing.lab.1",
@@ -156,7 +176,9 @@
       "source_ids": [
         "nsw.budSp"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2025-06-24"
     },
     {
       "id": "nsw.housing.lab.2",
@@ -167,7 +189,9 @@
       "source_ids": [
         "nsw.nzNat"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.housing.lib.1",
@@ -178,7 +202,9 @@
       "source_ids": [
         "nsw.libDes"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.housing.lib.2",
@@ -189,7 +215,9 @@
       "source_ids": [
         "nsw.cam"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2025-10-28"
     },
     {
       "id": "nsw.housing.lib.3",
@@ -200,7 +228,9 @@
       "source_ids": [
         "nsw.shadow"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-01-06"
     },
     {
       "id": "nsw.housing.lib.4",
@@ -211,7 +241,9 @@
       "source_ids": [
         "nsw.libDes"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.housing.grn.1",
@@ -222,7 +254,9 @@
       "source_ids": [
         "nsw.grnHouse"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.housing.grn.2",
@@ -233,7 +267,9 @@
       "source_ids": [
         "nsw.grnHome"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.housing.on.1",
@@ -244,7 +280,9 @@
       "source_ids": [
         "nsw.onPay"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-08-28"
     },
     {
       "id": "nsw.transport.lab.1",
@@ -255,7 +293,9 @@
       "source_ids": [
         "nsw.rail"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-10-25"
     },
     {
       "id": "nsw.transport.lab.2",
@@ -266,7 +306,9 @@
       "source_ids": [
         "nsw.bud26"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-06-23"
     },
     {
       "id": "nsw.transport.lib.1",
@@ -277,7 +319,9 @@
       "source_ids": [
         "nsw.reply"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.transport.lib.2",
@@ -286,7 +330,9 @@
       "text": "No specific transport pledges found.",
       "claim_type": "not_found",
       "source_ids": [],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.transport.grn.1",
@@ -297,7 +343,9 @@
       "source_ids": [
         "nsw.grnCol"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.transport.grn.2",
@@ -308,7 +356,9 @@
       "source_ids": [
         "nsw.grnCycle"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.transport.on.1",
@@ -317,7 +367,9 @@
       "text": "No transport policy found.",
       "claim_type": "not_found",
       "source_ids": [],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.budget.lab.1",
@@ -328,7 +380,9 @@
       "source_ids": [
         "nsw.debt"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-10-16"
     },
     {
       "id": "nsw.budget.lab.2",
@@ -339,7 +393,9 @@
       "source_ids": [
         "nsw.budRel"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2025-06-24"
     },
     {
       "id": "nsw.budget.lib.1",
@@ -350,7 +406,9 @@
       "source_ids": [
         "nsw.libDes"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.budget.lib.2",
@@ -361,7 +419,9 @@
       "source_ids": [
         "nsw.reply"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.budget.grn.1",
@@ -372,7 +432,9 @@
       "source_ids": [
         "nsw.grnCol"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.budget.grn.2",
@@ -383,7 +445,9 @@
       "source_ids": [
         "nsw.grnCycle"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.budget.on.1",
@@ -394,7 +458,9 @@
       "source_ids": [
         "nsw.onFreeze"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-11-15"
     },
     {
       "id": "nsw.budget.on.2",
@@ -405,7 +471,9 @@
       "source_ids": [
         "nsw.onPay"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-08-28"
     },
     {
       "id": "nsw.budget.on.3",
@@ -417,7 +485,9 @@
         "nsw.onFreeze",
         "nsw.onCost"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-11-15"
     },
     {
       "id": "nsw.services.lab.1",
@@ -428,7 +498,9 @@
       "source_ids": [
         "nsw.budSp"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2025-06-24"
     },
     {
       "id": "nsw.services.lab.2",
@@ -439,7 +511,9 @@
       "source_ids": [
         "nsw.hosp"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-11-15"
     },
     {
       "id": "nsw.services.lab.3",
@@ -450,7 +524,9 @@
       "source_ids": [
         "nsw.west"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-06-23"
     },
     {
       "id": "nsw.services.lab.4",
@@ -461,7 +537,9 @@
       "source_ids": [
         "nsw.budSt"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2025-06-24"
     },
     {
       "id": "nsw.services.lib.1",
@@ -472,7 +550,9 @@
       "source_ids": [
         "nsw.shadow"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-01-06"
     },
     {
       "id": "nsw.services.grn.1",
@@ -483,7 +563,9 @@
       "source_ids": [
         "nsw.grnCol"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.services.on.1",
@@ -494,7 +576,9 @@
       "source_ids": [
         "nsw.onFreeze"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-11-15"
     },
     {
       "id": "nsw.services.on.2",
@@ -505,7 +589,9 @@
       "source_ids": [
         "nsw.onWiki"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.other.lab.1",
@@ -514,7 +600,9 @@
       "text": "Not found in the sources searched.",
       "claim_type": "not_found",
       "source_ids": [],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.other.lib.1",
@@ -523,7 +611,9 @@
       "text": "Not found in the sources searched.",
       "claim_type": "not_found",
       "source_ids": [],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.other.grn.1",
@@ -532,7 +622,9 @@
       "text": "Not found in the sources searched.",
       "claim_type": "not_found",
       "source_ids": [],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.other.on.1",
@@ -543,7 +635,9 @@
       "source_ids": [
         "nsw.onPol"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "nsw.polls.1",
@@ -554,7 +648,9 @@
       "source_ids": [
         "nsw.ring"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-08-09"
     },
     {
       "id": "nsw.polls.2",
@@ -566,7 +662,9 @@
         "nsw.resolve",
         "nsw.resolve2"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-07-20"
     },
     {
       "id": "nsw.polls.3",
@@ -577,7 +675,9 @@
       "source_ids": [
         "nsw.poll3"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-09-12"
     },
     {
       "id": "nsw.polls.4",
@@ -588,7 +688,9 @@
       "source_ids": [
         "nsw.sloaneON"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-09-05"
     },
     {
       "id": "nsw.polls.5",
@@ -599,7 +701,9 @@
       "source_ids": [
         "nsw.minnsON"
       ],
-      "retrieved_at": null
+      "retrieved_at": "2026-12-03",
+      "phase": "since",
+      "dated": "2026-11-02"
     }
   ]
 }

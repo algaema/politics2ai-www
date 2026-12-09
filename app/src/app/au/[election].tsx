@@ -31,7 +31,7 @@ export default function ElectionPage() {
   return (
     <Shell title={data ? s('title') : `${e.title}: Party Policy Comparison`}>
       {data ? (
-        <Comparison e={e} content={data.content} />
+        <Comparison key={e.id} e={e} content={data.content} />
       ) : (
         <>
           <H level={1}>{e.title}</H>

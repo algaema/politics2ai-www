@@ -9,6 +9,8 @@ date_note: null
 date_source: https://elections.nsw.gov.au/elections/state-elections
 date_source_checked: page_read   # 8 Dec 2026: "2027 NSW State election ... 13 Mar 2027"
 commission: {name: NSW Electoral Commission, url: https://elections.nsw.gov.au/}
+# Default order: current lower house seats, most first (NSW Parliament party representation, Dec 2026:
+# Labor 46, Liberal 24 + Nationals 11, Greens 3, One Nation 0).
 parties: [lab, lib, grn, on]
 topics: [energy, housing, transport, budget, services, other, polls]
 refresh: daily

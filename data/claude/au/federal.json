@@ -1,0 +1,686 @@
+{
+  "schema": 1,
+  "jurisdiction": "au",
+  "election": "federal",
+  "election_date": null,
+  "updated_at": "2026-12-09",
+  "provider": "claude",
+  "model": "claude-sonnet-5-5",
+  "party_sources": {
+    "lab": [
+      "fed.wiki2025"
+    ],
+    "lib": [
+      "fed.taylorWiki",
+      "fed.abcRepeal"
+    ],
+    "grn": [
+      "fed.tdaShoe"
+    ],
+    "on": [
+      "fed.tdaON"
+    ]
+  },
+  "date_sources": [
+    "fed.aph"
+  ],
+  "context_sources": {
+    "1": [
+      "fed.wiki2025"
+    ],
+    "2": [
+      "fed.aph"
+    ]
+  },
+  "bullets": [
+    {
+      "id": "federal.energy.lab.1",
+      "topic": "energy",
+      "party": "lab",
+      "text": "Domestic Gas Reservation Scheme, announced 22 December 2025: east coast gas exporters to reserve 15% to 25% of their production for Australian use, expected to start in 2027.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.gasWiki"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.energy.lab.2",
+      "topic": "energy",
+      "party": "lab",
+      "text": "2026-27 Budget: more than $10bn for fuel supply, including a $3.2bn government-owned reserve of one billion litres of diesel and jet fuel.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.budWiki"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.energy.lab.3",
+      "topic": "energy",
+      "party": "lab",
+      "text": "2026-27 Budget: ends funding for a green hydrogen program and the Solar Sunshot and Battery Breakthrough programs, saving $1.3bn over ten years.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.budWiki"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.energy.lib.1",
+      "topic": "energy",
+      "party": "lib",
+      "text": "Abolish the Safeguard Mechanism, the emissions limit on large industrial sites, and keep coal power stations running \"as long and as hard as possible\".",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.abcRepeal",
+        "fed.barton"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-15"
+    },
+    {
+      "id": "federal.energy.lib.2",
+      "topic": "energy",
+      "party": "lib",
+      "text": "$800m for new fuel storage, adding one billion litres of capacity.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.abcLive",
+        "fed.barton"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-15"
+    },
+    {
+      "id": "federal.energy.grn.1",
+      "topic": "energy",
+      "party": "grn",
+      "text": "Platform: net zero or net negative emissions by 2035 or sooner.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.grnClimate"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.energy.grn.2",
+      "topic": "energy",
+      "party": "grn",
+      "text": "Platform: no new or expanded coal, gas or oil projects; thermal coal exports to end by 2030 and other fossil fuel exports by 2040.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.grnClimate"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.energy.on.1",
+      "topic": "energy",
+      "party": "on",
+      "text": "Withdraw from the Paris Agreement immediately, and cut power bills by 20% (party claim).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.tdaON"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-22"
+    },
+    {
+      "id": "federal.energy.on.2",
+      "topic": "energy",
+      "party": "on",
+      "text": "Change energy market rules to allow more coal and gas baseload power, with nuclear power in the medium term.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.tdaON"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-22"
+    },
+    {
+      "id": "federal.housing.lab.1",
+      "topic": "housing",
+      "party": "lab",
+      "text": "2026-27 Budget: negative gearing limited to new homes from 1 July 2027. Investments made before 7:30pm AEST on 12 May 2026 are not affected. The government says this will help 75,000 people buy a home over ten years.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.pmHomes"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-12"
+    },
+    {
+      "id": "federal.housing.lab.2",
+      "topic": "housing",
+      "party": "lab",
+      "text": "Ban on foreign investors buying existing homes extended to mid-2029.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.pmHomes"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-12"
+    },
+    {
+      "id": "federal.housing.lab.3",
+      "topic": "housing",
+      "party": "lab",
+      "text": "A further $2bn for roads, water and other infrastructure needed for new housing. The government says this will support up to 65,000 homes over ten years.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.pmHomes"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-12"
+    },
+    {
+      "id": "federal.housing.lib.1",
+      "topic": "housing",
+      "party": "lib",
+      "text": "Repeal Labor's negative gearing and capital gains tax changes.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.abcRepeal",
+        "fed.adviser"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-15"
+    },
+    {
+      "id": "federal.housing.lib.2",
+      "topic": "housing",
+      "party": "lib",
+      "text": "A $5bn Housing Infrastructure Fund to unlock up to 400,000 homes, and changes to the building code that it says would cut up to $70,000 from the cost of a home.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.adviser",
+        "fed.barton"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-15"
+    },
+    {
+      "id": "federal.housing.grn.1",
+      "topic": "housing",
+      "party": "grn",
+      "text": "Platform: phase out negative gearing and abolish capital gains tax discounts and exemptions on property.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.grnHousing"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.housing.grn.2",
+      "topic": "housing",
+      "party": "grn",
+      "text": "Platform: a much larger share of public housing, with public and community housing costing no more than 25% of household income.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.grnHousing"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.housing.on.1",
+      "topic": "housing",
+      "party": "on",
+      "text": "A five-year pause on GST on building materials.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.tdaON"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-22"
+    },
+    {
+      "id": "federal.housing.on.2",
+      "topic": "housing",
+      "party": "on",
+      "text": "Review government charges, which it says make up 44% of the cost of a new home, and remove mandatory disability access requirements for new homes.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.tdaON"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-22"
+    },
+    {
+      "id": "federal.budget.lab.1",
+      "topic": "budget",
+      "party": "lab",
+      "text": "2026-27 Budget (12 May 2026): the 50% capital gains tax discount to be replaced by inflation indexation from 1 July 2027, with a minimum 30% tax on realised gains. New homes are exempt.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.pmHomes"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-12"
+    },
+    {
+      "id": "federal.budget.lab.2",
+      "topic": "budget",
+      "party": "lab",
+      "text": "A $250 Working Australians Tax Offset from July 2028, costing $6.4bn over four years.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.budWiki",
+        "fed.aapWar"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.budget.lab.3",
+      "topic": "budget",
+      "party": "lab",
+      "text": "Budget deficit of $31.5bn (1.0% of GDP) for 2026-27. Treasury forecasts the budget changes will raise $77bn over the ten years to 2036-37.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.budWiki",
+        "fed.aapWar"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.budget.lib.1",
+      "topic": "budget",
+      "party": "lib",
+      "text": "A \"Tax Back Guarantee\" indexing income tax brackets to inflation. The lower-bracket changes would cost about $22.5bn over their first four years.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.abcRepeal"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-15"
+    },
+    {
+      "id": "federal.budget.lib.2",
+      "topic": "budget",
+      "party": "lib",
+      "text": "A permanent $50,000 instant asset write-off for businesses with turnover under $10m.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.abcLive"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-14"
+    },
+    {
+      "id": "federal.budget.lib.3",
+      "topic": "budget",
+      "party": "lib",
+      "text": "A Future Generations Fund to save 80% of windfall profits from resources.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.abcRepeal"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-15"
+    },
+    {
+      "id": "federal.budget.grn.1",
+      "topic": "budget",
+      "party": "grn",
+      "text": "Called on Labor to remove $33bn in property tax concessions and use the money for household relief (party statement, 13 June 2026).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.grnTax33"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-13"
+    },
+    {
+      "id": "federal.budget.grn.2",
+      "topic": "budget",
+      "party": "grn",
+      "text": "Supported Labor's tax package in the Senate in June 2026, with an amendment closing a loophole for self-managed super funds investing in housing.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.grnTaxPkg"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-23"
+    },
+    {
+      "id": "federal.budget.on.1",
+      "topic": "budget",
+      "party": "on",
+      "text": "Halve fuel excise for three years, and remove tax on beer and spirits sold in pubs and venues.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.tdaON"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-22"
+    },
+    {
+      "id": "federal.budget.on.2",
+      "topic": "budget",
+      "party": "on",
+      "text": "Opposes the capital gains tax changes, and supports negative gearing on up to two homes per person.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.tdaON"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-22"
+    },
+    {
+      "id": "federal.services.lab.1",
+      "topic": "services",
+      "party": "lab",
+      "text": "2026-27 Budget: an extra $25bn over five years for public hospitals, under a deal with the states and territories.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.budWiki"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.services.lab.2",
+      "topic": "services",
+      "party": "lab",
+      "text": "2026-27 Budget: the private health insurance rebate for people over 65 reduced to the rate for other ages.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.budWiki",
+        "fed.abcRepeal"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-15"
+    },
+    {
+      "id": "federal.services.lab.3",
+      "topic": "services",
+      "party": "lab",
+      "text": "2026-27 Budget: $1bn for 5,000 more aged care beds, and $450m for free RSV vaccines for people over 75 and Indigenous people over 60.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.budWiki"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.services.lib.1",
+      "topic": "services",
+      "party": "lib",
+      "text": "No Coalition health or education policy was found in the sources read. Taylor criticised the private health rebate change for over-65s but did not commit to reversing it.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.abcRepeal"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-15"
+    },
+    {
+      "id": "federal.services.grn.1",
+      "topic": "services",
+      "party": "grn",
+      "text": "Platform: publicly funded dental care for everyone, and free access to GPs and other primary health care.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.grnHealth"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.services.grn.2",
+      "topic": "services",
+      "party": "grn",
+      "text": "Platform: a publicly owned manufacturer of medicines and vaccines.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.grnHealth"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.services.on.1",
+      "topic": "services",
+      "party": "on",
+      "text": "Three-year contracts for newly qualified medical staff, with their HECS debts paid in full; a royal commission into the management of COVID-19.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.tdaON"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-22"
+    },
+    {
+      "id": "federal.other.lab.1",
+      "topic": "other",
+      "party": "lab",
+      "text": "2026-27 Budget: permanent migration program kept at 185,000 places, with tighter control of Working Holiday Maker visas.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.budWiki"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.other.lab.2",
+      "topic": "other",
+      "party": "lab",
+      "text": "2026-27 Budget: NDIS growth to be cut from about 10% to 5% to 6% a year.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.budWiki"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.other.lib.1",
+      "topic": "other",
+      "party": "lib",
+      "text": "Cap net overseas migration each year at the number of homes completed the year before. The ABC estimated about 170,000; Taylor said it would be below 200,000.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.adviser",
+        "fed.abcRepeal",
+        "fed.abcLive"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-15"
+    },
+    {
+      "id": "federal.other.lib.2",
+      "topic": "other",
+      "party": "lib",
+      "text": "Limit 17 welfare programs, including the NDIS, to citizens (current permanent residents keep access), and deport 70,000 people who have overstayed their visas.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.abcRepeal",
+        "fed.abcLive"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-15"
+    },
+    {
+      "id": "federal.other.lib.3",
+      "topic": "other",
+      "party": "lib",
+      "text": "Defence spending of at least 3% of GDP.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.abcRepeal"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-15"
+    },
+    {
+      "id": "federal.other.grn.1",
+      "topic": "other",
+      "party": "grn",
+      "text": "Platform: end mandatory and indefinite immigration detention, with release once health, security and identity checks are done within at most seven days.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.grnImm"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.other.on.1",
+      "topic": "other",
+      "party": "on",
+      "text": "Cut immigration by more than 570,000 from current levels, and deport 75,000 people it calls illegal migrants, including visa overstayers.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.tdaON"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-22"
+    },
+    {
+      "id": "federal.other.on.2",
+      "topic": "other",
+      "party": "on",
+      "text": "Make the ABC a subscription service in cities and close SBS.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.tdaON"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-22"
+    },
+    {
+      "id": "federal.polls.1",
+      "topic": "polls",
+      "party": null,
+      "text": "Newspoll, 15 to 18 November 2026 (1,229 people): Labor 27%, One Nation 27%, Coalition 22%, Greens 14%, others 10%. Albanese's net approval was -31, a record low for him.",
+      "claim_type": "poll",
+      "source_ids": [
+        "fed.convNov"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-11-22"
+    },
+    {
+      "id": "federal.polls.2",
+      "topic": "polls",
+      "party": null,
+      "text": "Newspoll, 3 to 7 August 2026 (1,242 people): Labor 29%, One Nation 29%, Coalition 18%, Greens 14%, others 10%.",
+      "claim_type": "poll",
+      "source_ids": [
+        "fed.convAug"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-08-10"
+    },
+    {
+      "id": "federal.polls.3",
+      "topic": "polls",
+      "party": null,
+      "text": "At the 3 May 2025 election, Labor won 94 of the 150 House of Representatives seats, the Coalition 43 and the Greens 1.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.wiki2025"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "federal.polls.4",
+      "topic": "polls",
+      "party": null,
+      "text": "Angus Taylor replaced Sussan Ley as Liberal leader and Opposition Leader in February 2026. Matt Canavan leads the Nationals.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.taylorWiki",
+        "fed.abcRepeal"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-15"
+    },
+    {
+      "id": "federal.polls.5",
+      "topic": "polls",
+      "party": null,
+      "text": "David Shoebridge became Greens leader on 30 September 2026 after Larissa Waters stepped down for health reasons. The deputy leader is Steph Hodgins-May.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.tdaShoe"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-09-30"
+    },
+    {
+      "id": "federal.polls.6",
+      "topic": "polls",
+      "party": null,
+      "text": "One Nation holds two House seats: Farrer, won at a by-election, and New England, whose member Barnaby Joyce joined the party from the Nationals in December 2025. It also holds four Senate seats.",
+      "claim_type": "fact",
+      "source_ids": [
+        "fed.tdaON",
+        "fed.tdaJoyce"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-22"
+    }
+  ]
+}

@@ -26,7 +26,7 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "topic", "party", "text", "claim_type", "source_ids", "retrieved_at"],
+        "required": ["id", "topic", "party", "text", "claim_type", "source_ids", "retrieved_at", "phase", "dated"],
         "properties": {
           "id": {"type": "string", "pattern": "^[a-z]+(\\.[a-z0-9]+)+$"},
           "topic": {"type": "string"},
@@ -34,7 +34,9 @@
           "text": {"type": "string", "minLength": 1},
           "claim_type": {"enum": ["party_claim", "fact", "poll", "not_found"]},
           "source_ids": {"$ref": "#/definitions/ids"},
-          "retrieved_at": {"anyOf": [{"$ref": "#/definitions/date"}, {"type": "null"}]}
+          "retrieved_at": {"anyOf": [{"$ref": "#/definitions/date"}, {"type": "null"}]},
+          "phase": {"description": "Said before or since the last election (config term_start)", "enum": ["before", "since"]},
+          "dated": {"description": "Date of the newest dated source used; null if none carries a date", "anyOf": [{"$ref": "#/definitions/date"}, {"type": "null"}]}
         }
       }
     }

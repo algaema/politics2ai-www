@@ -37,11 +37,21 @@
   "shareApp": "Share",
   "copied": "Link copied",
   "report": "Report an inaccuracy",
+  "before": "Said before the {d} election",
+  "since": "Said since the {d} election",
+  "dated": "source dated {d}",
+  "checked": "source undated, checked {d}",
   "allElections": "All elections",
   "commission": "Official electoral commission",
   "dateSource": "Source for the date",
   "contact": "Contact",
   "notFound": "Page not found",
   "trFailed": "Translation could not be loaded. Showing English.",
-  "partial": "This comparison has not been translated yet, so most of this page is in English."
+  "partial": "This comparison has not been translated yet, so most of this page is in English.",
+  "orderNote": "By default, parties are listed by their current number of seats in the lower house. The order is not a ranking and is not intended to influence how anyone votes. You can change it below.",
+  "orderLabel": "Party order",
+  "shuffle": "Shuffle",
+  "orderDefault": "Default order",
+  "moveEarlier": "Move {p} earlier",
+  "moveLater": "Move {p} later"
 }

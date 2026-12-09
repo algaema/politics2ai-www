@@ -14,6 +14,8 @@ export function Comparison({ e, content }: { e: Election; content: Content }) {
   const t = useTheme();
   const { u, s: str, lang } = useI18n(e.id);
   const [topic, setTopic] = useState('all');
+  // The reader may reorder the parties; the default is the configured order. Kept for this page view only.
+  const [order, setOrder] = useState(e.parties);
   const refNo = useMemo(() => new Map(content.sources.map((x, i) => [x.id, i + 1])), [content]);
 
   // #lang-fr&<bullet> links: the browser cannot resolve these itself, so scroll once the language is in place.
@@ -47,6 +49,7 @@ export function Comparison({ e, content }: { e: Election; content: Content }) {
       {!isTranslated(e.id, lang) && <Note colour={t.warn}><T>{u('partial')}</T></Note>}
       <H level={1}>{str('title')}</H>
       <T muted>{str('sub')}</T>
+      {!!str('notice') && <Note colour={t.warn}><T>{str('notice')}</T></Note>}
       <T small muted>
         {u('aiView')}: {SITE.providers[content.provider]} ({content.model ?? u('modelUnknown')}) · {u('updated')}: {formatDate(content.updated_at)}
       </T>
@@ -61,8 +64,10 @@ export function Comparison({ e, content }: { e: Election; content: Content }) {
         <T><Text style={{ fontWeight: '700' }}>{u('noteH')}</Text> {str('noteB')}</T>
       </Note>
 
+      <PartyOrder e={e} order={order} setOrder={setOrder} />
+
       <View style={st.grid}>
-        {e.parties.map((p) => (
+        {order.map((p) => (
           <View key={p} style={card(p)}>
             <H level={2} style={st.cardTitle}>{str(`pn_${p}`)}</H>
             <T small muted>{str(`pd_${p}`)}{refs(content.party_sources[p] ?? [])}</T>
@@ -84,7 +89,7 @@ export function Comparison({ e, content }: { e: Election; content: Content }) {
 
       {e.topics.filter((id) => topic === 'all' || topic === id).map((id) => {
         const inTopic = content.bullets.filter((b) => b.topic === id);
-        const columns: (string | null)[] = id === 'polls' ? [null] : e.parties;
+        const columns: (string | null)[] = id === 'polls' ? [null] : order;
         return (
           <View key={id} role="region" aria-label={u(`t_${id}` as UiKey)}>
             <H level={2}>{u(`t_${id}` as UiKey)}</H>
@@ -94,7 +99,7 @@ export function Comparison({ e, content }: { e: Election; content: Content }) {
                   {p && <H level={3}>{str(`pn_${p}`)}</H>}
                   <View role="list">
                     {inTopic.filter((b) => b.party === p).map((b) => (
-                      <Item key={b.id} b={b} election={e.id} refs={refs(b.source_ids)} />
+                      <Item key={b.id} b={b} e={e} refs={refs(b.source_ids)} />
                     ))}
                   </View>
                 </View>
@@ -120,6 +125,58 @@ export function Comparison({ e, content }: { e: Election; content: Content }) {
   );
 }
 
+function PartyOrder({ e, order, setOrder }: { e: Election; order: string[]; setOrder: (o: string[]) => void }) {
+  const t = useTheme();
+  const { u, s: str, rtl } = useI18n(e.id);
+  const [back, fwd] = rtl ? ['\u2192', '\u2190'] : ['\u2190', '\u2192']; // arrows follow the reading direction
+  const move = (i: number, by: number) => {
+    const j = i + by;
+    if (j < 0 || j >= order.length) return;
+    const next = [...order];
+    [next[i], next[j]] = [next[j], next[i]];
+    setOrder(next);
+  };
+  const shuffle = () => {
+    let next = order;
+    while (order.length > 1 && next.join() === order.join()) {
+      next = [...order];
+      for (let i = next.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [next[i], next[j]] = [next[j], next[i]];
+      }
+    }
+    setOrder(next);
+  };
+  const isDefault = order.join() === e.parties.join();
+  const btn = (label: string, onPress: () => void, text: string, disabled = false) => (
+    <Pressable role="button" aria-label={label} aria-disabled={disabled} disabled={disabled} onPress={onPress}
+      style={[st.chip, { borderColor: t.line, backgroundColor: t.card, opacity: disabled ? 0.4 : 1 }]}>
+      <Text style={{ fontSize: 14, color: t.fg }}>{text}</Text>
+    </Pressable>
+  );
+  return (
+    <View role="group" aria-label={u('orderLabel')} style={[st.panel, { backgroundColor: t.card, borderColor: t.line }]}>
+      <T small muted>{u('orderNote')}</T>
+      <View style={st.chips}>
+        {order.map((p, i) => {
+          const name = str(`pn_${p}`);
+          return (
+            <View key={p} style={[st.orderItem, { borderColor: PARTY_COLOUR[p] }]}>
+              {btn(u('moveEarlier').replace('{p}', name), () => move(i, -1), back, i === 0)}
+              <Text style={{ fontSize: 14, color: t.fg, paddingHorizontal: 6 }}>{name}</Text>
+              {btn(u('moveLater').replace('{p}', name), () => move(i, 1), fwd, i === order.length - 1)}
+            </View>
+          );
+        })}
+      </View>
+      <View style={st.chips}>
+        {btn(u('shuffle'), shuffle, u('shuffle'))}
+        {btn(u('orderDefault'), () => setOrder(e.parties), u('orderDefault'), isDefault)}
+      </View>
+    </View>
+  );
+}
+
 function Term({ e }: { e: Election }) {
   const t = useTheme();
   const { s: str } = useI18n(e.id);
@@ -138,9 +195,14 @@ function Term({ e }: { e: Election }) {
   );
 }
 
-function Item({ b, election, refs }: { b: Bullet; election: string; refs: React.ReactNode }) {
+function Item({ b, e, refs }: { b: Bullet; e: Election; refs: React.ReactNode }) {
   const t = useTheme();
+  const election = e.id;
   const { bullet, u, lang } = useI18n(election);
+  const when = [
+    e.term_start && u(b.phase).replace('{d}', formatDate(e.term_start)),
+    b.dated ? u('dated').replace('{d}', formatDate(b.dated)) : b.retrieved_at && u('checked').replace('{d}', formatDate(b.retrieved_at)),
+  ].filter(Boolean).join(' · ');
   const [copied, setCopied] = useState(false);
   const url = `${SITE.site_url}/au/${election}#${lang === 'en' ? '' : `lang-${lang}&`}${b.id}`;
   const share = async () => {
@@ -161,6 +223,7 @@ function Item({ b, election, refs }: { b: Bullet; election: string; refs: React.
   return (
     <View role="listitem" id={b.id} style={st.item}>
       <T muted={missing} style={missing && { fontStyle: 'italic' }}>• {bullet(b.id, b.text)}{refs}</T>
+      {!!when && <T small muted>{when}</T>}
       <View style={st.actions}>
         <Pressable role="button" onPress={share}>
           <Text style={[st.action, { color: t.mut }]}>{copied ? u('copied') : u(WEB ? 'share' : 'shareApp')}</Text>
@@ -179,6 +242,7 @@ const st = StyleSheet.create({
   cardTitle: { fontSize: 16, lineHeight: 24, marginTop: 0, marginBottom: 4 },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 14 },
   chip: { borderWidth: 1, borderRadius: 20, paddingVertical: 7, paddingHorizontal: 12 },
+  orderItem: { flexDirection: 'row', alignItems: 'center', borderWidth: 2, borderRadius: 24, padding: 2 },
   item: { marginVertical: 5 },
   actions: { flexDirection: 'row', flexWrap: 'wrap', columnGap: 14 },
   action: { fontSize: 12, lineHeight: 24, textDecorationLine: 'underline' },

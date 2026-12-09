@@ -1,4 +1,4 @@
-export type Source = { id: string; title: string; url: string; retrieved_at: string | null; archived_url: string | null };
+export type Source = { id: string; title: string; url: string; published: string | null; retrieved_at: string | null; archived_url: string | null };
 export type Bullet = {
   id: string;
   topic: string;
@@ -7,6 +7,8 @@ export type Bullet = {
   claim_type: 'party_claim' | 'fact' | 'poll' | 'not_found';
   source_ids: string[];
   retrieved_at: string | null;
+  phase: 'before' | 'since';
+  dated: string | null;
 };
 export type Content = {
   election: string;
