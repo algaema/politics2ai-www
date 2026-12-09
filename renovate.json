@@ -70,6 +70,13 @@
         "ghcr.io/algaema/politics2ai-www"
       ],
       "enabled": false
+    },
+    {
+      "description": "LiteLLM sits in front of every provider API key: updates are reviewed by a person, never auto-merged",
+      "matchPackageNames": [
+        "litellm"
+      ],
+      "automerge": false
     }
   ]
 }
