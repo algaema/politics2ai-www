@@ -1,13 +1,16 @@
 id: tas
 name: Tasmania
-title: Tasmanian Election
-# No fixed date: the House of Assembly expires four years after the return of the writs for the 19 July 2025 election.
-election_date: null
-polls_open: null
-date_basis: unverified
-date_note: "No date has been set. The last election was on 19 July 2025 and the House of Assembly has a four-year maximum term."
-date_source: https://www.tec.tas.gov.au/House_of_Assembly_Elections/index.html
-date_source_checked: page_read   # covers the four-year rule
+title: Tasmanian Election 2029
+# No fixed date. The House of Assembly's term runs four years from the return of the writs; the 2025 writs were returned on
+# 5 Aug 2025, so the term ends about 5 Aug 2029, and an election must follow after that. The countdown date is an estimate of
+# about the latest polling day (Saturday 15 Sep 2029); the exact legal time limits were not confirmed. An election can be
+# called earlier.
+election_date: "2029-09-15"
+polls_open: "2029-09-15T08:00:00+10:00"
+date_basis: statutory_assumed
+date_note: "Assumed, an estimate of about the latest possible date. The House of Assembly's term ends about 5 August 2029 (four years from the return of the writs on 5 August 2025), and an election follows. It can be called earlier."
+date_source: https://www.tec.tas.gov.au/house-of-assembly/elections-2025/index.html
+date_source_checked: page_read   # polling day and timetable for 2025; the term end comes from the TEC election report and Government House (writs returned 5 Aug 2025)
 commission: {name: Tasmanian Electoral Commission, url: https://www.tec.tas.gov.au/}
 refresh: weekly
 authorisation_rules: null
