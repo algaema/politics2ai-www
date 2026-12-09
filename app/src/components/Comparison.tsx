@@ -163,7 +163,7 @@ function PartyOrder({ e, order, setOrder }: { e: Election; order: string[]; setO
           return (
             <View key={p} style={[st.orderItem, { borderColor: PARTY_COLOUR[p] }]}>
               {btn(u('moveEarlier').replace('{p}', name), () => move(i, -1), back, i === 0)}
-              <Text style={{ fontSize: 14, color: t.fg, paddingHorizontal: 6 }}>{name}</Text>
+              <Text style={{ fontSize: 14, color: t.fg, paddingHorizontal: 6, flexShrink: 1 }}>{name}</Text>
               {btn(u('moveLater').replace('{p}', name), () => move(i, 1), fwd, i === order.length - 1)}
             </View>
           );
@@ -242,7 +242,7 @@ const st = StyleSheet.create({
   cardTitle: { fontSize: 16, lineHeight: 24, marginTop: 0, marginBottom: 4 },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 14 },
   chip: { borderWidth: 1, borderRadius: 20, paddingVertical: 7, paddingHorizontal: 12 },
-  orderItem: { flexDirection: 'row', alignItems: 'center', borderWidth: 2, borderRadius: 24, padding: 2 },
+  orderItem: { flexDirection: 'row', alignItems: 'center', borderWidth: 2, borderRadius: 24, padding: 2, maxWidth: '100%' },
   item: { marginVertical: 5 },
   actions: { flexDirection: 'row', flexWrap: 'wrap', columnGap: 14 },
   action: { fontSize: 12, lineHeight: 24, textDecorationLine: 'underline' },
