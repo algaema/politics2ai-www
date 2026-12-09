@@ -55,6 +55,10 @@ Python, run by GitHub Actions (not yet wired up). The first piece is the model g
 - `pipeline/gateway.py`: every model call goes through here. It stops the run when the cost cap is reached (an unpriced model counts a flat amount, so the cap still works) and never reads or stores API keys: LiteLLM takes them from the usual environment variables. Set `LITELLM_API_BASE` to go through a LiteLLM proxy instead.
 - `pipeline/extract.py`: one election, one party, one topic. The model sees only source text that was already fetched, labelled as untrusted data, and has no tools. Its reply is checked, then written in the published bullet schema; an empty or rejected result becomes a `not_found` bullet.
 - `pipeline/checks.py`: no-AI checks. Every number in a bullet must appear in a cited source, and quotations must be exact and at most 15 words.
+- `pipeline/fetch.py`: reads one public page as plain text. The URL is untrusted input: http/https on ports 80/443 only, no credentials, the host must resolve only to public addresses (no loopback, private, link-local or cloud-metadata ranges), the connection goes to the address that was checked (no DNS rebinding), every redirect is checked again, `robots.txt` is respected, and body size, wait time and content type are capped. PDFs are not read yet.
+- `pipeline/search.py`: finds candidate pages with the provider's own web search. Only the result URLs the search engine cited are used, never URLs the model typed. Candidates are not evidence until `fetch.py` has read them and the checks pass.
+- `pipeline/gather.py`: search, then fetch; pages that cannot be read are listed in the report.
+- `python -m pipeline.run --election qld --party lab --topic housing --query "…" [--query "…"]` runs search, fetch and extraction. Needs `ANTHROPIC_API_KEY` in the environment (one search plus extraction cost about $0.03).
 - `python -m pipeline.run --election qld --party lab --topic housing --sources sources.json --dry-run` prints the model and the exact messages without sending anything.
 
 Tests (`python3 -m pytest -q pipeline`) use a fake model, so they need no network and no keys.

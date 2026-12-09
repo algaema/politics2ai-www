@@ -50,7 +50,7 @@ def parse_reply(text):
 def run_cell(gateway, provider, election_id, term_start, party, party_name, topic, sources, today):
     """Returns (bullets, report). Bullets are in the published schema; report lists what was rejected and why."""
     by_id = {s.id: s for s in sources}
-    report = {'party': party, 'topic': topic, 'rejected': []}
+    report = {'party': party, 'topic': topic, 'rejected': [], 'undated': sorted(s.id for s in sources if not s.published)}
     raw = parse_reply(gateway.complete(provider, 'research', build_messages(election_id, party_name, topic, sources), json_mode=True))
     if raw is None:
         report['rejected'].append({'reason': 'reply was not the expected JSON'})

@@ -3,6 +3,7 @@
 # Verifiers must never come from the author's provider (handover section 5): `verifiers` lists who checks whom.
 providers:
   claude:
+    search: anthropic/claude-haiku-5-5     # runs the provider's own web search; only the cited result URLs are used
     research: anthropic/claude-sonnet-5-5
     verify: anthropic/claude-sonnet-5-5
     write: anthropic/claude-haiku-5-5
