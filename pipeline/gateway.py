@@ -1,0 +1,76 @@
+"""The single door to every model. Stages ask for a provider and a stage, and never name a model.
+
+LiteLLM normalises Claude, Gemini, OpenAI and Perplexity behind one call. Set LITELLM_API_BASE to send the same
+calls through a LiteLLM proxy instead; provider API keys come from the usual environment variables and are never
+read, logged or stored here.
+"""
+import os
+from dataclasses import dataclass, field
+from pathlib import Path
+
+import yaml
+
+MODELS_FILE = Path(__file__).with_name('models.yaml')
+STAGES = ('research', 'verify', 'write', 'translate')
+
+
+class BudgetExceeded(RuntimeError):
+    """The run reached its cost cap. Callers must stop and keep the previously published content."""
+
+
+class NoModel(KeyError):
+    """No model is configured for this provider and stage."""
+
+
+@dataclass
+class Gateway:
+    config: dict
+    completion: object = None          # injectable for tests; defaults to litellm.completion
+    cost_fn: object = None             # injectable for tests; defaults to litellm.completion_cost
+    spent_usd: float = 0.0
+    calls: list = field(default_factory=list)
+
+    @classmethod
+    def load(cls, path=MODELS_FILE, **kw):
+        return cls(config=yaml.safe_load(Path(path).read_text()), **kw)
+
+    @property
+    def limits(self):
+        return self.config['limits']
+
+    def model_for(self, provider, stage):
+        if stage not in STAGES:
+            raise ValueError(f'unknown stage {stage!r}')
+        try:
+            return self.config['providers'][provider][stage]
+        except KeyError:
+            raise NoModel(f'no {stage} model for provider {provider!r} in models.yaml') from None
+
+    def verifiers_for(self, provider):
+        out = self.config.get('verifiers', {}).get(provider, [])
+        if provider in out:
+            raise ValueError(f'{provider} cannot verify its own dataset')
+        return out
+
+    def complete(self, provider, stage, messages, json_mode=False):
+        """One model call. Returns the reply text. Raises BudgetExceeded before spending past the cap."""
+        if self.spent_usd >= self.limits['max_usd_per_run']:
+            raise BudgetExceeded(f'spent ${self.spent_usd:.2f} of ${self.limits["max_usd_per_run"]:.2f}')
+        model = self.model_for(provider, stage)
+        if self.completion is None:
+            import litellm  # imported late so tests and dry runs need no network stack
+            self.completion, self.cost_fn = litellm.completion, litellm.completion_cost
+        kw = dict(model=model, messages=messages, max_tokens=self.limits['max_output_tokens'],
+                  timeout=self.limits['timeout_seconds'], num_retries=self.limits['retries'], temperature=0)
+        if json_mode:
+            kw['response_format'] = {'type': 'json_object'}
+        if os.environ.get('LITELLM_API_BASE'):
+            kw['api_base'] = os.environ['LITELLM_API_BASE']
+        resp = self.completion(**kw)
+        try:
+            cost = float(self.cost_fn(completion_response=resp))
+        except Exception:  # an unpriced model must not switch the cap off: count a flat amount per call instead
+            cost = float(self.limits['unpriced_call_usd'])
+        self.spent_usd += cost
+        self.calls.append({'provider': provider, 'stage': stage, 'model': model, 'usd': cost})
+        return resp.choices[0].message.content

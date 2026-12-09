@@ -6,3 +6,5 @@ node_modules/
 .env*
 # Planning notes: not for the public repo
 /handover/
+__pycache__/
+.pytest_cache/

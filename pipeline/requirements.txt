@@ -1,0 +1,4 @@
+# Runtime: the model gateway. Everything else in the pipeline uses the standard library plus the packages below.
+litellm==1.113.0
+pyyaml==6.0.4
+jsonschema==4.26.0
