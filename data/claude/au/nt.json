@@ -1,0 +1,461 @@
+{
+  "schema": 1,
+  "jurisdiction": "au",
+  "election": "nt",
+  "election_date": "2028-08-26",
+  "updated_at": "2026-12-09",
+  "provider": "claude",
+  "model": "claude-sonnet-5-5",
+  "party_sources": {
+    "lib": [
+      "nt.gtBudget",
+      "nt.mirageBudget"
+    ],
+    "lab": [
+      "nt.wikiLabor"
+    ],
+    "grn": [
+      "nt.grnPlatform"
+    ],
+    "on": [
+      "nt.wiki2024"
+    ]
+  },
+  "date_sources": [
+    "nt.wikiAssembly"
+  ],
+  "context_sources": {
+    "1": [
+      "nt.wiki2024"
+    ],
+    "2": [
+      "nt.wikiAssembly"
+    ]
+  },
+  "bullets": [
+    {
+      "id": "nt.energy.lib.1",
+      "topic": "energy",
+      "party": "lib",
+      "text": "On 27 March 2025 the Government said it would scrap the former Labor government's target of 50% renewable generation by 2030, calling it \"unachievable\" and citing an \"unacceptable financial burden\" and rising power prices.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.esdTarget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2025-03-27"
+    },
+    {
+      "id": "nt.energy.lib.2",
+      "topic": "energy",
+      "party": "lib",
+      "text": "The 2026-27 Budget provides $225 million in power and water concessions and subsidies, and $19.7 million in 2026-27 for the Territory's contribution to reducing fuel excise.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.mirageBudget",
+        "nt.gtBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-19"
+    },
+    {
+      "id": "nt.energy.lab.1",
+      "topic": "energy",
+      "party": "lab",
+      "text": "No Territory Labor energy policy announced since the August 2024 election was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nt.energy.grn.1",
+      "topic": "energy",
+      "party": "grn",
+      "text": "Ban fracking, stop the Middle Arm precinct and redirect the $1.5 billion set aside for it to renewables, with a 150 MW / 600 MWh battery for the Darwin-Katherine grid (August 2024 election campaign).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nt.grnEnergy"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "before",
+      "dated": "2024-08-08"
+    },
+    {
+      "id": "nt.energy.grn.2",
+      "topic": "energy",
+      "party": "grn",
+      "text": "Solar, insulation and air-conditioning for all public housing, and keeping the 26 cents per kWh feed-in rate for grandfathered solar customers until 2028 (August 2024 election campaign).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nt.grnEnergy"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "before",
+      "dated": "2024-08-08"
+    },
+    {
+      "id": "nt.energy.on.1",
+      "topic": "energy",
+      "party": "on",
+      "text": "No One Nation Northern Territory policy was read: the party's website refused automated access, and it holds no Territory seat.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nt.housing.lib.1",
+      "topic": "housing",
+      "party": "lib",
+      "text": "The 2026-27 Budget provides $1.8 billion for urban and remote housing. The HomeGrown Territory (up to $50,000) and FreshStart (up to $30,000) new home grants are extended to 30 September 2027.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.gtBudget",
+        "nt.mirageBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-19"
+    },
+    {
+      "id": "nt.housing.lab.1",
+      "topic": "housing",
+      "party": "lab",
+      "text": "No Territory Labor housing policy was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nt.housing.grn.1",
+      "topic": "housing",
+      "party": "grn",
+      "text": "The 2026 platform says \"Housing is a human right\" and links to a housing and homelessness plan. The page gives no specifics.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nt.grnPlatform"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nt.housing.on.1",
+      "topic": "housing",
+      "party": "on",
+      "text": "No One Nation Northern Territory policy was read: the party's website refused automated access, and it holds no Territory seat.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nt.transport.lib.1",
+      "topic": "transport",
+      "party": "lib",
+      "text": "The 2026-27 Budget includes a $130 million package for disaster-hit regions: a $100 million Flood Recovery Fund and a $30.5 million Roads Repair Package. Grant Thornton also reports $60 million for road infrastructure within a $2.7 billion infrastructure program.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.mirageBudget",
+        "nt.gtBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-19"
+    },
+    {
+      "id": "nt.transport.lab.1",
+      "topic": "transport",
+      "party": "lab",
+      "text": "No Territory Labor transport policy was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nt.transport.grn.1",
+      "topic": "transport",
+      "party": "grn",
+      "text": "No NT Greens transport policy was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nt.transport.on.1",
+      "topic": "transport",
+      "party": "on",
+      "text": "No One Nation Northern Territory policy was read: the party's website refused automated access, and it holds no Territory seat.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nt.budget.lib.1",
+      "topic": "budget",
+      "party": "lib",
+      "text": "Treasurer Bill Yan delivered the 2026-27 Budget on 5 May 2026. It forecasts a general government deficit of $42 million in 2026-27, after a $95 million surplus in 2025-26.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.gtBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-06"
+    },
+    {
+      "id": "nt.budget.lib.2",
+      "topic": "budget",
+      "party": "lib",
+      "text": "Net debt is forecast at $12.55 billion for 2026-27. Payroll tax rises from 5.5% to 6.5% from 1 July 2026 for employers with Australia-wide wages of $100 million or more, raising about $25 million a year.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.gtBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-06"
+    },
+    {
+      "id": "nt.budget.lab.1",
+      "topic": "budget",
+      "party": "lab",
+      "text": "Opposition Leader Selena Uibo's reply to the May 2025 Budget cited net debt of $10.55 billion, rising to almost $14 billion by 2028-29.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nt.edhqReply"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2025-05-19"
+    },
+    {
+      "id": "nt.budget.grn.1",
+      "topic": "budget",
+      "party": "grn",
+      "text": "No NT Greens Budget policy for 2026 was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nt.budget.on.1",
+      "topic": "budget",
+      "party": "on",
+      "text": "No One Nation Northern Territory policy was read: the party's website refused automated access, and it holds no Territory seat.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nt.services.lib.1",
+      "topic": "services",
+      "party": "lib",
+      "text": "Health: the 2026-27 Budget provides $2.62 billion for health services, including $130 million for health and hospital pressures, an $18.3 million 32-bed modular ward at Royal Darwin Hospital and free meningococcal B vaccinations.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.gtBudget",
+        "nt.mirageBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-19"
+    },
+    {
+      "id": "nt.services.lib.2",
+      "topic": "services",
+      "party": "lib",
+      "text": "Education: $110 million for a new secondary special education school in Palmerston and free TAFE for eligible Territorians (2026-27 Budget).",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.mirageBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-19"
+    },
+    {
+      "id": "nt.services.lib.3",
+      "topic": "services",
+      "party": "lib",
+      "text": "Justice: Declan's Law created a presumption against bail for violent offences and some non-violent offences, and the May 2025 amendment Act requires judges to have a \"high degree of confidence\" that a bailed person will not reoffend. The Government says victims fell 8.6% between January and October 2025, while more than 5,800 people were refused bail (up 22%) and the average prison population rose 15%. NAAJA launched a High Court challenge in December 2025.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.nitBail"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-01-12"
+    },
+    {
+      "id": "nt.services.lib.4",
+      "topic": "services",
+      "party": "lib",
+      "text": "The 2026-27 Budget provides $250 million for Corrections, including work camps in Darwin and Katherine.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.mirageBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-19"
+    },
+    {
+      "id": "nt.services.lab.1",
+      "topic": "services",
+      "party": "lab",
+      "text": "Opposition Leader Uibo said the May 2025 Budget was a \"missed opportunity\" to address the causes of crime, that promised youth boot camps and mandatory diversion had not appeared, and that Labor would invest more in prevention. Ed Smelt is shadow Attorney-General.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nt.edhqReply",
+        "nt.nitShadow"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-11-13"
+    },
+    {
+      "id": "nt.services.grn.1",
+      "topic": "services",
+      "party": "grn",
+      "text": "The 2026 platform mentions a plan to de-privatise ambulance services and a childcare plan to address shortages, and lists \"kids being locked up\" among the battles ahead, with no youth justice specifics.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nt.grnPlatform"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nt.services.on.1",
+      "topic": "services",
+      "party": "on",
+      "text": "No One Nation Northern Territory policy was read: the party's website refused automated access, and it holds no Territory seat.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nt.other.lib.1",
+      "topic": "other",
+      "party": "lib",
+      "text": "No CLP policy outside the Budget and justice measures above was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nt.other.lab.1",
+      "topic": "other",
+      "party": "lab",
+      "text": "Labor's caucus rose from 4 to 6 MPs through two 2026 by-elections, Nightcliff (7 March) and Mulka (September).",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.nitShadow",
+        "nt.wikiNightcliff"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-11-13"
+    },
+    {
+      "id": "nt.other.grn.1",
+      "topic": "other",
+      "party": "grn",
+      "text": "The platform lists Treaty and truth-telling and a \"Healthy Country, Thriving Nature\" plan. The Greens lost their only seat, Nightcliff, to Labor at the 7 March 2026 by-election.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nt.grnPlatform",
+        "nt.wikiNightcliff"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-03-26"
+    },
+    {
+      "id": "nt.other.on.1",
+      "topic": "other",
+      "party": "on",
+      "text": "No One Nation Northern Territory policy was read: the party's website refused automated access, and it holds no Territory seat.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nt.polls.1",
+      "topic": "polls",
+      "party": null,
+      "text": "No Northern Territory voting-intention poll since the August 2024 election was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nt.polls.2",
+      "topic": "polls",
+      "party": null,
+      "text": "Nightcliff by-election, 7 March 2026, after Greens MP Kat McNamara resigned for health reasons: Labor's Ed Smelt won, with 28.6% of first preferences and 51.6% after preferences against the Greens' 33.9% first-preference leader Suki Dorras-Walker. Labor gained the seat from the Greens.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.wikiNightcliff"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-03-26"
+    },
+    {
+      "id": "nt.polls.3",
+      "topic": "polls",
+      "party": null,
+      "text": "Mulka by-election, September 2026, after independent Yingiya Mark Guyula resigned: Labor's Yiwarr McGrath won with about 77% of the vote against an independent. The CLP did not stand. Turnout was 38.0%.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.wikiMulka",
+        "nt.nitMulka"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-09-14"
+    },
+    {
+      "id": "nt.polls.4",
+      "topic": "polls",
+      "party": null,
+      "text": "Seats in the 25-seat Legislative Assembly: CLP 17, Labor 6, independents 2, Greens 0, One Nation 0.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.wikiMembers"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "title": "Tasmanian Election 2029: Party Policy Comparison",
+    "sub": "Liberal, Labor, Greens, One Nation. What each party has done or proposed since the July 2025 election. Every point carries a numbered source; “not found” means the sources read did not state it. Last updated 9 Dec 2026.",
+    "notice": "The Liberals have governed Tasmania in minority since the 19 July 2025 election, under Premier Jeremy Rockliff. Their entries are government decisions and Budget measures; the other parties' entries are proposals and may change before the next election, which can be called earlier. Independents and the Shooters Fishers and Farmers (1 seat) are not covered. One Nation holds no seat and had not published a Tasmanian platform, so its column is mostly empty.",
+    "cdLabel": "Countdown to an estimated latest polling day, Saturday 15 September 2029 (8:00 am AEST, assumed date). The election can be called earlier.",
+    "termLine": "Term: 19 July 2025 to about 15 September 2029 (estimate). {p}% elapsed.",
+    "polled": "The estimated date has arrived or passed. Check the Tasmanian Electoral Commission for results.",
+    "noteB": "The Liberals' entries come from the 2026-27 Budget Speech; the Government's own pages refused automated access. Statements about costs or effects are shown as that party's claim. The Greens' policy page is undated. Seat numbers come from Wikipedia summaries and were not checked against Parliament's roster.",
+    "pn_lab": "Tasmanian Labor",
+    "pn_lib": "Tasmanian Liberals",
+    "pn_grn": "Tasmanian Greens",
+    "pn_on": "Pauline Hanson's One Nation (Tasmania)",
+    "pd_lab": "Opposition. Leader Josh Willie (since 20 August 2025)",
+    "pd_lib": "In minority government. Premier Jeremy Rockliff",
+    "pd_grn": "Leader Rosalie Woodruff; deputy Vica Bayley",
+    "pd_on": "No seats. Registered to run in Tasmanian elections in August 2026",
+    "ctx": "The last Tasmanian election was held on 19 July 2025{1}. The House of Assembly continues for four years after the return of the writs, which was on 5 August 2025, and an election can be called earlier. The countdown date of 15 September 2029 is an estimate of about the latest polling day, not an announced date{2}."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "title": "Northern Territory Election 2028: Party Policy Comparison",
+    "sub": "Country Liberals, Labor, Greens, One Nation. What each party has done or proposed since the August 2024 election. Every point carries a numbered source; “not found” means the sources read did not state it. Last updated 9 Dec 2026.",
+    "notice": "The Country Liberal Party has governed the Territory since the 24 August 2024 election. Its entries are government decisions and Budget measures; the other parties' entries are proposals and may change before the next election. Some Greens entries date from the 2024 campaign and are marked as said before the election. Territory Labor announced few policies that could be read, and One Nation's website refused automated access, so those columns are mostly empty.",
+    "cdLabel": "Countdown to polling day, Saturday 26 August 2028 (8:00 am ACST, assumed date)",
+    "termLine": "Term: 24 August 2024 to 26 August 2028 (assumed). {p}% elapsed.",
+    "polled": "Polling day has arrived or passed. Check the Northern Territory Electoral Commission for results.",
+    "noteB": "Budget figures come from Grant Thornton's summary and a government release reposted by Mirage News, because the Budget papers refused automated access. Statements about costs or effects are shown as that party's claim. The Greens' 2026 platform page is undated and has few specifics. No Northern Territory voting-intention poll was found; the by-election results are shown instead.",
+    "pn_lab": "Territory Labor",
+    "pn_lib": "Country Liberal Party",
+    "pn_grn": "NT Greens",
+    "pn_on": "One Nation (Northern Territory)",
+    "pd_lab": "Opposition. Leader Selena Uibo; deputy Ed Smelt",
+    "pd_lib": "In government since August 2024. Chief Minister Lia Finocchiaro",
+    "pd_grn": "No seat in the Assembly since the 7 March 2026 Nightcliff by-election",
+    "pd_on": "No seats in the Assembly",
+    "ctx": "The last Northern Territory election was held on 24 August 2024{1}. Elections are held on the fourth Saturday in August of the fourth year after the last, so the next is expected on 26 August 2028{2}. That date is assumed, not announced; confirm it on the Northern Territory Electoral Commission site."
+  }
+}

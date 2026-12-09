@@ -5,8 +5,12 @@ election_date: "2028-10-21"
 polls_open: "2028-10-21T08:00:00+11:00"
 date_basis: official
 date_note: null
-date_source: https://www.elections.act.gov.au/elections/our-electoral-system/electorate-boundaries/redistributions/20262027-redistribution
+date_source: https://www.elections.act.gov.au/elections/our-electoral-system/current-members-of-the-legislative-assembly
 date_source_checked: page_read   # 8 Dec 2026: "the 21 October 2028 ACT Legislative Assembly election"
 commission: {name: Elections ACT, url: https://www.elections.act.gov.au/}
+term_start: "2024-10-19T08:00:00+11:00"   # the last election
+# Default order: current Legislative Assembly seats, most first (ACT Parliament, November 2026: Labor 10, Liberal 7, Greens 4, independents 4, One Nation 0).
+parties: [lab, lib, grn, on]
+topics: [energy, housing, transport, budget, services, other, polls]
 refresh: weekly
-authorisation_rules: null
+authorisation_rules: null   # check the state electoral commission's rules before this page is published
