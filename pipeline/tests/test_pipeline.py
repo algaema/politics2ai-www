@@ -119,3 +119,49 @@ def test_output_validates_against_the_published_schema():
            'provider': 'claude', 'model': 'anthropic/test', 'party_sources': {'lib': ['qld.a']}, 'date_sources': ['qld.a'],
            'context_sources': {'1': ['qld.a']}, 'bullets': bullets}
     jsonschema.Draft7Validator(schema).validate(doc)
+
+
+def test_search_returns_only_cited_urls_deduped():
+    from pipeline.search import search
+    cites = [[{'type': 'web_search_result_location', 'url': 'https://a.gov.au/x', 'title': 'A', 'cited_text': 'one'},
+              {'url': 'https://a.gov.au/x', 'title': 'A again'}, {'url': 'javascript:alert(1)'}, {'title': 'no url'}],
+             [{'url': 'https://b.gov.au/y', 'title': 'B', 'cited_text': 'two'}]]
+    seen = []
+    def completion(**kw):
+        seen.append(kw)
+        msg = SimpleNamespace(content='See https://typed-by-model.example/', provider_specific_fields={'citations': cites})
+        return SimpleNamespace(choices=[SimpleNamespace(message=msg)])
+    gw = Gateway(config={**CFG, 'providers': {'claude': {**CFG['providers']['claude'], 'search': 'anthropic/s'}}},
+                 completion=completion, cost_fn=lambda completion_response: 0.01)
+    r = search(gw, 'claude', 'qld housing')
+    assert [x['url'] for x in r] == ['https://a.gov.au/x', 'https://b.gov.au/y']  # not the model-typed URL
+    assert seen[0]['model'] == 'anthropic/s' and 'web_search_options' in seen[0] and gw.spent_usd == 0.01
+
+
+def test_search_with_no_citations_is_empty():
+    from pipeline.search import search
+    gw = fake('nothing found')
+    gw.config = {**CFG, 'providers': {'claude': {**CFG['providers']['claude'], 'search': 'anthropic/s'}}}
+    assert search(gw, 'claude', 'x') == []
+
+
+def test_gather_reads_candidates_and_reports_what_it_could_not():
+    from pipeline import fetch as F
+    from pipeline.gather import gather
+    def searcher(gw, provider, q):
+        return [{'url': 'https://a.gov.au/1', 'title': 'A'}, {'url': 'https://a.gov.au/1', 'title': 'dup'},
+                {'url': 'https://b.gov.au/2', 'title': 'B'}, {'url': 'https://c.gov.au/3', 'title': 'C'}]
+    def fetcher(url):
+        if 'b.gov' in url:
+            raise F.FetchError('b.gov.au answered HTTP 403')
+        return F.Fetched(url, 'T ' + url[-1], 'text ' * 3000, None, False)
+    srcs, rep = gather(None, 'claude', 'qld', ['q1', 'q2'], searcher=searcher, fetcher=fetcher)
+    assert [s.url for s in srcs] == ['https://a.gov.au/1', 'https://c.gov.au/3'] and rep['candidates'] == 3
+    assert rep['unreadable'] == [{'url': 'https://b.gov.au/2', 'reason': 'b.gov.au answered HTTP 403'}]
+    assert all(len(s.excerpt) <= 8000 and s.id.startswith('qld.') for s in srcs)
+
+
+def test_undated_sources_are_flagged_in_the_report():
+    gw = fake({'bullets': [{'text': 'The Budget has $5.7 billion for 6,500 homes.', 'claim_type': 'fact', 'source_ids': ['qld.u']}]})
+    _, rep = cell(gw, [Source('qld.u', 'Undated', 'https://example.org/u', None, 'The Budget has $5.7 billion for 6,500 homes.')])
+    assert rep['undated'] == ['qld.u']

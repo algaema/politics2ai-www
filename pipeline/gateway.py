@@ -11,7 +11,7 @@ from pathlib import Path
 import yaml
 
 MODELS_FILE = Path(__file__).with_name('models.yaml')
-STAGES = ('research', 'verify', 'write', 'translate')
+STAGES = ('search', 'research', 'verify', 'write', 'translate')
 
 
 class BudgetExceeded(RuntimeError):
@@ -54,6 +54,10 @@ class Gateway:
 
     def complete(self, provider, stage, messages, json_mode=False):
         """One model call. Returns the reply text. Raises BudgetExceeded before spending past the cap."""
+        return self.complete_raw(provider, stage, messages, json_mode).choices[0].message.content
+
+    def complete_raw(self, provider, stage, messages, json_mode=False, extra=None):
+        """Like complete, but returns the whole response (the search stage reads its citations)."""
         if self.spent_usd >= self.limits['max_usd_per_run']:
             raise BudgetExceeded(f'spent ${self.spent_usd:.2f} of ${self.limits["max_usd_per_run"]:.2f}')
         model = self.model_for(provider, stage)
@@ -62,6 +66,7 @@ class Gateway:
             self.completion, self.cost_fn = litellm.completion, litellm.completion_cost
         kw = dict(model=model, messages=messages, max_tokens=self.limits['max_output_tokens'],
                   timeout=self.limits['timeout_seconds'], num_retries=self.limits['retries'])  # no temperature: newer Claude models accept only the default
+        kw.update(extra or {})
         if json_mode:
             kw['response_format'] = {'type': 'json_object'}
         if os.environ.get('LITELLM_API_BASE'):
@@ -73,4 +78,4 @@ class Gateway:
             cost = float(self.limits['unpriced_call_usd'])
         self.spent_usd += cost
         self.calls.append({'provider': provider, 'stage': stage, 'model': model, 'usd': cost})
-        return resp.choices[0].message.content
+        return resp
