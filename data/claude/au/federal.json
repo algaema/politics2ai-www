@@ -2,7 +2,7 @@
   "schema": 1,
   "jurisdiction": "au",
   "election": "federal",
-  "election_date": null,
+  "election_date": "2028-09-23",
   "updated_at": "2026-12-09",
   "provider": "claude",
   "model": "claude-sonnet-5-5",
