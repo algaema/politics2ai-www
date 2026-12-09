@@ -16,8 +16,10 @@ export function useNow(every = 1000) {
 }
 
 const POLLING_HOURS = 10; // 8am to 6pm
-export function statusOf(e: Election, now: number | null): 'upcoming' | 'in_progress' | 'concluded' {
-  if (!e.polls_open || now === null) return 'upcoming';
+/** Only for a confirmed or called date: an assumed or unset date gets no status. */
+export function statusOf(e: Election, now: number | null): 'upcoming' | 'in_progress' | 'concluded' | null {
+  if (e.date_basis !== 'official' || !e.polls_open) return null;
+  if (now === null) return 'upcoming';
   const open = Date.parse(e.polls_open);
   return now < open ? 'upcoming' : now < open + POLLING_HOURS * 3600e3 ? 'in_progress' : 'concluded';
 }

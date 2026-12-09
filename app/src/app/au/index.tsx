@@ -25,10 +25,11 @@ export default function Hub() {
       <View style={s.grid} role="list">
         {ELECTIONS.map((e) => {
           const data = e.providers[SITE.default_provider];
+          const status = statusOf(e, now);
           return (
             <View key={e.id} role="listitem" style={[s.card, { backgroundColor: t.card, borderColor: t.line }]}>
               <H level={2} style={s.name}><Nav href={`/au/${e.id}`} style={s.name}>{e.name}</Nav></H>
-              <T small style={[s.badge, { borderColor: t.line }]}>{u(statusOf(e, now))}</T>
+              {status && <T small style={[s.badge, { borderColor: t.line }]}>{u(status)}</T>}
               <DateInfo e={e} />
               {e.polls_open && <Countdown target={e.polls_open} compact />}
               <T small muted>
