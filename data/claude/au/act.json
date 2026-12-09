@@ -1,0 +1,410 @@
+{
+  "schema": 1,
+  "jurisdiction": "au",
+  "election": "act",
+  "election_date": "2028-10-21",
+  "updated_at": "2026-12-09",
+  "provider": "claude",
+  "model": "claude-sonnet-5-5",
+  "party_sources": {
+    "lab": [
+      "act.budGlance",
+      "act.budRelease"
+    ],
+    "lib": [
+      "act.abcReply",
+      "act.regionLibs"
+    ],
+    "grn": [
+      "act.abcReply",
+      "act.abcClay"
+    ],
+    "on": [
+      "act.regionPoll"
+    ]
+  },
+  "date_sources": [
+    "act.elections"
+  ],
+  "context_sources": {
+    "1": [
+      "act.wikiLa"
+    ],
+    "2": [
+      "act.elections"
+    ]
+  },
+  "bullets": [
+    {
+      "id": "act.energy.lab.1",
+      "topic": "energy",
+      "party": "lab",
+      "text": "The 2026-27 Budget (10 June 2026) lifts the Sustainable Household Scheme loan cap to $20,000 for all products for new participants from 1 July 2026, and adds electric cargo bikes. It continues the Renters' Home Energy Program and the Home Energy Support Program, funds replacing gas furnaces with electric reverse-cycle appliances in schools, and funds an Electric Vehicle TAFE Centre of Excellence with a Clean Energy Fund.",
+      "claim_type": "fact",
+      "source_ids": [
+        "act.budGlance"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "act.energy.lab.2",
+      "topic": "energy",
+      "party": "lab",
+      "text": "The Budget restates the Government's commitment to net zero by 2045.",
+      "claim_type": "fact",
+      "source_ids": [
+        "act.budGlance"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "act.energy.lib.1",
+      "topic": "energy",
+      "party": "lib",
+      "text": "No Canberra Liberal energy policy was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "act.energy.grn.1",
+      "topic": "energy",
+      "party": "grn",
+      "text": "On stepping down as leader in April 2026, Shane Rattenbury pointed to the gas phase-out, 100% renewable electricity and electric vehicle uptake as the Greens' achievements in government.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.abcRatt"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-04-20"
+    },
+    {
+      "id": "act.energy.on.1",
+      "topic": "energy",
+      "party": "on",
+      "text": "One Nation has no ACT policies, candidates or registration, and no ACT seat.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "act.housing.lab.1",
+      "topic": "housing",
+      "party": "lab",
+      "text": "The 2026-27 Budget invests $770 million in new and expanded housing initiatives, including over $360 million for 450 more public housing dwellings, towards 13,200 public housing homes by 2030 and 30,000 more homes enabled by 2030. First home buyers and eligible pensioners no longer pay stamp duty.",
+      "claim_type": "fact",
+      "source_ids": [
+        "act.budGlance"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "act.housing.lab.2",
+      "topic": "housing",
+      "party": "lab",
+      "text": "The Budget halves the Lease Variation Charge for eligible missing-middle developments, funds the \"Canberra House\" Pattern Book ($1 million), and provides over $180 million for public housing repairs, including insourcing.",
+      "claim_type": "fact",
+      "source_ids": [
+        "act.budGlance"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "act.housing.lib.1",
+      "topic": "housing",
+      "party": "lib",
+      "text": "No Canberra Liberal post-election housing policy was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "act.housing.grn.1",
+      "topic": "housing",
+      "party": "grn",
+      "text": "Greens leader Jo Clay named affordable housing and ending rough sleeping among her priorities when elected leader on 30 June 2026, and the Greens welcomed further renter assistance in the Budget reply.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.abcClay",
+        "act.abcReply"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-30"
+    },
+    {
+      "id": "act.housing.on.1",
+      "topic": "housing",
+      "party": "on",
+      "text": "One Nation has no ACT policies, candidates or registration, and no ACT seat.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "act.transport.lab.1",
+      "topic": "transport",
+      "party": "lab",
+      "text": "On 23 January 2026 the Government said the first track for Light Rail Stage 2A (City to Commonwealth Park) had been laid, with operations on schedule for 2028. The Budget funds continued delivery of the City to Woden extension, cuts the monthly fare cap for tertiary students, and puts $25 million into Canberra-Sydney rail.",
+      "claim_type": "fact",
+      "source_ids": [
+        "act.lightRail",
+        "act.budGlance"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-01-23"
+    },
+    {
+      "id": "act.transport.lib.1",
+      "topic": "transport",
+      "party": "lib",
+      "text": "Opposition Leader Mark Parton proposes a flat 50 cent fare on buses and light rail across the network. The party says its public transport policy is not finalised.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.abcReply",
+        "act.regionLibs"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-12"
+    },
+    {
+      "id": "act.transport.grn.1",
+      "topic": "transport",
+      "party": "grn",
+      "text": "In their Budget reply (12 June 2026) the Greens said the next stage of light rail is pushed to 2029-30, Woden will not be reached until well into the next decade and there is no planning for Stage 3 to Belconnen. They want free public transport for concession card holders and students.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.abcReply"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-12"
+    },
+    {
+      "id": "act.transport.on.1",
+      "topic": "transport",
+      "party": "on",
+      "text": "One Nation has no ACT policies, candidates or registration, and no ACT seat.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "act.budget.lab.1",
+      "topic": "budget",
+      "party": "lab",
+      "text": "The 2026-27 Budget (10 June 2026, Treasurer Chris Steel) estimates a $323.4 million deficit in 2026-27, improving to a $244.2 million surplus by 2028-29. It adjusts the infrastructure program for sustainability, creates a Restructure Fund and limits external contractors.",
+      "claim_type": "fact",
+      "source_ids": [
+        "act.budGlance",
+        "act.budRelease"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-10"
+    },
+    {
+      "id": "act.budget.lib.1",
+      "topic": "budget",
+      "party": "lib",
+      "text": "Parton called the finances a \"massive red hole\". The party would legislate a Charter of Budget Responsibility and cut discretionary spending such as travel and consultants.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.abcReply",
+        "act.regionLibs"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-12"
+    },
+    {
+      "id": "act.budget.grn.1",
+      "topic": "budget",
+      "party": "grn",
+      "text": "The Greens want higher gambling taxes and a review of private school tax concessions (about $50 million in 2024-25), with the money redirected to public schools. They ended their agreement with Labor on 16 September 2026 but said they would support passing the Budget.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.abcReply",
+        "act.abcSplit"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-09-16"
+    },
+    {
+      "id": "act.budget.on.1",
+      "topic": "budget",
+      "party": "on",
+      "text": "One Nation has no ACT policies, candidates or registration, and no ACT seat.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "act.services.lab.1",
+      "topic": "services",
+      "party": "lab",
+      "text": "Health: new initiatives worth more than $910 million over four years, including $1.3 billion over seven years for the new Northside Hospital (about $1.5 billion over a decade), with main construction expected to start in 2027-28 and more than 200 new inpatient beds.",
+      "claim_type": "fact",
+      "source_ids": [
+        "act.budGlance"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "act.services.lab.2",
+      "topic": "services",
+      "party": "lab",
+      "text": "Education: $253 million over four years, including over $46 million for Stage 2 of the Whitlam School and a second Gungahlin college, and free four-year-old preschool in public schools through 2026 and 2027. Justice, police and emergency services initiatives total $198.3 million over four years, including $18.9 million for 24 new Director of Public Prosecutions positions.",
+      "claim_type": "fact",
+      "source_ids": [
+        "act.budGlance"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "act.services.lib.1",
+      "topic": "services",
+      "party": "lib",
+      "text": "Parton would expand endometriosis and pelvic pain services at Canberra Hospital and introduce a Suicide Prevention Bill by the end of 2026. The party would re-criminalise small-quantity recreational meth possession, pilot a \"Safer Summer\" knife-wanding program in 2028-29 and deploy graffiti-removal teams starting in Civic.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.regionLibs",
+        "act.abcReply"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-12"
+    },
+    {
+      "id": "act.services.grn.1",
+      "topic": "services",
+      "party": "grn",
+      "text": "The Greens want private school tax concessions reviewed and redirected to public schools, and welcomed the scrapping of the health levy.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.abcReply"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-12"
+    },
+    {
+      "id": "act.services.on.1",
+      "topic": "services",
+      "party": "on",
+      "text": "One Nation has no ACT policies, candidates or registration, and no ACT seat.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "act.other.lab.1",
+      "topic": "other",
+      "party": "lab",
+      "text": "The Budget abolishes stamp duty for first home buyers, provides $37.5 million for the Belconnen Basketball Stadium expansion, and funds a 25 per cent increase for arts organisations.",
+      "claim_type": "fact",
+      "source_ids": [
+        "act.budGlance"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "act.other.lib.1",
+      "topic": "other",
+      "party": "lib",
+      "text": "The Canberra Liberals are in turmoil after two MLAs left the party in 2026. Parton pledged to \"unify the party\" and says a full policy suite will come before the 2028 election.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.abcCain"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-12-01"
+    },
+    {
+      "id": "act.other.grn.1",
+      "topic": "other",
+      "party": "grn",
+      "text": "On 16 September 2026 the Greens ended their agreement with Labor, ruled out a new one before the election, and said they are not considering forming government with the Liberals.",
+      "claim_type": "fact",
+      "source_ids": [
+        "act.abcSplit"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-09-16"
+    },
+    {
+      "id": "act.other.on.1",
+      "topic": "other",
+      "party": "on",
+      "text": "One Nation has no ACT policies, candidates or registration, and no ACT seat.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "act.polls.1",
+      "topic": "polls",
+      "party": null,
+      "text": "DemosAU (2 to 16 July 2026, 979 voters): Labor 32% (34.1% at the 2024 election), Liberal 21% (33.5%), Greens 11% (12.2%), One Nation 14%, a generic independent 19%. Preferred leader ratings, positive/neutral/negative: Barr 33/29/38, Parton 26/48/28.",
+      "claim_type": "poll",
+      "source_ids": [
+        "act.pb",
+        "act.regionPoll"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-07-23"
+    },
+    {
+      "id": "act.polls.2",
+      "topic": "polls",
+      "party": null,
+      "text": "Seats in the 25-seat Legislative Assembly: Labor 10, Liberal 7, Greens 4, independents 4. Two Liberals, Leanne Castley (3 June 2026) and Peter Cain (28 November 2026), have left the party to sit outside it, and Thomas Emerson left the Independents for Canberra group in February 2025. Rebecca Vassarotti replaced Shane Rattenbury for the Greens on 4 June 2026.",
+      "claim_type": "fact",
+      "source_ids": [
+        "act.members",
+        "act.elections",
+        "act.wikiLa"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-12-04"
+    }
+  ]
+}

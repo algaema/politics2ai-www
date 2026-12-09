@@ -8,5 +8,10 @@ date_note: "Assumed: fourth Saturday in August 2028, under the Northern Territor
 date_source: https://en.wikipedia.org/wiki/2028_Northern_Territory_general_election
 date_source_checked: search_result   # secondary source; replace with NTEC or the Electoral Act
 commission: {name: Northern Territory Electoral Commission, url: https://ntec.nt.gov.au/}
+term_start: "2024-08-24T08:00:00+09:30"   # the last election
+# Default order: current Legislative Assembly seats, most first (CLP 17, Labor 6, independents 2, Greens 0, One Nation 0). The Greens and One Nation
+# are tied at none, so they keep their usual order.
+parties: [lib, lab, grn, on]
+topics: [energy, housing, transport, budget, services, other, polls]
 refresh: weekly
-authorisation_rules: null
+authorisation_rules: null   # check the state electoral commission's rules before this page is published

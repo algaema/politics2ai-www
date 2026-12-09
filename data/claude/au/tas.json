@@ -1,0 +1,426 @@
+{
+  "schema": 1,
+  "jurisdiction": "au",
+  "election": "tas",
+  "election_date": "2029-09-15",
+  "updated_at": "2026-12-09",
+  "provider": "claude",
+  "model": "claude-sonnet-5-5",
+  "party_sources": {
+    "lib": [
+      "tas.speech"
+    ],
+    "lab": [
+      "tas.ttSots",
+      "tas.abcKinder"
+    ],
+    "grn": [
+      "tas.grnSite"
+    ],
+    "on": [
+      "tas.pulseOn"
+    ]
+  },
+  "date_sources": [
+    "tas.wikiNext"
+  ],
+  "context_sources": {
+    "1": [
+      "tas.wikiElec"
+    ],
+    "2": [
+      "tas.wikiNext"
+    ]
+  },
+  "bullets": [
+    {
+      "id": "tas.energy.lab.1",
+      "topic": "energy",
+      "party": "lab",
+      "text": "No Tasmanian Labor energy policy was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "tas.energy.lib.1",
+      "topic": "energy",
+      "party": "lib",
+      "text": "The 2026-27 Budget (21 May 2026) provides around $1.5 billion in equity contributions to government businesses for infrastructure across energy, transport, ports, rail, irrigation and community facilities, and the speech names Marinus Link as enabling infrastructure.",
+      "claim_type": "fact",
+      "source_ids": [
+        "tas.speech"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-21"
+    },
+    {
+      "id": "tas.energy.grn.1",
+      "topic": "energy",
+      "party": "grn",
+      "text": "No Tasmanian Greens energy policy was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "tas.energy.on.1",
+      "topic": "energy",
+      "party": "on",
+      "text": "No One Nation Tasmania state policy was found: the party holds no seat, and its platform had not been published when it was registered (26 August 2026).",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "tas.housing.lab.1",
+      "topic": "housing",
+      "party": "lab",
+      "text": "In the March 2026 State of the State reply, Opposition Leader Josh Willie promised a plan to build more homes, with no target or cost.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.ttSots"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "tas.housing.lib.1",
+      "topic": "housing",
+      "party": "lib",
+      "text": "The 2026-27 Budget puts over $900 million over four years into housing, towards the goal of 10,000 more social and affordable homes by 2032. The First Home Owner Grant rises to $20,000 for 12 months from 1 July 2026, up from the $10,000 it was due to fall to.",
+      "claim_type": "fact",
+      "source_ids": [
+        "tas.speech"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-21"
+    },
+    {
+      "id": "tas.housing.lib.2",
+      "topic": "housing",
+      "party": "lib",
+      "text": "On 3 March 2026 the Premier announced that the Department of State Growth will be replaced by Building Tasmania, which takes over Homes Tasmania. The Government says this saves more than a quarter of a billion dollars, and about 250 full-time positions are to be cut.",
+      "claim_type": "fact",
+      "source_ids": [
+        "tas.abcBt"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-03-03"
+    },
+    {
+      "id": "tas.housing.grn.1",
+      "topic": "housing",
+      "party": "grn",
+      "text": "The Greens say they want to control rising rents, strictly limit short-stay accommodation, and build more public and affordable homes (undated policy page).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.grnSite"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "tas.housing.on.1",
+      "topic": "housing",
+      "party": "on",
+      "text": "No One Nation Tasmania state policy was found: the party holds no seat, and its platform had not been published when it was registered (26 August 2026).",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "tas.transport.lab.1",
+      "topic": "transport",
+      "party": "lab",
+      "text": "In the 2026 Budget reply Willie proposed turning TasPorts into a \"dedicated transport infrastructure entity\" that would own TT-Line's ships, berths and terminals and take on its estimated $1 billion debt. Labor also wants a Commonwealth funding agreement for the Bass Strait service.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.abcTtline"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-26"
+    },
+    {
+      "id": "tas.transport.lib.1",
+      "topic": "transport",
+      "party": "lib",
+      "text": "The 2026-27 Budget includes $506 million in equity for TT-Line over four years, continues free public transport and puts $145 million into the Bass Highway. The speech says almost half of the $3.5 billion general government infrastructure program goes to roads and bridges.",
+      "claim_type": "fact",
+      "source_ids": [
+        "tas.speech",
+        "tas.abcTtline"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-26"
+    },
+    {
+      "id": "tas.transport.grn.1",
+      "topic": "transport",
+      "party": "grn",
+      "text": "No Tasmanian Greens transport policy was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "tas.transport.on.1",
+      "topic": "transport",
+      "party": "on",
+      "text": "No One Nation Tasmania state policy was found: the party holds no seat, and its platform had not been published when it was registered (26 August 2026).",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "tas.budget.lab.1",
+      "topic": "budget",
+      "party": "lab",
+      "text": "No Tasmanian Labor costed alternative budget was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "tas.budget.lib.1",
+      "topic": "budget",
+      "party": "lib",
+      "text": "The 2026-27 Budget (21 May 2026, Treasurer Eric Abetz) has no tax increases. It targets efficiencies of about $216 million in 2026-27, rising to more than $440 million by the end of the forward estimates, a net operating surplus \"in just two years\", and peak net debt in 2028-29.",
+      "claim_type": "fact",
+      "source_ids": [
+        "tas.speech"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-21"
+    },
+    {
+      "id": "tas.budget.grn.1",
+      "topic": "budget",
+      "party": "grn",
+      "text": "No Tasmanian Greens Budget response was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "tas.budget.on.1",
+      "topic": "budget",
+      "party": "on",
+      "text": "No One Nation Tasmania state policy was found: the party holds no seat, and its platform had not been published when it was registered (26 August 2026).",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "tas.services.lab.1",
+      "topic": "services",
+      "party": "lab",
+      "text": "Health: in the March 2026 reply Willie promised \"a plan to strengthen the health system\", with no figures. Education: on 19 February 2026 Labor proposed five-day kindergarten in all public schools (currently 15 hours a week), which it says costs about $15 million excluding capital works, plus guaranteed preschool for three-year-olds. The Education Minister said the plan lacks detail and costings.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.ttSots",
+        "tas.abcKinder"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-02-19"
+    },
+    {
+      "id": "tas.services.lab.2",
+      "topic": "services",
+      "party": "lab",
+      "text": "Justice: Labor proposes a cap of five firearms for recreational hunters and ten for primary producers and sports shooters (March 2026).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.ttSots"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "tas.services.lib.1",
+      "topic": "services",
+      "party": "lib",
+      "text": "Health is the largest expenditure in the 2026-27 Budget, at $15 billion over the Budget and forward estimates. It adds more than $165 million for bulk-billing GP clinics, women's health and workforce, $15 million for the Huon Valley Health Precinct and $363 million for the Launceston General Hospital redevelopment.",
+      "claim_type": "fact",
+      "source_ids": [
+        "tas.speech"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-21"
+    },
+    {
+      "id": "tas.services.lib.2",
+      "topic": "services",
+      "party": "lib",
+      "text": "The Budget continues free school lunch and breakfast programs, directs over $300 million to frontline policing, patrols and family-violence responses, and over $39 million over four years for legal assistance.",
+      "claim_type": "fact",
+      "source_ids": [
+        "tas.speech"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-21"
+    },
+    {
+      "id": "tas.services.grn.1",
+      "topic": "services",
+      "party": "grn",
+      "text": "The Greens say big corporations should \"pay their fair share\" to fully staff the health system and fund preventative healthcare (undated).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.grnSite"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "tas.services.grn.2",
+      "topic": "services",
+      "party": "grn",
+      "text": "The Greens' conversion practices ban bill passed the House of Assembly on 29 October 2026 and goes to the Legislative Council. Labor backed it with all 10 votes, and the Liberals had a conscience vote.",
+      "claim_type": "fact",
+      "source_ids": [
+        "tas.pulseConv"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-10-29"
+    },
+    {
+      "id": "tas.services.on.1",
+      "topic": "services",
+      "party": "on",
+      "text": "No One Nation Tasmania state policy was found: the party holds no seat, and its platform had not been published when it was registered (26 August 2026).",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "tas.other.lab.1",
+      "topic": "other",
+      "party": "lab",
+      "text": "On 24 November 2026 the Government announced the Macquarie Point stadium cost had risen to $1.23 billion (precinct $1.54 billion), above its $875 million state cap. Labor voted with the Government against a Greens motion to honour the cap, and Willie wants the federal government to pay more.",
+      "claim_type": "fact",
+      "source_ids": [
+        "tas.abcStadium",
+        "tas.abcLabor"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-12-08"
+    },
+    {
+      "id": "tas.other.lib.1",
+      "topic": "other",
+      "party": "lib",
+      "text": "The Government says it will build the stadium regardless of cost and exceed the $875 million state cap, and plans to sign a build contract with BESIX Watpac. The federal government has committed $240 million and the AFL $15 million. Parliament approved the project in December 2025.",
+      "claim_type": "fact",
+      "source_ids": [
+        "tas.abcStadium",
+        "tas.abcLabor"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-12-08"
+    },
+    {
+      "id": "tas.other.grn.1",
+      "topic": "other",
+      "party": "grn",
+      "text": "The Greens oppose the stadium, calling it a \"billion dollar price tag that we just can't afford\", and moved a motion in November 2026 to enforce the $875 million cap, which failed.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.grnSite",
+        "tas.abcStadium"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-11-24"
+    },
+    {
+      "id": "tas.other.on.1",
+      "topic": "other",
+      "party": "on",
+      "text": "One Nation was cleared to run in Tasmanian elections on 26 August 2026. Pauline Hanson said health, cost of living, energy, jobs, forestry and firearms are expected to feature in its policies.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.pulseOn"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-08-26"
+    },
+    {
+      "id": "tas.polls.1",
+      "topic": "polls",
+      "party": null,
+      "text": "EMRS Omnibus (17 to 18 August 2026, 1,000 voters): Liberal 26%, Labor 23%, One Nation 21%, Greens 16%, independents 14%. Preferred premier: Rockliff 37, Willie 30.",
+      "claim_type": "poll",
+      "source_ids": [
+        "tas.emrsAug"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "tas.polls.2",
+      "topic": "polls",
+      "party": null,
+      "text": "EMRS (11 to 13 May 2026, 1,000 voters): Liberal 25%, Labor 24%, One Nation 19%, Greens 14%, independents 16%. It was the first time the Liberal and Labor vote combined fell under 50% in the EMRS series. Preferred premier: Rockliff 44, Willie 25.",
+      "claim_type": "poll",
+      "source_ids": [
+        "tas.pbMay"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-18"
+    },
+    {
+      "id": "tas.polls.3",
+      "topic": "polls",
+      "party": null,
+      "text": "Seats in the 35-seat House of Assembly: Liberal 14, Labor 10, independents 6, Greens 4, Shooters Fishers and Farmers 1, One Nation 0. Helen Burnet left the Greens to sit as an independent on 2 January 2026.",
+      "claim_type": "fact",
+      "source_ids": [
+        "tas.wikiTha",
+        "tas.wikiNext"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    }
+  ]
+}

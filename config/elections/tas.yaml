@@ -12,5 +12,9 @@ date_note: "Assumed, an estimate of about the latest possible date. The House of
 date_source: https://www.tec.tas.gov.au/house-of-assembly/elections-2025/index.html
 date_source_checked: page_read   # polling day and timetable for 2025; the term end comes from the TEC election report and Government House (writs returned 5 Aug 2025)
 commission: {name: Tasmanian Electoral Commission, url: https://www.tec.tas.gov.au/}
+term_start: "2025-07-19T08:00:00+10:00"   # the last election
+# Default order: current House of Assembly seats, most first (Liberal 14, Labor 10, independents 6, Greens 4, SFF 1, One Nation 0).
+parties: [lib, lab, grn, on]
+topics: [energy, housing, transport, budget, services, other, polls]
 refresh: weekly
-authorisation_rules: null
+authorisation_rules: null   # check the state electoral commission's rules before this page is published

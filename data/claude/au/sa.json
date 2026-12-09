@@ -1,0 +1,501 @@
+{
+  "schema": 1,
+  "jurisdiction": "au",
+  "election": "sa",
+  "election_date": "2030-03-16",
+  "updated_at": "2026-12-09",
+  "provider": "claude",
+  "model": "claude-sonnet-5-5",
+  "party_sources": {
+    "lab": [
+      "sa.budget"
+    ],
+    "lib": [
+      "sa.reply",
+      "sa.promises"
+    ],
+    "grn": [
+      "sa.grnRent",
+      "sa.grnRevenue"
+    ],
+    "on": [
+      "sa.onGas"
+    ]
+  },
+  "date_sources": [
+    "sa.wikiElec"
+  ],
+  "context_sources": {
+    "1": [
+      "sa.wikiElec"
+    ],
+    "2": [
+      "sa.wikiElec"
+    ]
+  },
+  "bullets": [
+    {
+      "id": "sa.energy.lab.1",
+      "topic": "energy",
+      "party": "lab",
+      "text": "Budget 2026-27 (4 June 2026): $15 million over two years for community batteries for about 10,500 low-income households, $2.7 million in 2027-28 for 16 community batteries, and $4.9 million over four years to reduce safety risks at the Leigh Creek Coalfield site.",
+      "claim_type": "fact",
+      "source_ids": [
+        "sa.budget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-05"
+    },
+    {
+      "id": "sa.energy.lib.1",
+      "topic": "energy",
+      "party": "lib",
+      "text": "No South Australian Liberal energy policy was read in the sources used.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "sa.energy.on.1",
+      "topic": "energy",
+      "party": "on",
+      "text": "On 21 May 2026 Pauline Hanson said One Nation would take an early 30 per cent stake in gas exploration projects, cut gas red tape and abolish net-zero policies.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.onGas"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-21"
+    },
+    {
+      "id": "sa.energy.on.2",
+      "topic": "energy",
+      "party": "on",
+      "text": "Before the election, One Nation backed coal, including a new black coal plant at Port Augusta, and nuclear power.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.otr"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "before",
+      "dated": "2026-03-18"
+    },
+    {
+      "id": "sa.energy.grn.1",
+      "topic": "energy",
+      "party": "grn",
+      "text": "Before the election (November 2025), the Greens proposed banning new gas connections to homes and legislating net zero by 2035, in a $382 million climate, energy and environment plan costed over four years.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.grnGas"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "before",
+      "dated": "2025-11-19"
+    },
+    {
+      "id": "sa.housing.lab.1",
+      "topic": "housing",
+      "party": "lab",
+      "text": "Budget 2026-27: a $2.5 billion housing package including $500 million to buy land and fast-track development and $500 million for city apartments, and $140 million to renovate 300 vacant public homes and create 200 supported accommodation places.",
+      "claim_type": "fact",
+      "source_ids": [
+        "sa.budget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-05"
+    },
+    {
+      "id": "sa.housing.lab.2",
+      "topic": "housing",
+      "party": "lab",
+      "text": "The Budget also has $50 million to fast-track 400 homes at Playford Alive by the end of 2027, a $7 million portable rental bonds scheme and a $29.5 million Housing Skills Package for 1,000 tradie pathways.",
+      "claim_type": "fact",
+      "source_ids": [
+        "sa.budget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-05"
+    },
+    {
+      "id": "sa.housing.lib.1",
+      "topic": "housing",
+      "party": "lib",
+      "text": "On 16 June 2026 Opposition Leader Ashton Hurn promised stamp duty concessions for first home buyers buying existing homes.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.reply"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-16"
+    },
+    {
+      "id": "sa.housing.lib.2",
+      "topic": "housing",
+      "party": "lib",
+      "text": "Before the election the Liberals proposed scrapping stamp duty for first home buyers on existing homes up to $1 million, and a downsizer concession for people over 55.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.promises"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "before",
+      "dated": "2026-03-18"
+    },
+    {
+      "id": "sa.housing.on.1",
+      "topic": "housing",
+      "party": "on",
+      "text": "Before the election, One Nation proposed lower immigration and a permanent ban on foreign ownership of homes, with no dollar figures.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.promises",
+        "sa.otr"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "before",
+      "dated": "2026-03-18"
+    },
+    {
+      "id": "sa.housing.grn.1",
+      "topic": "housing",
+      "party": "grn",
+      "text": "On 29 May 2026 the Greens called for a 12-month rent freeze and more than 20,000 new homes.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.grnRent"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-01"
+    },
+    {
+      "id": "sa.housing.grn.2",
+      "topic": "housing",
+      "party": "grn",
+      "text": "Before the election the Greens proposed 20,000 public homes over four years.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.otr"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "before",
+      "dated": "2026-03-18"
+    },
+    {
+      "id": "sa.transport.lab.1",
+      "topic": "transport",
+      "party": "lab",
+      "text": "Budget 2026-27: $80 million over five years for the Adelaide and Hawthorn Road intersection and $90 million over five years for the South Eastern Freeway. The annual metroCARD fare increase is paused until at least 1 October 2026, after which a single metro ticket would rise from $4.55 to $4.75.",
+      "claim_type": "fact",
+      "source_ids": [
+        "sa.budget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-05"
+    },
+    {
+      "id": "sa.transport.lab.2",
+      "topic": "transport",
+      "party": "lab",
+      "text": "The Budget also funds a metroCARD zone extension to Murray Bridge ($1.9 million in 2026-27) and a battery-powered train trial on the Belair line ($3.5 million).",
+      "claim_type": "fact",
+      "source_ids": [
+        "sa.budget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-05"
+    },
+    {
+      "id": "sa.transport.lib.1",
+      "topic": "transport",
+      "party": "lib",
+      "text": "No South Australian Liberal transport policy was read in the sources used.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "sa.transport.on.1",
+      "topic": "transport",
+      "party": "on",
+      "text": "No One Nation South Australia transport policy was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "sa.transport.grn.1",
+      "topic": "transport",
+      "party": "grn",
+      "text": "On 29 May 2026 the Greens asked for free public transport.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.grnRent"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-01"
+    },
+    {
+      "id": "sa.transport.grn.2",
+      "topic": "transport",
+      "party": "grn",
+      "text": "Before the election the Greens proposed 50-cent fares on all public transport and $12 billion for 100 km of new tram lines.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.otr"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "before",
+      "dated": "2026-03-18"
+    },
+    {
+      "id": "sa.budget.lab.1",
+      "topic": "budget",
+      "party": "lab",
+      "text": "Budget 2026-27 (4 June 2026): operating surplus forecast at $189 million this year, then $285 million, $348 million and $327 million. Net debt is projected to reach $53.6 billion by 2030.",
+      "claim_type": "fact",
+      "source_ids": [
+        "sa.budget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-05"
+    },
+    {
+      "id": "sa.budget.lib.1",
+      "topic": "budget",
+      "party": "lib",
+      "text": "On 16 June 2026 Hurn said 27 of 28 departments overspent, by $1.3 billion in total. She proposed a Public Finance Transparency Bill 2026, cutting 4,000 back-office jobs, and raising the payroll tax threshold from $1.5 million to $2.1 million.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.reply"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-16"
+    },
+    {
+      "id": "sa.budget.on.1",
+      "topic": "budget",
+      "party": "on",
+      "text": "On 5 June 2026 One Nation MLC Cory Bernardi said he was pushing legislation for a $54 billion debt cap, just above the $53.6 billion forecast for 2030.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.fallout"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-05"
+    },
+    {
+      "id": "sa.budget.grn.1",
+      "topic": "budget",
+      "party": "grn",
+      "text": "The Greens' revenue plan estimates $13.786 billion over four years, including mineral royalties at 20% (from 3.5% to 5%), petroleum royalties at 25% (from 10%) and a big bank levy of 0.1% a quarter. The page is undated and uses 2025-26 Budget data.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.grnRevenue"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "sa.services.lab.1",
+      "topic": "services",
+      "party": "lab",
+      "text": "Health, Budget 2026-27: $1.7 billion over the forward estimates for hospitals, $28 million for a mental health unit at Royal Adelaide Hospital, a $2,000 IVF rebate per cycle (up to two cycles, $18.5 million over four years) and a $22 million emergency department at Clare.",
+      "claim_type": "fact",
+      "source_ids": [
+        "sa.budget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-05"
+    },
+    {
+      "id": "sa.services.lab.2",
+      "topic": "services",
+      "party": "lab",
+      "text": "Education, Budget 2026-27: $174 million for free public school from 2027 and $624.5 million over five years to bring forward three-year-old preschool, with over 7,500 three-year-olds expected to start in 2027.",
+      "claim_type": "fact",
+      "source_ids": [
+        "sa.budget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-05"
+    },
+    {
+      "id": "sa.services.lab.3",
+      "topic": "services",
+      "party": "lab",
+      "text": "Justice, Budget 2026-27: $5 million a year for 59 temporary beds at Mount Gambier Prison, and $5.3 million to upgrade air conditioning at Port Augusta Prison.",
+      "claim_type": "fact",
+      "source_ids": [
+        "sa.budget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-05"
+    },
+    {
+      "id": "sa.services.lib.1",
+      "topic": "services",
+      "party": "lib",
+      "text": "Before the election the Liberals proposed a $350 million Barossa hospital, 250 beds through five Transition Care Centres, a $40 million Breaking the Cycle Fund for high-risk youth and a $10,000 apprentice bonus.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.promises",
+        "sa.otr"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "before",
+      "dated": "2026-03-18"
+    },
+    {
+      "id": "sa.services.on.1",
+      "topic": "services",
+      "party": "on",
+      "text": "Before the election, One Nation proposed removing non-core school subjects, stripping \"ideological\" content, stricter discipline and expulsion rules, and more mental health, aged care and disability beds, with no figures.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.otr"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "before",
+      "dated": "2026-03-18"
+    },
+    {
+      "id": "sa.services.grn.1",
+      "topic": "services",
+      "party": "grn",
+      "text": "Before the election the Greens proposed 50 free local health clinics, free ambulance for pension and concession holders, fully funding state schools by 2029, and implementing the Royal Commission recommendations on domestic, family and sexual violence.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.otr"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "before",
+      "dated": "2026-03-18"
+    },
+    {
+      "id": "sa.other.lab.1",
+      "topic": "other",
+      "party": "lab",
+      "text": "The Budget includes $45.5 million over four years for Out of School Hours Care at 68 primary schools (2,300 places).",
+      "claim_type": "fact",
+      "source_ids": [
+        "sa.budget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-05"
+    },
+    {
+      "id": "sa.other.lib.1",
+      "topic": "other",
+      "party": "lib",
+      "text": "Hurn's 16 June 2026 reply also proposed a six-point fuel security framework and exempting employers who train apprentices from payroll tax.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.reply"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-16"
+    },
+    {
+      "id": "sa.other.on.1",
+      "topic": "other",
+      "party": "on",
+      "text": "No other One Nation South Australia policy was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "sa.other.grn.1",
+      "topic": "other",
+      "party": "grn",
+      "text": "The Greens propose a 65% tax on gaming machines with a licence buyback phase-out, and cancelling the $50 million North Adelaide Golf Club redevelopment. The page is undated.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.grnRevenue"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "sa.polls.1",
+      "topic": "polls",
+      "party": null,
+      "text": "DemosAU (3 to 24 November 2026, 975 voters): Labor 33%, One Nation 25%, Liberal 20%, Greens 12%. Two-party preferred, Labor against One Nation: 55 to 45, from 58 to 42. Preferred premier: Malinauskas 43, Bernardi 20, Hurn 19.",
+      "claim_type": "poll",
+      "source_ids": [
+        "sa.poll1209"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-12-09"
+    },
+    {
+      "id": "sa.polls.2",
+      "topic": "polls",
+      "party": null,
+      "text": "DemosAU (5 to 26 August 2026, 1,012 voters): Labor 37%, One Nation 25%, Liberal 17%, Greens 13%. Two-party preferred, Labor against One Nation: 58 to 42.",
+      "claim_type": "poll",
+      "source_ids": [
+        "sa.poll0903"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-09-03"
+    },
+    {
+      "id": "sa.polls.3",
+      "topic": "polls",
+      "party": null,
+      "text": "DemosAU for InDaily (29 May to 15 June 2026, 931 voters): Labor 35%, One Nation 26%, Liberal 18%, Greens 13%. Two-party preferred, Labor against One Nation: 56 to 44.",
+      "claim_type": "poll",
+      "source_ids": [
+        "sa.poll0625"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-25"
+    },
+    {
+      "id": "sa.polls.4",
+      "topic": "polls",
+      "party": null,
+      "text": "Seats in the 47-seat House of Assembly: Labor 34, Liberal 5, One Nation 4, independents 4, Greens 0. One Nation won its first lower house seats at the 21 March 2026 election, and its state leader, Cory Bernardi, sits in the Legislative Council.",
+      "claim_type": "fact",
+      "source_ids": [
+        "sa.wikiMembers",
+        "sa.wikiElec"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    }
+  ]
+}

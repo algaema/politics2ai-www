@@ -1,0 +1,442 @@
+{
+  "schema": 1,
+  "jurisdiction": "au",
+  "election": "wa",
+  "election_date": "2029-03-10",
+  "updated_at": "2026-12-09",
+  "provider": "claude",
+  "model": "claude-sonnet-5-5",
+  "party_sources": {
+    "lab": [
+      "wa.budAnn",
+      "wa.budMs"
+    ],
+    "lib": [
+      "wa.abcLib"
+    ],
+    "grn": [
+      "wa.grnEd"
+    ],
+    "on": [
+      "wa.wikiBy"
+    ]
+  },
+  "date_sources": [
+    "wa.wikiSeat"
+  ],
+  "context_sources": {
+    "1": [
+      "wa.wikiSeat"
+    ],
+    "2": [
+      "wa.wikiSeat"
+    ]
+  },
+  "bullets": [
+    {
+      "id": "wa.energy.lab.1",
+      "topic": "energy",
+      "party": "lab",
+      "text": "The 2026-27 Budget (7 May 2026) includes $2.6 billion for water and energy projects, among them the Kalgoorlie Vanadium Battery, green iron and steel pilot projects and the Made in WA Energy Affordability Investment Program.",
+      "claim_type": "fact",
+      "source_ids": [
+        "wa.budMs"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-07"
+    },
+    {
+      "id": "wa.energy.lab.2",
+      "topic": "energy",
+      "party": "lab",
+      "text": "The Budget includes $647 million for Westport, with $529 million for Anketell Road upgrades, and $973 million for Western Power's network to expand capacity in the South.",
+      "claim_type": "fact",
+      "source_ids": [
+        "wa.budEcon"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-07"
+    },
+    {
+      "id": "wa.energy.lab.3",
+      "topic": "energy",
+      "party": "lab",
+      "text": "$51 million for energy bill relief: the Energy Assistance Payment, Dependent Child Rebate, Air Conditioning Allowance and Energy Ahead.",
+      "claim_type": "fact",
+      "source_ids": [
+        "wa.budCol"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-07"
+    },
+    {
+      "id": "wa.energy.lib.1",
+      "topic": "energy",
+      "party": "lib",
+      "text": "Opposition Leader Basil Zempilas promised in June 2026 to lift the ban on uranium mining.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "wa.abcLib"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-08"
+    },
+    {
+      "id": "wa.energy.on.1",
+      "topic": "energy",
+      "party": "on",
+      "text": "Pauline Hanson hammered a nail into a coffin marked \"net zero\" on the night of the Secret Harbour by-election (29 August 2026).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "wa.abcOn"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-08-31"
+    },
+    {
+      "id": "wa.energy.grn.1",
+      "topic": "energy",
+      "party": "grn",
+      "text": "The Greens' June 2026 editorial argues that LNG is not a genuine transition fuel, citing life-cycle emissions data.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "wa.grnEd"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-07-02"
+    },
+    {
+      "id": "wa.housing.lab.1",
+      "topic": "housing",
+      "party": "lab",
+      "text": "The 2026-27 Budget adds $4.7 billion for housing, taking new housing investment since 2021 to $10.8 billion.",
+      "claim_type": "fact",
+      "source_ids": [
+        "wa.budHouse"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-07"
+    },
+    {
+      "id": "wa.housing.lab.2",
+      "topic": "housing",
+      "party": "lab",
+      "text": "Social and affordable housing gets a further $1.5 billion, and $375 million funds 500 shared-equity homes. A $297 million tax package including stamp duty relief is expected to help about 6,000 first home buyers a year.",
+      "claim_type": "fact",
+      "source_ids": [
+        "wa.budHouse"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-07"
+    },
+    {
+      "id": "wa.housing.lib.1",
+      "topic": "housing",
+      "party": "lib",
+      "text": "No WA Liberal housing policy was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "wa.housing.on.1",
+      "topic": "housing",
+      "party": "on",
+      "text": "No One Nation WA policy on this topic was read: the party's WA website refused automated access.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "wa.housing.grn.1",
+      "topic": "housing",
+      "party": "grn",
+      "text": "Before the election (February 2025) the Greens proposed a permanent cap on rent increases at CPI plus 10%, modelled on the ACT, and a two-year rent freeze.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "wa.grnRent"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "before",
+      "dated": "2025-02-03"
+    },
+    {
+      "id": "wa.transport.lab.1",
+      "topic": "transport",
+      "party": "lab",
+      "text": "The 2026-27 Budget includes $33.7 million to make free Sunday public transport permanent, $36.4 million for free public transport for school students and $6 million for the Regional Airfare Zone Cap Scheme.",
+      "claim_type": "fact",
+      "source_ids": [
+        "wa.budCol"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-07"
+    },
+    {
+      "id": "wa.transport.lab.2",
+      "topic": "transport",
+      "party": "lab",
+      "text": "It also includes a $100 Fuel Support Payment costing $198 million, and a 32 cents a litre fuel excise cut for three months costing $33.1 million.",
+      "claim_type": "fact",
+      "source_ids": [
+        "wa.budCol"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-07"
+    },
+    {
+      "id": "wa.transport.lib.1",
+      "topic": "transport",
+      "party": "lib",
+      "text": "Zempilas promised in June 2026 to mandate lighting on trains to improve safety at level crossings.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "wa.abcLib"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-08"
+    },
+    {
+      "id": "wa.transport.on.1",
+      "topic": "transport",
+      "party": "on",
+      "text": "No One Nation WA policy on this topic was read: the party's WA website refused automated access.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "wa.transport.grn.1",
+      "topic": "transport",
+      "party": "grn",
+      "text": "No WA Greens transport policy was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "wa.budget.lab.1",
+      "topic": "budget",
+      "party": "lab",
+      "text": "The 2026-27 Budget (7 May 2026) forecasts a $2.4 billion operating surplus for 2026-27, after a $3.5 billion surplus in 2025-26, the eighth in a row.",
+      "claim_type": "fact",
+      "source_ids": [
+        "wa.budAnn",
+        "wa.budMs"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-07"
+    },
+    {
+      "id": "wa.budget.lab.2",
+      "topic": "budget",
+      "party": "lab",
+      "text": "A $44.3 billion infrastructure program over four years, with $13.2 billion in 2026-27. Net debt is forecast to rise from 7.1% of Gross State Product in 2025-26 to 8.9% by 2029-30. More than $1 billion in cost-of-living relief.",
+      "claim_type": "fact",
+      "source_ids": [
+        "wa.budMs",
+        "wa.budAnn"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-07"
+    },
+    {
+      "id": "wa.budget.lib.1",
+      "topic": "budget",
+      "party": "lib",
+      "text": "Zempilas rejected raising mining royalties, saying the party \"can't compromise\" the investment that produces WA's wealth. Jonathan Huston, who had proposed raising royalties to fund abolishing payroll tax, quit the Liberals in June 2026.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "wa.abcHuston"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-26"
+    },
+    {
+      "id": "wa.budget.on.1",
+      "topic": "budget",
+      "party": "on",
+      "text": "No One Nation WA policy on this topic was read: the party's WA website refused automated access.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "wa.budget.grn.1",
+      "topic": "budget",
+      "party": "grn",
+      "text": "Greens MPs said they were unhappy with the WA Budget, with no detail given (editorial dated 2 July 2026).",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "wa.grnEd"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-07-02"
+    },
+    {
+      "id": "wa.services.lab.1",
+      "topic": "services",
+      "party": "lab",
+      "text": "Health: the 2026-27 Budget includes $9.1 billion for health and mental health, including $6.5 billion for frontline hospital services, and $1.5 billion for health infrastructure and the Building Hospitals Fund. About 900 additional hospital beds are coming online.",
+      "claim_type": "fact",
+      "source_ids": [
+        "wa.budMs",
+        "wa.budHi"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-07"
+    },
+    {
+      "id": "wa.services.lab.2",
+      "topic": "services",
+      "party": "lab",
+      "text": "Education: an additional $1.9 billion for education and training, $124 million to continue low-fee and fee-free TAFE in 2027, and $90 million for a third WA Student Assistance Payment of $150 per primary or kindergarten student and $250 per secondary student.",
+      "claim_type": "fact",
+      "source_ids": [
+        "wa.budAnn",
+        "wa.budCol"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-05-07"
+    },
+    {
+      "id": "wa.services.lib.1",
+      "topic": "services",
+      "party": "lib",
+      "text": "Zempilas promised a new hospital at Yanchep in June 2026. No cost was given.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "wa.abcLib"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-08"
+    },
+    {
+      "id": "wa.services.on.1",
+      "topic": "services",
+      "party": "on",
+      "text": "No One Nation WA policy on this topic was read: the party's WA website refused automated access.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "wa.services.grn.1",
+      "topic": "services",
+      "party": "grn",
+      "text": "No WA Greens state health, education or justice policy was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "wa.other.lab.1",
+      "topic": "other",
+      "party": "lab",
+      "text": "No other Labor policy beyond the Budget measures above was read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "wa.other.lib.1",
+      "topic": "other",
+      "party": "lib",
+      "text": "Zempilas promised in June 2026 to extend Sunday morning trading hours, and said he has an \"open mind\" about working with One Nation.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "wa.abcLib"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-08"
+    },
+    {
+      "id": "wa.other.on.1",
+      "topic": "other",
+      "party": "on",
+      "text": "On 29 August 2026 One Nation's Luke Herdegen won the Secret Harbour by-election, the party's first WA lower house seat. One Nation took 39.12% of the primary vote against Labor 24.12%, Liberal 17.20% and Greens 7.76%, and won 57.19% to 42.81% on the two-candidate count, a swing of 18.73 points.",
+      "claim_type": "fact",
+      "source_ids": [
+        "wa.wikiBy",
+        "wa.daOn"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-08-31"
+    },
+    {
+      "id": "wa.other.grn.1",
+      "topic": "other",
+      "party": "grn",
+      "text": "No WA Greens other state policy was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "wa.polls.1",
+      "topic": "polls",
+      "party": null,
+      "text": "DemosAU (reported 27 August 2026, 658 respondents): Labor 33%, One Nation 21% (up 3), Liberal 21% (down 2), Greens 12%, Nationals 4%. Two-party preferred, on previous preference flows: Labor 54, Coalition 46. Preferred premier: Cook 46, Zempilas 32.",
+      "claim_type": "poll",
+      "source_ids": [
+        "wa.pbDemos"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-08-27"
+    },
+    {
+      "id": "wa.polls.2",
+      "topic": "polls",
+      "party": null,
+      "text": "Seats in the 59-seat Legislative Assembly, as derived from the election and by-election pages: Labor 45, Liberal 6, Nationals 6, One Nation 1, independent 1, Greens 0. Labor won 46 seats in March 2025; Paul Papalia resigned and One Nation won his seat of Secret Harbour on 29 August 2026; Jonathan Huston left the Liberals in June 2026.",
+      "claim_type": "fact",
+      "source_ids": [
+        "wa.wikiSeat",
+        "wa.wikiBy",
+        "wa.abcHuston"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-26"
+    }
+  ]
+}

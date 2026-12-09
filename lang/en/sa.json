@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "title": "South Australian Election 2030: Party Policy Comparison",
+    "sub": "Labor, Liberal, One Nation, Greens. What each party has done or proposed since the March 2026 election, and what it promised before it. Every point carries a numbered source; “not found” means the sources read did not state it. Last updated 9 Dec 2026.",
+    "notice": "Labor has governed South Australia since the 21 March 2026 election. Its entries are government decisions and Budget measures; the other parties' entries are proposals and may change before the next election. Many Liberal, Greens and One Nation entries are pre-election promises, marked as said before the election, because little post-election policy could be found.",
+    "cdLabel": "Countdown to polling day, Saturday 16 March 2030 (8:00 am ACDT, assumed date)",
+    "termLine": "Term: 21 March 2026 to 16 March 2030 (assumed). {p}% elapsed.",
+    "polled": "Polling day has arrived or passed. Check the Electoral Commission of South Australia for results.",
+    "noteB": "Labor's Budget figures come from InDaily's summary, because the Premier's and Treasury's pages were not readable. Statements about costs or effects are shown as that party's claim. The Greens' revenue page is undated. All three polls are from one pollster, DemosAU, and show Labor against One Nation as the two-party-preferred contest.",
+    "pn_lab": "SA Labor",
+    "pn_lib": "SA Liberal Party",
+    "pn_grn": "SA Greens",
+    "pn_on": "Pauline Hanson's One Nation (SA)",
+    "pd_lab": "In government since 21 March 2026. Premier Peter Malinauskas",
+    "pd_lib": "Opposition. Leader Ashton Hurn; deputy Josh Teague",
+    "pd_grn": "No seat in the House of Assembly. Robert Simms is described as SA Greens leader",
+    "pd_on": "4 House of Assembly seats. State leader Cory Bernardi (Legislative Council)",
+    "ctx": "The last South Australian election was held on 21 March 2026{1}. South Australia has fixed four-year terms, with elections on the third Saturday in March, so the next is expected on 16 March 2030{2}. That date is assumed, not announced; confirm it on the Electoral Commission of South Australia site."
+  }
+}

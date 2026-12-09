@@ -8,5 +8,9 @@ date_note: "Assumed: third Saturday in March 2030, under South Australia's fixed
 date_source: https://en.wikipedia.org/wiki/2030_South_Australian_state_election
 date_source_checked: page_read   # secondary source; replace with the Constitution Act 1934 (SA) s 28 or ECSA
 commission: {name: Electoral Commission of South Australia, url: https://www.ecsa.sa.gov.au/}
+term_start: "2026-03-21T08:00:00+10:30"   # the last election
+# Default order: current House of Assembly seats, most first (Wikipedia, undated: Labor 34, Liberal 5, One Nation 4, independents 4, Greens 0).
+parties: [lab, lib, on, grn]
+topics: [energy, housing, transport, budget, services, other, polls]
 refresh: weekly
-authorisation_rules: null
+authorisation_rules: null   # check the state electoral commission's rules before this page is published

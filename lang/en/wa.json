@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "title": "Western Australian Election 2029: Party Policy Comparison",
+    "sub": "Labor, Liberal, One Nation, Greens. What each party has done or proposed since the March 2025 election. Every point carries a numbered source; “not found” means the sources read did not state it. Last updated 9 Dec 2026.",
+    "notice": "Labor has governed Western Australia since the March 2025 election. Its entries are government decisions and Budget measures; the other parties' entries are proposals and may change before the next election. The Nationals WA (6 seats) and independents are not covered. One Nation's WA website refused automated access, and the Liberals and Greens had little readable policy, so those columns are thin.",
+    "cdLabel": "Countdown to polling day, Saturday 10 March 2029 (8:00 am AWST, assumed date)",
+    "termLine": "Term: 8 March 2025 to 10 March 2029 (assumed). {p}% elapsed.",
+    "polled": "Polling day has arrived or passed. Check the Western Australian Electoral Commission for results.",
+    "noteB": "Budget figures are the Government's own claims from its media statements. Statements about costs or effects are shown as that party's claim. The seat count is derived from the election page and the by-election page and was not confirmed against Parliament's member list. Only one post-election state poll, from DemosAU, was found.",
+    "pn_lab": "WA Labor",
+    "pn_lib": "WA Liberal Party",
+    "pn_grn": "WA Greens",
+    "pn_on": "Pauline Hanson's One Nation (WA)",
+    "pd_lab": "In government. Premier Roger Cook",
+    "pd_lib": "Opposition. Leader Basil Zempilas",
+    "pd_grn": "No seat in the Legislative Assembly",
+    "pd_on": "1 Legislative Assembly seat, won at the 29 August 2026 Secret Harbour by-election",
+    "ctx": "The last Western Australian election was held on 8 March 2025{1}. Western Australia has fixed four-year terms, with elections on the second Saturday in March, so the next is expected on 10 March 2029{2}. That date is assumed, not announced; confirm it on the Western Australian Electoral Commission site."
+  }
+}
