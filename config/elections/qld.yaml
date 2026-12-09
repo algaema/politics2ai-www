@@ -6,7 +6,12 @@ polls_open: "2028-10-28T08:00:00+10:00"
 date_basis: statutory_assumed
 date_note: "Assumed: last Saturday in October 2028, under Queensland's fixed-term rule."
 date_source: https://www.parliament.qld.gov.au/Global/FAQs/Frequently-Asked-Questions-during-an-election-period/Dates-of-the-Writ
-date_source_checked: search_result
+date_source_checked: search_result   # the fixed-term rule (last Saturday of October) was read on the Wikipedia 2024 election page
 commission: {name: Electoral Commission of Queensland, url: https://www.ecq.qld.gov.au/}
+term_start: "2024-10-26T08:00:00+10:00"   # the last election
+# Default order: current Legislative Assembly seats, most first (Wikipedia, table row 9 Apr 2026: LNP 53, Labor 35,
+# KAP 2, Greens 1, independent 1, One Nation 0). KAP and independents are not on the page, so the four parties follow.
+parties: [lib, lab, grn, on]
+topics: [energy, housing, transport, budget, services, other, polls]
 refresh: weekly
-authorisation_rules: null
+authorisation_rules: null   # check the ECQ's rules before this page is published

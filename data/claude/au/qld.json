@@ -1,0 +1,556 @@
+{
+  "schema": 1,
+  "jurisdiction": "au",
+  "election": "qld",
+  "election_date": "2028-10-28",
+  "updated_at": "2026-12-09",
+  "provider": "claude",
+  "model": "claude-sonnet-5-5",
+  "party_sources": {
+    "lib": [
+      "qld.premierBudget",
+      "qld.rsmBudget"
+    ],
+    "lab": [
+      "qld.milesWiki"
+    ],
+    "grn": [
+      "qld.grnHousing",
+      "qld.grnRent",
+      "qld.berkCol"
+    ],
+    "on": [
+      "qld.wiki2024"
+    ]
+  },
+  "date_sources": [
+    "qld.wiki2024"
+  ],
+  "context_sources": {
+    "1": [
+      "qld.wiki2024"
+    ],
+    "2": [
+      "qld.wiki2024"
+    ]
+  },
+  "bullets": [
+    {
+      "id": "qld.energy.lib.1",
+      "topic": "energy",
+      "party": "lib",
+      "text": "The Energy Roadmap Price Drop \"passes on lower power prices to Ergon customers in full\" (2026-27 Budget, 23 June 2026).",
+      "claim_type": "fact",
+      "source_ids": [
+        "qld.premierBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-23"
+    },
+    {
+      "id": "qld.energy.lib.2",
+      "topic": "energy",
+      "party": "lib",
+      "text": "A Fuel Security Plan will fast-track the Taroom Trough Development Plan, with new refinery capability and fuel storage. A Critical Minerals Program will accelerate investment.",
+      "claim_type": "fact",
+      "source_ids": [
+        "qld.premierBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-23"
+    },
+    {
+      "id": "qld.energy.lib.3",
+      "topic": "energy",
+      "party": "lib",
+      "text": "Household electricity rebates continue, according to RSM's summary of the Budget. No dollar amount was given.",
+      "claim_type": "fact",
+      "source_ids": [
+        "qld.rsmBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-26"
+    },
+    {
+      "id": "qld.energy.lab.1",
+      "topic": "energy",
+      "party": "lab",
+      "text": "No Labor energy policy announced since the October 2024 election was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.energy.grn.1",
+      "topic": "energy",
+      "party": "grn",
+      "text": "100% publicly owned electricity through a state-owned retailer, and 100% renewable energy by 2030.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.berkCol"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.energy.on.1",
+      "topic": "energy",
+      "party": "on",
+      "text": "No One Nation Queensland energy policy was read: the party's Queensland website refused automated access.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.housing.lib.1",
+      "topic": "housing",
+      "party": "lib",
+      "text": "The $2 billion Residential Activation Fund has been fast-tracked, and Round 2 doubled to $1 billion.",
+      "claim_type": "fact",
+      "source_ids": [
+        "qld.premierBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-23"
+    },
+    {
+      "id": "qld.housing.lib.2",
+      "topic": "housing",
+      "party": "lib",
+      "text": "A record $5.7 billion to support the 6,500 homes now underway, with a goal of 53,500 by 2044, and more than $1 billion added for social and community housing.",
+      "claim_type": "fact",
+      "source_ids": [
+        "qld.premierBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-23"
+    },
+    {
+      "id": "qld.housing.lib.3",
+      "topic": "housing",
+      "party": "lib",
+      "text": "Stamp duty abolished for first home buyers of new homes, now locked in law. The $30,000 First Home Owner Grant is extended, and the Budget has $12.3 billion for housing and homelessness (RSM's summary).",
+      "claim_type": "fact",
+      "source_ids": [
+        "qld.premierBudget",
+        "qld.rsmBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-26"
+    },
+    {
+      "id": "qld.housing.lab.1",
+      "topic": "housing",
+      "party": "lab",
+      "text": "No Labor housing policy announced since the October 2024 election was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.housing.grn.1",
+      "topic": "housing",
+      "party": "grn",
+      "text": "Freeze rents for two years at their 1 January 2023 level, then cap increases at 1% a year. The cap would stay with the property, not the tenant.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.grnRent"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.housing.grn.2",
+      "topic": "housing",
+      "party": "grn",
+      "text": "Landlords must renew a lease unless there is a valid reason, and the notice period for refusing a renewal or ending a periodic lease rises from two months to six.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.grnRent"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.housing.grn.3",
+      "topic": "housing",
+      "party": "grn",
+      "text": "A state public bank offering owner-occupier rates 1.5% below the Big Four banks, which the Greens say would save the average first home buyer $514 a month. Also a publicly owned property investor and a stronger public construction company.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.grnHousing"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.housing.grn.4",
+      "topic": "housing",
+      "party": "grn",
+      "text": "100,000 public homes built through a publicly owned developer and an expanded QBuild. On the 2032 Olympics, the Greens say the Games plan includes \"no new public or affordable homes\" and want homes built on public land.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.berkCol",
+        "qld.berkOly"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.housing.on.1",
+      "topic": "housing",
+      "party": "on",
+      "text": "No One Nation Queensland housing policy was read: the party's Queensland website refused automated access.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.transport.lib.1",
+      "topic": "transport",
+      "party": "lib",
+      "text": "A record $55.9 billion of transport infrastructure investment, including the $9 billion Bruce Highway upgrade program under a restored 80:20 funding agreement with the Commonwealth.",
+      "claim_type": "fact",
+      "source_ids": [
+        "qld.premierBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-23"
+    },
+    {
+      "id": "qld.transport.lib.2",
+      "topic": "transport",
+      "party": "lib",
+      "text": "A new Gold Coast Transport Plan and \"The Wave\" to Sunshine Coast Airport. Permanent 50 cent fares will be enshrined in legislation.",
+      "claim_type": "fact",
+      "source_ids": [
+        "qld.premierBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-23"
+    },
+    {
+      "id": "qld.transport.lib.3",
+      "topic": "transport",
+      "party": "lib",
+      "text": "$7.1 billion for the Games Delivery Plan, with work beginning on the new Brisbane Stadium (RSM's summary of the Budget).",
+      "claim_type": "fact",
+      "source_ids": [
+        "qld.rsmBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-26"
+    },
+    {
+      "id": "qld.transport.lab.1",
+      "topic": "transport",
+      "party": "lab",
+      "text": "No Labor transport policy announced since the October 2024 election was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.transport.grn.1",
+      "topic": "transport",
+      "party": "grn",
+      "text": "Buy back the Airtrain: end the privatisation contract early and bring it into public hands, with 50 cent fares. The Greens introduced a bill in August 2026, which the Speaker ruled out of order.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.berkAir"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.transport.grn.2",
+      "topic": "transport",
+      "party": "grn",
+      "text": "On the 2032 Olympics, the Greens say the government plan has \"no extra public transport projects\" and want the Games to leave better public transport.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.berkOly"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.transport.on.1",
+      "topic": "transport",
+      "party": "on",
+      "text": "No One Nation Queensland transport policy was read: the party's Queensland website refused automated access.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.budget.lib.1",
+      "topic": "budget",
+      "party": "lib",
+      "text": "No new or increased taxes, a surplus in 2029-30, and debt \"$73.5 billion lower than it would have been\" by 2029-30, the Government says.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.premierBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-23"
+    },
+    {
+      "id": "qld.budget.lib.2",
+      "topic": "budget",
+      "party": "lib",
+      "text": "More than $119 billion of infrastructure spending over four years, and the Patient's Tax axed.",
+      "claim_type": "fact",
+      "source_ids": [
+        "qld.premierBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-23"
+    },
+    {
+      "id": "qld.budget.lab.1",
+      "topic": "budget",
+      "party": "lab",
+      "text": "No Labor budget policy announced since the October 2024 election was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.budget.grn.1",
+      "topic": "budget",
+      "party": "grn",
+      "text": "Free school breakfasts and lunches paid for from mining royalties, and $200 million for sporting fields with $150 sports equipment rebates.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.berkCol"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.budget.on.1",
+      "topic": "budget",
+      "party": "on",
+      "text": "No One Nation Queensland budget policy was read: the party's Queensland website refused automated access.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.services.lib.1",
+      "topic": "services",
+      "party": "lib",
+      "text": "Hospital Rescue Plan: three new hospitals (Toowoomba, Coomera, Bundaberg), ten hospital expansions and more than 200 new hospital beds in the next year. RSM's summary gives $35.5 billion for health.",
+      "claim_type": "fact",
+      "source_ids": [
+        "qld.premierBudget",
+        "qld.rsmBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-26"
+    },
+    {
+      "id": "qld.services.lib.2",
+      "topic": "services",
+      "party": "lib",
+      "text": "$23.1 billion for schools, classrooms and teachers and TAFE Centres of Excellence (RSM's summary), and an increased $150 Back to School Boost.",
+      "claim_type": "fact",
+      "source_ids": [
+        "qld.premierBudget",
+        "qld.rsmBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-26"
+    },
+    {
+      "id": "qld.services.lib.3",
+      "topic": "services",
+      "party": "lib",
+      "text": "$7.2 billion for \"Making Queensland Safer\" covering police, courts, early intervention and child protection (RSM's summary), and a two-year freeze on bulk water prices saving South East Queensland families around $130.",
+      "claim_type": "fact",
+      "source_ids": [
+        "qld.premierBudget",
+        "qld.rsmBudget"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-26"
+    },
+    {
+      "id": "qld.services.lab.1",
+      "topic": "services",
+      "party": "lab",
+      "text": "No Labor policy on health, schools or justice announced since the October 2024 election was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.services.grn.1",
+      "topic": "services",
+      "party": "grn",
+      "text": "200 new public GP clinics over four years, 20 free sessions a year with a state-employed psychologist, and more funding for public hospital beds, nurses and doctors.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.berkCol"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.services.on.1",
+      "topic": "services",
+      "party": "on",
+      "text": "No One Nation Queensland health or justice policy was read: the party's Queensland website refused automated access.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.other.lib.1",
+      "topic": "other",
+      "party": "lib",
+      "text": "No LNP policy outside the Budget measures above was read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.other.lab.1",
+      "topic": "other",
+      "party": "lab",
+      "text": "Steven Miles leads Labor in opposition, with Cameron Dick as deputy.",
+      "claim_type": "fact",
+      "source_ids": [
+        "qld.milesWiki"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.other.grn.1",
+      "topic": "other",
+      "party": "grn",
+      "text": "A 20% market share limit on Coles and Woolworths, and price caps on a list of 30 essentials.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.berkCol"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "qld.other.on.1",
+      "topic": "other",
+      "party": "on",
+      "text": "One Nation won no seats at the 2024 election, with 8.00% of first-preference votes, and has none now.",
+      "claim_type": "fact",
+      "source_ids": [
+        "qld.wiki2024",
+        "qld.wiki58"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-11-05"
+    },
+    {
+      "id": "qld.polls.1",
+      "topic": "polls",
+      "party": null,
+      "text": "DemosAU (22 August to 2 September 2026, 1,291 voters): LNP 34%, Labor 26%, One Nation 21%, Greens 11%. Two-party preferred: LNP 56, Labor 44. Preferred premier: Crisafulli 45, Miles 33.",
+      "claim_type": "poll",
+      "source_ids": [
+        "qld.pbSep"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-09-08"
+    },
+    {
+      "id": "qld.polls.2",
+      "topic": "polls",
+      "party": null,
+      "text": "DemosAU (27 May to 3 June 2026, 1,033 voters): LNP 34%, Labor 25%, One Nation 24%, Greens 10%. Two-party preferred: LNP 58, Labor 42.",
+      "claim_type": "poll",
+      "source_ids": [
+        "qld.pbJun"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-06-09"
+    },
+    {
+      "id": "qld.polls.3",
+      "topic": "polls",
+      "party": null,
+      "text": "Resolve Strategic for Brisbane Times (March and April 2026 waves combined, 870 voters): LNP 30%, Labor 28%, One Nation 17%, Greens 11%.",
+      "claim_type": "poll",
+      "source_ids": [
+        "qld.pbApr"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-04-23"
+    },
+    {
+      "id": "qld.polls.4",
+      "topic": "polls",
+      "party": null,
+      "text": "Seats in the 93-seat Legislative Assembly: LNP 53, Labor 35, Katter's Australian Party 2, Greens 1, independent 1, one vacancy (Stafford, after independent MP Jimmy Sullivan died on 9 April 2026). The LNP gained Hinchinbrook from KAP at a by-election on 29 November 2025.",
+      "claim_type": "fact",
+      "source_ids": [
+        "qld.wiki58"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": "2026-11-05"
+    }
+  ]
+}

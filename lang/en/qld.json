@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "title": "Queensland Election 2028: Party Policy Comparison",
+    "sub": "Liberal National Party, Labor, Greens, One Nation. What each party has done or proposed since the October 2024 election. Every point carries a numbered source; “not found” means the sources read did not state it. Last updated 9 Dec 2026.",
+    "notice": "The Liberal National Party has governed Queensland since the 26 October 2024 election. Its entries are government decisions and Budget measures; the other parties' entries are proposals and may change before the next election. Katter's Australian Party (2 seats) and independents are not covered. No Labor policy announcements since the election were found, and One Nation's Queensland website refused automated access, so those columns are mostly empty.",
+    "cdLabel": "Countdown to polling day, Saturday 28 October 2028 (8:00 am AEST, assumed date)",
+    "termLine": "Term: 26 October 2024 to 28 October 2028 (assumed). {p}% elapsed.",
+    "polled": "Polling day has arrived or passed. Check the Electoral Commission of Queensland for results.",
+    "noteB": "The LNP's entries come from the Premier's 23 June 2026 Budget media release; the health, schools, Making Queensland Safer and Games figures come from RSM's summary of the Budget, because the Budget papers could not be read. Statements about costs or effects are shown as that party's claim. The Greens pages found are mostly undated and are treated as standing policy. The polls shown are DemosAU and Resolve Strategic; other pollsters were not read.",
+    "pn_lab": "Queensland Labor",
+    "pn_lib": "Liberal National Party",
+    "pn_grn": "Queensland Greens",
+    "pn_on": "Pauline Hanson's One Nation (Queensland)",
+    "pd_lab": "Opposition. Leader Steven Miles; deputy Cameron Dick",
+    "pd_lib": "In government since 28 October 2024. Premier David Crisafulli",
+    "pd_grn": "One MP in the state parliament, Michael Berkman (Maiwar)",
+    "pd_on": "No seats in the state parliament",
+    "ctx": "The last Queensland election was held on 26 October 2024{1}. Queensland has fixed four-year terms, with elections on the last Saturday of October, so the next is expected on 28 October 2028{2}. That date is assumed, not announced; confirm it on the Electoral Commission of Queensland site."
+  }
+}
