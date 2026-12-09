@@ -48,7 +48,7 @@ def test_good_bullet_is_published_in_the_schema():
     assert bullets == [{'id': 'qld.housing.lib.1', 'topic': 'housing', 'party': 'lib', 'text': 'A record $5.7 billion for 6,500 homes.',
                         'claim_type': 'fact', 'source_ids': ['qld.a'], 'retrieved_at': '2026-12-09', 'phase': 'since', 'dated': '2026-06-23'}]
     assert report['rejected'] == []
-    assert gw.seen[0]['model'] == 'anthropic/test' and gw.seen[0]['temperature'] == 0
+    assert gw.seen[0]['model'] == 'anthropic/test' and 'temperature' not in gw.seen[0]
 
 
 def test_phase_is_before_for_a_pre_election_source():

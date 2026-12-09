@@ -61,7 +61,7 @@ class Gateway:
             import litellm  # imported late so tests and dry runs need no network stack
             self.completion, self.cost_fn = litellm.completion, litellm.completion_cost
         kw = dict(model=model, messages=messages, max_tokens=self.limits['max_output_tokens'],
-                  timeout=self.limits['timeout_seconds'], num_retries=self.limits['retries'], temperature=0)
+                  timeout=self.limits['timeout_seconds'], num_retries=self.limits['retries'])  # no temperature: newer Claude models accept only the default
         if json_mode:
             kw['response_format'] = {'type': 'json_object'}
         if os.environ.get('LITELLM_API_BASE'):

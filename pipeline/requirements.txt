@@ -2,3 +2,4 @@
 litellm==1.113.0
 pyyaml==6.0.4
 jsonschema==4.26.0
+tenacity==9.2.1  # litellm needs it for num_retries
