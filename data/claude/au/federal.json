@@ -672,10 +672,11 @@
       "id": "federal.polls.6",
       "topic": "polls",
       "party": null,
-      "text": "One Nation holds one House seat, Farrer, won at a by-election, and four Senate seats.",
+      "text": "One Nation holds two House seats: Farrer, won at a by-election, and New England, whose member Barnaby Joyce joined the party from the Nationals in December 2025. It also holds four Senate seats.",
       "claim_type": "fact",
       "source_ids": [
-        "fed.tdaON"
+        "fed.tdaON",
+        "fed.tdaJoyce"
       ],
       "retrieved_at": "2026-12-09",
       "phase": "since",
