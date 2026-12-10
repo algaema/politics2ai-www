@@ -5,7 +5,8 @@ The agent decides which URL to read, and a page can say anything, so the URL is 
 - the host must resolve only to public addresses (no loopback, private, link-local, cloud metadata, multicast);
 - the connection goes to the address we checked, not to a second DNS answer (stops DNS rebinding);
 - every redirect is checked again, at most MAX_REDIRECTS of them;
-- robots.txt is respected, the body is capped, the wait is capped, only text types are read.
+- robots.txt is respected, the body is capped, the wait is capped, only text, HTML and PDF are read.
+  A PDF is parsed with pypdf (pure Python, pinned): page and text caps, no encrypted files, no scripts run.
 The text is returned as data. Nothing here follows instructions found in a page.
 """
 import http.client
@@ -21,9 +22,12 @@ from urllib.parse import urljoin, urlsplit
 USER_AGENT = 'politics2ai-research/1 (+https://github.com/algaema/politics2ai-www)'
 MAX_REDIRECTS = 4
 MAX_BYTES = 2_000_000
-MAX_CHARS = 30_000
+MAX_PDF_BYTES = 8_000_000
+MAX_PDF_PAGES = 120
+MAX_CHARS = 1_000_000  # gather.relevant_excerpt then picks what the model sees
 TIMEOUT = 15
 TEXT_TYPES = ('text/html', 'application/xhtml+xml', 'text/plain')
+PDF_TYPE = 'application/pdf'
 
 
 class FetchError(Exception):
@@ -84,14 +88,16 @@ class _Pinned(http.client.HTTPConnection):
 
 
 def _transport(p, port, ip, timeout):
-    """One GET. Returns (status, headers, body_bytes_up_to_cap+1)."""
+    """One GET. Returns (status, headers, body_bytes_up_to_cap+1); the cap is larger for a PDF."""
     conn = _Pinned(p.hostname, port, ip, p.scheme == 'https', timeout)
     try:
         path = (p.path or '/') + (f'?{p.query}' if p.query else '')
-        conn.request('GET', path, headers={'User-Agent': USER_AGENT, 'Accept': 'text/html,text/plain;q=0.9',
+        conn.request('GET', path, headers={'User-Agent': USER_AGENT, 'Accept': 'text/html,application/pdf,text/plain;q=0.9',
                                            'Accept-Encoding': 'identity'})  # no compression: no decompression bombs
         r = conn.getresponse()
-        return r.status, {k.lower(): v for k, v in r.getheaders()}, r.read(MAX_BYTES + 1)
+        headers = {k.lower(): v for k, v in r.getheaders()}
+        cap = MAX_PDF_BYTES if headers.get('content-type', '').lower().startswith(PDF_TYPE) else MAX_BYTES
+        return r.status, headers, r.read(cap + 1)
     finally:
         conn.close()
 
@@ -148,6 +154,25 @@ def html_to_text(html: str):
     return re.sub(r'\s+', ' ', p.title).strip(), text, p.published
 
 
+def pdf_to_text(body: bytes):
+    """(title, text, truncated) from a PDF. Raises FetchError for anything unreadable or encrypted."""
+    import io
+    try:
+        from pypdf import PdfReader
+        r = PdfReader(io.BytesIO(body))
+        if r.is_encrypted:
+            raise FetchError('PDF is encrypted')
+        pages = r.pages[:MAX_PDF_PAGES]
+        text = '\n'.join((pg.extract_text() or '') for pg in pages)
+        title = ((r.metadata or {}).get('/Title') or '').strip()
+    except FetchError:
+        raise
+    except Exception as e:  # a malformed file must not take the run down
+        raise FetchError(f'PDF could not be read: {type(e).__name__}') from None
+    text = re.sub(r'[ \t\r\f\v\xa0]+', ' ', text)
+    return title, re.sub(r'\n\s*\n+', '\n', text).strip(), len(r.pages) > MAX_PDF_PAGES
+
+
 def _get(url, resolver, ip_ok, transport, timeout):
     """GET with checked redirects. Returns (final_url, headers, body)."""
     for _ in range(MAX_REDIRECTS + 1):
@@ -180,8 +205,15 @@ def fetch(url, *, resolver=socket.getaddrinfo, ip_ok=public_ip, transport=_trans
                 raise FetchError(f'{p.hostname} robots.txt disallows this page')
     final, headers, body = _get(url, resolver, ip_ok, transport, timeout)
     ctype = headers.get('content-type', '').split(';')[0].strip().lower()
-    if ctype not in TEXT_TYPES:
-        raise FetchError(f'content type {ctype or "unknown"!r} is not read (text and HTML only)')
+    if ctype not in TEXT_TYPES and ctype != PDF_TYPE:
+        raise FetchError(f'content type {ctype or "unknown"!r} is not read (text, HTML and PDF only)')
+    if ctype == PDF_TYPE:
+        if len(body) > MAX_PDF_BYTES:
+            raise FetchError(f'PDF is over {MAX_PDF_BYTES // 1_000_000} MB')
+        title, text, cut = pdf_to_text(body)
+        if len(text) > max_chars:
+            text, cut = text[:max_chars], True
+        return Fetched(final, title, text, None, cut)  # a PDF's metadata dates are not trusted: undated, flagged later
     cut = len(body) > MAX_BYTES
     m = re.search(r'charset=([\w-]+)', headers.get('content-type', ''), re.I)
     try:

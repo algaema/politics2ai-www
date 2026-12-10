@@ -165,3 +165,13 @@ def test_undated_sources_are_flagged_in_the_report():
     gw = fake({'bullets': [{'text': 'The Budget has $5.7 billion for 6,500 homes.', 'claim_type': 'fact', 'source_ids': ['qld.u']}]})
     _, rep = cell(gw, [Source('qld.u', 'Undated', 'https://example.org/u', None, 'The Budget has $5.7 billion for 6,500 homes.')])
     assert rep['undated'] == ['qld.u']
+
+
+def test_long_page_excerpt_picks_the_passages_about_the_query_not_the_cover():
+    from pipeline.gather import relevant_excerpt
+    text = ('cover page boilerplate ' * 400) + ' Labor housing affordability: the Opposition said rent relief is needed. ' + ('filler words ' * 3000)
+    out = relevant_excerpt(text, ['Queensland Labor housing policy'])
+    assert 'rent relief is needed' in out and len(out) <= 8000
+    short = 'short page about housing'
+    assert relevant_excerpt(short, ['housing']) == short
+    assert relevant_excerpt('x ' * 10000, ['zzzz'])  # nothing matches: still returns the start, never empty
