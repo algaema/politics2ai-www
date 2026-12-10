@@ -10,6 +10,8 @@ providers:
     translate: anthropic/claude-haiku-5-5
 verifiers:
   claude: []        # add the other providers' names here once their models are set above
+panel:
+  min_verifiers: 2     # a bullet is verified only if at least this many other-provider verifiers all say "supported"
 limits:
   max_usd_per_run: 5.00     # the run stops (fails closed) when the estimated cost reaches this
   max_output_tokens: 4000   # per call
