@@ -6,10 +6,18 @@ for (const e of loadElections()) urls.set(e.date_source, `${e.id} date_source`).
 
 const gone = [];
 const unclear = [];
+// A site can answer 404 for a moment (a CDN node, a deploy), so a link counts as gone only after three tries a few seconds apart.
+const ATTEMPTS = 3;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function probe([url, id]) {
   try {
-    const r = await fetch(url, { signal: AbortSignal.timeout(30000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; link-check)' } });
-    await r.body?.cancel();
+    let r;
+    for (let n = 1; n <= ATTEMPTS; n++) {
+      r = await fetch(url, { signal: AbortSignal.timeout(30000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; link-check)' } });
+      await r.body?.cancel();
+      if (r.status !== 404 && r.status !== 410) break;
+      if (n < ATTEMPTS) await sleep(5000);
+    }
     if (r.status === 404 || r.status === 410) gone.push(`${r.status} ${id} ${url}`);
     else if (!r.ok) unclear.push(`${r.status} ${id} ${url}`);
   } catch (e) {
