@@ -92,7 +92,7 @@ def test_relative_redirect_is_followed():
 
 
 def test_only_text_types_are_read():
-    t = transport({'/a': (200, {'content-type': 'application/pdf'}, b'%PDF')})
+    t = transport({'/a': (200, {'content-type': 'application/zip'}, b'PK')})
     with pytest.raises(F.FetchError, match='content type'):
         F.fetch('https://good.example/a', resolver=GOOD, transport=t, respect_robots=False)
 
@@ -148,3 +148,52 @@ def test_real_transport_against_a_local_server():
         srv.shutdown()
     with pytest.raises(F.FetchError):  # and the public-only rule blocks the same server by default
         F.check_url(f'http://127.0.0.1:{srv.server_port}/', resolver({'127.0.0.1': ['127.0.0.1']}))
+
+
+def make_pdf(text, encrypt=False):
+    import io
+    from pypdf import PdfWriter
+    objs = [b'<< /Type /Catalog /Pages 2 0 R >>', b'<< /Type /Pages /Kids [3 0 R] /Count 1 >>',
+            b'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 300 100] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>']
+    stream = f'BT /F1 12 Tf 10 50 Td ({text}) Tj ET'.encode()
+    objs += [b'<< /Length %d >>\nstream\n' % len(stream) + stream + b'\nendstream', b'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>']
+    out, offs = b'%PDF-1.4\n', []
+    for i, o in enumerate(objs, 1):
+        offs.append(len(out)); out += b'%d 0 obj\n' % i + o + b'\nendobj\n'
+    x = len(out)
+    out += b'xref\n0 %d\n0000000000 65535 f \n' % (len(objs) + 1) + b''.join(b'%010d 00000 n \n' % o for o in offs)
+    out += b'trailer\n<< /Size %d /Root 1 0 R >>\nstartxref\n%d\n%%%%EOF\n' % (len(objs) + 1, x)
+    if encrypt:
+        from pypdf import PdfReader
+        w = PdfWriter(clone_from=PdfReader(io.BytesIO(out))); w.encrypt('secret'); b = io.BytesIO(); w.write(b); return b.getvalue()
+    return out
+
+
+PDFH = {'content-type': 'application/pdf'}
+
+
+def test_pdf_text_is_read_and_undated():
+    r = F.fetch('https://good.example/h.pdf', resolver=GOOD, respect_robots=False,
+                transport=transport({'/h.pdf': (200, PDFH, make_pdf('The fund is 5.7 billion'))}))
+    assert 'The fund is 5.7 billion' in r.text and r.published is None
+
+
+def test_encrypted_garbage_and_oversize_pdfs_are_refused():
+    for body, why in ((make_pdf('x', encrypt=True), 'encrypted'), (b'%PDF-1.4 not really a pdf', 'could not be read'),
+                      (b'%PDF' + b'0' * (F.MAX_PDF_BYTES + 5), 'MB')):
+        with pytest.raises(F.FetchError, match=why):
+            F.fetch('https://good.example/h.pdf', resolver=GOOD, respect_robots=False, transport=transport({'/h.pdf': (200, PDFH, body)}))
+
+
+def test_request_offers_pdf_so_servers_do_not_answer_406():
+    sent = []
+    class C(F._Pinned):
+        def request(self, method, path, headers=None, **kw):
+            sent.append(headers); raise OSError('stop')
+    orig, F._Pinned = F._Pinned, C
+    try:
+        with pytest.raises(OSError):
+            F._transport(F.urlsplit('http://x.example/a'), 80, '93.184.216.34', 1)
+    finally:
+        F._Pinned = orig
+    assert 'application/pdf' in sent[0]['Accept']

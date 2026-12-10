@@ -4,12 +4,31 @@ The model never sees a URL it was merely told about: each candidate is fetched b
 comes back is what extraction and the grounding checks work from.
 """
 import hashlib
+import re
 
 from . import fetch as fetch_mod
 from .extract import Source
 from .search import search as search_fn
 
 EXCERPT_CHARS = 8000  # per page sent to the model
+
+
+STOP = set('the a an and or of in on for to with by at from is are was were be as it its this that what which who how policy policies '
+           'party government queensland state election 2024 2025 2026 2027 australia australian new'.split())
+WINDOW = 1500
+
+
+def relevant_excerpt(text, queries, limit=EXCERPT_CHARS):
+    """The start of a short page; for a long one, the windows that mention the query words most, in page order.
+    A weekly Hansard has hundreds of pages: its first 8,000 characters are the cover."""
+    if len(text) <= limit:
+        return text
+    words = {w for q in queries for w in re.findall(r'[a-z]{4,}', q.lower())} - STOP
+    wins = [(i, text[i:i + WINDOW]) for i in range(0, len(text), WINDOW)]
+    score = lambda w: sum(len(re.findall(rf'\b{re.escape(x)}', w.lower())) for x in words)
+    best = sorted(wins, key=lambda iw: (-score(iw[1]), iw[0]))[:max(1, limit // WINDOW)]
+    best = [iw for iw in best if score(iw[1]) > 0] or wins[:1]
+    return '\n[...]\n'.join(w for _, w in sorted(best))[:limit]
 
 
 def source_id(election_id, url):
@@ -37,5 +56,5 @@ def gather(gateway, provider, election_id, queries, max_pages=6, searcher=search
             report['unreadable'].append({'url': url, 'reason': 'no text on the page'})
             continue
         sources.append(Source(source_id(election_id, page.url), page.title or r['title'], page.url, page.published,
-                              page.text[:EXCERPT_CHARS]))
+                              relevant_excerpt(page.text, queries)))
     return sources, report
