@@ -10,7 +10,7 @@ date_basis: statutory_assumed
 date_note: "Assumed: the latest possible date for a House of Representatives election, from the Parliamentary Library. The Prime Minister sets the actual date, which may be earlier."
 date_source: https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Research/FlagPost/2025/August/When_is_the_next_federal_election
 date_source_checked: search_result   # the page did not load for an automated check on 8 Dec 2026
-commission: {name: Australian Electoral Commission, url: https://www.aec.gov.au/}
+commission: {name: Australian Electoral Commission, url: https://www.aec.gov.au/About_AEC/}
 # Default order: current House seats, most first (2025 election: Labor 94, Coalition 43, Greens 1). Barnaby Joyce
 # (New England) left the Nationals and joined One Nation in December 2025, so Coalition 42 and One Nation 2 (with Farrer,
 # won at a by-election).
