@@ -61,7 +61,8 @@ def run_election(gw, provider, election_id, today, root=ROOT, searcher=None, fet
             try:
                 qs = queries_for(cfg, name, topic, labels[f't_{topic}'], today[:4])
                 seeds = (seed_urls.get(party) or {}).get(topic) or []
-                sources, greport = gather(gw, provider, election_id, qs, seeds=seeds, **gather_kw)
+                sources, greport = gather(gw, provider, election_id, qs, seeds=seeds,
+                                          max_pages=gw.config['limits'].get('max_pages_per_cell', 6), **gather_kw)
                 bullets, report = run_cell(gw, provider, election_id, cfg['term_start'], party, name, topic, sources, today)
                 results = {r['id']: r for r in verify_bullets(gw, provider, bullets, sources, name, topic, cfg['term_start'])}
             except BudgetExceeded as e:

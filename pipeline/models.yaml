@@ -17,6 +17,7 @@ panel:
 limits:
   max_usd_per_run: 5.00     # the run stops (fails closed) when the estimated cost reaches this
   max_output_tokens: 4000   # per call
+  max_pages_per_cell: 4     # search results read per cell (seed pages come on top); each page is up to 8,000 characters of model input
   timeout_seconds: 120
   unpriced_call_usd: 0.25   # counted per call when LiteLLM cannot price a model, so the cap still works
   retries: 2
