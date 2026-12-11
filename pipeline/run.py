@@ -9,8 +9,7 @@ import json
 import sys
 from pathlib import Path
 
-import yaml
-
+from .config import election as load_election
 from .extract import Source, build_messages, run_cell
 from .gateway import Gateway
 from .gather import gather
@@ -31,7 +30,7 @@ def main(argv=None):
     ap.add_argument('--models', default=None, help='a models.yaml other than the default (tests, trials)')
     ap.add_argument('--dry-run', action='store_true')
     a = ap.parse_args(argv)
-    cfg = yaml.safe_load((ROOT / 'config/elections' / f'{a.election}.yaml').read_text())
+    cfg = load_election(a.election)
     if a.party not in cfg['parties'] or a.topic not in cfg['topics']:
         sys.exit(f'{a.party}/{a.topic} is not on the {a.election} page')
     lang = json.loads((ROOT / 'lang/en' / f'{a.election}.json').read_text())['strings']

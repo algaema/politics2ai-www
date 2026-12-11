@@ -49,7 +49,7 @@ Code: MIT (`LICENSE`). Content in `data/` and `lang/`: [CC BY 4.0](https://creat
 
 ## Research pipeline (`pipeline/`)
 
-Python, run by GitHub Actions (not yet wired up). The first piece is the model gateway and the extraction step of the researcher agent.
+Python, run by the `research` GitHub Actions workflow (`.github/workflows/research.yml`): the researcher agent and the verifier panel, one matrix job per election, opening one review PR per election.
 
 - `pipeline/models.yaml`: the LiteLLM model string for each provider and stage, the cost cap and the verifier panel. Change models here, not in code.
 - `pipeline/gateway.py`: every model call goes through here. It stops the run when the cost cap is reached (an unpriced model counts a flat amount, so the cap still works) and never reads or stores API keys: LiteLLM takes them from the usual environment variables. Set `LITELLM_API_BASE` to go through a LiteLLM proxy instead.
@@ -61,5 +61,18 @@ Python, run by GitHub Actions (not yet wired up). The first piece is the model g
 - `pipeline/verify.py`: the verifier panel. Models from other providers than the author's (`verifiers` in `models.yaml`) each check every bullet against the text it cites and answer `supported`, `not_supported`, `wrong_party`, `wrong_period` or `not_neutral`. A bullet is verified only if at least `panel.min_verifiers` verifiers all say `supported` and its newest cited source has a publication date. Errors, unreadable replies and an empty panel all count as not verified. Until other providers are added to `models.yaml`, nothing is verified.
 - `python -m pipeline.run --election qld --party lab --topic housing --query "…" [--query "…"]` runs search, fetch and extraction. Needs `ANTHROPIC_API_KEY` in the environment (one search plus extraction cost about $0.03).
 - `python -m pipeline.run --election qld --party lab --topic housing --sources sources.json --dry-run` prints the model and the exact messages without sending anything.
+
+- `pipeline/election.py`: a whole election, every party and topic (polling is not researched yet). Applies the publish rule: a cell changes only when the panel verifies its new bullets; otherwise the previous bullets stay, and a new "not found" never replaces sourced bullets. Writes the dataset, the new sources and `report.md` (the PR description) to `--out`, never into the repo. A run with no verified change leaves the dataset byte-for-byte the same.
+- `pipeline/apply.py`: copies a run's output into the repo after checking it (right election and provider; new source ids only, prefixed with the election). Standard library only.
+- `pipeline/plan.py`: which elections a run covers: `refresh: daily` every day, `weekly` on Mondays (Melbourne), any one or all from "Run workflow".
+- `pipeline/config.py`: reads election configs as YAML 1.2, so One Nation's party id `on` stays a string.
+
+### The research workflow
+
+- Daily at 19:00 UTC (6am in Melbourne). "Run workflow" researches one election or `all`, whatever its cadence.
+- `research` jobs hold `ANTHROPIC_API_KEY` and read web pages, but have a read-only token. `propose` jobs can push but hold no key: they check the output, run `npm run validate` and open or update the PR on `research/<election>`, then start CI on it (PRs opened by the workflow's token do not trigger CI by themselves). Nothing is pushed to main.
+- The report is also on each run's summary page, so runs with nothing verified (and so no PR) can still be read.
+- Kill switch: repository variable `RESEARCH_PAUSE` set to `all`, or to election ids to skip (`nsw qld`). It stops manual runs too.
+- Setup (repo admin): the `ANTHROPIC_API_KEY` secret, and Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests".
 
 Tests (`python3 -m pytest -q pipeline`) use a fake model, so they need no network and no keys.

@@ -1,0 +1,116 @@
+name: research
+
+# Agent 1 and the verifier panel, one matrix job per election, so one failing election does not block the others.
+# Daily elections run every day, weekly ones on Mondays (config `refresh`); "Run workflow" researches one or all.
+# Each election with a change gets its own review PR on branch research/<election>; nothing is pushed to main.
+#
+# Split by trust: `research` reads untrusted web pages and holds the API key but cannot write to the repo;
+# `propose` can write but has no key, checks the output and runs the validator before opening the PR.
+# Kill switch: repository variable RESEARCH_PAUSE = "all", or election ids to skip ("nsw qld").
+on:
+  schedule:
+    - cron: "0 19 * * *"   # 6am in Melbourne (5am in winter)
+  workflow_dispatch:
+    inputs:
+      election:
+        description: Election id (nsw, qld, ...) or all
+        required: true
+        default: nsw
+
+permissions:
+  contents: read
+
+concurrency:
+  group: research
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      elections: ${{ steps.plan.outputs.elections }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          ONLY: ${{ inputs.election }}
+          PAUSE: ${{ vars.RESEARCH_PAUSE }}
+        run: |
+          python3 -m pip install -q pyyaml==6.0.4
+          echo "elections=$(python3 -m pipeline.plan --event "$EVENT" --only "$ONLY" --pause "$PAUSE")" >> "$GITHUB_OUTPUT"
+
+  research:
+    needs: plan
+    if: needs.plan.outputs.elections != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        election: ${{ fromJSON(needs.plan.outputs.elections) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - run: python3 -m pip install -q -r pipeline/requirements.txt
+      - name: Research and verify
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ELECTION: ${{ matrix.election }}
+        run: |
+          test -n "$ANTHROPIC_API_KEY" || { echo "::error::Set the ANTHROPIC_API_KEY repository secret"; exit 1; }
+          python3 -m pipeline.election --election "$ELECTION" --out out
+          cat out/report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: {name: "research-${{ matrix.election }}", path: out/, retention-days: 14}
+
+  propose:
+    needs: [plan, research]
+    if: ${{ !cancelled() && needs.plan.outputs.elections != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write        # the research/<election> branch
+      pull-requests: write
+      actions: write         # start CI on the branch: PRs opened with this token do not trigger it themselves
+    strategy:
+      fail-fast: false
+      matrix:
+        election: ${{ fromJSON(needs.plan.outputs.elections) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ELECTION: ${{ matrix.election }}
+      BRANCH: research/${{ matrix.election }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        id: get
+        continue-on-error: true   # that election's research failed: nothing to propose
+        with: {name: "research-${{ matrix.election }}", path: "${{ runner.temp }}/out"}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        if: steps.get.outcome == 'success'
+        with: {node-version: 26, cache: npm}
+      - name: Apply and validate
+        if: steps.get.outcome == 'success'
+        run: |
+          python3 -m pipeline.apply --election "$ELECTION" --from "$RUNNER_TEMP/out"
+          npm ci && npm run validate
+      - name: Open or update the review PR
+        if: steps.get.outcome == 'success'
+        run: |
+          if git diff --quiet; then echo "No change for $ELECTION"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git commit -qam "Research: $ELECTION $(date -u +%F)"
+          git push -f origin "$BRANCH"
+          head -c 60000 "$RUNNER_TEMP/out/report.md" > body.md
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr edit "$BRANCH" --body-file body.md
+          else
+            gh pr create --head "$BRANCH" --base main --title "Research: $ELECTION" --body-file body.md
+          fi
+          gh workflow run ci.yml --ref "$BRANCH"
