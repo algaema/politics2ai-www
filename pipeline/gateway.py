@@ -1,8 +1,10 @@
 """The single door to every model. Stages ask for a provider and a stage, and never name a model.
 
-LiteLLM normalises Claude, Gemini, OpenAI and Perplexity behind one call. Set LITELLM_API_BASE to send the same
-calls through a LiteLLM proxy instead; provider API keys come from the usual environment variables and are never
-read, logged or stored here.
+LiteLLM normalises Claude, Gemini, OpenAI and Perplexity behind one call. Without a proxy, provider API keys come
+from the usual environment variables. With LITELLM_API_BASE (and LITELLM_API_KEY, a budget-limited virtual key) every
+call goes to that LiteLLM proxy instead, which holds the provider keys: "anthropic/claude-sonnet-5-5" in models.yaml
+is asked for as "claude-sonnet-5-5", so the proxy needs a model_name for each model id used here. The cost cap then
+counts the cost the proxy reports for each call. Keys are never read into, logged or stored by this module.
 """
 import os
 from dataclasses import dataclass, field
@@ -63,17 +65,20 @@ class Gateway:
         model = self.model_for(provider, stage)
         if self.completion is None:
             import litellm  # imported late so tests and dry runs need no network stack
-            self.completion, self.cost_fn = litellm.completion, litellm.completion_cost
+            self.completion = litellm.completion
+            self.cost_fn = self.cost_fn or litellm.completion_cost
         kw = dict(model=model, messages=messages, max_tokens=self.limits['max_output_tokens'],
                   timeout=self.limits['timeout_seconds'], num_retries=self.limits['retries'])  # no temperature: newer Claude models accept only the default
         kw.update(extra or {})
         if json_mode:
             kw['response_format'] = {'type': 'json_object'}
         if os.environ.get('LITELLM_API_BASE'):
-            kw['api_base'] = os.environ['LITELLM_API_BASE']
+            kw.update(model='litellm_proxy/' + model.split('/', 1)[-1], api_base=os.environ['LITELLM_API_BASE'],
+                      api_key=os.environ.get('LITELLM_API_KEY'))
         resp = self.completion(**kw)
         try:
-            cost = float(self.cost_fn(completion_response=resp))
+            proxied = (getattr(resp, '_hidden_params', None) or {}).get('response_cost') if 'api_base' in kw else None
+            cost = float(proxied if proxied is not None else self.cost_fn(completion_response=resp))
         except Exception:  # an unpriced model must not switch the cap off: count a flat amount per call instead
             cost = float(self.limits['unpriced_call_usd'])
         self.spent_usd += cost
