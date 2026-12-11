@@ -190,3 +190,69 @@ def test_proxy_mode_asks_the_proxy_by_model_id_with_the_virtual_key_and_counts_i
     gw.complete('claude', 'research', [])
     assert (seen[0]['model'], seen[0]['api_base'], seen[0]['api_key']) == ('litellm_proxy/test', 'http://proxy:4000', 'sk-virtual')
     assert gw.spent_usd == 0.02 and gw.calls[0]['model'] == 'anthropic/test'
+
+
+class _Resp:
+    def __init__(self, body):
+        self.body = body
+    def read(self, n=-1):
+        return self.body
+    def __enter__(self):
+        return self
+    def __exit__(self, *a):
+        return False
+
+
+def _provider_gw(cites):
+    def completion(**kw):
+        msg = SimpleNamespace(content='', provider_specific_fields={'citations': cites})
+        return SimpleNamespace(choices=[SimpleNamespace(message=msg)])
+    return Gateway(config={**CFG, 'providers': {'claude': {**CFG['providers']['claude'], 'search': 'anthropic/s'}}},
+                   completion=completion, cost_fn=lambda completion_response: 0.01)
+
+
+def test_searxng_is_used_when_set_and_the_provider_only_as_fallback(monkeypatch):
+    from pipeline import search as S
+    monkeypatch.setenv('SEARXNG_URL', 'http://searxng.agents.svc:8080/')
+    S.stats.clear()
+    asked = []
+    body = json.dumps({'results': [{'url': 'https://a.gov.au/x', 'title': 'A', 'content': 'snip'},
+                                   {'url': 'https://a.gov.au/x'}, {'url': 'ftp://f/x'}, {'url': 'http:///go/v1/x'}]}).encode()
+    def opener(url, timeout):
+        asked.append(url)
+        return _Resp(body)
+    gw = _provider_gw([[{'url': 'https://p.gov.au/1', 'title': 'P'}]])
+    assert S.search(gw, 'claude', 'nsw housing', opener=opener) == [{'url': 'https://a.gov.au/x', 'title': 'A', 'snippet': 'snip'}]
+    assert asked == ['http://searxng.agents.svc:8080/search?q=nsw+housing&format=json'] and gw.spent_usd == 0
+    # empty, then errors: the provider answers; after SEARXNG_MAX_FAILURES errors SearXNG is not asked again
+    assert S.search(gw, 'claude', 'q', opener=lambda u, timeout: _Resp(b'{"results": []}'))[0]['url'] == 'https://p.gov.au/1'
+    def broken(url, timeout):
+        asked.append(url)
+        raise OSError('refused')
+    for _ in range(S.SEARXNG_MAX_FAILURES + 2):
+        assert S.search(gw, 'claude', 'q', opener=broken)[0]['url'] == 'https://p.gov.au/1'
+    assert len(asked) == 1 + S.SEARXNG_MAX_FAILURES
+    assert (S.stats['searxng'], S.stats['searxng_empty'], S.stats['searxng_error'], S.stats['provider']) == (1, 1, 3, 6)
+
+
+def test_without_searxng_the_provider_search_is_used(monkeypatch):
+    from pipeline import search as S
+    monkeypatch.delenv('SEARXNG_URL', raising=False)
+    def opener(url, timeout):
+        raise AssertionError('SearXNG must not be asked')
+    assert S.search(_provider_gw([[{'url': 'https://p.gov.au/1'}]]), 'claude', 'q', opener=opener)[0]['url'] == 'https://p.gov.au/1'
+
+
+def test_gather_reads_seed_pages_first_outside_the_page_limit():
+    from pipeline import fetch as F
+    from pipeline.gather import gather
+    def searcher(gw, provider, q):
+        return [{'url': 'https://seed.org.au/p', 'title': 'dup of seed'}] + [{'url': f'https://s.gov.au/{i}', 'title': ''} for i in range(9)]
+    def fetcher(url):
+        if 'gone' in url:
+            raise F.FetchError('seed.org.au answered HTTP 404')
+        return F.Fetched(url, 'T', 'text', None, False)
+    srcs, rep = gather(None, 'nsw', 'nsw', ['q'], max_pages=2, searcher=searcher, fetcher=fetcher,
+                       seeds=['https://seed.org.au/p', 'https://seed.org.au/gone'])
+    assert [(s.url, s.seed) for s in srcs] == [('https://seed.org.au/p', True), ('https://s.gov.au/0', False), ('https://s.gov.au/1', False)]
+    assert rep['seeds'] == 2 and rep['unreadable'] == [{'url': 'https://seed.org.au/gone', 'reason': 'seed page: seed.org.au answered HTTP 404'}]

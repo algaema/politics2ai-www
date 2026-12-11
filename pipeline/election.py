@@ -24,6 +24,7 @@ from .config import election as load_election
 from .extract import run_cell
 from .gateway import BudgetExceeded, Gateway
 from .gather import gather
+from . import search as search_mod
 from .verify import verify_bullets
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -49,6 +50,8 @@ def run_election(gw, provider, election_id, today, root=ROOT, searcher=None, fet
     new_sources, lines, changed = {}, [], []
     stopped = None
     gather_kw = {k: v for k, v in (('searcher', searcher), ('fetcher', fetcher)) if v}
+    seed_urls = cfg.get('seed_urls') or {}
+    search_mod.stats.clear()
     for topic in cfg['topics']:
         if topic == 'polls':
             continue
@@ -57,7 +60,9 @@ def run_election(gw, provider, election_id, today, root=ROOT, searcher=None, fet
             lines.append(f'\n### {name}: {labels[f"t_{topic}"]}\n')
             try:
                 qs = queries_for(cfg, name, topic, labels[f't_{topic}'], today[:4])
-                sources, greport = gather(gw, provider, election_id, qs, **gather_kw)
+                seeds = (seed_urls.get(party) or {}).get(topic) or []
+                sources, greport = gather(gw, provider, election_id, qs, seeds=seeds,
+                                          max_pages=gw.config['limits'].get('max_pages_per_cell', 6), **gather_kw)
                 bullets, report = run_cell(gw, provider, election_id, cfg['term_start'], party, name, topic, sources, today)
                 results = {r['id']: r for r in verify_bullets(gw, provider, bullets, sources, name, topic, cfg['term_start'])}
             except BudgetExceeded as e:
@@ -65,7 +70,8 @@ def run_election(gw, provider, election_id, today, root=ROOT, searcher=None, fet
                 lines.append(f'**{stopped}**')
                 break
             lines += [f'- Searched: {", ".join(f"`{q}`" for q in qs)}; {greport["candidates"]} result(s), '
-                      f'{len(sources)} read, {len(greport["unreadable"])} unreadable']
+                      + (f'{greport["seeds"]} seed page(s), ' if greport['seeds'] else '')
+                      + f'{len(sources)} read, {len(greport["unreadable"])} unreadable']
             lines += [f'  - unreadable: {u["url"]} ({u["reason"]})' for u in greport['unreadable']]
             lines += [f'- Rejected by the checks: {r.get("text") or ""} ({r["reason"]})' for r in report['rejected']]
             by_id = {s.id: s for s in sources}
@@ -107,6 +113,11 @@ def run_election(gw, provider, election_id, today, root=ROOT, searcher=None, fet
     head = [f'## {cfg["title"]}: research run {today} ({provider})', '',
             f'Changed cells: {len(changed)}' + (f' ({"; ".join(changed)})' if changed else ''),
             f'Estimated cost: ${gw.spent_usd:.2f}. Verifiers: {", ".join(gw.verifiers_for(provider)) or "none configured"}.']
+    st = search_mod.stats
+    if st:
+        head.append(f'Searches: {st["searxng"]} by SearXNG, {st["provider"]} by the provider\'s web search'
+                    + (f' ({st["searxng_empty"]} SearXNG empty, {st["searxng_error"]} SearXNG errors)'
+                       if st['searxng_empty'] or st['searxng_error'] else '') + '.')
     if stopped:
         head.append(f'**{stopped}**')
     if not gw.verifiers_for(provider) and not gw.config.get('panel', {}).get('min_verifiers', 2):

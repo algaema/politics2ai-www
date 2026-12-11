@@ -110,3 +110,15 @@ def test_min_verifiers_zero_accepts_dated_bullets_without_a_panel():
     r = run(g, (BULLET, {**BULLET, 'id': 'qld.housing.lib.3', 'dated': None}, NOT_FOUND))
     assert [(x['id'], x['verified'], x['verdicts']) for x in r] == [('qld.housing.lib.1', True, {}), ('qld.housing.lib.3', False, {})]
     assert r[1]['why'] == 'cited source has no publication date' and g.seen == []
+
+
+def test_undated_bullet_citing_only_seed_pages_is_not_refused_for_its_date():
+    none = {**CFG, 'verifiers': {'claude': []}, 'panel': {'min_verifiers': 0}}
+    seed = Source('qld.s', 'Policy', 'https://party.org.au/p', None, 'The Budget has $5.7 billion for 6,500 homes.', seed=True)
+    undated = {**BULLET, 'dated': None, 'source_ids': ['qld.s']}
+    mixed = {**undated, 'id': 'qld.housing.lib.4', 'source_ids': ['qld.s', 'qld.a']}
+    r = verify_bullets(gw({}, none), 'claude', [undated, mixed], SRC + [seed], 'Liberal National Party', 'housing', '2024-10-26T08:00:00+10:00')
+    assert [x['verified'] for x in r] == [True, False]
+    # with a panel, a seed-only bullet still needs the panel
+    assert not verify_bullets(gw({'gemini': ok(), 'gpt': ok('not_supported')}), 'claude', [undated], SRC + [seed],
+                              'Liberal National Party', 'housing', '2024-10-26T08:00:00+10:00')[0]['verified']

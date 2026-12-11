@@ -134,3 +134,16 @@ def test_no_panel_mode_publishes_and_says_unverified():
     data, new_sources, report = run(gw(housing_lnp_only, cfg=cfg))
     assert [b['text'] for b in data['bullets'] if (b['topic'], b['party']) == ('housing', 'lib')] == [TEXT]
     assert 'accepted unverified: no verifier panel' in report and 'this review is the only check' in report
+
+
+def test_apply_drops_translations_only_for_bullets_that_are_gone(tmp_path):
+    for code, body in (('en', {'strings': {}, 'bullets': {'nsw.a.b.2': 'x'}}),
+                       ('it', {'strings': {'s': 'x'}, 'bullets': {'nsw.a.b.1': {'text': 'uno'}, 'nsw.a.b.2': {'text': 'due'}}}),
+                       ('mt', {'strings': {}, 'bullets': {'nsw.a.b.1': {'text': 'wieħed'}}})):
+        (tmp_path / 'lang' / code).mkdir(parents=True)
+        (tmp_path / 'lang' / code / 'nsw.json').write_text(json.dumps(body, indent=2, ensure_ascii=False) + '\n')
+    before = (tmp_path / 'lang/mt/nsw.json').read_bytes()
+    A.drop_stale_translations(tmp_path, 'nsw', {'nsw.a.b.1'})
+    assert json.loads((tmp_path / 'lang/it/nsw.json').read_text()) == {'strings': {'s': 'x'}, 'bullets': {'nsw.a.b.1': {'text': 'uno'}}}
+    assert (tmp_path / 'lang/mt/nsw.json').read_bytes() == before
+    assert 'nsw.a.b.2' in (tmp_path / 'lang/en/nsw.json').read_text()

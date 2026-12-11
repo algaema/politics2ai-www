@@ -29,6 +29,7 @@ class Source:
     url: str
     published: str | None
     excerpt: str
+    seed: bool = False  # listed by a person in the election config (seed_urls) as the party's current policy page
 
 
 def build_messages(election, party_name, topic, sources):

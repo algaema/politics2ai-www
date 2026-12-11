@@ -47,6 +47,21 @@ def main(argv=None, root=ROOT):
     merged = merge_sources(json.loads(sources_file.read_text()), json.loads((src / 'new_sources.json').read_text()), a.election)
     (root / 'data' / a.provider / 'au' / f'{a.election}.json').write_text(json.dumps(data, indent=2, ensure_ascii=False) + '\n')
     sources_file.write_text(json.dumps(merged, indent=2, ensure_ascii=False) + '\n')
+    drop_stale_translations(root, a.election, {b['id'] for b in data['bullets']})
+
+
+def drop_stale_translations(root, election_id, ids):
+    """A cell with fewer bullets than before leaves translations for ids that no longer exist (the site validator
+    refuses those). Changed text needs nothing: each translation carries the hash of the English it came from, and
+    the build ignores one whose hash no longer matches."""
+    for f in sorted((root / 'lang').glob(f'*/{election_id}.json')):
+        if f.parent.name == 'en':
+            continue
+        t = json.loads(f.read_text())
+        keep = {k: v for k, v in t.get('bullets', {}).items() if k in ids}
+        if keep != t.get('bullets', {}):
+            t['bullets'] = keep
+            f.write_text(json.dumps(t, indent=2, ensure_ascii=False) + '\n')
 
 
 if __name__ == '__main__':

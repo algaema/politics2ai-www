@@ -14,3 +14,15 @@ commission: {name: NSW Electoral Commission, url: https://elections.nsw.gov.au/}
 parties: [lab, lib, grn, on]
 topics: [energy, housing, transport, budget, services, other, polls]
 authorisation_rules: "Electoral Act 2017 (NSW) ss 189A, 189B: disclosure on digitally generated material depicting real-seeming people, events or places in the regulated period. The statement is shown on every page, always."
+# Pages the research run reads for a cell before searching (pipeline/gather.py). Only pages our fetcher can read
+# (checked 11 Dec 2026): nswliberal.org.au and onenation.org.au answer HTTP 403, nswnationals.org.au loops on
+# redirects, and nswlabor.org.au loads its policies with JavaScript, so those parties rely on search. A bullet citing
+# only seed pages may be undated: these are the party's current policy pages.
+seed_urls:
+  lab:
+    budget: [https://www.nsw.gov.au/business-and-economy/nsw-budget/2026-27-budget-papers]
+  grn:
+    energy: [https://greens.org.au/nsw/policies/energy]
+    housing: [https://greens.org.au/nsw/policies/housing-and-homelessness]
+    transport: [https://greens.org.au/nsw/policies/transport]
+    services: [https://greens.org.au/nsw/policies/health, https://greens.org.au/nsw/policies/education]
