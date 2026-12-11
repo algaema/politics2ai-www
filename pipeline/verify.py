@@ -54,7 +54,9 @@ def verify_bullets(gateway, author, bullets, sources, party_name, topic, term_st
         if b['claim_type'] == 'not_found':
             continue
         verdicts = {}
-        if not b.get('dated'):  # the period label is a guess without a publication date: a person must date the source
+        # Without a publication date the period label is a guess, so a person must date the source. Exception: a bullet
+        # citing only seed pages, which a person listed in the election config as the party's current policy pages.
+        if not b.get('dated') and not all(i in by_id and by_id[i].seed for i in b['source_ids']):
             results.append({'id': b['id'], 'verified': False, 'verdicts': {}, 'why': 'cited source has no publication date'})
             continue
         for v in panel:

@@ -13,6 +13,8 @@ name: research
 #   RESEARCH_RUNNER   unset: GitHub's ubuntu-latest. Set to the self-hosted runner scale set's name to run there.
 #   LITELLM_API_BASE  unset: call Anthropic with the ANTHROPIC_API_KEY secret. Set to the LiteLLM proxy's URL to
 #                     go through it with the LITELLM_API_KEY secret (a budget-limited virtual key) instead.
+#   SEARXNG_URL       unset: search with the provider's web search (a fee per search). Set to a SearXNG instance's
+#                     URL (JSON format on) to search there; the provider's search is then only the fallback.
 # `plan` and `propose` always run on GitHub's runners, so the write token never reaches the self-hosted one.
 on:
   schedule:
@@ -68,6 +70,7 @@ jobs:
       - name: Research and verify
         env:
           LITELLM_API_BASE: ${{ vars.LITELLM_API_BASE }}
+          SEARXNG_URL: ${{ vars.SEARXNG_URL }}
           LITELLM_API_KEY: ${{ vars.LITELLM_API_BASE && secrets.LITELLM_API_KEY || '' }}
           ANTHROPIC_API_KEY: ${{ !vars.LITELLM_API_BASE && secrets.ANTHROPIC_API_KEY || '' }}
           ELECTION: ${{ matrix.election }}
