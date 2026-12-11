@@ -8,7 +8,7 @@ Writes three files to DIR, and touches nothing in the repo:
   report.md           what was searched, proposed, verified, rejected and kept; becomes the review PR's description
 
 Publish rule (handover section 5): a cell's new bullets replace the old ones only if they pass the checks and the
-panel verifies them; only the verified ones are published. Otherwise the previous bullets stay. A new "not found"
+panel verifies them (panel.min_verifiers 0 skips the panel: the review PR is then the only check); only those are published. Otherwise the previous bullets stay. A new "not found"
 replaces nothing that is sourced, because a search that missed a page is not evidence the policy is gone. A cell
 that changes nothing leaves the file byte-for-byte the same, so a run with no news makes no pull request.
 Polling (topic "polls") is not researched yet: those bullets are kept as they are.
@@ -73,7 +73,8 @@ def run_election(gw, provider, election_id, today, root=ROOT, searcher=None, fet
             verified = [b for b in bullets if results.get(b['id'], {}).get('verified')]
             for b in bullets:
                 r = results.get(b['id'])
-                mark = 'not found' if r is None else ('verified' if r['verified'] else f'NOT verified: {r["why"]}')
+                mark = ('not found' if r is None else f'NOT verified: {r["why"]}' if not r['verified']
+                        else 'accepted unverified: no verifier panel' if not r['verdicts'] else 'verified')
                 lines.append(f'- Proposed ({mark}): {b["text"]} [{", ".join(by_id[i].url for i in b["source_ids"])}]')
             new_not_found = all(b['claim_type'] == 'not_found' for b in bullets)
             if verified:
@@ -93,7 +94,7 @@ def run_election(gw, provider, election_id, today, root=ROOT, searcher=None, fet
                                               'retrieved_at': today, 'archived_url': None}
                     ps = data['party_sources'].setdefault(party, [])
                     ps += [i for i in b['source_ids'] if i not in ps]
-                lines.append('- **Published:** the verified bullets above replace the previous ones.')
+                lines.append('- **Published:** the accepted bullets above replace the previous ones.')
             else:
                 lines.append('- Previous bullets kept.')
         if stopped:
@@ -105,10 +106,13 @@ def run_election(gw, provider, election_id, today, root=ROOT, searcher=None, fet
         data['model'] = gw.model_for(provider, 'research').split('/', 1)[-1]
     head = [f'## {cfg["title"]}: research run {today} ({provider})', '',
             f'Changed cells: {len(changed)}' + (f' ({"; ".join(changed)})' if changed else ''),
-            f'Estimated cost: ${gw.spent_usd:.2f}. Verifiers: {", ".join(gw.verifiers_for(provider)) or "none configured, so nothing can be verified"}.']
+            f'Estimated cost: ${gw.spent_usd:.2f}. Verifiers: {", ".join(gw.verifiers_for(provider)) or "none configured"}.']
     if stopped:
         head.append(f'**{stopped}**')
-    head += ['', 'Only verified bullets are published; check each changed cell against its source before merging.',
+    if not gw.verifiers_for(provider) and not gw.config.get('panel', {}).get('min_verifiers', 2):
+        head.append('**No verifier panel: changed cells are unverified model output. Check each one against its source '
+                    'before merging; this review is the only check.**')
+    head += ['', 'Only bullets that pass the checks and the panel are published; check each changed cell against its source before merging.',
              'Polling is not researched by the pipeline yet.']
     return data, new_sources, '\n'.join(head + lines) + '\n'
 

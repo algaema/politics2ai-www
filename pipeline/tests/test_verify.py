@@ -102,3 +102,11 @@ def test_undated_source_is_never_verified_and_costs_no_verifier_calls():
     g = gw({'gemini': ok(), 'gpt': ok()})
     r = run(g, [{**BULLET, 'dated': None}])
     assert not r[0]['verified'] and 'no publication date' in r[0]['why'] and g.seen == []
+
+
+def test_min_verifiers_zero_accepts_dated_bullets_without_a_panel():
+    none = {**CFG, 'verifiers': {'claude': []}, 'panel': {'min_verifiers': 0}}
+    g = gw({}, none)
+    r = run(g, (BULLET, {**BULLET, 'id': 'qld.housing.lib.3', 'dated': None}, NOT_FOUND))
+    assert [(x['id'], x['verified'], x['verdicts']) for x in r] == [('qld.housing.lib.1', True, {}), ('qld.housing.lib.3', False, {})]
+    assert r[1]['why'] == 'cited source has no publication date' and g.seen == []
