@@ -11,7 +11,9 @@ providers:
 verifiers:
   claude: []        # add the other providers' names here once their models are set above
 panel:
-  min_verifiers: 2     # a bullet is verified only if at least this many other-provider verifiers all say "supported"
+  min_verifiers: 0     # a bullet is verified only if at least this many other-provider verifiers all say "supported".
+                       # 0 (for now, by the owner's decision): with no panel, bullets that pass the checks are published
+                       # unverified, and the review PR is the only check. Set back to 2 once verifiers are added.
 limits:
   max_usd_per_run: 5.00     # the run stops (fails closed) when the estimated cost reaches this
   max_output_tokens: 4000   # per call

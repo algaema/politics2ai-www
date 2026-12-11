@@ -127,3 +127,10 @@ def test_plan_cadence_manual_runs_and_kill_switch():
 def test_one_nation_party_id_is_not_a_boolean():
     from pipeline.config import election, load_yaml
     assert 'on' in election('qld')['parties'] and load_yaml('a: true\nb: on\nc: no') == {'a': True, 'b': 'on', 'c': 'no'}
+
+
+def test_no_panel_mode_publishes_and_says_unverified():
+    cfg = {**CFG, 'verifiers': {'claude': []}, 'panel': {'min_verifiers': 0}}
+    data, new_sources, report = run(gw(housing_lnp_only, cfg=cfg))
+    assert [b['text'] for b in data['bullets'] if (b['topic'], b['party']) == ('housing', 'lib')] == [TEXT]
+    assert 'accepted unverified: no verifier panel' in report and 'this review is the only check' in report
