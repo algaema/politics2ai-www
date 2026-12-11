@@ -175,3 +175,18 @@ def test_long_page_excerpt_picks_the_passages_about_the_query_not_the_cover():
     short = 'short page about housing'
     assert relevant_excerpt(short, ['housing']) == short
     assert relevant_excerpt('x ' * 10000, ['zzzz'])  # nothing matches: still returns the start, never empty
+
+
+def test_proxy_mode_asks_the_proxy_by_model_id_with_the_virtual_key_and_counts_its_cost(monkeypatch):
+    monkeypatch.setenv('LITELLM_API_BASE', 'http://proxy:4000')
+    monkeypatch.setenv('LITELLM_API_KEY', 'sk-virtual')
+    seen = []
+    def completion(**kw):
+        seen.append(kw)
+        r = SimpleNamespace(choices=[SimpleNamespace(message=SimpleNamespace(content='{}'))])
+        r._hidden_params = {'response_cost': 0.02}
+        return r
+    gw = Gateway(config=CFG, completion=completion, cost_fn=lambda completion_response: 99)
+    gw.complete('claude', 'research', [])
+    assert (seen[0]['model'], seen[0]['api_base'], seen[0]['api_key']) == ('litellm_proxy/test', 'http://proxy:4000', 'sk-virtual')
+    assert gw.spent_usd == 0.02 and gw.calls[0]['model'] == 'anthropic/test'

@@ -1,9 +1,10 @@
 name: ci
 
 # Pull requests (forks included) get a GitHub-hosted runner, a read-only token and no secrets.
-# Only pushes to main publish an image and update the lab manifests.
+# Manual runs (the research PR branches) only check. Only pushes to main publish an image and update the lab manifests.
 on:
   pull_request:
+  workflow_dispatch:   # the research workflow starts CI on its PR branches this way
   push:
     branches: [main]
 

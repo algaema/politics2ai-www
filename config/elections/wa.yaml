@@ -12,5 +12,4 @@ term_start: "2025-03-08T08:00:00+08:00"   # the last election
 # Default order: current Legislative Assembly seats, most first (derived: Labor 45, Liberal 6, Nationals 6, One Nation 1, independent 1, Greens 0).
 parties: [lab, lib, on, grn]
 topics: [energy, housing, transport, budget, services, other, polls]
-refresh: weekly
 authorisation_rules: null   # check the state electoral commission's rules before this page is published

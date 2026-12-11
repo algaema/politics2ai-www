@@ -13,5 +13,4 @@ term_start: "2024-10-26T08:00:00+10:00"   # the last election
 # KAP 2, Greens 1, independent 1, One Nation 0). KAP and independents are not on the page, so the four parties follow.
 parties: [lib, lab, grn, on]
 topics: [energy, housing, transport, budget, services, other, polls]
-refresh: weekly
 authorisation_rules: null   # check the ECQ's rules before this page is published
