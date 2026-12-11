@@ -1,3 +1,4 @@
+import datetime
 import json
 import shutil
 import subprocess
@@ -10,7 +11,7 @@ from pipeline import fetch as F
 from pipeline.election import ROOT, run_election
 from pipeline.gateway import Gateway
 from pipeline.gather import source_id
-from pipeline.plan import plan
+from pipeline.plan import cadence, count, plan
 
 URL = 'https://example.gov.au/budget'
 SID = source_id('qld', URL)
@@ -104,15 +105,23 @@ def test_apply_refuses_foreign_existing_or_odd_sources(bad):
 
 
 def test_plan_cadence_manual_runs_and_kill_switch():
-    cfgs = {'nsw': {'refresh': 'daily'}, 'qld': {'refresh': 'weekly'}}
-    assert plan(cfgs, 'schedule', weekday=3) == ['nsw']
-    assert plan(cfgs, 'schedule', weekday=0) == ['nsw', 'qld']
-    assert plan(cfgs, 'workflow_dispatch', only='qld') == ['qld']
-    assert plan(cfgs, 'workflow_dispatch', only='all', pause='qld') == ['nsw']
-    assert plan(cfgs, 'schedule', pause='nsw, qld', weekday=0) == []
-    assert plan(cfgs, 'workflow_dispatch', only='qld', pause='ALL') == []
+    D = datetime.date
+    cfgs = {'nsw': {'election_date': '2027-03-13'}, 'qld': {'election_date': '2028-10-28'}}
+    assert cadence('2027-03-13', D(2027, 3, 13)) == cadence('2027-03-13', D(2027, 2, 27)) == 'daily'
+    assert cadence('2027-03-13', D(2027, 2, 26)) == cadence('2027-03-13', D(2026, 12, 12)) == 'weekly'
+    assert cadence('2027-03-13', D(2026, 12, 11)) == cadence('2027-03-13', D(2027, 3, 14)) == 'monthly'
+    assert plan(cfgs, 'schedule', D(2027, 3, 3)) == ['nsw']                 # Wednesday, NSW daily
+    assert plan(cfgs, 'schedule', D(2027, 1, 11)) == ['nsw']                # second Monday: NSW weekly, QLD not
+    assert plan(cfgs, 'schedule', D(2027, 1, 4)) == ['nsw', 'qld']          # first Monday: QLD monthly too
+    assert plan(cfgs, 'schedule', D(2027, 1, 5)) == []
+    assert plan(cfgs, 'workflow_dispatch', D(2027, 1, 5), only='qld') == ['qld']
+    assert plan(cfgs, 'workflow_dispatch', D(2027, 1, 5), only='all', pause='qld') == ['nsw']
+    assert plan(cfgs, 'schedule', D(2027, 1, 4), pause='nsw, qld') == []
+    assert plan(cfgs, 'workflow_dispatch', D(2027, 1, 5), only='qld', pause='ALL') == []
     with pytest.raises(SystemExit):
-        plan(cfgs, 'workflow_dispatch', only='nope')
+        plan(cfgs, 'workflow_dispatch', D(2027, 1, 5), only='nope')
+    assert count({'qld': cfgs['qld']}, D(2027, 1, 1), 365) == {'qld': 12}
+    assert count({'nsw': cfgs['nsw']}, D(2027, 2, 27), 15) == {'nsw': 15}
 
 
 def test_one_nation_party_id_is_not_a_boolean():

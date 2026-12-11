@@ -1,7 +1,8 @@
 name: research
 
 # Agent 1 and the verifier panel, one matrix job per election, so one failing election does not block the others.
-# Daily elections run every day, weekly ones on Mondays (config `refresh`); "Run workflow" researches one or all.
+# The schedule fires daily; pipeline/plan.py picks who is due from election_date (daily in the last 14 days, weekly in
+# the last 3 months, monthly otherwise). "Run workflow" researches one election or all.
 # Each election with a change gets its own review PR on branch research/<election>; nothing is pushed to main.
 #
 # Split by trust: `research` reads untrusted web pages and holds the API key but cannot write to the repo;

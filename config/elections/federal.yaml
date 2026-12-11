@@ -16,5 +16,4 @@ commission: {name: Australian Electoral Commission, url: https://www.aec.gov.au/
 # won at a by-election).
 parties: [lab, lib, on, grn]
 topics: [energy, housing, budget, services, other, polls]
-refresh: weekly
 authorisation_rules: "AEC (backgrounder updated 20 Mar 2025): an authorisation is needed only for electoral matter that is paid advertising, printed material, or communicated by or for a disclosure entity. This site is none of these, and communications whose dominant purpose is educative are excepted. No authorisation line is published (owner decision, 9 Dec 2026). Source: https://www.aec.gov.au/About_AEC/Publications/backgrounders/authorisation-step1.htm"

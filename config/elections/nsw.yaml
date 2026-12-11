@@ -13,5 +13,4 @@ commission: {name: NSW Electoral Commission, url: https://elections.nsw.gov.au/}
 # Labor 46, Liberal 24 + Nationals 11, Greens 3, One Nation 0).
 parties: [lab, lib, grn, on]
 topics: [energy, housing, transport, budget, services, other, polls]
-refresh: daily
 authorisation_rules: "Electoral Act 2017 (NSW) ss 189A, 189B: disclosure on digitally generated material depicting real-seeming people, events or places in the regulated period. The statement is shown on every page, always."

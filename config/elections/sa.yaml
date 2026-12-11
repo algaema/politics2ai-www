@@ -12,5 +12,4 @@ term_start: "2026-03-21T08:00:00+10:30"   # the last election
 # Default order: current House of Assembly seats, most first (Wikipedia, undated: Labor 34, Liberal 5, One Nation 4, independents 4, Greens 0).
 parties: [lab, lib, on, grn]
 topics: [energy, housing, transport, budget, services, other, polls]
-refresh: weekly
 authorisation_rules: null   # check the state electoral commission's rules before this page is published

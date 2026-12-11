@@ -64,12 +64,12 @@ Python, run by the `research` GitHub Actions workflow (`.github/workflows/resear
 
 - `pipeline/election.py`: a whole election, every party and topic (polling is not researched yet). Applies the publish rule: a cell changes only when the panel verifies its new bullets; otherwise the previous bullets stay, and a new "not found" never replaces sourced bullets. Writes the dataset, the new sources and `report.md` (the PR description) to `--out`, never into the repo. A run with no verified change leaves the dataset byte-for-byte the same.
 - `pipeline/apply.py`: copies a run's output into the repo after checking it (right election and provider; new source ids only, prefixed with the election). Standard library only.
-- `pipeline/plan.py`: which elections a run covers: `refresh: daily` every day, `weekly` on Mondays (Melbourne), any one or all from "Run workflow".
+- `pipeline/plan.py`: which elections a run covers, from each `election_date`: daily in the last 14 days, weekly (Mondays) in the last 3 months, monthly (first Monday) otherwise; any one or all from "Run workflow". `--count 365` prints how many runs each election gets in a year.
 - `pipeline/config.py`: reads election configs as YAML 1.2, so One Nation's party id `on` stays a string.
 
 ### The research workflow
 
-- Daily at 19:00 UTC (6am in Melbourne). "Run workflow" researches one election or `all`, whatever its cadence.
+- Fires daily at 19:00 UTC (6am in Melbourne); `plan.py` picks the elections that are due. "Run workflow" researches one election or `all`, whatever its cadence.
 - `research` jobs hold `ANTHROPIC_API_KEY` and read web pages, but have a read-only token. `propose` jobs can push but hold no key: they check the output, run `npm run validate` and open or update the PR on `research/<election>`, then start CI on it (PRs opened by the workflow's token do not trigger CI by themselves). Nothing is pushed to main.
 - The report is also on each run's summary page, so runs with nothing verified (and so no PR) can still be read.
 - Kill switch: repository variable `RESEARCH_PAUSE` set to `all`, or to election ids to skip (`nsw qld`). It stops manual runs too.

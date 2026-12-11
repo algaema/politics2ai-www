@@ -12,5 +12,4 @@ term_start: "2024-10-19T08:00:00+11:00"   # the last election
 # Default order: current Legislative Assembly seats, most first (ACT Parliament, November 2026: Labor 10, Liberal 7, Greens 4, independents 4, One Nation 0).
 parties: [lab, lib, grn, on]
 topics: [energy, housing, transport, budget, services, other, polls]
-refresh: weekly
 authorisation_rules: null   # check the state electoral commission's rules before this page is published
