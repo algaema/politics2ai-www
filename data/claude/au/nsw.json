@@ -3,22 +3,55 @@
   "jurisdiction": "au",
   "election": "nsw",
   "election_date": "2027-03-13",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-12",
   "provider": "claude",
-  "model": null,
+  "model": "claude-sonnet-5-5",
   "party_sources": {
     "lab": [
-      "nsw.wiki"
+      "nsw.wiki",
+      "nsw.e75b53f2",
+      "nsw.a1ba8436",
+      "nsw.b8c6e532",
+      "nsw.5b28b879",
+      "nsw.d10f2597",
+      "nsw.f569790f",
+      "nsw.63ae3f73",
+      "nsw.3384132e",
+      "nsw.ec30797a",
+      "nsw.8c15abcd",
+      "nsw.40ef842a"
     ],
     "lib": [
-      "nsw.sloaneLead"
+      "nsw.sloaneLead",
+      "nsw.8e6b6c6e",
+      "nsw.de103de8",
+      "nsw.66b66837",
+      "nsw.a6fe9671",
+      "nsw.62026cb2",
+      "nsw.0eddea38",
+      "nsw.c18153d8",
+      "nsw.7b348799",
+      "nsw.6931f612",
+      "nsw.aa4a6bc8"
     ],
     "grn": [
       "nsw.ecu",
-      "nsw.grnWiki"
+      "nsw.grnWiki",
+      "nsw.8d8f6db1",
+      "nsw.e5498344",
+      "nsw.038b5c2c",
+      "nsw.d8dbab6f",
+      "nsw.43da93a6",
+      "nsw.532158bf",
+      "nsw.416545f4",
+      "nsw.5db199b7",
+      "nsw.52679c52"
     ],
     "on": [
-      "nsw.onCoal"
+      "nsw.onCoal",
+      "nsw.2200ec30",
+      "nsw.4a42c571",
+      "nsw.79afce0d"
     ]
   },
   "date_sources": [
@@ -39,92 +72,91 @@
       "id": "nsw.energy.lab.1",
       "topic": "energy",
       "party": "lab",
-      "text": "Home Energy Saver program, $557m, for rooftop solar and home batteries for low-to-middle-income families (2026-27 budget).",
-      "claim_type": "party_claim",
+      "text": "The 2026–27 NSW Budget overview lists $480.0 million in interest-free loans and $77.1 million in discounts under the Home Energy Saver program. It also lists $2.5 billion in continued funding via the Transmission Acceleration Facility, supporting 2.5 gigawatts of network capacity by 2029.",
+      "claim_type": "fact",
       "source_ids": [
-        "nsw.hes"
+        "nsw.e75b53f2"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2026-06-24"
+      "dated": "2026-06-16"
     },
     {
       "id": "nsw.energy.lab.2",
       "topic": "energy",
       "party": "lab",
-      "text": "Would use the state's Ausgrid and Endeavour Energy stakes for long-term superannuation liabilities, as part of its debt plan.",
+      "text": "On 6 May 2026 the Minns Labor Government said it would introduce the Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026, letting the Energy Minister identify and prioritise the highest-priority renewable projects for streamlined approvals. The release says the law will not remove environmental or community assessment requirements.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.debt"
+        "nsw.a1ba8436"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2026-10-16"
+      "dated": "2026-05-06"
     },
     {
       "id": "nsw.energy.lab.3",
       "topic": "energy",
       "party": "lab",
-      "text": "Minns says the Coalition plan would turn away private investment; the government says $77bn of private clean-energy investment is expected by 2035 (government claims).",
+      "text": "The government says renewable energy provides about 36 per cent of NSW's annual electricity supply. It also says NSW emissions fell from 120.5 megatonnes in 2022–23 to 106.2 megatonnes in 2023–24, a 29.7 per cent decline compared to 2005 levels.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.hesB"
+        "nsw.a1ba8436",
+        "nsw.e75b53f2"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2026-06-24"
+      "dated": "2026-06-16"
     },
     {
       "id": "nsw.energy.lib.1",
       "topic": "energy",
       "party": "lib",
-      "text": "Announced 24 June 2026: scrap the planned 500kV Bayswater to Walcha transmission line and scale back the New England REZ. Sloane: \"We wouldn't stop the REZ, but we would scale it back\".",
+      "text": "A proposed NSW opposition policy would drastically scale back the New England Renewable Energy Zone, according to a June 2026 report. The zone is one of five declared NSW areas for new wind and solar farms and is designed to support up to eight gigawatts.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.netimes"
+        "nsw.8e6b6c6e"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2026-06-24"
+      "dated": "2026-06-23"
     },
     {
       "id": "nsw.energy.lib.2",
       "topic": "energy",
       "party": "lib",
-      "text": "City or urban renewable energy zones in Sydney, Newcastle and Wollongong, plus support for a far-west/outback zone.",
+      "text": "The federal Coalition plan, under leader Angus Taylor, says a Coalition government would scrap net zero mandates and lift the nuclear ban. It also proposes doubling fuel reserves to 60 days and an $800 million Australian Fuel Security Facility supporting more than 1 billion litres of new storage.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.renew",
-        "nsw.urbanRez"
+        "nsw.de103de8"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2026-06-24"
+      "dated": "2026-07-22"
     },
     {
       "id": "nsw.energy.lib.3",
       "topic": "energy",
       "party": "lib",
-      "text": "Net zero 2050: NSW Liberals kept the target; the Nationals dropped it in late 2025.",
-      "claim_type": "fact",
+      "text": "The federal Coalition says it will introduce the Australian Resources Exports and Jobs Protection Bill, so coal, gas and other resource projects cannot be stopped on the basis of emissions occurring overseas. It links this to the High Court's dismissal of MACH Energy's appeal over expanding the Mount Pleasant coal mine in NSW.",
+      "claim_type": "party_claim",
       "source_ids": [
-        "nsw.nz",
-        "nsw.nzNat"
+        "nsw.66b66837"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2025-11-29"
+      "dated": "2026-10-10"
     },
     {
       "id": "nsw.energy.grn.1",
       "topic": "energy",
       "party": "grn",
-      "text": "Majority public stake in Ausgrid and other network owners, and majority public ownership of new transmission.",
+      "text": "The Greens NSW energy policy supports legislated, binding targets rising over time to 100% of electricity generated in NSW by 2030. It also supports requiring all NSW government agencies to purchase 100% renewable energy.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.grnEn"
+        "nsw.8d8f6db1"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
       "dated": null
     },
@@ -132,12 +164,25 @@
       "id": "nsw.energy.grn.2",
       "topic": "energy",
       "party": "grn",
-      "text": "Solar and efficiency upgrades on all social and community housing; household efficiency rollout.",
+      "text": "The policy supports mandatory minimum energy efficiency standards for rental dwellings, including public and community housing. It also supports a greenhouse trigger for developments with energy-related emissions above 10,000 tonnes CO2e per annum, requiring efficiency measures with a payback of four years or less.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.grnEn"
+        "nsw.8d8f6db1"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nsw.energy.grn.3",
+      "topic": "energy",
+      "party": "grn",
+      "text": "The policy states that the current energy market is deeply flawed. It supports returning key energy assets to public ownership and, until then, reforming the market to prevent gaming and excessive prices.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.8d8f6db1"
+      ],
+      "retrieved_at": "2026-12-12",
       "phase": "since",
       "dated": null
     },
@@ -145,218 +190,195 @@
       "id": "nsw.energy.on.1",
       "topic": "energy",
       "party": "on",
-      "text": "Newman says coal and nuclear should be part of the energy mix and he would host a nuclear plant and waste dump in the region.",
+      "text": "Crikey reports the party has promised to halt renewables and scrap Renewable Energy Zones in favour of coal, gas and nuclear energy options. Its candidate Stuart Bonds ran at the May 2025 federal election on more coal and gas, an end to renewables spending, and withdrawal from the Paris Agreement.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.onCoal"
+        "nsw.2200ec30"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2026-08-28"
-    },
-    {
-      "id": "nsw.energy.on.2",
-      "topic": "energy",
-      "party": "on",
-      "text": "Party's older policy page: abolish $10bn of green energy programs and set aside $5bn for government-owned baseload (nuclear, coal, gas). Undated.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "nsw.onPol"
-      ],
-      "retrieved_at": "2026-12-03",
-      "phase": "since",
-      "dated": null
+      "dated": "2026-08-24"
     },
     {
       "id": "nsw.housing.lab.1",
       "topic": "housing",
       "party": "lab",
-      "text": "Government to guarantee up to $1bn of new housing projects on a rolling basis, bringing forward up to 15,000 market homes over five years (2025-26 budget).",
+      "text": "On 3 June 2025 the Minns Labor Government introduced the Community Housing Providers (Adoption of National Law) Amendment Bill 2025. It would create a public register of all affordable homes and a new category of Affordable Housing Managers, and ban developers from getting occupation certificates unless a registered manager is appointed.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.budSp"
+        "nsw.b8c6e532"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2025-06-24"
+      "dated": "2025-06-03"
     },
     {
       "id": "nsw.housing.lab.2",
       "topic": "housing",
       "party": "lab",
-      "text": "NSW is on track to fall short of its 377,000-home target by 2029 under the National Housing Accord (AAP report).",
-      "claim_type": "fact",
+      "text": "A June 2026 media release says the 2026-27 NSW Budget will fund a Modern Methods of Construction Innovation Facility, with a two-stage tender to open in coming weeks. It also lists $32.3 million over four years to modernise the building approvals system and a $4 million grants package opening on 29 June.",
+      "claim_type": "party_claim",
       "source_ids": [
-        "nsw.nzNat"
+        "nsw.5b28b879"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": null
+      "dated": "2026-06-22"
+    },
+    {
+      "id": "nsw.housing.lab.3",
+      "topic": "housing",
+      "party": "lab",
+      "text": "The same release says housing approvals are up 13.5 per cent compared to the previous 12 months and planning approvals are 30 per cent faster. It also cites a $6.6 billion investment in 8,400 new social homes and more than 79,300 homes currently under construction.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.5b28b879"
+      ],
+      "retrieved_at": "2026-12-12",
+      "phase": "since",
+      "dated": "2026-06-22"
     },
     {
       "id": "nsw.housing.lib.1",
       "topic": "housing",
       "party": "lib",
-      "text": "Boost housing supply by cutting red tape and lowering taxes (party statement).",
+      "text": "Liberal leader Kellie Sloane said a Coalition government would let councils scrap Labor's low- and mid-rise housing reforms if elected in March. Councils could instead create their own master plans if these delivered the same number of homes, and if no alternate plan were approved the existing settings would apply.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.libDes"
+        "nsw.a6fe9671"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": null
+      "dated": "2026-08-06"
     },
     {
       "id": "nsw.housing.lib.2",
       "topic": "housing",
       "party": "lib",
-      "text": "Restart the Camellia-Rosehill rezoning immediately (party statement).",
+      "text": "Sloane said the Coalition would keep housing targets the same, and described the current system as \"an adversarial planning system\".",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.cam"
+        "nsw.a6fe9671"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2025-10-28"
+      "dated": "2026-08-06"
     },
     {
       "id": "nsw.housing.lib.3",
       "topic": "housing",
       "party": "lib",
-      "text": "Housing and planning shadow portfolio moved to Chris Rath; reported shift to a \"Yes In My Backyard\" approach.",
+      "text": "The low- and mid-rise policy permits dual occupancies, terraces, townhouses and apartments up to six storeys within 800 metres of 171 town centres and transport hubs, and is expected to deliver 112,000 homes over five years. As currently written, it does not allow councils to override it.",
       "claim_type": "fact",
       "source_ids": [
-        "nsw.shadow"
+        "nsw.a6fe9671"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2026-01-06"
-    },
-    {
-      "id": "nsw.housing.lib.4",
-      "topic": "housing",
-      "party": "lib",
-      "text": "Says Labor is more than 40% behind on housing targets (party claim).",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "nsw.libDes"
-      ],
-      "retrieved_at": "2026-12-03",
-      "phase": "since",
-      "dated": null
+      "dated": "2026-08-06"
     },
     {
       "id": "nsw.housing.grn.1",
       "topic": "housing",
       "party": "grn",
-      "text": "Pledge page titled \"100,000 new homes\" and a \"housing revolution\"; detail not retrieved.",
-      "claim_type": "fact",
+      "text": "The NSW Greens, through MP Jenny Leong, presented a bill to Parliament proposing a 12-month rent freeze, two-year fixed terms and a permanent 2% cap on annual rent increases. It would also give automatic backpay for increases above that since June 30, 2026, and the Greens say the median renter in the Sydney LGA would save $7479.",
+      "claim_type": "party_claim",
       "source_ids": [
-        "nsw.grnHouse"
+        "nsw.e5498344"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": null
+      "dated": "2026-10-23"
     },
     {
       "id": "nsw.housing.grn.2",
       "topic": "housing",
       "party": "grn",
-      "text": "Supports Housing First and lifting public and social housing to 10% of all dwellings.",
+      "text": "The Greens NSW policy platform lists aims of inclusionary zoning for a minimum of 30% long-term affordable housing in all new private residential developments, and rents regulated to no more than 30% of a tenant's income. It also lists government directly building homes for a mass rollout of public housing.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.grnHome"
+        "nsw.038b5c2c"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
       "dated": null
+    },
+    {
+      "id": "nsw.housing.grn.3",
+      "topic": "housing",
+      "party": "grn",
+      "text": "Jenny Leong's Human Rights Bill 2025, tabled in October, includes a right to adequate housing that protects against \"unlawful or arbitrary eviction\" and the withdrawal of essential utility services. The bill was scheduled for debate in early March.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.d8dbab6f"
+      ],
+      "retrieved_at": "2026-12-12",
+      "phase": "since",
+      "dated": "2026-02-23"
     },
     {
       "id": "nsw.housing.on.1",
       "topic": "housing",
       "party": "on",
-      "text": "Newman says the campaign will focus on cost of living, the housing crisis and regional neglect. No specific housing policy found.",
+      "text": "The ABC reported on 5 June 2026 that under the party platform, foreign owners of homes would have two years to sell or have the property repossessed by the government. Pauline Hanson said this applies to temporary visa holders and foreign citizens living overseas, not permanent residents, and that non-citizens would be barred from buying future property.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.onPay"
+        "nsw.4a42c571"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2026-08-28"
+      "dated": "2026-06-05"
     },
     {
       "id": "nsw.transport.lab.1",
       "topic": "transport",
       "party": "lab",
-      "text": "$6.8bn South Coast Rail Plan if re-elected: electrify Kiama to Bomaderry; planning from 2027, completion mid-to-late 2030s.",
-      "claim_type": "party_claim",
+      "text": "Infrastructure NSW, which provides independent advice to the NSW Government, released its State Infrastructure Strategy 2026-2046 with 52 recommendations across seven themes, including transport. It recommends targeted investment in bus, heavy rail, metro and light rail networks, and Infrastructure NSW is due to develop an implementation plan in 2027.",
+      "claim_type": "fact",
       "source_ids": [
-        "nsw.rail"
+        "nsw.d10f2597",
+        "nsw.f569790f"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2026-10-25"
-    },
-    {
-      "id": "nsw.transport.lab.2",
-      "topic": "transport",
-      "party": "lab",
-      "text": "One-year freeze on Opal fares (2026-27 budget).",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "nsw.bud26"
-      ],
-      "retrieved_at": "2026-12-03",
-      "phase": "since",
-      "dated": "2026-06-23"
+      "dated": "2026-12-10"
     },
     {
       "id": "nsw.transport.lib.1",
       "topic": "transport",
       "party": "lib",
-      "text": "Opposition budget reply claimed capital spending on transport would fall 23% in real terms against 2024-25 (opposition claim).",
+      "text": "Speakman said the Coalition would make announcements \"well before the next election\". He did not say how the projects would be funded and said the party would examine \"a whole variety\" of options.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.reply"
+        "nsw.62026cb2"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": null
+      "dated": "2025-10-28"
     },
     {
       "id": "nsw.transport.lib.2",
       "topic": "transport",
       "party": "lib",
-      "text": "No specific transport pledges found.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-03",
+      "text": "Speakman listed possible funding options as value capture, public-private partnerships, consolidated revenue and asset recycling. He defended asset recycling, saying the state's asset base had grown by 50 per cent by the time the Coalition left office, and he did not say which assets he would consider selling.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.62026cb2"
+      ],
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": null
+      "dated": "2025-10-28"
     },
     {
       "id": "nsw.transport.grn.1",
       "topic": "transport",
       "party": "grn",
-      "text": "Free public transport on all buses, trains and ferries.",
+      "text": "The Greens' policy aims include ending the construction of city motorways and redirecting that funding to active and public transport infrastructure. It also includes phasing out Public Private Partnership arrangements for transport projects and reinstating discontinued regional rail services.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.grnCol"
+        "nsw.43da93a6"
       ],
-      "retrieved_at": "2026-12-03",
-      "phase": "since",
-      "dated": null
-    },
-    {
-      "id": "nsw.transport.grn.2",
-      "topic": "transport",
-      "party": "grn",
-      "text": "Dedicated active transport budget of $300m a year and $1bn over ten years for the Principal Bicycle Network.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "nsw.grnCycle"
-      ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
       "dated": null
     },
@@ -375,27 +397,29 @@
       "id": "nsw.budget.lab.1",
       "topic": "budget",
       "party": "lab",
-      "text": "Debt Reduction Plan: cut gross debt by another $11bn over the next decade without privatisation, legislated if re-elected.",
+      "text": "The NSW Government's budget site lists a $10.3 billion increase in health funding, $9.2 billion for schools and a 50% increase in frontline domestic and family violence services funding. A government media release also cites $11.9 billion to build and upgrade hospitals and a $116.7 billion infrastructure program.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.debt"
+        "nsw.63ae3f73",
+        "nsw.3384132e"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2026-10-16"
+      "dated": "2026-06-24"
     },
     {
       "id": "nsw.budget.lab.2",
       "topic": "budget",
       "party": "lab",
-      "text": "2025-26 budget projected gross debt of $178.8bn by June 2026.",
-      "claim_type": "party_claim",
+      "text": "A 12-month Transport Affordability Package totals $561.4m, including a $50 weekly toll cap (down from $60) and a $100 private vehicle registration discount. PwC reports the Budget makes no changes to payroll tax rates or thresholds, which stay at 5.45 per cent and $1.2 million.",
+      "claim_type": "fact",
       "source_ids": [
-        "nsw.budRel"
+        "nsw.ec30797a",
+        "nsw.8c15abcd"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2025-06-24"
+      "dated": "2026-06-23"
     },
     {
       "id": "nsw.budget.lib.1",
@@ -493,77 +517,116 @@
       "id": "nsw.services.lab.1",
       "topic": "services",
       "party": "lab",
-      "text": "Police made best-paid in the nation; pay rise funded by reforming the police insurance scheme; 4,296 applications to join NSW Police.",
-      "claim_type": "party_claim",
+      "text": "The NSW 2026–27 Budget, delivered by Treasurer Daniel Mookhey on 23 June 2026, includes a $10.3 billion increase in health funding and $9.2 billion for schools. It also includes a 50% increase in frontline domestic and family violence services funding.",
+      "claim_type": "fact",
       "source_ids": [
-        "nsw.budSp"
+        "nsw.63ae3f73"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2025-06-24"
+      "dated": "2026-06-23"
     },
     {
       "id": "nsw.services.lab.2",
       "topic": "services",
       "party": "lab",
-      "text": "Hospital-level care at home for an estimated 76,000 patients a year if re-elected.",
-      "claim_type": "party_claim",
+      "text": "A summary of government media releases lists $11.9 billion to build and upgrade hospitals, $400m for hospital equipment and facilities, and $71.7m for the Isolated Patients Travel and Accommodation Assistance Scheme. It also lists $112.3 million for mental health services, $126.2m for the NSW Police Force and NSW Crime Commission, and 49 new public preschools.",
+      "claim_type": "fact",
       "source_ids": [
-        "nsw.hosp"
+        "nsw.3384132e"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2026-11-15"
+      "dated": "2026-06-24"
     },
     {
       "id": "nsw.services.lab.3",
       "topic": "services",
       "party": "lab",
-      "text": "$10.3bn health funding over four years with the Commonwealth, 9,000 more health workers.",
+      "text": "Premier Chris Minns announced a fourth annual class at the Goulburn police academy to increase police recruitment by 30%. Police Minister Yasmin Catley said an agreement with NSW Health on mental health callouts was \"very close to being signed\" as of 19 May 2026.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.west"
+        "nsw.40ef842a"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2026-06-23"
-    },
-    {
-      "id": "nsw.services.lab.4",
-      "topic": "services",
-      "party": "lab",
-      "text": "More than 3,000 casual TAFE staff made permanent.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "nsw.budSt"
-      ],
-      "retrieved_at": "2026-12-03",
-      "phase": "since",
-      "dated": "2025-06-24"
+      "dated": "2026-05-19"
     },
     {
       "id": "nsw.services.lib.1",
       "topic": "services",
       "party": "lib",
-      "text": "Mark Speakman holds the education shadow portfolio. No specific police, health or education policy found.",
-      "claim_type": "fact",
+      "text": "NSW Liberals Leader Kellie Sloane pledged to introduce legislation after the March election giving police officers in pursuits broader protection from criminal and civil liability. It would apply only if officers acted honestly, lawfully and without negligence.",
+      "claim_type": "party_claim",
       "source_ids": [
-        "nsw.shadow"
+        "nsw.0eddea38"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": "2026-01-06"
+      "dated": "2026-12-01"
+    },
+    {
+      "id": "nsw.services.lib.2",
+      "topic": "services",
+      "party": "lib",
+      "text": "Ms Sloane said any applicable civil liability would transfer to the state, so injured parties could still seek compensation. She said the protections could extend to \"all duties\", including tasers, and would be modelled on schemes in the Northern Territory and South Australia.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.0eddea38"
+      ],
+      "retrieved_at": "2026-12-12",
+      "phase": "since",
+      "dated": "2026-12-01"
+    },
+    {
+      "id": "nsw.services.lib.3",
+      "topic": "services",
+      "party": "lib",
+      "text": "NSW Police Minister Yasmin Catley said more detail was needed and that NSW already gives police complete protection against civil liability. The NSW Police 2025-26 annual report showed the force was 2,704 officers below authorised strength at 30 June.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.0eddea38"
+      ],
+      "retrieved_at": "2026-12-12",
+      "phase": "since",
+      "dated": "2026-12-01"
     },
     {
       "id": "nsw.services.grn.1",
       "topic": "services",
       "party": "grn",
-      "text": "Scrap wages cap; public schools \"genuinely free\".",
+      "text": "The Greens NSW health policy aims for publicly-funded clinics offering primary, specialist and allied healthcare with no out-of-pocket costs. It also aims to abolish co-payments for medicines listed on the Pharmaceutical Benefits Scheme and to make all vaccines recommended by the Australian Immunisation Handbook free.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.grnCol"
+        "nsw.532158bf"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nsw.services.grn.2",
+      "topic": "services",
+      "party": "grn",
+      "text": "The Greens NSW education policy aims to fund all public schools to at least 100% of the Schooling Resource Standard plus needs-based loadings. It also proposes two years of free public preschool for all children, and 100% of public vocational education and training funding going to TAFE.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.416545f4"
+      ],
+      "retrieved_at": "2026-12-12",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nsw.services.grn.3",
+      "topic": "services",
+      "party": "grn",
+      "text": "The Greens NSW health policy states that dental and mental health services should be available at no out-of-pocket cost. It also proposes redirecting public subsidies from private health insurance to the public health system.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.532158bf"
+      ],
+      "retrieved_at": "2026-12-12",
       "phase": "since",
       "dated": null
     },
@@ -571,27 +634,14 @@
       "id": "nsw.services.on.1",
       "topic": "services",
       "party": "on",
-      "text": "Hiring freeze on public service has drawn a challenge from the nurses union.",
-      "claim_type": "fact",
-      "source_ids": [
-        "nsw.onFreeze"
-      ],
-      "retrieved_at": "2026-12-03",
-      "phase": "since",
-      "dated": "2026-11-15"
-    },
-    {
-      "id": "nsw.services.on.2",
-      "topic": "services",
-      "party": "on",
-      "text": "Older party positions: parental rights in schools, performance pay for teachers (Wikipedia).",
+      "text": "The party's website says up to $3bn is lost each year to fraudulent claims and misuse of Medicare. Grattan Institute's Peter Breadon said the cited 2023 review figure relates to provider non-compliance, not fraud by the public.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.onWiki"
+        "nsw.79afce0d"
       ],
-      "retrieved_at": "2026-12-03",
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": null
+      "dated": "2026-06-16"
     },
     {
       "id": "nsw.other.lab.1",
@@ -608,23 +658,71 @@
       "id": "nsw.other.lib.1",
       "topic": "other",
       "party": "lib",
-      "text": "Not found in the sources searched.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-03",
+      "text": "On 6 October 2026, Opposition Leader Angus Taylor announced a Coalition migration plan to cut net overseas migration to 100,000 a year for two years, then 130,000 in year three and 160,000 in year four. It would also reduce temporary visa holders by around 650,000 over four years and keep the permanent skilled program capped at 185,000 places a year.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.c18153d8",
+        "nsw.7b348799",
+        "nsw.6931f612"
+      ],
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": null
+      "dated": "2026-10-09"
+    },
+    {
+      "id": "nsw.other.lib.2",
+      "topic": "other",
+      "party": "lib",
+      "text": "The plan would abolish Temporary Graduate Visas, with post-study visas kept for PhD, health, education and regional university students. It would cut international student commencements to 240,000 and halve the humanitarian intake to 10,000 places a year.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.c18153d8",
+        "nsw.7b348799"
+      ],
+      "retrieved_at": "2026-12-12",
+      "phase": "since",
+      "dated": "2026-10-06"
+    },
+    {
+      "id": "nsw.other.lib.3",
+      "topic": "other",
+      "party": "lib",
+      "text": "The Coalition says it worked with the Parliamentary Budget Office and estimates a small positive budget impact of around $260 million over four years. An April 2026 first instalment proposed making compliance with the Australian Values Statement a visa condition, a Safe Country List, and an Enhanced Screening Coordination Centre.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.c18153d8",
+        "nsw.aa4a6bc8"
+      ],
+      "retrieved_at": "2026-12-12",
+      "phase": "since",
+      "dated": "2026-10-06"
     },
     {
       "id": "nsw.other.grn.1",
       "topic": "other",
       "party": "grn",
-      "text": "Not found in the sources searched.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-03",
+      "text": "The Greens' national immigration plan proposes expanding the humanitarian intake to 50,000 places per year, plus an uncapped private sponsorship program. It also proposes ending offshore detention and introducing a 7-day cap on immigration detention.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.5db199b7",
+        "nsw.52679c52"
+      ],
+      "retrieved_at": "2026-12-12",
       "phase": "since",
-      "dated": null
+      "dated": "2026-06-19"
+    },
+    {
+      "id": "nsw.other.grn.2",
+      "topic": "other",
+      "party": "grn",
+      "text": "SBS News (19 June 2026) reports the Greens are the only major party not proposing a cut to overall migration numbers. It says they reject a link between migration and housing, pointing instead to renter protections, public and affordable housing supply, and taxing wealthy property investors.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.52679c52"
+      ],
+      "retrieved_at": "2026-12-12",
+      "phase": "since",
+      "dated": "2026-06-19"
     },
     {
       "id": "nsw.other.on.1",
