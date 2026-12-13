@@ -139,3 +139,8 @@ def test_error_reason_names_the_error_but_not_a_url():
     from pipeline.verify import _clean
     out = _clean(RuntimeError('401 key not allowed to access model\nat http://gateway.example.test:4000/chat'))
     assert 'key not allowed' in out and 'example.test' not in out and '\n' not in out
+
+
+def test_why_carries_the_error_message_for_error_verdicts():
+    r = run(gw({'gemini': ok(), 'gpt': PermissionError('403 billing needed')}))
+    assert 'gpt: error (PermissionError: 403 billing needed)' in r[0]['why']
