@@ -122,3 +122,14 @@ def test_undated_bullet_citing_only_seed_pages_is_not_refused_for_its_date():
     # with a panel, a seed-only bullet still needs the panel
     assert not verify_bullets(gw({'gemini': ok(), 'gpt': ok('not_supported')}), 'claude', [undated], SRC + [seed],
                               'Liberal National Party', 'housing', '2024-10-26T08:00:00+10:00')[0]['verified']
+
+
+def test_every_configured_verifier_has_a_verify_model_and_is_not_the_author():
+    import pathlib
+    import yaml
+    cfg = yaml.safe_load((pathlib.Path(__file__).parents[1] / 'models.yaml').read_text())
+    for author, panel in cfg['verifiers'].items():
+        assert author not in panel
+        for v in panel:
+            assert 'verify' in cfg['providers'][v]
+        assert len(panel) >= cfg['panel']['min_verifiers']
