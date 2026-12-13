@@ -5,8 +5,8 @@
       "src_hash": "ba17a56f618e"
     },
     "sub": {
-      "text": "Laboristas, Coalición Liberal-Nacional, Verdes, One Nation. Cada punto lleva una fuente numerada; «no encontrado» significa que las fuentes consultadas no lo indicaban. Última actualización: 3 de diciembre de 2026.",
-      "src_hash": "1cecdc1dc207"
+      "text": "Labor, Coalición Liberal-Nacional, Verdes, One Nation. Cada punto lleva una fuente numerada; “no encontrado” significa que las fuentes consultadas no lo indicaban. Última actualización: 12 dic 2026.",
+      "src_hash": "569cc5d32abe"
     },
     "cdLabel": {
       "text": "Cuenta atrás hasta el día de votación, sábado 13 de marzo de 2027 (8:00, hora de verano del este de Australia)",
@@ -63,100 +63,112 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Programa Home Energy Saver, de 557 millones de dólares, para paneles solares en tejados y baterías domésticas para familias de ingresos bajos y medios (presupuesto 2026-27).",
-      "src_hash": "71c2d8e59e50"
+      "text": "El resumen del Presupuesto de NSW 2026–27 incluye 480,0 millones de dólares en préstamos sin intereses y 77,1 millones de dólares en descuentos en el marco del programa Home Energy Saver. También incluye 2,5 mil millones de dólares de financiación continuada a través del Transmission Acceleration Facility, que respalda 2,5 gigavatios de capacidad de red para 2029.",
+      "src_hash": "d1aa81a7045d"
     },
     "nsw.energy.lab.2": {
-      "text": "Usaría las participaciones del estado en Ausgrid y Endeavour Energy para cubrir pasivos de jubilación a largo plazo, como parte de su plan de deuda.",
-      "src_hash": "5212fd581b60"
+      "text": "El 6 de mayo de 2026, el Gobierno Laborista de Minns anunció que presentaría el Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026, que permitirá a la ministra de Energía identificar y priorizar los proyectos de energía renovable de mayor prioridad para aprobaciones agilizadas. El comunicado dice que la ley no eliminará los requisitos de evaluación ambiental ni comunitaria.",
+      "src_hash": "6c7a3404f2a9"
     },
     "nsw.energy.lab.3": {
-      "text": "Minns afirma que el plan de la Coalición ahuyentaría la inversión privada; el gobierno dice que se esperan 77 000 millones de dólares de inversión privada en energía limpia para 2035 (afirmaciones del gobierno).",
-      "src_hash": "66df5eaf5aba"
+      "text": "El gobierno afirma que la energía renovable aporta alrededor del 36 % del suministro anual de electricidad de NSW. También afirma que las emisiones de NSW bajaron de 120,5 megatoneladas en 2022–23 a 106,2 megatoneladas en 2023–24, una reducción del 29,7 % respecto a los niveles de 2005.",
+      "src_hash": "e818bd5ee9b7"
     },
     "nsw.energy.lib.1": {
-      "text": "Anunciado el 24 de junio de 2026: cancelar la línea de transmisión de 500 kV prevista entre Bayswater y Walcha y reducir la Zona de Energía Renovable de New England. Sloane: «We wouldn't stop the REZ, but we would scale it back».",
-      "src_hash": "f6a6440d211f"
+      "text": "Según un informe de junio de 2026, una propuesta de política de la oposición de NSW reduciría drásticamente la New England Renewable Energy Zone. La zona es una de las cinco áreas declaradas de NSW para nuevas granjas eólicas y solares y está diseñada para respaldar hasta ocho gigavatios.",
+      "src_hash": "a3e003cf6ba6"
     },
     "nsw.energy.lib.2": {
-      "text": "Zonas de energía renovable urbanas en Sídney, Newcastle y Wollongong, además de apoyo a una zona en el extremo oeste o interior remoto.",
-      "src_hash": "a2737b6f77d5"
+      "text": "El plan de la Coalición federal, encabezado por Angus Taylor, sostiene que un gobierno de la Coalición eliminaría los mandatos de cero emisiones netas y levantaría la prohibición de la energía nuclear. También propone duplicar las reservas de combustible a 60 días y crear un Australian Fuel Security Facility de 800 millones de dólares que respaldaría más de 1 mil millones de litros de nuevo almacenamiento.",
+      "src_hash": "5c05e56ba333"
     },
     "nsw.energy.lib.3": {
-      "text": "Cero emisiones netas en 2050: los Liberales de NSW mantuvieron la meta; los Nacionales la abandonaron a finales de 2025.",
-      "src_hash": "da3c6904d8c7"
+      "text": "La Coalición federal afirma que presentará el Proyecto de Ley de Protección de las Exportaciones de Recursos y del Empleo de Australia (Australian Resources Exports and Jobs Protection Bill), para que los proyectos de carbón, gas y otros recursos no puedan detenerse por emisiones producidas en el extranjero. Vincula esta medida con la desestimación por el Tribunal Superior de la apelación de MACH Energy contra la ampliación de la mina de carbón Mount Pleasant en Nueva Gales del Sur.",
+      "src_hash": "3be9bad9c3a1"
     },
     "nsw.energy.grn.1": {
-      "text": "Participación pública mayoritaria en Ausgrid y otros propietarios de redes, y propiedad pública mayoritaria de la nueva transmisión.",
-      "src_hash": "866a245dc7f0"
+      "text": "La política energética de Los Verdes de Nueva Gales del Sur apoya objetivos vinculantes establecidos por ley, que aumenten con el tiempo hasta alcanzar el 100 % de la electricidad generada en Nueva Gales del Sur para 2030. También apoya exigir que todas las agencias del gobierno de Nueva Gales del Sur compren energía 100 % renovable.",
+      "src_hash": "c41604689474"
     },
     "nsw.energy.grn.2": {
-      "text": "Paneles solares y mejoras de eficiencia en toda la vivienda social y comunitaria; despliegue de eficiencia en los hogares.",
-      "src_hash": "19db55ff927d"
+      "text": "La política apoya normas mínimas obligatorias de eficiencia energética para las viviendas de alquiler, incluidas las viviendas públicas y de vivienda comunitaria. También apoya un umbral de gases de efecto invernadero para los proyectos con emisiones relacionadas con la energía superiores a 10.000 toneladas de CO2e al año, que exija medidas de eficiencia con un periodo de recuperación de cuatro años o menos.",
+      "src_hash": "913770bc21a8"
+    },
+    "nsw.energy.grn.3": {
+      "text": "La política afirma que el mercado energético actual está profundamente defectuoso. Apoya devolver los activos energéticos clave a la propiedad pública y, mientras tanto, reformar el mercado para evitar manipulaciones y precios excesivos.",
+      "src_hash": "83714c105510"
     },
     "nsw.energy.on.1": {
-      "text": "Newman dice que el carbón y la energía nuclear deben formar parte de la matriz energética y que acogería en la región una central nuclear y un depósito de residuos.",
-      "src_hash": "3317ef8c5b43"
+      "text": "Crikey informa de que el partido ha prometido detener las energías renovables y eliminar las Zonas de Energías Renovables a favor de las opciones de carbón, gas y energía nuclear. Su candidato Stuart Bonds se presentó en las elecciones federales de mayo de 2025 defendiendo más carbón y gas, el fin del gasto en energías renovables y la retirada del Acuerdo de París.",
+      "src_hash": "1fc15fdcc2e9"
     },
     "nsw.housing.lab.1": {
-      "text": "El gobierno garantizaría hasta 1000 millones de dólares en nuevos proyectos de vivienda de forma continua, adelantando hasta 15 000 viviendas de mercado en cinco años (presupuesto 2025-26).",
-      "src_hash": "67f7e4e7a90f"
+      "text": "El 3 de junio de 2025, el Gobierno Laborista de Minns presentó el Proyecto de Enmienda de los Proveedores de Vivienda Comunitaria (Adopción de la Ley Nacional) de 2025 (Community Housing Providers (Adoption of National Law) Amendment Bill 2025). Crearía un registro público de todas las viviendas asequibles y una nueva categoría de Administradores de Vivienda Asequible, y prohibiría que los promotores obtengan certificados de ocupación salvo que se designe un administrador registrado.",
+      "src_hash": "51f37d9d0b33"
     },
     "nsw.housing.lab.2": {
-      "text": "NSW va camino de quedarse corta frente a su meta de 377 000 viviendas para 2029 según el Acuerdo Nacional de Vivienda (informe de AAP).",
-      "src_hash": "10c6f09b32a0"
+      "text": "Un comunicado de prensa de junio de 2026 indica que el Presupuesto de Nueva Gales del Sur 2026-27 financiará una Instalación de Innovación en Métodos Modernos de Construcción, con una licitación en dos etapas que se abrirá en las próximas semanas. También menciona 32,3 millones de dólares durante cuatro años para modernizar el sistema de aprobaciones de edificación y un paquete de subvenciones de 4 millones de dólares que se abrirá el 29 de junio.",
+      "src_hash": "935d102ae2ed"
+    },
+    "nsw.housing.lab.3": {
+      "text": "El mismo comunicado afirma que las aprobaciones de viviendas aumentaron un 13,5 % en comparación con los 12 meses anteriores y que las aprobaciones de planificación son un 30 % más rápidas. También cita una inversión de 6600 millones de dólares en 8400 nuevas viviendas sociales y más de 79 300 viviendas actualmente en construcción.",
+      "src_hash": "bc78a76fa4a8"
     },
     "nsw.housing.lib.1": {
-      "text": "Aumentar la oferta de vivienda reduciendo trámites y bajando impuestos (declaración del partido).",
-      "src_hash": "e58f49e850b9"
+      "text": "La líder liberal Kellie Sloane dijo que, si gana en marzo, un gobierno de la Coalición permitiría a los concejos municipales eliminar las reformas de vivienda de baja y mediana altura del Partido Laborista. Los concejos podrían, en cambio, crear sus propios planes maestros si estos generaran el mismo número de viviendas, y si no se aprobara ningún plan alternativo, se aplicarían los parámetros existentes.",
+      "src_hash": "4c23eea52ea6"
     },
     "nsw.housing.lib.2": {
-      "text": "Reiniciar de inmediato la recalificación de Camellia-Rosehill (declaración del partido).",
-      "src_hash": "890c2dd1398e"
+      "text": "Sloane dijo que la Coalición mantendría los mismos objetivos de vivienda y describió el sistema actual como \"un sistema de planificación adversarial\".",
+      "src_hash": "c1232bdb06fd"
     },
     "nsw.housing.lib.3": {
-      "text": "La cartera de vivienda y planificación en la sombra pasó a Chris Rath; se informa de un giro hacia un enfoque «Yes In My Backyard».",
-      "src_hash": "bab34eabcd01"
+      "text": "La política de baja y mediana altura permite dúplex, casas adosadas, casas en hilera y departamentos de hasta seis pisos a menos de 800 metros de 171 centros urbanos y nodos de transporte, y se espera que produzca 112 000 viviendas en cinco años. Tal como está redactada actualmente, no permite que los concejos municipales la anulen.",
+      "src_hash": "6703b75a923b"
     },
     "nsw.housing.grn.1": {
-      "text": "Página de compromiso titulada «100 000 viviendas nuevas» y una «revolución de la vivienda»; no se obtuvo el detalle.",
-      "src_hash": "129d21f2e97f"
+      "text": "Los Verdes de Nueva Gales del Sur, a través de la diputada Jenny Leong, presentaron ante el Parlamento un proyecto de ley que propone un congelamiento de alquileres por 12 meses, contratos de plazo fijo de dos años y un tope permanente del 2 % en los aumentos anuales de alquiler. También otorgaría reembolsos automáticos por los aumentos superiores a ese límite desde el 30 de junio de 2026, y los Verdes afirman que el inquilino mediano en el LGA de Sídney ahorraría 7479 dólares.",
+      "src_hash": "60cb7f3d2ae4"
     },
     "nsw.housing.grn.2": {
-      "text": "Apoya el modelo Housing First y elevar la vivienda pública y social al 10 % de todas las viviendas.",
-      "src_hash": "1546e1ef54fc"
+      "text": "La plataforma de política de Los Verdes de Nueva Gales del Sur enumera como objetivos la zonificación de inclusión para un mínimo del 30 % de vivienda asequible a largo plazo en todos los nuevos desarrollos residenciales privados, y alquileres regulados a no más del 30 % de los ingresos del inquilino. También enumera que el gobierno construya directamente viviendas para un despliegue masivo de vivienda pública.",
+      "src_hash": "a3ae7777693b"
+    },
+    "nsw.housing.grn.3": {
+      "text": "El Proyecto de Ley de Derechos Humanos 2025 de Jenny Leong, presentado en octubre, incluye un derecho a una vivienda adecuada que protege contra el \"desalojo ilegal o arbitrario\" y contra la suspensión de los servicios públicos esenciales. Se había programado el debate del proyecto de ley para principios de marzo.",
+      "src_hash": "049f1046b5e5"
     },
     "nsw.housing.on.1": {
-      "text": "Newman dice que la campaña se centrará en el costo de vida, la crisis de vivienda y el abandono de las regiones. No se encontró una política concreta de vivienda.",
-      "src_hash": "6250150917f6"
+      "text": "La ABC informó el 5 de junio de 2026 que, según la plataforma del partido, los propietarios extranjeros de viviendas tendrían dos años para venderlas o el gobierno tomaría posesión de la propiedad. Pauline Hanson dijo que esto se aplica a los titulares de visados temporales y a los ciudadanos extranjeros que viven en el extranjero, no a los residentes permanentes, y que los no ciudadanos tendrían prohibido comprar propiedades en el futuro.",
+      "src_hash": "4fda74c53f27"
     },
     "nsw.transport.lab.1": {
-      "text": "Plan Ferroviario de la Costa Sur de 6800 millones de dólares si es reelecto: electrificar Kiama–Bomaderry; planificación desde 2027 y finalización a mediados o finales de la década de 2030.",
-      "src_hash": "94e1e634e74b"
+      "text": "Infrastructure NSW, que brinda asesoramiento independiente al Gobierno de Nueva Gales del Sur, publicó su Estrategia Estatal de Infraestructura 2026-2046 (State Infrastructure Strategy 2026-2046), con 52 recomendaciones en siete ejes temáticos, entre ellos el transporte. Recomienda una inversión focalizada en las redes de autobús, ferrocarril pesado, metro y tranvía ligero, y Infrastructure NSW debe elaborar un plan de implementación en 2027.",
+      "src_hash": "cec4a18388ab"
     },
     "nsw.transport.lib.1": {
-      "text": "La réplica presupuestaria de la oposición afirmó que el gasto de capital en transporte caería un 23 % en términos reales frente a 2024-25 (afirmación de la oposición).",
-      "src_hash": "0209fe794f3c"
+      "text": "Speakman dijo que la Coalición haría anuncios \"mucho antes de las próximas elecciones\". No dijo cómo se financiarían los proyectos y afirmó que el partido examinaría \"una gran variedad\" de opciones.",
+      "src_hash": "05af624ed2a7"
     },
     "nsw.transport.lib.2": {
-      "text": "No se encontraron compromisos concretos de transporte.",
-      "src_hash": "0647baab9ba2"
+      "text": "Speakman enumeró como posibles opciones de financiamiento la captura de valor, las asociaciones público-privadas, los ingresos consolidados y el reciclaje de activos. Defendió el reciclaje de activos, afirmando que la base de activos del estado había crecido un 50 por ciento para cuando la Coalición dejó el gobierno, y no dijo qué activos consideraría vender.",
+      "src_hash": "6306dc37fad8"
     },
     "nsw.transport.grn.1": {
-      "text": "Transporte público gratuito en todos los autobuses, trenes y ferris.",
-      "src_hash": "59a8309d01ae"
+      "text": "Entre los objetivos de política de los Verdes están poner fin a la construcción de autopistas urbanas y destinar esos fondos a infraestructura de transporte activo y público. También incluye eliminar gradualmente los acuerdos de Asociación Público-Privada para proyectos de transporte y restablecer servicios ferroviarios regionales que habían sido discontinuados.",
+      "src_hash": "43c2cedee174"
     },
     "nsw.transport.on.1": {
       "text": "No se encontró política de transporte.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "Plan de Reducción de la Deuda: recortar la deuda bruta otros 11 000 millones de dólares en la próxima década sin privatizar, con una ley si es reelecto.",
-      "src_hash": "8c5e36df1825"
+      "text": "El sitio del presupuesto del Gobierno de Nueva Gales del Sur indica un aumento de $10.3 mil millones en financiamiento para salud, $9.2 mil millones para escuelas y un incremento del 50% en el financiamiento de los servicios de primera línea contra la violencia doméstica y familiar. Un comunicado de prensa del Gobierno también menciona $11.9 mil millones para construir y modernizar hospitales y un programa de infraestructura de $116.7 mil millones.",
+      "src_hash": "36c7d8791246"
     },
     "nsw.budget.lab.2": {
-      "text": "El presupuesto 2025-26 proyectaba una deuda bruta de 178 800 millones de dólares a junio de 2026.",
-      "src_hash": "fab7ce07cd3e"
+      "text": "Un Paquete de Asequibilidad del Transporte de 12 meses suma $561.4 millones, que incluye un tope de peaje semanal de $50 (antes $60) y un descuento de $100 en el registro de vehículos particulares. PwC informa que el Presupuesto no introduce cambios en las tasas ni en los umbrales del impuesto sobre la nómina, que se mantienen en 5.45 por ciento y $1.2 millones.",
+      "src_hash": "6d51e8241746"
     },
     "nsw.budget.lib.1": {
       "text": "Dice que los impuestos han subido un 30 % y que cerraron 6200 empresas el último año fiscal (afirmación del partido).",
@@ -187,40 +199,68 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "Policía convertida en la mejor pagada del país; el aumento salarial se financia reformando el seguro policial; 4296 solicitudes para ingresar a la Policía de NSW.",
-      "src_hash": "1571ee18eab9"
+      "text": "El Presupuesto 2026–27 de Nueva Gales del Sur, presentado por el tesorero Daniel Mookhey el 23 de junio de 2026, incluye un aumento de $10.3 mil millones en financiamiento para salud y $9.2 mil millones para escuelas. También incluye un incremento del 50% en el financiamiento de los servicios de primera línea contra la violencia doméstica y familiar.",
+      "src_hash": "459f653bc5c2"
     },
     "nsw.services.lab.2": {
-      "text": "Atención de nivel hospitalario en el domicilio para unos 76 000 pacientes al año si es reelecto.",
-      "src_hash": "d5529b126f03"
+      "text": "Un resumen de comunicados de prensa del Gobierno indica $11.9 mil millones para construir y modernizar hospitales, $400 millones para equipamiento e instalaciones hospitalarias y $71.7 millones para el Programa de Asistencia de Viaje y Alojamiento para Pacientes Aislados. También menciona $112.3 millones para servicios de salud mental, $126.2 millones para la Policía de Nueva Gales del Sur y la Comisión contra el Crimen de Nueva Gales del Sur, y 49 nuevos preescolares públicos.",
+      "src_hash": "2894c6474095"
     },
     "nsw.services.lab.3": {
-      "text": "10 300 millones de dólares en salud a cuatro años junto con el Gobierno federal y 9000 trabajadores de salud más.",
-      "src_hash": "515abf8af835"
+      "text": "El primer ministro Chris Minns anunció una cuarta promoción anual en la academia de policía de Goulburn para aumentar el reclutamiento policial en un 30%. La ministra de Policía, Yasmin Catley, dijo que un acuerdo con el Departamento de Salud de Nueva Gales del Sur sobre las intervenciones de salud mental estaba «muy cerca de firmarse» a fecha del 19 de mayo de 2026.",
+      "src_hash": "e76c7f43a158"
     },
     "nsw.services.lib.1": {
-      "text": "Mark Speakman tiene la cartera de educación en la sombra. No se encontró una política concreta de policía, salud o educación.",
-      "src_hash": "4b34ab7255e8"
+      "text": "La líder del Partido Liberal de Nueva Gales del Sur, Kellie Sloane, se comprometió a presentar, después de las elecciones de marzo, una ley que otorgue a los agentes de policía que participan en persecuciones una protección más amplia frente a la responsabilidad penal y civil. Solo se aplicaría si los agentes actuaron de buena fe, legalmente y sin negligencia.",
+      "src_hash": "5313533aaccf"
+    },
+    "nsw.services.lib.2": {
+      "text": "La Sra. Sloane dijo que cualquier responsabilidad civil aplicable se trasladaría al Estado, de modo que las personas lesionadas podrían seguir reclamando una indemnización. Afirmó que las protecciones podrían extenderse a \"todas las funciones\", incluido el uso de pistolas Taser, y que se basarían en los regímenes del Territorio del Norte y de Australia Meridional.",
+      "src_hash": "a3c381f43b77"
+    },
+    "nsw.services.lib.3": {
+      "text": "La ministra de Policía de Nueva Gales del Sur, Yasmin Catley, dijo que se necesitaban más detalles y que Nueva Gales del Sur ya otorga a la policía una protección completa frente a la responsabilidad civil. El informe anual de la Policía de Nueva Gales del Sur 2025-26 mostró que, al 30 de junio, la fuerza tenía 2.704 agentes por debajo de la plantilla autorizada.",
+      "src_hash": "c845068bbfa9"
     },
     "nsw.services.grn.1": {
-      "text": "Eliminar el tope salarial; escuelas públicas «realmente gratuitas».",
-      "src_hash": "dcd78a2cca43"
+      "text": "La política de salud de Los Verdes de Nueva Gales del Sur aspira a crear clínicas financiadas con fondos públicos que ofrezcan atención primaria, especializada y de salud afín, sin gastos de bolsillo. También aspira a eliminar los copagos por los medicamentos incluidos en el Pharmaceutical Benefits Scheme y a que todas las vacunas recomendadas por el Australian Immunisation Handbook sean gratuitas.",
+      "src_hash": "93ac47b6b46a"
+    },
+    "nsw.services.grn.2": {
+      "text": "La política educativa de Los Verdes de Nueva Gales del Sur aspira a financiar todas las escuelas públicas con al menos el 100 % del Schooling Resource Standard más los recargos basados en las necesidades. También propone dos años de educación preescolar pública gratuita para todos los niños y que el 100 % de la financiación pública de la educación y formación profesional se destine a los TAFE.",
+      "src_hash": "8eed6bd644a6"
+    },
+    "nsw.services.grn.3": {
+      "text": "La política de salud de Los Verdes de Nueva Gales del Sur establece que los servicios odontológicos y de salud mental deberían estar disponibles sin gastos de bolsillo. También propone redirigir las subvenciones públicas de los seguros privados de salud hacia el sistema de salud pública.",
+      "src_hash": "95d00bdff967"
     },
     "nsw.services.on.1": {
-      "text": "La congelación de contrataciones en el sector público ha recibido un desafío del sindicato de enfermeras.",
-      "src_hash": "5d844a7a310d"
+      "text": "El sitio web del partido afirma que cada año se pierden hasta 3.000 millones de dólares por reclamaciones fraudulentas y uso indebido de Medicare. Peter Breadon, del Grattan Institute, dijo que la cifra citada de una revisión de 2023 se refiere al incumplimiento por parte de los proveedores, no al fraude cometido por el público.",
+      "src_hash": "1221172c2f1c"
     },
     "nsw.other.lab.1": {
       "text": "No se encontró en las fuentes consultadas.",
       "src_hash": "4fe4db624290"
     },
     "nsw.other.lib.1": {
-      "text": "No se encontró en las fuentes consultadas.",
-      "src_hash": "4fe4db624290"
+      "text": "El 6 de octubre de 2026, el líder de la oposición, Angus Taylor, anunció un plan migratorio de la Coalición para reducir la migración neta a 100.000 personas al año durante dos años, luego a 130.000 en el tercer año y a 160.000 en el cuarto. También reduciría en unos 650.000 los titulares de visados temporales a lo largo de cuatro años y mantendría el programa de habilidades permanentes limitado a 185.000 plazas anuales.",
+      "src_hash": "cfa89a72d032"
+    },
+    "nsw.other.lib.2": {
+      "text": "El plan eliminaría los visados temporales para graduados, manteniendo los visados posteriores al estudio para estudiantes de doctorado, salud, educación y universidades regionales. Reduciría las nuevas matrículas de estudiantes internacionales a 240.000 y reduciría a la mitad el cupo humanitario, hasta 10.000 plazas anuales.",
+      "src_hash": "ae639463d83c"
+    },
+    "nsw.other.lib.3": {
+      "text": "La Coalición afirma que trabajó con la Oficina Parlamentaria de Presupuesto y estima un pequeño impacto presupuestario positivo de unos 260 millones de dólares a lo largo de cuatro años. Una primera entrega de abril de 2026 propuso hacer del cumplimiento de la Declaración de Valores australianos una condición para el visado, una Lista de Países Seguros y un Centro Coordinador de Evaluación Reforzada.",
+      "src_hash": "95058ca78e5c"
     },
     "nsw.other.grn.1": {
-      "text": "No se encontró en las fuentes consultadas.",
-      "src_hash": "4fe4db624290"
+      "text": "El plan nacional de inmigración de Los Verdes propone ampliar el cupo humanitario a 50.000 plazas anuales, además de un programa de patrocinio privado sin límite. También propone poner fin a la detención en el extranjero e introducir un límite de 7 días para la detención migratoria.",
+      "src_hash": "399a0388eff9"
+    },
+    "nsw.other.grn.2": {
+      "text": "SBS News (19 de junio de 2026) informa que Los Verdes son el único gran partido que no propone un recorte de las cifras generales de migración. Rechazan la vinculación entre migración y vivienda, y en cambio señalan la protección de los inquilinos, la oferta de vivienda pública y asequible, y el gravamen a los inversores inmobiliarios adinerados.",
+      "src_hash": "7e0ba2d5cee3"
     },
     "nsw.other.on.1": {
       "text": "Una página de política de NSW más antigua dice que los australianos deben tener prioridad en las vacantes de empleo. Sin fecha; la inmigración es sobre todo un asunto federal.",

@@ -5,8 +5,8 @@
       "src_hash": "ba17a56f618e"
     },
     "sub": {
-      "text": "Labor, Gabungan Liberal-Nasional, Parti Hijau, One Nation. Setiap perkara mempunyai sumber bernombor; «tidak ditemui» bermaksud sumber yang dicari tidak menyebutnya. Dikemas kini kali terakhir: 3 Disember 2026.",
-      "src_hash": "1cecdc1dc207"
+      "text": "Labor, Liberal-National Coalition, Greens, One Nation. Setiap perkara membawa sumber bernombor; “tidak dijumpai” bermaksud sumber yang dicari tidak menyatakannya. Kemas kini terakhir 12 Dis 2026.",
+      "src_hash": "569cc5d32abe"
     },
     "cdLabel": {
       "text": "Kira detik ke hari mengundi, Sabtu 13 Mac 2027 (8:00 pagi, waktu siang Australia Timur)",
@@ -63,100 +63,112 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Program Home Energy Saver bernilai $557 juta: panel solar bumbung dan bateri rumah untuk isi rumah berpendapatan rendah hingga sederhana (bajet 2026-27).",
-      "src_hash": "71c2d8e59e50"
+      "text": "Gambaran keseluruhan Bajet NSW 2026–27 menyenaraikan $480.0 juta dalam pinjaman bebas faedah dan $77.1 juta dalam diskaun di bawah program Home Energy Saver. Ia juga menyenaraikan $2.5 bilion dalam pembiayaan berterusan melalui Transmission Acceleration Facility, yang menyokong 2.5 gigawatt kapasiti rangkaian menjelang 2029.",
+      "src_hash": "d1aa81a7045d"
     },
     "nsw.energy.lab.2": {
-      "text": "Menggunakan pegangan saham negeri dalam Ausgrid dan Endeavour Energy untuk liabiliti pencen jangka panjang, sebagai sebahagian daripada pelan hutangnya.",
-      "src_hash": "5212fd581b60"
+      "text": "Pada 6 Mei 2026, kerajaan Labor Minns berkata ia akan memperkenalkan Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026, yang membolehkan Menteri Tenaga mengenal pasti dan mengutamakan projek tenaga boleh diperbaharui yang paling diutamakan untuk kelulusan yang dipermudahkan. Kenyataan itu menyatakan undang-undang tersebut tidak akan mengeluarkan keperluan penilaian alam sekitar atau komuniti.",
+      "src_hash": "6c7a3404f2a9"
     },
     "nsw.energy.lab.3": {
-      "text": "Minns berkata pelan Gabungan akan menghalau pelaburan swasta; kerajaan menjangka kira-kira $77 bilion pelaburan tenaga bersih swasta menjelang 2035 (dakwaan kerajaan).",
-      "src_hash": "66df5eaf5aba"
+      "text": "Kerajaan berkata tenaga boleh diperbaharui menyediakan kira-kira 36 peratus daripada bekalan elektrik tahunan NSW. Ia juga berkata emisi NSW menurun daripada 120.5 megatan pada 2022–23 kepada 106.2 megatan pada 2023–24, iaitu penurunan 29.7 peratus berbanding tahap 2005.",
+      "src_hash": "e818bd5ee9b7"
     },
     "nsw.energy.lib.1": {
-      "text": "Diumumkan pada 24 Jun 2026: membatalkan talian penghantaran 500kV yang dirancang dari Bayswater ke Walcha dan mengecilkan zon tenaga boleh baharu New England. Sloane: «We wouldn't stop the REZ, but we would scale it back».",
-      "src_hash": "f6a6440d211f"
+      "text": "Satu dasar pembangkang NSW yang dicadangkan akan mengurangkan secara drastik New England Renewable Energy Zone, menurut laporan Jun 2026. Zon ini ialah salah satu daripada lima kawasan NSW yang diisytiharkan untuk ladang angin dan solar baharu, dan direka untuk menyokong sehingga lapan gigawatt.",
+      "src_hash": "a3e003cf6ba6"
     },
     "nsw.energy.lib.2": {
-      "text": "Zon tenaga boleh baharu bandar di Sydney, Newcastle dan Wollongong, serta menyokong satu zon di barat jauh atau pedalaman.",
-      "src_hash": "a2737b6f77d5"
+      "text": "Pelan Gabungan persekutuan, di bawah pemimpin Angus Taylor, menyatakan bahawa kerajaan Gabungan akan memansuhkan mandat sifar bersih dan membatalkan larangan nuklear. Ia juga mencadangkan penggandaan rizab bahan api kepada 60 hari dan Australian Fuel Security Facility bernilai $800 juta yang menyokong lebih 1 bilion liter storan baharu.",
+      "src_hash": "5c05e56ba333"
     },
     "nsw.energy.lib.3": {
-      "text": "Sifar bersih menjelang 2050: Liberal NSW mengekalkan sasaran; Nasional meninggalkannya pada akhir 2025.",
-      "src_hash": "da3c6904d8c7"
+      "text": "Gabungan persekutuan Coalition berkata ia akan memperkenalkan Rang Undang-Undang Australian Resources Exports and Jobs Protection, supaya projek arang batu, gas dan sumber lain tidak boleh dihentikan atas alasan pelepasan yang berlaku di luar negara. Ia mengaitkan perkara ini dengan keputusan Mahkamah Tinggi yang menolak rayuan MACH Energy berhubung pengembangan lombong arang batu Mount Pleasant di NSW.",
+      "src_hash": "3be9bad9c3a1"
     },
     "nsw.energy.grn.1": {
-      "text": "Pegangan awam majoriti dalam Ausgrid dan pemilik rangkaian lain, dan pemilikan awam majoriti ke atas penghantaran baharu.",
-      "src_hash": "866a245dc7f0"
+      "text": "Dasar tenaga Greens NSW menyokong sasaran berperundangan dan mengikat yang meningkat dari semasa ke semasa sehingga 100% elektrik yang dijana di NSW menjelang 2030. Ia juga menyokong keperluan agar semua agensi kerajaan NSW membeli tenaga boleh diperbaharui 100%.",
+      "src_hash": "c41604689474"
     },
     "nsw.energy.grn.2": {
-      "text": "Panel solar dan penambahbaikan kecekapan dalam semua perumahan sosial dan komuniti; memperluas kecekapan tenaga isi rumah.",
-      "src_hash": "19db55ff927d"
+      "text": "Dasar ini menyokong piawaian kecekapan tenaga minimum yang wajib bagi kediaman sewaan, termasuk perumahan awam dan perumahan komuniti. Ia juga menyokong pencetus gas rumah hijau bagi pembangunan yang mempunyai pelepasan berkaitan tenaga melebihi 10,000 tan CO2e setahun, yang memerlukan langkah kecekapan dengan tempoh bayar balik empat tahun atau kurang.",
+      "src_hash": "913770bc21a8"
+    },
+    "nsw.energy.grn.3": {
+      "text": "Dasar ini menyatakan bahawa pasaran tenaga semasa sangat cacat. Ia menyokong pemulangan aset tenaga utama kepada pemilikan awam dan, sehingga itu, pembaharuan pasaran untuk mencegah manipulasi dan harga yang berlebihan.",
+      "src_hash": "83714c105510"
     },
     "nsw.energy.on.1": {
-      "text": "Newman berkata arang batu dan nuklear patut menjadi sebahagian campuran tenaga, dan beliau akan menjadi hos loji nuklear dan tapak sisa di rantau itu.",
-      "src_hash": "3317ef8c5b43"
+      "text": "Crikey melaporkan bahawa parti itu telah berjanji untuk menghentikan tenaga boleh diperbaharui dan memansuhkan Zon Tenaga Boleh Diperbaharui, dengan memihak kepada pilihan tenaga arang batu, gas dan nuklear. Calonnya Stuart Bonds bertanding pada pilihan raya persekutuan Mei 2025 dengan menyokong lebih banyak arang batu dan gas, penamatan perbelanjaan untuk tenaga boleh diperbaharui, dan penarikan diri daripada Perjanjian Paris.",
+      "src_hash": "1fc15fdcc2e9"
     },
     "nsw.housing.lab.1": {
-      "text": "Kerajaan menjamin sehingga $1 bilion projek perumahan baharu secara bergulir dan mempercepat sehingga 15,000 rumah pasaran dalam lima tahun (bajet 2025-26).",
-      "src_hash": "67f7e4e7a90f"
+      "text": "Pada 3 Jun 2025 Kerajaan Buruh Minns memperkenalkan Rang Undang-Undang Pindaan Pembekal Perumahan Komuniti (Penerimaan Undang-Undang Kebangsaan) 2025. Ia akan mewujudkan daftar awam bagi semua rumah mampu milik dan kategori baharu Pengurus Perumahan Mampu Milik, serta melarang pemaju daripada memperoleh perakuan penghunian melainkan pengurus berdaftar dilantik.",
+      "src_hash": "51f37d9d0b33"
     },
     "nsw.housing.lab.2": {
-      "text": "NSW dijangka gagal mencapai sasaran 377,000 rumah menjelang 2029 di bawah perjanjian perumahan kebangsaan (laporan AAP).",
-      "src_hash": "10c6f09b32a0"
+      "text": "Satu siaran media Jun 2026 menyatakan bahawa Bajet NSW 2026-27 akan membiayai Modern Methods of Construction Innovation Facility, dengan tender dua peringkat yang akan dibuka dalam beberapa minggu akan datang. Ia juga menyenaraikan $32.3 juta selama empat tahun untuk memodenkan sistem kelulusan bangunan dan pakej geran $4 juta yang dibuka pada 29 Jun.",
+      "src_hash": "935d102ae2ed"
+    },
+    "nsw.housing.lab.3": {
+      "text": "Siaran yang sama menyatakan bahawa kelulusan perumahan meningkat 13.5 peratus berbanding 12 bulan sebelumnya dan kelulusan perancangan adalah 30 peratus lebih pantas. Ia juga memetik pelaburan $6.6 bilion dalam 8,400 rumah sosial baharu dan lebih 79,300 rumah yang sedang dibina.",
+      "src_hash": "bc78a76fa4a8"
     },
     "nsw.housing.lib.1": {
-      "text": "Menambah bekalan perumahan dengan mengurangkan birokrasi dan merendahkan cukai (kenyataan parti).",
-      "src_hash": "e58f49e850b9"
+      "text": "Ketua Liberal Kellie Sloane berkata kerajaan Gabungan akan membenarkan majlis tempatan membatalkan pembaharuan perumahan berketinggian rendah dan sederhana oleh Buruh jika dipilih pada Mac. Majlis tempatan boleh mencipta pelan induk mereka sendiri sebaliknya, jika pelan tersebut menghasilkan bilangan rumah yang sama, dan jika tiada pelan alternatif diluluskan, tetapan sedia ada akan terpakai.",
+      "src_hash": "4c23eea52ea6"
     },
     "nsw.housing.lib.2": {
-      "text": "Memulakan semula penzonan semula Camellia-Rosehill dengan segera (kenyataan parti).",
-      "src_hash": "890c2dd1398e"
+      "text": "Sloane berkata Gabungan akan mengekalkan sasaran perumahan yang sama, dan menggambarkan sistem semasa sebagai \"an adversarial planning system\".",
+      "src_hash": "c1232bdb06fd"
     },
     "nsw.housing.lib.3": {
-      "text": "Portfolio bayangan perumahan dan perancangan beralih kepada Chris Rath; dilaporkan beralih kepada pendekatan «Yes In My Backyard».",
-      "src_hash": "bab34eabcd01"
+      "text": "Dasar berketinggian rendah dan sederhana membenarkan dupleks, teres, rumah bandar dan pangsapuri sehingga enam tingkat dalam jarak 800 meter dari 171 pusat bandar dan hab pengangkutan, dan dijangka menghasilkan 112,000 rumah dalam tempoh lima tahun. Seperti yang ditulis pada masa ini, ia tidak membenarkan majlis tempatan mengatasinya.",
+      "src_hash": "6703b75a923b"
     },
     "nsw.housing.grn.1": {
-      "text": "Halaman komitmen «100,000 rumah baharu» dan «revolusi perumahan»; butiran tidak dapat diambil.",
-      "src_hash": "129d21f2e97f"
+      "text": "NSW Greens, melalui Ahli Parlimen Jenny Leong, membentangkan rang undang-undang di Parlimen yang mencadangkan pembekuan sewa selama 12 bulan, tempoh tetap dua tahun dan had tetap 2% ke atas kenaikan sewa tahunan. Ia juga akan memberikan bayaran balik automatik bagi kenaikan melebihi had itu sejak 30 Jun 2026, dan NSW Greens berkata penyewa median di LGA Sydney akan menjimatkan $7479.",
+      "src_hash": "60cb7f3d2ae4"
     },
     "nsw.housing.grn.2": {
-      "text": "Menyokong Housing First dan meningkatkan perumahan awam dan sosial kepada 10% daripada semua rumah.",
-      "src_hash": "1546e1ef54fc"
+      "text": "Platform dasar Greens NSW menyenaraikan matlamat zon inklusif untuk sekurang-kurangnya 30% perumahan mampu milik jangka panjang dalam semua pembangunan perumahan persendirian yang baharu, dan sewa dikawal sehingga tidak melebihi 30% pendapatan penyewa. Ia juga menyenaraikan kerajaan membina rumah secara langsung untuk pelaksanaan besar-besaran perumahan awam.",
+      "src_hash": "a3ae7777693b"
+    },
+    "nsw.housing.grn.3": {
+      "text": "Rang Undang-Undang Hak Asasi Manusia 2025 oleh Jenny Leong, yang dibentangkan pada bulan Oktober, termasuk hak kepada perumahan yang mencukupi yang melindungi daripada \"pengusiran yang tidak sah atau sewenang-wenangnya\" dan penarikan balik perkhidmatan utiliti penting. Rang undang-undang itu dijadualkan untuk dibahaskan pada awal bulan Mac.",
+      "src_hash": "049f1046b5e5"
     },
     "nsw.housing.on.1": {
-      "text": "Newman berkata kempen akan tertumpu pada kos sara hidup, krisis perumahan dan pengabaian wilayah. Tiada dasar perumahan khusus ditemui.",
-      "src_hash": "6250150917f6"
+      "text": "ABC melaporkan pada 5 Jun 2026 bahawa di bawah platform parti, pemilik rumah asing akan diberi tempoh dua tahun untuk menjual atau hartanah itu dirampas balik oleh kerajaan. Pauline Hanson berkata ini terpakai kepada pemegang visa sementara dan warga asing yang tinggal di luar negara, bukan pemastautin tetap, dan bahawa bukan warganegara akan dihalang daripada membeli hartanah pada masa hadapan.",
+      "src_hash": "4fda74c53f27"
     },
     "nsw.transport.lab.1": {
-      "text": "Pelan kereta api Pantai Selatan $6.8 bilion jika dipilih semula: pengelektrikan Kiama–Bomaderry; perancangan dari 2027, siap pertengahan hingga akhir 2030-an.",
-      "src_hash": "94e1e634e74b"
+      "text": "Infrastructure NSW, yang memberikan nasihat bebas kepada Kerajaan NSW, mengeluarkan Strategi Infrastruktur Negeri 2026-2046 dengan 52 cadangan merangkumi tujuh tema, termasuk pengangkutan. Ia mengesyorkan pelaburan yang disasarkan dalam rangkaian bas, kereta api berat, metro dan tren ringan, dan Infrastructure NSW dijangka membangunkan pelan pelaksanaan pada tahun 2027.",
+      "src_hash": "cec4a18388ab"
     },
     "nsw.transport.lib.1": {
-      "text": "Jawapan bajet pembangkang mendakwa perbelanjaan modal pengangkutan akan jatuh 23% secara sebenar berbanding 2024-25 (dakwaan pembangkang).",
-      "src_hash": "0209fe794f3c"
+      "text": "Speakman berkata Koalisyen akan membuat pengumuman \"jauh sebelum pilihan raya akan datang\". Beliau tidak menyatakan bagaimana projek-projek itu akan dibiayai dan berkata parti itu akan meneliti \"pelbagai\" pilihan.",
+      "src_hash": "05af624ed2a7"
     },
     "nsw.transport.lib.2": {
-      "text": "Tiada komitmen pengangkutan khusus ditemui.",
-      "src_hash": "0647baab9ba2"
+      "text": "Speakman menyenaraikan pilihan pembiayaan yang mungkin sebagai tangkapan nilai, perkongsian awam-swasta, hasil disatukan dan kitar semula aset. Beliau mempertahankan kitar semula aset, dengan berkata asas aset negeri telah meningkat sebanyak 50 peratus menjelang Koalisyen meninggalkan jawatan, dan beliau tidak menyatakan aset mana yang akan dipertimbangkannya untuk dijual.",
+      "src_hash": "6306dc37fad8"
     },
     "nsw.transport.grn.1": {
-      "text": "Pengangkutan awam percuma pada semua bas, kereta api dan feri.",
-      "src_hash": "59a8309d01ae"
+      "text": "Antara matlamat dasar Greens ialah menamatkan pembinaan lebuh raya bandar dan mengalihkan dana tersebut kepada infrastruktur pengangkutan aktif dan awam. Ia juga merangkumi penamatan secara berperingkat pengaturan Perkongsian Awam-Swasta bagi projek pengangkutan dan mengembalikan semula perkhidmatan kereta api wilayah yang telah dihentikan.",
+      "src_hash": "43c2cedee174"
     },
     "nsw.transport.on.1": {
       "text": "Tiada dasar pengangkutan ditemui.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "Pelan Pengurangan Hutang: $11 bilion lagi pengurangan hutang kasar dalam dekad akan datang tanpa penswastaan, dijadikan undang-undang jika dipilih semula.",
-      "src_hash": "8c5e36df1825"
+      "text": "Laman bajet Kerajaan NSW menyenaraikan peningkatan dana kesihatan sebanyak $10.3 bilion, $9.2 bilion untuk sekolah dan peningkatan 50% dalam dana perkhidmatan barisan hadapan keganasan rumah tangga dan keluarga. Satu siaran media kerajaan turut menyatakan $11.9 bilion untuk membina dan menaik taraf hospital serta program infrastruktur bernilai $116.7 bilion.",
+      "src_hash": "36c7d8791246"
     },
     "nsw.budget.lab.2": {
-      "text": "Bajet 2025-26 meramalkan hutang kasar $178.8 bilion menjelang Jun 2026.",
-      "src_hash": "fab7ce07cd3e"
+      "text": "Pakej Kemampuan Pengangkutan 12 bulan berjumlah $561.4 juta, termasuk had tol mingguan $50 (turun daripada $60) dan diskaun pendaftaran kenderaan persendirian sebanyak $100. PwC melaporkan bahawa Bajet tidak membuat sebarang perubahan kepada kadar atau had cukai gaji, yang kekal pada 5.45 peratus dan $1.2 juta.",
+      "src_hash": "6d51e8241746"
     },
     "nsw.budget.lib.1": {
       "text": "Berkata cukai naik 30% dan 6,200 perniagaan ditutup dalam tahun kewangan lalu (dakwaan parti).",
@@ -187,40 +199,68 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "Polis menjadi yang berbayar tertinggi di negara ini; kenaikan gaji dibiayai oleh pembaharuan insurans polis; 4,296 permohonan untuk menyertai Polis NSW.",
-      "src_hash": "1571ee18eab9"
+      "text": "Bajet NSW 2026–27, yang dibentangkan oleh Bendahari Daniel Mookhey pada 23 Jun 2026, merangkumi peningkatan dana kesihatan sebanyak $10.3 bilion dan $9.2 bilion untuk sekolah. Ia juga merangkumi peningkatan 50% dalam dana perkhidmatan barisan hadapan keganasan rumah tangga dan keluarga.",
+      "src_hash": "459f653bc5c2"
     },
     "nsw.services.lab.2": {
-      "text": "Penjagaan peringkat hospital di rumah untuk kira-kira 76,000 pesakit setahun jika dipilih semula.",
-      "src_hash": "d5529b126f03"
+      "text": "Ringkasan siaran media kerajaan menyenaraikan $11.9 bilion untuk membina dan menaik taraf hospital, $400 juta untuk peralatan dan kemudahan hospital, serta $71.7 juta untuk Skim Bantuan Perjalanan dan Penginapan Pesakit Terpencil (Isolated Patients Travel and Accommodation Assistance Scheme). Ia turut menyenaraikan $112.3 juta untuk perkhidmatan kesihatan mental, $126.2 juta untuk Pasukan Polis NSW dan Suruhanjaya Jenayah NSW, serta 49 prasekolah awam baharu.",
+      "src_hash": "2894c6474095"
     },
     "nsw.services.lab.3": {
-      "text": "$10.3 bilion pembiayaan kesihatan dalam empat tahun bersama kerajaan persekutuan dan 9,000 lagi pekerja kesihatan.",
-      "src_hash": "515abf8af835"
+      "text": "Premier Chris Minns mengumumkan kelas tahunan keempat di akademi polis Goulburn bagi meningkatkan pengambilan anggota polis sebanyak 30%. Menteri Polis Yasmin Catley berkata perjanjian dengan Kesihatan NSW mengenai panggilan kecemasan kesihatan mental \"hampir ditandatangani\" setakat 19 Mei 2026.",
+      "src_hash": "e76c7f43a158"
     },
     "nsw.services.lib.1": {
-      "text": "Mark Speakman memegang portfolio bayangan pendidikan. Tiada dasar khusus ditemui mengenai polis, kesihatan atau pendidikan.",
-      "src_hash": "4b34ab7255e8"
+      "text": "Pemimpin Liberal NSW, Kellie Sloane, berjanji untuk memperkenalkan undang-undang selepas pilihan raya Mac yang memberikan pegawai polis dalam pengejaran perlindungan yang lebih luas daripada liabiliti jenayah dan sivil. Ia hanya terpakai jika pegawai bertindak dengan jujur, mengikut undang-undang dan tanpa kecuaian.",
+      "src_hash": "5313533aaccf"
+    },
+    "nsw.services.lib.2": {
+      "text": "Puan Sloane berkata sebarang liabiliti sivil yang terpakai akan dipindahkan kepada kerajaan negeri, supaya pihak yang cedera masih boleh menuntut pampasan. Beliau berkata perlindungan itu boleh meliputi \"semua tugas\", termasuk taser, dan akan dimodelkan berdasarkan skim di Northern Territory dan South Australia.",
+      "src_hash": "a3c381f43b77"
+    },
+    "nsw.services.lib.3": {
+      "text": "Menteri Polis NSW, Yasmin Catley, berkata lebih banyak butiran diperlukan dan bahawa NSW sudah memberikan perlindungan lengkap kepada polis terhadap liabiliti sivil. Laporan tahunan Polis NSW 2025-26 menunjukkan bahawa pasukan itu kekurangan 2,704 pegawai daripada kekuatan yang dibenarkan pada 30 Jun.",
+      "src_hash": "c845068bbfa9"
     },
     "nsw.services.grn.1": {
-      "text": "Memansuhkan siling gaji; sekolah kerajaan «benar-benar percuma».",
-      "src_hash": "dcd78a2cca43"
+      "text": "Dasar kesihatan Greens NSW bertujuan untuk mewujudkan klinik yang dibiayai awam dan menawarkan penjagaan kesihatan primer, pakar dan bersekutu tanpa sebarang kos daripada poket sendiri. Ia juga bertujuan untuk memansuhkan bayaran bersama bagi ubat yang disenaraikan dalam Pharmaceutical Benefits Scheme dan menjadikan semua vaksin yang disyorkan oleh Australian Immunisation Handbook percuma.",
+      "src_hash": "93ac47b6b46a"
+    },
+    "nsw.services.grn.2": {
+      "text": "Dasar pendidikan Greens NSW bertujuan untuk membiayai semua sekolah awam sekurang-kurangnya 100% daripada Schooling Resource Standard ditambah pemberat berasaskan keperluan. Ia juga mencadangkan dua tahun prasekolah awam percuma untuk semua kanak-kanak, dan 100% daripada pembiayaan pendidikan dan latihan vokasional awam disalurkan kepada TAFE.",
+      "src_hash": "8eed6bd644a6"
+    },
+    "nsw.services.grn.3": {
+      "text": "Dasar kesihatan Greens NSW menyatakan bahawa perkhidmatan pergigian dan kesihatan mental sepatutnya tersedia tanpa sebarang kos daripada poket sendiri. Ia juga mencadangkan agar subsidi awam bagi insurans kesihatan swasta dialihkan kepada sistem kesihatan awam.",
+      "src_hash": "95d00bdff967"
     },
     "nsw.services.on.1": {
-      "text": "Pembekuan pengambilan pekerja sektor awam mendapat tentangan kesatuan jururawat.",
-      "src_hash": "5d844a7a310d"
+      "text": "Laman web parti itu menyatakan sehingga $3 bilion hilang setiap tahun akibat tuntutan palsu dan penyalahgunaan Medicare. Peter Breadon dari Grattan Institute berkata angka semakan 2023 yang dirujuk berkaitan dengan ketidakpatuhan pembekal perkhidmatan, bukan penipuan oleh orang awam.",
+      "src_hash": "1221172c2f1c"
     },
     "nsw.other.lab.1": {
       "text": "Tidak ditemui dalam sumber yang dicari.",
       "src_hash": "4fe4db624290"
     },
     "nsw.other.lib.1": {
-      "text": "Tidak ditemui dalam sumber yang dicari.",
-      "src_hash": "4fe4db624290"
+      "text": "Pada 6 Oktober 2026, Ketua Pembangkang Angus Taylor mengumumkan pelan migrasi Coalition untuk mengurangkan migrasi bersih luar negara kepada 100,000 setahun selama dua tahun, kemudian 130,000 pada tahun ketiga dan 160,000 pada tahun keempat. Pelan itu juga akan mengurangkan bilangan pemegang visa sementara sebanyak kira-kira 650,000 dalam tempoh empat tahun dan mengekalkan program kemahiran tetap pada had 185,000 tempat setahun.",
+      "src_hash": "cfa89a72d032"
+    },
+    "nsw.other.lib.2": {
+      "text": "Pelan itu akan memansuhkan Visa Siswazah Sementara, dengan visa selepas pengajian dikekalkan untuk pelajar PhD, kesihatan, pendidikan dan universiti wilayah. Ia akan mengurangkan kemasukan pelajar antarabangsa baharu kepada 240,000 dan memotong separuh pengambilan kemanusiaan kepada 10,000 tempat setahun.",
+      "src_hash": "ae639463d83c"
+    },
+    "nsw.other.lib.3": {
+      "text": "Coalition berkata ia bekerjasama dengan Pejabat Bajet Parlimen dan menganggarkan kesan bajet positif yang kecil, sekitar $260 juta dalam tempoh empat tahun. Ansuran pertama pada April 2026 mencadangkan menjadikan pematuhan kepada Penyataan Nilai Australia sebagai syarat visa, Senarai Negara Selamat, dan Pusat Koordinasi Saringan Dipertingkat.",
+      "src_hash": "95058ca78e5c"
     },
     "nsw.other.grn.1": {
-      "text": "Tidak ditemui dalam sumber yang dicari.",
-      "src_hash": "4fe4db624290"
+      "text": "Pelan imigresen nasional Greens mencadangkan untuk meluaskan pengambilan kemanusiaan kepada 50,000 tempat setahun, serta program penajaan swasta tanpa had. Ia juga mencadangkan penamatan tahanan luar pesisir dan memperkenalkan had 7 hari bagi tahanan imigresen.",
+      "src_hash": "399a0388eff9"
+    },
+    "nsw.other.grn.2": {
+      "text": "SBS News (19 Jun 2026) melaporkan bahawa Greens ialah satu-satunya parti utama yang tidak mencadangkan pengurangan jumlah migrasi keseluruhan. Ia menyatakan bahawa mereka menolak kaitan antara migrasi dan perumahan, sebaliknya menumpukan pada perlindungan penyewa, bekalan perumahan awam dan mampu milik, serta cukai ke atas pelabur hartanah kaya.",
+      "src_hash": "7e0ba2d5cee3"
     },
     "nsw.other.on.1": {
       "text": "Halaman dasar NSW yang lebih lama berkata rakyat Australia patut diberi keutamaan untuk jawatan kosong. Tiada tarikh; imigresen kebanyakannya isu persekutuan.",
