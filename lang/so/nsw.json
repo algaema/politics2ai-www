@@ -98,10 +98,6 @@
       "text": "Newman wuxuu yidhi dhuxulka iyo nukliyeerku waa inay qayb ka noqdaan isku-dhafka tamarta, isagana wuxuu martigelin doonaa warshad nukliyeer ah iyo goob qashin ah gobolka.",
       "src_hash": "3317ef8c5b43"
     },
-    "nsw.energy.on.2": {
-      "text": "Bog siyaasadeed oo hore oo xisbiga: la tirtiro barnaamijyada tamarta cagaaran ee $10 bilyan oo la dhigo $5 bilyan wax-soo-saarka aasaasiga ah ee dawladda (nukliyeer, dhuxul, gaas). Taariikh ma leh.",
-      "src_hash": "2ace63a15515"
-    },
     "nsw.housing.lab.1": {
       "text": "Dawladdu waxay dammaanad qaadaysaa ilaa $1 bilyan mashaariicda guryaha cusub qaab wareeg ah, waxayna dedejin doontaa ilaa 15,000 guri suuq shan sano gudahood (miisaaniyadda 2025-26).",
       "src_hash": "67f7e4e7a90f"
@@ -122,10 +118,6 @@
       "text": "Boosaska hooska ee guryaha iyo qorshaynta waxay u wareegeen Chris Rath; waxaa la sheegay jiheyn ku wajahan habka «Yes In My Backyard».",
       "src_hash": "bab34eabcd01"
     },
-    "nsw.housing.lib.4": {
-      "text": "Wuxuu yidhi Labor wuxuu ka dambeeyaa in ka badan 40% yoolalka guryaha (sheegasho xisbi).",
-      "src_hash": "4e0784e74a98"
-    },
     "nsw.housing.grn.1": {
       "text": "Bogga ballanqaadyada «100,000 guri oo cusub» iyo «kacaanka guryaha»; faahfaahinta lama heli karin.",
       "src_hash": "129d21f2e97f"
@@ -142,10 +134,6 @@
       "text": "Qorshaha tareenka Xeebta Koonfureed ee $6.8 bilyan haddii dib loo doorto: korontayn Kiama–Bomaderry; qorsheyn laga bilaabo 2027, dhammaystir badhtamaha ilaa dabayaaqadii 2030-yada.",
       "src_hash": "94e1e634e74b"
     },
-    "nsw.transport.lab.2": {
-      "text": "Qaboojin hal sano ah oo qiimaha Opal (miisaaniyadda 2026-27).",
-      "src_hash": "8a683de0508f"
-    },
     "nsw.transport.lib.1": {
       "text": "Jawaabta miisaaniyadda mucaaradka waxay sheegtay in kharashka raasamaalka gaadiidku hoos u dhici doono 23% qiime dhab ah marka loo eego 2024-25 (sheegashada mucaaradka).",
       "src_hash": "0209fe794f3c"
@@ -157,10 +145,6 @@
     "nsw.transport.grn.1": {
       "text": "Gaadiid dadweyne oo bilaash ah basaska, tareennada iyo doomaha oo dhan.",
       "src_hash": "59a8309d01ae"
-    },
-    "nsw.transport.grn.2": {
-      "text": "Miisaaniyad gaar ah oo gaadiidka firfircoon, $300 milyan sannadkii iyo $1 bilyan toban sano gudahood shabakadda baaskiilada ugu weyn.",
-      "src_hash": "8a16137d0d4a"
     },
     "nsw.transport.on.1": {
       "text": "Siyaasad gaadiid lama helin.",
@@ -214,10 +198,6 @@
       "text": "$10.3 bilyan maalgelin caafimaad afar sano gudahood oo lala yeelanayo dawladda federaalka iyo 9,000 shaqaale caafimaad oo dheeraad ah.",
       "src_hash": "515abf8af835"
     },
-    "nsw.services.lab.4": {
-      "text": "In ka badan 3,000 macallin iyo shaqaale TAFE ah oo kumeelgaar ah ayaa lagu dhigay joogto.",
-      "src_hash": "e56c1d4f9338"
-    },
     "nsw.services.lib.1": {
       "text": "Mark Speakman wuxuu haystaa boosaska hooska ee waxbarashada. Siyaasad gaar ah oo ku saabsan booliska, caafimaadka ama waxbarashada lama helin.",
       "src_hash": "4b34ab7255e8"
@@ -229,10 +209,6 @@
     "nsw.services.on.1": {
       "text": "Qaboojinta shaqaaleysiinta waaxda dadweynaha waxay la kulantay mucaaradka ururka kalkaaliyeyaasha.",
       "src_hash": "5d844a7a310d"
-    },
-    "nsw.services.on.2": {
-      "text": "Mowqifyo hore oo xisbiga: xuquuqda waalidka dugsiyada iyo mushahar macallimiin oo ku salaysan waxqabadka (Wikipedia).",
-      "src_hash": "099aaa4c9913"
     },
     "nsw.other.lab.1": {
       "text": "Lama helin ilaha la baadhay.",
