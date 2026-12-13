@@ -78,6 +78,6 @@ def verify_bullets(gateway, author, bullets, sources, party_name, topic, term_st
             why = f'panel has {len(panel)} verifier(s), {need} needed'
         else:
             bad = {p: d['verdict'] for p, d in verdicts.items() if d['verdict'] != 'supported'}
-            why = ', '.join(f'{p}: {v}' for p, v in bad.items())
+            why = ', '.join(f'{p}: {v}' + (f' ({verdicts[p]["reason"]})' if v == 'error' else '') for p, v in bad.items())
         results.append({'id': b['id'], 'verified': not why, 'verdicts': verdicts, 'why': why or None})
     return results
