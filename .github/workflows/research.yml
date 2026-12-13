@@ -1,7 +1,7 @@
 name: research
 
-# Agent 1 and the verifier panel, one matrix job per election, so one failing election does not block the others.
-# The schedule fires daily; pipeline/plan.py picks who is due from election_date (daily in the last 14 days, weekly in
+# Agent 1 (and the verifier panel, once there is one) and the translation step, one matrix job per election, so one failing election does not block the others.
+# The schedule fires daily; pipeline/plan.py picks who is due from election_date (weekly in
 # the last 3 months, monthly otherwise). "Run workflow" researches one election or all.
 # Each election with a change gets its own review PR on branch research/<election>; nothing is pushed to main.
 #
@@ -81,6 +81,9 @@ jobs:
             test -n "$ANTHROPIC_API_KEY" || { echo "::error::Set the ANTHROPIC_API_KEY repository secret"; exit 1; }
           fi
           python -m pipeline.election --election "$ELECTION" --out out
+          # Translate what is new or changed (pipeline/translate.py). If it fails, those items stay in English.
+          python -m pipeline.translate --election "$ELECTION" --from out --out out \
+            || echo "::warning::translation failed for $ELECTION: new text stays in English until the next run"
           cat out/report.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with: {name: "research-${{ matrix.election }}", path: out/, retention-days: 14}

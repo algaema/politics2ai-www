@@ -7,6 +7,7 @@ is asked for as "claude-sonnet-5-5", so the proxy needs a model_name for each mo
 counts the cost the proxy reports for each call. Keys are never read into, logged or stored by this module.
 """
 import os
+import threading
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -31,6 +32,7 @@ class Gateway:
     cost_fn: object = None             # injectable for tests; defaults to litellm.completion_cost
     spent_usd: float = 0.0
     calls: list = field(default_factory=list)
+    _lock: object = field(default_factory=threading.Lock, repr=False)  # translate.py calls from several threads
 
     @classmethod
     def load(cls, path=MODELS_FILE, **kw):
@@ -67,7 +69,7 @@ class Gateway:
             import litellm  # imported late so tests and dry runs need no network stack
             self.completion = litellm.completion
             self.cost_fn = self.cost_fn or litellm.completion_cost
-        kw = dict(model=model, messages=messages, max_tokens=self.limits['max_output_tokens'],
+        kw = dict(model=model, messages=messages, max_tokens=self.limits.get(f'max_output_tokens_{stage}', self.limits['max_output_tokens']),
                   timeout=self.limits['timeout_seconds'], num_retries=self.limits['retries'])  # no temperature: newer Claude models accept only the default
         kw.update(extra or {})
         if json_mode:
@@ -81,6 +83,7 @@ class Gateway:
             cost = float(proxied if proxied is not None else self.cost_fn(completion_response=resp))
         except Exception:  # an unpriced model must not switch the cap off: count a flat amount per call instead
             cost = float(self.limits['unpriced_call_usd'])
-        self.spent_usd += cost
+        with self._lock:
+            self.spent_usd += cost
         self.calls.append({'provider': provider, 'stage': stage, 'model': model, 'usd': cost})
         return resp

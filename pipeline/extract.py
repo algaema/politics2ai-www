@@ -6,6 +6,7 @@ fetch, search or call tools. What it returns is checked deterministically, then 
 import json
 from dataclasses import dataclass
 
+from .jsonreply import loads_object
 from .checks import grounding_problems
 
 CLAIM_TYPES = ('party_claim', 'fact', 'poll')
@@ -40,11 +41,8 @@ def build_messages(election, party_name, topic, sources):
 
 
 def parse_reply(text):
-    try:
-        data = json.loads(text)
-        bullets = data['bullets']
-    except (ValueError, KeyError, TypeError):
-        return None
+    data = loads_object(text)  # also reads a reply wrapped in a code fence or a sentence
+    bullets = data.get('bullets') if data else None
     return bullets if isinstance(bullets, list) else None
 
 
