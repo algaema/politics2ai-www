@@ -133,3 +133,9 @@ def test_every_configured_verifier_has_a_verify_model_and_is_not_the_author():
         for v in panel:
             assert 'verify' in cfg['providers'][v]
         assert len(panel) >= cfg['panel']['min_verifiers']
+
+
+def test_error_reason_names_the_error_but_not_a_url():
+    from pipeline.verify import _clean
+    out = _clean(RuntimeError('401 key not allowed to access model\nat http://gateway.example.test:4000/chat'))
+    assert 'key not allowed' in out and 'example.test' not in out and '\n' not in out
