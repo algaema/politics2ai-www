@@ -7,6 +7,7 @@ before/since label is a guess). Anything else, including an error or an unreadab
 the panel fails closed. With no verifiers configured nothing is verified.
 """
 import json
+import re
 
 VERDICTS = ('supported', 'not_supported', 'wrong_party', 'wrong_period', 'not_neutral')
 
@@ -43,6 +44,11 @@ def _parse(reply):
         return 'error', 'reply was not the expected JSON'
 
 
+def _clean(e):
+    """An error message for the public report: one line, no URLs (they can name the internal gateway), 200 characters."""
+    return re.sub(r'\S*://\S+', '<url>', ' '.join(str(e).split()))[:200]
+
+
 def verify_bullets(gateway, author, bullets, sources, party_name, topic, term_start):
     """Returns one result per bullet that makes a claim: {id, verified, verdicts: {provider: {verdict, reason}}, why}.
     not_found bullets make no claim, so they are skipped."""
@@ -66,7 +72,7 @@ def verify_bullets(gateway, author, bullets, sources, party_name, topic, term_st
             except Exception as e:
                 if type(e).__name__ == 'BudgetExceeded':
                     raise
-                verdict, reason = 'error', f'{type(e).__name__}'
+                verdict, reason = 'error', f'{type(e).__name__}: {_clean(e)}'
             verdicts[v] = {'verdict': verdict, 'reason': reason}
         if len(panel) < need:
             why = f'panel has {len(panel)} verifier(s), {need} needed'
