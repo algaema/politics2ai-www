@@ -256,3 +256,16 @@ def test_gather_reads_seed_pages_first_outside_the_page_limit():
                        seeds=['https://seed.org.au/p', 'https://seed.org.au/gone'])
     assert [(s.url, s.seed) for s in srcs] == [('https://seed.org.au/p', True), ('https://s.gov.au/0', False), ('https://s.gov.au/1', False)]
     assert rep['seeds'] == 2 and rep['unreadable'] == [{'url': 'https://seed.org.au/gone', 'reason': 'seed page: seed.org.au answered HTTP 404'}]
+
+
+def test_a_stage_can_have_its_own_output_limit():
+    seen = []
+    def completion(**kw):
+        seen.append(kw['max_tokens'])
+        return SimpleNamespace(choices=[SimpleNamespace(message=SimpleNamespace(content='{}'))])
+    cfg = {**CFG, 'providers': {'claude': {**CFG['providers']['claude'], 'translate': 'anthropic/t'}},
+           'limits': {**CFG['limits'], 'max_output_tokens_translate': 9000}}
+    g = Gateway(config=cfg, completion=completion, cost_fn=lambda completion_response: 0.0)
+    g.complete('claude', 'translate', [])
+    g.complete('claude', 'research', [])
+    assert seen == [9000, CFG['limits']['max_output_tokens']]

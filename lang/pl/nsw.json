@@ -5,8 +5,8 @@
       "src_hash": "ba17a56f618e"
     },
     "sub": {
-      "text": "Partia Pracy (Labor), koalicja Liberałów i Partii Narodowej, Zieloni, One Nation. Każdy punkt ma numerowane źródło; „nie znaleziono” oznacza, że przejrzane źródła tego nie podają. Ostatnia aktualizacja: 3 grudnia 2026.",
-      "src_hash": "1cecdc1dc207"
+      "text": "Labor, Liberal-National Coalition, Greens, One Nation. Każdy punkt ma ponumerowane źródło; „nie znaleziono” oznacza, że w przeszukanych źródłach nie podano tej informacji. Ostatnia aktualizacja: 12 grudnia 2026.",
+      "src_hash": "569cc5d32abe"
     },
     "cdLabel": {
       "text": "Odliczanie do dnia głosowania, sobota 13 marca 2027 (8:00, czas letni wschodniej Australii)",
@@ -63,100 +63,112 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Program Home Energy Saver za 557 mln dol.: panele słoneczne na dachu i domowe baterie dla rodzin o niskich i średnich dochodach (budżet 2026–27).",
-      "src_hash": "71c2d8e59e50"
+      "text": "Przegląd budżetu NSW na lata 2026–27 wymienia 480,0 mln dolarów pożyczek bez odsetek i 77,1 mln dolarów zniżek w ramach programu Home Energy Saver. Wymienia także 2,5 mld dolarów dalszego finansowania za pośrednictwem Transmission Acceleration Facility, które ma wspierać 2,5 gigawata zdolności sieciowych do 2029 roku.",
+      "src_hash": "d1aa81a7045d"
     },
     "nsw.energy.lab.2": {
-      "text": "Wykorzystuje udziały stanu w Ausgrid i Endeavour Energy na długoterminowe zobowiązania emerytalne w ramach planu dotyczącego długu.",
-      "src_hash": "5212fd581b60"
+      "text": "6 maja 2026 roku rząd Minns Labor zapowiedział wprowadzenie ustawy Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026, która pozwoli ministrowi energii wskazywać i priorytetyzować projekty w zakresie odnawialnych źródeł energii o najwyższym priorytecie, aby przyspieszyć procedury zatwierdzania. Komunikat stwierdza, że ustawa nie zniesie wymogów ocen środowiskowych ani oceny wpływu na społeczności.",
+      "src_hash": "6c7a3404f2a9"
     },
     "nsw.energy.lab.3": {
-      "text": "Minns mówi, że plan koalicji odstraszy prywatne inwestycje; rząd oczekuje ok. 77 mld dol. prywatnych inwestycji w czystą energię do 2035 (twierdzenia rządu).",
-      "src_hash": "66df5eaf5aba"
+      "text": "Rząd twierdzi, że odnawialne źródła energii zapewniają około 36 procent rocznego zapotrzebowania NSW na energię elektryczną. Podaje również, że emisje NSW spadły z 120,5 megaton w latach 2022–23 do 106,2 megaton w latach 2023–24, co oznacza spadek o 29,7 procent w porównaniu z poziomami z 2005 roku.",
+      "src_hash": "e818bd5ee9b7"
     },
     "nsw.energy.lib.1": {
-      "text": "Ogłoszone 24 czerwca 2026: anulowanie planowanej linii 500 kV z Bayswater do Walcha i zmniejszenie strefy energii odnawialnej New England. Sloane: «We wouldn't stop the REZ, but we would scale it back».",
-      "src_hash": "f6a6440d211f"
+      "text": "Według raportu z czerwca 2026 roku proponowana polityka opozycji w NSW znacznie ograniczyłaby New England Renewable Energy Zone. Strefa jest jednym z pięciu wyznaczonych obszarów NSW dla nowych farm wiatrowych i słonecznych i ma wspierać do 8 gigawatów mocy.",
+      "src_hash": "a3e003cf6ba6"
     },
     "nsw.energy.lib.2": {
-      "text": "Miejskie strefy energii odnawialnej w Sydney, Newcastle i Wollongong oraz poparcie dla jednej strefy na dalekim zachodzie lub w głębi lądu.",
-      "src_hash": "a2737b6f77d5"
+      "text": "Federalny plan Koalicji, którego liderem jest Angus Taylor, zakłada, że rząd Koalicji zniesie mandaty dotyczące zerowej emisji netto i zniesie zakaz budowy elektrowni jądrowych. Proponuje również podwojenie rezerw paliwa do 60 dni oraz utworzenie Australian Fuel Security Facility o wartości 800 mln dolarów, wspierającego ponad 1 mld litrów nowej pojemności magazynowej.",
+      "src_hash": "5c05e56ba333"
     },
     "nsw.energy.lib.3": {
-      "text": "Zero netto do 2050: liberałowie z NSW zachowali cel; Partia Narodowa porzuciła go pod koniec 2025.",
-      "src_hash": "da3c6904d8c7"
+      "text": "Federalna Koalicja zapowiada wprowadzenie ustawy o ochronie eksportu zasobów i miejsc pracy w Australii (Australian Resources Exports and Jobs Protection Bill), dzięki której projektów węglowych, gazowych i innych związanych z zasobami nie będzie można wstrzymać na podstawie emisji powstających za granicą. Łączy to z oddaleniem przez Sąd Najwyższy (High Court) apelacji MACH Energy dotyczącej rozbudowy kopalni węgla Mount Pleasant w Nowej Południowej Walii.",
+      "src_hash": "3be9bad9c3a1"
     },
     "nsw.energy.grn.1": {
-      "text": "Większościowy udział publiczny w Ausgrid i u innych właścicieli sieci oraz większościowa własność publiczna nowych linii przesyłowych.",
-      "src_hash": "866a245dc7f0"
+      "text": "Polityka energetyczna Zielonych w NSW popiera ustawowe, wiążące cele, rosnące z czasem, aż do 100% energii elektrycznej wytwarzanej w NSW do 2030 roku. Popiera też wymóg, by wszystkie agencje rządowe NSW kupowały 100% energii odnawialnej.",
+      "src_hash": "c41604689474"
     },
     "nsw.energy.grn.2": {
-      "text": "Panele słoneczne i poprawa efektywności we wszystkich mieszkaniach socjalnych i komunalnych; rozszerzenie programu efektywności energetycznej domów.",
-      "src_hash": "19db55ff927d"
+      "text": "Polityka popiera obowiązkowe minimalne standardy efektywności energetycznej dla mieszkań wynajmowanych, w tym mieszkań publicznych i komunalnych. Popiera także próg emisji cieplarnianych (greenhouse trigger) dla inwestycji z emisjami związanymi z energią powyżej 10 000 ton CO2e rocznie, wymagający środków poprawy efektywności o okresie zwrotu wynoszącym cztery lata lub mniej.",
+      "src_hash": "913770bc21a8"
+    },
+    "nsw.energy.grn.3": {
+      "text": "Polityka stwierdza, że obecny rynek energii jest głęboko wadliwy. Popiera przywrócenie kluczowych aktywów energetycznych na własność publiczną, a do tego czasu reformę rynku, która zapobiegnie manipulowaniu nim i nadmiernym cenom.",
+      "src_hash": "83714c105510"
     },
     "nsw.energy.on.1": {
-      "text": "Newman mówi, że węgiel i energia jądrowa powinny być częścią miksu, a on przyjmie w regionie elektrownię jądrową i składowisko odpadów.",
-      "src_hash": "3317ef8c5b43"
+      "text": "Crikey informuje, że partia obiecała wstrzymać odnawialne źródła energii i zlikwidować Strefy Odnawialnej Energii (Renewable Energy Zones) na rzecz węgla, gazu i energetyki jądrowej. Jej kandydat Stuart Bonds startował w majowych wyborach federalnych 2025 roku z hasłami: więcej węgla i gazu, koniec wydatków na energię odnawialną oraz wycofanie się z Porozumienia Paryskiego.",
+      "src_hash": "1fc15fdcc2e9"
     },
     "nsw.housing.lab.1": {
-      "text": "Rząd poręczy do 1 mld dol. nowych projektów mieszkaniowych w trybie odnawialnym i przyspieszy do 15 000 domów rynkowych w pięć lat (budżet 2025–26).",
-      "src_hash": "67f7e4e7a90f"
+      "text": "3 czerwca 2025 roku rząd Laboryjski Minnsa wprowadził projekt nowelizacji ustawy o dostawcach mieszkań komunalnych (Community Housing Providers (Adoption of National Law) Amendment Bill 2025). Przewidywałby on publiczny rejestr wszystkich przystępnych cenowo domów oraz nową kategorię Zarządców Mieszkań Przystępnych Cenowo, a także zakaz wydawania deweloperom zaświadczeń o zajęciu (occupation certificates) bez powołania zarejestrowanego zarządcy.",
+      "src_hash": "51f37d9d0b33"
     },
     "nsw.housing.lab.2": {
-      "text": "NSW zmierza do niewykonania celu 377 000 domów do 2029 w ramach krajowego porozumienia mieszkaniowego (doniesienie AAP).",
-      "src_hash": "10c6f09b32a0"
+      "text": "Komunikat prasowy z czerwca 2026 r. informuje, że budżet NSW na lata 2026-27 sfinansuje Obiekt Innowacji dla Nowoczesnych Metod Budownictwa, a dwuetapowy przetarg zostanie otwarty w najbliższych tygodniach. Podaje też 32,3 mln dolarów w ciągu czterech lat na modernizację systemu zatwierdzania budynków oraz pakiet dotacji o wartości 4 mln dolarów, który zostanie uruchomiony 29 czerwca.",
+      "src_hash": "935d102ae2ed"
+    },
+    "nsw.housing.lab.3": {
+      "text": "Ten sam komunikat mówi, że zatwierdzenia mieszkaniowe wzrosły o 13,5 proc. w porównaniu z poprzednimi 12 miesiącami, a zatwierdzenia planistyczne przebiegają o 30 proc. szybciej. Powołuje się także na inwestycję 6,6 mld dolarów w 8400 nowych mieszkań socjalnych oraz na ponad 79 300 domów będących obecnie w budowie.",
+      "src_hash": "bc78a76fa4a8"
     },
     "nsw.housing.lib.1": {
-      "text": "Zwiększyć podaż mieszkań przez ograniczenie biurokracji i obniżenie podatków (oświadczenie partii).",
-      "src_hash": "e58f49e850b9"
+      "text": "Lider Partii Liberalnej Kellie Sloane powiedziała, że rząd koalicji pozwoliłby samorządom zrezygnować z reform Partii Pracy dotyczących budownictwa niskiego i średniego wzrostu, jeśli zostanie wybrany w marcu. Rady mogłyby zamiast tego przygotować własne plany zagospodarowania, o ile zapewniłyby taką samą liczbę domów, a jeśli żaden alternatywny plan nie zostałby zatwierdzony, obowiązywałyby dotychczasowe ustawienia.",
+      "src_hash": "4c23eea52ea6"
     },
     "nsw.housing.lib.2": {
-      "text": "Natychmiast wznowić zmianę przeznaczenia terenu Camellia-Rosehill (oświadczenie partii).",
-      "src_hash": "890c2dd1398e"
+      "text": "Sloane powiedziała, że koalicja utrzyma te same cele mieszkaniowe, i opisała obecny system jako \"system planowania oparty na konfrontacji\".",
+      "src_hash": "c1232bdb06fd"
     },
     "nsw.housing.lib.3": {
-      "text": "Cieniowy resort mieszkalnictwa i planowania przejął Chris Rath; zgłaszano zwrot ku podejściu „Yes In My Backyard”.",
-      "src_hash": "bab34eabcd01"
+      "text": "Polityka dotycząca budownictwa niskiego i średniego wzrostu zezwala na domy bliźniacze, szeregowce, domy miejskie i apartamenty do sześciu kondygnacji w promieniu 800 metrów od 171 centrów miejskich i węzłów transportowych, i ma według przewidywań dostarczyć 112 000 domów w ciągu pięciu lat. W obecnym brzmieniu nie pozwala radom na jej nadpisanie.",
+      "src_hash": "6703b75a923b"
     },
     "nsw.housing.grn.1": {
-      "text": "Strona zobowiązań „100 000 nowych domów” i „rewolucja mieszkaniowa”; szczegółów nie udało się uzyskać.",
-      "src_hash": "129d21f2e97f"
+      "text": "Partia Zielonych NSW, za pośrednictwem posłanki Jenny Leong, przedstawiła w parlamencie projekt ustawy zakładający 12-miesięczne zamrożenie czynszów, dwuletnie umowy na czas określony oraz stały limit 2% rocznych podwyżek czynszu. Ustawa przewidywałaby też automatyczny zwrot wyrównania za podwyżki ponad ten limit od 30 czerwca 2026 r., a Zieloni twierdzą, że typowy najemca w obszarze samorządowym Sydney zaoszczędziłby 7479 dolarów.",
+      "src_hash": "60cb7f3d2ae4"
     },
     "nsw.housing.grn.2": {
-      "text": "Popiera Housing First i zwiększenie mieszkań publicznych i socjalnych do 10% wszystkich domów.",
-      "src_hash": "1546e1ef54fc"
+      "text": "Platforma polityczna Zielonych NSW zawiera cele wprowadzenia tzw. inclusionary zoning, czyli obowiązku, by co najmniej 30% długoterminowych mieszkań było dostępnych cenowo we wszystkich nowych prywatnych inwestycjach mieszkaniowych, oraz czynszów regulowanych na poziomie nie wyższym niż 30% dochodu najemcy. Platforma wymienia też, że rząd sam buduje domy w ramach masowego uruchomienia publicznego budownictwa mieszkaniowego.",
+      "src_hash": "a3ae7777693b"
+    },
+    "nsw.housing.grn.3": {
+      "text": "Projekt ustawy o prawach człowieka z 2025 roku autorstwa Jenny Leong, złożony w październiku, zawiera prawo do odpowiedniego mieszkania, chroniące przed „bezprawną lub arbitralną eksmisją” oraz przed odcięciem podstawowych usług komunalnych. Debata nad projektem była zaplanowana na początek marca.",
+      "src_hash": "049f1046b5e5"
     },
     "nsw.housing.on.1": {
-      "text": "Newman mówi, że kampania skupi się na kosztach życia, kryzysie mieszkaniowym i zaniedbywaniu regionów. Nie znaleziono konkretnej polityki mieszkaniowej.",
-      "src_hash": "6250150917f6"
+      "text": "Według ABC z 5 czerwca 2026 r., zgodnie z platformą partii, zagraniczni właściciele domów mieliby dwa lata na ich sprzedaż, w przeciwnym razie nieruchomość zostałaby odebrana przez rząd. Pauline Hanson powiedziała, że dotyczy to posiadaczy tymczasowych wiz i obcokrajowców mieszkających za granicą, a nie stałych rezydentów, oraz że osobom niebędącym obywatelami zakazano by kupowania nieruchomości w przyszłości.",
+      "src_hash": "4fda74c53f27"
     },
     "nsw.transport.lab.1": {
-      "text": "Plan kolei Południowego Wybrzeża za 6,8 mld dol. w razie reelekcji: elektryfikacja Kiama–Bomaderry; planowanie od 2027, ukończenie w połowie–końcu lat 30.",
-      "src_hash": "94e1e634e74b"
+      "text": "Infrastructure NSW, która udziela niezależnych doradztw rządowi NSW, opublikowała Strategię Infrastruktury Stanowej 2026-2046 zawierającą 52 rekomendacje w siedmiu obszarach, w tym w transporcie. Zaleca ona ukierunkowane inwestycje w sieci autobusowe, kolej ciężką, metro i lekką kolej. Infrastructure NSW ma opracować plan wdrożenia w 2027 roku.",
+      "src_hash": "cec4a18388ab"
     },
     "nsw.transport.lib.1": {
-      "text": "Odpowiedź opozycji na budżet twierdziła, że nakłady kapitałowe na transport spadną realnie o 23% względem 2024–25 (twierdzenie opozycji).",
-      "src_hash": "0209fe794f3c"
+      "text": "Speakman powiedział, że koalicja ogłosi decyzje „na długo przed następnymi wyborami”. Nie wyjaśnił, jak zostaną sfinansowane projekty, i zapowiedział, że partia przeanalizuje „cały wachlarz” opcji.",
+      "src_hash": "05af624ed2a7"
     },
     "nsw.transport.lib.2": {
-      "text": "Nie znaleziono konkretnego zobowiązania dotyczącego transportu.",
-      "src_hash": "0647baab9ba2"
+      "text": "Speakman wymienił możliwe źródła finansowania: wychwytywanie wzrostu wartości gruntów (value capture), partnerstwa publiczno-prywatne, dochody z budżetu państwa oraz recykling aktywów. Bronił recyklingu aktywów, mówiąc, że majątek stanu wzrósł o 50 procent do chwili, gdy koalicja odeszła od władzy, i nie powiedział, które aktywa rozważyłby sprzedać.",
+      "src_hash": "6306dc37fad8"
     },
     "nsw.transport.grn.1": {
-      "text": "Bezpłatny transport publiczny we wszystkich autobusach, pociągach i promach.",
-      "src_hash": "59a8309d01ae"
+      "text": "Cele polityczne Zielonych obejmują zakończenie budowy miejskich autostrad i przekierowanie tych środków na infrastrukturę transportu aktywnego i publicznego. Obejmują też stopniowe wycofywanie mechanizmów partnerstwa publiczno-prywatnego (PPP) w projektach transportowych oraz przywrócenie zlikwidowanych regionalnych połączeń kolejowych.",
+      "src_hash": "43c2cedee174"
     },
     "nsw.transport.on.1": {
       "text": "Nie znaleziono polityki transportowej.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "Plan redukcji długu: kolejne 11 mld dol. redukcji długu brutto w następnej dekadzie bez prywatyzacji, zapisane w ustawie w razie reelekcji.",
-      "src_hash": "8c5e36df1825"
+      "text": "Strona budżetowa rządu Nowej Południowej Walii wymienia wzrost finansowania ochrony zdrowia o 10,3 mld $, 9,2 mld $ dla szkół oraz wzrost o 50% finansowania pierwszolinijnych usług dla ofiar przemocy domowej i rodzinnej. Komunikat prasowy rządu podaje również 11,9 mld $ na budowę i modernizację szpitali oraz program infrastrukturalny o wartości 116,7 mld $.",
+      "src_hash": "36c7d8791246"
     },
     "nsw.budget.lab.2": {
-      "text": "Budżet 2025–26 prognozował dług brutto na 178,8 mld dol. do czerwca 2026.",
-      "src_hash": "fab7ce07cd3e"
+      "text": "12-miesięczny pakiet „Transport Affordability Package” wynosi łącznie 561,4 mln $, w tym limit opłaty za przejazd płatnymi drogami na poziomie 50 $ tygodniowo (z 60 $) oraz zniżkę 100 $ przy rejestracji pojazdu prywatnego. PwC informuje, że budżet nie wprowadza zmian w stawkach ani progach podatku od wynagrodzeń, które pozostają na poziomie 5,45 procent i 1,2 mln $.",
+      "src_hash": "6d51e8241746"
     },
     "nsw.budget.lib.1": {
       "text": "Mówi, że podatki wzrosły o 30%, a w ostatnim roku finansowym zamknęło się 6 200 firm (twierdzenie partii).",
@@ -187,40 +199,68 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "Policja stała się najlepiej opłacaną w kraju; podwyżkę sfinansowano reformą ubezpieczeń policji; 4 296 zgłoszeń do policji NSW.",
-      "src_hash": "1571ee18eab9"
+      "text": "Budżet Nowej Południowej Walii na lata 2026–27, przedstawiony przez skarbnika Daniela Mookheya 23 czerwca 2026 roku, obejmuje wzrost finansowania ochrony zdrowia o 10,3 mld $ oraz 9,2 mld $ dla szkół. Zawiera także wzrost o 50% finansowania pierwszolinijnych usług dla ofiar przemocy domowej i rodzinnej.",
+      "src_hash": "459f653bc5c2"
     },
     "nsw.services.lab.2": {
-      "text": "Opieka na poziomie szpitalnym w domu dla ok. 76 000 pacjentów rocznie w razie reelekcji.",
-      "src_hash": "d5529b126f03"
+      "text": "Zestawienie komunikatów prasowych rządu wymienia 11,9 mld $ na budowę i modernizację szpitali, 400 mln $ na wyposażenie i obiekty szpitalne oraz 71,7 mln $ na program Isolated Patients Travel and Accommodation Assistance Scheme (pomoc w podróżach i zakwaterowaniu pacjentów z odległych terenów). Wymienia także 112,3 mln $ na usługi zdrowia psychicznego, 126,2 mln $ dla Policji Nowej Południowej Walii oraz Komisji ds. Przestępczości NSW, a także 49 nowych publicznych przedszkoli.",
+      "src_hash": "2894c6474095"
     },
     "nsw.services.lab.3": {
-      "text": "10,3 mld dol. na zdrowie w cztery lata wraz z rządem federalnym i 9 000 dodatkowych pracowników ochrony zdrowia.",
-      "src_hash": "515abf8af835"
+      "text": "Premier Chris Minns zapowiedział czwarty coroczny nabór w akademii policyjnej w Goulburn, aby zwiększyć liczbę przyjęć do policji o 30%. Minister policji Yasmin Catley stwierdziła, że porozumienie z resortem zdrowia NSW dotyczące wyjazdów interwencyjnych w sprawach zdrowia psychicznego jest „bardzo bliskie podpisania” według stanu na 19 maja 2026 roku.",
+      "src_hash": "e76c7f43a158"
     },
     "nsw.services.lib.1": {
-      "text": "Cieniowy resort edukacji ma Mark Speakman. Nie znaleziono konkretnej polityki dotyczącej policji, zdrowia ani edukacji.",
-      "src_hash": "4b34ab7255e8"
+      "text": "Lider NSW Liberals Kellie Sloane zobowiązała się po marcowych wyborach wprowadzić ustawę, która da funkcjonariuszom policji podczas pościgów szersze zabezpieczenie przed odpowiedzialnością karną i cywilną. Miałoby ono obowiązywać tylko wtedy, gdy funkcjonariusze działali uczciwie, zgodnie z prawem i bez zaniedbania.",
+      "src_hash": "5313533aaccf"
+    },
+    "nsw.services.lib.2": {
+      "text": "Pani Sloane powiedziała, że ewentualna odpowiedzialność cywilna przeszłaby na państwo, więc poszkodowani nadal mogliby ubiegać się o odszkodowanie. Oświadczyła, że zabezpieczenia mogłyby obejmować „wszystkie obowiązki”, w tym użycie paralizatorów (tasera), i zostałyby wzorowane na rozwiązaniach obowiązujących w Terytorium Północnym i Australii Południowej.",
+      "src_hash": "a3c381f43b77"
+    },
+    "nsw.services.lib.3": {
+      "text": "Minister policji NSW Yasmin Catley stwierdziła, że potrzebne są dalsze szczegóły, i zaznaczyła, że NSW już teraz zapewnia policji pełną ochronę przed odpowiedzialnością cywilną. Roczne sprawozdanie policji NSW za lata 2025–26 wykazało, że na dzień 30 czerwca siły były o 2704 funkcjonariuszy poniżej stanu etatowego.",
+      "src_hash": "c845068bbfa9"
     },
     "nsw.services.grn.1": {
-      "text": "Zlikwidować limit płac; szkoły publiczne „naprawdę bezpłatne”.",
-      "src_hash": "dcd78a2cca43"
+      "text": "Polityka zdrowotna Zielonych NSW zakłada publicznie finansowane przychodnie oferujące podstawową, specjalistyczną i pokrewną opiekę zdrowotną bez kosztów ponoszonych bezpośrednio przez pacjenta. Zakłada również zniesienie współpłatności za leki objęte Programem Świadczeń Farmaceutycznych (PBS) oraz bezpłatność wszystkich szczepień zalecanych w Podręczniku szczepień Australii (Australian Immunisation Handbook).",
+      "src_hash": "93ac47b6b46a"
+    },
+    "nsw.services.grn.2": {
+      "text": "Polityka edukacyjna Zielonych NSW zakłada finansowanie wszystkich szkół publicznych na poziomie co najmniej 100% Standardu Zasobów Edukacyjnych (Schooling Resource Standard) wraz z dodatkami uzależnionymi od potrzeb. Proponuje również dwa lata bezpłatnego publicznego przedszkola dla wszystkich dzieci oraz przekazanie 100% publicznego finansowania kształcenia i szkolenia zawodowego na rzecz TAFE.",
+      "src_hash": "8eed6bd644a6"
+    },
+    "nsw.services.grn.3": {
+      "text": "Polityka zdrowotna Zielonych NSW stanowi, że usługi stomatologiczne i zdrowia psychicznego powinny być dostępne bez kosztów ponoszonych bezpośrednio przez pacjenta. Proponuje również przekierowanie publicznych dopłat z prywatnych ubezpieczeń zdrowotnych do publicznego systemu opieki zdrowotnej.",
+      "src_hash": "95d00bdff967"
     },
     "nsw.services.on.1": {
-      "text": "Zamrożenie zatrudnienia w sektorze publicznym napotkało sprzeciw związku pielęgniarek.",
-      "src_hash": "5d844a7a310d"
+      "text": "Strona partii podaje, że do 3 mld dolarów rocznie jest tracone z powodu fałszywych roszczeń i nadużyć w systemie Medicare. Peter Breadon z Grattan Institute powiedział, że przywoływana liczba z przeglądu z 2023 roku dotyczy niezgodności usługodawców z przepisami, a nie oszustw ze strony obywateli.",
+      "src_hash": "1221172c2f1c"
     },
     "nsw.other.lab.1": {
       "text": "Nie znaleziono w przejrzanych źródłach.",
       "src_hash": "4fe4db624290"
     },
     "nsw.other.lib.1": {
-      "text": "Nie znaleziono w przejrzanych źródłach.",
-      "src_hash": "4fe4db624290"
+      "text": "6 października 2026 roku lider opozycji Angus Taylor ogłosił plan migracyjny Koalicji, zakładający obniżenie netto migracji zagranicznej do 100 000 osób rocznie przez dwa lata, następnie do 130 000 w trzecim roku i 160 000 w czwartym. Plan zakłada także zmniejszenie liczby posiadaczy wiz czasowych o około 650 000 w ciągu czterech lat oraz utrzymanie limitu programu wykwalifikowanej migracji stałej na poziomie 185 000 miejsc rocznie.",
+      "src_hash": "cfa89a72d032"
+    },
+    "nsw.other.lib.2": {
+      "text": "Plan zlikwiduje Tymczasowe Wizy dla Absolwentów, przy czym wizy po ukończeniu studiów zostaną zachowane dla studentów doktoranckich, studentów kierunków medycznych, edukacyjnych i studentów uczelni regionalnych. Liczba rozpoczynających studia zagranicznych studentów zostanie ograniczona do 240 000, a przyjęcia w ramach programu humanitarnego zostaną zmniejszone o połowę, do 10 000 miejsc rocznie.",
+      "src_hash": "ae639463d83c"
+    },
+    "nsw.other.lib.3": {
+      "text": "Koalicja twierdzi, że współpracowała z Parlamentarnym Biurem Budżetowym i szacuje niewielki pozytywny wpływ na budżet, rzędu 260 mln dolarów w ciągu czterech lat. Pierwsza część planu z kwietnia 2026 roku proponowała uczynienie zgodności z australijskim Oświadczeniem o Wartościach warunkiem wizowym, utworzenie Listy Bezpiecznych Krajów oraz Rozszerzonego Centrum Koordynacji Kontroli.",
+      "src_hash": "95058ca78e5c"
     },
     "nsw.other.grn.1": {
-      "text": "Nie znaleziono w przejrzanych źródłach.",
-      "src_hash": "4fe4db624290"
+      "text": "Krajowy plan Zielonych dotyczący imigracji zakłada zwiększenie przyjęć w ramach programu humanitarnego do 50 000 miejsc rocznie oraz nieograniczony program prywatnego sponsorowania. Proponuje także zakończenie zatrzymań offshore oraz wprowadzenie 7-dniowego limitu zatrzymań imigracyjnych.",
+      "src_hash": "399a0388eff9"
+    },
+    "nsw.other.grn.2": {
+      "text": "Serwis SBS News (19 czerwca 2026) informuje, że Zieloni są jedyną główną partią, która nie proponuje ograniczenia łącznych liczb migracji. Partia odrzuca związek między migracją a mieszkalnictwem, wskazując zamiast tego na ochronę najemców, zwiększanie podaży mieszkań publicznych i dostępnych cenowo oraz opodatkowanie zamożnych inwestorów w nieruchomości.",
+      "src_hash": "7e0ba2d5cee3"
     },
     "nsw.other.on.1": {
       "text": "Starsza strona polityki NSW mówi, że Australijczycy powinni mieć pierwszeństwo przy wolnych miejscach pracy. Bez daty; imigracja to głównie sprawa federalna.",

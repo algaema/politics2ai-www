@@ -5,8 +5,8 @@
       "src_hash": "ba17a56f618e"
     },
     "sub": {
-      "text": "Labor, de coalitie van Liberalen en Nationals, de Groenen, One Nation. Elk punt heeft een genummerde bron; „niet gevonden” betekent dat de doorzochte bronnen het niet vermelden. Laatst bijgewerkt: 3 december 2026.",
-      "src_hash": "1cecdc1dc207"
+      "text": "Labor, Liberaal-Nationale Coalitie, Groenen, One Nation. Elk punt heeft een genummerde bron; “niet gevonden” betekent dat de doorzochte bronnen het niet vermeldden. Laatst bijgewerkt 12 dec 2026.",
+      "src_hash": "569cc5d32abe"
     },
     "cdLabel": {
       "text": "Aftellen naar de stemdag, zaterdag 13 maart 2027 (8:00 uur, zomertijd Oost-Australië)",
@@ -63,100 +63,112 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Programma Home Energy Saver van 557 mln $: zonnepanelen op het dak en thuisbatterijen voor huishoudens met een laag tot middeninkomen (begroting 2026-27).",
-      "src_hash": "71c2d8e59e50"
+      "text": "Het overzicht van de begroting van NSW 2026–27 vermeldt $480,0 miljoen aan renteloze leningen en $77,1 miljoen aan kortingen onder het programma Home Energy Saver. Ook vermeldt het $2,5 miljard aan voortgezette financiering via de Transmission Acceleration Facility, die 2,5 gigawatt netwerkcapaciteit tegen 2029 ondersteunt.",
+      "src_hash": "d1aa81a7045d"
     },
     "nsw.energy.lab.2": {
-      "text": "Gebruikt de aandelen van de staat in Ausgrid en Endeavour Energy voor langetermijnpensioenverplichtingen, als onderdeel van het schuldplan.",
-      "src_hash": "5212fd581b60"
+      "text": "Op 6 mei 2026 kondigde de regering-Minns (Labor) aan de Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026 in te dienen, waarmee de minister van Energie de projecten met de hoogste prioriteit voor hernieuwbare energie kan aanwijzen en prioriteit geven voor versnelde goedkeuring. In het bericht staat dat de wet milieu- of gemeenschapsbeoordelingen niet zal afschaffen.",
+      "src_hash": "6c7a3404f2a9"
     },
     "nsw.energy.lab.3": {
-      "text": "Minns zegt dat het plan van de coalitie particuliere investeringen verjaagt; de regering verwacht tegen 2035 circa 77 mld $ aan private investeringen in schone energie (beweringen van de regering).",
-      "src_hash": "66df5eaf5aba"
+      "text": "De regering stelt dat hernieuwbare energie ongeveer 36 procent van de jaarlijkse elektriciteitsvoorziening van NSW levert. Ook stelt zij dat de emissies van NSW zijn gedaald van 120,5 megaton in 2022–23 naar 106,2 megaton in 2023–24, een daling van 29,7 procent ten opzichte van het niveau van 2005.",
+      "src_hash": "e818bd5ee9b7"
     },
     "nsw.energy.lib.1": {
-      "text": "Aangekondigd op 24 juni 2026: de geplande 500 kV-leiding van Bayswater naar Walcha schrappen en de hernieuwbare-energiezone New England verkleinen. Sloane: «We wouldn't stop the REZ, but we would scale it back».",
-      "src_hash": "f6a6440d211f"
+      "text": "Een voorgesteld beleid van de NSW-oppositie zou de New England Renewable Energy Zone drastisch terugschroeven, volgens een rapport van juni 2026. De zone is een van de vijf aangewezen NSW-gebieden voor nieuwe wind- en zonneparken en is bedoeld om tot acht gigawatt te ondersteunen.",
+      "src_hash": "a3e003cf6ba6"
     },
     "nsw.energy.lib.2": {
-      "text": "Stedelijke zones voor hernieuwbare energie in Sydney, Newcastle en Wollongong, plus steun voor één zone in het verre westen of het binnenland.",
-      "src_hash": "a2737b6f77d5"
+      "text": "Het federale Coalitieplan, onder leiding van Angus Taylor, stelt dat een Coalitieregering de net-zero-verplichtingen zou schrappen en het kernenergieverbod zou opheffen. Ook wordt voorgesteld de brandstofreserves te verdubbelen naar 60 dagen en een Australian Fuel Security Facility van 800 miljoen dollar op te richten, dat meer dan 1 miljard liter nieuwe opslagcapaciteit ondersteunt.",
+      "src_hash": "5c05e56ba333"
     },
     "nsw.energy.lib.3": {
-      "text": "Netto nul in 2050: de Liberalen van NSW hielden het doel; de Nationals lieten het eind 2025 vallen.",
-      "src_hash": "da3c6904d8c7"
+      "text": "De federale Coalitie zegt de Australian Resources Exports and Jobs Protection Bill in te dienen, zodat kolen-, gas- en andere grondstoffenprojecten niet kunnen worden tegengehouden op grond van emissies die in het buitenland ontstaan. Ze koppelt dit aan de afwijzing door het High Court van het beroep van MACH Energy tegen de uitbreiding van de Mount Pleasant-kolenmijn in NSW.",
+      "src_hash": "3be9bad9c3a1"
     },
     "nsw.energy.grn.1": {
-      "text": "Publiek meerderheidsbelang in Ausgrid en andere netwerkeigenaren, en publiek meerderheidseigendom van nieuwe transmissie.",
-      "src_hash": "866a245dc7f0"
+      "text": "Het energiebeleid van de Greens NSW steunt wettelijk bindende doelen die in de loop van de tijd oplopen tot 100% van de in NSW opgewekte elektriciteit in 2030. Ook steunt het de verplichting dat alle NSW-overheidsinstanties 100% hernieuwbare energie inkopen.",
+      "src_hash": "c41604689474"
     },
     "nsw.energy.grn.2": {
-      "text": "Zonnepanelen en efficiëntieverbeteringen in alle sociale en gemeenschapswoningen; uitbreiding van energie-efficiëntie in huishoudens.",
-      "src_hash": "19db55ff927d"
+      "text": "De beleidsnota steunt verplichte minimumnormen voor energie-efficiëntie in huurwoningen, inclusief sociale en gemeenschappelijke woningen. Ze steunt ook een broeikasdrempel voor projecten met energiegerelateerde emissies boven 10.000 ton CO2e per jaar, waarbij efficiëntiemaatregelen vereist zijn met een terugverdientijd van vier jaar of minder.",
+      "src_hash": "913770bc21a8"
+    },
+    "nsw.energy.grn.3": {
+      "text": "In de beleidsnota staat dat de huidige energiemarkt diep gebrekkig is. Ze steunt het terugbrengen van belangrijke energiebedrijven in publiek bezit en, totdat dat gebeurt, het hervormen van de markt om manipulatie en overmatige prijzen te voorkomen.",
+      "src_hash": "83714c105510"
     },
     "nsw.energy.on.1": {
-      "text": "Newman zegt dat kolen en kernenergie onderdeel van de mix moeten zijn en dat hij een kerncentrale en afvalopslag in de regio zal ontvangen.",
-      "src_hash": "3317ef8c5b43"
+      "text": "Crikey meldt dat de partij heeft beloofd hernieuwbare energie te stoppen en Renewable Energy Zones af te schaffen ten gunste van kolen-, gas- en kernenergieopties. Haar kandidaat Stuart Bonds stelde zich bij de federale verkiezingen van mei 2025 kandidaat met meer kolen en gas, een einde aan uitgaven voor hernieuwbare energie en een terugtrekking uit het Akkoord van Parijs.",
+      "src_hash": "1fc15fdcc2e9"
     },
     "nsw.housing.lab.1": {
-      "text": "De regering staat revolverend garant voor maximaal 1 mld $ aan nieuwe woningprojecten en versnelt tot 15.000 marktwoningen in vijf jaar (begroting 2025-26).",
-      "src_hash": "67f7e4e7a90f"
+      "text": "Op 3 juni 2025 diende de regering-Minns van Labor het wetsvoorstel Community Housing Providers (Adoption of National Law) Amendment Bill 2025 in. Het zou een openbaar register van alle betaalbare woningen creëren en een nieuwe categorie Affordable Housing Managers invoeren, en ontwikkelaars verbieden een occupancy certificate te krijgen tenzij een geregistreerde beheerder is aangesteld.",
+      "src_hash": "51f37d9d0b33"
     },
     "nsw.housing.lab.2": {
-      "text": "NSW dreigt het doel van 377.000 woningen in 2029 uit het nationale woonakkoord te missen (AAP-bericht).",
-      "src_hash": "10c6f09b32a0"
+      "text": "In een mediabericht van juni 2026 staat dat de begroting van NSW 2026-27 een Modern Methods of Construction Innovation Facility financiert, met een tweefasige aanbesteding die over enkele weken open gaat. Ook worden 32,3 miljoen dollar over vier jaar genoemd om het systeem voor bouwvergunningen te moderniseren, en een subsidiepakket van 4 miljoen dollar dat op 29 juni opengaat.",
+      "src_hash": "935d102ae2ed"
+    },
+    "nsw.housing.lab.3": {
+      "text": "Hetzelfde bericht stelt dat het aantal woningvergunningen 13,5 procent hoger ligt dan in de voorgaande 12 maanden en dat planningsvergunningen 30 procent sneller worden verleend. Ook wordt verwezen naar een investering van 6,6 miljard dollar in 8.400 nieuwe sociale woningen en meer dan 79.300 woningen die momenteel in aanbouw zijn.",
+      "src_hash": "bc78a76fa4a8"
     },
     "nsw.housing.lib.1": {
-      "text": "Het woningaanbod vergroten door bureaucratie te verminderen en belastingen te verlagen (partijverklaring).",
-      "src_hash": "e58f49e850b9"
+      "text": "Liberalenleider Kellie Sloane zei dat een regering van de Coalition gemeenten de mogelijkheid zou geven om de laag- en middelhoogbouwhervormingen van Labor af te schaffen als zij in maart worden gekozen. Gemeenten zouden in plaats daarvan hun eigen masterplannen kunnen opstellen, mits die hetzelfde aantal woningen opleveren, en als geen alternatief plan wordt goedgekeurd, zouden de bestaande regels gelden.",
+      "src_hash": "4c23eea52ea6"
     },
     "nsw.housing.lib.2": {
-      "text": "De herbestemming van Camellia-Rosehill onmiddellijk hervatten (partijverklaring).",
-      "src_hash": "890c2dd1398e"
+      "text": "Sloane zei dat de Coalition de woningbouwdoelstellingen gelijk zou houden, en beschreef het huidige systeem als \"an adversarial planning system\".",
+      "src_hash": "c1232bdb06fd"
     },
     "nsw.housing.lib.3": {
-      "text": "Het schaduwportefeuille wonen en planning ging naar Chris Rath; een koerswijziging naar een «Yes In My Backyard»-aanpak werd gemeld.",
-      "src_hash": "bab34eabcd01"
+      "text": "Het beleid voor laag- en middelhoge bebouwing staat tweekappers, rijwoningen, stadswoningen en appartementen tot zes verdiepingen toe binnen 800 meter van 171 stadscentra en knooppunten van openbaar vervoer, en naar verwachting levert het over vijf jaar 112.000 woningen op. Zoals het nu is geformuleerd, staat het gemeenten niet toe het te overrulen.",
+      "src_hash": "6703b75a923b"
     },
     "nsw.housing.grn.1": {
-      "text": "Toezeggingspagina «100.000 nieuwe woningen» en «woonrevolutie»; details niet op te halen.",
-      "src_hash": "129d21f2e97f"
+      "text": "De Greens van NSW hebben via Kamerlid Jenny Leong een wetsvoorstel in het parlement ingediend dat een huurbevriezing van 12 maanden, huurcontracten van twee jaar met vaste huur en een permanent plafond van 2% per jaar voor huurverhogingen voorstelt. Ook zou er automatisch terugbetaling komen van verhogingen boven dat plafond sinds 30 juni 2026, en de Greens stellen dat de mediane huurder in de LGA van Sydney 7479 dollar zou besparen.",
+      "src_hash": "60cb7f3d2ae4"
     },
     "nsw.housing.grn.2": {
-      "text": "Steunt Housing First en meer openbare en sociale woningen tot 10% van alle woningen.",
-      "src_hash": "1546e1ef54fc"
+      "text": "Het beleidsprogramma van de Greens van NSW noemt als doelen inclusieve zonering voor minimaal 30% langdurig betaalbare woningen in alle nieuwe particuliere woningbouwprojecten, en huurprijzen die gereguleerd worden op maximaal 30% van het inkomen van een huurder. Ook noemt het dat de overheid zelf woningen bouwt voor een grootschalige uitrol van sociale huisvesting.",
+      "src_hash": "a3ae7777693b"
+    },
+    "nsw.housing.grn.3": {
+      "text": "Jenny Leongs Human Rights Bill 2025, in oktober ingediend, bevat een recht op passende huisvesting dat bescherming biedt tegen \"onrechtmatige of willekeurige uitzetting\" en tegen het afsluiten van essentiële nutsvoorzieningen. Het wetsvoorstel stond gepland voor debat begin maart.",
+      "src_hash": "049f1046b5e5"
     },
     "nsw.housing.on.1": {
-      "text": "Newman zegt dat de campagne draait om kosten van levensonderhoud, de woningcrisis en verwaarlozing van de regio's. Geen specifiek woonbeleid gevonden.",
-      "src_hash": "6250150917f6"
+      "text": "De ABC meldde op 5 juni 2026 dat buitenlandse eigenaren van woningen volgens het partijprogramma twee jaar zouden krijgen om hun woning te verkopen, anders zou de overheid het pand in beslag nemen. Pauline Hanson zei dat dit geldt voor houders van tijdelijke visa en buitenlandse burgers die in het buitenland wonen, niet voor permanente inwoners, en dat niet-burgers zouden worden uitgesloten van het kopen van toekomstig vastgoed.",
+      "src_hash": "4fda74c53f27"
     },
     "nsw.transport.lab.1": {
-      "text": "Spoorplan Zuidkust van 6,8 mld $ bij herverkiezing: elektrificatie van Kiama–Bomaderry; planning vanaf 2027, voltooiing midden tot eind jaren 2030.",
-      "src_hash": "94e1e634e74b"
+      "text": "Infrastructure NSW, dat onafhankelijk advies geeft aan de regering van NSW, publiceerde zijn State Infrastructure Strategy 2026-2046 met 52 aanbevelingen over zeven thema's, waaronder vervoer. Het beveelt gerichte investeringen aan in bus-, spoor-, metro- en lightrailnetwerken, en Infrastructure NSW zal naar verwachting in 2027 een uitvoeringsplan opstellen.",
+      "src_hash": "cec4a18388ab"
     },
     "nsw.transport.lib.1": {
-      "text": "De begrotingsreactie van de oppositie beweerde dat de kapitaaluitgaven voor vervoer reëel 23% dalen ten opzichte van 2024-25 (bewering van de oppositie).",
-      "src_hash": "0209fe794f3c"
+      "text": "Speakman zei dat de Coalition \"ruim voor de volgende verkiezingen\" aankondigingen zou doen. Hij zei niet hoe de projecten gefinancierd zouden worden en zei dat de partij \"een hele reeks\" opties zou onderzoeken.",
+      "src_hash": "05af624ed2a7"
     },
     "nsw.transport.lib.2": {
-      "text": "Geen specifieke vervoerstoezegging gevonden.",
-      "src_hash": "0647baab9ba2"
+      "text": "Speakman noemde als mogelijke financieringsopties value capture, publiek-private samenwerkingen, algemene middelen en asset recycling. Hij verdedigde asset recycling en zei dat het vermogen van de staat tegen de tijd dat de Coalition het ambt verliet met 50 procent was gegroeid, en hij zei niet welke activa hij zou overwegen te verkopen.",
+      "src_hash": "6306dc37fad8"
     },
     "nsw.transport.grn.1": {
-      "text": "Gratis openbaar vervoer in alle bussen, treinen en veerboten.",
-      "src_hash": "59a8309d01ae"
+      "text": "Tot de beleidsdoelen van de Greens behoren het stoppen met de aanleg van stadssnelwegen en het herbestemmen van die financiering naar infrastructuur voor actief en openbaar vervoer. Ook omvat het het uitfaseren van Public Private Partnership-constructies voor vervoersprojecten en het herinvoeren van stopgezette regionale spoordiensten.",
+      "src_hash": "43c2cedee174"
     },
     "nsw.transport.on.1": {
       "text": "Geen vervoersbeleid gevonden.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "Schuldverminderingsplan: nog eens 11 mld $ minder brutoschuld in het komende decennium zonder privatisering, bij herverkiezing wettelijk vastgelegd.",
-      "src_hash": "8c5e36df1825"
+      "text": "De begrotingssite van de regering van New South Wales vermeldt een stijging van de gezondheidszorgfinanciering met $10,3 miljard, $9,2 miljard voor scholen en een verhoging van 50% in de financiering van eerstelijnsdiensten voor huiselijk geweld en gezinsgeweld. Een persbericht van de regering noemt ook $11,9 miljard voor het bouwen en upgraden van ziekenhuizen en een infrastructuurprogramma van $116,7 miljard.",
+      "src_hash": "36c7d8791246"
     },
     "nsw.budget.lab.2": {
-      "text": "De begroting 2025-26 voorspelde een brutoschuld van 178,8 mld $ in juni 2026.",
-      "src_hash": "fab7ce07cd3e"
+      "text": "Een pakket voor betaalbaar vervoer van 12 maanden bedraagt in totaal $561,4 miljoen, inclusief een wekelijkse tolplafond van $50 (omlaag van $60) en een korting van $100 op de registratie van particuliere voertuigen. PwC meldt dat de begroting geen wijzigingen aanbrengt in de loonbelastingtarieven of -drempels, die op 5,45 procent en $1,2 miljoen blijven staan.",
+      "src_hash": "6d51e8241746"
     },
     "nsw.budget.lib.1": {
       "text": "Zegt dat de belastingen met 30% zijn gestegen en dat vorig boekjaar 6.200 bedrijven zijn gesloten (bewering van de partij).",
@@ -187,40 +199,68 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "De politie werd de best betaalde van het land; de verhoging werd betaald met een hervorming van de politieverzekering; 4.296 aanmeldingen bij de NSW-politie.",
-      "src_hash": "1571ee18eab9"
+      "text": "De begroting van New South Wales voor 2026–27, gepresenteerd door schatkistmeester Daniel Mookhey op 23 juni 2026, omvat een stijging van de gezondheidszorgfinanciering met $10,3 miljard en $9,2 miljard voor scholen. Ook omvat zij een verhoging van 50% in de financiering van eerstelijnsdiensten voor huiselijk geweld en gezinsgeweld.",
+      "src_hash": "459f653bc5c2"
     },
     "nsw.services.lab.2": {
-      "text": "Zorg op ziekenhuisniveau thuis voor circa 76.000 patiënten per jaar bij herverkiezing.",
-      "src_hash": "d5529b126f03"
+      "text": "Een samenvatting van overheidsmediaberichten noemt 11,9 miljard dollar om ziekenhuizen te bouwen en te moderniseren, 400 miljoen dollar voor ziekenhuisapparatuur en -voorzieningen, en 71,7 miljoen dollar voor de Isolated Patients Travel and Accommodation Assistance Scheme. Ook worden 112,3 miljoen dollar voor geestelijke gezondheidszorg, 126,2 miljoen dollar voor de NSW Police Force en de NSW Crime Commission genoemd, en 49 nieuwe openbare kleuterscholen.",
+      "src_hash": "2894c6474095"
     },
     "nsw.services.lab.3": {
-      "text": "10,3 mld $ voor gezondheidszorg in vier jaar met de federale regering en 9.000 extra zorgmedewerkers.",
-      "src_hash": "515abf8af835"
+      "text": "Premier Chris Minns kondigde een vierde jaarlijkse klas aan bij de politieacademie in Goulburn om de politiewerving met 30% te verhogen. Politieminister Yasmin Catley zei dat een overeenkomst met NSW Health over oproepen voor geestelijke gezondheidszorg per 19 mei 2026 \"heel dicht bij ondertekening\" was.",
+      "src_hash": "e76c7f43a158"
     },
     "nsw.services.lib.1": {
-      "text": "Mark Speakman heeft het schaduwportefeuille onderwijs. Geen specifiek beleid over politie, gezondheidszorg of onderwijs gevonden.",
-      "src_hash": "4b34ab7255e8"
+      "text": "Kellie Sloane, leider van de NSW Liberals, beloofde na de verkiezingen van maart wetgeving in te voeren die politieagenten die achtervolgingen uitvoeren bredere bescherming biedt tegen strafrechtelijke en civielrechtelijke aansprakelijkheid. Dit zou alleen gelden als de agenten eerlijk, rechtmatig en zonder nalatigheid hebben gehandeld.",
+      "src_hash": "5313533aaccf"
+    },
+    "nsw.services.lib.2": {
+      "text": "Mevrouw Sloane zei dat eventuele toepasselijke civielrechtelijke aansprakelijkheid zou overgaan op de staat, zodat gewonde partijen nog steeds schadevergoeding kunnen vorderen. Zij zei dat de bescherming zich zou kunnen uitstrekken tot \"alle taken\", waaronder tasers, en zou worden gemodelleerd naar regelingen in de Northern Territory en Zuid-Australië.",
+      "src_hash": "a3c381f43b77"
+    },
+    "nsw.services.lib.3": {
+      "text": "De minister van Politie van NSW, Yasmin Catley, zei dat er meer details nodig waren en dat NSW politieagenten al volledige bescherming biedt tegen civielrechtelijke aansprakelijkheid. Het jaarverslag van de politie van NSW over 2025-26 toonde aan dat het korps op 30 juni 2.704 agenten onder de toegestane sterkte zat.",
+      "src_hash": "c845068bbfa9"
     },
     "nsw.services.grn.1": {
-      "text": "Het loonplafond afschaffen; openbare scholen «echt gratis».",
-      "src_hash": "dcd78a2cca43"
+      "text": "Het gezondheidsbeleid van de Greens NSW streeft naar door de overheid gefinancierde klinieken die eerstelijns-, gespecialistische en aanvullende gezondheidszorg bieden zonder eigen bijdragen. Ook streeft het ernaar de eigen bijdragen voor geneesmiddelen op de Pharmaceutical Benefits Scheme af te schaffen en alle vaccins die in het Australian Immunisation Handbook worden aanbevolen gratis te maken.",
+      "src_hash": "93ac47b6b46a"
+    },
+    "nsw.services.grn.2": {
+      "text": "Het onderwijsbeleid van de Greens NSW streeft ernaar alle openbare scholen te financieren tot minstens 100% van de Schooling Resource Standard, plus behoeftegerichte toeslagen. Ook stelt het voor twee jaar gratis openbaar voorschools onderwijs aan te bieden aan alle kinderen, en 100% van de financiering voor openbaar beroepsonderwijs en opleiding naar TAFE te laten gaan.",
+      "src_hash": "8eed6bd644a6"
+    },
+    "nsw.services.grn.3": {
+      "text": "Het gezondheidsbeleid van de Greens NSW stelt dat tandheelkundige en geestelijke gezondheidszorg beschikbaar moeten zijn zonder eigen bijdragen. Ook stelt het voor overheidssubsidies voor particuliere ziektekostenverzekeringen om te buigen naar het openbare gezondheidssysteem.",
+      "src_hash": "95d00bdff967"
     },
     "nsw.services.on.1": {
-      "text": "De aanstellingsstop in de publieke sector kreeg verzet van de verpleegkundigenbond.",
-      "src_hash": "5d844a7a310d"
+      "text": "Op de website van de partij staat dat jaarlijks tot 3 miljard dollar verloren gaat aan frauduleuze claims en misbruik van Medicare. Peter Breadon van het Grattan Institute zei dat het genoemde cijfer uit de beoordeling van 2023 betrekking heeft op niet-naleving door zorgaanbieders, niet op fraude door het publiek.",
+      "src_hash": "1221172c2f1c"
     },
     "nsw.other.lab.1": {
       "text": "Niet gevonden in de doorzochte bronnen.",
       "src_hash": "4fe4db624290"
     },
     "nsw.other.lib.1": {
-      "text": "Niet gevonden in de doorzochte bronnen.",
-      "src_hash": "4fe4db624290"
+      "text": "Op 6 oktober 2026 kondigde oppositieleider Angus Taylor een migratieplan van de Coalitie aan om de netto migratie naar Australië terug te brengen tot 100.000 per jaar gedurende twee jaar, daarna 130.000 in het derde jaar en 160.000 in het vierde jaar. Ook zou het aantal tijdelijke visumhouders in vier jaar met ongeveer 650.000 worden verminderd, en het permanente vaardigheidsprogramma zou op 185.000 plaatsen per jaar gemaximeerd blijven.",
+      "src_hash": "cfa89a72d032"
+    },
+    "nsw.other.lib.2": {
+      "text": "Het plan zou de Temporary Graduate Visa afschaffen, waarbij postinschrijvingsvisa behouden blijven voor studenten van promotie-, gezondheids-, onderwijs- en regionale universitaire opleidingen. Het aantal nieuwe internationale studenten zou worden teruggebracht tot 240.000, en de humanitaire instroom zou worden gehalveerd tot 10.000 plaatsen per jaar.",
+      "src_hash": "ae639463d83c"
+    },
+    "nsw.other.lib.3": {
+      "text": "De Coalitie zegt samen te hebben gewerkt met het Parliamentary Budget Office en schat een klein positief begrotingseffect van ongeveer 260 miljoen dollar over vier jaar. Een eerste onderdeel van april 2026 stelde voor dat naleving van de Australian Values Statement een voorwaarde voor een visum wordt, plus een Safe Country List en een Enhanced Screening Coordination Centre.",
+      "src_hash": "95058ca78e5c"
     },
     "nsw.other.grn.1": {
-      "text": "Niet gevonden in de doorzochte bronnen.",
-      "src_hash": "4fe4db624290"
+      "text": "Het nationale migratieplan van de Greens stelt voor om de humanitaire opvang uit te breiden naar 50.000 plaatsen per jaar, plus een programma voor particuliere sponsoring zonder plafond. Ook stelt het voor om offshore detentie te beëindigen en een maximum van 7 dagen voor migratiedetentie in te voeren.",
+      "src_hash": "399a0388eff9"
+    },
+    "nsw.other.grn.2": {
+      "text": "SBS News (19 juni 2026) meldt dat de Greens de enige grote partij zijn die geen verlaging van het totale migratiecijfer voorstelt. Volgens het bericht wijzen zij een verband tussen migratie en huisvesting af en wijzen zij in plaats daarvan op bescherming van huurders, het aanbod van openbare en betaalbare woningen, en belasting op vermogende vastgoedbeleggers.",
+      "src_hash": "7e0ba2d5cee3"
     },
     "nsw.other.on.1": {
       "text": "Een oudere beleidspagina voor NSW zegt dat Australiërs voorrang moeten krijgen bij vacatures. Geen datum; immigratie is vooral een federale kwestie.",

@@ -107,10 +107,11 @@ def test_apply_refuses_foreign_existing_or_odd_sources(bad):
 def test_plan_cadence_manual_runs_and_kill_switch():
     D = datetime.date
     cfgs = {'nsw': {'election_date': '2027-03-13'}, 'qld': {'election_date': '2028-10-28'}}
-    assert cadence('2027-03-13', D(2027, 3, 13)) == cadence('2027-03-13', D(2027, 2, 27)) == 'daily'
+    assert cadence('2027-03-13', D(2027, 3, 13)) == cadence('2027-03-13', D(2027, 2, 27)) == 'weekly'     # no daily tier
     assert cadence('2027-03-13', D(2027, 2, 26)) == cadence('2027-03-13', D(2026, 12, 12)) == 'weekly'
     assert cadence('2027-03-13', D(2026, 12, 11)) == cadence('2027-03-13', D(2027, 3, 14)) == 'monthly'
-    assert plan(cfgs, 'schedule', D(2027, 3, 3)) == ['nsw']                 # Wednesday, NSW daily
+    assert plan(cfgs, 'schedule', D(2027, 3, 3)) == []                      # Wednesday: NSW is weekly now, not daily
+    assert plan(cfgs, 'schedule', D(2027, 3, 8)) == ['nsw']                 # the last Monday before polling day
     assert plan(cfgs, 'schedule', D(2027, 1, 11)) == ['nsw']                # second Monday: NSW weekly, QLD not
     assert plan(cfgs, 'schedule', D(2027, 1, 4)) == ['nsw', 'qld']          # first Monday: QLD monthly too
     assert plan(cfgs, 'schedule', D(2027, 1, 5)) == []
@@ -121,7 +122,7 @@ def test_plan_cadence_manual_runs_and_kill_switch():
     with pytest.raises(SystemExit):
         plan(cfgs, 'workflow_dispatch', D(2027, 1, 5), only='nope')
     assert count({'qld': cfgs['qld']}, D(2027, 1, 1), 365) == {'qld': 12}
-    assert count({'nsw': cfgs['nsw']}, D(2027, 2, 27), 15) == {'nsw': 15}
+    assert count({'nsw': cfgs['nsw']}, D(2027, 2, 27), 15) == {'nsw': 2}     # Mondays 1 and 8 March
 
 
 def test_one_nation_party_id_is_not_a_boolean():

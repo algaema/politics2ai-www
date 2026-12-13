@@ -4,9 +4,9 @@ python -m pipeline.plan --event schedule|workflow_dispatch [--only qld] [--pause
 python -m pipeline.plan --count 365 [--today ...]   # how many scheduled runs each election gets over that many days
 
 Cadence comes from each election's election_date (Melbourne time):
-  14 days or less before polling day (and polling day itself)   every day
-  3 months (91 days) or less before                            weekly, on Mondays
-  otherwise, and after the election until the config moves on  monthly, on the first Monday of the month
+  3 months (91 days) or less before polling day (and the day itself)  weekly, on Mondays
+  otherwise, and after the election until the config moves on         monthly, on the first Monday of the month
+There is no daily tier (removed 13 Dec 2026).
 The schedule fires every day; this decides who runs. A manual run (workflow_dispatch) can name one election or "all",
 whatever its cadence. The kill switch is the RESEARCH_PAUSE repository variable: "all" stops every run, otherwise it
 lists election ids (comma or space separated) to skip. It applies to manual runs too.
@@ -21,15 +21,12 @@ from zoneinfo import ZoneInfo
 from .config import load_yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-DAILY_DAYS = 14
 WEEKLY_DAYS = 91
 MONDAY = 0
 
 
 def cadence(election_date, today):
     days = (datetime.date.fromisoformat(election_date) - today).days
-    if 0 <= days <= DAILY_DAYS:
-        return 'daily'
     if 0 <= days <= WEEKLY_DAYS:
         return 'weekly'
     return 'monthly'
@@ -37,7 +34,7 @@ def cadence(election_date, today):
 
 def due(election_date, today):
     c = cadence(election_date, today)
-    return c == 'daily' or (today.weekday() == MONDAY and (c == 'weekly' or today.day <= 7))
+    return today.weekday() == MONDAY and (c == 'weekly' or today.day <= 7)
 
 
 def plan(configs, event, today, only='', pause=''):
