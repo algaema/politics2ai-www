@@ -19,6 +19,8 @@ Answer with exactly one verdict:
 - wrong_party: the bullet is mainly about another party, or mixes in another party's statements, rather than the named party's own policy, statements or actions.
 - wrong_period: the bullet's period label does not fit what it describes. "before" means the policy or statement was made before the term began; "since" means during the current term.
 - not_neutral: it ranks, praises, criticises, or uses loaded words, or states a party's claim as established fact.
+The named party includes the government it leads (its decisions, budgets and programs) and, in a state election, the
+same party's federal policy if the bullet says plainly that it is federal. Other parties' policies are wrong_party.
 A party's own claim must be worded as a claim ("says", "promises"), a government decision may be stated as fact.
 Reply with JSON only: {"verdict": "...", "reason": "one short sentence"}"""
 
