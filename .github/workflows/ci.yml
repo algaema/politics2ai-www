@@ -35,6 +35,8 @@ jobs:
         run: npm run validate && npm run content && npm test && npm run typecheck
       - name: Pipeline tests (fake model, no network, no keys)
         run: python3 -m pip install -r pipeline/requirements-test.txt && python3 -m pytest -q pipeline
+      - name: Balance and wording across parties (report only, never fails)
+        run: python3 -m pipeline.balance --all >> "$GITHUB_STEP_SUMMARY" || echo "::warning::balance check failed"
       - name: Render manifests
         run: kubectl kustomize deploy/base > /dev/null
       - name: Build image

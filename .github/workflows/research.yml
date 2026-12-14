@@ -84,6 +84,9 @@ jobs:
           # Translate what is new or changed (pipeline/translate.py). If it fails, those items stay in English.
           python -m pipeline.translate --election "$ELECTION" --from out --out out \
             || echo "::warning::translation failed for $ELECTION: new text stays in English until the next run"
+          # Balance and wording across parties (pipeline/balance.py): signals for the reviewer, never a failure.
+          python -m pipeline.balance --election "$ELECTION" --data "out/$ELECTION.json" >> out/report.md \
+            || echo "::warning::balance check failed for $ELECTION"
           cat out/report.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with: {name: "research-${{ matrix.election }}", path: out/, retention-days: 14}
