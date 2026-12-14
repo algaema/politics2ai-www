@@ -5,8 +5,8 @@
       "src_hash": "ba17a56f618e"
     },
     "sub": {
-      "text": "Labor, Liberal-National Coalition, Greens, One Nation. Mỗi nội dung đều có nguồn được đánh số; “không tìm thấy” nghĩa là các nguồn đã tìm kiếm không nêu nội dung đó. Cập nhật lần cuối: 12/12/2026.",
-      "src_hash": "569cc5d32abe"
+      "text": "Lao động, Liên minh Tự do–Quốc gia, Xanh, One Nation. Mỗi điểm đều có nguồn được đánh số; “không tìm thấy” nghĩa là các nguồn đã tra cứu không nêu nội dung đó. Cập nhật lần cuối ngày 14 tháng 12 năm 2026.",
+      "src_hash": "92efc804c05c"
     },
     "cdLabel": {
       "text": "Đếm ngược đến ngày bỏ phiếu, thứ Bảy 13 tháng 3 năm 2027 (8:00 sáng, giờ mùa hè miền Đông Úc)",
@@ -63,88 +63,80 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Tổng quan Ngân sách NSW 2026–27 liệt kê 480,0 triệu đô la khoản vay không lãi suất và 77,1 triệu đô la khoản giảm giá theo chương trình Home Energy Saver. Ngân sách cũng liệt kê 2,5 tỷ đô la tiếp tục tài trợ qua Transmission Acceleration Facility, hỗ trợ 2,5 gigawatt công suất lưới điện vào năm 2029.",
-      "src_hash": "d1aa81a7045d"
+      "text": "Tổng quan Ngân sách NSW 2026–27 liệt kê 480,0 triệu đô la khoản vay không lãi suất và 77,1 triệu đô la giảm giá theo chương trình Home Energy Saver, cùng 2,5 tỷ đô la tài trợ tiếp tục qua Transmission Acceleration Facility. Tổng quan cũng nêu rằng Electricity Infrastructure Roadmap hỗ trợ tối đa 77,0 tỷ đô la đầu tư tư nhân.",
+      "src_hash": "981e4740ad8b"
     },
     "nsw.energy.lab.2": {
-      "text": "Ngày 6/5/2026, Chính phủ Lao động Minns cho biết sẽ đệ trình Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026, cho phép Bộ trưởng Năng lượng xác định và ưu tiên các dự án năng lượng tái tạo có mức ưu tiên cao nhất để được phê duyệt được tinh giản. Thông cáo nêu rằng luật này sẽ không loại bỏ các yêu cầu đánh giá về môi trường hoặc cộng đồng.",
-      "src_hash": "6c7a3404f2a9"
-    },
-    "nsw.energy.lab.3": {
-      "text": "Chính phủ cho biết năng lượng tái tạo chiếm khoảng 36 phần trăm nguồn cung điện hằng năm của NSW. Chính phủ cũng cho biết lượng phát thải của NSW giảm từ 120,5 triệu tấn năm 2022–23 xuống 106,2 triệu tấn năm 2023–24, tức giảm 29,7 phần trăm so với mức năm 2005.",
-      "src_hash": "e818bd5ee9b7"
+      "text": "Ngày 6 tháng 5 năm 2026, Chính phủ NSW đã trình Dự luật Sửa đổi Luật Năng lượng (Ưu tiên Năng lượng Tái tạo) 2026, theo đó Bộ trưởng Năng lượng có thể xác định và ưu tiên các dự án năng lượng tái tạo có mức ưu tiên cao nhất để được phê duyệt sắp xếp hợp lý. Chính phủ cho biết dự luật không loại bỏ các yêu cầu đánh giá về môi trường hoặc cộng đồng.",
+      "src_hash": "e5c091de93b3"
     },
     "nsw.energy.lib.1": {
-      "text": "Theo một báo cáo tháng 6/2026, một chính sách đề xuất của phe đối lập NSW sẽ cắt giảm mạnh Khu vực Năng lượng Tái tạo New England. Khu vực này là một trong năm khu vực đã được công bố tại NSW dành cho các trang trại điện gió và điện mặt trời mới, và được thiết kế để hỗ trợ tới 8 gigawatt.",
-      "src_hash": "a3e003cf6ba6"
+      "text": "Kế hoạch năng lượng tám điểm của Liên minh liên bang, được ABC đưa tin ngày 23 tháng 9 năm 2026, sẽ thu hồi bốn vùng điện gió ngoài khơi, bao gồm Hunter và Illawarra. Kế hoạch cũng sẽ bãi bỏ Climate Change Act 2022, cơ chế bảo vệ (safeguard mechanism) và New Vehicle Efficiency Standard.",
+      "src_hash": "84a37dc85ac3"
     },
     "nsw.energy.lib.2": {
-      "text": "Kế hoạch liên bang của Liên minh do lãnh đạo Angus Taylor đưa ra cho biết một chính phủ Liên minh sẽ hủy bỏ các yêu cầu về mục tiêu net zero và dỡ bỏ lệnh cấm điện hạt nhân. Kế hoạch cũng đề xuất nâng gấp đôi dự trữ nhiên liệu lên 60 ngày và Australian Fuel Security Facility trị giá 800 triệu đô la, hỗ trợ hơn 1 tỷ lít dung lượng lưu trữ mới.",
-      "src_hash": "5c05e56ba333"
-    },
-    "nsw.energy.lib.3": {
-      "text": "Liên minh liên bang cho biết sẽ đưa ra Dự luật Bảo vệ việc xuất khẩu và việc làm tài nguyên Australia (Australian Resources Exports and Jobs Protection Bill), nhằm bảo đảm các dự án than, khí đốt và tài nguyên khác không thể bị ngăn chặn với lý do phát thải xảy ra ở nước ngoài. Đảng này liên kết việc đó với quyết định bác đơn kháng cáo của MACH Energy của Tòa án Tối cao (High Court) liên quan đến việc mở rộng mỏ than Mount Pleasant ở NSW.",
-      "src_hash": "3be9bad9c3a1"
+      "text": "Kế hoạch được công bố của Liên minh Liên bang cho biết họ sẽ dỡ bỏ lệnh cấm điện hạt nhân và đưa ra luật trong vòng 30 ngày sau khi đắc cử. Kế hoạch nói rằng họ sẽ ủng hộ than đá, khí đốt, thủy điện, điện hạt nhân, pin lưu trữ và năng lượng tái tạo \"ở đúng nơi\".",
+      "src_hash": "eadea7880542"
     },
     "nsw.energy.grn.1": {
       "text": "Chính sách năng lượng của Đảng Xanh NSW ủng hộ các mục tiêu ràng buộc theo luật, tăng dần theo thời gian đến mức 100% điện được sản xuất tại NSW vào năm 2030. Chính sách cũng ủng hộ yêu cầu tất cả các cơ quan chính phủ NSW mua 100% năng lượng tái tạo.",
       "src_hash": "c41604689474"
     },
     "nsw.energy.grn.2": {
-      "text": "Chính sách ủng hộ các tiêu chuẩn hiệu quả năng lượng tối thiểu bắt buộc đối với nhà ở cho thuê, bao gồm nhà ở công và nhà ở cộng đồng. Chính sách cũng ủng hộ một ngưỡng kích hoạt về khí nhà kính đối với các dự án có phát thải liên quan đến năng lượng vượt quá 10.000 tấn CO2e mỗi năm, yêu cầu các biện pháp nâng cao hiệu quả có thời gian hoàn vốn bốn năm hoặc ngắn hơn.",
-      "src_hash": "913770bc21a8"
+      "text": "Chính sách nêu rằng việc đốt nhiên liệu hóa thạch hoặc gỗ từ rừng già \"phải nhanh chóng được loại bỏ dần\". Chính sách cũng ủng hộ việc xóa bỏ các khoản trợ cấp trực tiếp và gián tiếp cho nhiên liệu hóa thạch.",
+      "src_hash": "940b5713a24c"
     },
     "nsw.energy.grn.3": {
-      "text": "Chính sách nêu rằng thị trường năng lượng hiện nay có khiếm khuyết nghiêm trọng. Chính sách ủng hộ việc đưa các tài sản năng lượng chủ chốt trở lại sở hữu công và, trong khi chờ đợi, cải cách thị trường để ngăn chặn việc thao túng và giá cả quá cao.",
-      "src_hash": "83714c105510"
+      "text": "Chính sách ủng hộ các tiêu chuẩn hiệu quả năng lượng tối thiểu bắt buộc đối với nhà cho thuê, bao gồm nhà ở công và nhà ở cộng đồng. Chính sách cũng ủng hộ việc đạt phát thải ròng bằng không đối với mọi công trình mới và công trình được cải tạo đáng kể vào năm 2035.",
+      "src_hash": "02f74ab6c5da"
     },
     "nsw.energy.on.1": {
-      "text": "Crikey đưa tin đảng này đã hứa sẽ ngừng các dự án năng lượng tái tạo và xóa bỏ các Khu vực Năng lượng Tái tạo (Renewable Energy Zones), thay vào đó ưu tiên các phương án than, khí đốt và năng lượng hạt nhân. Ứng viên của đảng là Stuart Bonds đã tranh cử trong cuộc bầu cử liên bang tháng 5 năm 2025 với các cam kết tăng than và khí đốt, chấm dứt chi tiêu cho năng lượng tái tạo và rút khỏi Hiệp định Paris.",
-      "src_hash": "1fc15fdcc2e9"
+      "text": "Ngày 28 tháng 8 năm 2026, lãnh đạo One Nation tại NSW Mike Newman cho biết đảng này sẽ đảo ngược lệnh cấm khai thác uranium, đầu tư vào điện than và điện hạt nhân, đồng thời từ bỏ các khu vực năng lượng tái tạo của bang. Ông nói kế hoạch đóng cửa nhà máy điện than Eraring là \"tự sát kinh tế\".",
+      "src_hash": "d28e66b467d3"
+    },
+    "nsw.energy.on.2": {
+      "text": "Ông Newman cho biết ông sẵn lòng đặt một nhà máy điện hạt nhân và một bãi chôn lấp chất thải hạt nhân tại Hunter, với điều kiện có tham vấn cộng đồng. Ông nói than đá và điện hạt nhân nên là một phần trong cơ cấu năng lượng tương lai của tiểu bang.",
+      "src_hash": "047ae7559f6e"
     },
     "nsw.housing.lab.1": {
-      "text": "Ngày 3 tháng 6 năm 2025, Chính phủ Lao động Minns đã đưa ra Dự luật Sửa đổi Các nhà cung cấp nhà ở cộng đồng (Áp dụng Luật Quốc gia) 2025 (Community Housing Providers (Adoption of National Law) Amendment Bill 2025). Dự luật sẽ thiết lập một sổ đăng ký công khai về tất cả các căn nhà giá cả phải chăng và một loại hình mới là Người quản lý nhà ở giá cả phải chăng, đồng thời cấm các chủ đầu tư nhận giấy chứng nhận cho phép sử dụng nếu chưa bổ nhiệm một người quản lý đã đăng ký.",
-      "src_hash": "51f37d9d0b33"
+      "text": "Chính phủ Lao động Minns đã đệ trình Dự luật sửa đổi Community Housing Providers (Adoption of National Law) Amendment Bill 2025 vào ngày 3 tháng 6 năm 2025. Dự luật sẽ tạo ra một sổ đăng ký công khai về tất cả nhà ở giá cả phải chăng, thiết lập một loại hình mới gọi là Affordable Housing Managers (Người quản lý nhà ở giá cả phải chăng), và cấm các chủ đầu tư nhận giấy chứng nhận đưa vào sử dụng trừ khi đã chỉ định một người quản lý đã đăng ký.",
+      "src_hash": "f6594a3fc412"
     },
     "nsw.housing.lab.2": {
-      "text": "Một thông cáo báo chí tháng 6 năm 2026 cho biết Ngân sách NSW 2026-27 sẽ tài trợ cho một Cơ sở Đổi mới Phương pháp Xây dựng Hiện đại, với đợt đấu thầu hai giai đoạn dự kiến mở trong những tuần tới. Thông cáo cũng nêu khoản 32,3 triệu đô la trong bốn năm để hiện đại hóa hệ thống phê duyệt xây dựng và một gói tài trợ 4 triệu đô la mở vào ngày 29 tháng 6.",
-      "src_hash": "935d102ae2ed"
+      "text": "Ngân sách NSW 2026-27, được công bố ngày 23 tháng 6 năm 2026, bao gồm Modern Methods of Construction Innovation Facility (Cơ sở đổi mới phương pháp xây dựng hiện đại) dành cho nhà ở tiền chế và nhà ở lắp ghép, cùng 32,3 triệu đô la trong bốn năm để hiện đại hóa hệ thống phê duyệt xây dựng. Ngân sách cũng bao gồm 4 triệu đô la cho Housing Innovation in Construction Fund (Quỹ đổi mới nhà ở trong xây dựng) và chương trình Housing Innovation Network Grants Program (Chương trình tài trợ mạng lưới đổi mới nhà ở), mở đăng ký từ ngày 29 tháng 6.",
+      "src_hash": "49fb21a265ea"
     },
     "nsw.housing.lab.3": {
-      "text": "Cùng thông cáo cho biết số phê duyệt nhà ở tăng 13,5% so với 12 tháng trước đó và việc phê duyệt quy hoạch nhanh hơn 30%. Thông cáo cũng viện dẫn khoản đầu tư 6,6 tỷ đô la cho 8.400 căn nhà xã hội mới và hơn 79.300 căn nhà hiện đang được xây dựng.",
-      "src_hash": "bc78a76fa4a8"
+      "text": "Từ ngày 1 tháng 7 năm 2026, thuế phụ thu 9% đối với người mua nước ngoài sẽ được miễn cho các khoản đầu tư vào nhà cho thuê được xây dựng để cho thuê và nhà hưu trí có trên 50 căn. Thông cáo của Chính phủ cho biết số giấy phép nhà ở được cấp đã tăng 13,5% trong năm qua, và nêu khoản đầu tư 6,6 tỷ đô la vào 8.400 căn nhà ở xã hội mới.",
+      "src_hash": "f7157ad38279"
     },
     "nsw.housing.lib.1": {
-      "text": "Lãnh đạo Đảng Tự do Kellie Sloane cho biết chính phủ Liên minh, nếu được bầu vào tháng 3, sẽ cho phép các hội đồng địa phương hủy bỏ các cải cách nhà ở tầm thấp và tầm trung của Đảng Lao động. Thay vào đó, các hội đồng có thể tự lập quy hoạch tổng thể riêng nếu các quy hoạch này tạo ra cùng số lượng nhà ở, và nếu không có quy hoạch thay thế nào được phê duyệt thì các thiết lập hiện hành sẽ được áp dụng.",
-      "src_hash": "4c23eea52ea6"
+      "text": "Lãnh đạo Đảng Tự do NSW Kellie Sloane công bố rằng nếu được bầu vào tháng 3, chính phủ Liên minh sẽ trao cho chính quyền địa phương quyền bãi bỏ các cải cách nhà ở tầng thấp và tầng trung của Đảng Lao động. Các cải cách này cho phép xây dựng các tòa nhà cao tối đa sáu tầng trong vòng 800 mét quanh 171 trung tâm thị trấn và đầu mối giao thông, và dự kiến tạo ra 112.000 căn nhà trong vòng năm năm.",
+      "src_hash": "d6f5c0cf6a27"
     },
     "nsw.housing.lib.2": {
-      "text": "Sloane cho biết Liên minh sẽ giữ nguyên các mục tiêu nhà ở, và mô tả hệ thống hiện nay là \"một hệ thống quy hoạch đối đầu\".",
-      "src_hash": "c1232bdb06fd"
+      "text": "Theo chính sách này, các mục tiêu nhà ở sẽ được giữ nguyên. Chính quyền địa phương có thể lập quy hoạch tổng thể riêng nếu chứng minh được rằng các quy hoạch đó sẽ tạo ra cùng số lượng nhà ở; nếu không có quy hoạch thay thế nào được phê duyệt, các thiết lập hiện hành sẽ được áp dụng.",
+      "src_hash": "aa14ebc035c0"
     },
     "nsw.housing.lib.3": {
-      "text": "Chính sách nhà ở tầm thấp và tầm trung cho phép xây nhà song lập, nhà liền kề, nhà phố và căn hộ cao tới sáu tầng trong vòng 800 mét quanh 171 trung tâm đô thị và đầu mối giao thông, và dự kiến tạo ra 112.000 căn nhà trong năm năm. Theo văn bản hiện hành, chính sách này không cho phép hội đồng địa phương ghi đè lên nó.",
-      "src_hash": "6703b75a923b"
+      "text": "Sloane nói rằng các cải cách hiện tại đã tạo ra \"một hệ thống quy hoạch đối đầu\". Bài viết lưu ý rằng, không giống một số thay đổi quy hoạch khác của Đảng Lao động, các quy định hiện hành về nhà ở tầng thấp và tầng trung không cho phép chính quyền địa phương ghi đè chính sách này.",
+      "src_hash": "d09619e3ac6c"
     },
     "nsw.housing.grn.1": {
-      "text": "Đảng Xanh NSW, thông qua nghị sĩ Jenny Leong, đã trình lên Quốc hội một dự luật đề xuất đóng băng tiền thuê nhà trong 12 tháng, các hợp đồng thuê cố định hai năm và giới hạn vĩnh viễn 2% đối với mức tăng tiền thuê hằng năm. Dự luật cũng sẽ tự động hoàn trả tiền chênh lệch đối với các mức tăng vượt mức này kể từ ngày 30 tháng 6 năm 2026, và Đảng Xanh cho rằng người thuê nhà trung vị tại LGA Sydney sẽ tiết kiệm được 7.479 đô la.",
-      "src_hash": "60cb7f3d2ae4"
+      "text": "Kế hoạch về tiền thuê nhà cho cuộc bầu cử năm 2027 của Đảng Xanh đề xuất đóng băng tiền thuê trong 12 tháng, đồng thời yêu cầu chủ nhà hoàn trả các khoản tăng tiền thuê đã thu kể từ ngày 30 tháng 6 năm 2026. Sau đó, mức tăng tiền thuê sẽ bị giới hạn ở 2% mỗi năm, gắn với bất động sản, và hợp đồng thuê cố định 2 năm sẽ trở thành tiêu chuẩn.",
+      "src_hash": "305c5541eea4"
     },
     "nsw.housing.grn.2": {
-      "text": "Nền tảng chính sách của Đảng Xanh NSW nêu mục tiêu áp dụng quy định phân bổ nhà ở hòa nhập (inclusionary zoning) để tối thiểu 30% nhà ở giá phải chăng dài hạn trong mọi dự án nhà ở tư nhân mới, và giới hạn tiền thuê nhà ở mức không quá 30% thu nhập của người thuê. Nền tảng cũng nêu việc chính quyền trực tiếp xây nhà để triển khai nhà ở công cộng trên diện rộng.",
-      "src_hash": "a3ae7777693b"
-    },
-    "nsw.housing.grn.3": {
-      "text": "Dự luật Nhân quyền 2025 của Jenny Leong, được trình vào tháng 10, bao gồm quyền có nhà ở thỏa đáng, bảo vệ khỏi \"trục xuất trái pháp luật hoặc tùy tiện\" và việc cắt các dịch vụ tiện ích thiết yếu. Dự luật được lên lịch tranh luận vào đầu tháng 3.",
-      "src_hash": "049f1046b5e5"
+      "text": "Dự luật Nhân quyền 2025 của nghị sĩ Jenny Leong thuộc Đảng Xanh, được đệ trình vào tháng 10 và dự kiến đưa ra tranh luận vào đầu tháng 3, bao gồm quyền có nhà ở đầy đủ. Dự luật sẽ bảo vệ người dân khỏi \"việc trục xuất trái pháp luật hoặc tùy tiện\" và khỏi việc cắt các dịch vụ tiện ích thiết yếu.",
+      "src_hash": "75feb42698aa"
     },
     "nsw.housing.on.1": {
       "text": "ABC đưa tin vào ngày 5 tháng 6 năm 2026 rằng theo nền tảng của đảng, chủ sở hữu nước ngoài của nhà ở sẽ có hai năm để bán hoặc bị chính phủ thu hồi tài sản. Pauline Hanson nói điều này áp dụng cho người giữ thị thực tạm thời và công dân nước ngoài sống ở nước ngoài, không áp dụng cho thường trú nhân, và người không phải công dân sẽ bị cấm mua bất động sản trong tương lai.",
       "src_hash": "4fda74c53f27"
     },
     "nsw.transport.lab.1": {
-      "text": "Infrastructure NSW, cơ quan cung cấp tư vấn độc lập cho Chính phủ NSW, đã công bố Chiến lược Hạ tầng Tiểu bang 2026-2046 với 52 khuyến nghị thuộc bảy chủ đề, trong đó có giao thông. Cơ quan này khuyến nghị đầu tư có mục tiêu vào các mạng lưới xe buýt, đường sắt nặng, metro và đường sắt nhẹ, và Infrastructure NSW dự kiến xây dựng kế hoạch thực hiện vào năm 2027.",
-      "src_hash": "cec4a18388ab"
+      "text": "Trong thông cáo ngày 6 tháng 11 năm 2026, Chính phủ Lao động của Minns cho biết nếu tái đắc cử, chính phủ sẽ chỉ đạo các hội đồng địa phương chi hơn 900 triệu đô la từ các khoản đóng góp hạ tầng địa phương đã thu được. Chính phủ nói việc này sẽ đẩy nhanh các công trình đường địa phương, công viên và cơ sở vật chất cộng đồng, từ nguồn hơn 4,6 tỷ đô la mà chính quyền địa phương đang nắm giữ.",
+      "src_hash": "fabac23a56de"
     },
     "nsw.transport.lib.1": {
       "text": "Speakman nói Liên minh sẽ công bố các thông báo \"rất lâu trước cuộc bầu cử tiếp theo\". Ông không nói các dự án sẽ được tài trợ như thế nào và nói đảng sẽ xem xét \"nhiều\" phương án khác nhau.",
@@ -155,28 +147,36 @@
       "src_hash": "6306dc37fad8"
     },
     "nsw.transport.grn.1": {
-      "text": "Các mục tiêu chính sách của Đảng Xanh bao gồm chấm dứt việc xây dựng đường cao tốc trong thành phố và chuyển nguồn kinh phí đó sang hạ tầng giao thông công cộng và giao thông xanh. Chính sách cũng bao gồm việc loại bỏ dần các thỏa thuận Đối tác công tư (PPP) đối với dự án giao thông và khôi phục các dịch vụ đường sắt khu vực đã bị ngừng.",
-      "src_hash": "43c2cedee174"
+      "text": "Các mục tiêu chính sách của Đảng Xanh bao gồm chấm dứt việc xây dựng đường cao tốc nội đô và chuyển nguồn kinh phí đó sang hạ tầng giao thông chủ động và giao thông công cộng. Đảng cũng đặt mục tiêu loại bỏ dần các thỏa thuận Đối tác Công tư đối với các dự án giao thông.",
+      "src_hash": "0ee96b60a57e"
     },
     "nsw.transport.on.1": {
       "text": "Không tìm thấy chính sách giao thông.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "Trang web ngân sách của Chính phủ NSW liệt kê mức tăng 10,3 tỷ đô la cho ngân sách y tế, 9,2 tỷ đô la cho trường học và mức tăng 50% cho kinh phí dịch vụ tuyến đầu về bạo lực gia đình và bạo lực trong gia đình. Một thông cáo báo chí của chính phủ cũng nêu 11,9 tỷ đô la để xây dựng và nâng cấp bệnh viện và một chương trình hạ tầng trị giá 116,7 tỷ đô la.",
-      "src_hash": "36c7d8791246"
+      "text": "Ngân sách NSW 2026–27 được Bộ trưởng Ngân khố Daniel Mookhey công bố ngày 23 tháng 6 năm 2026. Ngân sách dự kiến tổng doanh thu 130,7 tỷ đô la và thâm hụt 2,3 tỷ đô la cho năm 2026-27 (giảm so với mức 3 tỷ đô la của năm 2025-26), với việc trở lại thặng dư từ năm 2027-28.",
+      "src_hash": "40bef149b881"
     },
     "nsw.budget.lab.2": {
-      "text": "Gói Hỗ trợ Chi phí Giao thông kéo dài 12 tháng có tổng trị giá 561,4 triệu đô la, bao gồm mức trần phí cầu đường hàng tuần 50 đô la (giảm từ 60 đô la) và giảm 100 đô la phí đăng ký phương tiện cá nhân. PwC báo cáo rằng Ngân sách không thay đổi mức thuế trả lương hay ngưỡng áp dụng, vẫn giữ ở mức 5,45 phần trăm và 1,2 triệu đô la.",
-      "src_hash": "6d51e8241746"
+      "text": "Ngân sách bao gồm khoản tăng 10,3 tỷ đô la cho y tế, 9,2 tỷ đô la cho trường học và tăng 50% kinh phí cho các dịch vụ tuyến đầu về bạo lực gia đình và bạo lực trong nước. Một chương trình hạ tầng trị giá 116,7 tỷ đô la cũng được nêu trong tài liệu truyền thông của chính phủ.",
+      "src_hash": "9d1becd07108"
+    },
+    "nsw.budget.lab.3": {
+      "text": "Gói Hỗ trợ Giá cả Giao thông kéo dài 12 tháng, tổng cộng 561,4 triệu đô la, bao gồm mức trần phí cầu đường 50 đô la mỗi tuần (giảm từ 60 đô la) và khoản giảm 100 đô la phí đăng ký phương tiện cá nhân. Mức trần phí cầu đường mới áp dụng từ ngày 6 tháng 7 năm 2026 trong 12 tháng.",
+      "src_hash": "833cf6ecb64e"
     },
     "nsw.budget.lib.1": {
-      "text": "Nói thuế đã tăng 30% và 6.200 doanh nghiệp đóng cửa trong năm tài chính vừa qua (tuyên bố của đảng).",
-      "src_hash": "31d2f2bf2718"
+      "text": "Trong phản hồi ngân sách của mình, Lãnh đạo phe đối lập Kellie Sloane đề xuất nâng ngưỡng thuế tiền lương từ 1,2 triệu đô la lên 1,5 triệu đô la, điều chỉnh theo chỉ số giá tiêu dùng. Bà cũng đề xuất giảm thuế suất từ 5,45% xuống 4,75% đối với các doanh nghiệp có quỹ lương dưới 10 triệu đô la.",
+      "src_hash": "113758575774"
     },
     "nsw.budget.lib.2": {
-      "text": "Phe đối lập nói Công đảng sẽ không bao giờ có thặng dư ngân sách (tuyên bố của phe đối lập).",
-      "src_hash": "3e697f1866dd"
+      "text": "Đảng Tự do cho biết các thay đổi này sẽ đưa khoảng 4000 doanh nghiệp ra khỏi hệ thống thuế tiền lương. Tờ Herald đưa tin rằng một doanh nghiệp có quỹ lương 2 triệu đô la hiện phải nộp 43.600 đô la và sẽ phải nộp 23.750 đô la theo đề xuất.",
+      "src_hash": "9e1f1f3680e0"
+    },
+    "nsw.budget.lib.3": {
+      "text": "Liên minh cho biết sẽ bù đắp phần thiếu hụt doanh thu, nhưng tờ Herald đưa tin rằng hôm thứ Tư họ không cung cấp chi tiết. Các tài liệu ngân sách dự kiến thu thêm 943 triệu đô la tiền thuế bảng lương trong bốn năm.",
+      "src_hash": "747ea2df7809"
     },
     "nsw.budget.grn.1": {
       "text": "Bãi bỏ trần lương khu vực công.",
@@ -199,60 +199,68 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "Ngân sách NSW 2026–27, do Bộ trưởng Tài chính Daniel Mookhey công bố ngày 23 tháng 6 năm 2026, bao gồm mức tăng 10,3 tỷ đô la cho ngân sách y tế và 9,2 tỷ đô la cho trường học. Ngân sách cũng bao gồm mức tăng 50% cho kinh phí dịch vụ tuyến đầu về bạo lực gia đình và bạo lực trong gia đình.",
-      "src_hash": "459f653bc5c2"
+      "text": "Ngân sách NSW 2026-27 được Bộ trưởng Tài chính Daniel Mookhey thuộc Đảng Lao động công bố vào ngày 23 tháng 6 năm 2026. Ngân sách bao gồm 11,9 tỷ đô la để xây dựng và nâng cấp bệnh viện, và thêm 10,3 tỷ đô la để tăng dịch vụ và trả lương cho nhân viên.",
+      "src_hash": "fce9076618ac"
     },
     "nsw.services.lab.2": {
-      "text": "Bản tóm tắt các thông cáo báo chí của chính phủ liệt kê 11,9 tỷ đô la để xây dựng và nâng cấp bệnh viện, 400 triệu đô la cho thiết bị và cơ sở vật chất bệnh viện, và 71,7 triệu đô la cho Chương trình Hỗ trợ Đi lại và Lưu trú cho Bệnh nhân ở Vùng Biệt lập (Isolated Patients Travel and Accommodation Assistance Scheme). Danh sách cũng nêu 112,3 triệu đô la cho dịch vụ sức khỏe tâm thần, 126,2 triệu đô la cho Lực lượng Cảnh sát NSW và Ủy ban Tội phạm NSW, cùng 49 trường mầm non công lập mới.",
-      "src_hash": "2894c6474095"
+      "text": "Ngân sách 2026-27 dành 9,2 tỷ đô la trong bốn năm để xây mới và nâng cấp trường học, trong đó có 4,1 tỷ đô la cho Tây Sydney. Ngân sách cũng dành 126,2 triệu đô la cho Lực lượng Cảnh sát NSW và Ủy ban Tội phạm NSW.",
+      "src_hash": "c80fc2ba3b61"
     },
     "nsw.services.lab.3": {
-      "text": "Thủ hiến Chris Minns thông báo một khóa học thường niên thứ tư tại học viện cảnh sát Goulburn nhằm tăng 30% số lượng tuyển dụng cảnh sát. Bộ trưởng Cảnh sát Yasmin Catley cho biết tính đến ngày 19 tháng 5 năm 2026, thỏa thuận với Bộ Y tế NSW về các cuộc điều động liên quan đến sức khỏe tâm thần “gần như đã sẵn sàng để ký”.",
-      "src_hash": "e76c7f43a158"
+      "text": "Tại hội nghị của Hiệp hội Cảnh sát vào tháng 5 năm 2026, Thủ hiến Chris Minns công bố khóa học thứ tư hằng năm tại học viện cảnh sát ở Goulburn. Mục tiêu là tăng tuyển dụng cảnh sát thêm 30% để lấp đầy các vị trí còn trống.",
+      "src_hash": "cfe18f4fe326"
     },
     "nsw.services.lib.1": {
-      "text": "Lãnh đạo Đảng Tự do NSW Kellie Sloane cam kết sẽ đưa ra dự luật sau cuộc bầu cử tháng Ba, nhằm mở rộng bảo vệ cho các sĩ quan cảnh sát trong các vụ truy đuổi khỏi trách nhiệm hình sự và dân sự. Việc bảo vệ này chỉ áp dụng nếu các sĩ quan hành động trung thực, hợp pháp và không có sơ suất.",
-      "src_hash": "5313533aaccf"
+      "text": "Lãnh đạo phe đối lập Kellie Sloane cam kết sẽ đưa ra dự luật sau cuộc bầu cử tháng Ba, nhằm mở rộng sự bảo vệ cho các sĩ quan cảnh sát trước trách nhiệm hình sự và dân sự trong các vụ truy đuổi dẫn đến tử vong hoặc thương tích. Sự bảo vệ này chỉ áp dụng nếu các sĩ quan hành động trung thực, hợp pháp và không có sơ suất, đồng thời mọi trách nhiệm dân sự sẽ được chuyển sang nhà nước.",
+      "src_hash": "a1c7b4d5fb42"
     },
     "nsw.services.lib.2": {
-      "text": "Bà Sloane cho biết bất kỳ trách nhiệm dân sự nào có thể áp dụng sẽ được chuyển sang cho tiểu bang, nên những người bị thương vẫn có thể yêu cầu bồi thường. Bà nói các biện pháp bảo vệ có thể mở rộng sang \"mọi nhiệm vụ\", kể cả việc sử dụng súng điện (taser), và sẽ được xây dựng theo mô hình các chương trình ở Lãnh thổ Bắc và Nam Úc.",
-      "src_hash": "a3c381f43b77"
+      "text": "Sloane nói các biện pháp bảo vệ có thể sẽ mở rộng ra ngoài các vụ truy đuổi, áp dụng cho \"mọi nhiệm vụ\", kể cả việc sử dụng súng điện tê liệt (taser), còn chi tiết vẫn chưa được hoàn thiện. Bà cho biết các luật này sẽ được xây dựng theo mô hình của các chương trình ở Lãnh thổ Phía Bắc và Nam Úc.",
+      "src_hash": "1093dfe306cd"
     },
     "nsw.services.lib.3": {
-      "text": "Bộ trưởng Cảnh sát NSW Yasmin Catley nói cần có thêm chi tiết và cho rằng NSW hiện đã bảo vệ cảnh sát hoàn toàn trước trách nhiệm dân sự. Báo cáo thường niên của Cảnh sát NSW giai đoạn 2025-26 cho thấy lực lượng này thiếu 2.704 sĩ quan so với biên chế được phép tính đến ngày 30 tháng 6.",
-      "src_hash": "c845068bbfa9"
+      "text": "Ứng viên Đảng Tự do Mick Willan nói đề xuất này có liên quan đến việc giữ chân lực lượng cảnh sát. Báo cáo thường niên 2025-26 của Cảnh sát NSW cho thấy tính đến ngày 30 tháng 6, lực lượng này thiếu 2.704 sĩ quan so với biên chế được phê duyệt.",
+      "src_hash": "7672aa30a152"
     },
     "nsw.services.grn.1": {
-      "text": "Chính sách y tế của Đảng Xanh NSW hướng tới các phòng khám do nhà nước tài trợ, cung cấp dịch vụ chăm sóc sức khỏe ban đầu, chuyên khoa và các dịch vụ y tế liên quan, không có chi phí tự trả. Chính sách cũng hướng tới việc bãi bỏ khoản đồng chi trả đối với thuốc trong Chương trình Trợ cấp Dược phẩm (PBS) và làm cho tất cả vắc-xin được Sổ tay Tiêm chủng Úc khuyến nghị đều miễn phí.",
-      "src_hash": "93ac47b6b46a"
+      "text": "Chính sách y tế của Đảng Xanh NSW nhằm thành lập các phòng khám do nhà nước tài trợ, cung cấp dịch vụ chăm sóc sức khỏe ban đầu, chuyên khoa và các dịch vụ y tế liên quan, mà người dân không phải trả chi phí tự chi trả. Chính sách cũng nhằm bãi bỏ các khoản đồng chi trả đối với thuốc kê đơn nằm trong Chương trình Trợ cấp Dược phẩm.",
+      "src_hash": "334015a65af2"
     },
     "nsw.services.grn.2": {
-      "text": "Chính sách giáo dục của Đảng Xanh NSW hướng tới việc tài trợ cho tất cả trường công lập ở mức ít nhất 100% Tiêu chuẩn Nguồn lực Giáo dục (Schooling Resource Standard) cộng với các khoản bổ sung dựa trên nhu cầu. Chính sách cũng đề xuất hai năm mẫu giáo công lập miễn phí cho mọi trẻ em, và 100% kinh phí đào tạo nghề công lập chuyển cho TAFE.",
-      "src_hash": "8eed6bd644a6"
+      "text": "Chính sách y tế của The Greens NSW nêu rằng các dịch vụ nha khoa và sức khỏe tâm thần cần được cung cấp mà không phải trả tiền túi. Chính sách cũng nhằm chuyển hướng các khoản trợ cấp công từ bảo hiểm y tế tư nhân sang hệ thống y tế công.",
+      "src_hash": "d96a93aa9b4a"
     },
     "nsw.services.grn.3": {
-      "text": "Chính sách y tế của Đảng Xanh NSW nêu rằng các dịch vụ nha khoa và sức khỏe tâm thần cần được cung cấp không có chi phí tự trả. Chính sách cũng đề xuất chuyển hướng các khoản trợ cấp công từ bảo hiểm y tế tư nhân sang hệ thống y tế công.",
-      "src_hash": "95d00bdff967"
+      "text": "Chính sách giáo dục của The Greens NSW nhằm tài trợ cho tất cả trường công lập ở mức ít nhất 100% Tiêu chuẩn Nguồn lực Giáo dục cộng thêm các khoản điều chỉnh theo nhu cầu. Chính sách cũng nhằm cung cấp hai năm mẫu giáo công lập miễn phí và chuyển 100% kinh phí công cho đào tạo nghề VET sang TAFE.",
+      "src_hash": "30500bfe9029"
     },
     "nsw.services.on.1": {
       "text": "Trang web của đảng cho biết mỗi năm có tới 3 tỷ đô la bị thất thoát do các yêu cầu bồi hoàn gian lận và việc lạm dụng Medicare. Peter Breadon của Viện Grattan nói con số đánh giá năm 2023 được trích dẫn liên quan đến việc các nhà cung cấp không tuân thủ quy định, chứ không phải gian lận của người dân.",
       "src_hash": "1221172c2f1c"
     },
     "nsw.other.lab.1": {
-      "text": "Không tìm thấy trong các nguồn đã tra cứu.",
-      "src_hash": "4fe4db624290"
+      "text": "Chính phủ NSW đã công bố Kế hoạch Di cư Tiểu bang NSW đầu tiên, với tổng quan chiến lược cho giai đoạn 2024–28. Kế hoạch đặt ra các ưu tiên về di cư, bao gồm đáp ứng nhu cầu kỹ năng ở những lĩnh vực đang thiếu hụt nghiêm trọng.",
+      "src_hash": "5dbcb128ab77"
+    },
+    "nsw.other.lab.2": {
+      "text": "Kế hoạch nêu tên sáu Lĩnh vực Kỹ năng Thiết yếu: xây dựng, không phát thải ròng và chuyển đổi năng lượng, nền kinh tế chăm sóc và hỗ trợ, kỹ thuật số và an ninh mạng, nông nghiệp và nông sản thực phẩm, và sản xuất tiên tiến. Kế hoạch nói rằng các nhu cầu này \"khó có thể được đáp ứng đầy đủ thông qua đào tạo kỹ năng trong nước\" và có thể được hỗ trợ bằng di cư.",
+      "src_hash": "0224f31a143b"
+    },
+    "nsw.other.lab.3": {
+      "text": "Kế hoạch nêu rằng Chính phủ Úc chịu trách nhiệm triển khai hệ thống nhập cư và NSW đang phối hợp với Chính phủ Úc về các ưu tiên chung. Kế hoạch đưa ra một mô hình lập kế hoạch nhiều năm ở cấp quốc gia, nhằm đồng bộ các nỗ lực về di cư ở mọi cấp chính quyền.",
+      "src_hash": "8a4ff3da0cc0"
     },
     "nsw.other.lib.1": {
-      "text": "Ngày 6 tháng 10 năm 2026, Thủ lĩnh phe Đối lập Angus Taylor công bố kế hoạch di cư của Liên minh, theo đó giảm di cư ròng từ nước ngoài xuống còn 100.000 người mỗi năm trong hai năm, sau đó là 130.000 người vào năm thứ ba và 160.000 người vào năm thứ tư. Kế hoạch cũng sẽ giảm khoảng 650.000 người có visa tạm trú trong bốn năm, đồng thời giữ chương trình tay nghề chuyên môn thường trú ở mức giới hạn 185.000 suất mỗi năm.",
-      "src_hash": "cfa89a72d032"
+      "text": "Liên minh Tự do-Quốc gia liên bang đã công bố chính sách di cư vào ngày 6 tháng 10 năm 2026. Chính sách đề xuất mức di cư ròng từ nước ngoài là 100.000 người mỗi năm trong hai năm, sau đó là 130.000 người vào năm thứ ba và 160.000 người vào năm thứ tư, đồng thời cắt giảm khoảng 650.000 người có thị thực tạm thời trong bốn năm.",
+      "src_hash": "3f89bcd0dbf0"
     },
     "nsw.other.lib.2": {
-      "text": "Kế hoạch sẽ bãi bỏ Visa Tốt nghiệp Tạm thời, nhưng vẫn giữ visa sau du học cho sinh viên tiến sĩ, y tế, giáo dục và sinh viên các trường đại học khu vực. Kế hoạch cũng sẽ cắt giảm số sinh viên quốc tế nhập học xuống còn 240.000 và giảm một nửa chỉ tiêu nhân đạo xuống còn 10.000 suất mỗi năm.",
-      "src_hash": "ae639463d83c"
+      "text": "Kế hoạch sẽ bãi bỏ Thị thực Tốt nghiệp Tạm thời, đồng thời giữ lại thị thực sau học tập cho sinh viên tiến sĩ, y tế, giáo dục và sinh viên các trường đại học khu vực. Kế hoạch cũng sẽ giảm số sinh viên quốc tế nhập học xuống còn 240.000, cắt giảm một nửa số lượng nhận người tị nạn nhân đạo xuống còn 10.000 suất mỗi năm, và giữ chương trình tay nghề định cư vĩnh viễn ở mức trần 185.000.",
+      "src_hash": "27ef25d122e4"
     },
     "nsw.other.lib.3": {
-      "text": "Liên minh cho biết đã làm việc với Văn phòng Ngân sách Quốc hội và ước tính tác động ngân sách tích cực nhỏ khoảng 260 triệu đô la trong bốn năm. Đợt công bố đầu tiên vào tháng 4 năm 2026 đề xuất biến việc tuân thủ Tuyên bố Giá trị Úc thành một điều kiện visa, Danh sách Quốc gia An toàn, và Trung tâm Điều phối Sàng lọc Nâng cao.",
-      "src_hash": "95058ca78e5c"
+      "text": "Liên minh cho biết đã làm việc với Văn phòng Ngân sách Quốc hội và ước tính mang lại khoản lợi ích ngân sách khoảng 260 triệu đô la trong bốn năm. ABC News đưa tin rằng không có mô hình nào về tác động kinh tế rộng hơn được công bố, và các ước tính chi phí được hứa sẽ có gần thời điểm cuộc bầu cử liên bang năm 2028.",
+      "src_hash": "148f6ec0d949"
     },
     "nsw.other.grn.1": {
       "text": "Kế hoạch di cư quốc gia của Đảng Xanh đề xuất mở rộng chỉ tiêu nhân đạo lên 50.000 suất mỗi năm, cùng với chương trình bảo lãnh tư nhân không giới hạn. Đảng cũng đề xuất chấm dứt việc giam giữ ngoài khơi và áp dụng giới hạn 7 ngày đối với việc giam giữ nhập cư.",
