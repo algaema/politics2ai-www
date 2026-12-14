@@ -5,8 +5,8 @@
       "src_hash": "ba17a56f618e"
     },
     "sub": {
-      "text": "Labor, Liberal-National Koalisyonu, Greens, One Nation. Her madde numaralı bir kaynağa dayanır; “bulunamadı”, aranan kaynakların bunu belirtmediği anlamına gelir. Son güncelleme: 12 Ara 2026.",
-      "src_hash": "569cc5d32abe"
+      "text": "Labor, Liberal-National Koalisyonu, Greens, One Nation. Her nokta, numaralandırılmış bir kaynağı taşır; “not found” ifadesi, aranan kaynakların bunu belirtmediği anlamına gelir. Son güncelleme: 14 Aralık 2026.",
+      "src_hash": "92efc804c05c"
     },
     "cdLabel": {
       "text": "Oy verme gününe geri sayım, Cumartesi 13 Mart 2027 (08:00, Doğu Avustralya yaz saati)",
@@ -63,88 +63,80 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "2026–27 NSW Bütçesi genel görünümü, Home Energy Saver programı kapsamında 480,0 milyon dolar faizsiz kredi ve 77,1 milyon dolar indirim olduğunu belirtiyor. Ayrıca Transmission Acceleration Facility aracılığıyla 2,5 milyar dolar devam eden finansman olduğunu ve 2029 yılına kadar 2,5 gigavatlık şebeke kapasitesini desteklediğini listeliyor.",
-      "src_hash": "d1aa81a7045d"
+      "text": "2026–27 NSW Bütçe özetinde, Home Energy Saver programı kapsamında 480,0 milyon dolar faizsiz kredi ve 77,1 milyon dolar indirim, ayrıca Transmission Acceleration Facility üzerinden 2,5 milyar dolar sürekli finansman yer almaktadır. Özette ayrıca Electricity Infrastructure Roadmap'in 77,0 milyar dolara kadar özel yatırımı desteklediği belirtilmektedir.",
+      "src_hash": "981e4740ad8b"
     },
     "nsw.energy.lab.2": {
-      "text": "Minns İşçi Hükümeti 6 Mayıs 2026'da, Enerji Bakanına en yüksek öncelikli yenilenebilir enerji projelerini belirleme ve onaylar için hızlandırılmış süreçte önceliklendirme yetkisi veren Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026 tasarısını sunacağını açıkladı. Açıklamaya göre yasa, çevresel veya topluluk değerlendirme gerekliliklerini kaldırmayacak.",
-      "src_hash": "6c7a3404f2a9"
-    },
-    "nsw.energy.lab.3": {
-      "text": "Hükümet, yenilenebilir enerjinin NSW'nin yıllık elektrik arzının yaklaşık yüzde 36'sını sağladığını söylüyor. Ayrıca NSW emisyonlarının 2022–23'te 120,5 megaton iken 2023–24'te 106,2 megatona düştüğünü, bunun 2005 düzeylerine göre yüzde 29,7'lik bir azalma anlamına geldiğini belirtiyor.",
-      "src_hash": "e818bd5ee9b7"
+      "text": "NSW Hükümeti, 6 Mayıs 2026'da Enerji Mevzuatı (Yenilenebilir Enerjiye Öncelik Verilmesi) Yasa Tasarısı 2026'yı Meclise sundu. Tasarı, Enerji Bakanına, hızlandırılmış onaylar için en yüksek öncelikli yenilenebilir enerji projelerini belirleme ve bunlara öncelik verme yetkisi tanıyacaktı. Hükümet, tasarının çevresel veya topluluk değerlendirme gerekliliklerini kaldırmadığını söylüyor.",
+      "src_hash": "e5c091de93b3"
     },
     "nsw.energy.lib.1": {
-      "text": "Haziran 2026 tarihli bir rapora göre, önerilen bir NSW muhalefet politikası New England Renewable Energy Zone'u önemli ölçüde küçültecek. Bölge, yeni rüzgâr ve güneş çiftlikleri için ilan edilmiş beş NSW alanından biri olup en fazla sekiz gigavat desteklemek üzere tasarlanmıştır.",
-      "src_hash": "a3e003cf6ba6"
+      "text": "ABC'nin 23 Eylül 2026 tarihli haberine göre federal Koalisyonun sekiz maddelik enerji planı, Hunter ve Illawarra dahil dört açık deniz rüzgâr bölgesinin iptalini öngörmektedir. Plan ayrıca Climate Change Act 2022'nin, güvenlik mekanizmasının ve New Vehicle Efficiency Standard'ın yürürlükten kaldırılmasını da içermektedir.",
+      "src_hash": "84a37dc85ac3"
     },
     "nsw.energy.lib.2": {
-      "text": "Lider Angus Taylor yönetimindeki federal Koalisyon planına göre, bir Koalisyon hükümeti net sıfır zorunluluklarını kaldıracak ve nükleer yasağını kaldıracak. Plan ayrıca yakıt rezervlerinin 60 güne çıkarılmasını ve 1 milyar litreden fazla yeni depolamayı destekleyen 800 milyon dolarlık Australian Fuel Security Facility'yi öneriyor.",
-      "src_hash": "5c05e56ba333"
-    },
-    "nsw.energy.lib.3": {
-      "text": "Federal Koalisyon, kömür, gaz ve diğer kaynak projelerinin yurt dışında oluşan emisyonlar gerekçesiyle durdurulamaması için Australian Resources Exports and Jobs Protection Bill (Avustralya Kaynak İhracatı ve İşlerin Korunması Yasa Tasarısı) adlı tasarıyı sunacağını söylüyor. Bunu, Yüksek Mahkeme'nin NSW'deki Mount Pleasant kömür madeninin genişletilmesine ilişkin MACH Energy'nin temyiz başvurusunu reddetmesiyle ilişkilendiriyor.",
-      "src_hash": "3be9bad9c3a1"
+      "text": "Liberal-National Koalisyonu'nun federal düzeyde yayımladığı plana göre, koalisyon nükleer enerji yasağını kaldıracak ve seçilmesinin ardından 30 gün içinde yasa tasarısı sunacak. Plan, kömür, gaz, hidroelektrik, nükleer, bataryalar ve yenilenebilir enerjiyi \"doğru yerlerde\" destekleyeceğini belirtiyor.",
+      "src_hash": "eadea7880542"
     },
     "nsw.energy.grn.1": {
       "text": "Greens NSW enerji politikası, NSW'de üretilen elektriğin 2030 yılına kadar %100'üne ulaşmak üzere zamanla artan, yasal olarak bağlayıcı hedefleri destekliyor. Ayrıca tüm NSW hükümet kurumlarının %100 yenilenebilir enerji satın almasını zorunlu kılmayı destekliyor.",
       "src_hash": "c41604689474"
     },
     "nsw.energy.grn.2": {
-      "text": "Politika, kamu ve toplum konutları dahil kiralık konutlar için zorunlu asgari enerji verimliliği standartlarını destekliyor. Ayrıca enerjiyle ilgili emisyonları yılda 10.000 ton CO2e'nin üzerinde olan projeler için bir sera gazı tetikleyicisi öngörüyor; bu projelerde geri ödeme süresi dört yıl veya daha kısa olan verimlilik önlemleri gerekiyor.",
-      "src_hash": "913770bc21a8"
+      "text": "Politikada, fosil yakıtların veya olgun ormanlardan elde edilen odunun yakılmasının \"hızla aşamalı olarak sonlandırılması gerektiği\" belirtiliyor. Ayrıca fosil yakıtlara yönelik doğrudan ve dolaylı sübvansiyonların kaldırılması destekleniyor.",
+      "src_hash": "940b5713a24c"
     },
     "nsw.energy.grn.3": {
-      "text": "Politika, mevcut enerji piyasasının derinden kusurlu olduğunu belirtiyor. Temel enerji varlıklarının kamu mülkiyetine geri döndürülmesini destekliyor ve bu gerçekleşene kadar, piyasanın manipüle edilmesini ve aşırı fiyatları önlemek için piyasayı reforme etmeyi savunuyor.",
-      "src_hash": "83714c105510"
+      "text": "Politika, kamu ve toplumsal konutlar dahil kiralık konutlar için zorunlu asgari enerji verimliliği standartlarını destekliyor. Ayrıca tüm yeni ve esaslı biçimde yenilenen binaların 2035 yılına kadar net sıfır emisyon hedefine ulaşmasını destekliyor.",
+      "src_hash": "02f74ab6c5da"
     },
     "nsw.energy.on.1": {
-      "text": "Crikey, partinin yenilenebilir enerjiyi durdurmaya ve Yenilenebilir Enerji Bölgelerini kaldırarak yerine kömür, gaz ve nükleer enerji seçeneklerini getirmeye söz verdiğini bildiriyor. Adayı Stuart Bonds, Mayıs 2025 federal seçimlerinde daha fazla kömür ve gaz, yenilenebilir enerji harcamalarına son verilmesi ve Paris Anlaşması'ndan çekilme vaatleriyle yarıştı.",
-      "src_hash": "1fc15fdcc2e9"
+      "text": "28 Ağustos 2026'da One Nation'ın NSW lideri Mike Newman, partisinin uranyum madenciliğine getirilen yasakları geri alacağını, kömür yakıtlı ve nükleer enerjiye yatırım yapacağını ve eyaletin yenilenebilir enerji bölgelerinden vazgeçeceğini söyledi. Eraring kömür yakıtlı santralinin kapatılması planını ise \"ekonomik intihar\" olarak nitelendirdi.",
+      "src_hash": "d28e66b467d3"
+    },
+    "nsw.energy.on.2": {
+      "text": "Bay Newman, Hunter bölgesinde bir nükleer santral ile bir nükleer atık sahasına ev sahipliği yapmaktan memnuniyet duyacağını, bunun kamuoyu danışmasına bağlı olduğunu söyledi. Kömür ve nükleerin eyaletin geleceğindeki enerji karmasının parçası olması gerektiğini belirtti.",
+      "src_hash": "047ae7559f6e"
     },
     "nsw.housing.lab.1": {
-      "text": "3 Haziran 2025'te Minns İşçi Partisi Hükümeti, Community Housing Providers (Adoption of National Law) Amendment Bill 2025 (Toplum Konut Sağlayıcıları (Ulusal Yasanın Benimsenmesi) Değişiklik Yasa Tasarısı 2025) adlı tasarıyı sundu. Tasarı, tüm uygun fiyatlı konutların kamuya açık bir kaydını ve yeni bir Uygun Fiyatlı Konut Yöneticileri kategorisini oluşturacak; kayıtlı bir yönetici atanmadıkça geliştiricilerin iskan belgesi almasını yasaklayacaktı.",
-      "src_hash": "51f37d9d0b33"
+      "text": "Minns İşçi Hükümeti, 3 Haziran 2025'te Topluluk Konut Sağlayıcıları (Ulusal Yasanın Benimsenmesi) (Değişiklik) Yasa Tasarısı 2025'i sundu. Tasarı, tüm uygun fiyatlı konutların kamusal bir kaydını oluşturacak, Uygun Fiyatlı Konut Yöneticileri adında yeni bir kategori kuracak ve kayıtlı bir yönetici atanmadıkça geliştiricilerin iskan belgesi almasını yasaklayacaktır.",
+      "src_hash": "f6594a3fc412"
     },
     "nsw.housing.lab.2": {
-      "text": "Haziran 2026 tarihli bir medya bülteni, 2026-27 NSW Bütçesinin Modern Yöntemlerle İnşaat İnovasyon Tesisini finanse edeceğini ve iki aşamalı bir ihalenin önümüzdeki haftalarda açılacağını belirtiyor. Ayrıca bina onay sistemini modernize etmek için dört yıl boyunca 32,3 milyon dolar ve 29 Haziran'da açılacak 4 milyon dolarlık bir hibe paketini de sıralıyor.",
-      "src_hash": "935d102ae2ed"
+      "text": "23 Haziran 2026'da açıklanan 2026-27 NSW Bütçesi; prefabrik ve modüler konut için Modern Yapım Yöntemleri İnovasyon Tesisi ile bina onay sistemini modernize etmek için dört yıl boyunca 32,3 milyon dolar içermektedir. Ayrıca 29 Haziran'da açılacak Konut İnovasyonu İnşaat Fonu ve Konut İnovasyonu Ağı Hibe Programı için 4 milyon dolar ayrılmıştır.",
+      "src_hash": "49fb21a265ea"
     },
     "nsw.housing.lab.3": {
-      "text": "Aynı bültene göre konut onayları önceki 12 aya kıyasla yüzde 13,5 artmış ve planlama onayları yüzde 30 daha hızlı gerçekleşiyor. Ayrıca 8.400 yeni sosyal konuta yapılan 6,6 milyar dolarlık yatırıma ve şu anda inşa halinde olan 79.300'den fazla konuta atıfta bulunuyor.",
-      "src_hash": "bc78a76fa4a8"
+      "text": "1 Temmuz 2026'dan itibaren, 50'den fazla konut içeren inşa-kirala ve emeklilik yatırımlarında %9 yabancı alıcı ek vergisi (damga vergisi) kaldırılacaktır. Hükümetin açıklamasına göre konut onayları son bir yılda %13,5 artmış ve 8.400 yeni sosyal konut birimine yönelik 6,6 milyar dolarlık yatırıma atıfta bulunulmaktadır.",
+      "src_hash": "f7157ad38279"
     },
     "nsw.housing.lib.1": {
-      "text": "Liberal lider Kellie Sloane, seçilmesi halinde Koalisyon hükümetinin, Mart ayında yapılacak seçimlerden sonra, yerel yönetimlerin İşçi Partisinin düşük ve orta katlı konut reformlarını iptal etmesine izin vereceğini söyledi. Bu planlar aynı sayıda konut sağlarsa yerel yönetimler bunun yerine kendi ana planlarını oluşturabilir; alternatif bir plan onaylanmazsa mevcut düzenlemeler geçerli olacaktır.",
-      "src_hash": "4c23eea52ea6"
+      "text": "NSW Liberal lideri Kellie Sloane, mart ayında yapılacak seçimi kazanırsa bir Koalisyon hükümetinin yerel yönetimlere Labor'ın alçak ve orta yükseklikteki konut reformlarını iptal etme yetkisi vereceğini açıkladı. Reformlar, 171 kent merkezi ve ulaşım merkezinin 800 metre çevresinde altı kata kadar binalara izin veriyor ve beş yılda 112.000 konut sağlaması öngörülüyor.",
+      "src_hash": "d6f5c0cf6a27"
     },
     "nsw.housing.lib.2": {
-      "text": "Sloane, Koalisyonun konut hedeflerini aynı tutacağını belirtti ve mevcut sistemi \"çekişmeli bir planlama sistemi\" olarak tanımladı.",
-      "src_hash": "c1232bdb06fd"
+      "text": "Politikaya göre konut hedefleri aynı kalacak. Yerel yönetimler, bu planların aynı sayıda konut sağlayacağını gösterebilirlerse kendi ana planlarını oluşturabilecek; alternatif bir plan onaylanmazsa mevcut ayarlar uygulanmaya devam edecek.",
+      "src_hash": "aa14ebc035c0"
     },
     "nsw.housing.lib.3": {
-      "text": "Düşük ve orta katlı konut politikası, 171 merkez ve ulaşım merkezinin 800 metre yakınında ikiz konutlara, sıra evlere, şehir evlerine ve altı kata kadar apartmanlara izin veriyor ve beş yılda 112.000 konut sağlaması bekleniyor. Mevcut haliyle yerel yönetimlerin bunu geçersiz kılmasına izin vermiyor.",
-      "src_hash": "6703b75a923b"
+      "text": "Sloane, mevcut reformların \"düşmanca bir planlama sistemi\" yarattığını söyledi. Makalede, Labor'ın diğer bazı planlama değişikliklerinin aksine, mevcut alçak ve orta yükseklik kurallarının yerel yönetimlerin politikayı geçersiz kılmasına izin vermediği belirtiliyor.",
+      "src_hash": "d09619e3ac6c"
     },
     "nsw.housing.grn.1": {
-      "text": "NSW Yeşiller, milletvekili Jenny Leong aracılığıyla Parlamentoya 12 aylık kira dondurulması, iki yıllık sabit sözleşme süreleri ve yıllık kira artışlarında kalıcı yüzde 2 tavanı öngören bir yasa teklifi sundu. Teklif ayrıca 30 Haziran 2026'dan itibaren bu oranın üzerindeki artışlar için otomatik geriye dönük ödeme sağlayacak; Yeşiller, Sydney LGA'deki medyan kiracının 7.479 dolar tasarruf edeceğini söylüyor.",
-      "src_hash": "60cb7f3d2ae4"
+      "text": "Yeşiller'in 2027 seçim kira planı, 12 aylık bir kira dondurması öneriyor; ev sahiplerinin 30 Haziran 2026'dan itibaren aldığı artışları geri ödemesi zorunlu tutuluyor. Ardından kira artışlarını mülke bağlı olarak yılda yüzde 2 ile sınırlamayı ve 2 yıllık sabit süreli kiralamayı standart hale getirmeyi öneriyor.",
+      "src_hash": "305c5541eea4"
     },
     "nsw.housing.grn.2": {
-      "text": "Greens NSW-nin politika platformu, tüm yeni özel konut projelerinde en az %30 uzun vadeli uygun fiyatlı konut sağlanmasını zorunlu kılan kapsayıcı imar (inclusionary zoning) hedeflerini ve kiraların kiracının gelirinin %30'undan fazla olmayacak şekilde düzenlenmesini sıralıyor. Ayrıca, kamu konutlarının kitlesel biçimde yaygınlaştırılması için hükümetin doğrudan konut inşa etmesini de öngörüyor.",
-      "src_hash": "a3ae7777693b"
-    },
-    "nsw.housing.grn.3": {
-      "text": "Jenny Leong'un Ekim ayında Meclis'e sunulan 2025 tarihli İnsan Hakları Yasa Tasarısı, \"hukuka aykırı veya keyfi tahliyelere\" ve temel kamu hizmetlerinin kesilmesine karşı koruma sağlayan yeterli konut hakkını içeriyor. Tasarının Mart ayının başında görüşülmesi planlanıyor.",
-      "src_hash": "049f1046b5e5"
+      "text": "Yeşiller Partisi milletvekili Jenny Leong'un Ekim ayında sunulan ve Mart ayının başında görüşülmesi planlanan 2025 İnsan Hakları Yasa Tasarısı, yeterli konut hakkını içermektedir. Bu hak, \"hukuka aykırı veya keyfi tahliyelere\" ve temel kamu hizmetlerinin (elektrik, su gibi) kesilmesine karşı koruma sağlayacaktır.",
+      "src_hash": "75feb42698aa"
     },
     "nsw.housing.on.1": {
       "text": "ABC, 5 Haziran 2026 tarihli haberinde, parti platformuna göre yabancı konut sahiplerinin evlerini iki yıl içinde satmaları ya da mülklerine hükümet tarafından el konulması gerektiğini bildirdi. Pauline Hanson, bu düzenlemenin daimi oturum izni olmayan, geçici vize sahipleri ve yurt dışında yaşayan yabancı vatandaşlar için geçerli olduğunu, daimi oturum izni sahiplerini kapsamadığını ve vatandaş olmayanların gelecekte mülk satın almasının yasaklanacağını söyledi.",
       "src_hash": "4fda74c53f27"
     },
     "nsw.transport.lab.1": {
-      "text": "NSW Hükümetine bağımsız danışmanlık sağlayan Infrastructure NSW, yedi tema altında 52 öneri içeren 2026-2046 Eyalet Altyapı Stratejisi'ni yayımladı. Bu öneriler arasında ulaştırma da yer alıyor; otobüs, ağır raylı sistem, metro ve hafif raylı sistem ağlarına hedefli yatırım yapılmasını öneriyor. Infrastructure NSW'nin 2027 yılında bir uygulama planı geliştirmesi bekleniyor.",
-      "src_hash": "cec4a18388ab"
+      "text": "Minns İşçi Partisi Hükümeti'nin 6 Kasım 2026 tarihli açıklamasında, yeniden seçilmesi halinde, yerel yönetimlerin hâlihazırda topladığı yerel altyapı katkı paylarından 900 milyon doların üzerinde bir miktarı harcamalarını sağlayacağı belirtildi. Bunun, yerel yönetimlerin elinde bulunan 4,6 milyar doların üzerindeki paradan yerel yollar, parklar ve toplumsal tesislerin öne alınmasını sağlayacağı ifade edildi.",
+      "src_hash": "fabac23a56de"
     },
     "nsw.transport.lib.1": {
       "text": "Speakman, Koalisyon'un projelere ilişkin duyuruları \"bir sonraki seçimden çok önce\" yapacağını söyledi. Projelerin nasıl finanse edileceğini belirtmedi; partinin \"çok çeşitli\" seçenekleri inceleyeceğini ifade etti.",
@@ -155,28 +147,36 @@
       "src_hash": "6306dc37fad8"
     },
     "nsw.transport.grn.1": {
-      "text": "Yeşiller'in politika hedefleri arasında şehir otoyollarının inşasını sonlandırmak ve bu finansmanı aktif ulaşım ile toplu taşıma altyapısına yönlendirmek yer alıyor. Ayrıca ulaşım projeleri için Kamu Özel Sektör Ortaklığı düzenlemelerini kademeli olarak sonlandırmayı ve kaldırılmış bölgesel tren hizmetlerini yeniden başlatmayı da içeriyor.",
-      "src_hash": "43c2cedee174"
+      "text": "Yeşiller Partisi'nin politika hedefleri arasında şehir otoyollarının inşasına son vermek ve bu finansmanı aktif ve toplu taşıma altyapısına yönlendirmek yer almaktadır. Ayrıca ulaşım projeleri için Kamu-Özel Sektör Ortaklığı düzenlemelerinin kademeli olarak sonlandırılması hedeflenmektedir.",
+      "src_hash": "0ee96b60a57e"
     },
     "nsw.transport.on.1": {
       "text": "Ulaşım politikası bulunamadı.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "NSW Hükümetinin bütçe sitesi, sağlık finansmanında 10,3 milyar $'lık artış, okullar için 9,2 milyar $ ve ön cephe aile içi ve yakın partner şiddeti hizmetlerinin finansmanında %50'lik artış sıralıyor. Bir hükümet basın bildirisi ise hastane inşası ve modernizasyonu için 11,9 milyar $ ile 116,7 milyar $'lık bir altyapı programına atıfta bulunuyor.",
-      "src_hash": "36c7d8791246"
+      "text": "2026–27 NSW Bütçesi, 23 Haziran 2026'da Hazine Bakanı Daniel Mookhey tarafından açıklandı. Bütçe, toplam gelirin 130,7 milyar dolar olacağını ve 2026-27 için 2,3 milyar dolar açık öngördüğünü (2025-26'daki 3 milyar dolarlık açıktan düşüş), 2027-28'den itibaren ise yeniden fazlaya geçileceğini öngörmektedir.",
+      "src_hash": "40bef149b881"
     },
     "nsw.budget.lab.2": {
-      "text": "12 aylık Ulaşım Erişilebilirlik Paketi toplam 561,4 milyon $ tutarında; haftalık 50 $ olan geçiş ücreti tavanı (60 $'dan düşürülmüş) ve 100 $'lık özel araç tescil indirimini içeriyor. PwC'nin raporuna göre bütçe, bordro vergisi oranlarında veya eşiklerinde herhangi bir değişiklik yapmıyor; oranlar yüzde 5,45 ve eşik 1,2 milyon $ olarak kalıyor.",
-      "src_hash": "6d51e8241746"
+      "text": "Bütçe, sağlık finansmanında 10,3 milyar dolarlık bir artış, okullar için 9,2 milyar dolar ve ön saf yurt içi ile aile içi şiddet hizmetleri finansmanında %50'lik bir artış içermektedir. Hükümetin medya materyalinde ayrıca 116,7 milyar dolarlık bir altyapı programı da yer almaktadır.",
+      "src_hash": "9d1becd07108"
+    },
+    "nsw.budget.lab.3": {
+      "text": "12 aylık bir Ulaşım Erişilebilirlik Paketi toplam 561,4 milyon dolar tutarındadır; bunun içinde haftalık 50 dolarlık bir geçiş ücreti tavanı (60 dolardan düşürülmüş) ve 100 dolarlık özel araç tescil indirimi bulunmaktadır. Yeni geçiş ücreti tavanı 6 Temmuz 2026'dan itibaren 12 ay boyunca uygulanacaktır.",
+      "src_hash": "833cf6ecb64e"
     },
     "nsw.budget.lib.1": {
-      "text": "Vergilerin %30 arttığını ve geçen mali yılda 6.200 işletmenin kapandığını söylüyor (parti iddiası).",
-      "src_hash": "31d2f2bf2718"
+      "text": "Bütçe yanıtında Muhalefet Lideri Kellie Sloane, bordro vergisi eşiğinin 1,2 milyon dolardan 1,5 milyon dolara yükseltilmesini ve bunun tüketici fiyat endeksine göre endekslenmesini önerdi. Ayrıca bordrosu 10 milyon doların altında olan işletmeler için oranın %5,45'ten %4,75'e indirilmesini önerdi.",
+      "src_hash": "113758575774"
     },
     "nsw.budget.lib.2": {
-      "text": "Muhalefet, İşçi Partisi'nin asla bütçe fazlası veremeyeceğini söylüyor (muhalefet iddiası).",
-      "src_hash": "3e697f1866dd"
+      "text": "Liberaller, değişikliklerin yaklaşık 4000 işletmeyi bordro vergisi sisteminin dışına çıkaracağını söylüyor. Herald, 2 milyon dolarlık bordroya sahip bir işletmenin şu an 43.600 dolar ödediğini ve öneri kapsamında 23.750 dolar ödeyeceğini bildirdi.",
+      "src_hash": "9e1f1f3680e0"
+    },
+    "nsw.budget.lib.3": {
+      "text": "Koalisyon, gelir açığını kapatacağını söylüyor, ancak Herald, Çarşamba günü ayrıntı vermediğini bildirdi. Bütçe belgeleri dört yıl içinde bordro vergisinden 943 milyon dolar daha fazla gelir öngörüyor.",
+      "src_hash": "747ea2df7809"
     },
     "nsw.budget.grn.1": {
       "text": "Kamu sektörü ücret tavanını kaldırmak.",
@@ -199,60 +199,68 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "Hazine Bakanı Daniel Mookhey tarafından 23 Haziran 2026'da sunulan NSW 2026–27 Bütçesi, sağlık finansmanında 10,3 milyar $'lık artış ve okullar için 9,2 milyar $ içeriyor. Ayrıca ön cephe aile içi ve yakın partner şiddeti hizmetlerinin finansmanında %50'lik artış da yer alıyor.",
-      "src_hash": "459f653bc5c2"
+      "text": "NSW Bütçesi 2026-27, İşçi Partisi'nden Hazine Bakanı Daniel Mookhey tarafından 23 Haziran 2026'da açıklandı. Bütçe, hastane inşası ve yenilenmesi için 11,9 milyar dolar ile hizmetleri artırmak ve personele ödeme yapmak için ayrıca 10,3 milyar dolar içeriyor.",
+      "src_hash": "fce9076618ac"
     },
     "nsw.services.lab.2": {
-      "text": "Hükümet basın bildirilerinin bir özeti; hastane inşası ve modernizasyonu için 11,9 milyar $, hastane ekipmanı ve tesisleri için 400 milyon $ ile Tecrit Edilmiş Hastalar Seyahat ve Konaklama Yardım Programı için 71,7 milyon $ tutarlarını sıralıyor. Ayrıca ruh sağlığı hizmetleri için 112,3 milyon $, NSW Polis Teşkilatı ve NSW Suç Komisyonu için 126,2 milyon $ ve 49 yeni devlet anaokulunu da listeliyor.",
-      "src_hash": "2894c6474095"
+      "text": "2026-27 Bütçesi, Batı Sidney'deki 4,1 milyar dolar dahil olmak üzere yeni ve yenilenen okullar için dört yılda 9,2 milyar dolar sağlıyor. Ayrıca NSW Polis Teşkilatı ve NSW Suç Komisyonu için 126,2 milyon dolar ayırıyor.",
+      "src_hash": "c80fc2ba3b61"
     },
     "nsw.services.lab.3": {
-      "text": "Başbakan Chris Minns, polis alımını yüzde 30 artırmak amacıyla Goulburn polis akademisinde dördüncü yıllık bir sınıf açıklandığını duyurdu. Polis Bakanı Yasmin Catley ise 19 Mayıs 2026 itibarıyla ruh sağlığı çağrılarıyla ilgili NSW Sağlık Bakanlığı ile yapılan anlaşmanın \"imzalanmasına çok yakın\" olduğunu söyledi.",
-      "src_hash": "e76c7f43a158"
+      "text": "Mayıs 2026'da bir Polis Derneği konferansında Başbakan Chris Minns, Goulburn'deki polis akademisinde dördüncü yıllık bir sınıf açılacağını duyurdu. Amaç, personel boşluklarını doldurmak için polis alımını yüzde 30 artırmak.",
+      "src_hash": "cfe18f4fe326"
     },
     "nsw.services.lib.1": {
-      "text": "NSW Liberals lideri Kellie Sloane, Mart seçimlerinden sonra, kovalamaca sırasındaki polis memurlarına cezai ve hukuki sorumluluktan daha geniş koruma sağlayacak bir yasa tasarısı getireceğine söz verdi. Bu koruma yalnızca memurların dürüst, yasalara uygun hareket etmeleri ve ihmal göstermemeleri durumunda geçerli olacak.",
-      "src_hash": "5313533aaccf"
+      "text": "Oppositionsleiterin Kellie Sloane hat zugesagt, nach der Märzwahl eine Gesetzesvorlage einzubringen, die Polizeibeamten einen umfassenderen Schutz vor strafrechtlicher und zivilrechtlicher Haftung bei Verfolgungsfahrten bietet, die zu Todesfällen oder Verletzungen führen. Dieser Schutz würde nur gelten, wenn die Beamten ehrlich, rechtmäßig und ohne Fahrlässigkeit gehandelt haben, wobei eine etwaige zivilrechtliche Haftung auf den Staat übergehen würde.",
+      "src_hash": "a1c7b4d5fb42"
     },
     "nsw.services.lib.2": {
-      "text": "Bayan Sloane, geçerli olabilecek her türlü hukuki sorumluluğun devlete geçeceğini ve bu nedenle yaralananların yine de tazminat talep edebileceğini söyledi. Korumaların \"tüm görevleri\", tazerler dahil, kapsayabileceğini ve Kuzey Bölgesi ile Güney Avustralya'daki uygulamalar örnek alınarak tasarlanacağını belirtti.",
-      "src_hash": "a3c381f43b77"
+      "text": "Sloane sagte, der Schutz würde sich wahrscheinlich über Verfolgungsfahrten hinaus auf \"alle Dienstpflichten\" erstrecken, einschließlich des Einsatzes von Tasern, wobei die Einzelheiten noch ausgearbeitet werden müssten. Die Gesetze sollten sich an Regelungen im Northern Territory und in South Australia orientieren.",
+      "src_hash": "1093dfe306cd"
     },
     "nsw.services.lib.3": {
-      "text": "NSW Polis Bakanı Yasmin Catley, daha fazla ayrıntıya ihtiyaç olduğunu ve NSW'nin polise zaten hukuki sorumluluğa karşı tam koruma sağladığını söyledi. NSW Polisi'nin 2025-26 yıllık raporu, kurumun 30 Haziran itibarıyla yetkili kadronun 2.704 memur altında olduğunu gösterdi.",
-      "src_hash": "c845068bbfa9"
+      "text": "Der liberale Kandidat Mick Willan sagte, der Vorschlag stehe im Zusammenhang mit dem Halten von Polizeikräften. Der Jahresbericht der NSW Police 2025-26 zeigte, dass die Polizei zum 30. Juni 2.704 Beamte unter ihrer genehmigten Personalstärke lag.",
+      "src_hash": "7672aa30a152"
     },
     "nsw.services.grn.1": {
-      "text": "Greens NSW sağlık politikası, birincil, uzman ve yardımcı sağlık hizmetleri sunan, cep harcaması gerektirmeyen, kamu finansmanlı klinikleri hedefliyor. Ayrıca Eczane Yardım Programı'nda (PBS) yer alan ilaçlardaki katkı paylarını kaldırmayı ve Avustralya Bağışıklama El Kitabı'nda önerilen tüm aşıları ücretsiz hale getirmeyi amaçlıyor.",
-      "src_hash": "93ac47b6b46a"
+      "text": "Die Gesundheitspolitik der Greens NSW zielt auf öffentlich finanzierte Kliniken ab, die primäre, fachärztliche und gesundheitsbezogene Begleitberufe anbieten, ohne dass Patientinnen und Patienten Kosten selbst tragen müssen. Außerdem soll die Zuzahlung für verschreibungspflichtige Arzneimittel, die im Pharmaceutical Benefits Scheme aufgeführt sind, abgeschafft werden.",
+      "src_hash": "334015a65af2"
     },
     "nsw.services.grn.2": {
-      "text": "Greens NSW eğitim politikası, tüm devlet okullarını Okul Kaynak Standardı'nın en az yüzde 100'üne ve ihtiyaca dayalı ek ödeneklere göre finanse etmeyi amaçlıyor. Ayrıca tüm çocuklara iki yıl ücretsiz devlet okulu öncesi eğitimi sunulmasını ve kamu mesleki eğitim ve öğretim finansmanının yüzde 100'ünün TAFE'ye aktarılmasını öneriyor.",
-      "src_hash": "8eed6bd644a6"
+      "text": "NSW Yeşiller Partisi'nin sağlık politikası, diş ve ruh sağlığı hizmetlerinin cepten ödeme yapılmadan erişilebilir olması gerektiğini belirtiyor. Ayrıca özel sağlık sigortasına yapılan kamu sübvansiyonlarını kamu sağlık sistemine yönlendirmeyi hedefliyor.",
+      "src_hash": "d96a93aa9b4a"
     },
     "nsw.services.grn.3": {
-      "text": "Greens NSW sağlık politikası, diş ve ruh sağlığı hizmetlerinin cep harcaması gerektirmeden erişilebilir olması gerektiğini belirtiyor. Ayrıca özel sağlık sigortasına yönelik kamu sübvansiyonlarının kamu sağlık sistemine yönlendirilmesini öneriyor.",
-      "src_hash": "95d00bdff967"
+      "text": "NSW Yeşiller Partisi'nin eğitim politikası, tüm devlet okullarını en az Okul Kaynak Standardı'nın yüzde 100'ü artı ihtiyaca dayalı ek ödeneklerle finanse etmeyi hedefliyor. Ayrıca iki yıllık ücretsiz devlet anaokulu sağlamayı ve kamu mesleki eğitim (VET) fonlarının yüzde 100'ünü TAFE'ye yönlendirmeyi amaçlıyor.",
+      "src_hash": "30500bfe9029"
     },
     "nsw.services.on.1": {
       "text": "Partinin web sitesine göre, sahte talepler ve Medicare'in kötüye kullanımı nedeniyle her yıl en fazla 3 milyar dolar kaybediliyor. Grattan Institute'tan Peter Breadon, alıntılanan 2023 inceleme rakamının halkın dolandırıcılığıyla değil, sağlayıcıların uyumsuzluğuyla ilgili olduğunu söyledi.",
       "src_hash": "1221172c2f1c"
     },
     "nsw.other.lab.1": {
-      "text": "Taranan kaynaklarda bulunamadı.",
-      "src_hash": "4fe4db624290"
+      "text": "NSW Hükümeti, 2024–28 dönemi için stratejik bir genel bakış içeren ilk NSW Devlet Göç Planı'nı yayımladı. Plan, kritik düzeyde açık bulunan alanlardaki beceri ihtiyaçlarını karşılamayı da içeren göç önceliklerini belirliyor.",
+      "src_hash": "5dbcb128ab77"
+    },
+    "nsw.other.lab.2": {
+      "text": "Plan altı Kritik Beceri Alanı'nı sayıyor: inşaat, net sıfır ve enerji dönüşümü, bakım ve destek ekonomisi, dijital ve siber, tarım ve tarımsal gıda, ileri üretim. Plan, bu alanlardaki ihtiyaçların \"yurt içi beceri eğitimiyle tam olarak karşılanmasının olası olmadığını\" belirtiyor ve bu ihtiyaçların göçle desteklenebileceğini ifade ediyor.",
+      "src_hash": "0224f31a143b"
+    },
+    "nsw.other.lab.3": {
+      "text": "Plan, Avustralya Hükümetinin göç sisteminin uygulanmasından sorumlu olduğunu ve NSW'nin ortak öncelikler konusunda bu hükümetle birlikte çalıştığını belirtiyor. Göç çalışmalarını tüm yönetim kademeleri arasında uyumlu hale getirecek ulusal çok yıllı bir planlama modelini de sıralıyor.",
+      "src_hash": "8a4ff3da0cc0"
     },
     "nsw.other.lib.1": {
-      "text": "6 Ekim 2026'da Muhalefet Lideri Angus Taylor, Koalisyonun göç planını açıkladı. Plana göre net denizaşırı göç iki yıl boyunca yılda 100.000'e, üçüncü yılda 130.000'e ve dördüncü yılda 160.000'e düşürülecek. Ayrıca dört yıl içinde yaklaşık 650.000 geçici vize sahibi azaltılacak ve kalıcı beceri programı yılda 185.000 yer ile sınırlı tutulacak.",
-      "src_hash": "cfa89a72d032"
+      "text": "Federal Liberal-National Koalisyonu, 6 Ekim 2026'da bir göç politikası açıkladı. Politika, iki yıl boyunca yılda 100.000, üçüncü yıl 130.000 ve dördüncü yıl 160.000 net denizaşırı göç öngörüyor ve dört yıl içinde yaklaşık 650.000 geçici vize sahibinin sayısında azalma öneriyor.",
+      "src_hash": "3f89bcd0dbf0"
     },
     "nsw.other.lib.2": {
-      "text": "Plan, Geçici Mezun Vizelerini kaldıracak; mezuniyet sonrası vizeler ise doktora, sağlık, eğitim ve bölgesel üniversite öğrencileri için korunacak. Uluslararası öğrenci kayıtları 240.000'e indirilecek ve insani kabul kontenjanı yılda 10.000 yere, yani yarıya düşürülecek.",
-      "src_hash": "ae639463d83c"
+      "text": "Plan, Geçici Mezun Vizelerini kaldıracak; PhD, sağlık, eğitim ve bölgesel üniversite öğrencileri için mezuniyet sonrası vizeleri ise koruyacak. Uluslararası öğrenci kayıtlarını 240.000'e düşürmeyi, insani kabul kontenjanını yılda 10.000 yere indirmeyi ve kalıcı nitelikli göç programını 185.000 ile sınırlı tutmayı öngörüyor.",
+      "src_hash": "27ef25d122e4"
     },
     "nsw.other.lib.3": {
-      "text": "Koalisyon, Parlamento Bütçe Ofisi ile birlikte çalıştığını ve dört yıl boyunca yaklaşık 260 milyon dolarlık küçük bir olumlu bütçe etkisi öngördüğünü söylüyor. Nisan 2026'da açıklanan ilk bölümde, Avustralya Değerler Beyanı'na uyumun bir vize koşulu yapılması, Güvenli Ülkeler Listesi ve Gelişmiş Tarama Koordinasyon Merkezi öneriliyordu.",
-      "src_hash": "95058ca78e5c"
+      "text": "Koalisyon, Parlamento Bütçe Ofisi ile birlikte çalıştığını ve dört yıl içinde yaklaşık 260 milyon dolarlık bütçe kazancı öngördüğünü söylüyor. ABC News, daha geniş ekonomik etkiye ilişkin hiçbir modelleme yayımlanmadığını ve maliyet hesaplamalarının 2028 federal seçimine yakın bir zamanda açıklanacağının vaat edildiğini bildiriyor.",
+      "src_hash": "148f6ec0d949"
     },
     "nsw.other.grn.1": {
       "text": "Greens'in ulusal göç planı, insani kabul kontenjanını yılda 50.000 yere çıkarmayı ve sınırsız özel sponsorluk programı eklemeyi öneriyor. Ayrıca denizaşırı tutukluluğun sona erdirilmesini ve göç tutukluluğuna 7 günlük bir sınır getirilmesini öneriyor.",
