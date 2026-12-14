@@ -18,6 +18,9 @@ Rules:
 - Never rank, recommend, praise or criticise. Do not use loaded words. Same plain style for every party.
 - claim_type: "fact" for a government decision or an established fact; "party_claim" for a proposal, promise or a
   party's own claim (including claims about opponents or costs); "poll" for polling.
+- Do not say when or where a source was published: no release, report or article dates and no outlet names ("In a 6 November
+  2026 release, ...", "The ABC reported on 23 September 2026 that ..."). The site shows each source's name and date. Keep who
+  makes the claim ("Labor says") and dates that are part of the policy itself ("by 2030", "from 1 July 2027").
 - Every bullet needs source_ids taken from the SOURCES. Quote at most 15 words, and only exact words.
 - In a state election the party is the state party. Prefer its state policy. Use the same party's federal policy only when
   the sources give no state policy on that point, and then say so in the bullet ("The federal Coalition ...").
