@@ -195,6 +195,19 @@ function Term({ e }: { e: Election }) {
   );
 }
 
+function useCanHover() {
+  const [hover, setHover] = useState(false); // false on the server-rendered page, so the line is there without JavaScript
+  useEffect(() => {
+    if (!WEB || !window.matchMedia) return;
+    const q = window.matchMedia('(hover: hover) and (pointer: fine)');
+    setHover(q.matches);
+    const on = () => setHover(q.matches);
+    q.addEventListener?.('change', on);
+    return () => q.removeEventListener?.('change', on);
+  }, []);
+  return hover;
+}
+
 function Item({ b, e, refs }: { b: Bullet; e: Election; refs: React.ReactNode }) {
   const t = useTheme();
   const election = e.id;
@@ -203,6 +216,15 @@ function Item({ b, e, refs }: { b: Bullet; e: Election; refs: React.ReactNode })
     e.term_start && u(b.phase).replace('{d}', formatDate(e.term_start)),
     b.dated ? u('dated').replace('{d}', formatDate(b.dated)) : b.retrieved_at && u('checked').replace('{d}', formatDate(b.retrieved_at)),
   ].filter(Boolean).join(' · ');
+  // Where the reader can hover (a mouse), the date line is a tooltip on the bullet instead of a line under it. Touch
+  // screens, the app and pages without JavaScript keep the line, so the dates are never out of reach.
+  const hover = useCanHover();
+  const tip = (el: unknown) => {
+    if (WEB && el instanceof HTMLElement) {
+      if (hover && when) el.setAttribute('title', when);
+      else el.removeAttribute('title');
+    }
+  };
   const [copied, setCopied] = useState(false);
   const url = `${SITE.site_url}/au/${election}#${lang === 'en' ? '' : `lang-${lang}&`}${b.id}`;
   const share = async () => {
@@ -222,8 +244,10 @@ function Item({ b, e, refs }: { b: Bullet; e: Election; refs: React.ReactNode })
   const missing = b.claim_type === 'not_found';
   return (
     <View role="listitem" id={b.id} style={st.item}>
-      <T muted={missing} style={missing && { fontStyle: 'italic' }}>• {bullet(b.id, b.text)}{refs}</T>
-      {!!when && <T small muted>{when}</T>}
+      <View ref={tip}>
+        <T muted={missing} style={missing && { fontStyle: 'italic' }}>• {bullet(b.id, b.text)}{refs}</T>
+      </View>
+      {!!when && !hover && <T small muted>{when}</T>}
       <View style={st.actions}>
         <Pressable role="button" onPress={share}>
           <Text style={[st.action, { color: t.mut }]}>{copied ? u('copied') : u(WEB ? 'share' : 'shareApp')}</Text>
