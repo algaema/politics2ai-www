@@ -9,7 +9,7 @@ providers:
     write: anthropic/claude-haiku-5-5
     translate: anthropic/claude-haiku-5-5
   gemini:
-    verify: gemini/gemini-3.5-flash-lite   # free tier: Google may use prompts and replies to improve its products, so only public text (claims and the pages they cite) goes here
+    verify: gemini/gemini-3.6-flash   # the key must belong to a Google project with billing; send only public text
 verifiers:
   claude: [gemini]  # Gemini checks Claude's bullets; a verifier never comes from the author's provider
 panel:
