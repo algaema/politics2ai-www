@@ -39,7 +39,7 @@ spec:
     spec:
       automountServiceAccountToken: false
       containers:
-      - image: ghcr.io/algaema/politics2ai-www@sha256:ce5a2d5229469041983ce835859ced4942c039102b77b60beb4ca11e0d1b04d8
+      - image: ghcr.io/algaema/politics2ai-www@sha256:04317899fdcd195e5438aef47d05f6b3d95616db1570c16afff22be393e0dbd4
         livenessProbe:
           httpGet:
             path: /healthz
