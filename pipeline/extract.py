@@ -19,6 +19,9 @@ Rules:
 - claim_type: "fact" for a government decision or an established fact; "party_claim" for a proposal, promise or a
   party's own claim (including claims about opponents or costs); "poll" for polling.
 - Every bullet needs source_ids taken from the SOURCES. Quote at most 15 words, and only exact words.
+- In a state election the party is the state party. Prefer its state policy. Use the same party's federal policy only when
+  the sources give no state policy on that point, and then say so in the bullet ("The federal Coalition ...").
+- If the party leads the government, the government's decisions, budgets and programs count as the party's policy.
 - If the sources do not cover this party and topic, return {"bullets": []}. That is correct and preferred to guessing.
 Reply with JSON only: {"bullets": [{"text": "...", "claim_type": "...", "source_ids": ["..."]}]}"""
 

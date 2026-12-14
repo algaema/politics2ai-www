@@ -135,8 +135,8 @@
       "src_hash": "4fda74c53f27"
     },
     "nsw.transport.lab.1": {
-      "text": "In einer Mitteilung vom 6. November 2026 erklärte die Regierung Minns (Labor), dass sie im Falle einer Wiederwahl die Kommunen anweisen würde, mehr als 900 Millionen Dollar aus bereits eingezogenen Beiträgen zur lokalen Infrastruktur auszugeben. Dadurch sollten lokale Straßen, Parks und Gemeinschaftseinrichtungen vorgezogen umgesetzt werden, und zwar aus mehr als 4,6 Milliarden Dollar, die die Kommunen halten.",
-      "src_hash": "fabac23a56de"
+      "text": "In einer Mitteilung vom 6. November 2026 erklärte die Minns-Labor-Regierung, sie werde im Falle einer Wiederwahl Anweisungen erlassen, die es den Gemeinden erlauben, mehr als 900 Millionen US-Dollar der bereits eingezogenen kommunalen Infrastrukturbeiträge auszugeben. Damit sollen lokale Straßen, Parks und Gemeinschaftseinrichtungen vorgezogen werden, und zwar aus mehr als 4,6 Milliarden US-Dollar, die die Gemeinden halten.",
+      "src_hash": "fffeed0fb41a"
     },
     "nsw.transport.lib.1": {
       "text": "Speakman sagte, die Koalition werde Ankündigungen machen, „lange vor der nächsten Wahl“. Er sagte nicht, wie die Projekte finanziert werden sollen, und erklärte, die Partei werde „eine ganze Reihe“ von Optionen prüfen.",
@@ -161,6 +161,10 @@
     "nsw.budget.lab.2": {
       "text": "Der Haushalt sieht eine Erhöhung der Gesundheitsausgaben um 10,3 Mrd. $, 9,2 Mrd. $ für Schulen und eine Erhöhung der Mittel für Dienste bei häuslicher und familiärer Gewalt an vorderster Front um 50 % vor. Außerdem nennt das Regierungsmaterial für die Medien ein Infrastrukturprogramm über 116,7 Mrd. $.",
       "src_hash": "9d1becd07108"
+    },
+    "nsw.budget.lab.3": {
+      "text": "Ein 12-monatiges Paket zur Verkehrserschwinglichkeit umfasst insgesamt 561,4 Mio. $, darunter eine wöchentliche Mautobergrenze von 50 $ (gesenkt von 60 $) und einen Rabatt von 100 $ auf die Zulassung privater Fahrzeuge. Die neue Mautobergrenze gilt ab dem 6. Juli 2026 für 12 Monate.",
+      "src_hash": "833cf6ecb64e"
     },
     "nsw.budget.lib.1": {
       "text": "In ihrer Antwort auf den Haushalt schlug die Oppositionsführerin Kellie Sloane vor, die Schwelle für die Lohnsummensteuer von 1,2 Mio. $ auf 1,5 Mio. $ anzuheben, mit Anpassung an den Verbraucherpreisindex. Außerdem schlug sie vor, den Satz von 5,45 % auf 4,75 % für Unternehmen mit einer Lohnsumme von unter 10 Mio. $ zu senken.",
