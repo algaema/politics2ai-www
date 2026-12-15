@@ -50,8 +50,6 @@ export function Shell({ title, children, home }: { title: string; children: Reac
           <T>{u('sourceGap')}</T>
           <T>{u('digital')}</T>
           <T>{u('purpose')}</T>
-          {/* A legal statement: the same English words in every language */}
-          <T {...(WEB ? ({ lang: 'en', dir: 'ltr' } as object) : {})}>{SITE.authorisation}</T>
         </Note>
       </View>
       <View role="main">{children}</View>
@@ -59,6 +57,8 @@ export function Shell({ title, children, home }: { title: string; children: Reac
         <T small muted>
           {SITE.site_name} · {u('contact')}: <A href={`mailto:${SITE.contact_email}`}>{SITE.contact_email}</A>
         </T>
+        {/* A legal statement: the same English words in every language */}
+        <T small {...(WEB ? ({ lang: 'en', dir: 'ltr' } as object) : {})}>{SITE.authorisation}</T>
       </View>
     </View>
   );
