@@ -9,7 +9,6 @@ export const SITE = siteJson as {
   site_url: string;
   site_name: string;
   contact_email: string;
-  authorisation: string;
   support_url: string;
   default_provider: string;
   providers: Record<string, string>;
