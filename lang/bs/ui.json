@@ -53,5 +53,21 @@
   "shuffle": "Promiješaj",
   "orderDefault": "Podrazumijevani redoslijed",
   "moveEarlier": "Pomjeri {p} ranije",
-  "moveLater": "Pomjeri {p} kasnije"
+  "moveLater": "Pomjeri {p} kasnije",
+  "name_act": "Australijska glavna teritorija",
+  "name_federal": "Savezni",
+  "note_federal": "Pretpostavka: najkasniji mogući datum izbora za Predstavnički dom, prema Parlamentarnoj biblioteci. Premijer određuje stvarni datum, koji može biti i ranije.",
+  "name_nsw": "Novi Južni Wales",
+  "name_nt": "Sjeverna teritorija",
+  "note_nt": "Pretpostavka: četvrta subota u augustu 2028, prema pravilu o fiksnom trajanju mandata Sjeverne teritorije.",
+  "name_qld": "Queensland",
+  "note_qld": "Pretpostavka: posljednja subota u oktobru 2028, prema pravilu o fiksnom trajanju mandata Queenslanda.",
+  "name_sa": "Južna Australija",
+  "note_sa": "Pretpostavka: treća subota u martu 2030., prema pravilu o fiksnom trajanju mandata u Južnoj Australiji.",
+  "name_tas": "Tasmanija",
+  "note_tas": "Pretpostavka, procjena otprilike najkasnijeg mogućeg datuma. Mandat Zastupničkog doma (House of Assembly) ističe otprilike 5. augusta 2029. (četiri godine od vraćanja izbornih naloga 5. augusta 2025.), nakon čega slijedi izbor. Izbor može biti raspisan ranije.",
+  "name_vic": "Viktorija",
+  "note_vic": "Pretpostavka: posljednja subota u novembru 2030., prema pravilu fiksnog mandata u Viktoriji.",
+  "name_wa": "Zapadna Australija",
+  "note_wa": "Pretpostavka: druga subota u martu 2029., prema pravilu fiksnog mandata u Zapadnoj Australiji."
 }

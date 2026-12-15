@@ -53,5 +53,21 @@
   "shuffle": "Changanya",
   "orderDefault": "Mpangilio wa chaguo-msingi",
   "moveEarlier": "Sogeza {p} mbele",
-  "moveLater": "Sogeza {p} nyuma"
+  "moveLater": "Sogeza {p} nyuma",
+  "name_act": "Eneo Kuu la Australia (ACT)",
+  "name_federal": "Shirikisho",
+  "note_federal": "Dhana: tarehe ya mwisho inayowezekana kabisa ya uchaguzi wa Baraza la Wawakilishi, kutoka Maktaba ya Bunge. Waziri Mkuu ndiye huweka tarehe halisi, ambayo inaweza kuwa mapema zaidi.",
+  "name_nsw": "New South Wales (NSW)",
+  "name_nt": "Northern Territory",
+  "note_nt": "Dhana: Jumamosi ya nne ya Agosti 2028, kwa mujibu wa kanuni ya muda maalum ya Northern Territory.",
+  "name_qld": "Queensland",
+  "note_qld": "Dhana: Jumamosi ya mwisho ya Oktoba 2028, kwa mujibu wa kanuni ya muda maalum ya Queensland.",
+  "name_sa": "Australia Kusini",
+  "note_sa": "Dhana: Jumamosi ya tatu ya Machi 2030, kwa mujibu wa kanuni ya muda maalum ya Australia Kusini.",
+  "name_tas": "Tasmania",
+  "note_tas": "Dhana, makadirio ya tarehe ya mwisho kabisa inayowezekana. Muda wa Baraza la Wawakilishi unamalizika takriban tarehe 5 Agosti 2029 (miaka minne tangu kurudishwa kwa hati za uchaguzi tarehe 5 Agosti 2025), na uchaguzi hufuata. Unaweza kuitishwa mapema zaidi.",
+  "name_vic": "Victoria",
+  "note_vic": "Imedhaniwa: Jumamosi ya mwisho ya Novemba 2030, kwa mujibu wa kanuni ya muda maalum ya Victoria.",
+  "name_wa": "Australia Magharibi",
+  "note_wa": "Imedhaniwa: Jumamosi ya pili ya Machi 2029, kwa mujibu wa kanuni ya muda maalum ya Australia Magharibi."
 }

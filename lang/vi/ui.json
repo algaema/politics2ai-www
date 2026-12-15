@@ -53,5 +53,21 @@
   "shuffle": "Xáo trộn",
   "orderDefault": "Thứ tự mặc định",
   "moveEarlier": "Chuyển {p} lên trước",
-  "moveLater": "Chuyển {p} xuống sau"
+  "moveLater": "Chuyển {p} xuống sau",
+  "name_act": "Lãnh thổ Thủ đô Úc",
+  "name_federal": "Liên bang",
+  "note_federal": "Giả định: ngày muộn nhất có thể cho cuộc bầu cử Hạ viện, theo Thư viện Quốc hội. Thủ tướng quyết định ngày bầu cử thực tế, và ngày đó có thể sớm hơn.",
+  "name_nsw": "New South Wales",
+  "name_nt": "Lãnh thổ Phía Bắc",
+  "note_nt": "Giả định: Thứ Bảy thứ tư của tháng Tám năm 2028, theo quy định nhiệm kỳ cố định của Lãnh thổ Phía Bắc.",
+  "name_qld": "Queensland",
+  "note_qld": "Giả định: Thứ Bảy cuối cùng của tháng Mười năm 2028, theo quy định nhiệm kỳ cố định của Queensland.",
+  "name_sa": "Nam Úc",
+  "note_sa": "Giả định: Thứ Bảy thứ ba của tháng Ba năm 2030, theo quy định nhiệm kỳ cố định của Nam Úc.",
+  "name_tas": "Tasmania",
+  "note_tas": "Giả định, là ước tính về thời điểm muộn nhất có thể. Nhiệm kỳ của Hạ viện kết thúc khoảng ngày 5 tháng 8 năm 2029 (bốn năm kể từ ngày nhận lại các lệnh bầu cử vào ngày 5 tháng 8 năm 2025), và cuộc bầu cử diễn ra sau đó. Cuộc bầu cử có thể được tổ chức sớm hơn.",
+  "name_vic": "Victoria",
+  "note_vic": "Giả định: Thứ Bảy cuối cùng của tháng 11 năm 2030, theo quy định nhiệm kỳ cố định của Victoria.",
+  "name_wa": "Tây Australia",
+  "note_wa": "Giả định: Thứ Bảy thứ hai của tháng 3 năm 2029, theo quy định nhiệm kỳ cố định của Tây Australia."
 }

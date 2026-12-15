@@ -53,5 +53,21 @@
   "shuffle": "Mescola",
   "orderDefault": "Ordine predefinito",
   "moveEarlier": "Sposta {p} più in alto",
-  "moveLater": "Sposta {p} più in basso"
+  "moveLater": "Sposta {p} più in basso",
+  "name_act": "Australian Capital Territory",
+  "name_federal": "Federale",
+  "note_federal": "Ipotesi: la data più tarda possibile per un'elezione della Camera dei rappresentanti, secondo la Parliamentary Library. Il Primo ministro stabilisce la data effettiva, che potrebbe essere anticipata.",
+  "name_nsw": "Nuovo Galles del Sud",
+  "name_nt": "Territorio del Nord",
+  "note_nt": "Ipotesi: quarto sabato di agosto 2028, secondo la regola del mandato a durata fissa del Territorio del Nord.",
+  "name_qld": "Queensland",
+  "note_qld": "Ipotesi: ultimo sabato di ottobre 2028, secondo la regola del mandato a durata fissa del Queensland.",
+  "name_sa": "Australia Meridionale",
+  "note_sa": "Ipotesi: terzo sabato di marzo 2030, secondo la regola del mandato a durata fissa dell'Australia Meridionale.",
+  "name_tas": "Tasmania",
+  "note_tas": "Ipotesi, stima della data più tardiva possibile. Il mandato della Camera dell'Assemblea termina circa il 5 agosto 2029 (quattro anni dalla restituzione dei decreti di elezione il 5 agosto 2025), e segue un'elezione. Può essere indetta prima.",
+  "name_vic": "Victoria",
+  "note_vic": "Ipotizzato: ultimo sabato di novembre 2030, secondo la regola dei mandati a durata fissa del Victoria.",
+  "name_wa": "Australia Occidentale",
+  "note_wa": "Ipotizzato: secondo sabato di marzo 2029, secondo la regola dei mandati a durata fissa dell'Australia Occidentale."
 }

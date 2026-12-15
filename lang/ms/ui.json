@@ -53,5 +53,21 @@
   "shuffle": "Kocok",
   "orderDefault": "Susunan lalai",
   "moveEarlier": "Alihkan {p} ke atas",
-  "moveLater": "Alihkan {p} ke bawah"
+  "moveLater": "Alihkan {p} ke bawah",
+  "name_act": "Wilayah Ibu Kota Australia",
+  "name_federal": "Persekutuan",
+  "note_federal": "Andaian: tarikh terlewat yang mungkin untuk pilihan raya Dewan Perwakilan Rakyat, daripada Perpustakaan Parlimen. Perdana Menteri menetapkan tarikh sebenar, yang mungkin lebih awal.",
+  "name_nsw": "New South Wales",
+  "name_nt": "Wilayah Utara",
+  "note_nt": "Andaian: Sabtu keempat pada Ogos 2028, di bawah peraturan penggal tetap Wilayah Utara.",
+  "name_qld": "Queensland",
+  "note_qld": "Andaian: Sabtu terakhir pada Oktober 2028, di bawah peraturan penggal tetap Queensland.",
+  "name_sa": "Australia Selatan",
+  "note_sa": "Diandaikan: Sabtu ketiga dalam bulan Mac 2030, di bawah peraturan penggal tetap Australia Selatan.",
+  "name_tas": "Tasmania",
+  "note_tas": "Diandaikan, anggaran bagi tarikh paling lewat yang mungkin. Penggal House of Assembly berakhir kira-kira pada 5 Ogos 2029 (empat tahun selepas pulangan writ pada 5 Ogos 2025), dan pilihan raya diadakan selepas itu. Pilihan raya boleh diadakan lebih awal.",
+  "name_vic": "Victoria",
+  "note_vic": "Andaian: Sabtu terakhir bulan November 2030, di bawah peraturan penggal tetap Victoria.",
+  "name_wa": "Australia Barat",
+  "note_wa": "Andaian: Sabtu kedua bulan Mac 2029, di bawah peraturan penggal tetap Australia Barat."
 }

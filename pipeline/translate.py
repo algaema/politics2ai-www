@@ -25,6 +25,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from .config import load_yaml
 from .gateway import BudgetExceeded, Gateway
 from .jsonreply import loads_object
 from .lang import english_strings, languages, src_hash
@@ -135,7 +136,10 @@ def items_for(data, strings):
 UI_NOTE = """
 - These items are the website's interface text: headings, button and link labels, short status words and notices. Use
   the wording a {language} website would use for each (a button label stays short). {{d}} and {{p}} stand for a date
-  and a party name: keep them exactly as written, braces included, where they fit the sentence."""
+  and a party name: keep them exactly as written, braces included, where they fit the sentence.
+- Keys starting name_ are election names: an Australian state or territory, or "Federal" for the federal election.
+  Write the name {language} readers know it by (its full name, or the usual short form if that is what readers use);
+  transliterate only where the language has no name for it. Use the same names inside the other items."""
 
 
 def translate_language(gw, provider, code, label, bcp47, todo, prof=None, ui=False):
@@ -230,6 +234,23 @@ def translate_election(gw, provider, election_id, data, root=ROOT, only=None, wo
     return out, head + [''] + lines
 
 
+def sync_election_strings(root):
+    """Copies each election's name and date note from config/elections/*.yaml into lang/en/ui.json as name_<id> and
+    note_<id>, so they are translated with the other interface strings (scripts/validate.mjs checks they match)."""
+    f = root / 'lang/en/ui.json'
+    en = json.loads(f.read_text())
+    base = {k: v for k, v in en.items() if not k.startswith(('name_', 'note_'))}
+    extra = {}
+    for c in sorted((root / 'config/elections').glob('*.yaml')):
+        e = load_yaml(c.read_text())
+        extra[f'name_{e["id"]}'] = e['name']
+        if e.get('date_note'):
+            extra[f'note_{e["id"]}'] = e['date_note']
+    new = {**base, **extra}
+    if new != en:
+        f.write_text(json.dumps(new, indent=2, ensure_ascii=False) + '\n')
+
+
 def ui_todo(root, code):
     """{key: English} of the shared strings lang/<code>/ui.json is missing or holds a stale translation of."""
     en = json.loads((root / 'lang/en/ui.json').read_text())
@@ -241,6 +262,8 @@ def ui_todo(root, code):
 def translate_ui(gw, provider, root=ROOT, only=None, workers=WORKERS):
     """Translates the shared strings into every language that needs them and writes lang/<code>/ui.json (in the
     English's key order) and lang/ui-src.json. Returns the report lines."""
+    if (root / 'config/elections').is_dir():
+        sync_election_strings(root)
     en = json.loads((root / 'lang/en/ui.json').read_text())
     meta = {l['code']: l for l in json.loads((root / 'config/languages.json').read_text())}
     work = [(code, label, meta[code]['bcp47'], ui_todo(root, code), profile(root, code))

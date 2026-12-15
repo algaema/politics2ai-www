@@ -53,5 +53,21 @@
   "shuffle": "I-shuffle",
   "orderDefault": "Default na pagkakasunod-sunod",
   "moveEarlier": "Ilipat nang mas maaga ang {p}",
-  "moveLater": "Ilipat nang mas huli ang {p}"
+  "moveLater": "Ilipat nang mas huli ang {p}",
+  "name_act": "Australian Capital Territory",
+  "name_federal": "Federal",
+  "note_federal": "Ipinapalagay: ang pinakahuling posibleng petsa para sa halalan sa House of Representatives, ayon sa Parliamentary Library. Ang Punong Ministro ang nagtatakda ng aktwal na petsa, na maaaring mas maaga.",
+  "name_nsw": "New South Wales",
+  "name_nt": "Northern Territory",
+  "note_nt": "Ipinalagay: ikaapat na Sabado ng Agosto 2028, ayon sa fixed-term na tuntunin ng Northern Territory.",
+  "name_qld": "Queensland",
+  "note_qld": "Ipinalagay: huling Sabado ng Oktubre 2028, ayon sa fixed-term na tuntunin ng Queensland.",
+  "name_sa": "South Australia",
+  "note_sa": "Ipinalagay: ikatlong Sabado ng Marso 2030, ayon sa panuntunan ng South Australia para sa nakapirming termino.",
+  "name_tas": "Tasmania",
+  "note_tas": "Ipinalagay, isang tantiya ng halos pinakahuling posibleng petsa. Nagtatapos ang termino ng House of Assembly sa mga 5 Agosto 2029 (apat na taon mula sa pagbabalik ng mga writ noong 5 Agosto 2025), at susundan ito ng halalan. Maaari itong tawagin nang mas maaga.",
+  "name_vic": "Victoria",
+  "note_vic": "Ipinapalagay: huling Sabado ng Nobyembre 2030, ayon sa patakaran ng Victoria sa takdang termino.",
+  "name_wa": "Western Australia",
+  "note_wa": "Ipinapalagay: ikalawang Sabado ng Marso 2029, ayon sa patakaran ng Western Australia sa takdang termino."
 }

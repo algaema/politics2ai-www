@@ -194,3 +194,19 @@ def test_ui_string_a_language_refused_keeps_its_old_hash(tmp_path):
     T.translate_ui(gw(lambda s, items: json.dumps({'items': {k: 'no placeholder' for k in items}})), 'claude', root)
     assert json.loads((root / 'lang/ui-src.json').read_text()) == {'since': 'stale0000000'}
     assert json.loads((root / 'lang/it/ui.json').read_text()) == {'since': 'old'}
+
+
+def test_election_names_and_notes_become_ui_strings_and_are_translated(tmp_path):
+    root = make_root(tmp_path)
+    (root / 'config/elections').mkdir()
+    (root / 'config/elections/nsw.yaml').write_text('id: nsw\nname: New South Wales\ndate_note: null\n')
+    (root / 'config/elections/sa.yaml').write_text('id: sa\nname: South Australia\ndate_note: "Assumed: third Saturday."\n')
+    (root / 'lang/en/ui.json').write_text(json.dumps({'share': 'Copy link', 'name_old': 'Gone'}))
+    for c in ('it', 'ja'):
+        (root / 'lang' / c / 'ui.json').write_text(json.dumps({'share': 'x'}))
+    g = gw(fake)
+    T.translate_ui(g, 'claude', root)
+    assert json.loads((root / 'lang/en/ui.json').read_text()) == {
+        'share': 'Copy link', 'name_nsw': 'New South Wales', 'name_sa': 'South Australia', 'note_sa': 'Assumed: third Saturday.'}
+    assert json.loads((root / 'lang/it/ui.json').read_text())['name_nsw'] == '[IT] New South Wales'
+    assert 'election names' in g.seen[0][0]

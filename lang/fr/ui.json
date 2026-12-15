@@ -53,5 +53,21 @@
   "shuffle": "Mélanger",
   "orderDefault": "Ordre par défaut",
   "moveEarlier": "Déplacer {p} vers le haut",
-  "moveLater": "Déplacer {p} vers le bas"
+  "moveLater": "Déplacer {p} vers le bas",
+  "name_act": "Territoire de la capitale australienne",
+  "name_federal": "Fédéral",
+  "note_federal": "Hypothèse : la date la plus tardive possible pour une élection à la Chambre des représentants, selon la Bibliothèque parlementaire. Le Premier ministre fixe la date réelle, qui peut être antérieure.",
+  "name_nsw": "Nouvelle-Galles du Sud",
+  "name_nt": "Territoire du Nord",
+  "note_nt": "Hypothèse : quatrième samedi d'août 2028, selon la règle de mandat à durée fixe du Territoire du Nord.",
+  "name_qld": "Queensland",
+  "note_qld": "Hypothèse : dernier samedi d'octobre 2028, selon la règle de mandat à durée fixe du Queensland.",
+  "name_sa": "Australie-Méridionale",
+  "note_sa": "Hypothèse : troisième samedi de mars 2030, selon la règle de mandat à durée fixe de l'Australie-Méridionale.",
+  "name_tas": "Tasmanie",
+  "note_tas": "Hypothèse, estimation de la date limite la plus tardive. Le mandat de la Chambre d'assemblée prend fin vers le 5 août 2029 (quatre ans après le retour des brefs électoraux le 5 août 2025), et une élection suit. Elle peut être convoquée plus tôt.",
+  "name_vic": "Victoria",
+  "note_vic": "Hypothèse : dernier samedi de novembre 2030, selon la règle de mandat à durée fixe de Victoria.",
+  "name_wa": "Australie-Occidentale",
+  "note_wa": "Hypothèse : deuxième samedi de mars 2029, selon la règle de mandat à durée fixe de l'Australie-Occidentale."
 }

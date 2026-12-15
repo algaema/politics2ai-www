@@ -53,5 +53,21 @@
   "shuffle": "Acak",
   "orderDefault": "Urutan default",
   "moveEarlier": "Pindahkan {p} ke atas",
-  "moveLater": "Pindahkan {p} ke bawah"
+  "moveLater": "Pindahkan {p} ke bawah",
+  "name_act": "Wilayah Ibu Kota Australia",
+  "name_federal": "Federal",
+  "note_federal": "Diasumsikan: tanggal paling akhir yang mungkin untuk pemilihan DPR, menurut Parliamentary Library. Perdana Menteri yang menetapkan tanggal sebenarnya, dan tanggal tersebut bisa lebih awal.",
+  "name_nsw": "New South Wales",
+  "name_nt": "Northern Territory",
+  "note_nt": "Diasumsikan: Sabtu keempat di bulan Agustus 2028, berdasarkan aturan masa jabatan tetap Northern Territory.",
+  "name_qld": "Queensland",
+  "note_qld": "Diasumsikan: Sabtu terakhir di bulan Oktober 2028, berdasarkan aturan masa jabatan tetap Queensland.",
+  "name_sa": "Australia Selatan",
+  "note_sa": "Diasumsikan: Sabtu ketiga bulan Maret 2030, berdasarkan aturan masa jabatan tetap Australia Selatan.",
+  "name_tas": "Tasmania",
+  "note_tas": "Diasumsikan, sebagai perkiraan tanggal paling akhir yang mungkin. Masa jabatan House of Assembly berakhir sekitar 5 Agustus 2029 (empat tahun sejak pengembalian writ pada 5 Agustus 2025), dan pemilihan umum berlangsung setelahnya. Pemilihan umum dapat diselenggarakan lebih awal.",
+  "name_vic": "Victoria",
+  "note_vic": "Diasumsikan: Sabtu terakhir di bulan November 2030, sesuai aturan masa jabatan tetap Victoria.",
+  "name_wa": "Australia Barat",
+  "note_wa": "Diasumsikan: Sabtu kedua di bulan Maret 2029, sesuai aturan masa jabatan tetap Australia Barat."
 }

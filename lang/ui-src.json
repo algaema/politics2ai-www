@@ -53,5 +53,21 @@
   "shuffle": "317cb3a7efad",
   "orderDefault": "f44484d34e98",
   "moveEarlier": "bd6ff478a1aa",
-  "moveLater": "d75da4e9bac4"
+  "moveLater": "d75da4e9bac4",
+  "name_act": "025e9f1dd62a",
+  "name_federal": "f0f802c2defd",
+  "note_federal": "0b1e7e3ed83e",
+  "name_nsw": "38088e7f3ae2",
+  "name_nt": "2eb05a93c1e4",
+  "note_nt": "f81877ab267e",
+  "name_qld": "beee2712f137",
+  "note_qld": "bec69367c705",
+  "name_sa": "b89a2ccd329c",
+  "note_sa": "5bcb4601d2e7",
+  "name_tas": "f9092684b7fe",
+  "note_tas": "399779ca13b0",
+  "name_vic": "c7a11e9a55de",
+  "note_vic": "154d193a9b17",
+  "name_wa": "ac20480ac27b",
+  "note_wa": "504b501d3531"
 }

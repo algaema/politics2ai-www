@@ -53,5 +53,21 @@
   "shuffle": "Isku qas",
   "orderDefault": "Kala horrayn caadi ah",
   "moveEarlier": "{p} hore u dhig",
-  "moveLater": "{p} gadaal u dhig"
+  "moveLater": "{p} gadaal u dhig",
+  "name_act": "Aagga Caasimadda Ustareeliya",
+  "name_federal": "Federaal",
+  "note_federal": "Waxaa loo qaatay taariikhda ugu dambeysa ee suurtagal ah ee doorashada Golaha Wakiilada, oo laga soo qaatay Maktabadda Baarlamaanka. Ra'iisul wasaaraha ayaa go'aamiya taariikhda dhabta ah, taas oo hor iman karta.",
+  "name_nsw": "New South Wales",
+  "name_nt": "Northern Territory",
+  "note_nt": "Waxaa la qaatay: Sabtida afaraad ee bisha Agoosto 2028, iyadoo la raacayo xeerka waqtiga go'an ee Northern Territory.",
+  "name_qld": "Queensland",
+  "note_qld": "Waxaa la qaatay: Sabtida ugu dambeysa ee bisha Oktoobar 2028, iyadoo la raacayo xeerka waqtiga go'an ee Queensland.",
+  "name_sa": "Awstraaliya Koofureed",
+  "note_sa": "La qaatay: Sabtida saddexaad ee Maarso 2030, iyadoo la raacayo xeerka muddada go'an ee Awstraaliya Koofureed.",
+  "name_tas": "Tasmaaniya",
+  "note_tas": "La qaatay, qiyaas ah oo ku dhowaad taariikhda ugu dambeysa ee suurtagal ah. Muddada Golaha Wakiilada ayaa dhammaanaysa qiyaastii 5 Ogosto 2029 (afar sano laga bilaabo markii qoraallada doorashada laga soo celiyay 5 Ogosto 2025), kadibna waxaa ku xigta doorasho. Waa suurtagal in la isku diyaariyo ka hor.",
+  "name_vic": "Victoria",
+  "note_vic": "Waxaa la qaatay: Sabtida ugu dambeysa bishii Noofambar 2030, iyadoo la raacayo xeerka muddada go'an ee Victoria.",
+  "name_wa": "Western Australia",
+  "note_wa": "Waxaa la qaatay: Sabtida labaad ee bishii Maarso 2029, iyadoo la raacayo xeerka muddada go'an ee Western Australia."
 }

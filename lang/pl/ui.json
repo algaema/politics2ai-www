@@ -53,5 +53,21 @@
   "shuffle": "Losuj",
   "orderDefault": "Domyślna kolejność",
   "moveEarlier": "Przesuń {p} wcześniej",
-  "moveLater": "Przesuń {p} później"
+  "moveLater": "Przesuń {p} później",
+  "name_act": "Australijskie Terytorium Stołeczne",
+  "name_federal": "Federalne",
+  "note_federal": "Założenie: najpóźniejsza możliwa data wyborów do Izby Reprezentantów, według Biblioteki Parlamentarnej. Premier wyznacza rzeczywistą datę, która może być wcześniejsza.",
+  "name_nsw": "Nowa Południowa Walia",
+  "name_nt": "Terytorium Północne",
+  "note_nt": "Założenie: czwarta sobota sierpnia 2028 roku, zgodnie z zasadą stałych kadencji obowiązującą w Terytorium Północnym.",
+  "name_qld": "Queensland",
+  "note_qld": "Założenie: ostatnia sobota października 2028 roku, zgodnie z zasadą stałych kadencji obowiązującą w Queenslandzie.",
+  "name_sa": "Australia Południowa",
+  "note_sa": "Założenie: trzecia sobota marca 2030 roku, zgodnie z zasadą stałej kadencji obowiązującą w Australii Południowej.",
+  "name_tas": "Tasmania",
+  "note_tas": "Założenie, szacunek najpóźniejszej możliwej daty. Kadencja Izby Zgromadzenia dobiega końca około 5 sierpnia 2029 roku (cztery lata od zwrotu nakazów wyborczych 5 sierpnia 2025 roku), po czym odbywają się wybory. Mogą zostać ogłoszone wcześniej.",
+  "name_vic": "Wiktoria",
+  "note_vic": "Założenie: ostatnia sobota listopada 2030 roku, zgodnie z przepisem o stałych kadencjach obowiązującym w Wiktorii.",
+  "name_wa": "Australia Zachodnia",
+  "note_wa": "Założenie: druga sobota marca 2029 roku, zgodnie z przepisem o stałych kadencjach obowiązującym w Australii Zachodniej."
 }
