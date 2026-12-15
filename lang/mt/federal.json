@@ -1,0 +1,278 @@
+{
+  "strings": {
+    "title": {
+      "text": "Elezzjoni Federali Awstraljana: Tqabbil tal-Politiki tal-Partiti",
+      "src_hash": "2d8e7ee12d5c"
+    },
+    "sub": {
+      "text": "Labor, Koalizzjoni Liberali-Nazzjonali, One Nation, Greens. Dak li kull partit għamel jew ippropona mill-elezzjoni ta' Mejju 2025 'il hawn. Kull punt għandu sors numerat. L-aħħar aġġornament: 15 ta' Diċembru 2026.",
+      "src_hash": "17c9bf62ddaa"
+    },
+    "notice": {
+      "text": "Ebda elezzjoni federali ma ġiet imsejħa. L-entrati ta' Labor huma deċiżjonijiet tal-gvern jew miżuri tal-baġit; l-entrati tal-partiti l-oħra huma proposti u pożizzjonijiet tal-pjattaforma, u jistgħu jinbidlu qabel l-elezzjoni li jmiss.",
+      "src_hash": "13b15e359c04"
+    },
+    "cdLabel": {
+      "text": "Għadd lura għall-aħħar data possibbli għall-elezzjoni li jmiss tal-Kamra tar-Rappreżentanti: is-Sibt 23 ta' Settembru 2028, 8:00 a.m. AEST (data assunta). id-data attwali tista' tkun qabel.",
+      "src_hash": "bad889e68119"
+    },
+    "noteB": {
+      "text": "Il-Labour jinsab fil-gvern, għalhekk l-entrati tiegħu huma deċiżjonijiet u miżuri baġitarji; l-entrati l-oħra huma proposti. “Platform” jindika l-politika permanenti ta' partit, mhux annunċ reċenti. Dikjarazzjonijiet dwar l-ispejjeż jew l-effetti jintwerew bħala talba ta' dak il-partit. L-entrati ta' One Nation ġejjin minn sommarju ta' diskors ta' Pauline Hanson ta' Ġunju 2026, peress li s-sit web tal-partit irrifjuta aċċess awtomatizzat.",
+      "src_hash": "07bb7a3a76ea"
+    },
+    "pn_lab": {
+      "text": "Australian Labor Party",
+      "src_hash": "b92292e16f2f"
+    },
+    "pn_lib": {
+      "text": "Il-Koalizzjoni Liberali-Nazzjonali",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Il-Greens Awstraljani",
+      "src_hash": "bce55fa62ea9"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation",
+      "src_hash": "b14c4bc33ee9"
+    },
+    "pd_lab": {
+      "text": "Fil-gvern. Rieletti fl-elezzjoni tat-3 ta' Mejju 2025. Prim Ministru Anthony Albanese",
+      "src_hash": "82928cd46d9a"
+    },
+    "pd_lib": {
+      "text": "Oppożizzjoni. Kap tal-Liberali Angus Taylor; kap tan-Nationals Matt Canavan",
+      "src_hash": "9dd3d8ee3f1f"
+    },
+    "pd_grn": {
+      "text": "Kap David Shoebridge (mit-30 ta' Settembru 2026)",
+      "src_hash": "e67623858b36"
+    },
+    "pd_on": {
+      "text": "Kap Pauline Hanson",
+      "src_hash": "d2a8fff724ca"
+    },
+    "ctx": {
+      "text": "L-aħħar elezzjoni federali saret fit-3 ta' Mejju 2025{1}. L-elezzjonijiet federali m'għandhomx data fissa. Il-Parliamentary Library jagħti t-23 ta' Settembru 2028 bħala l-aħħar data għal elezzjoni tal-House of Representatives, u t-20 ta' Mejju 2028 bħala l-aħħar għal elezzjoni tal-House u nofs is-Senate magħmula flimkien{2}. Din il-paġna tgħodd lura sat-23 ta' Settembru 2028; il-Prim Ministru jista' jsejjaħ l-elezzjoni qabel dik id-data.",
+      "src_hash": "b4b40786784b"
+    }
+  },
+  "bullets": {
+    "federal.energy.lab.1": {
+      "text": "Skema ta' Riżerva tal-Gass Domestiku, ħabbret fit-22 ta' Diċembru 2025: l-esportaturi tal-gass tal-kosta tal-Lvant għandhom jirriżervaw minn 15% sa 25% tal-produzzjoni tagħhom għall-użu Awstraljan, bil-bidu mistenni fl-2027.",
+      "src_hash": "5cdaa9b3dcb2"
+    },
+    "federal.energy.lab.2": {
+      "text": "Baġit 2026-27: aktar minn $10bn għall-provvista tal-fjuwil, inkluża riżerva ta' $3.2bn, pposseduta mill-gvern, ta' biljun litru ta' diesel u fjuwil tal-ajruplani.",
+      "src_hash": "e4e1414c5778"
+    },
+    "federal.energy.lab.3": {
+      "text": "Baġit 2026-27: itemm il-finanzjament għal programm tal-idroġenu aħdar u għall-programmi Solar Sunshot u Battery Breakthrough, u b'hekk jiffranka $1.3bn f'għaxar snin.",
+      "src_hash": "fb8894ccaca7"
+    },
+    "federal.energy.lib.1": {
+      "text": "Il-Koalizzjoni tgħid li Gvern tal-Koalizzjoni ta' Taylor jitfa' lura l-mandati ta' net zero, jitfa' lura l-Mekkaniżmu ta' Salvagwardja, jneħħi l-projbizzjoni fuq l-enerġija nukleari u jikkanċella erba' żoni ta' enerġija eolika offshore. Tgħid ukoll li jappoġġja l-faħam, il-gass, l-idroelettriku, l-enerġija nukleari, il-batteriji u r-rinnovabbli \"fl-postijiet it-tajbin\" u li jaħdem ma' sidien tal-impjanti tal-faħam biex iżomm il-ġenerazzjoni għaddejja.",
+      "src_hash": "06890cea7163"
+    },
+    "federal.energy.lib.2": {
+      "text": "Il-Koalizzjoni tipproponi li tiddoppja r-riżervi tal-fjuwil għal 60 jum u Facilità Awstraljana għas-Sigurtà tal-Fjuwil ta' $800 miljun biex tappoġġja aktar minn 1 biljun litru ta' ħażna ġdida tal-fjuwil. Tipproponi wkoll Skud għall-Prezz tal-Fjuwil li jaqta' t-taxxa fuq il-fjuwil għan-nofs meta l-prezz globali taż-żejt jibqa' ’l fuq minn US$100 kull barmil għal ġimagħtejn.",
+      "src_hash": "b68db1f19f46"
+    },
+    "federal.energy.lib.3": {
+      "text": "Il-pjan tal-Koalizzjoni, kif deskritt, jinvolvi t-tneħħija ta' politiki dwar l-emissjonijiet għall-vetturi u l-industrija, l-abbandun ta' erba' żoni offshore għall-enerġija mir-riħ u t-tħassir tal-Att dwar it-Tibdil fil-Klima biex jitneħħew il-miri legali ta' net zero. Malcolm Turnbull jgħid li dan iwassal għal bills tal-elettriku ogħla u jdgħajjef l-investiment fil-grid.",
+      "src_hash": "60dad7c2c798"
+    },
+    "federal.energy.on.1": {
+      "text": "One Nation tipproponi li tissostitwixxi t-Taxxa fuq ir-Rendita tar-Riżorsi Petroljeri għal proġetti ġodda tal-gass b'royalty fissa tal-Commonwealth fuq il-produzzjoni. Proġetti eżistenti jibqgħu taħt skema PRRT b'grandfathering, u Hanson ma tatx rata jew previżjonijiet tad-dħul, għalkemm l-ABC jgħid li ġiet irrapportata rata ta' 10 fil-mija.",
+      "src_hash": "3e2c0c693252"
+    },
+    "federal.energy.on.2": {
+      "text": "One Nation tipproponi break fit-taxxa ta' 30 fil-mija għall-esplorazzjoni, in skambju għall-opzjoni tal-Commonwealth li tixtri sehem ta' 30 fil-mija f'proġetti ġodda. Hanson tgħid li l-gvern jista' jidderieġi l-gass tiegħu lejn is-suq domestiku u jqiegħed il-profitti f'fond ta' investiment sovran.",
+      "src_hash": "7d628ff0fa0f"
+    },
+    "federal.energy.on.3": {
+      "text": "Il-politika ppubblikata ta' One Nation titlob li jintefqu $6.8bn biex jinbena reattur nukleari wieħed f'sit appoġġat minn konsultazzjoni komunitarja. Hanson qal ukoll li għandhom jinbnew żewġ reatturi fuq il-kosta tal-lvant u li l-finanzjament tat-taxpayers għandu jżomm operattiv l-impjant tal-enerġija b'faħam ta' Loy Yang.",
+      "src_hash": "04745c63ff91"
+    },
+    "federal.energy.grn.1": {
+      "text": "Il-Greens jippjanaw li jippassaw leġiżlazzjoni għal tnaqqis ta' 75% fl-emissjonijiet sal-2030 u emissjonijiet netti żero sal-2035, bil-għan ta' 100% enerġija rinnovabbli sal-2030, ikkoordinata minn Task Force Nazzjonali għall-Azzjoni dwar il-Klima. Il-pjattaforma ta' politika tal-partit titlob ukoll elettriku 100% rinnovabbli \"malajr kemm jista' jkun\" u investiment pubbliku fin-netwerks tat-trasmissjoni.",
+      "src_hash": "eb3bed8227a3"
+    },
+    "federal.energy.grn.2": {
+      "text": "Il-Greens jippjanaw li jipprojbixxu kull proġett ġdid tal-faħam, taż-żejt u tal-gass, jikkanċellaw il-permessi ta' esplorazzjoni, u jeliminaw gradwalment l-enerġija mill-faħam sal-2030 b'kalendarju nazzjonali ta' għeluq immaniġġjat mill-AEMO. Il-pjattaforma tagħhom titlob ukoll tneħħija ordnata sa żero tal-estrazzjoni, il-konsum u l-esportazzjoni tal-fjuwils fossili, u t-tneħħija tas-sussidji għall-fjuwils fossili.",
+      "src_hash": "a226e269d164"
+    },
+    "federal.energy.grn.3": {
+      "text": "Il-Greens jipproponu li jerġa' jiġi introdott prezz tal-karbonju ta' $100 għal kull tunnellata għal min iniġġes kbir li jarmi mill-inqas 25,000 tunnellata fis-sena, u li jiġu pprojbiti l-offsets internazzjonali taħt dik l-iskema.",
+      "src_hash": "c707830d4172"
+    },
+    "federal.housing.lab.1": {
+      "text": "Baġit tal-2026-27: in-negative gearing limitat għal djar ġodda mill-1 ta' Lulju 2027. Investimenti magħmula qabel is-7:30pm AEST tat-12 ta' Mejju 2026 ma jiġux affettwati. Il-gvern jgħid li dan se jgħin 75,000 persuna jixtru dar matul għaxar snin.",
+      "src_hash": "53dcc7e30380"
+    },
+    "federal.housing.lab.2": {
+      "text": "Il-projbizzjoni fuq investituri barranin li jixtru djar eżistenti estiża sa nofs l-2029.",
+      "src_hash": "b2b995091b3c"
+    },
+    "federal.housing.lab.3": {
+      "text": "Ammont addizzjonali ta' $2bn għal toroq, ilma u infrastruttura oħra meħtieġa għal djar ġodda. Il-gvern jgħid li dan se jappoġġja sa 65,000 dar matul għaxar snin.",
+      "src_hash": "726f4f082a08"
+    },
+    "federal.housing.lib.1": {
+      "text": "Il-Koalizzjoni tgħid li kull sena tillimita l-migrazzjoni netta barranija għall-għadd ta' djar ġodda mlestija fl-Awstralja. Il-Ministru għall-Akkomodazzjoni jirrapporta l-figura tad-djar mlestija lill-Parlament kull sena, u dan jistabbilixxi l-limitu tas-sena ta' wara.",
+      "src_hash": "bd3f08dae89e"
+    },
+    "federal.housing.lib.2": {
+      "text": "Il-Koalizzjoni tipproponi Fond ta' Infrastruttura tal-Akkomodazzjoni ta' $5 biljun għall-ilma, is-sewwera, l-enerġija u t-toroq, li tgħid li jista' jiftaħ il-pajjiż għal sa 400,000 dar, b'mill-inqas $1.5 biljun (30 fil-mija) riservati għaż-żoni reġjonali, rurali u remoti. Tgħid ukoll li t-tnaqqis tan-National Construction Code, filwaqt li jinżammu l-istandards bażiċi tas-sigurtà, jnaqqas il-kost ta' dar ġdida b'sa $70,000.",
+      "src_hash": "96d3540d1c6f"
+    },
+    "federal.housing.lib.3": {
+      "text": "Il-Koalizzjoni tipproponi li tirriserva l-iskema tad-depożitu ta' 5 fil-mija għaċ-ċittadini Awstraljani u li tħassar il-bidliet tat-taxxa fuq l-akkomodazzjoni ta' Labor, li tgħid li inkella jiswew mill-inqas 35,000 dar ġdida. L-ispejjeż tagħha, evalwati mill-Uffiċċju Parlamentari tal-Baġit, juru tfaddil kombinat ta' $4.7 biljun mill-abbandun ta' Help to Buy, il-fond tal-akkomodazzjoni soċjali, l-inċentivi tat-taxxa għall-build-to-rent u l-pagamenti lill-istati li jilħqu l-miri tal-provvista tal-akkomodazzjoni.",
+      "src_hash": "34a564bf62d8"
+    },
+    "federal.housing.on.1": {
+      "text": "Il-pjattaforma dwar l-akkomodazzjoni ta' One Nation tagħti lill-proprjetarji barranin ta' djar fl-Awstralja sentejn biex ibiegħu l-proprjetà tagħhom lil Awstraljan jew biex il-gvern jieħudha lura. Pauline Hanson qalet li dan japplika għal detenturi ta' viża temporanja u ċittadini barranin li jgħixu barra mill-pajjiż, mhux għal residenti permanenti, u li jwaqqaf studenti internazzjonali, residenti mhux permanenti u mhux ċittadini milli jixtru proprjetà futura.",
+      "src_hash": "c7a6cab81bf6"
+    },
+    "federal.housing.on.2": {
+      "text": "Hanson tgħaqqad il-kriżi tal-akkomodazzjoni mal-immigrazzjoni, u tgħid li l-akbar kawża tad-domanda hija l-immigrazzjoni għolja. One Nation ippubblikat mudelli li tgħid juru li l-pjan tagħha biex in-numru nett ta' migranti barranin jitnaqqas għal 130,000 f'tliet snin jaqta' bejn $2000 u $4300 kull sena mill-ispejjeż tal-kiri għall-kerrejja.",
+      "src_hash": "d67b42554910"
+    },
+    "federal.housing.grn.1": {
+      "text": "Pjattaforma: tneħħija gradwali tal-gearing negattiv u abolizzjoni tal-iskonti u l-eżenzjonijiet fuq it-taxxa tal-qligħ tal-kapital fuq proprjetà.",
+      "src_hash": "f5dc9875654e"
+    },
+    "federal.housing.grn.2": {
+      "text": "Pjattaforma: sehem ferm akbar ta' djar pubbliċi, b'djar pubbliċi u komunitarji li ma jiswewx aktar minn 25% tad-dħul tal-familja.",
+      "src_hash": "a26b1415c2b1"
+    },
+    "federal.budget.lab.1": {
+      "text": "Baġit 2026-27 (12 ta' Mejju 2026): l-iskont ta' 50% fuq it-taxxa tal-qligħ tal-kapital se jiġi sostitwit b'indiċizzazzjoni skont l-inflazzjoni mill-1 ta' Lulju 2027, b'taxxa minima ta' 30% fuq il-qligħat realizzati. Djar ġodda huma eżentati.",
+      "src_hash": "b91701aebb25"
+    },
+    "federal.budget.lab.2": {
+      "text": "Kreditu tat-Taxxa għall-Awstraljani Ħaddiema ta' $250 mill-Lulju 2028, li jiswa $6.4bn fuq erba' snin.",
+      "src_hash": "6c80a7ac9494"
+    },
+    "federal.budget.lab.3": {
+      "text": "Defiċit baġitarju ta' $31.5 biljun (1.0% tal-PDG) għall-2026-27. It-Tesor jipprevedi li l-bidliet fil-baġit se jgħollu $77 biljun matul l-għaxar snin sal-2036-37.",
+      "src_hash": "fcbeea446c4d"
+    },
+    "federal.budget.lib.1": {
+      "text": "Il-Koalizzjoni tgħid li għandha pakkett ta' tfaddil fuq il-baġit ta' $31 biljun li jkopri l-2028-29 sa 2031-32. Tgħid li l-pakkett iħalli l-Baġit $22 biljun aħjar f'sitt snin wara li jiġi ffinanzjat il-Garanzija tat-Taxxa Lura ta' $20 biljun.",
+      "src_hash": "3e07bea439a6"
+    },
+    "federal.budget.lib.2": {
+      "text": "Il-Koalizzjoni tgħid li l-Garanzija tat-Taxxa Lura tagħha tindiċizza l-limiti tad-dħul mit-taxxa fuq id-dħul mal-inflazzjoni, u tissostitwixxi l-Offset tat-Taxxa għall-Awstraljani Ħaddiema tal-Labour. Għal taxpayer tipiku tgħid li dan ifisser $250 addizzjonali fl-ewwel sena, li jitla' għal $500, $750 u $1,000 fis-snin ta' wara.",
+      "src_hash": "3eb5b52b57a6"
+    },
+    "federal.budget.lib.3": {
+      "text": "Il-Koalizzjoni tgħid li terġa' timponi limitu vinkolanti fuq it-taxxi, iżżomm it-tkabbir tan-nfiq taħt it-tkabbir ekonomiku, u timmira lejn it-tlugħ lura għal surplus. Tipproponi wkoll Fond għall-Ġenerazzjonijiet Futuri li jaħżen 80 ċenteżmu minn kull dollaru ta' qligħ straordinarju mir-riżorsi li jaqbeż it-tbassir, biex jitħallas id-dejn u jiġi ffinanzjat l-infrastruttura.",
+      "src_hash": "91b4200b2066"
+    },
+    "federal.budget.on.1": {
+      "text": "One Nation wiegħda li se tnaqqas l-aċċiża fuq il-fjuwil b'nofs għal tliet snin, tintroduċi income splitting għal koppji b'dipendenti, tneħħi l-GST fuq il-polza tal-assigurazzjoni, u teħles l-aċċiża fuq l-alkoħol mibjugħ fil-bars. Wiegħda wkoll iktar fondi għall-Medicare, limitu ogħla ta' dħul għall-pensjonanti qabel jitilfu l-benefiċċju tal-welfare, u limitu eżentat mit-taxxa ta' $35,000 għall-irtirati.",
+      "src_hash": "65e35832f6ce"
+    },
+    "federal.budget.on.2": {
+      "text": "Fir-reply tagħha għall-budget federali, Pauline Hanson wiegħdet li testendi l-income splitting għall-familji kollha. Qalet li t-tnaqqis tat-taxxa ta' 68¢ kuljum fil-budget \"se jitħassar għal kollox mill-bracket creep\".",
+      "src_hash": "661c2749b25d"
+    },
+    "federal.budget.on.3": {
+      "text": "Rapport wieħed jgħid li l-politiki ewlenin ta' One Nation dwar il-kost tal-għajxien jistgħu jiswew lill-budget federali aktar minn $90 biljun. Jgħid li l-ekonomisti jistaqsu jekk it-tnaqqis propost tal-infiq mill-partit ikunx qrib biżżejjed biex iħallashom.",
+      "src_hash": "69361abd4f42"
+    },
+    "federal.budget.grn.1": {
+      "text": "Talab lill-Labor jneħħi $33bn f'konċessjonijiet tat-taxxa fuq il-proprjetà u juża l-flus għal għajnuna lill-familji (dikjarazzjoni tal-partit, 13 ta' Ġunju 2026).",
+      "src_hash": "9e82392c8347"
+    },
+    "federal.budget.grn.2": {
+      "text": "Appoġġa l-pakkett tat-taxxa tal-Labour fis-Senat f'Ġunju 2026, b'emenda li tagħlaq il-lakuna għall-fondi tas-superannuation immexxija mill-membri li jinvestu fl-abitazzjoni.",
+      "src_hash": "fd72b05142b1"
+    },
+    "federal.services.lab.1": {
+      "text": "Baġit 2026-27: $25bn addizzjonali fuq ħames snin għall-isptarijiet pubbliċi, skont ftehim mal-istati u t-territorji.",
+      "src_hash": "6df230ba16df"
+    },
+    "federal.services.lab.2": {
+      "text": "Baġit 2026-27: ir-rebate tal-assigurazzjoni privata tas-saħħa għal persuni ta' eta' aktar minn 65 sena titnaqqas għall-ammont applikabbli għal etajiet oħra.",
+      "src_hash": "3918c3dba281"
+    },
+    "federal.services.lab.3": {
+      "text": "Baġit 2026-27: $1bn għal 5,000 sodda oħra fid-dar tal-anzjani, u $450m għal vaċċini RSV b'xejn għal persuni ta' eta' aktar minn 75 sena u għal persuni Indiġeni ta' eta' aktar minn 60 sena.",
+      "src_hash": "ba8ae1d11c27"
+    },
+    "federal.services.lib.1": {
+      "text": "Ma nstabet l-ebda politika tal-Koalizzjoni dwar is-saħħa jew l-edukazzjoni fis-sorsi li ġew eżaminati. Taylor ikkritika l-bidla fir-rimbors privat tas-saħħa għal dawk ta' 65 sena jew aktar, iżda ma impenjax ruħu li jirrevokaha.",
+      "src_hash": "944f97128410"
+    },
+    "federal.services.on.1": {
+      "text": "One Nation wiegħed li se jġib lill-Awstralja barra mill-Organizzazzjoni Dinjija tas-Saħħa u li se jħassar it-Therapeutic Goods Administration, billi jgħaddi \"l-funzjonijiet essenzjali\" tagħha lid-dipartiment tas-saħħa. Jipproponi wkoll li jiżdied ID b'ritratt fuq il-kartellini tal-Medicare.",
+      "src_hash": "531b6d06ec26"
+    },
+    "federal.services.on.2": {
+      "text": "Peter Breadon mill-Grattan Institute jgħid li t-TGA diġà hija parti mid-dipartiment tas-saħħa u l-aktar tiġi ffinanzjata permezz ta' recovery tal-ispejjeż. Jgħid ukoll li l-figura ta' $3bn tal-Medicare li One Nation tiċċita tirrigwarda nuqqas ta' konformità min-naħa tal-fornituri, mhux frodi min-naħa tal-pubbliku.",
+      "src_hash": "2be57be57633"
+    },
+    "federal.services.grn.1": {
+      "text": "Pjattaforma: kura dentali ffinanzjata pubblikament għal kulħadd, u aċċess b'xejn għal GPs u kura primarja oħra tas-saħħa.",
+      "src_hash": "79113fa4d778"
+    },
+    "federal.services.grn.2": {
+      "text": "Pjattaforma: manifattur pubbliku ta' mediċini u tilqim.",
+      "src_hash": "8d6e0aa5ee86"
+    },
+    "federal.other.lab.1": {
+      "text": "Baġit 2026-27: il-programm permanenti tal-migrazzjoni jibqa' fuq 185,000 post, b'kontroll aktar strett tal-viżi ta' Working Holiday Maker.",
+      "src_hash": "4f9c614104d5"
+    },
+    "federal.other.lab.2": {
+      "text": "Baġit 2026-27: it-tkabbir tal-NDIS se jitnaqqas minn madwar 10% għal 5% sa 6% fis-sena.",
+      "src_hash": "9a0688f3f6b8"
+    },
+    "federal.other.lib.1": {
+      "text": "Il-Koalizzjoni tgħid li kieku tħassar il-Viżi Temporanji għal Gradwati, tirrestrinġi l-biċċa l-kbira tal-applikanti sekondarji għal viżi ta' studenti, u tillimita l-bidu tal-istudenti internazzjonali għal 240,000. Tipproponi wkoll li tnaqqas in-nofs l-intake umanitarju għal 10,000 fis-sena u li tnaqqas il-viżi ta' bridging minn madwar 414,000 għal 20,000.",
+      "src_hash": "93e2c92fbe22"
+    },
+    "federal.other.lib.2": {
+      "text": "Il-Koalizzjoni tgħid li, filwaqt li taħdem ma' l-Uffiċċju Parlamentari tal-Baġit, tistma li l-pakkett dwar il-migrazzjoni jkollu impatt pożittiv fuq il-baġit ta' madwar $260 miljun matul erba' snin. Tgħid li l-kalkoli sħaħ se jiġu ppubblikati qabel l-elezzjoni li jmiss, u l-ABC tinnota li ma ppubblikatx mudelli dwar l-impatt ekonomiku usa'.",
+      "src_hash": "e57d6333a9ad"
+    },
+    "federal.other.on.1": {
+      "text": "Tnaqqas il-migrazzjoni b'aktar minn 570,000 mill-livelli attwali, u tiddeporta 75,000 persuna li tsejjaħ migranti illegali, inklużi dawk li jibqgħu wara li jiskadi l-viża tagħhom.",
+      "src_hash": "fd2c1432580f"
+    },
+    "federal.other.on.2": {
+      "text": "Tagħmel mill-ABC servizz bi ħlas b'abbonament f'ibliet, u tagħlaq is-SBS.",
+      "src_hash": "61f52ffedf93"
+    },
+    "federal.other.grn.1": {
+      "text": "Pjattaforma: tfassal l-aħħar tad-detenzjoni obbligatorja u indefinita tal-immigranti, b'rilaxx ladarba jsiru l-kontrolli tas-saħħa, is-sigurtà u l-identità, fi żmien mhux aktar minn seba' ijiem.",
+      "src_hash": "6d1db0b896fd"
+    },
+    "federal.polls.1": {
+      "text": "Newspoll, 15 sa 18 ta' Novembru 2026 (1,229 persuna): Labor 27%, One Nation 27%, Coalition 22%, Greens 14%, oħrajn 10%. L-approvazzjoni netta ta' Albanese kienet -31, l-aktar baxxa qatt għalih.",
+      "src_hash": "7fc86c8b24f6"
+    },
+    "federal.polls.2": {
+      "text": "Newspoll, 3 sa 7 ta' Awwissu 2026 (1,242 persuna): Labor 29%, One Nation 29%, Coalition 18%, Greens 14%, oħrajn 10%.",
+      "src_hash": "8260ce98324e"
+    },
+    "federal.polls.3": {
+      "text": "Fl-elezzjoni tat-3 ta' Mejju 2025, Labor rebaħ 94 mit-150 siġġu tal-House of Representatives, il-Coalition 43 u l-Greens 1.",
+      "src_hash": "7726b8a197ac"
+    },
+    "federal.polls.4": {
+      "text": "Angus Taylor ħalef lil Sussan Ley bħala mexxej tal-Liberali u Kap tal-Oppożizzjoni f'Frar 2026. Matt Canavan imexxi lill-Nationals.",
+      "src_hash": "c6c31d98b024"
+    },
+    "federal.polls.5": {
+      "text": "David Shoebridge sar mexxej tal-Greens fit-30 ta' Settembru 2026 wara li Larissa Waters waqqfet minħabba raġunijiet ta' saħħa. Id-deputat mexxej huwa Steph Hodgins-May.",
+      "src_hash": "9287b8526ab4"
+    },
+    "federal.polls.6": {
+      "text": "One Nation għandha żewġ siġġijiet fil-Kamra tar-Rappreżentanti: Farrer, miksuba f'elezzjoni suppletiva, u New England, li d-deputat tagħha Barnaby Joyce ingħaqad mal-partit mill-Nationals f'Diċembru 2025. Għandha wkoll erba' siġġijiet fis-Senat.",
+      "src_hash": "756bbd4b5999"
+    }
+  }
+}

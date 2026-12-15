@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "Avustralya Federal Seçimi: Parti Politikalarının Karşılaştırması",
+      "src_hash": "2d8e7ee12d5c"
+    },
+    "sub": {
+      "text": "Labor, Liberal-National Koalisyonu, One Nation, Greens. Her partinin Mayıs 2025 seçiminden bu yana yaptıkları veya önerdikleri. Her madde numaralandırılmış bir kaynakla desteklenmektedir. Son güncelleme: 15 Aralık 2026.",
+      "src_hash": "17c9bf62ddaa"
+    },
+    "notice": {
+      "text": "Henüz bir federal seçim çağrısı yapılmamıştır. Labor'un maddeleri hükümet kararları veya bütçe önlemleridir; diğer partilerin maddeleri ise öneriler ve program pozisyonlarıdır ve bir sonraki seçimden önce değişebilir.",
+      "src_hash": "13b15e359c04"
+    },
+    "cdLabel": {
+      "text": "Bir sonraki Temsilciler Meclisi seçiminin en geç olası tarihine geri sayım: Cumartesi 23 Eylül 2028, sabah 8:00 AEST (varsayılan tarih). Gerçek tarih daha erken olabilir.",
+      "src_hash": "bad889e68119"
+    },
+    "noteB": {
+      "text": "İşçi Partisi iktidarda olduğu için onun maddeleri karar ve bütçe tedbirleridir; diğer maddeler ise tekliflerdir. “Platform”, bir partinin güncel bir duyuru yerine geçerli resmi politikasını belirtir. Maliyet veya etkilere ilişkin açıklamalar, ilgili partinin iddiası olarak gösterilmektedir. One Nation'ın maddeleri, partinin kendi web sitesi otomatik erişime izin vermediği için Haziran 2026'da Pauline Hanson'ın yaptığı bir konuşmanın özetinden alınmıştır.",
+      "src_hash": "07bb7a3a76ea"
+    },
+    "pn_lab": {
+      "text": "Avustralya İşçi Partisi",
+      "src_hash": "b92292e16f2f"
+    },
+    "pn_lib": {
+      "text": "Liberal-Ulusal Koalisyon",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Avustralya Yeşiller Partisi",
+      "src_hash": "bce55fa62ea9"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson'ın Tek Ulus Partisi",
+      "src_hash": "b14c4bc33ee9"
+    },
+    "pd_lab": {
+      "text": "İktidarda. 3 Mayıs 2025 seçimlerinde yeniden seçildi. Başbakan Anthony Albanese",
+      "src_hash": "82928cd46d9a"
+    },
+    "pd_lib": {
+      "text": "Muhalefet. Liberal lideri Angus Taylor; Nationals lideri Matt Canavan",
+      "src_hash": "9dd3d8ee3f1f"
+    },
+    "pd_grn": {
+      "text": "Lider David Shoebridge (30 Eylül 2026'dan beri)",
+      "src_hash": "e67623858b36"
+    },
+    "pd_on": {
+      "text": "Lider Pauline Hanson",
+      "src_hash": "d2a8fff724ca"
+    },
+    "ctx": {
+      "text": "Son federal seçim 3 Mayıs 2025{1} tarihinde yapıldı. Federal seçimlerin sabit bir tarihi yoktur. Parlamento Kütüphanesi, Temsilciler Meclisi seçimi için en geç tarihin 23 Eylül 2028, Temsilciler Meclisi ile Senatonun yarısının birlikte yapılacağı seçim için ise en geç tarihin 20 Mayıs 2028 olduğunu belirtiyor{2}. Bu sayfa 23 Eylül 2028'e kadar geri sayım yapmaktadır; Başbakan seçimi daha erken de çağırabilir.",
+      "src_hash": "b4b40786784b"
+    }
+  },
+  "bullets": {
+    "federal.energy.lab.1": {
+      "text": "Yerli Gaz Rezervi Programı, 22 Aralık 2025'te duyuruldu: doğu kıyısındaki gaz ihracatçılarının üretimlerinin yüzde 15 ila yüzde 25'ini Avustralya'daki kullanım için ayırması öngörülüyor; programın 2027'de başlaması bekleniyor.",
+      "src_hash": "5cdaa9b3dcb2"
+    },
+    "federal.energy.lab.2": {
+      "text": "2026-27 Bütçesi: yakıt tedariki için 10 milyar doların üzerinde kaynak, bunun içinde 3,2 milyar dolarlık, hükümete ait bir milyar litre dizel ve jet yakıtı rezervi yer alıyor.",
+      "src_hash": "e4e1414c5778"
+    },
+    "federal.energy.lab.3": {
+      "text": "2026-27 Bütçesi: yeşil hidrojen programı ile Solar Sunshot ve Battery Breakthrough programlarının finansmanını sonlandırıyor; on yılda 1,3 milyar dolar tasarruf sağlanacağı belirtiliyor.",
+      "src_hash": "fb8894ccaca7"
+    },
+    "federal.energy.lib.1": {
+      "text": "Koalisyon, bir Taylor Koalisyon Hükümetinin net sıfır zorunluluklarını kaldıracağını, Güvenlik Mekanizmasını kaldıracağını, nükleer yasağını kaldıracağını ve dört açık deniz rüzgâr bölgesini iptal edeceğini söylüyor. Ayrıca kömür, gaz, hidroelektrik, nükleer, bataryalar ve yenilenebilir enerjiyi \"doğru yerlerde\" destekleyeceğini ve elektrik üretimini sürdürmek için kömür santrali sahipleriyle çalışacağını belirtiyor.",
+      "src_hash": "06890cea7163"
+    },
+    "federal.energy.lib.2": {
+      "text": "Koalisyon, yakıt rezervlerini 60 güne çıkarmayı ve 1 milyar litreden fazla yeni yakıt depolama kapasitesini desteklemek için 800 milyon Avustralya doları tutarında bir Avustralya Yakıt Güvenliği Tesisi kurmayı öneriyor. Ayrıca, küresel petrol fiyatı iki hafta boyunca varil başına 100 ABD doları üzerinde kalırsa yakıt vergisini yarıya indiren bir Yakıt Fiyat Kalkanı önermektedir.",
+      "src_hash": "b68db1f19f46"
+    },
+    "federal.energy.lib.3": {
+      "text": "Anlatıldığı şekliyle Koalisyon'un planı; araçlar ve sanayi için emisyon politikalarının kaldırılmasını, dört açık deniz rüzgâr bölgesinin terk edilmesini ve yasal net sıfır hedeflerini ortadan kaldırmak için İklim Değişikliği Yasası'nın yürürlükten kaldırılmasını içeriyor. Malcolm Turnbull, bunun daha yüksek elektrik faturalarına yol açacağını ve elektrik şebekesine yapılan yatırımları baltalayacağını söylüyor.",
+      "src_hash": "60dad7c2c798"
+    },
+    "federal.energy.on.1": {
+      "text": "One Nation, yeni gaz projelerinde Petrol Kaynak Rantı Vergisi yerine üretim üzerinden alınacak sabit bir Federal telif ödemesi önermektedir. Mevcut projeler muafiyet kapsamındaki PRRT düzeni altında kalacak; Hanson bir oran ya da gelir tahmini vermedi, ancak ABC, yüzde 10 oranının bildirildiğini belirtiyor.",
+      "src_hash": "3e2c0c693252"
+    },
+    "federal.energy.on.2": {
+      "text": "One Nation, Commonwealth'in yeni projelerde yüzde 30 hisse satın alma seçeneğine sahip olması karşılığında arama faaliyetleri için yüzde 30 vergi indirimi öneriyor. Hanson, hükümetin gazını yurt içi pazara yönlendirebileceğini ve kârları bir egemenlik varlık fonuna aktarabileceğini söylüyor.",
+      "src_hash": "7d628ff0fa0f"
+    },
+    "federal.energy.on.3": {
+      "text": "Tek Ulus'un yayımladığı politikaya göre, toplum istişaresiyle desteklenen bir sahada tek bir nükleer reaktör inşa etmek için 6,8 milyar dolar harcanması öngörülüyor. Hanson ayrıca doğu kıyısında iki reaktör inşa edilmesi gerektiğini ve Loy Yang kömürle çalışan enerji santralinin faaliyette kalması için vergi mükelleflerinin parasıyla finansman sağlanması gerektiğini söyledi.",
+      "src_hash": "04745c63ff91"
+    },
+    "federal.energy.grn.1": {
+      "text": "Yeşiller, 2030 yılına kadar emisyonlarda yüzde 75 azaltım ve 2035 yılına kadar net sıfır emisyon hedefini yasalaştırmayı, 2030 yılına kadar elektriğin yüzde 100'ünü yenilenebilir kaynaklardan üretme hedefiyle birlikte Ulusal İklim Eylemi Görev Gücü aracılığıyla koordine etmeyi planlıyor. Partinin politika programı ayrıca elektriğin \"mümkün olan en kısa sürede\" yüzde 100 yenilenebilir kaynaklardan üretilmesini ve iletim şebekelerine kamu yatırımı yapılmasını öngörüyor.",
+      "src_hash": "eb3bed8227a3"
+    },
+    "federal.energy.grn.2": {
+      "text": "Yeşiller, tüm yeni kömür, petrol ve gaz projelerini yasaklamayı, arama izinlerini iptal etmeyi ve AEMO'nun yönettiği ulusal kapanış takvimiyle kömürle çalışan elektrik santrallerini 2030 yılına kadar kademeli olarak kapatmayı planlıyor. Partinin programı ayrıca fosil yakıt çıkarımı, tüketimi ve ihracatının sıfıra düşmesi için düzenli bir kademeli kapanışı ve fosil yakıt sübvansiyonlarının kaldırılmasını öngörüyor.",
+      "src_hash": "a226e269d164"
+    },
+    "federal.energy.grn.3": {
+      "text": "Yeşiller, yılda en az 25.000 ton emisyon salan büyük kirleticiler için ton başına 100 dolarlık karbon fiyatlandırmasını yeniden getirmeyi ve bu sistem kapsamında uluslararası karbon telafi kredilerini yasaklamayı öneriyor.",
+      "src_hash": "c707830d4172"
+    },
+    "federal.housing.lab.2": {
+      "text": "Mevcut konutları yabancı yatırımcıların satın almasına getirilen yasak 2029 ortasına kadar uzatıldı.",
+      "src_hash": "b2b995091b3c"
+    },
+    "federal.housing.lab.3": {
+      "text": "Yeni konutlar için gereken yollar, su ve diğer altyapı yatırımlarına ek olarak 2 milyar $ ayrılacak. Hükümet, bunun on yıl içinde 65.000 konuta kadar destek sağlayacağını söylüyor.",
+      "src_hash": "726f4f082a08"
+    },
+    "federal.housing.lib.1": {
+      "text": "Coalition, her yıl net denizaşırı göçü Avustralya'da tamamlanan yeni konut sayısıyla sınırlandırmayı önerdiğini açıkladı. Konut Bakanı, tamamlanan konut rakamını her yıl Parlamento'ya bildirecek ve bir sonraki yılın tavanını belirleyecek.",
+      "src_hash": "bd3f08dae89e"
+    },
+    "federal.housing.lib.2": {
+      "text": "Koalisyon, su, kanalizasyon, elektrik ve yollar için 5 milyar dolarlık bir Konut Altyapı Fonu önermektedir; bu fonun 400.000 konutun önünü açabileceğini söylemektedir. Fonun en az 1,5 milyar dolarlık kısmı (yüzde 30) bölgesel, kırsal ve uzak bölgeler için ayrılacaktır. Koalisyon ayrıca, temel güvenlik standartlarını koruyarak Ulusal İnşaat Kodu'nu kaldırmanın yeni bir konutun maliyetini 70.000 dolara kadar azaltacağını belirtmektedir.",
+      "src_hash": "96d3540d1c6f"
+    },
+    "federal.housing.lib.3": {
+      "text": "Koalisyon, yüzde 5'lik depozito programını Avustralya vatandaşlarına ayırmayı ve İşçi Partisi'nin konut vergisi düzenlemelerini kaldırmayı önermektedir; bu düzenlemelerin aksi halde en az 35.000 yeni konuta mal olacağını söylemektedir. Parlamento Bütçe Ofisi tarafından değerlendirilen maliyet hesaplamalarına göre; Help to Buy programından, sosyal konut fonundan, kiralık konut inşaatına yönelik vergi teşviklerinden ve konut arz hedeflerini karşılayan eyaletlere yapılan ödemelerden vazgeçilmesi toplam 4,7 milyar dolar tasarruf sağlayacaktır.",
+      "src_hash": "34a564bf62d8"
+    },
+    "federal.housing.on.1": {
+      "text": "Tek Ulus Partisi'nin konut platformu, Avustralya'daki konutların yabancı sahiplerine mülklerini bir Avustralyalıya satmaları için iki yıl süre verecek, aksi halde mülklere hükümet tarafından el konulacaktır. Pauline Hanson, bu düzenlemenin geçici vize sahiplerini ve yurt dışında yaşayan yabancı vatandaşları kapsadığını, daimi oturum sahiplerini kapsamadığını söylemekte; uluslararası öğrencilerin, daimi olmayan oturum sahiplerinin ve vatandaş olmayanların gelecekte mülk satın almasını engelleyeceğini belirtmektedir.",
+      "src_hash": "c7a6cab81bf6"
+    },
+    "federal.housing.on.2": {
+      "text": "Hanson, konut krizini göçle ilişkilendirmekte ve talebin en büyük itici gücünün yüksek göç olduğunu söylemektedir. Tek Ulus Partisi, üç yıl içinde net denizaşırı göçü 130.000'e düşürme planının kiracılara yılda 2000 ila 4300 dolar arasında tasarruf sağlayacağını gösteren bir model yayımladığını belirtmektedir.",
+      "src_hash": "d67b42554910"
+    },
+    "federal.housing.grn.1": {
+      "text": "Platform: Olumsuz gearing'i kademeli olarak kaldırmak ve mülkte sermaye kazancı vergisi indirimlerini ve muafiyetlerini kaldırmak.",
+      "src_hash": "f5dc9875654e"
+    },
+    "federal.housing.grn.2": {
+      "text": "Platform: kamu konutlarında çok daha büyük bir pay; kamu ve toplumsal konutların hane geliri içindeki payı en fazla %25 olacak şekilde.",
+      "src_hash": "a26b1415c2b1"
+    },
+    "federal.budget.lab.1": {
+      "text": "2026-27 Bütçesi (12 Mayıs 2026): %50 sermaye kazancı vergisi indirimi, 1 Temmuz 2027'den itibaren enflasyon endekslemesiyle değiştirilecek; gerçekleşen kazançlarda asgari %30 vergi uygulanacak. Yeni konutlar muaf tutulacak.",
+      "src_hash": "b91701aebb25"
+    },
+    "federal.budget.lab.2": {
+      "text": "1 Temmuz 2028'den itibaren 250 dolarlık Çalışan Avustralyalılar Vergi Mahsubu; dört yıl boyunca 6,4 milyar dolar maliyet.",
+      "src_hash": "6c80a7ac9494"
+    },
+    "federal.budget.lab.3": {
+      "text": "2026-27 mali yılı için 31,5 milyar dolar bütçe açığı (GSYİH'nın %1,0'ı). Hazine, bütçe değişikliklerinin 2036-37'ye kadar on yılda 77 milyar dolar gelir sağlayacağını öngörüyor.",
+      "src_hash": "fcbeea446c4d"
+    },
+    "federal.budget.lib.1": {
+      "text": "Koalisyon, 2028-29 ile 2031-32 arasını kapsayan 31 milyar dolarlık bütçe içi tasarruf paketine sahip olduğunu söylüyor. Koalisyon, 20 milyar dolarlık Vergi Geri Ödeme Garantisi'nin finansmanından sonra paketin dört yılda Bütçeyi 22 milyar dolar daha iyi duruma getireceğini belirtiyor.",
+      "src_hash": "3e07bea439a6"
+    },
+    "federal.budget.lib.2": {
+      "text": "Koalisyon, Vergi Geri Ödeme Garantisi'nin gelir vergisi eşiklerini enflasyona endeksleyeceğini ve İşçi Partisi'nin Çalışan Avustralyalılar Vergi Indirimi'nin yerini alacağını söylüyor. Koalisyon, tipik bir vergi mükellefi için bunun ilk yıl 250 dolar ek anlamına geleceğini, sonraki yıllarda ise bunun 500, 750 ve 1.000 dolara yükseleceğini belirtiyor.",
+      "src_hash": "3eb5b52b57a6"
+    },
+    "federal.budget.lib.3": {
+      "text": "Koalisyon, vergiler üzerinde bağlayıcı bir üst sınırı yeniden getireceğini, harcama artışını ekonomik büyümeden daha az düzeyde tutacağını ve bütçe fazlasına dönüşü hedeflediğini söylüyor. Ayrıca, borcu azaltmak ve altyapıyı finanse etmek için öngörülenin üzerindeki kaynak kazançlarının her doların 80 sentini biriktirecek bir Gelecek Nesiller Fonu önerdiğini belirtiyor.",
+      "src_hash": "91b4200b2066"
+    },
+    "federal.budget.on.1": {
+      "text": "One Nation, yakıt akcizini üç yıl boyunca yarıya indirmeyi, bakmakla yükümlü olduğu çocukları veya bağımlıları olan çiftler için gelir bölüşümünü (income splitting) getirmeyi, sigorta poliçelerinden GST'yi kaldırmayı ve barlarda satılan alkol üzerindeki aksiz vergisini ortadan kaldırmayı vaat ediyor. Ayrıca Medicare finansmanının artırılmasını, sosyal yardım kaybedilmeden önce emeklilerin kazanç muafiyetinin yükseltilmesini ve emekliler için 35.000 $ vergi muafiyeti eşiğini de vaat ediyor.",
+      "src_hash": "65e35832f6ce"
+    },
+    "federal.budget.on.2": {
+      "text": "Pauline Hanson, federal bütçeye verdiği yanıtta gelir bölüşümünün tüm ailelere genişletileceğini vaat etti. Bütçedeki günde 68 sent tutarındaki vergi indiriminin \"dilim kayması (bracket creep) tarafından tamamen silinip gideceğini\" söyledi.",
+      "src_hash": "661c2749b25d"
+    },
+    "federal.budget.on.3": {
+      "text": "Bir rapora göre One Nation'ın temel yaşam maliyeti politikalarının federal bütçeye 90 milyar $'dan fazla maliyeti olabilir. Rapor, ekonomistlerin partinin önerdiği harcama kesintilerinin bu maliyeti karşılamaya yetip yetmeyeceğini sorguladığını belirtiyor.",
+      "src_hash": "69361abd4f42"
+    },
+    "federal.budget.grn.1": {
+      "text": "Labor'ı, 33 milyar $ tutarındaki emlak vergisi muafiyetlerini kaldırmaya ve bu parayı hane halkı rahatlatması için kullanmaya çağırdı (parti açıklaması, 13 Haziran 2026).",
+      "src_hash": "9e82392c8347"
+    },
+    "federal.budget.grn.2": {
+      "text": "Haziran 2026'da Senato'da İşçi Partisi'nin vergi paketini destekledi; konut yatırımı yapan kendi kendini yöneten süper fonlara yönelik bir açığı kapatan bir değişiklik önergesiyle birlikte.",
+      "src_hash": "fd72b05142b1"
+    },
+    "federal.services.lab.1": {
+      "text": "2026-27 Bütçesi: eyaletler ve bölgelerle yapılan bir anlaşma kapsamında kamu hastaneleri için beş yılda ek 25 milyar dolar.",
+      "src_hash": "6df230ba16df"
+    },
+    "federal.services.lab.2": {
+      "text": "2026-27 Bütçesi: 65 yaş üstü kişiler için özel sağlık sigortası indirimi, diğer yaş grupları için geçerli oranına indirildi.",
+      "src_hash": "3918c3dba281"
+    },
+    "federal.services.lab.3": {
+      "text": "2026-27 Bütçesi: 5.000 ek yaşlı bakım yatağı için 1 milyar dolar ve 75 yaş üstü kişiler ile 60 yaş üstü Aborjin kişiler için ücretsiz RSV aşıları için 450 milyon dolar.",
+      "src_hash": "ba8ae1d11c27"
+    },
+    "federal.services.lib.1": {
+      "text": "Gözden geçirilen kaynaklarda Koalisyonun sağlık veya eğitim politikasına dair bir bilgi bulunamadı. Taylor, 65 yaş üstüne yönelik özel sağlık indirimi değişikliğini eleştirdi ancak bu değişikliği geri almaya dair bir taahhütte bulunmadı.",
+      "src_hash": "944f97128410"
+    },
+    "federal.services.on.1": {
+      "text": "One Nation, Avustralya'yı Dünya Sağlık Örgütü'nden çekilmeye ve Terapötik Mallar İdaresi'ni (TGA) kaldırmaya, \"temel işlevlerini\" sağlık bakanlığına devrederek söz vermiştir. Ayrıca Medicare kartlarına fotoğraflı kimlik eklenmesini önermektedir.",
+      "src_hash": "531b6d06ec26"
+    },
+    "federal.services.on.2": {
+      "text": "Grattan Institute'tan Peter Breadon, TGA'nın zaten sağlık bakanlığının bir parçası olduğunu ve büyük ölçüde maliyet geri kazanımıyla finanse edildiğini söylüyor. Ayrıca One Nation'ın andığı 3 milyar dolarlık Medicare rakamının halkın dolandırıcılığıyla değil, sağlayıcıların uyumsuzluğuyla ilgili olduğunu belirtiyor.",
+      "src_hash": "2be57be57633"
+    },
+    "federal.services.grn.1": {
+      "text": "Platform: herkes için kamu finansmanlı diş bakımı ve genel pratisyenler ile diğer birinci basamak sağlık hizmetlerine ücretsiz erişim.",
+      "src_hash": "79113fa4d778"
+    },
+    "federal.services.grn.2": {
+      "text": "Platform: devlet mülkiyetindeki bir ilaç ve aşı üreticisi.",
+      "src_hash": "8d6e0aa5ee86"
+    },
+    "federal.other.lab.1": {
+      "text": "2026-27 Bütçesi: kalıcı göç programı 185.000 yer olarak korunuyor ve Working Holiday Maker vizelerinin denetimi sıkılaştırılıyor.",
+      "src_hash": "4f9c614104d5"
+    },
+    "federal.other.lab.2": {
+      "text": "2026-27 Bütçesi: NDIS büyümesi yıllık yaklaşık %10'dan %5 ila %6'ya düşürülecek.",
+      "src_hash": "9a0688f3f6b8"
+    },
+    "federal.other.lib.1": {
+      "text": "Koalisyon, Geçici Mezun Vizelerini kaldırmayı, öğrenci vizeleri için çoğu ikincil başvuru sahibini kısıtlamayı ve uluslararası öğrenci başlangıçlarını 240.000 ile sınırlamayı savunuyor. Ayrıca insani kabul kotasının yıllık 10.000'e düşürülmesini ve köprü vizelerinin yaklaşık 414.000'den 20.000'e indirilmesini öneriyor.",
+      "src_hash": "93e2c92fbe22"
+    },
+    "federal.other.lib.2": {
+      "text": "Koalisyon, Parlamento Bütçe Ofisi ile birlikte çalışarak göç paketinin dört yıl içinde yaklaşık 260 milyon dolarlık olumlu bir bütçe etkisi yaratacağını tahmin ettiğini söylüyor. Koalisyon, tam maliyet hesaplamalarının bir sonraki seçimden önce açıklanacağını belirtiyor; ABC ise daha geniş ekonomik etkiye ilişkin modellemeyi açıklamadığını not ediyor.",
+      "src_hash": "e57d6333a9ad"
+    },
+    "federal.other.on.1": {
+      "text": "Göçü mevcut düzeyin 570.000'den fazla azaltmak ve vize süresini aşanlar da dahil olmak üzere, kendilerinin \"yasa dışı göçmen\" olarak nitelendirdiği 75.000 kişiyi sınır dışı etmek.",
+      "src_hash": "fd2c1432580f"
+    },
+    "federal.other.on.2": {
+      "text": "ABC'yi şehirlerde abonelik hizmetine dönüştürmek ve SBS'yi kapatmak.",
+      "src_hash": "61f52ffedf93"
+    },
+    "federal.other.grn.1": {
+      "text": "Platform: zorunlu ve süresiz göç gözaltısına son vermek; sağlık, güvenlik ve kimlik kontrollerinin en fazla yedi gün içinde tamamlanmasının ardından serbest bırakmak.",
+      "src_hash": "6d1db0b896fd"
+    },
+    "federal.polls.1": {
+      "text": "Newspoll, 15–18 Kasım 2026 (1.229 kişi): Labor %27, One Nation %27, Koalisyon %22, Yeşiller %14, diğerleri %10. Albanese'nin net onayı -31 oldu; bu, onun için rekor düşük seviye.",
+      "src_hash": "7fc86c8b24f6"
+    },
+    "federal.polls.2": {
+      "text": "Newspoll, 3–7 Ağustos 2026 (1.242 kişi): Labor %29, One Nation %29, Koalisyon %18, Yeşiller %14, diğerleri %10.",
+      "src_hash": "8260ce98324e"
+    },
+    "federal.polls.3": {
+      "text": "3 Mayıs 2025 seçiminde Labor, Temsilciler Meclisi'nin 150 sandalyesinden 94'ünü, Koalisyon 43'ünü ve Yeşiller 1'ini kazandı.",
+      "src_hash": "7726b8a197ac"
+    },
+    "federal.polls.4": {
+      "text": "Angus Taylor, Şubat 2026'da Sussan Ley'nin yerine Liberal lideri ve Muhalefet Lideri oldu. Matt Canavan ise Nationals'a önderlik ediyor.",
+      "src_hash": "c6c31d98b024"
+    },
+    "federal.polls.5": {
+      "text": "David Shoebridge, 30 Eylül 2026'da sağlık nedenleriyle görevinden ayrılan Larissa Waters'ın yerine Yeşiller Partisi lideri oldu. Yardımcı lider Steph Hodgins-May'dir.",
+      "src_hash": "9287b8526ab4"
+    },
+    "federal.polls.6": {
+      "text": "Tek Ulus Partisi, Temsilciler Meclisi'nde iki koltuğa sahiptir: ara seçimde kazanılan Farrer ve milletvekili Barnaby Joyce'un Aralık 2025'te Ulusal Parti'den katılarak temsil ettiği New England. Ayrıca Senato'da dört koltuğu vardır.",
+      "src_hash": "756bbd4b5999"
+    }
+  }
+}

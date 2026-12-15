@@ -3,7 +3,7 @@
   "jurisdiction": "au",
   "election": "federal",
   "election_date": "2028-09-23",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-15",
   "provider": "claude",
   "model": "claude-sonnet-5-5",
   "party_sources": {
@@ -12,13 +12,31 @@
     ],
     "lib": [
       "fed.taylorWiki",
-      "fed.abcRepeal"
+      "fed.abcRepeal",
+      "federal.de103de8",
+      "federal.4cd611bd",
+      "federal.2047bcc5",
+      "federal.94cd0ebf",
+      "federal.fbb6310b",
+      "federal.0ae11226",
+      "federal.c18153d8",
+      "federal.dff085e5"
     ],
     "grn": [
-      "fed.tdaShoe"
+      "fed.tdaShoe",
+      "federal.796ff2d3",
+      "federal.c1820318"
     ],
     "on": [
-      "fed.tdaON"
+      "fed.tdaON",
+      "federal.86070c9a",
+      "federal.89a58958",
+      "federal.4a42c571",
+      "federal.68c99789",
+      "federal.6c28e688",
+      "federal.1ffc2f1b",
+      "federal.01520c06",
+      "federal.79afce0d"
     ]
   },
   "date_sources": [
@@ -76,81 +94,120 @@
       "id": "federal.energy.lib.1",
       "topic": "energy",
       "party": "lib",
-      "text": "Abolish the Safeguard Mechanism, the emissions limit on large industrial sites, and keep coal power stations running \"as long and as hard as possible\".",
+      "text": "The Coalition says a Taylor Coalition Government would scrap net zero mandates, scrap the Safeguard Mechanism, lift the nuclear ban and cancel four offshore wind zones. It also says it would back coal, gas, hydro, nuclear, batteries and renewables \"in the right places\" and work with coal plant owners to keep generation running.",
       "claim_type": "party_claim",
       "source_ids": [
-        "fed.abcRepeal",
-        "fed.barton"
+        "federal.de103de8"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-05-15"
+      "dated": "2026-07-22"
     },
     {
       "id": "federal.energy.lib.2",
       "topic": "energy",
       "party": "lib",
-      "text": "$800m for new fuel storage, adding one billion litres of capacity.",
+      "text": "The Coalition proposes doubling fuel reserves to 60 days and an $800 million Australian Fuel Security Facility to support more than 1 billion litres of new fuel storage. It also proposes a Fuel Price Shield that halves fuel tax when the global oil price stays above US$100 a barrel for two weeks.",
       "claim_type": "party_claim",
       "source_ids": [
-        "fed.abcLive",
-        "fed.barton"
+        "federal.de103de8"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-05-15"
+      "dated": "2026-07-22"
     },
     {
-      "id": "federal.energy.grn.1",
+      "id": "federal.energy.lib.3",
       "topic": "energy",
-      "party": "grn",
-      "text": "Platform: net zero or net negative emissions by 2035 or sooner.",
+      "party": "lib",
+      "text": "The Coalition's plan, as described, involves removing emissions policies for vehicles and industry, abandoning four offshore wind zones and repealing the Climate Change Act to remove legislated net zero targets. Malcolm Turnbull says this would lead to higher electricity bills and undermine investment in the grid.",
       "claim_type": "party_claim",
       "source_ids": [
-        "fed.grnClimate"
+        "federal.4cd611bd"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": null
-    },
-    {
-      "id": "federal.energy.grn.2",
-      "topic": "energy",
-      "party": "grn",
-      "text": "Platform: no new or expanded coal, gas or oil projects; thermal coal exports to end by 2030 and other fossil fuel exports by 2040.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "fed.grnClimate"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": null
+      "dated": "2026-09-23"
     },
     {
       "id": "federal.energy.on.1",
       "topic": "energy",
       "party": "on",
-      "text": "Withdraw from the Paris Agreement immediately, and cut power bills by 20% (party claim).",
+      "text": "One Nation proposes replacing the Petroleum Resource Rent Tax on new gas projects with a flat Commonwealth royalty on production. Existing projects would stay under a grandfathered PRRT scheme, and Hanson did not give a rate or revenue forecasts, though the ABC says a 10 per cent rate has been reported.",
       "claim_type": "party_claim",
       "source_ids": [
-        "fed.tdaON"
+        "federal.86070c9a"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-22"
+      "dated": "2026-05-21"
     },
     {
       "id": "federal.energy.on.2",
       "topic": "energy",
       "party": "on",
-      "text": "Change energy market rules to allow more coal and gas baseload power, with nuclear power in the medium term.",
+      "text": "One Nation proposes a 30 per cent tax break for exploration, in exchange for the Commonwealth having the option to buy a 30 per cent stake in new projects. Hanson says the government could direct its gas to the domestic market and put profits into a sovereign wealth fund.",
       "claim_type": "party_claim",
       "source_ids": [
-        "fed.tdaON"
+        "federal.86070c9a"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-22"
+      "dated": "2026-05-21"
+    },
+    {
+      "id": "federal.energy.on.3",
+      "topic": "energy",
+      "party": "on",
+      "text": "One Nation's published policy calls for $6.8bn to be spent building one nuclear reactor at a site supported by community consultation. Hanson has also said two reactors should be built on the east coast and that taxpayer funding should keep the Loy Yang coal-fired power station operating.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "federal.89a58958"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-08-31"
+    },
+    {
+      "id": "federal.energy.grn.1",
+      "topic": "energy",
+      "party": "grn",
+      "text": "The Greens plan to legislate a 75% emissions cut by 2030 and net-zero by 2035, with a goal of 100% renewables by 2030, coordinated by a National Climate Action Taskforce. The party's policy platform also calls for 100% renewable electricity \"as soon as possible\" and public investment in transmission networks.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "federal.796ff2d3",
+        "federal.c1820318"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-12-13"
+    },
+    {
+      "id": "federal.energy.grn.2",
+      "topic": "energy",
+      "party": "grn",
+      "text": "The Greens plan to ban all new coal, oil and gas projects, cancel exploration permits, and phase out coal-fired power by 2030 with a national closure timeline managed by AEMO. Their platform also calls for an orderly phase-out of fossil fuel extraction, consumption and export to zero, and removal of fossil fuel subsidies.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "federal.796ff2d3",
+        "federal.c1820318"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-12-13"
+    },
+    {
+      "id": "federal.energy.grn.3",
+      "topic": "energy",
+      "party": "grn",
+      "text": "The Greens propose reinstating a carbon price of $100 per tonne for large polluters emitting at least 25,000 tonnes a year, and banning international offsets under that scheme.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "federal.796ff2d3"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-12-13"
     },
     {
       "id": "federal.housing.lab.1",
@@ -195,29 +252,69 @@
       "id": "federal.housing.lib.1",
       "topic": "housing",
       "party": "lib",
-      "text": "Repeal Labor's negative gearing and capital gains tax changes.",
+      "text": "The Coalition says it would cap net overseas migration each year at the number of new homes completed in Australia. The Minister for Housing would report the completions figure to Parliament annually, and it would set the next year's ceiling.",
       "claim_type": "party_claim",
       "source_ids": [
-        "fed.abcRepeal",
-        "fed.adviser"
+        "federal.2047bcc5"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-05-15"
+      "dated": "2026-05-14"
     },
     {
       "id": "federal.housing.lib.2",
       "topic": "housing",
       "party": "lib",
-      "text": "A $5bn Housing Infrastructure Fund to unlock up to 400,000 homes, and changes to the building code that it says would cut up to $70,000 from the cost of a home.",
+      "text": "The Coalition proposes a $5 billion Housing Infrastructure Fund for water, sewerage, power and roads, which it says would unlock up to 400,000 homes, with at least $1.5 billion (30 per cent) ring-fenced for regional, rural and remote areas. It also says cutting the National Construction Code, while keeping core safety standards, would reduce the cost of a new home by up to $70,000.",
       "claim_type": "party_claim",
       "source_ids": [
-        "fed.adviser",
-        "fed.barton"
+        "federal.94cd0ebf",
+        "federal.2047bcc5"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-05-15"
+      "dated": "2026-08-27"
+    },
+    {
+      "id": "federal.housing.lib.3",
+      "topic": "housing",
+      "party": "lib",
+      "text": "The Coalition proposes to reserve the 5 per cent deposit scheme for Australian citizens and to scrap Labor's housing tax changes, which it says would otherwise cost at least 35,000 new homes. Its costings, assessed by the Parliamentary Budget Office, show $4.7 billion in combined savings from abandoning Help to Buy, the social housing fund, build-to-rent tax incentives and payments to states that meet housing supply targets.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "federal.94cd0ebf",
+        "federal.fbb6310b"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-10-26"
+    },
+    {
+      "id": "federal.housing.on.1",
+      "topic": "housing",
+      "party": "on",
+      "text": "One Nation's housing platform would give foreign owners of homes in Australia two years to sell their property to an Australian or have it repossessed by the government. Pauline Hanson said it applies to temporary visa holders and foreign citizens residing overseas, not permanent residents, and would stop international students, non-permanent residents and non-citizens buying future property.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "federal.4a42c571"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-06-05"
+    },
+    {
+      "id": "federal.housing.on.2",
+      "topic": "housing",
+      "party": "on",
+      "text": "Hanson links the housing crisis to immigration, saying the biggest driver of demand is high immigration. One Nation released modelling it says shows its plan to cut net overseas migration to 130,000 over three years would save renters between $2000 and $4300 a year.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "federal.68c99789",
+        "federal.6c28e688"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-10-06"
     },
     {
       "id": "federal.housing.grn.1",
@@ -244,32 +341,6 @@
       "retrieved_at": "2026-12-09",
       "phase": "since",
       "dated": null
-    },
-    {
-      "id": "federal.housing.on.1",
-      "topic": "housing",
-      "party": "on",
-      "text": "A five-year pause on GST on building materials.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "fed.tdaON"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-22"
-    },
-    {
-      "id": "federal.housing.on.2",
-      "topic": "housing",
-      "party": "on",
-      "text": "Review government charges, which it says make up 44% of the cost of a new home, and remove mandatory disability access requirements for new homes.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "fed.tdaON"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-22"
     },
     {
       "id": "federal.budget.lab.1",
@@ -316,40 +387,81 @@
       "id": "federal.budget.lib.1",
       "topic": "budget",
       "party": "lib",
-      "text": "A \"Tax Back Guarantee\" indexing income tax brackets to inflation. The lower-bracket changes would cost about $22.5bn over their first four years.",
+      "text": "The Coalition says it has a $31 billion on-budget savings package covering 2028-29 to 2031-32. It says the package would leave the Budget $22 billion better off over four years after funding the $20 billion Tax Back Guarantee.",
       "claim_type": "party_claim",
       "source_ids": [
-        "fed.abcRepeal"
+        "federal.0ae11226"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-05-15"
+      "dated": "2026-10-26"
     },
     {
       "id": "federal.budget.lib.2",
       "topic": "budget",
       "party": "lib",
-      "text": "A permanent $50,000 instant asset write-off for businesses with turnover under $10m.",
+      "text": "The Coalition says its Tax Back Guarantee would index income tax thresholds to inflation, replacing Labor's Working Australians Tax Offset. For a typical taxpayer it says this means an extra $250 in the first year, rising to $500, $750 and $1,000 in the following years.",
       "claim_type": "party_claim",
       "source_ids": [
-        "fed.abcLive"
+        "federal.0ae11226",
+        "federal.2047bcc5"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-05-14"
+      "dated": "2026-10-26"
     },
     {
       "id": "federal.budget.lib.3",
       "topic": "budget",
       "party": "lib",
-      "text": "A Future Generations Fund to save 80% of windfall profits from resources.",
+      "text": "The Coalition says it would reimpose a binding cap on taxes, restrain spending growth to less than economic growth, and target a return to surplus. It also proposes a Future Generations Fund that would bank 80 cents of every dollar of resource windfalls above forecast to pay down debt and fund infrastructure.",
       "claim_type": "party_claim",
       "source_ids": [
-        "fed.abcRepeal"
+        "federal.0ae11226",
+        "federal.2047bcc5"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-10-26"
+    },
+    {
+      "id": "federal.budget.on.1",
+      "topic": "budget",
+      "party": "on",
+      "text": "One Nation has promised to halve the fuel excise for three years, introduce income splitting for couples with dependants, remove GST on insurance policies, and eliminate excise on alcohol sold in bars. It has also promised more Medicare funding, a higher pensioner earnings allowance before welfare is lost, and a $35,000 tax-free threshold for retirees.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "federal.1ffc2f1b"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-07-10"
+    },
+    {
+      "id": "federal.budget.on.2",
+      "topic": "budget",
+      "party": "on",
+      "text": "In her reply to the federal budget, Pauline Hanson promised to extend income splitting to all families. She said the budget's 68¢ per day tax cut \"will be completely rubbed out by bracket creep\".",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "federal.01520c06"
+      ],
+      "retrieved_at": "2026-12-15",
       "phase": "since",
       "dated": "2026-05-15"
+    },
+    {
+      "id": "federal.budget.on.3",
+      "topic": "budget",
+      "party": "on",
+      "text": "One report says One Nation's signature cost-of-living policies could cost the federal budget more than $90 billion. It says economists question whether the party's proposed spending cuts would come close to paying for them.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "federal.1ffc2f1b"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-07-10"
     },
     {
       "id": "federal.budget.grn.1",
@@ -376,32 +488,6 @@
       "retrieved_at": "2026-12-09",
       "phase": "since",
       "dated": "2026-06-23"
-    },
-    {
-      "id": "federal.budget.on.1",
-      "topic": "budget",
-      "party": "on",
-      "text": "Halve fuel excise for three years, and remove tax on beer and spirits sold in pubs and venues.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "fed.tdaON"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-22"
-    },
-    {
-      "id": "federal.budget.on.2",
-      "topic": "budget",
-      "party": "on",
-      "text": "Opposes the capital gains tax changes, and supports negative gearing on up to two homes per person.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "fed.tdaON"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-22"
     },
     {
       "id": "federal.services.lab.1",
@@ -457,6 +543,32 @@
       "dated": "2026-05-15"
     },
     {
+      "id": "federal.services.on.1",
+      "topic": "services",
+      "party": "on",
+      "text": "One Nation has promised to withdraw Australia from the World Health Organization and to scrap the Therapeutic Goods Administration, rolling its \"essential functions\" into the health department. It also proposes adding photo ID to Medicare cards.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "federal.79afce0d"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-06-16"
+    },
+    {
+      "id": "federal.services.on.2",
+      "topic": "services",
+      "party": "on",
+      "text": "The Grattan Institute's Peter Breadon says the TGA is already part of the health department and is mostly funded through cost recovery. He also says the $3bn Medicare figure One Nation cites relates to provider non-compliance, not fraud by the public.",
+      "claim_type": "fact",
+      "source_ids": [
+        "federal.79afce0d"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-06-16"
+    },
+    {
       "id": "federal.services.grn.1",
       "topic": "services",
       "party": "grn",
@@ -481,19 +593,6 @@
       "retrieved_at": "2026-12-09",
       "phase": "since",
       "dated": null
-    },
-    {
-      "id": "federal.services.on.1",
-      "topic": "services",
-      "party": "on",
-      "text": "Three-year contracts for newly qualified medical staff, with their HECS debts paid in full; a royal commission into the management of COVID-19.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "fed.tdaON"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-22"
     },
     {
       "id": "federal.other.lab.1",
@@ -525,56 +624,29 @@
       "id": "federal.other.lib.1",
       "topic": "other",
       "party": "lib",
-      "text": "Cap net overseas migration each year at the number of homes completed the year before. The ABC estimated about 170,000; Taylor said it would be below 200,000.",
+      "text": "The Coalition says it would abolish Temporary Graduate Visas, restrict most secondary applicants for student visas, and cap international student commencements at 240,000. It also proposes halving the humanitarian intake to 10,000 a year and cutting bridging visas from about 414,000 to 20,000.",
       "claim_type": "party_claim",
       "source_ids": [
-        "fed.adviser",
-        "fed.abcRepeal",
-        "fed.abcLive"
+        "federal.c18153d8",
+        "federal.dff085e5"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-05-15"
+      "dated": "2026-10-06"
     },
     {
       "id": "federal.other.lib.2",
       "topic": "other",
       "party": "lib",
-      "text": "Limit 17 welfare programs, including the NDIS, to citizens (current permanent residents keep access), and deport 70,000 people who have overstayed their visas.",
+      "text": "The Coalition says that, working with the Parliamentary Budget Office, it estimates the migration package would have a positive budget impact of around $260 million over four years. It says full costings will be released before the next election, and the ABC notes it has not released modelling of the wider economic impact.",
       "claim_type": "party_claim",
       "source_ids": [
-        "fed.abcRepeal",
-        "fed.abcLive"
+        "federal.c18153d8",
+        "federal.dff085e5"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-05-15"
-    },
-    {
-      "id": "federal.other.lib.3",
-      "topic": "other",
-      "party": "lib",
-      "text": "Defence spending of at least 3% of GDP.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "fed.abcRepeal"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-05-15"
-    },
-    {
-      "id": "federal.other.grn.1",
-      "topic": "other",
-      "party": "grn",
-      "text": "Platform: end mandatory and indefinite immigration detention, with release once health, security and identity checks are done within at most seven days.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "fed.grnImm"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": null
+      "dated": "2026-10-06"
     },
     {
       "id": "federal.other.on.1",
@@ -601,6 +673,19 @@
       "retrieved_at": "2026-12-09",
       "phase": "since",
       "dated": "2026-06-22"
+    },
+    {
+      "id": "federal.other.grn.1",
+      "topic": "other",
+      "party": "grn",
+      "text": "Platform: end mandatory and indefinite immigration detention, with release once health, security and identity checks are done within at most seven days.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "fed.grnImm"
+      ],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "federal.polls.1",

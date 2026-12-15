@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "Pemilihan Umum Federal Australia: Perbandingan Kebijakan Partai",
+      "src_hash": "2d8e7ee12d5c"
+    },
+    "sub": {
+      "text": "Partai Buruh, Koalisi Liberal-Nasional, One Nation, Partai Hijau. Apa yang telah dilakukan atau diusulkan masing-masing partai sejak pemilihan umum Mei 2025. Setiap poin disertai sumber bernomor. Terakhir diperbarui 15 Des 2026.",
+      "src_hash": "17c9bf62ddaa"
+    },
+    "notice": {
+      "text": "Belum ada pemilihan umum federal yang diumumkan. Entri Partai Buruh adalah keputusan pemerintah atau langkah anggaran; entri partai lain adalah usulan dan posisi platform, dan dapat berubah sebelum pemilihan umum berikutnya.",
+      "src_hash": "13b15e359c04"
+    },
+    "cdLabel": {
+      "text": "Hitung mundur menuju tanggal paling lambat untuk pemilihan umum DPR Perwakilan berikutnya: Sabtu, 23 September 2028, pukul 08.00 AEST (tanggal yang diasumsikan). Tanggal sebenarnya mungkin lebih awal.",
+      "src_hash": "bad889e68119"
+    },
+    "noteB": {
+      "text": "Partai Buruh sedang memerintah, sehingga entri-entrinya berupa keputusan dan langkah anggaran; entri lainnya merupakan usulan. “Platform” menandai kebijakan tetap sebuah partai, bukan pengumuman terkini. Pernyataan tentang biaya atau dampak ditampilkan sebagai klaim partai tersebut. Entri One Nation berasal dari ringkasan pidato Pauline Hanson pada Juni 2026, karena situs web partai menolak akses otomatis.",
+      "src_hash": "07bb7a3a76ea"
+    },
+    "pn_lab": {
+      "text": "Partai Buruh Australia",
+      "src_hash": "b92292e16f2f"
+    },
+    "pn_lib": {
+      "text": "Liberal-National Coalition",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Australian Greens",
+      "src_hash": "bce55fa62ea9"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation",
+      "src_hash": "b14c4bc33ee9"
+    },
+    "pd_lab": {
+      "text": "Sedang berkuasa. Terpilih kembali pada pemilihan 3 Mei 2025. Perdana Menteri Anthony Albanese",
+      "src_hash": "82928cd46d9a"
+    },
+    "pd_lib": {
+      "text": "Oposisi. Pemimpin Liberal Angus Taylor; pemimpin Nationals Matt Canavan",
+      "src_hash": "9dd3d8ee3f1f"
+    },
+    "pd_grn": {
+      "text": "Pemimpin David Shoebridge (sejak 30 September 2026)",
+      "src_hash": "e67623858b36"
+    },
+    "pd_on": {
+      "text": "Pemimpin Pauline Hanson",
+      "src_hash": "d2a8fff724ca"
+    },
+    "ctx": {
+      "text": "Pemilu federal terakhir digelar pada 3 Mei 2025{1}. Pemilu federal tidak memiliki tanggal tetap. Perpustakaan Parlemen menyebutkan 23 September 2028 sebagai tanggal paling akhir untuk pemilu House of Representatives, dan 20 Mei 2028 sebagai tanggal paling akhir untuk pemilu House dan separuh Senate yang digelar bersamaan{2}. Halaman ini menghitung mundur menuju 23 September 2028; Perdana Menteri dapat mengumumkan pemilu lebih awal.",
+      "src_hash": "b4b40786784b"
+    }
+  },
+  "bullets": {
+    "federal.energy.lab.1": {
+      "text": "Skema Cadangan Gas Domestik, diumumkan 22 Desember 2025: eksportir gas pantai timur akan mencadangkan 15% hingga 25% dari produksinya untuk penggunaan di Australia, dan diperkirakan mulai berlaku pada 2027.",
+      "src_hash": "5cdaa9b3dcb2"
+    },
+    "federal.energy.lab.2": {
+      "text": "Anggaran 2026-27: lebih dari $10 miliar untuk pasokan bahan bakar, termasuk cadangan milik pemerintah senilai $3,2 miliar berupa satu miliar liter solar dan bahan bakar jet.",
+      "src_hash": "e4e1414c5778"
+    },
+    "federal.energy.lab.3": {
+      "text": "Anggaran 2026-27: menghentikan pendanaan untuk program hidrogen hijau serta program Solar Sunshot dan Battery Breakthrough, sehingga menghemat $1,3 miliar selama sepuluh tahun.",
+      "src_hash": "fb8894ccaca7"
+    },
+    "federal.energy.lib.1": {
+      "text": "Koalisi menyatakan bahwa Pemerintahan Koalisi Taylor akan menghapus mandat nol bersih, menghapus Mekanisme Pengamanan, mencabut larangan nuklir, dan membatalkan empat zona tenaga angin lepas pantai. Koalisi juga menyatakan akan mendukung batu bara, gas, hidro, nuklir, baterai, dan energi terbarukan \"di tempat yang tepat\" serta bekerja sama dengan pemilik pembangkit batu bara untuk menjaga agar pembangkitan tetap berjalan.",
+      "src_hash": "06890cea7163"
+    },
+    "federal.energy.lib.2": {
+      "text": "Koalisi mengusulkan penggandaan cadangan bahan bakar menjadi 60 hari dan Fasilitas Keamanan Bahan Bakar Australia senilai US$800 juta untuk mendukung lebih dari 1 miliar liter penyimpanan bahan bakar baru. Koalisi juga mengusulkan Perisai Harga Bahan Bakar yang memangkas pajak bahan bakar separuhnya jika harga minyak dunia tetap di atas US$100 per barel selama dua minggu.",
+      "src_hash": "b68db1f19f46"
+    },
+    "federal.energy.lib.3": {
+      "text": "Rencana Koalisi, sebagaimana digambarkan, melibatkan penghapusan kebijakan emisi untuk kendaraan dan industri, pembatalan empat zona angin lepas pantai, dan pencabutan Undang-Undang Perubahan Iklim untuk menghapus target nol bersih yang diatur dalam undang-undang. Malcolm Turnbull mengatakan langkah ini akan menyebabkan tagihan listrik lebih tinggi dan melemahkan investasi pada jaringan listrik.",
+      "src_hash": "60dad7c2c798"
+    },
+    "federal.energy.on.1": {
+      "text": "One Nation mengusulkan penggantian Pajak Rente Sumber Daya Minyak Bumi (PRRT) untuk proyek gas baru dengan royalti Persemakmuran tetap atas produksi. Proyek yang sudah ada akan tetap berada di bawah skema PRRT dengan ketentuan lama (grandfathered), dan Hanson tidak menyebutkan tarif maupun proyeksi pendapatan, meskipun ABC melaporkan tarif 10 persen telah diberitakan.",
+      "src_hash": "3e2c0c693252"
+    },
+    "federal.energy.on.2": {
+      "text": "One Nation mengusulkan keringanan pajak 30 persen untuk eksplorasi, sebagai imbalan atas hak Persemakmuran untuk membeli saham 30 persen pada proyek baru. Hanson mengatakan pemerintah dapat mengarahkan gasnya ke pasar domestik dan menempatkan keuntungannya ke dana kekayaan negara (sovereign wealth fund).",
+      "src_hash": "7d628ff0fa0f"
+    },
+    "federal.energy.on.3": {
+      "text": "Kebijakan resmi One Nation menyerukan belanja $6,8 miliar untuk membangun satu reaktor nuklir di lokasi yang didukung konsultasi masyarakat. Hanson juga mengatakan dua reaktor harus dibangun di pantai timur dan bahwa dana pembayar pajak harus menjaga agar pembangkit listrik tenaga batu bara Loy Yang tetap beroperasi.",
+      "src_hash": "04745c63ff91"
+    },
+    "federal.energy.grn.1": {
+      "text": "The Greens berencana membuat undang-undang untuk memangkas emisi sebesar 75% pada 2030 dan mencapai net-zero pada 2035, dengan target 100% energi terbarukan pada 2030, yang dikoordinasikan oleh National Climate Action Taskforce. Platform kebijakan partai juga menyerukan listrik 100% terbarukan \"sesegera mungkin\" dan investasi publik dalam jaringan transmisi.",
+      "src_hash": "eb3bed8227a3"
+    },
+    "federal.energy.grn.2": {
+      "text": "The Greens berencana melarang semua proyek batu bara, minyak, dan gas baru, membatalkan izin eksplorasi, serta menghentikan secara bertahap pembangkit listrik tenaga batu bara pada 2030 dengan jadwal penutupan nasional yang dikelola AEMO. Platform mereka juga menyerukan penghentian bertahap yang tertib atas ekstraksi, konsumsi, dan ekspor bahan bakar fosil hingga nol, serta penghapusan subsidi bahan bakar fosil.",
+      "src_hash": "a226e269d164"
+    },
+    "federal.energy.grn.3": {
+      "text": "The Greens mengusulkan pemberlakuan kembali harga karbon sebesar $100 per ton untuk pencemar besar yang mengeluarkan emisi minimal 25.000 ton per tahun, serta pelarangan offset internasional dalam skema tersebut.",
+      "src_hash": "c707830d4172"
+    },
+    "federal.housing.lab.2": {
+      "text": "Larangan bagi investor asing membeli rumah yang sudah ada diperpanjang hingga pertengahan 2029.",
+      "src_hash": "b2b995091b3c"
+    },
+    "federal.housing.lab.3": {
+      "text": "Tambahan $2 miliar untuk jalan, air, dan infrastruktur lain yang dibutuhkan untuk perumahan baru. Pemerintah menyatakan kebijakan ini akan mendukung hingga 65.000 rumah dalam sepuluh tahun.",
+      "src_hash": "726f4f082a08"
+    },
+    "federal.housing.lib.1": {
+      "text": "Koalisi menyatakan akan membatasi migrasi neto luar negeri setiap tahun sebesar jumlah rumah baru yang selesai dibangun di Australia. Menteri Perumahan akan melaporkan angka rumah yang selesai dibangun kepada Parlemen setiap tahun, dan angka tersebut akan menetapkan batas tahun berikutnya.",
+      "src_hash": "bd3f08dae89e"
+    },
+    "federal.housing.lib.2": {
+      "text": "Koalisi mengusulkan Dana Infrastruktur Perumahan senilai $5 miliar untuk air, sanitasi, listrik, dan jalan, yang menurut mereka dapat membuka hingga 400.000 rumah, dengan setidaknya $1,5 miliar (30 persen) dialokasikan khusus untuk wilayah regional, pedesaan, dan terpencil. Koalisi juga menyatakan bahwa memangkas National Construction Code, sambil tetap mempertahankan standar keselamatan inti, akan mengurangi biaya membangun rumah baru hingga $70.000.",
+      "src_hash": "96d3540d1c6f"
+    },
+    "federal.housing.lib.3": {
+      "text": "Koalisi mengusulkan untuk mencadangkan skema uang muka 5 persen hanya bagi warga negara Australia dan membatalkan perubahan pajak perumahan dari Partai Buruh, yang menurut mereka jika tidak akan menyebabkan hilangnya setidaknya 35.000 rumah baru. Perhitungan biayanya, yang dinilai oleh Kantor Anggaran Parlemen, menunjukkan penghematan gabungan sebesar $4,7 miliar dari penghapusan Help to Buy, dana perumahan sosial, insentif pajak build-to-rent, dan pembayaran kepada negara bagian yang memenuhi target pasokan perumahan.",
+      "src_hash": "34a564bf62d8"
+    },
+    "federal.housing.on.1": {
+      "text": "Platform perumahan One Nation akan memberi pemilik rumah asing di Australia waktu dua tahun untuk menjual properti mereka kepada warga Australia, atau properti tersebut akan disita oleh pemerintah. Pauline Hanson mengatakan kebijakan ini berlaku bagi pemegang visa sementara dan warga negara asing yang tinggal di luar negeri, bukan penduduk tetap, dan akan menghentikan mahasiswa internasional, penduduk non-tetap, dan bukan warga negara membeli properti di masa depan.",
+      "src_hash": "c7a6cab81bf6"
+    },
+    "federal.housing.on.2": {
+      "text": "Hanson mengaitkan krisis perumahan dengan imigrasi, dengan mengatakan bahwa pendorong terbesar permintaan adalah imigrasi yang tinggi. One Nation merilis pemodelan yang menurut mereka menunjukkan bahwa rencana mereka untuk memangkas migrasi bersih luar negeri menjadi 130.000 selama tiga tahun akan menghemat penyewa antara $2000 dan $4300 per tahun.",
+      "src_hash": "d67b42554910"
+    },
+    "federal.housing.grn.1": {
+      "text": "Platform: menghapus secara bertahap negative gearing serta menghapus diskon dan pengecualian pajak capital gains atas properti.",
+      "src_hash": "f5dc9875654e"
+    },
+    "federal.housing.grn.2": {
+      "text": "Platform: porsi perumahan publik yang jauh lebih besar, dengan perumahan publik dan perumahan komunitas tidak membebani lebih dari 25% pendapatan rumah tangga.",
+      "src_hash": "a26b1415c2b1"
+    },
+    "federal.budget.lab.1": {
+      "text": "Anggaran 2026-27 (12 Mei 2026): diskon pajak capital gains 50% akan diganti dengan indeksasi inflasi mulai 1 Juli 2027, dengan pajak minimum 30% atas keuntungan yang direalisasikan. Rumah baru dibebaskan.",
+      "src_hash": "b91701aebb25"
+    },
+    "federal.budget.lab.2": {
+      "text": "Working Australians Tax Offset sebesar $250 mulai Juli 2028, dengan biaya $6,4 miliar selama empat tahun.",
+      "src_hash": "6c80a7ac9494"
+    },
+    "federal.budget.lab.3": {
+      "text": "Defisit anggaran sebesar $31,5 miliar (1,0% dari PDB) untuk 2026-27. Perbendaharaan memperkirakan perubahan anggaran akan menghasilkan $77 miliar selama sepuluh tahun hingga 2036-37.",
+      "src_hash": "fcbeea446c4d"
+    },
+    "federal.budget.lib.1": {
+      "text": "Koalisi menyatakan memiliki paket penghematan anggaran pemerintah sebesar $31 miliar yang mencakup 2028-29 hingga 2031-32. Koalisi menyatakan paket tersebut akan membuat Anggaran $22 miliar lebih baik selama empat tahun setelah membiayai Jaminan Pengembalian Pajak sebesar $20 miliar.",
+      "src_hash": "3e07bea439a6"
+    },
+    "federal.budget.lib.2": {
+      "text": "Koalisi menyatakan Jaminan Pengembalian Pajak mereka akan mengindeks ambang pajak penghasilan terhadap inflasi, menggantikan Pengimbang Pajak Warga Australia milik Partai Buruh. Untuk wajib pajak tipikal, koalisi menyatakan ini berarti tambahan $250 pada tahun pertama, naik menjadi $500, $750 dan $1.000 pada tahun-tahun berikutnya.",
+      "src_hash": "3eb5b52b57a6"
+    },
+    "federal.budget.lib.3": {
+      "text": "Koalisi menyatakan akan memberlakukan kembali batas pajak yang mengikat, membatasi pertumbuhan belanja hingga lebih rendah dari pertumbuhan ekonomi, dan menargetkan kembalinya surplus. Mereka juga mengusulkan Dana Generasi Mendatang yang akan menyimpan 80 sen dari setiap dolar keuntungan sumber daya di atas perkiraan untuk melunasi utang dan mendanai infrastruktur.",
+      "src_hash": "91b4200b2066"
+    },
+    "federal.budget.on.1": {
+      "text": "One Nation berjanji memangkas separuh cukai bahan bakar selama tiga tahun, memperkenalkan income splitting untuk pasangan yang memiliki tanggungan, menghapus GST atas polis asuransi, dan menghapus cukai alkohol yang dijual di bar. Partai ini juga berjanji menambah pendanaan Medicare, menaikkan batas penghasilan pensiunan sebelum tunjangan kesejahteraan hilang, dan menetapkan ambang batas bebas pajak sebesar $35.000 bagi pensiunan.",
+      "src_hash": "65e35832f6ce"
+    },
+    "federal.budget.on.2": {
+      "text": "Dalam tanggapannya atas anggaran federal, Pauline Hanson berjanji memperluas income splitting ke semua keluarga. Ia mengatakan pemangkasan pajak sebesar 68¢ per hari dalam anggaran tersebut \"akan sepenuhnya habis dimakan bracket creep\".",
+      "src_hash": "661c2749b25d"
+    },
+    "federal.budget.on.3": {
+      "text": "Satu laporan menyebutkan bahwa kebijakan biaya hidup unggulan One Nation dapat membebani anggaran federal lebih dari $90 miliar. Laporan itu menyebutkan bahwa para ekonom mempertanyakan apakah pemangkasan belanja yang diusulkan partai tersebut dapat menutup biaya itu.",
+      "src_hash": "69361abd4f42"
+    },
+    "federal.budget.grn.1": {
+      "text": "Mendesak Labor untuk mencabut keringanan pajak properti senilai $33 miliar dan menggunakan dananya untuk meringankan beban rumah tangga (pernyataan partai, 13 Juni 2026).",
+      "src_hash": "9e82392c8347"
+    },
+    "federal.budget.grn.2": {
+      "text": "Mendukung paket pajak Labor di Senat pada Juni 2026, dengan amandemen yang menutup celah bagi dana super kelola mandiri yang berinvestasi di perumahan.",
+      "src_hash": "fd72b05142b1"
+    },
+    "federal.services.lab.1": {
+      "text": "Anggaran 2026-27: tambahan 25 miliar dolar selama lima tahun untuk rumah sakit umum, berdasarkan kesepakatan dengan negara bagian dan wilayah teritorial.",
+      "src_hash": "6df230ba16df"
+    },
+    "federal.services.lab.2": {
+      "text": "Anggaran 2026-27: rabat asuransi kesehatan swasta untuk warga berusia di atas 65 tahun dikurangi hingga sama dengan tarif untuk kelompok usia lainnya.",
+      "src_hash": "3918c3dba281"
+    },
+    "federal.services.lab.3": {
+      "text": "Anggaran 2026-27: 1 miliar dolar untuk 5.000 tempat tidur perawatan lansia tambahan, dan 450 juta dolar untuk vaksin RSV gratis bagi warga berusia di atas 75 tahun dan masyarakat Adat berusia di atas 60 tahun.",
+      "src_hash": "ba8ae1d11c27"
+    },
+    "federal.services.lib.1": {
+      "text": "Tidak ditemukan kebijakan kesehatan atau pendidikan Koalisi dalam sumber yang dibaca. Taylor mengkritik perubahan rebat kesehatan swasta untuk warga berusia di atas 65 tahun, tetapi tidak berkomitmen untuk membatalkannya.",
+      "src_hash": "944f97128410"
+    },
+    "federal.services.on.1": {
+      "text": "One Nation berjanji untuk menarik Australia dari Organisasi Kesehatan Dunia dan membubarkan Therapeutic Goods Administration, dengan memindahkan \"fungsi esensialnya\" ke departemen kesehatan. Partai ini juga mengusulkan penambahan foto identitas pada kartu Medicare.",
+      "src_hash": "531b6d06ec26"
+    },
+    "federal.services.on.2": {
+      "text": "Peter Breadon dari Grattan Institute mengatakan TGA sudah menjadi bagian dari departemen kesehatan dan sebagian besar didanai melalui pemulihan biaya. Ia juga mengatakan angka Medicare sebesar $3 miliar yang dikutip One Nation berkaitan dengan ketidakpatuhan penyedia layanan, bukan penipuan oleh masyarakat.",
+      "src_hash": "2be57be57633"
+    },
+    "federal.services.grn.1": {
+      "text": "Platform: layanan perawatan gigi yang didanai publik untuk semua orang, serta akses gratis ke dokter umum dan layanan kesehatan primer lainnya.",
+      "src_hash": "79113fa4d778"
+    },
+    "federal.services.grn.2": {
+      "text": "Platform: produsen obat-obatan dan vaksin milik publik.",
+      "src_hash": "8d6e0aa5ee86"
+    },
+    "federal.other.lab.1": {
+      "text": "Anggaran 2026-27: program migrasi permanen tetap di angka 185.000 tempat, dengan pengendalian yang lebih ketat terhadap visa Working Holiday Maker.",
+      "src_hash": "4f9c614104d5"
+    },
+    "federal.other.lab.2": {
+      "text": "Anggaran 2026-27: pertumbuhan NDIS akan dipangkas dari sekitar 10% menjadi 5% hingga 6% per tahun.",
+      "src_hash": "9a0688f3f6b8"
+    },
+    "federal.other.lib.1": {
+      "text": "Koalisi menyatakan akan menghapus Temporary Graduate Visa, membatasi sebagian besar pemohon sekunder untuk visa pelajar, dan membatasi jumlah mahasiswa internasional yang mulai belajar hingga 240.000. Koalisi juga mengusulkan pemangkasan separuh jatah kemanusiaan menjadi 10.000 per tahun serta memangkas bridging visa dari sekitar 414.000 menjadi 20.000.",
+      "src_hash": "93e2c92fbe22"
+    },
+    "federal.other.lib.2": {
+      "text": "Koalisi mengatakan bahwa, bekerja sama dengan Kantor Anggaran Parlemen, pihaknya memperkirakan paket migrasi tersebut akan memberikan dampak positif terhadap anggaran sekitar $260 juta selama empat tahun. Koalisi menyatakan bahwa perhitungan biaya lengkap akan dirilis sebelum pemilu berikutnya, dan ABC mencatat bahwa koalisi belum merilis pemodelan dampak ekonomi yang lebih luas.",
+      "src_hash": "e57d6333a9ad"
+    },
+    "federal.other.on.1": {
+      "text": "Memangkas imigrasi lebih dari 570.000 dari tingkat saat ini, dan mendeportasi 75.000 orang yang disebutnya migran ilegal, termasuk mereka yang melampaui masa berlaku visa.",
+      "src_hash": "fd2c1432580f"
+    },
+    "federal.other.on.2": {
+      "text": "Menjadikan ABC layanan berlangganan di kota-kota dan menutup SBS.",
+      "src_hash": "61f52ffedf93"
+    },
+    "federal.other.grn.1": {
+      "text": "Platform: mengakhiri penahanan imigrasi yang wajib dan tanpa batas waktu, dengan pembebasan setelah pemeriksaan kesehatan, keamanan, dan identitas selesai dilakukan paling lama dalam tujuh hari.",
+      "src_hash": "6d1db0b896fd"
+    },
+    "federal.polls.1": {
+      "text": "Newspoll, 15 hingga 18 November 2026 (1.229 orang): Partai Buruh 27%, One Nation 27%, Koalisi 22%, Partai Hijau 14%, lainnya 10%. Peringkat kepuasan bersih Albanese adalah -31, angka terendah yang pernah dicatatnya.",
+      "src_hash": "7fc86c8b24f6"
+    },
+    "federal.polls.2": {
+      "text": "Newspoll, 3 hingga 7 Agustus 2026 (1.242 orang): Partai Buruh 29%, One Nation 29%, Koalisi 18%, Partai Hijau 14%, lainnya 10%.",
+      "src_hash": "8260ce98324e"
+    },
+    "federal.polls.3": {
+      "text": "Pada pemilihan 3 Mei 2025, Partai Buruh memenangkan 94 dari 150 kursi Dewan Perwakilan Rakyat, Koalisi 43, dan Partai Hijau 1.",
+      "src_hash": "7726b8a197ac"
+    },
+    "federal.polls.4": {
+      "text": "Angus Taylor menggantikan Sussan Ley sebagai pemimpin Partai Liberal dan Pemimpin Oposisi pada Februari 2026. Matt Canavan memimpin Partai Nasional.",
+      "src_hash": "c6c31d98b024"
+    },
+    "federal.polls.5": {
+      "text": "David Shoebridge menjadi pemimpin Partai Hijau pada 30 September 2026 setelah Larissa Waters mundur karena alasan kesehatan. Wakil pemimpinnya adalah Steph Hodgins-May.",
+      "src_hash": "9287b8526ab4"
+    },
+    "federal.polls.6": {
+      "text": "One Nation memegang dua kursi di DPR: Farrer, yang dimenangkan dalam pemilihan sela, dan New England, yang anggotanya, Barnaby Joyce, bergabung dengan partai dari Partai Nasional pada Desember 2025. Partai ini juga memegang empat kursi di Senat.",
+      "src_hash": "756bbd4b5999"
+    }
+  }
+}

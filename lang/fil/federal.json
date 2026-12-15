@@ -1,0 +1,278 @@
+{
+  "strings": {
+    "title": {
+      "text": "Pederal na Halalan sa Australia: Paghahambing ng Patakaran ng mga Partido",
+      "src_hash": "2d8e7ee12d5c"
+    },
+    "sub": {
+      "text": "Labor, Liberal-National Coalition, One Nation, Greens. Ang ginawa o iminungkahi ng bawat partido mula nang halalan noong Mayo 2025. May numerong pinagmulan ang bawat punto. Huling na-update noong 15 Dis 2026.",
+      "src_hash": "17c9bf62ddaa"
+    },
+    "notice": {
+      "text": "Wala pang idineklarang pederal na halalan. Ang mga entry ng Labor ay mga desisyon ng pamahalaan o mga hakbang sa badyet; ang mga entry ng ibang partido ay mga panukala at posisyon sa plataporma, at maaaring magbago bago ang susunod na halalan.",
+      "src_hash": "13b15e359c04"
+    },
+    "cdLabel": {
+      "text": "Bilang pabalik hanggang sa pinakahuling posibleng petsa ng susunod na halalan para sa House of Representatives: Sabado, 23 Setyembre 2028, 8:00 ng umaga AEST (ipinapalagay na petsa). Maaaring mas maaga ang aktuwal na petsa.",
+      "src_hash": "bad889e68119"
+    },
+    "noteB": {
+      "text": "Nasa gobyerno ang Labor, kaya ang mga entry nito ay mga desisyon at mga hakbang sa badyet; ang iba pang entry ay mga panukala. Ang “Platform” ay nagpapakita ng matagal nang patakaran ng isang partido at hindi isang kamakailang anunsyo. Ang mga pahayag tungkol sa gastos o epekto ay ipinapakita bilang pahayag ng partidong iyon. Ang mga entry ng One Nation ay galing sa buod ng talumpati ni Pauline Hanson noong Hunyo 2026, dahil tumanggi ang sariling website ng partido sa awtomatikong pag-access.",
+      "src_hash": "07bb7a3a76ea"
+    },
+    "pn_lab": {
+      "text": "Australian Labor Party",
+      "src_hash": "b92292e16f2f"
+    },
+    "pn_lib": {
+      "text": "Liberal-National Coalition",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Australian Greens",
+      "src_hash": "bce55fa62ea9"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation",
+      "src_hash": "b14c4bc33ee9"
+    },
+    "pd_lab": {
+      "text": "Nasa pamahalaan. Muling nahalal sa halalan noong 3 Mayo 2025. Punong Ministro Anthony Albanese",
+      "src_hash": "82928cd46d9a"
+    },
+    "pd_lib": {
+      "text": "Oposisyon. Lider ng Liberal na si Angus Taylor; lider ng Nationals na si Matt Canavan",
+      "src_hash": "9dd3d8ee3f1f"
+    },
+    "pd_grn": {
+      "text": "Lider si David Shoebridge (mula noong 30 Setyembre 2026)",
+      "src_hash": "e67623858b36"
+    },
+    "pd_on": {
+      "text": "Lider si Pauline Hanson",
+      "src_hash": "d2a8fff724ca"
+    },
+    "ctx": {
+      "text": "Ginanap ang huling pederal na halalan noong 3 Mayo 2025{1}. Walang nakatakdang petsa ang mga pederal na halalan. Ibinibigay ng Parliamentary Library ang 23 Setyembre 2028 bilang pinakahuling petsa para sa halalan ng House of Representatives, at 20 Mayo 2028 bilang pinakahuling petsa para sa sabayang halalan ng House at kalahating Senado{2}. Binibilang ng pahinang ito ang araw hanggang 23 Setyembre 2028; maaaring tawagin ng Punong Ministro ang halalan nang mas maaga.",
+      "src_hash": "b4b40786784b"
+    }
+  },
+  "bullets": {
+    "federal.energy.lab.1": {
+      "text": "Iskema ng Domestic Gas Reservation, inihayag noong 22 Disyembre 2025: ang mga exporter ng gas sa silangang baybayin ay maglalaan ng 15% hanggang 25% ng kanilang produksyon para sa paggamit sa Australia, at inaasahang magsisimula sa 2027.",
+      "src_hash": "5cdaa9b3dcb2"
+    },
+    "federal.energy.lab.2": {
+      "text": "Badyet 2026-27: mahigit $10bn para sa suplay ng gasolina, kabilang ang $3.2bn na government-owned reserve na isang bilyong litro ng diesel at jet fuel.",
+      "src_hash": "e4e1414c5778"
+    },
+    "federal.energy.lab.3": {
+      "text": "Badyet 2026-27: tinatapos ang pondo para sa programa ng green hydrogen at sa mga programang Solar Sunshot at Battery Breakthrough, at makakatipid ng $1.3bn sa loob ng sampung taon.",
+      "src_hash": "fb8894ccaca7"
+    },
+    "federal.energy.lib.1": {
+      "text": "Sinasabi ng Coalition na ang isang Taylor Coalition Government ay magtatanggal ng mga net zero mandate, magtatanggal ng Safeguard Mechanism, aalisin ang pagbabawal sa nuclear, at kakanselahin ang apat na offshore wind zone. Sinasabi rin nitong susuportahan nito ang coal, gas, hydro, nuclear, batteries at renewables \"sa mga tamang lugar\" at makikipagtulungan sa mga may-ari ng coal plant upang panatilihing tumatakbo ang produksyon ng kuryente.",
+      "src_hash": "06890cea7163"
+    },
+    "federal.energy.lib.2": {
+      "text": "Iminumungkahi ng Coalition na doblehin ang mga reserbang gasolina tungo sa 60 araw at magtatag ng $800 milyong Australian Fuel Security Facility para suportahan ang higit sa 1 bilyong litrong bagong imbakan ng gasolina. Iminumungkahi rin nito ang Fuel Price Shield, na pababawasan ng kalahati ang buwis sa gasolina kapag nanatiling higit sa US$100 kada bariles ang presyo ng langis sa mundo sa loob ng dalawang linggo.",
+      "src_hash": "b68db1f19f46"
+    },
+    "federal.energy.lib.3": {
+      "text": "Ayon sa paglalarawan, kasama sa plano ng Coalition ang pag-alis ng mga patakaran sa emisyon para sa mga sasakyan at industriya, pag-talikod sa apat na offshore wind zone, at pagpapawalang-bisa sa Climate Change Act upang alisin ang mga batas na nagtatakda ng net zero na target. Sinabi ni Malcolm Turnbull na magreresulta ito sa mas mataas na singil sa kuryente at magpapahina sa pamumuhunan sa grid.",
+      "src_hash": "60dad7c2c798"
+    },
+    "federal.energy.on.1": {
+      "text": "Iminumungkahi ng One Nation na palitan ang Petroleum Resource Rent Tax sa mga bagong proyekto ng gas ng isang patag na Commonwealth royalty sa produksyon. Mananatili sa grandfathered na PRRT scheme ang mga umiiral na proyekto. Hindi nagbigay si Hanson ng rate o pagtataya ng kita, bagaman sinasabi ng ABC na may naiulat na 10 porsyentong rate.",
+      "src_hash": "3e2c0c693252"
+    },
+    "federal.energy.on.2": {
+      "text": "Iminumungkahi ng One Nation ang 30 porsyentong tax break para sa exploration, kapalit ng opsyon ng Commonwealth na bumili ng 30 porsyentong bahagi sa mga bagong proyekto. Sinabi ni Hanson na maaaring utusan ng pamahalaan ang gas nito na mapunta sa lokal na merkado at ilagay ang kita sa isang sovereign wealth fund.",
+      "src_hash": "7d628ff0fa0f"
+    },
+    "federal.energy.on.3": {
+      "text": "Ayon sa nakalathalang patakaran ng One Nation, maglalaan ng $6.8 bilyon para sa pagtatayo ng isang nuclear reactor sa lugar na sinuportahan ng konsultasyon sa komunidad. Sinabi rin ni Hanson na dapat magtayo ng dalawang reactor sa silangang baybayin at na dapat panatilihing tumatakbo ng pondo ng mga nagbabayad ng buwis ang Loy Yang coal-fired power station.",
+      "src_hash": "04745c63ff91"
+    },
+    "federal.energy.grn.1": {
+      "text": "Plano ng Greens na gawing batas ang 75% na pagbawas ng emisyon pagsapit ng 2030 at net-zero pagsapit ng 2035, na may layuning 100% renewables pagsapit ng 2030, at pangangasiwaan ng isang National Climate Action Taskforce. Nananawagan din ang plataporma ng patakaran ng partido ng 100% renewable na kuryente \"sa lalong madaling panahon\" at pampublikong pamumuhunan sa mga transmission network.",
+      "src_hash": "eb3bed8227a3"
+    },
+    "federal.energy.grn.2": {
+      "text": "Plano ng Greens na ipagbawal ang lahat ng bagong proyekto ng karbon, langis at gas, kanselahin ang mga exploration permit, at unti-unting alisin ang coal-fired power pagsapit ng 2030 sa pamamagitan ng pambansang timeline ng pagsasara na pamamahalaan ng AEMO. Nananawagan din ang kanilang plataporma ng maayos na unti-unting pagtatapos ng pagkuha, pagkonsumo at pag-export ng fossil fuel hanggang sa zero, at pag-alis ng mga subsidy sa fossil fuel.",
+      "src_hash": "a226e269d164"
+    },
+    "federal.energy.grn.3": {
+      "text": "Plano ng Greens na ibalik ang carbon price na $100 kada tonelada para sa malalaking polluter na naglalabas ng hindi bababa sa 25,000 tonelada kada taon, at ipagbawal ang mga international offset sa ilalim ng scheme na iyon.",
+      "src_hash": "c707830d4172"
+    },
+    "federal.housing.lab.1": {
+      "text": "Badyet para sa 2026-27: Ang negative gearing ay limitado na lamang sa mga bagong bahay simula 1 Hulyo 2027. Hindi maaapektuhan ang mga pamumuhunang ginawa bago mag-7:30pm AEST noong 12 Mayo 2026. Sinasabi ng pamahalaan na makatutulong ito sa 75,000 katao na makabili ng bahay sa loob ng sampung taon.",
+      "src_hash": "53dcc7e30380"
+    },
+    "federal.housing.lab.2": {
+      "text": "Ang pagbabawal sa mga dayuhang mamumuhunan na bumili ng umiiral nang bahay ay pinalawig hanggang kalagitnaan ng 2029.",
+      "src_hash": "b2b995091b3c"
+    },
+    "federal.housing.lab.3": {
+      "text": "Karagdagang $2bn para sa mga kalsada, tubig at iba pang imprastrukturang kailangan para sa bagong pabahay. Sinasabi ng pamahalaan na susuportahan nito ang hanggang 65,000 bahay sa loob ng sampung taon.",
+      "src_hash": "726f4f082a08"
+    },
+    "federal.housing.lib.1": {
+      "text": "Sinasabi ng Coalition na lilimitahan nito taun-taon ang netong migrasyon mula sa ibang bansa sa bilang ng mga bagong bahay na natapos sa Australia. Ang Ministro ng Pabahay ay mag-uulat taun-taon sa Parliament tungkol sa bilang ng natapos na bahay, at itatakda nito ang limitasyon para sa susunod na taon.",
+      "src_hash": "bd3f08dae89e"
+    },
+    "federal.housing.lib.2": {
+      "text": "Iminumungkahi ng Coalition ang $5 bilyong Housing Infrastructure Fund para sa tubig, imburnal, kuryente at mga kalsada, na sinasabi nilang makapagbubukas ng hanggang 400,000 bahay, at hindi bababa sa $1.5 bilyon (30 porsyento) ang nakalaan lamang para sa mga rehiyonal, rural at malalayong lugar. Sinasabi rin nilang ang pagbawas sa National Construction Code, habang pinananatili ang mga pangunahing pamantayan sa kaligtasan, ay magpapababa ng gastos ng isang bagong bahay ng hanggang $70,000.",
+      "src_hash": "96d3540d1c6f"
+    },
+    "federal.housing.lib.3": {
+      "text": "Iminumungkahi ng Coalition na ilaan lamang sa mga mamamayang Australyano ang 5 porsyentong deposit scheme at ibasura ang mga pagbabago ng Labor sa buwis sa pabahay, na sinasabi nilang kung hindi ay magkakaroon ng kakulangan ng hindi bababa sa 35,000 bagong bahay. Ipinapakita ng kanilang mga kalkulasyon, na sinuri ng Parliamentary Budget Office, ang $4.7 bilyong pinagsamang matitipid mula sa pag-abandona sa Help to Buy, sa social housing fund, sa mga insentibo sa buwis para sa build-to-rent, at sa mga bayad sa mga estadong nakakatugon sa mga target ng suplay ng pabahay.",
+      "src_hash": "34a564bf62d8"
+    },
+    "federal.housing.on.1": {
+      "text": "Ang plataporma ng One Nation sa pabahay ay magbibigay sa mga dayuhang may-ari ng bahay sa Australia ng dalawang taon para ibenta ang kanilang ari-arian sa isang Australyano o kukunin ito ng pamahalaan. Sinabi ni Pauline Hanson na ito ay para sa mga may hawak ng pansamantalang visa at sa mga dayuhang mamamayang naninirahan sa ibang bansa, hindi sa mga permanenteng residente, at pipigilan nito ang mga international student, mga hindi permanenteng residente at mga hindi mamamayan na bumili ng ari-arian sa hinaharap.",
+      "src_hash": "c7a6cab81bf6"
+    },
+    "federal.housing.on.2": {
+      "text": "Iniuugnay ni Hanson ang krisis sa pabahay sa imigrasyon, at sinabing ang pinakamalaking nagtutulak ng demand ay ang mataas na imigrasyon. Naglabas ang One Nation ng modelo na, ayon sa kanila, nagpapakitang ang kanilang plano na bawasan ang net overseas migration sa 130,000 sa loob ng tatlong taon ay makapagtitipid sa mga nangungupahan ng $2,000 hanggang $4,300 bawat taon.",
+      "src_hash": "d67b42554910"
+    },
+    "federal.housing.grn.1": {
+      "text": "Plataporma: unti-untiing alisin ang negative gearing at tanggalin ang mga diskuwento at exemption sa buwis sa capital gains para sa ari-arian.",
+      "src_hash": "f5dc9875654e"
+    },
+    "federal.housing.grn.2": {
+      "text": "Plataporma: mas malaking bahagi ng pampublikong pabahay, kung saan ang pampublikong at pangkomunidad na pabahay ay hindi lalampas sa 25% ng kita ng sambahayan.",
+      "src_hash": "a26b1415c2b1"
+    },
+    "federal.budget.lab.1": {
+      "text": "Badyet para sa 2026-27 (12 Mayo 2026): ang 50% na diskuwento sa buwis sa capital gains ay papalitan ng inflation indexation simula 1 Hulyo 2027, na may minimum na 30% na buwis sa mga natanto nang kita. Exempt ang mga bagong bahay.",
+      "src_hash": "b91701aebb25"
+    },
+    "federal.budget.lab.2": {
+      "text": "$250 na Working Australians Tax Offset simula Hulyo 2028, na may gastos na $6.4bn sa loob ng apat na taon.",
+      "src_hash": "6c80a7ac9494"
+    },
+    "federal.budget.lab.3": {
+      "text": "Kakulangan sa badyet na $31.5bn (1.0% ng GDP) para sa 2026-27. Tinatantiya ng Treasury na ang mga pagbabago sa badyet ay magpapataas ng $77bn sa loob ng sampung taon hanggang 2036-37.",
+      "src_hash": "fcbeea446c4d"
+    },
+    "federal.budget.lib.1": {
+      "text": "Sinabi ng Coalition na mayroon itong $31 bilyong pakete ng pagtitipid sa badyet na sumasaklaw sa 2028-29 hanggang 2031-32. Sinabi nitong iiwan ng pakete ang Badyet na $22 bilyong mas maganda ang lagay sa loob ng apat na taon, matapos pondohan ang $20 bilyong Tax Back Guarantee.",
+      "src_hash": "3e07bea439a6"
+    },
+    "federal.budget.lib.2": {
+      "text": "Sinabi ng Coalition na ia-index ng Tax Back Guarantee nito ang mga threshold ng buwis sa kita ayon sa inflation, kapalit ng Working Australians Tax Offset ng Labor. Para sa karaniwang nagbabayad ng buwis, sinabi nitong nangangahulugan ito ng dagdag na $250 sa unang taon, na tataas sa $500, $750 at $1,000 sa mga sumunod na taon.",
+      "src_hash": "3eb5b52b57a6"
+    },
+    "federal.budget.lib.3": {
+      "text": "Sinabi ng Coalition na muli nitong ipapatupad ang isang mahigpit na limitasyon sa buwis, pipigilan ang paglago ng paggasta na mas mababa sa paglago ng ekonomiya, at layunin ang pagbabalik sa surplus. Iminumungkahi rin nito ang Future Generations Fund na mag-iipon ng 80 sentimo sa bawat dolyar ng labis na kita mula sa likas na yaman na higit sa pagtataya, upang pambayad-utang at pondo sa imprastruktura.",
+      "src_hash": "91b4200b2066"
+    },
+    "federal.budget.on.1": {
+      "text": "Nangako ang One Nation na babawasan nang kalahati ang excise sa gasolina sa loob ng tatlong taon, magpapakilala ng income splitting para sa mga mag-asawang may dependents, aalisin ang GST sa mga polisiya ng insurance, at tatanggalin ang excise sa alak na ibinebenta sa mga bar. Nangako rin ito ng mas malaking pondo para sa Medicare, mas mataas na allowance sa kita ng pensioner bago mawala ang welfare, at $35,000 na tax-free threshold para sa mga retirado.",
+      "src_hash": "65e35832f6ce"
+    },
+    "federal.budget.on.2": {
+      "text": "Sa kanyang tugon sa federal budget, nangako si Pauline Hanson na palawigin ang income splitting sa lahat ng pamilya. Sinabi niya na ang 68¢ kada araw na tax cut ng budget ay \"ganap na mabubura ng bracket creep\".",
+      "src_hash": "661c2749b25d"
+    },
+    "federal.budget.on.3": {
+      "text": "Ayon sa isang ulat, maaaring lumampas sa $90 bilyon ang gastos ng federal budget para sa mga pangunahing polisiya ng One Nation laban sa mataas na gastusin sa pamumuhay. Sinasabi rin nito na pinagdududahan ng mga ekonomista kung sapat ang mga iminungkahing pagbabawas sa gastos ng partido para mabayaran ang mga ito.",
+      "src_hash": "69361abd4f42"
+    },
+    "federal.budget.grn.1": {
+      "text": "Nanawagan sa Labor na alisin ang $33bn na konsesyon sa buwis sa ari-arian at gamitin ang pera para sa tulong sa mga sambahayan (pahayag ng partido, 13 Hunyo 2026).",
+      "src_hash": "9e82392c8347"
+    },
+    "federal.budget.grn.2": {
+      "text": "Sinuportahan ng Labor ang kanilang pakete ng buwis sa Senado noong Hunyo 2026, kasama ang susog na nagsasara ng butas para sa mga self-managed super funds na namumuhunan sa pabahay.",
+      "src_hash": "fd72b05142b1"
+    },
+    "federal.services.lab.1": {
+      "text": "Badyet 2026-27: karagdagang $25 bilyon sa loob ng limang taon para sa mga pampublikong ospital, sa ilalim ng kasunduan sa mga estado at teritoryo.",
+      "src_hash": "6df230ba16df"
+    },
+    "federal.services.lab.2": {
+      "text": "Badyet 2026-27: ibinaba sa antas ng ibang edad ang private health insurance rebate para sa mga taong higit 65 taong gulang.",
+      "src_hash": "3918c3dba281"
+    },
+    "federal.services.lab.3": {
+      "text": "Badyet 2026-27: $1 bilyon para sa 5,000 pang kama sa aged care, at $450 milyon para sa libreng RSV vaccines para sa mga taong higit 75 taong gulang at mga Indigenous na higit 60 taong gulang.",
+      "src_hash": "ba8ae1d11c27"
+    },
+    "federal.services.lib.1": {
+      "text": "Walang natagpuang patakaran ng Coalition sa kalusugan o edukasyon sa mga binasang sanggunian. Binatikos ni Taylor ang pagbabago sa pribadong health rebate para sa mga may edad 65 pataas, ngunit hindi siya nangakong babawiin ito.",
+      "src_hash": "944f97128410"
+    },
+    "federal.services.on.1": {
+      "text": "Nangako ang One Nation na aalisin ang Australia sa World Health Organization at ibabasura ang Therapeutic Goods Administration, at ililipat ang \"mahahalagang tungkulin\" nito sa departamento ng kalusugan. Iminumungkahi rin nitong lagyan ng photo ID ang mga Medicare card.",
+      "src_hash": "531b6d06ec26"
+    },
+    "federal.services.on.2": {
+      "text": "Sinabi ni Peter Breadon ng Grattan Institute na bahagi na ng departamento ng kalusugan ang TGA at halos pinopondohan ito sa pamamagitan ng cost recovery. Sinabi rin niyang ang $3bn na halaga ng Medicare na binanggit ng One Nation ay may kinalaman sa hindi pagsunod ng mga provider, hindi sa panloloko ng publiko.",
+      "src_hash": "2be57be57633"
+    },
+    "federal.services.grn.1": {
+      "text": "Plataporma: pampublikong pinondohang pangangalaga sa ngipin para sa lahat, at libreng access sa mga GP at iba pang primary health care.",
+      "src_hash": "79113fa4d778"
+    },
+    "federal.services.grn.2": {
+      "text": "Plataporma: isang publikong pag-aari na tagagawa ng mga gamot at bakuna.",
+      "src_hash": "8d6e0aa5ee86"
+    },
+    "federal.other.lab.1": {
+      "text": "Badyet para sa 2026-27: nananatili sa 185,000 ang permanenteng programa sa migrasyon, na may mas mahigpit na kontrol sa mga visa ng Working Holiday Maker.",
+      "src_hash": "4f9c614104d5"
+    },
+    "federal.other.lab.2": {
+      "text": "Badyet para sa 2026-27: ibababa ang paglago ng NDIS mula sa humigit-kumulang 10% patungong 5% hanggang 6% kada taon.",
+      "src_hash": "9a0688f3f6b8"
+    },
+    "federal.other.lib.1": {
+      "text": "Sinabi ng Coalition na aalisin nito ang Temporary Graduate Visas, Lilimitahan ang karamihan ng pangalawang aplikante para sa student visa, at itatakda sa 240,000 ang bilang ng bagong international student. Iminumungkahi rin nitong gawing kalahati ang humanitarian intake, na magiging 10,000 kada taon, at ibaba ang bridging visa mula humigit-kumulang 414,000 patungong 20,000.",
+      "src_hash": "93e2c92fbe22"
+    },
+    "federal.other.lib.2": {
+      "text": "Sinasabi ng Coalition na, sa tulong ng Parliamentary Budget Office, tinatantiya nitong ang migration package ay magkakaroon ng positibong epekto sa badyet na humigit-kumulang $260 milyon sa loob ng apat na taon. Sinasabi nitong ilalabas ang buong costing bago ang susunod na halalan, at binanggit ng ABC na hindi pa nito inilalabas ang modelo ng mas malawak na epekto sa ekonomiya.",
+      "src_hash": "e57d6333a9ad"
+    },
+    "federal.other.on.1": {
+      "text": "Babawasan ang imigrasyon ng higit sa 570,000 mula sa kasalukuyang antas, at ipapa-deport ang 75,000 katao na tinawag nitong ilegal na migrante, kabilang ang mga lumampas sa visa.",
+      "src_hash": "fd2c1432580f"
+    },
+    "federal.other.on.2": {
+      "text": "Gagawing subscription service ang ABC sa mga lungsod at isasara ang SBS.",
+      "src_hash": "61f52ffedf93"
+    },
+    "federal.other.grn.1": {
+      "text": "Plataporma: wakasan ang sapilitan at walang takdang detensyon sa imigrasyon, at palayain ang mga tao kapag natapos na ang health, security at identity checks sa loob ng pinakamatagal na pitong araw.",
+      "src_hash": "6d1db0b896fd"
+    },
+    "federal.polls.1": {
+      "text": "Newspoll, 15 hanggang 18 Nobyembre 2026 (1,229 katao): Labor 27%, One Nation 27%, Coalition 22%, Greens 14%, iba pa 10%. Ang net approval ni Albanese ay -31, ang pinakamababang naitala para sa kanya.",
+      "src_hash": "7fc86c8b24f6"
+    },
+    "federal.polls.2": {
+      "text": "Newspoll, 3 hanggang 7 Agosto 2026 (1,242 katao): Labor 29%, One Nation 29%, Coalition 18%, Greens 14%, iba pa 10%.",
+      "src_hash": "8260ce98324e"
+    },
+    "federal.polls.3": {
+      "text": "Sa halalan noong 3 Mayo 2025, nanalo ang Labor ng 94 sa 150 puwesto sa House of Representatives, 43 ang Coalition at 1 ang Greens.",
+      "src_hash": "7726b8a197ac"
+    },
+    "federal.polls.4": {
+      "text": "Pinalitan ni Angus Taylor si Sussan Ley bilang lider ng Liberal at Opposition Leader noong Pebrero 2026. Si Matt Canavan ang namumuno sa Nationals.",
+      "src_hash": "c6c31d98b024"
+    },
+    "federal.polls.5": {
+      "text": "Naging lider ng Greens si David Shoebridge noong 30 Setyembre 2026 matapos magbitiw si Larissa Waters dahil sa kalusugan. Ang deputy leader ay si Steph Hodgins-May.",
+      "src_hash": "9287b8526ab4"
+    },
+    "federal.polls.6": {
+      "text": "May dalawang puwesto sa House ang One Nation: ang Farrer, na napanalunan sa isang by-election, at ang New England, na ang miyembro na si Barnaby Joyce ay sumapi sa partido mula sa Nationals noong Disyembre 2025. May apat din itong puwesto sa Senate.",
+      "src_hash": "756bbd4b5999"
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "Federale verkiezingen in Australië: vergelijking van partijstandpunten",
+      "src_hash": "2d8e7ee12d5c"
+    },
+    "sub": {
+      "text": "Labor, Liberal-National Coalitie, One Nation, Greens. Wat elke partij sinds de verkiezingen van mei 2025 heeft gedaan of voorgesteld. Elk punt heeft een genummerde bron. Laatst bijgewerkt op 15 december 2026.",
+      "src_hash": "17c9bf62ddaa"
+    },
+    "notice": {
+      "text": "Er is nog geen federale verkiezing uitgeschreven. De vermeldingen van Labor betreffen regeringsbeslissingen of begrotingsmaatregelen; de vermeldingen van de andere partijen betreffen voorstellen en partijprogramma-standpunten en kunnen vóór de volgende verkiezingen veranderen.",
+      "src_hash": "13b15e359c04"
+    },
+    "cdLabel": {
+      "text": "Aftellen naar de uiterst mogelijke datum voor de volgende verkiezing van het Huis van Afgevaardigden: zaterdag 23 september 2028, 8:00 uur AEST (aangenomen datum). De werkelijke datum kan eerder liggen.",
+      "src_hash": "bad889e68119"
+    },
+    "noteB": {
+      "text": "Labor zit in de regering, dus de vermeldingen daarvan zijn besluiten en begrotingsmaatregelen; de overige vermeldingen zijn voorstellen. “Platform” markeert het vaste beleid van een partij en niet een recente aankondiging. Uitspraken over kosten of effecten worden weergegeven als de claim van die partij. De vermeldingen van One Nation komen uit een samenvatting van een toespraak van Pauline Hanson van juni 2026, omdat de website van de partij geautomatiseerde toegang weigerde.",
+      "src_hash": "07bb7a3a76ea"
+    },
+    "pn_lab": {
+      "text": "Australian Labor Party",
+      "src_hash": "b92292e16f2f"
+    },
+    "pn_lib": {
+      "text": "Liberaal-Nationale Coalitie",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Australische Groenen",
+      "src_hash": "bce55fa62ea9"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation",
+      "src_hash": "b14c4bc33ee9"
+    },
+    "pd_lab": {
+      "text": "In regering. Herkozen bij de verkiezingen van 3 mei 2025. Premier Anthony Albanese",
+      "src_hash": "82928cd46d9a"
+    },
+    "pd_lib": {
+      "text": "Oppositie. Leider van de Liberalen Angus Taylor; leider van de Nationals Matt Canavan",
+      "src_hash": "9dd3d8ee3f1f"
+    },
+    "pd_grn": {
+      "text": "Leider David Shoebridge (sinds 30 september 2026)",
+      "src_hash": "e67623858b36"
+    },
+    "pd_on": {
+      "text": "Leider Pauline Hanson",
+      "src_hash": "d2a8fff724ca"
+    },
+    "ctx": {
+      "text": "De laatste federale verkiezing vond plaats op 3 mei 2025{1}. Federale verkiezingen hebben geen vaste datum. De Parliamentary Library geeft 23 september 2028 als uiterste datum voor een verkiezing van het Huis van Afgevaardigden, en 20 mei 2028 als uiterste datum voor een gezamenlijke verkiezing van het Huis en de halve Senaat{2}. Deze pagina telt af naar 23 september 2028; de premier kan de verkiezing eerder uitschrijven.",
+      "src_hash": "b4b40786784b"
+    }
+  },
+  "bullets": {
+    "federal.energy.lab.1": {
+      "text": "Plan voor binnenlandse gasreservering, aangekondigd op 22 december 2025: gasexporteurs aan de oostkust moeten 15% tot 25% van hun productie reserveren voor gebruik in Australië; de invoering wordt verwacht in 2027.",
+      "src_hash": "5cdaa9b3dcb2"
+    },
+    "federal.energy.lab.2": {
+      "text": "Begroting 2026-27: meer dan $10 miljard voor brandstofvoorziening, waaronder een door de overheid bezeten reserve van $3,2 miljard met één miljard liter diesel en kerosine.",
+      "src_hash": "e4e1414c5778"
+    },
+    "federal.energy.lab.3": {
+      "text": "Begroting 2026-27: stopt de financiering van een programma voor groene waterstof en de programma's Solar Sunshot en Battery Breakthrough, wat $1,3 miljard bespaart over tien jaar.",
+      "src_hash": "fb8894ccaca7"
+    },
+    "federal.energy.lib.1": {
+      "text": "De Coalition zegt dat een Taylor Coalition-regering de netto-nulverplichtingen zou schrappen, het Safeguard Mechanism zou schrappen, het verbod op kernenergie zou opheffen en vier zones voor windenergie op zee zou annuleren. Ook zegt de partij steun te willen geven aan kolen, gas, waterkracht, kernenergie, batterijen en hernieuwbare energie \"op de juiste plekken\" en samen te willen werken met eigenaren van kolencentrales om de elektriciteitsproductie draaiende te houden.",
+      "src_hash": "06890cea7163"
+    },
+    "federal.energy.lib.2": {
+      "text": "De Coalitie stelt voor de brandstofreserves te verdubbelen tot 60 dagen en een Australische Brandstofzekerheidsfaciliteit van 800 miljoen Australische dollar in te stellen om meer dan 1 miljard liter nieuwe brandstofopslag te ondersteunen. Ook stelt zij een Brandstofprijsschild voor dat de brandstofbelasting halveert wanneer de wereldolieprijs twee weken achtereen boven 100 Amerikaanse dollar per vat blijft.",
+      "src_hash": "b68db1f19f46"
+    },
+    "federal.energy.lib.3": {
+      "text": "Het plan van de Coalitie, zoals beschreven, houdt in dat emissiebeleid voor voertuigen en industrie wordt geschrapt, dat vier zones voor offshore windenergie worden opgegeven en dat de Climate Change Act wordt ingetrokken om de wettelijke netto-nuluitstootdoelen te schrappen. Malcolm Turnbull zegt dat dit tot hogere elektriciteitsrekeningen zal leiden en de investeringen in het stroomnet zal ondermijnen.",
+      "src_hash": "60dad7c2c798"
+    },
+    "federal.energy.on.1": {
+      "text": "One Nation stelt voor de Petroleum Resource Rent Tax voor nieuwe gasprojecten te vervangen door een vaste Commonwealth-royalty op de productie. Bestaande projecten blijven onder een regeling met grandfathering van de PRRT vallen. Hanson heeft geen tarief of opbrengstprognoses gegeven, hoewel de ABC meldt dat een tarief van 10 procent is genoemd.",
+      "src_hash": "3e2c0c693252"
+    },
+    "federal.energy.on.2": {
+      "text": "One Nation stelt een belastingvoordeel van 30 procent voor exploratie voor, in ruil voor de optie van het Gemenebest om een belang van 30 procent in nieuwe projecten te kopen. Hanson zegt dat de overheid haar gas naar de binnenlandse markt kan laten gaan en de winsten in een staatsinvesteringsfonds kan storten.",
+      "src_hash": "7d628ff0fa0f"
+    },
+    "federal.energy.on.3": {
+      "text": "Het gepubliceerde beleid van One Nation voorziet in $6,8 miljard voor de bouw van één kernreactor op een locatie die steun heeft van een gemeenschapsoverleg. Hanson heeft ook gezegd dat er twee reactoren aan de oostkust moeten komen en dat belastinggeld de kolencentrale Loy Yang in bedrijf moet houden.",
+      "src_hash": "04745c63ff91"
+    },
+    "federal.energy.grn.1": {
+      "text": "De Greens willen bij wet een emissiereductie van 75% tegen 2030 en nettonuluitstoot tegen 2035 vastleggen, met als doel 100% hernieuwbare energie tegen 2030, gecoördineerd door een National Climate Action Taskforce. Het beleidsprogramma van de partij roept ook op tot 100% hernieuwbare elektriciteit \"zo snel mogelijk\" en tot publieke investeringen in transmissienetwerken.",
+      "src_hash": "eb3bed8227a3"
+    },
+    "federal.energy.grn.2": {
+      "text": "De Greens willen alle nieuwe kolen-, olie- en gasprojecten verbieden, exploratievergunningen intrekken en kolencentrales tegen 2030 uitfaseren, met een nationaal sluitingsschema dat door AEMO wordt beheerd. Hun programma roept ook op tot een geordende uitfasering van de winning, het verbruik en de export van fossiele brandstoffen tot nul, en tot afschaffing van subsidies voor fossiele brandstoffen.",
+      "src_hash": "a226e269d164"
+    },
+    "federal.energy.grn.3": {
+      "text": "De Greens stellen voor om een CO2-heffing van $100 per ton opnieuw in te voeren voor grote vervuilers die minstens 25.000 ton per jaar uitstoten, en om internationale compensatie (offsets) binnen die regeling te verbieden.",
+      "src_hash": "c707830d4172"
+    },
+    "federal.housing.lab.2": {
+      "text": "Verbod op buitenlandse investeerders om bestaande woningen te kopen, verlengd tot half 2029.",
+      "src_hash": "b2b995091b3c"
+    },
+    "federal.housing.lab.3": {
+      "text": "Nog eens $2 miljard voor wegen, watervoorziening en andere infrastructuur die nodig is voor nieuwe woningbouw. De regering stelt dat dit de bouw van tot 65.000 woningen in de komende tien jaar zal ondersteunen.",
+      "src_hash": "726f4f082a08"
+    },
+    "federal.housing.lib.1": {
+      "text": "De Coalition zegt dat zij de netto migratie van het buitenland elk jaar zou plafonneren op het aantal nieuwe woningen dat in Australië wordt opgeleverd. De minister van Wonen zou het cijfer van opleveringen jaarlijks aan het Parlement rapporteren, en zou het maximum voor het volgende jaar vaststellen.",
+      "src_hash": "bd3f08dae89e"
+    },
+    "federal.housing.lib.2": {
+      "text": "De Coalitie stelt een Housing Infrastructure Fund van 5 miljard dollar voor water, riolering, energie en wegen voor, waarmee volgens haar tot 400.000 woningen mogelijk worden gemaakt, waarvan minstens 1,5 miljard dollar (30 procent) is gereserveerd voor regionale, landelijke en afgelegen gebieden. Ook stelt zij dat het schrappen van de National Construction Code, met behoud van de kernveiligheidsnormen, de kosten van een nieuwe woning met maximaal 70.000 dollar zou verlagen.",
+      "src_hash": "96d3540d1c6f"
+    },
+    "federal.housing.lib.3": {
+      "text": "De Coalitie stelt voor om de 5-procentsdepositoregeling te reserveren voor Australische staatsburgers en de woningbelastingwijzigingen van Labor te schrappen, die volgens haar anders minstens 35.000 nieuwe woningen zouden kosten. Haar kostenramingen, beoordeeld door het Parliamentary Budget Office, tonen een gecombineerde besparing van 4,7 miljard dollar door het stopzetten van Help to Buy, het fonds voor sociale huisvesting, belastingprikkels voor build-to-rent en betalingen aan staten die woningaanbodsdoelstellingen halen.",
+      "src_hash": "34a564bf62d8"
+    },
+    "federal.housing.on.1": {
+      "text": "Het woningbouwplatform van One Nation zou buitenlandse eigenaren van woningen in Australië twee jaar de tijd geven om hun eigendom aan een Australiër te verkopen, anders wordt het door de overheid in beslag genomen. Pauline Hanson zei dat dit geldt voor houders van tijdelijke visa en buitenlandse burgers die in het buitenland wonen, niet voor permanente inwoners, en dat het internationale studenten, niet-permanente inwoners en niet-burgers zou verhinderen toekomstig vastgoed te kopen.",
+      "src_hash": "c7a6cab81bf6"
+    },
+    "federal.housing.on.2": {
+      "text": "Hanson koppelt de woningcrisis aan immigratie en zegt dat de grootste aanjager van de vraag een hoge immigratie is. One Nation heeft modellen gepubliceerd waaruit volgens de partij blijkt dat haar plan om de netto migratie van overzee terug te brengen tot 130.000 over drie jaar huurders tussen 2000 en 4300 dollar per jaar zou besparen.",
+      "src_hash": "d67b42554910"
+    },
+    "federal.housing.grn.1": {
+      "text": "Platform: negatieve gearing geleidelijk afschaffen en kortingen en vrijstellingen op de vermogenswinstbelasting voor onroerend goed afschaffen.",
+      "src_hash": "f5dc9875654e"
+    },
+    "federal.housing.grn.2": {
+      "text": "Platform: een veel groter aandeel sociale huurwoningen, met sociale en gemeenschapswoningen die niet meer dan 25% van het huishoudinkomen kosten.",
+      "src_hash": "a26b1415c2b1"
+    },
+    "federal.budget.lab.1": {
+      "text": "Begroting 2026-27 (12 mei 2026): de korting van 50% op de vermogenswinstbelasting wordt vanaf 1 juli 2027 vervangen door indexering voor inflatie, met een minimumbelasting van 30% op gerealiseerde winsten. Nieuwe woningen zijn vrijgesteld.",
+      "src_hash": "b91701aebb25"
+    },
+    "federal.budget.lab.2": {
+      "text": "Een Working Australians Tax Offset van $250 vanaf juli 2028, met een kostenraming van $6,4 miljard over vier jaar.",
+      "src_hash": "6c80a7ac9494"
+    },
+    "federal.budget.lab.3": {
+      "text": "Begrotingstekort van $31,5 miljard (1,0% van het bbp) voor 2026-27. De Treasury verwacht dat de begrotingswijzigingen over de tien jaar tot en met 2036-37 $77 miljard zullen opbrengen.",
+      "src_hash": "fcbeea446c4d"
+    },
+    "federal.budget.lib.1": {
+      "text": "De Coalition zegt een besparingspakket van $31 miljard binnen de begroting te hebben, dat de periode 2028-29 tot en met 2031-32 beslaat. Ze zegt dat het pakket de begroting over vier jaar $22 miljard beter af zou laten zijn, na financiering van de Tax Back Guarantee van $20 miljard.",
+      "src_hash": "3e07bea439a6"
+    },
+    "federal.budget.lib.2": {
+      "text": "De Coalition zegt dat haar Tax Back Guarantee de inkomstenbelastingdrempels zou koppelen aan de inflatie, ter vervanging van de Working Australians Tax Offset van Labor. Voor een gemiddelde belastingbetaler betekent dit volgens haar een extra $250 in het eerste jaar, oplopend tot $500, $750 en $1.000 in de daaropvolgende jaren.",
+      "src_hash": "3eb5b52b57a6"
+    },
+    "federal.budget.lib.3": {
+      "text": "De Coalition zegt dat ze opnieuw een bindend plafond voor belastingen zou invoeren, de groei van de uitgaven zou beperken tot minder dan de economische groei, en streeft naar een terugkeer naar een overschot. Ook stelt ze een Future Generations Fund voor dat 80 cent van elke dollar aan grondstoffenmeevallers boven de prognose zou opsparen om schulden af te betalen en infrastructuur te financieren.",
+      "src_hash": "91b4200b2066"
+    },
+    "federal.budget.on.1": {
+      "text": "One Nation heeft beloofd de accijns op brandstof drie jaar te halveren, inkomenssplitsing in te voeren voor stellen met afhankelijken, de GST op verzekeringspolissen af te schaffen en de accijns op alcohol die in bars wordt verkocht af te schaffen. De partij heeft ook meer financiering voor Medicare beloofd, een hogere verdienvrijstelling voor gepensioneerden voordat de uitkering verloren gaat, en een belastingvrije drempel van 35.000 dollar voor gepensioneerden.",
+      "src_hash": "65e35832f6ce"
+    },
+    "federal.budget.on.2": {
+      "text": "In haar reactie op de federale begroting beloofde Pauline Hanson inkomenssplitsing uit te breiden naar alle gezinnen. Zij zei dat de belastingverlaging van 68 cent per dag in de begroting „volledig zal worden tenietgedaan door bracket creep”.",
+      "src_hash": "661c2749b25d"
+    },
+    "federal.budget.on.3": {
+      "text": "Volgens één rapport zouden de belangrijkste kostenlevensonderhoudmaatregelen van One Nation de federale begroting meer dan 90 miljard dollar kunnen kosten. Er staat in dat economen betwijfelen of de voorgestelde bezuinigingen van de partij daar in de buurt zouden komen om ze te betalen.",
+      "src_hash": "69361abd4f42"
+    },
+    "federal.budget.grn.1": {
+      "text": "Riep Labor op om 33 miljard dollar aan belastingvoordelen op onroerend goed af te schaffen en het geld te gebruiken voor verlichting van huishoudens (partijverklaring, 13 juni 2026).",
+      "src_hash": "9e82392c8347"
+    },
+    "federal.budget.grn.2": {
+      "text": "Steunde het belastingpakket van Labor in de Senaat in juni 2026, met een amendement dat een opening dichtte voor zelfbeheerde superfondsen die in woningen beleggen.",
+      "src_hash": "fd72b05142b1"
+    },
+    "federal.services.lab.1": {
+      "text": "Begroting 2026-27: extra 25 miljard dollar over vijf jaar voor openbare ziekenhuizen, in het kader van een akkoord met de staten en territoria.",
+      "src_hash": "6df230ba16df"
+    },
+    "federal.services.lab.2": {
+      "text": "Begroting 2026-27: de rebate op particuliere zorgverzekering voor mensen boven de 65 wordt verlaagd naar het tarief voor andere leeftijden.",
+      "src_hash": "3918c3dba281"
+    },
+    "federal.services.lab.3": {
+      "text": "Begroting 2026-27: 1 miljard dollar voor 5.000 extra bedden in de ouderenzorg, en 450 miljoen dollar voor gratis RSV-vaccins voor mensen boven de 75 en inheemse mensen boven de 60.",
+      "src_hash": "ba8ae1d11c27"
+    },
+    "federal.services.lib.1": {
+      "text": "In de bronnen die zijn gelezen, is geen gezondheids- of onderwijsbeleid van de Coalitie gevonden. Taylor bekritiseerde de wijziging van de particuliere gezondheidsrebate voor 65-plussers, maar zegde niet toe deze terug te draaien.",
+      "src_hash": "944f97128410"
+    },
+    "federal.services.on.1": {
+      "text": "One Nation heeft beloofd Australië terug te trekken uit de Wereldgezondheidsorganisatie en de Therapeutic Goods Administration af te schaffen, waarbij de \"essentiële functies\" ervan worden ondergebracht bij het ministerie van Volksgezondheid. Ook stelt de partij voor om fotolegitimatie toe te voegen aan Medicare-kaarten.",
+      "src_hash": "531b6d06ec26"
+    },
+    "federal.services.on.2": {
+      "text": "Peter Breadon van het Grattan Institute zegt dat de TGA al deel uitmaakt van het ministerie van Volksgezondheid en grotendeels wordt gefinancierd via kostendoorberekening. Hij zegt ook dat het bedrag van 3 miljard dollar aan Medicare dat One Nation noemt, betrekking heeft op niet-naleving door zorgaanbieders en niet op fraude door het publiek.",
+      "src_hash": "2be57be57633"
+    },
+    "federal.services.grn.1": {
+      "text": "Partijprogramma: publiek gefinancierde tandheelkundige zorg voor iedereen, en gratis toegang tot huisartsen en andere eerstelijnszorg.",
+      "src_hash": "79113fa4d778"
+    },
+    "federal.services.grn.2": {
+      "text": "Platform: een publiek eigendom van een fabrikant van geneesmiddelen en vaccins.",
+      "src_hash": "8d6e0aa5ee86"
+    },
+    "federal.other.lab.1": {
+      "text": "Begroting 2026-27: het permanente migratieprogramma blijft op 185.000 plaatsen, met strengere controle op Working Holiday Maker-visa.",
+      "src_hash": "4f9c614104d5"
+    },
+    "federal.other.lab.2": {
+      "text": "Begroting 2026-27: de groei van de NDIS moet worden teruggebracht van ongeveer 10% naar 5% tot 6% per jaar.",
+      "src_hash": "9a0688f3f6b8"
+    },
+    "federal.other.lib.1": {
+      "text": "De Coalition zegt dat zij de Temporary Graduate Visa's zou afschaffen, de meeste secundaire aanvragers voor studentenvisa zou beperken en het aantal internationale studenten dat start zou begrenzen op 240.000. Ook stelt de partij voor de humanitaire instroom te halveren naar 10.000 per jaar en de bridging visa's terug te brengen van ongeveer 414.000 naar 20.000.",
+      "src_hash": "93e2c92fbe22"
+    },
+    "federal.other.lib.2": {
+      "text": "De Coalitie zegt dat zij, in samenwerking met het Parlementair Begrotingsbureau, becijfert dat het migratiepakket over vier jaar een positieve begrotingsimpact van ongeveer 260 miljoen dollar zou hebben. Zij zegt dat volledige kostenramingen vóór de volgende verkiezingen zullen worden vrijgegeven, en de ABC merkt op dat zij geen modellering van de bredere economische impact heeft vrijgegeven.",
+      "src_hash": "e57d6333a9ad"
+    },
+    "federal.other.on.1": {
+      "text": "Immigratie met meer dan 570.000 terugbrengen ten opzichte van het huidige niveau, en 75.000 mensen uitzetten die zij illegale migranten noemt, inclusief visumoverschrijders.",
+      "src_hash": "fd2c1432580f"
+    },
+    "federal.other.on.2": {
+      "text": "De ABC in steden een abonnementsdienst maken en SBS sluiten.",
+      "src_hash": "61f52ffedf93"
+    },
+    "federal.other.grn.1": {
+      "text": "Partijprogramma: een einde maken aan verplichte en onbeperkte immigratiedetentie, met vrijlating zodra gezondheids-, veiligheids- en identiteitscontroles zijn afgerond, binnen maximaal zeven dagen.",
+      "src_hash": "6d1db0b896fd"
+    },
+    "federal.polls.1": {
+      "text": "Newspoll, 15 tot 18 november 2026 (1.229 mensen): Labor 27%, One Nation 27%, Coalition 22%, Groenen 14%, overigen 10%. Albanese's netto-goedkeuring was -31, een historisch laagterecord voor hem.",
+      "src_hash": "7fc86c8b24f6"
+    },
+    "federal.polls.2": {
+      "text": "Newspoll, 3 tot 7 augustus 2026 (1.242 mensen): Labor 29%, One Nation 29%, Coalition 18%, Groenen 14%, overigen 10%.",
+      "src_hash": "8260ce98324e"
+    },
+    "federal.polls.3": {
+      "text": "Bij de verkiezingen van 3 mei 2025 won Labor 94 van de 150 zetels in het Huis van Afgevaardigden, de Coalitie 43 en de Groenen 1.",
+      "src_hash": "7726b8a197ac"
+    },
+    "federal.polls.4": {
+      "text": "Angus Taylor verving Sussan Ley als leider van de Liberalen en als Opposition Leader in februari 2026. Matt Canavan leidt de Nationals.",
+      "src_hash": "c6c31d98b024"
+    },
+    "federal.polls.5": {
+      "text": "David Shoebridge werd op 30 september 2026 leider van de Greens, nadat Larissa Waters om gezondheidsredenen was afgetreden. De plaatsvervangend leider is Steph Hodgins-May.",
+      "src_hash": "9287b8526ab4"
+    },
+    "federal.polls.6": {
+      "text": "One Nation heeft twee zetels in het Huis van Afgevaardigden: Farrer, gewonnen bij een tussentijdse verkiezing, en New England, waarvan het lid Barnaby Joyce in december 2025 van de Nationals naar de partij overstapte. De partij heeft ook vier zetels in de Senaat.",
+      "src_hash": "756bbd4b5999"
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "Australska savezna izborna komisija: usporedba stranačkih politika",
+      "src_hash": "2d8e7ee12d5c"
+    },
+    "sub": {
+      "text": "Laburisti, Liberalno-nacionalna koalicija, One Nation, Zeleni. Što je svaka stranka učinila ili predložila od izbora u svibnju 2025. Svaka točka ima numerirani izvor. Posljednje ažuriranje: 15. prosinca 2026.",
+      "src_hash": "17c9bf62ddaa"
+    },
+    "notice": {
+      "text": "Savezni izbori nisu raspisani. Stavke laburista odnose se na vladine odluke ili proračunske mjere; stavke ostalih stranaka su prijedlozi i programska stajališta i mogu se promijeniti prije sljedećih izbora.",
+      "src_hash": "13b15e359c04"
+    },
+    "cdLabel": {
+      "text": "Odbrojavanje do najkasnijeg mogućeg datuma sljedećih izbora za Zastupnički dom: subota, 23. rujna 2028., 8:00 ujutro po AEST-u (pretpostavljeni datum). Stvarni datum može biti i raniji.",
+      "src_hash": "bad889e68119"
+    },
+    "noteB": {
+      "text": "Laburisti su na vlasti, pa su njihovi unosi odluke i proračunske mjere; ostali unosi su prijedlozi. „Platforma” označava ustaljenu politiku stranke, a ne nedavnu najavu. Tvrdnje o troškovima ili učincima prikazane su kao tvrdnja te stranke. Unosi za One Nation potječu iz sažetka govora Pauline Hanson iz lipnja 2026., jer službena web-stranica stranke nije dopustila automatizirani pristup.",
+      "src_hash": "07bb7a3a76ea"
+    },
+    "pn_lab": {
+      "text": "Australska laburistička stranka",
+      "src_hash": "b92292e16f2f"
+    },
+    "pn_lib": {
+      "text": "Liberalno-nacionalna koalicija",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Australski zeleni",
+      "src_hash": "bce55fa62ea9"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation",
+      "src_hash": "b14c4bc33ee9"
+    },
+    "pd_lab": {
+      "text": "Na vlasti. Ponovno izabrana na izborima 3. svibnja 2025. Premijer Anthony Albanese",
+      "src_hash": "82928cd46d9a"
+    },
+    "pd_lib": {
+      "text": "Opozicija. Vođa Liberalne stranke Angus Taylor; vođa Nacionalne stranke Matt Canavan",
+      "src_hash": "9dd3d8ee3f1f"
+    },
+    "pd_grn": {
+      "text": "Vođa David Shoebridge (od 30. rujna 2026.)",
+      "src_hash": "e67623858b36"
+    },
+    "pd_on": {
+      "text": "Vođa Pauline Hanson",
+      "src_hash": "d2a8fff724ca"
+    },
+    "ctx": {
+      "text": "Posljednji savezni izbori održani su 3. svibnja 2025.{1} Savezni izbori nemaju fiksni datum. Parlamentarna knjižnica navodi 23. rujna 2028. kao najkasniji datum za izbore za Zastupnički dom, te 20. svibnja 2028. kao najkasniji datum za izbore za Zastupnički dom i polovicu Senata održane zajedno.{2} Ova stranica odbrojava do 23. rujna 2028.; premijer može raspisati izbore ranije.",
+      "src_hash": "b4b40786784b"
+    }
+  },
+  "bullets": {
+    "federal.energy.lab.1": {
+      "text": "Program domaće rezervacije plina, najavljen 22. prosinca 2025.: izvoznici plina s istočne obale rezervirat će 15% do 25% svoje proizvodnje za australsku upotrebu, a početak se očekuje 2027. godine.",
+      "src_hash": "5cdaa9b3dcb2"
+    },
+    "federal.energy.lab.2": {
+      "text": "Proračun za 2026.–27.: više od 10 milijardi dolara za opskrbu gorivom, uključujući vladinu rezervu od 3,2 milijarde dolara, u vlasništvu države, od milijardu litara dizela i mlaznog goriva.",
+      "src_hash": "e4e1414c5778"
+    },
+    "federal.energy.lab.3": {
+      "text": "Proračun za 2026.–27.: prekida financiranje programa zelenog vodika te programa Solar Sunshot i Battery Breakthrough, čime se tijekom deset godina štedi 1,3 milijarde dolara.",
+      "src_hash": "fb8894ccaca7"
+    },
+    "federal.energy.lib.1": {
+      "text": "Koalicija tvrdi da bi Vlada koalicije Taylor ukinula mandate za neto nulu, ukinula Mehanizam zaštite (Safeguard Mechanism), ukinula zabranu nuklearne energije i otkazala četiri zone za vjetroelektrane na moru. Također tvrdi da bi podržala ugljen, plin, hidroenergiju, nuklearnu energiju, baterije i obnovljive izvore \"na pravim mjestima\" te da bi radila s vlasnicima termoelektrana na ugljen kako bi proizvodnja struje ostala u pogonu.",
+      "src_hash": "06890cea7163"
+    },
+    "federal.energy.lib.2": {
+      "text": "Koalicija predlaže udvostručenje zaliha goriva na 60 dana i australski fond za sigurnost opskrbe gorivom vrijedan 800 milijuna australskih dolara, kojim bi se podržalo više od 1 milijarde litara novih skladišnih kapaciteta za gorivo. Također predlaže \"Fuel Price Shield\", koji prepolovljuje porez na gorivo kada globalna cijena nafte ostane iznad 100 američkih dolara po barelu dva tjedna.",
+      "src_hash": "b68db1f19f46"
+    },
+    "federal.energy.lib.3": {
+      "text": "Plan Koalicije, prema opisu, uključuje ukidanje politika za smanjenje emisija za vozila i industriju, odustajanje od četiri zone za offshore vjetroelektrane i ukidanje Climate Change Act kako bi se uklonili zakonski propisani ciljevi neto nulte emisije. Malcolm Turnbull kaže da bi to dovelo do viših računa za električnu energiju i narušilo ulaganja u elektroenergetsku mrežu.",
+      "src_hash": "60dad7c2c798"
+    },
+    "federal.energy.on.1": {
+      "text": "One Nation predlaže zamjenu poreza na rentu od naftnih resursa (PRRT) za nove plinske projekte jedinstvenom saveznom naknadom (royalty) na proizvodnju. Postojeći projekti ostali bi pod shemom PRRT-a s pravima stečenim prije (grandfathered). Hanson nije navela stopu niti prognoze prihoda, iako ABC navodi da je izvještavano o stopi od 10 posto.",
+      "src_hash": "3e2c0c693252"
+    },
+    "federal.energy.on.2": {
+      "text": "One Nation predlaže porezno olakšanje od 30 posto za istraživanje, u zamjenu za pravo Commonwealtha da kupi udio od 30 posto u novim projektima. Hanson kaže da bi vlada mogla usmjeriti svoj plin na domaće tržište i profit ulagati u suverenski fond bogatstva.",
+      "src_hash": "7d628ff0fa0f"
+    },
+    "federal.energy.on.3": {
+      "text": "Službena politika stranke One Nation predviđa da se 6,8 milijardi dolara potroši na izgradnju jednog nuklearnog reaktora na lokaciji koja ima potporu u savjetovanju sa zajednicom. Hanson je također rekao da bi dva reaktora trebalo izgraditi na istočnoj obali te da bi sredstva poreznih obveznika trebala održati u radu termoelektranu na ugljen Loy Yang.",
+      "src_hash": "04745c63ff91"
+    },
+    "federal.energy.grn.1": {
+      "text": "Zeleni planiraju zakonom propisati smanjenje emisija za 75 % do 2030. i neto nulte emisije do 2035., uz cilj od 100 % obnovljivih izvora do 2030., koordinirano radnom skupinom za nacionalnu klimatsku akciju. Programska platforma stranke također traži 100 % električne energije iz obnovljivih izvora \"što prije\" te javna ulaganja u prijenosne mreže.",
+      "src_hash": "eb3bed8227a3"
+    },
+    "federal.energy.grn.2": {
+      "text": "Zeleni planiraju zabraniti sve nove projekte u ugljenu, nafti i plinu, ukinuti dozvole za istraživanje te postupno ukinuti proizvodnju električne energije iz ugljena do 2030., uz nacionalni raspored zatvaranja kojim upravlja AEMO. Njihova platforma također traži uredno smanjenje vađenja, potrošnje i izvoza fosilnih goriva na nulu te ukidanje subvencija za fosilna goriva.",
+      "src_hash": "a226e269d164"
+    },
+    "federal.energy.grn.3": {
+      "text": "Zeleni predlažu ponovno uvođenje cijene ugljika od 100 dolara po toni za velike zagađivače koji ispuštaju najmanje 25.000 tona godišnje te zabranu međunarodnih kompenzacija u okviru te sheme.",
+      "src_hash": "c707830d4172"
+    },
+    "federal.housing.lab.2": {
+      "text": "Zabrana kupnje postojećih domova za strane ulagače produljena do sredine 2029.",
+      "src_hash": "b2b995091b3c"
+    },
+    "federal.housing.lab.3": {
+      "text": "Dodatnih 2 mlrd. $ za ceste, vodoopskrbu i drugu infrastrukturu potrebnu za novu stambenu gradnju. Vlada tvrdi da će to u idućih deset godina podržati do 65.000 domova.",
+      "src_hash": "726f4f082a08"
+    },
+    "federal.housing.lib.1": {
+      "text": "Koalicija tvrdi da bi svake godine ograničila neto useljavanje iz inozemstva na broj novih domova dovršenih u Australiji. Ministar za stanovanje bi svake godine podnosio Parlamentu podatak o dovršenim domovima, a on bi odredio gornju granicu za sljedeću godinu.",
+      "src_hash": "bd3f08dae89e"
+    },
+    "federal.housing.lib.2": {
+      "text": "Koalicija predlaže Fond za stambenu infrastrukturu od 5 milijardi dolara za vodu, kanalizaciju, struju i ceste, za koji tvrdi da bi mogao otključati do 400.000 domova, uz to da je najmanje 1,5 milijardi dolara (30 posto) namjenski izdvojeno za regionalna, ruralna i udaljena područja. Također tvrdi da bi smanjenje Nacionalnog građevinskog kodeksa, uz zadržavanje osnovnih sigurnosnih standarda, smanjilo trošak novog doma za do 70.000 dolara.",
+      "src_hash": "96d3540d1c6f"
+    },
+    "federal.housing.lib.3": {
+      "text": "Koalicija predlaže da se shema depozita od 5 posto rezervira za australske državljane te da se ukinu promjene poreza na stanovanje koje uvodi Laburistička stranka, za koje tvrdi da bi inače koštale najmanje 35.000 novih domova. Njezini proračuni, koje je procijenio Parlamentarni ured za proračun, pokazuju uštedu od 4,7 milijardi dolara ukupno od napuštanja programa Help to Buy, fonda za socijalno stanovanje, poreznih poticaja za gradnju za najam i plaćanja državama koje ispune ciljeve opskrbe stanovima.",
+      "src_hash": "34a564bf62d8"
+    },
+    "federal.housing.on.1": {
+      "text": "Stambena platforma stranke One Nation predviđa da strani vlasnici nekretnina u Australiji imaju dvije godine da prodaju svoju imovinu australskom kupcu ili da im je vlada oduzme. Pauline Hanson kaže da se to odnosi na imatelje privremenih viza i strane državljane koji žive u inozemstvu, a ne na stalne rezidente, te da bi spriječilo međunarodne studente, nestalne rezidente i nedržavljane da kupuju buduću imovinu.",
+      "src_hash": "c7a6cab81bf6"
+    },
+    "federal.housing.on.2": {
+      "text": "Hanson povezuje stambenu krizu s imigracijom, navodeći da je najveći pokretač potražnje visoka imigracija. One Nation objavila je modeliranje za koje tvrdi da pokazuje kako bi njezin plan smanjenja neto useljavanja na 130.000 tijekom tri godine uštedio stanarima između 2000 i 4300 dolara godišnje.",
+      "src_hash": "d67b42554910"
+    },
+    "federal.housing.grn.1": {
+      "text": "Platforma: postupno ukinuti negativno financiranje (negative gearing) i ukinuti popuste i izuzeća od poreza na kapitalne dobitke pri prodaji nekretnina.",
+      "src_hash": "f5dc9875654e"
+    },
+    "federal.housing.grn.2": {
+      "text": "Platforma: znatno veći udio javnih stanova, pri čemu javni i zajednički stambeni objekti neće koštati više od 25 % prihoda kućanstva.",
+      "src_hash": "a26b1415c2b1"
+    },
+    "federal.budget.lab.1": {
+      "text": "Proračun za 2026./2027. (12. svibnja 2026.): 50-postotni popust na porez na kapitalne dobitke zamijenit će se indeksacijom inflacijom od 1. srpnja 2027., uz minimalni porez od 30 % na ostvarene dobitke. Novi domovi su izuzeti.",
+      "src_hash": "b91701aebb25"
+    },
+    "federal.budget.lab.2": {
+      "text": "Porezna olakšica Working Australians Tax Offset od 250 $ od srpnja 2028., koja košta 6,4 mlrd. $ tijekom četiri godine.",
+      "src_hash": "6c80a7ac9494"
+    },
+    "federal.budget.lab.3": {
+      "text": "Proračunski manjak od 31,5 milijardi dolara (1,0 % BDP-a) za 2026.–27. Riznica predviđa da će promjene u proračunu u sljedećih deset godina, do 2036.–37., donijeti 77 milijardi dolara prihoda.",
+      "src_hash": "fcbeea446c4d"
+    },
+    "federal.budget.lib.1": {
+      "text": "Koalicija tvrdi da ima paket uštede u proračunu vrijedan 31 milijardu dolara, koji obuhvaća razdoblje od 2028.–29. do 2031.–32. Tvrdi da bi paket nakon financiranja jamstva povrata poreza od 20 milijardi dolara ostavio proračun 22 milijarde dolara boljim za četiri godine.",
+      "src_hash": "3e07bea439a6"
+    },
+    "federal.budget.lib.2": {
+      "text": "Koalicija tvrdi da bi njezino jamstvo povrata poreza indeksiralo pragove poreza na dohodak prema inflaciji, zamjenjujući porezni olakšicu za radne Australce koju uvodi Laburistička stranka. Za tipičnog poreznog obveznika to, prema njihovim riječima, znači dodatnih 250 dolara u prvoj godini, što raste na 500, 750 i 1.000 dolara u idućim godinama.",
+      "src_hash": "3eb5b52b57a6"
+    },
+    "federal.budget.lib.3": {
+      "text": "Koalicija tvrdi da bi ponovno uvela obvezujuće ograničenje poreza, ograničila rast potrošnje na stopu nižu od gospodarskog rasta i ciljala na povratak u višak proračuna. Također predlaže Fond za buduće generacije, koji bi štedio 80 centi od svakog dolara viška prihoda od prirodnih resursa iznad predviđanja, kako bi se otplaćivao dug i financirala infrastruktura.",
+      "src_hash": "91b4200b2066"
+    },
+    "federal.budget.on.1": {
+      "text": "Stranka One Nation obećala je prepoloviti trošarine na gorivo na tri godine, uvesti raspodjelu poreznog dohotka za parove s uzdržavanim osobama, ukinuti porez na robu i usluge (GST) na police osiguranja te ukinuti trošarine na alkohol koji se prodaje u barovima. Obećala je i više financiranja za Medicare, višu dopuštenu zaradu za umirovljenike prije gubitka socijalnih naknada te porezno neoporezivi prag od 35.000 dolara za umirovljenike.",
+      "src_hash": "65e35832f6ce"
+    },
+    "federal.budget.on.2": {
+      "text": "U svom odgovoru na saveznu proračunsku raspravu Pauline Hanson obećala je proširiti raspodjelu poreznog dohotka na sve obitelji. Rekla je da će porezno smanjenje proračuna od 68 centi dnevno „biti potpuno poništeno povlačenjem u višu poreznu stopu”.",
+      "src_hash": "661c2749b25d"
+    },
+    "federal.budget.on.3": {
+      "text": "Jedno izvješće navodi da bi ključne politike stranke One Nation za troškove života mogle koštati savezni proračun više od 90 milijardi dolara. Prema izvješću, ekonomisti dovode u pitanje hoće li predložene mjere smanjenja javne potrošnje uopće pokriti te troškove.",
+      "src_hash": "69361abd4f42"
+    },
+    "federal.budget.grn.1": {
+      "text": "Pozvala je laburiste da ukinu porezne olakšice na nekretnine vrijedne 33 milijarde dolara i da taj novac upotrijebe za rasterećenje kućanstava (priopćenje stranke, 13. lipnja 2026.).",
+      "src_hash": "9e82392c8347"
+    },
+    "federal.budget.grn.2": {
+      "text": "Laburistička stranka podržala je u Senatu u lipnju 2026. svoj porezni paket, uz izmjenu kojom se zatvara rupa u zakonu za samostalno upravljane mirovinske fondove (SMSF) koji ulažu u stambene nekretnine.",
+      "src_hash": "fd72b05142b1"
+    },
+    "federal.services.lab.1": {
+      "text": "Proračun za 2026./27.: dodatnih 25 mlrd. $ u razdoblju od pet godina za javne bolnice, na temelju dogovora s državama i teritorijima.",
+      "src_hash": "6df230ba16df"
+    },
+    "federal.services.lab.2": {
+      "text": "Proračun za 2026./27.: povrat na privatno zdravstveno osiguranje za osobe starije od 65 godina smanjen je na stopu koja vrijedi za ostale dobne skupine.",
+      "src_hash": "3918c3dba281"
+    },
+    "federal.services.lab.3": {
+      "text": "Proračun za 2026./27.: 1 mlrd. $ za 5.000 dodatnih kreveta u domovima za starije osobe te 450 mil. $ za besplatna cjepiva protiv RSV-a za osobe starije od 75 godina i autohtone stanovnike starije od 60 godina.",
+      "src_hash": "ba8ae1d11c27"
+    },
+    "federal.services.lib.1": {
+      "text": "U pročitanim izvorima nije pronađena nijedna politika koalicije u području zdravstva ili obrazovanja. Taylor je kritizirao promjenu privatne zdravstvene naknade za osobe starije od 65 godina, ali se nije obvezao da će je poništiti.",
+      "src_hash": "944f97128410"
+    },
+    "federal.services.on.1": {
+      "text": "One Nation obećava da će Australiju povući iz Svjetske zdravstvene organizacije i ukinuti Upravu za terapijska dobra (TGA), a njezine \"bitne funkcije\" prenijeti u ministarstvo zdravlja. Predlažu i dodavanje fotografije osobne iskaznice na Medicare kartice.",
+      "src_hash": "531b6d06ec26"
+    },
+    "federal.services.on.2": {
+      "text": "Peter Breadon iz instituta Grattan kaže da je TGA već dio ministarstva zdravlja i da se uglavnom financira putem naknade za pokriće troškova. Također kaže da se brojka od 3 milijarde dolara za Medicare, koju navodi One Nation, odnosi na nepoštivanje propisa od strane pružatelja usluga, a ne na prijevaru javnosti.",
+      "src_hash": "2be57be57633"
+    },
+    "federal.services.grn.1": {
+      "text": "Program: javno financirana stomatološka skrb za sve te besplatan pristup liječnicima opće prakse i drugoj primarnoj zdravstvenoj zaštiti.",
+      "src_hash": "79113fa4d778"
+    },
+    "federal.services.grn.2": {
+      "text": "Platforma: državno vlasništvo proizvođača lijekova i cjepiva.",
+      "src_hash": "8d6e0aa5ee86"
+    },
+    "federal.other.lab.1": {
+      "text": "Proračun za 2026./27.: stalni program migracija održava se na 185.000 mjesta, uz strože kontroliranje viza za radni odmor (Working Holiday Maker).",
+      "src_hash": "4f9c614104d5"
+    },
+    "federal.other.lab.2": {
+      "text": "Proračun za 2026./27.: rast NDIS-a smanjit će se s otprilike 10% na 5% do 6% godišnje.",
+      "src_hash": "9a0688f3f6b8"
+    },
+    "federal.other.lib.1": {
+      "text": "Koalicija tvrdi da bi ukinula vize za diplomirane studente (Temporary Graduate Visas), ograničila većinu sekundarnih podnositelja zahtjeva za studentske vize te ograničila upis međunarodnih studenata na 240.000. Također predlaže prepolovljenje humanitarnog prihvata na 10.000 godišnje i smanjenje premosnih viza (bridging visas) s otprilike 414.000 na 20.000.",
+      "src_hash": "93e2c92fbe22"
+    },
+    "federal.other.lib.2": {
+      "text": "Koalicija tvrdi da procjenjuje, zajedno s Uredom parlamentarnog proračuna, da bi paket o migracijama imao pozitivan proračunski učinak od oko 260 milijuna dolara tijekom četiri godine. Navodi da će se potpuni proračuni objaviti prije sljedećih izbora, a ABC navodi da nije objavila modeliranje šireg gospodarskog učinka.",
+      "src_hash": "e57d6333a9ad"
+    },
+    "federal.other.on.1": {
+      "text": "Smanjiti imigraciju za više od 570.000 u odnosu na sadašnju razinu i deportirati 75.000 ljudi koje naziva ilegalnim migrantima, uključujući osobe koje su prekoračile vizu.",
+      "src_hash": "fd2c1432580f"
+    },
+    "federal.other.on.2": {
+      "text": "Pretvoriti ABC u pretplatničku uslugu u gradovima i ukinuti SBS.",
+      "src_hash": "61f52ffedf93"
+    },
+    "federal.other.grn.1": {
+      "text": "Program: ukinuti obvezni i neograničeni imigracijski pritvor te puštanje na slobodu nakon provjere zdravlja, sigurnosti i identiteta, najkasnije u roku od sedam dana.",
+      "src_hash": "6d1db0b896fd"
+    },
+    "federal.polls.1": {
+      "text": "Newspoll, 15. do 18. studenoga 2026. (1.229 ispitanika): Laburisti 27 %, One Nation 27 %, Koalicija 22 %, Zeleni 14 %, ostali 10 %. Albanesejeva neto ocjena odobravanja iznosila je −31, što je njegova rekordno niska vrijednost.",
+      "src_hash": "7fc86c8b24f6"
+    },
+    "federal.polls.2": {
+      "text": "Newspoll, 3. do 7. kolovoza 2026. (1.242 ispitanika): Laburisti 29 %, One Nation 29 %, Koalicija 18 %, Zeleni 14 %, ostali 10 %.",
+      "src_hash": "8260ce98324e"
+    },
+    "federal.polls.3": {
+      "text": "Na izborima 3. svibnja 2025. Laburisti su osvojili 94 od 150 mjesta u Zastupničkom domu, Koalicija 43, a Zeleni 1.",
+      "src_hash": "7726b8a197ac"
+    },
+    "federal.polls.4": {
+      "text": "Angus Taylor je u veljači 2026. zamijenio Sussan Ley na mjestu lidera Liberalne stranke i vođe oporbe. Matt Canavan predvodi Nacionalnu stranku.",
+      "src_hash": "c6c31d98b024"
+    },
+    "federal.polls.5": {
+      "text": "David Shoebridge postao je vođa Zelenih 30. rujna 2026. nakon što je Larissa Waters podnijela ostavku iz zdravstvenih razloga. Zamjenica vođe je Steph Hodgins-May.",
+      "src_hash": "9287b8526ab4"
+    },
+    "federal.polls.6": {
+      "text": "One Nation ima dva mjesta u Zastupničkom domu: Farrer, osvojeno na dopunskim izborima, i New England, čiji je zastupnik Barnaby Joyce u stranku prešao iz Nationalsa u prosincu 2025. Također ima četiri mjesta u Senatu.",
+      "src_hash": "756bbd4b5999"
+    }
+  }
+}
