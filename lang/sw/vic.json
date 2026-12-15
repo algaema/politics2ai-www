@@ -66,17 +66,9 @@
     }
   },
   "bullets": {
-    "vic.energy.lib.1": {
-      "text": "Muungano wa Coalition unasema utaghairi laini ya umeme ya VNI West na kufuta mamlaka ya kulazimisha umiliki wa ardhi pamoja na faini kwa wakulima wanaokataa kuruhusu ufikiaji wa ardhi yao. Pia unasema utaruhusu miradi mipya ya gesi ya kawaida na kufungua tena Victoria kwa utafutaji wa gesi.",
-      "src_hash": "653d0a05c23f"
-    },
     "vic.energy.lib.2": {
       "text": "Muungano wa Coalition unapendekeza Mahitaji ya Usalama wa Nishati, ambapo makampuni yanashindania kwenye mnada ili kutoa uwezo thabiti wa umeme. Unaeleza hili kama \"lisilo na upendeleo wa kiteknolojia\" lakini unasema uzalishaji wa umeme unaotumia gesi unatarajiwa kutoa sehemu kubwa ya uwezo huo thabiti.",
       "src_hash": "002792ebe380"
-    },
-    "vic.energy.lib.3": {
-      "text": "Muungano wa Coalition unasema utafuta matakwa ya kubadilisha baadhi ya vifaa vya gesi kwa vya umeme, na kuunga mkono mbuga za nishati ya jua mijini kwa paa za majengo ya biashara na viwanda. Ulipiga kura ya kuunga mkono sheria ya sifuri halisi ifikapo 2045 na umeme wa nishati mbadala wa asilimia 95 ifikapo 2035.",
-      "src_hash": "1a79c5d9b532"
     },
     "vic.energy.grn.1": {
       "text": "Chama cha Greens cha Victoria kinasema kitawekeza dola bilioni 2 zaidi katika Tume ya Umeme ya Jimbo (SEC) kwa ujenzi mkubwa wa nishati mbadala inayomilikiwa na umma, na kuanzisha muuzaji wa umeme wa umma ndani ya SEC. Pia kitahakikisha vitengo vinne vya Yallourn vinafungwa kama ilivyopangwa mwaka 2028, kupiga marufuku uchimbaji wa mafuta na gesi katika bahari za Victoria, na kuongeza mara mbili malipo ya mrabaha kwa kampuni za makaa ya mawe na gesi.",
@@ -85,10 +77,6 @@
     "vic.energy.grn.2": {
       "text": "Chama cha Greens kinapendekeza hati ya punguzo la Greens Power yenye thamani ya hadi $3,000 kwa wapangaji na hadi $1,500 kwa wamiliki wanaoishi katika nyumba zao, inayoweza kutumika kwa paneli za jua, betri, insulesheni na vifaa vya umeme vyenye ufanisi. Sera yao ya nishati ya jimbo pia inataka mikopo inayoungwa mkono na serikali kwa maboresho ya ufanisi wa nyumba, paneli za jua na betri, ambapo malipo yanacheleweshwa hadi nyumba itakapouzwa.",
       "src_hash": "6863f30641e1"
-    },
-    "vic.energy.lab.1": {
-      "text": "Malengo ya Victoria yaliyowekwa kisheria ni utoaji hewa chafu wa net zero kufikia 2045 na kupunguzwa kwa utoaji wa hewa chafu kwa 75-80% kufikia 2035. Jimbo pia lina malengo yaliyowekwa kisheria ya umeme unaotokana na nishati mbadala ya 65% kufikia 2030 na 95% kufikia 2035.",
-      "src_hash": "e7862041750e"
     },
     "vic.energy.lab.2": {
       "text": "Serikali ya Labor ilitia saini makubaliano na Iberdrola kujenga VNI West, laini ya usafirishaji umeme ya kilomita 240 yenye thamani ya dola bilioni 7.6, na Labor inaendelea kujitolea kwake. Waziri Mkuu wa jimbo Ben Carroll ameanza mapitio ya gharama ya Western Renewables Link.",

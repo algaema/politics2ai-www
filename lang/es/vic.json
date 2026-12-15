@@ -66,17 +66,9 @@
     }
   },
   "bullets": {
-    "vic.energy.lib.1": {
-      "text": "La Coalición afirma que cancelaría la línea de transmisión VNI West y derogaría las facultades de adquisición obligatoria y las multas para los agricultores que se nieguen a permitir el acceso a sus tierras. También afirma que permitiría nuevos proyectos convencionales de gas y reabriría Victoria a la exploración de gas.",
-      "src_hash": "653d0a05c23f"
-    },
     "vic.energy.lib.2": {
       "text": "La Coalición propone un Requisito de Seguridad Energética, con la industria compitiendo en una subasta para suministrar capacidad firme. La describe como \"tecnológicamente neutral\", pero afirma que se espera que la generación a gas proporcione la mayor parte de la capacidad firme.",
       "src_hash": "002792ebe380"
-    },
-    "vic.energy.lib.3": {
-      "text": "La Coalición afirma que derogaría los requisitos para sustituir ciertos artefactos de gas por otros eléctricos, y que apoyaría parques solares urbanos para tejados comerciales e industriales. Votó a favor de la legislación para alcanzar cero emisiones netas en 2045 y un 95% de electricidad renovable en 2035.",
-      "src_hash": "1a79c5d9b532"
     },
     "vic.energy.grn.1": {
       "text": "Los Verdes de Victoria afirman que invertirían 2.000 millones de dólares adicionales en la Comisión Estatal de Electricidad para un gran despliegue de energías renovables de propiedad pública, y que crearían un comercializador público de energía dentro de la SEC. También garantizarían que las cuatro unidades de Yallourn cierren según lo previsto en 2028, prohibirían la perforación petrolera y gasística en las aguas oceánicas de Victoria y duplicarían las regalías de las empresas de carbón y gas.",
@@ -85,10 +77,6 @@
     "vic.energy.grn.2": {
       "text": "Los Verdes proponen un vale Greens Power de hasta $3,000 para inquilinos y de hasta $1,500 para propietarios que ocupan su vivienda, que se puede usar en energía solar, baterías, aislamiento y electrodomésticos eléctricos eficientes. Su política estatal de energía también pide préstamos respaldados por el gobierno para mejoras de eficiencia en los hogares, paneles solares y baterías, con el pago aplazado hasta la venta de la vivienda.",
       "src_hash": "6863f30641e1"
-    },
-    "vic.energy.lab.1": {
-      "text": "Los objetivos legislados de Victoria son alcanzar emisiones netas cero para 2045 y recortes de emisiones de 75-80 % para 2035. El estado también tiene objetivos legislados de electricidad renovable de 65 % para 2030 y 95 % para 2035.",
-      "src_hash": "e7862041750e"
     },
     "vic.energy.lab.2": {
       "text": "El gobierno laborista firmó un acuerdo con Iberdrola para construir VNI West, una línea de transmisión de 240 kilómetros y $7.6 mil millones, y el Partido Laborista sigue comprometido con ella. El primer ministro Ben Carroll ha iniciado una revisión de costos del Western Renewables Link.",

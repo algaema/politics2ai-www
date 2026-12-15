@@ -66,17 +66,9 @@
     }
   },
   "bullets": {
-    "vic.energy.lib.1": {
-      "text": "Koalisyon, VNI West iletim hattını iptal etmeyi ve çiftçilerin arazi erişimini reddetmeleri hâlinde uygulanan zorunlu kamulaştırma yetkilerini ve para cezalarını yürürlükten kaldırmayı vaat ediyor. Ayrıca yeni geleneksel gaz projelerine izin vereceğini ve Victoria'da gaz aramalarını yeniden başlatacağını söylüyor.",
-      "src_hash": "653d0a05c23f"
-    },
     "vic.energy.lib.2": {
       "text": "Koalisyon, sanayi kuruluşlarının sürekli kapasite sağlamak için bir açık artırmada teklif verdiği bir Enerji Güvenliği Gereksinimi öneriyor. Bunu \"teknolojiden bağımsız\" olarak tanımlıyor, ancak gaz yakıtlı üretimin sürekli kapasitenin büyük bölümünü sağlamasının beklendiğini belirtiyor.",
       "src_hash": "002792ebe380"
-    },
-    "vic.energy.lib.3": {
-      "text": "Koalisyon, belirli gaz cihazlarını elektrikli olanlarla değiştirme zorunluluklarını yürürlükten kaldırmayı ve ticari ve endüstriyel çatı alanları için kentsel güneş enerjisi santrallerini desteklemeyi vaat ediyor. Koalisyon, 2045'e kadar net sıfır ve 2035'e kadar elektriğin %95'inin yenilenebilir kaynaklardan sağlanmasına ilişkin mevzuata oy vermiş.",
-      "src_hash": "1a79c5d9b532"
     },
     "vic.energy.grn.1": {
       "text": "Victoria Yeşilleri, kamuya ait yenilenebilir enerji yatırımlarının büyük ölçekli kurulumu için Devlet Elektrik Komisyonu'na (SEC) ek olarak 2 milyar dolar yatırım yapmayı ve SEC bünyesinde kamu enerji perakendecisi kurmayı vaat ediyor. Ayrıca Yallourn'un dört ünitesinin 2028'de planlandığı gibi kapanmasını sağlamayı, Victoria'nın okyanuslarında petrol ve gaz sondajını yasaklamayı ve kömür ve gaz şirketlerinin telif ödemelerini iki katına çıkarmayı vaat ediyor.",
@@ -85,10 +77,6 @@
     "vic.energy.grn.2": {
       "text": "Yeşiller, kiracılar için 3.000 $'a kadar, ev sahibi oturanlar için 1.500 $'a kadar değerinde bir Greens Power kuponu öneriyor. Bu kupon güneş enerjisi panelleri, bataryalar, yalıtım ve verimli elektrikli cihazlarda kullanılabilecek. Yeşillerin eyalet enerji politikası ayrıca ev verimliliği iyileştirmeleri, güneş panelleri ve bataryalar için devlet destekli krediler öngörüyor; geri ödeme ise evin satılmasına kadar ertelenecek.",
       "src_hash": "6863f30641e1"
-    },
-    "vic.energy.lab.1": {
-      "text": "Victoria'nın yasal hedefleri 2045'e kadar net sıfır emisyon ve 2035'e kadar emisyonlarda %75-80 azalma. Eyaletin ayrıca yasal yenilenebilir elektrik hedefleri var: 2030'a kadar %65 ve 2035'e kadar %95.",
-      "src_hash": "e7862041750e"
     },
     "vic.energy.lab.2": {
       "text": "İşçi Partisi hükümeti, 240 kilometrelik, 7,6 milyar $ değerindeki VNI West iletim hattını inşa etmek için Iberdrola ile anlaşma imzaladı ve Parti buna bağlı kalmaya devam ediyor. Başbakan Ben Carroll, Western Renewables Link projesinin maliyetini gözden geçirme sürecini başlattı.",

@@ -66,17 +66,9 @@
     }
   },
   "bullets": {
-    "vic.energy.lib.1": {
-      "text": "A Coligação diz que cancelaria a linha de transmissão VNI West e revogaria os poderes de aquisição compulsória e as multas aplicadas aos agricultores que recusem o acesso às suas terras. Diz também que permitiria novos projetos convencionais de gás e reabriria Vitória à exploração de gás.",
-      "src_hash": "653d0a05c23f"
-    },
     "vic.energy.lib.2": {
       "text": "A Coligação propõe um Requisito de Segurança Energética, com a indústria a licitar num leilão para fornecer capacidade firme. Descreve isto como \"tecnologicamente agnóstico\", mas afirma que se espera que a geração a gás forneça a maior parte da capacidade firme.",
       "src_hash": "002792ebe380"
-    },
-    "vic.energy.lib.3": {
-      "text": "A Coligação diz que revogaria os requisitos para substituir certos aparelhos a gás por elétricos, e apoiaria parques solares urbanos para telhados comerciais e industriais. Votou a favor da legislação para emissões líquidas zero até 2045 e 95% de eletricidade renovável até 2035.",
-      "src_hash": "1a79c5d9b532"
     },
     "vic.energy.grn.1": {
       "text": "Os Verdes de Vitória dizem que investiriam mais 2 mil milhões de dólares na Comissão Estatal de Eletricidade para uma grande expansão de energias renováveis de propriedade pública, e criariam uma comercializadora pública de energia no âmbito da SEC. Também garantiriam que as quatro unidades de Yallourn encerrem conforme planeado em 2028, proibiriam a perfuração de petróleo e gás nas águas oceânicas de Vitória, e duplicariam as royalties pagas pelas empresas de carvão e gás.",
@@ -85,10 +77,6 @@
     "vic.energy.grn.2": {
       "text": "Os Verdes propõem um vale Greens Power de até 3.000 dólares para inquilinos e até 1.500 dólares para proprietários que residem no imóvel, utilizável em painéis solares, baterias, isolamento e eletrodomésticos elétricos eficientes. A sua política estadual de energia também prevê empréstimos com garantia governamental para melhorias de eficiência energética nas residências, painéis solares e baterias, com o reembolso adiado até à venda da casa.",
       "src_hash": "6863f30641e1"
-    },
-    "vic.energy.lab.1": {
-      "text": "As metas legisladas de Vitória são emissões líquidas zero até 2045 e reduções de emissões de 75-80% até 2035. O estado também tem metas legisladas de eletricidade renovável de 65% até 2030 e 95% até 2035.",
-      "src_hash": "e7862041750e"
     },
     "vic.energy.lab.2": {
       "text": "O governo trabalhista assinou um acordo com a Iberdrola para construir a VNI West, uma linha de transmissão de 240 quilómetros e 7,6 mil milhões de dólares, e o Partido Trabalhista mantém o seu compromisso com o projeto. A primeira-ministra Ben Carroll iniciou uma revisão de custos da Western Renewables Link.",

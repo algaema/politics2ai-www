@@ -66,17 +66,9 @@
     }
   },
   "bullets": {
-    "vic.energy.lib.1": {
-      "text": "Die Koalition sagt, sie würde die Übertragungsleitung VNI West streichen und die Zwangsenteignungsbefugnisse sowie die Bußgelder für Landwirte, die den Zugang zu ihren Flächen verweigern, aufheben. Außerdem sagt sie, sie würde neue konventionelle Gasprojekte zulassen und Victoria wieder für die Gasexploration öffnen.",
-      "src_hash": "653d0a05c23f"
-    },
     "vic.energy.lib.2": {
       "text": "Die Koalition schlägt eine Energiesicherheitsanforderung vor, bei der Unternehmen in einer Auktion um die Bereitstellung von gesicherter Leistung konkurrieren. Sie beschreibt dies als \"technologieneutral\", sagt aber, dass gasbefeuerte Erzeugung voraussichtlich den größten Teil der gesicherten Leistung bereitstellen wird.",
       "src_hash": "002792ebe380"
-    },
-    "vic.energy.lib.3": {
-      "text": "Die Koalition sagt, sie würde die Vorgaben aufheben, bestimmte Gasgeräte durch elektrische zu ersetzen, und Solarparks in städtischen Gebieten für Dächer von Gewerbe- und Industriebetrieben unterstützen. Sie hat für das Gesetz zu Netto-Null bis 2045 und 95 % erneuerbarem Strom bis 2035 gestimmt.",
-      "src_hash": "1a79c5d9b532"
     },
     "vic.energy.grn.1": {
       "text": "Die Grünen in Victoria sagen, sie würden zusätzlich 2 Milliarden US-Dollar in die State Electricity Commission investieren, um einen großen Ausbau öffentlich betriebener erneuerbarer Energien voranzutreiben, und innerhalb der SEC einen öffentlichen Energieversorger einrichten. Außerdem würden sie dafür sorgen, dass die vier Blöcke von Yallourn wie geplant 2028 stillgelegt werden, Öl- und Gasbohrungen in den Meeresgebieten Victorias verbieten und die Förderabgaben für Kohle- und Gasunternehmen verdoppeln.",
@@ -85,10 +77,6 @@
     "vic.energy.grn.2": {
       "text": "Die Grünen schlagen einen Greens-Power-Gutschein im Wert von bis zu 3.000 $ für Mieter und bis zu 1.500 $ für selbst bewohnte Eigentümer vor, der für Solaranlagen, Batterien, Dämmung und effiziente Elektrogeräte eingelöst werden kann. Ihre landespolitische Energiepolitik sieht außerdem staatlich gestützte Kredite für Effizienzsanierungen im Haushalt, Solarmodule und Batterien vor, deren Rückzahlung aufgeschoben wird, bis das Haus verkauft wird.",
       "src_hash": "6863f30641e1"
-    },
-    "vic.energy.lab.1": {
-      "text": "Die gesetzlich festgelegten Ziele Victorias sind Netto-Null-Emissionen bis 2045 und eine Emissionssenkung um 75 bis 80 % bis 2035. Der Bundesstaat hat zudem gesetzlich verankerte Ziele für erneuerbaren Strom von 65 % bis 2030 und 95 % bis 2035.",
-      "src_hash": "e7862041750e"
     },
     "vic.energy.lab.2": {
       "text": "Die Labor-Regierung hat eine Vereinbarung mit Iberdrola unterzeichnet, um VNI West zu bauen, eine 240 Kilometer lange Übertragungsleitung im Wert von 7,6 Mrd. $, und Labor hält daran weiterhin fest. Premierminister Ben Carroll hat eine Kostenprüfung des Western Renewables Link eingeleitet.",

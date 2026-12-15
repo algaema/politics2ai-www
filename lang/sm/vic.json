@@ -66,17 +66,9 @@
     }
   },
   "bullets": {
-    "vic.energy.lib.1": {
-      "text": "E fai mai le Coalition e faaumatia e ia le laina o uila VNI West ma faaumatia foi le mana o le faia o fanua e fai ma tulafono ma tupe faasalaga mo tagata faifaatoaga e musu ai i le tuʻuina atu o fanua. E fai mai foi e faatagaina e ia ni galuega fou o kasa masani ma toe tatalo Victoria mo le suʻesuʻeina o kasa.",
-      "src_hash": "653d0a05c23f"
-    },
     "vic.energy.lib.2": {
       "text": "E fao mai le Coalition se Manaoga mo le Saogalemu o Malosiʻi Uila, ma kamupani e tauva i se faatauga e maua ai le malosi faamautu. E faamatalaina e ia o se mea \"e le faalagolago i le faatekonolosi\" ae fai mai e manatu e tele lava le malosi faamautu e maua mai i gaosiga uila e faaaogaina ai kasa.",
       "src_hash": "002792ebe380"
-    },
-    "vic.energy.lib.3": {
-      "text": "E fai mai le Coalition latou te faaumatia manaoga e suia ai nisi masini kasa i masini uila, ma lagolagoina malae solar o taulaga mo tuatusi faapisinisi ma faletaliga. Na palota o ia e fiafia i tulafono mo le net zero innoa le 2045 ma le 95% uila toe faafouina innoa le 2035.",
-      "src_hash": "1a79c5d9b532"
     },
     "vic.energy.grn.1": {
       "text": "E fai mai le Vitoria Greens latou te tuʻuina atu le $2 piliona faaopoopo i le State Electricity Commission mo se fausiaga tele o malosi toe faafouina e pule ai le malo, ma faatu se faletaulaga uila lautele i totonu o le SEC. E latou te faamautinoaina foi e tapunia iunite e fa o Yallourn i le 2028 e pei ona fuafuaina, faasāina le keina o suau'u ma kasa i sami o Victoria, ma faalua le totogi a kamupani koale ma kasa.",
@@ -85,10 +77,6 @@
     "vic.energy.grn.2": {
       "text": "Ua fuafua e le Greens se faamaoniga o le Greens Power e oo i le $3,000 mo tagata e nofoia fale ma e oo i le $1,500 mo tagata e nofo i a latou lava fale, e mafai ona faaaogaina mo solar, pa'aumu eletise, faaelegaina ma mea eletise e lelei le faaaogaina. O lana tulafono malosi mo le malosi o le setete e manaʻo foi i nama a le malo e faalagolago i ai mo faaleleiga o le lelei o fale, solar ma pa'aumu eletise, ma o le toe totogiina e tuʻu i tua seia faatauina le fale.",
       "src_hash": "6863f30641e1"
-    },
-    "vic.energy.lab.1": {
-      "text": "O sini tulafono a Vikitoria o le leai o se faasalaga o le ea i le 2045 ma le faaitiitia o faasalaga o le ea e 75-80% i le 2035. O le setete e iai foi sini tulafono mo eletise faafouina: 65% i le 2030 ma 95% i le 2035.",
-      "src_hash": "e7862041750e"
     },
     "vic.energy.lab.2": {
       "text": "Na faia e le malo a le Labor se feagaiga ma Iberdrola e fausia ai le VNI West, o se laina faafefe eletise e 240 kilomita, e $7.6 piliona, ma o le Labor o loo tumau pea i ai. Ua amata e le Palemia Ben Carroll se iloiloga o tau o le Western Renewables Link.",

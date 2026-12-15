@@ -66,17 +66,9 @@
     }
   },
   "bullets": {
-    "vic.energy.lib.1": {
-      "text": "La Coalizione afferma che annullerebbe la linea di trasmissione VNI West e abrogherebbe i poteri di espropriazione obbligatoria e le sanzioni per gli agricoltori che rifiutano l'accesso ai terreni. Afferma inoltre che consentirebbe nuovi progetti convenzionali per il gas e riaprirebbe il Victoria all'esplorazione del gas.",
-      "src_hash": "653d0a05c23f"
-    },
     "vic.energy.lib.2": {
       "text": "La Coalizione propone un Requisito di Sicurezza Energetica, con le aziende che fanno offerte in un'asta per fornire capacità firm. La Coalizione descrive questo approccio come \"tecnologicamente neutrale\", ma afferma che ci si aspetta che la generazione a gas fornisca la maggior parte della capacità di firming.",
       "src_hash": "002792ebe380"
-    },
-    "vic.energy.lib.3": {
-      "text": "La Coalizione afferma che abrogherebbe gli obblighi di sostituzione di alcuni apparecchi a gas con apparecchi elettrici e sosterrebbe i parchi solari urbani per tetti commerciali e industriali. Ha votato a favore della legislazione per la neutralità carbonica entro il 2045 e il 95% di elettricità rinnovabile entro il 2035.",
-      "src_hash": "1a79c5d9b532"
     },
     "vic.energy.grn.1": {
       "text": "I Verdi del Victoria affermano che investirebbero 2 miliardi di dollari aggiuntivi nella State Electricity Commission per una vasta realizzazione di energie rinnovabili di proprietà pubblica, e istituirebbero un fornitore pubblico di energia all'interno della SEC. Garantirebbero inoltre che le quattro unità di Yallourn chiudano come previsto nel 2028, vieterebbero le trivellazioni petrolifere e del gas negli oceani del Victoria e raddoppierebbero le royalty sulle società del carbone e del gas.",
@@ -85,10 +77,6 @@
     "vic.energy.grn.2": {
       "text": "I Verdi propongono un buono Greens Power del valore fino a 3.000 $ per gli inquilini e fino a 1.500 $ per i proprietari che vi abitano, utilizzabile per pannelli solari, batterie, isolamento ed elettrodomestici elettrici efficienti. La loro politica energetica statale prevede anche prestiti sostenuti dal governo per interventi di efficienza domestica, pannelli solari e batterie, con rimborso differito fino alla vendita dell'abitazione.",
       "src_hash": "6863f30641e1"
-    },
-    "vic.energy.lab.1": {
-      "text": "Gli obiettivi stabiliti per legge dal Victoria sono emissioni nette zero entro il 2045 e riduzioni delle emissioni del 75-80% entro il 2035. Lo Stato ha inoltre obiettivi legislativi per l'elettricità rinnovabile pari al 65% entro il 2030 e al 95% entro il 2035.",
-      "src_hash": "e7862041750e"
     },
     "vic.energy.lab.2": {
       "text": "Il governo laburista ha firmato con Iberdrola un accordo per costruire VNI West, una linea di trasmissione di 240 chilometri del costo di 7,6 miliardi di $, e il Labor resta impegnato su di essa. La premier Ben Carroll ha avviato una revisione dei costi del Western Renewables Link.",

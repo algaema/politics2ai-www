@@ -66,17 +66,9 @@
     }
   },
   "bullets": {
-    "vic.energy.lib.1": {
-      "text": "Koalicja twierdzi, że anulowałaby linię przesyłową VNI West oraz zniosła uprawnienia do przymusowego wywłaszczania i kary dla rolników, którzy odmawiają dostępu do swojej ziemi. Zapowiada też, że pozwoliłaby na nowe konwencjonalne projekty gazowe i ponownie otworzyła Victorię na poszukiwania gazu.",
-      "src_hash": "653d0a05c23f"
-    },
     "vic.energy.lib.2": {
       "text": "Koalicja proponuje wymóg bezpieczeństwa energetycznego (Energy Security Requirement), w ramach którego firmy składałyby oferty w aukcji na dostarczanie gwarantowanej mocy. Określa to jako \"neutralne technologicznie\", ale zaznacza, że oczekuje się, iż to elektrownie gazowe zapewnią większość tej gwarantowanej mocy.",
       "src_hash": "002792ebe380"
-    },
-    "vic.energy.lib.3": {
-      "text": "Koalicja twierdzi, że zniosłaby wymogi wymiany niektórych urządzeń gazowych na elektryczne oraz poparłaby miejskie farmy słoneczne na dachach obiektów komercyjnych i przemysłowych. Głosowała za ustawą o neutralności klimatycznej do 2045 roku i 95% energii elektrycznej z odnawialnych źródeł do 2035 roku.",
-      "src_hash": "1a79c5d9b532"
     },
     "vic.energy.grn.1": {
       "text": "Zieloni w Victorii twierdzą, że zainwestowaliby dodatkowe 2 miliardy dolarów w State Electricity Commission na szeroko zakrojoną budowę publicznie własnych odnawialnych źródeł energii oraz utworzyliby w ramach SEC publicznego sprzedawcę energii. Zapewniliby też, że cztery bloki Yallourn zostaną zamknięte zgodnie z planem w 2028 roku, zakazaliby wierceń w poszukiwaniu ropy i gazu na wodach oceanicznych Victorii oraz podwoiliby opłaty za wydobycie (royalties) dla firm węglowych i gazowych.",
@@ -85,10 +77,6 @@
     "vic.energy.grn.2": {
       "text": "Partia Zielonych proponuje bon Greens Power o wartości do 3000 dolarów dla najemców i do 1500 dolarów dla właścicieli zamieszkujących swoje nieruchomości, który można wykorzystać na energię słoneczną, baterie, izolację i wydajne elektryczne urządzenia AGD. Jej stanowa polityka energetyczna przewiduje także pożyczki gwarantowane przez rząd na modernizację efektywności energetycznej gospodarstw domowych, panele słoneczne i baterie, ze spłatą odroczoną do momentu sprzedaży domu.",
       "src_hash": "6863f30641e1"
-    },
-    "vic.energy.lab.1": {
-      "text": "Ustawowe cele Victorii to zerowa emisja netto do 2045 roku oraz redukcja emisji o 75–80% do 2035 roku. Stan ma również ustawowe cele dotyczące energii elektrycznej z odnawialnych źródeł: 65% do 2030 roku i 95% do 2035 roku.",
-      "src_hash": "e7862041750e"
     },
     "vic.energy.lab.2": {
       "text": "Rząd Partii Pracy podpisał umowę z Iberdrolą na budowę linii przesyłowej VNI West o długości 240 kilometrów i wartości 7,6 miliarda dolarów, a Partia Pracy nadal jest tym projektem zaangażowana. Premier Ben Carroll rozpoczął przegląd kosztów Western Renewables Link.",

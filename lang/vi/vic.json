@@ -66,17 +66,9 @@
     }
   },
   "bullets": {
-    "vic.energy.lib.1": {
-      "text": "Liên minh (Coalition) nói rằng họ sẽ hủy bỏ đường dây truyền tải VNI West và bãi bỏ quyền trưng thu bắt buộc cùng các khoản phạt đối với nông dân từ chối cho tiếp cận đất. Họ cũng nói sẽ cho phép các dự án khí đốt thông thường mới và mở lại Victoria cho việc thăm dò khí đốt.",
-      "src_hash": "653d0a05c23f"
-    },
     "vic.energy.lib.2": {
       "text": "Liên minh (Coalition) đề xuất một Yêu cầu An ninh Năng lượng, theo đó các doanh nghiệp đấu thầu trong một cuộc đấu giá để cung cấp công suất ổn định. Họ mô tả đây là \"trung lập về công nghệ\" nhưng nói rằng phát điện bằng khí đốt được kỳ vọng sẽ cung cấp phần lớn công suất ổn định.",
       "src_hash": "002792ebe380"
-    },
-    "vic.energy.lib.3": {
-      "text": "Liên minh (Coalition) nói rằng họ sẽ bãi bỏ các yêu cầu thay thế một số thiết bị dùng khí đốt bằng thiết bị điện, và hỗ trợ các công viên điện mặt trời đô thị trên mái nhà thương mại và công nghiệp. Họ đã bỏ phiếu ủng hộ luật về mục tiêu không phát thải ròng vào năm 2045 và 95% điện tái tạo vào năm 2035.",
-      "src_hash": "1a79c5d9b532"
     },
     "vic.energy.grn.1": {
       "text": "Đảng Xanh Victoria (Victorian Greens) nói rằng họ sẽ đầu tư thêm 2 tỷ đô la vào Ủy ban Điện lực Nhà nước (State Electricity Commission) để xây dựng quy mô lớn các dự án năng lượng tái tạo do nhà nước sở hữu, và thành lập một nhà bán lẻ điện công lập trực thuộc SEC. Họ cũng sẽ bảo đảm bốn tổ máy của Yallourn đóng cửa đúng kế hoạch vào năm 2028, cấm khoan dầu và khí đốt ở vùng biển của Victoria, và tăng gấp đôi tiền bản quyền đối với các công ty than và khí đốt.",
@@ -85,10 +77,6 @@
     "vic.energy.grn.2": {
       "text": "Đảng Xanh đề xuất phiếu Greens Power trị giá tối đa $3.000 cho người thuê nhà và tối đa $1.500 cho chủ sở hữu tự ở, có thể dùng cho điện mặt trời, pin lưu trữ, cách nhiệt và thiết bị điện hiệu suất cao. Chính sách năng lượng cấp bang của họ cũng kêu gọi các khoản vay có chính phủ bảo lãnh để nâng cấp hiệu suất hộ gia đình, lắp đặt điện mặt trời và pin, với việc trả nợ được hoãn lại cho đến khi ngôi nhà được bán.",
       "src_hash": "6863f30641e1"
-    },
-    "vic.energy.lab.1": {
-      "text": "Các mục tiêu theo luật định của Victoria là phát thải ròng bằng không vào năm 2045 và cắt giảm 75–80% phát thải vào năm 2035. Bang cũng có các mục tiêu theo luật định về điện tái tạo: 65% vào năm 2030 và 95% vào năm 2035.",
-      "src_hash": "e7862041750e"
     },
     "vic.energy.lab.2": {
       "text": "Chính phủ Lao động đã ký thỏa thuận với Iberdrola để xây dựng VNI West, một đường truyền tải dài 240 km trị giá $7,6 tỷ, và Lao động vẫn cam kết thực hiện dự án này. Thủ hiến Ben Carroll đã bắt đầu rà soát chi phí của Western Renewables Link.",
