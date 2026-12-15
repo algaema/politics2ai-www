@@ -1,0 +1,250 @@
+{
+  "strings": {
+    "title": {
+      "text": "Eleição da Austrália Ocidental de 2029: Comparação de Políticas Partidárias",
+      "src_hash": "ce31a4680159"
+    },
+    "sub": {
+      "text": "Trabalhista, Liberal, One Nation, Verdes. O que cada partido fez ou propôs desde a eleição de março de 2025. Cada ponto traz uma fonte numerada; “não encontrado” significa que as fontes consultadas não o afirmavam. Última atualização: 15 de dezembro de 2026.",
+      "src_hash": "f0e31f8c4629"
+    },
+    "notice": {
+      "text": "O Partido Trabalhista governa a Austrália Ocidental desde a eleição de março de 2025. Suas entradas são decisões do governo e medidas do Orçamento; as entradas dos demais partidos são propostas e podem mudar antes da próxima eleição. Os Nationals WA (6 cadeiras) e os independentes não estão cobertos. O site do One Nation na Austrália Ocidental recusou acesso automatizado, e os Liberais e os Verdes tinham pouca política legível, por isso essas colunas estão incompletas.",
+      "src_hash": "3659cc975bf0"
+    },
+    "termLine": {
+      "text": "Mandato: 8 de março de 2025 a 10 de março de 2029 (presumido). {p}% decorrido.",
+      "src_hash": "81314ca49430"
+    },
+    "polled": {
+      "text": "O dia da votação chegou ou já passou. Consulte a Comissão Eleitoral da Austrália Ocidental para os resultados.",
+      "src_hash": "c7cc50564e74"
+    },
+    "noteB": {
+      "text": "Os valores orçamentários são afirmações do próprio Governo, constantes de seus comunicados à imprensa. As declarações sobre custos ou efeitos são apresentadas como afirmação do respectivo partido. A contagem de cadeiras foi derivada da página eleitoral e da página de eleições suplementares, e não foi confirmada com a lista de parlamentares. Foi encontrada apenas uma pesquisa estadual posterior à eleição, da DemosAU.",
+      "src_hash": "6c409bb897eb"
+    },
+    "pn_lab": {
+      "text": "Partido Trabalhista da Austrália Ocidental",
+      "src_hash": "d5207a9832be"
+    },
+    "pn_lib": {
+      "text": "Partido Liberal da Austrália Ocidental",
+      "src_hash": "99c14538b9b9"
+    },
+    "pn_grn": {
+      "text": "Partido Verde da Austrália Ocidental",
+      "src_hash": "af853be3b690"
+    },
+    "pn_on": {
+      "text": "Uma Nação de Pauline Hanson (WA)",
+      "src_hash": "f4362e0b55e3"
+    },
+    "pd_lab": {
+      "text": "No governo. Primeiro-ministro Roger Cook",
+      "src_hash": "e8be199ef3f5"
+    },
+    "pd_lib": {
+      "text": "Oposição. Líder: Basil Zempilas",
+      "src_hash": "713d9839e682"
+    },
+    "pd_grn": {
+      "text": "Sem assento na Assembleia Legislativa",
+      "src_hash": "4a43efeb8b97"
+    },
+    "pd_on": {
+      "text": "1 assento na Assembleia Legislativa, conquistado na eleição parcial de Secret Harbour, realizada em 29 de agosto de 2026",
+      "src_hash": "1c125200b4be"
+    },
+    "ctx": {
+      "text": "A última eleição da Austrália Ocidental foi realizada em 8 de março de 2025{1}. A Austrália Ocidental tem mandatos fixos de quatro anos, com eleições no segundo sábado de março, pelo que a próxima está prevista para 10 de março de 2029{2}. Essa data é presumida, não anunciada; confirme-a no site da Western Australian Electoral Commission.",
+      "src_hash": "53c9bf568fe1"
+    }
+  },
+  "bullets": {
+    "wa.energy.lab.1": {
+      "text": "O Orçamento de 2026-27 (7 de maio de 2026) inclui US$ 2,6 bilhões para projetos de água e energia, entre eles a Bateria de Vanádio de Kalgoorlie, projetos-piloto de ferro e aço verdes e o Programa de Investimento em Acessibilidade Energética Made in WA.",
+      "src_hash": "0b3334ad4ab9"
+    },
+    "wa.energy.lab.2": {
+      "text": "O Orçamento inclui US$ 647 milhões para o Westport, com US$ 529 milhões para melhorias na Anketell Road, e US$ 973 milhões para a rede da Western Power, para ampliar a capacidade no Sul.",
+      "src_hash": "d00c1a616d5e"
+    },
+    "wa.energy.lab.3": {
+      "text": "US$ 51 milhões para alívio nas contas de energia: o Pagamento de Assistência Energética, o Abatimento para Filhos Dependentes, o Auxílio para Ar-Condicionado e o Energy Ahead.",
+      "src_hash": "c17b6fe1f3b0"
+    },
+    "wa.energy.lib.1": {
+      "text": "O porta-voz de energia do Partido Liberal da Austrália Ocidental, Steve Thomas, diz que a política do partido prevê prolongar a vida útil de geradores a carvão existentes, \"quando necessário e quando possível\", até que as energias renováveis, apoiadas por geração a gás e armazenamento, possam atender às necessidades do estado.",
+      "src_hash": "af103aa49ca5"
+    },
+    "wa.energy.lib.2": {
+      "text": "Thomas diz que o governo trabalhista estadual adotou partes da política energética liberal das eleições de 2025. Ele aponta para a preparação para acrescentar 300 megawatts de geração a gás e para a mudança de rumo em relação ao fechamento das usinas de carvão de propriedade estatal em setembro de 2029.",
+      "src_hash": "094437eabad2"
+    },
+    "wa.energy.lib.3": {
+      "text": "Thomas diz que o governo está de cinco a dez anos atrás de seu próprio plano de energia renovável e que adiar o Whole of System Plan o deixará ainda mais para trás. Ele afirma que os liberais estão comprometidos com uma transição energética mais limpa, a um custo que os consumidores possam pagar.",
+      "src_hash": "b8646f3fb864"
+    },
+    "wa.energy.on.1": {
+      "text": "O partido federal One Nation diz que a Austrália deveria retirar-se do Acordo de Paris e encerrar o net zero. A líder Pauline Hanson também afirmou que acabaria com o departamento federal de mudança climática.",
+      "src_hash": "2ab8b38208bd"
+    },
+    "wa.energy.on.2": {
+      "text": "A política federal de gás do One Nation diz que o partido \"incentivaria mais produção de gás e petróleo\" e criaria um fundo nacional de riqueza. Hanson qualificou como \"inconstitucional\" o plano proposto pelo governo federal de reserva de 20% do gás e sinalizou uma possível contestação no Supremo Tribunal Federal.",
+      "src_hash": "c78e2e537263"
+    },
+    "wa.energy.on.3": {
+      "text": "O partido federal One Nation propõe energia nuclear e hidrelétrica ao lado do carvão. Hanson afirma que usinas nucleares poderiam ser construídas por cerca de US$ 6,5 bilhões cada nos locais de usinas termelétricas a carvão existentes, aproveitando suas linhas de transmissão.",
+      "src_hash": "986668c0aa73"
+    },
+    "wa.energy.grn.1": {
+      "text": "O editorial dos Verdes de junho de 2026 argumenta que o GNL não é um combustível de transição genuíno, citando dados de emissões do ciclo de vida.",
+      "src_hash": "3c059a08b5b4"
+    },
+    "wa.housing.lab.1": {
+      "text": "O Orçamento de 2026-27 acrescenta US$ 4,7 bilhões para habitação, elevando o novo investimento em moradia desde 2021 para US$ 10,8 bilhões.",
+      "src_hash": "e852ce144ac2"
+    },
+    "wa.housing.lab.2": {
+      "text": "A habitação social e acessível recebe mais US$ 1,5 bilhão, e US$ 375 milhões financiam 500 moradias de propriedade compartilhada. Espera-se que um pacote tributário de US$ 297 milhões, incluindo alívio do imposto de selo (stamp duty), ajude cerca de 6.000 compradores de primeira casa por ano.",
+      "src_hash": "3f3e5eb31e69"
+    },
+    "wa.housing.lib.1": {
+      "text": "La Coalición federal propone un Fondo de Infraestructura de Vivienda de 5.000 millones de dólares para desbloquear hasta 400.000 viviendas, con al menos 1.500 millones de dólares reservados para la Australia regional, rural y remota. También propone limitar la migración a la finalización de viviendas y reservar el programa de depósito del 5 por ciento para ciudadanos australianos.",
+      "src_hash": "a7bada8c18f2"
+    },
+    "wa.housing.on.1": {
+      "text": "Las fuentes no ofrecen una política de vivienda de One Nation específica para Australia Occidental. La plataforma federal de One Nation daría a los propietarios extranjeros de viviendas en Australia dos años para vender su propiedad o que el gobierno se la quite.",
+      "src_hash": "678274212e19"
+    },
+    "wa.housing.on.2": {
+      "text": "Barnaby Joyce dijo inicialmente que los residentes permanentes que no son ciudadanos también tendrían que vender. Después dijo que la política no se extiende a los residentes permanentes, y Hanson confirmó que las medidas no les afectarían.",
+      "src_hash": "9de01fa71a7b"
+    },
+    "wa.housing.grn.1": {
+      "text": "Antes de las elecciones (febrero de 2025) los Verdes propusieron un límite permanente a los aumentos de alquiler de IPC más 10 %, tomando como modelo el ACT, y un congelamiento de alquileres de dos años.",
+      "src_hash": "f6fb6f509672"
+    },
+    "wa.transport.lab.1": {
+      "text": "O Orçamento de 2026-27 inclui 33,7 milhões de dólares para tornar permanente o transporte público gratuito aos domingos, 36,4 milhões de dólares para transporte público gratuito para estudantes em idade escolar e 6 milhões de dólares para o Regional Airfare Zone Cap Scheme.",
+      "src_hash": "df4cdeb33d20"
+    },
+    "wa.transport.lab.2": {
+      "text": "Inclui também um Fuel Support Payment de 100 dólares, com custo de 198 milhões de dólares, e um corte de 32 cêntimos por litro no imposto especial sobre o combustível durante três meses, com custo de 33,1 milhões de dólares.",
+      "src_hash": "6d247b85c462"
+    },
+    "wa.transport.lib.1": {
+      "text": "O Partido Liberal da Austrália Ocidental afirma que um Governo Liberal liderado por Basil Zempilas construiria a Estação Karnup na Linha Mandurah. Alocaria 90 milhões de dólares, com início da construção previsto para 2029.",
+      "src_hash": "12e7e0784450"
+    },
+    "wa.transport.lib.2": {
+      "text": "Os Liberais afirmam que o valor de 90 milhões de dólares se baseia em informações públicas e em projetos comparáveis, incluindo a Estação Lakelands, concluída em 2023 por cerca de 72 milhões de dólares. Afirmam que o custo final seria refinado através do projeto detalhado, da contratação e do desenvolvimento do projeto.",
+      "src_hash": "d58844f86236"
+    },
+    "wa.transport.on.1": {
+      "text": "O líder nacional da One Nation, Pauline Hanson, apoiou a conclusão da Inland Rail e, depois, a sua extensão até Gladstone. Também apoiou a retomada do plano Bradfield, para desviar o escoamento das chuvas da estação húmida do Queensland Norte para a Bacia Murray-Darling. As fontes não apresentam uma política de transportes da One Nation específica para a Austrália Ocidental.",
+      "src_hash": "1fbb3c9eca16"
+    },
+    "wa.transport.grn.1": {
+      "text": "Não foi encontrada nenhuma política de transportes dos Verdes da Austrália Ocidental nas fontes consultadas.",
+      "src_hash": "813078ec7cb3"
+    },
+    "wa.budget.lab.1": {
+      "text": "O Orçamento do Governo da Austrália Ocidental para 2026-27 prevê um superávit operacional de 3,5 mil milhões de dólares em 2025-26 e de 2,4 mil milhões de dólares em 2026-27, com novos superávits em cada um dos anos seguintes. Inclui também um programa de infraestruturas de 44,3 mil milhões de dólares ao longo de quatro anos.",
+      "src_hash": "36c8dbbd672a"
+    },
+    "wa.budget.lab.2": {
+      "text": "As principais novas iniciativas incluem 9,1 mil milhões de dólares para a saúde e saúde mental, 4,7 mil milhões de dólares para a oferta e a acessibilidade da habitação, mais de 1 mil milhão de dólares de alívio do custo de vida e 1,9 mil milhões de dólares adicionais para a educação e a formação. As medidas de custo de vida incluem um Pagamento Único de Apoio ao Combustível de 100 dólares para todos os residentes da Austrália Ocidental com carta de condução válida.",
+      "src_hash": "0804fcf1b13a"
+    },
+    "wa.budget.lib.1": {
+      "text": "Os Liberais da Austrália Ocidental afirmam que um governo Liberal-Nacional elevaria o limite isento do imposto sobre a folha de pagamento de 1 milhão para 1,5 milhão de dólares, o que, segundo eles, eliminaria o imposto sobre a folha de pagamento para 3.500 empresas e aliviaria a carga sobre cerca de 14.500 empregadores. Afirmam que uma empresa com uma folha de pagamento de 2 milhões de dólares veria sua alíquota efetiva cair de 3,17% para 1,72%.",
+      "src_hash": "2fa795bf6ecb"
+    },
+    "wa.budget.lib.2": {
+      "text": "Os Liberais da Austrália Ocidental estimam que a reforma do imposto sobre a folha de pagamento custaria 300 milhões de dólares por ano. Afirmam que isso é 85 milhões de dólares a menos do que o imposto adicional sobre a folha de pagamento arrecadado das empresas da Austrália Ocidental no último ano financeiro.",
+      "src_hash": "fdcc8326205f"
+    },
+    "wa.budget.lib.3": {
+      "text": "Os Liberais da Austrália Ocidental afirmam que a arrecadação anual do imposto sobre a folha de pagamento subiu de 3,3 bilhões de dólares em 2017-18 para 6,2 bilhões de dólares no último ano financeiro, e que o limite não é reajustado desde 2020.",
+      "src_hash": "70086d753f57"
+    },
+    "wa.budget.on.1": {
+      "text": "Hanson disse que o One Nation federal \"extinguiria o Departamento de Mudança Climática, economizando 30 bilhões de dólares nesse processo\". Ela também afirmou que o partido apresentaria uma política de gás pela qual o governo poderia assumir uma participação em projetos nacionais e usar os retornos para reduzir a dívida.",
+      "src_hash": "2b0879c66ea4"
+    },
+    "wa.budget.on.2": {
+      "text": "Uma análise afirma que as políticas de custo de vida do One Nation no âmbito federal poderiam custar ao orçamento mais de US$ 90 bilhões. As políticas incluem a redução pela metade do imposto especial sobre combustíveis por três anos, a remoção do GST sobre seguros e a divisão da renda, e a análise diz que economistas questionam se os cortes de gastos propostos seriam suficientes para cobri-los.",
+      "src_hash": "6c07c845fbc4"
+    },
+    "wa.budget.grn.1": {
+      "text": "Parlamentares do Partido Verde disseram estar insatisfeitos com o Orçamento de WA, sem que tenham sido apresentados detalhes (editorial de 2 de julho de 2026).",
+      "src_hash": "8a7e010e2172"
+    },
+    "wa.services.lab.1": {
+      "text": "Saúde: o Orçamento 2026-27 inclui US$ 9,1 bilhões para saúde e saúde mental, incluindo US$ 6,5 bilhões para os serviços hospitalares de linha de frente, e US$ 1,5 bilhão para infraestrutura de saúde e para o Building Hospitals Fund. Cerca de 900 leitos hospitalares adicionais estão entrando em operação.",
+      "src_hash": "51497fed2bcb"
+    },
+    "wa.services.lab.2": {
+      "text": "Educação: US$ 1,9 bilhão adicionais para educação e formação profissional, US$ 124 milhões para continuar o TAFE de baixa mensalidade e gratuito em 2027, e US$ 90 milhões para um terceiro Pagamento de Assistência Estudantil de WA, de US$ 150 por aluno do ensino fundamental ou pré-escola e US$ 250 por aluno do ensino médio.",
+      "src_hash": "e07d18fb1b8f"
+    },
+    "wa.services.lib.1": {
+      "text": "Zempilas prometeu um novo hospital em Yanchep em junho de 2026. Não foi indicado nenhum custo.",
+      "src_hash": "b5c073c08c47"
+    },
+    "wa.services.on.1": {
+      "text": "A One Nation federal propõe uma Comissão Real sobre a gestão da COVID-19 pelos governos australianos e opõe-se à obrigatoriedade das vacinas contra a COVID-19. Também pretende \"rever\" 3 mil milhões de dólares em medicamentos aprovados para o Programa de Benefícios Farmacêuticos durante a pandemia.",
+      "src_hash": "f17144feaf79"
+    },
+    "wa.services.on.2": {
+      "text": "A One Nation federal prometeu retirar a Austrália da Organização Mundial da Saúde e extinguir a Administração de Produtos Terapêuticos, transferindo as suas \"funções essenciais\" para o ministério da saúde. Propôs ainda acrescentar identificação com fotografia aos cartões Medicare.",
+      "src_hash": "a79d216d40ee"
+    },
+    "wa.services.grn.1": {
+      "text": "Não foi encontrada nenhuma política estadual dos Verdes da Austrália Ocidental sobre saúde, educação ou justiça nas fontes consultadas.",
+      "src_hash": "6fbef2c28417"
+    },
+    "wa.other.lab.1": {
+      "text": "A Estratégia de Força de Trabalho da WA 2026–2030 é o plano quinquenal do Governo Estadual para formar a força de trabalho de setores prioritários, incluindo habitação, infraestrutura, energia limpa, defesa e cuidados. Define cinco prioridades, a serem executadas por meio de 40 ações direcionadas.",
+      "src_hash": "320122eeac1a"
+    },
+    "wa.other.lab.2": {
+      "text": "O Programa de Subsídio de Visto para a Construção oferece subvenções de até US$ 10.000 para custos de migração qualificada, como taxas de agentes, taxas de visto e realocação. Um fluxo para a indústria de defesa está agora disponível no Programa de Migração por Indicação Estadual, somente pela via do visto Subclasse 190.",
+      "src_hash": "9b4c778db33b"
+    },
+    "wa.other.lib.1": {
+      "text": "A Coalizão federal, que inclui os Liberais, afirma que reduziria a migração líquida de longo prazo para 100.000 por ano nos primeiros dois anos, e depois para cerca de 160.000 no quarto ano. Também afirma que reduziria o estoque de titulares de vistos temporários em cerca de 650.000 ao longo de quatro anos. As fontes não apresentam uma política de migração do Partido Liberal estadual da WA.",
+      "src_hash": "522bd7cf3a67"
+    },
+    "wa.other.lib.2": {
+      "text": "A Coalizão federal afirma que aboliria os Vistos Temporários de Graduados e restringiria a maioria dos candidatos secundários a vistos de estudante. Estima que o pacote teria um impacto orçamentário de cerca de US$ 260 milhões ao longo de quatro anos e afirma que trabalhou com o Escritório Parlamentar de Orçamento.",
+      "src_hash": "7ef879ef8c1b"
+    },
+    "wa.other.on.1": {
+      "text": "Pauline Hanson afirmou que não foi firmado nenhum acordo com os Liberais de WA sobre preferências para a próxima eleição suplementar estadual de Secret Harbour. Ela também disse que \"definitivamente\" gostaria de trabalhar com o líder da Oposição de WA, Basil Zempilas, que afirmou estar aberto a trabalhar com o One Nation.",
+      "src_hash": "84b97a419d02"
+    },
+    "wa.other.on.2": {
+      "text": "O plano federal de imigração do One Nation cortaria 750.000 titulares de vistos temporários e pessoas que permanecem além do prazo de seus vistos em três anos, tornando a migração líquida de longo prazo negativa nesse período. Depois disso, seria aplicado um teto de migração líquida de 130.000 por ano.",
+      "src_hash": "e1dd05111d02"
+    },
+    "wa.other.on.3": {
+      "text": "O One Nation federal também propõe reduzir a cota anual de refugiados de 20.000 vagas para 2.000 e acabar com os vistos para pais. Hanson afirma que isso cortaria os gastos com migração em US$ 100 bilhões ao longo da década, com base em uma análise do One Nation sobre dados do Tesouro que o Escritório de Orçamento Parlamentar não modelou.",
+      "src_hash": "691235121db5"
+    },
+    "wa.other.grn.1": {
+      "text": "Não foi encontrada nenhuma outra política estadual dos Verdes de WA nas fontes consultadas.",
+      "src_hash": "8aced7fa9a69"
+    },
+    "wa.polls.1": {
+      "text": "DemosAU (divulgado em 27 de agosto de 2026, 658 entrevistados): Trabalhista 33%, One Nation 21% (subiu 3), Liberal 21% (caiu 2), Verdes 12%, Nacionais 4%. Duas candidaturas preferenciais, com base nos fluxos de preferência anteriores: Trabalhista 54, Coligação 46. Premiê preferido: Cook 46, Zempilas 32.",
+      "src_hash": "daa63b774140"
+    },
+    "wa.polls.2": {
+      "text": "Cadeiras na Assembleia Legislativa de 59 lugares, conforme derivado das páginas de eleições e eleições suplementares: Trabalhista 45, Liberal 6, Nacionais 6, One Nation 1, independente 1, Verdes 0. O Trabalhista conquistou 46 cadeiras em março de 2025; Paul Papalia renunciou e o One Nation venceu em sua cadeira de Secret Harbour em 29 de agosto de 2026; Jonathan Huston deixou o Partido Liberal em junho de 2026.",
+      "src_hash": "42ccb124b6a0"
+    }
+  }
+}

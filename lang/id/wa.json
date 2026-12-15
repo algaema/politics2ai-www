@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Pemilihan Western Australia 2029: Perbandingan Kebijakan Partai",
+      "src_hash": "ce31a4680159"
+    },
+    "sub": {
+      "text": "Labor, Liberal, One Nation, Greens. Apa yang telah dilakukan atau diusulkan masing-masing partai sejak pemilihan Maret 2025. Setiap poin disertai sumber bernomor; “tidak ditemukan” berarti sumber yang dibaca tidak menyebutkannya. Terakhir diperbarui 15 Des 2026.",
+      "src_hash": "f0e31f8c4629"
+    },
+    "notice": {
+      "text": "Labor telah memerintah Western Australia sejak pemilihan Maret 2025. Entri Labor merupakan keputusan pemerintah dan langkah-langkah dalam APBN negara bagian; entri partai lain merupakan usulan dan dapat berubah sebelum pemilihan berikutnya. The Nationals WA (6 kursi) dan calon independen tidak dibahas. Situs web One Nation WA menolak akses otomatis, dan Liberal serta Greens memiliki sedikit kebijakan yang dapat dibaca, sehingga kolom-kolom tersebut tipis isinya.",
+      "src_hash": "3659cc975bf0"
+    },
+    "cdLabel": {
+      "text": "Hitung mundur menuju hari pemungutan suara, Sabtu 10 Maret 2029 (pukul 08.00 AWST, tanggal diasumsikan)",
+      "src_hash": "b959be53a1a2"
+    },
+    "termLine": {
+      "text": "Masa jabatan: 8 Maret 2025 hingga 10 Maret 2029 (diasumsikan). {p}% telah berlalu.",
+      "src_hash": "81314ca49430"
+    },
+    "polled": {
+      "text": "Hari pemungutan suara telah tiba atau telah berlalu. Periksa Komisi Pemilihan Umum Australia Barat untuk hasilnya.",
+      "src_hash": "c7cc50564e74"
+    },
+    "noteB": {
+      "text": "Angka anggaran merupakan klaim Pemerintah sendiri dari pernyataan medianya. Pernyataan tentang biaya atau dampak ditampilkan sebagai klaim partai tersebut. Jumlah kursi diturunkan dari halaman pemilihan dan halaman pemilihan sela, serta belum dikonfirmasi terhadap daftar anggota Parlemen. Hanya satu jajak pendapat negara bagian pasca-pemilihan, dari DemosAU, yang ditemukan.",
+      "src_hash": "6c409bb897eb"
+    },
+    "pn_lab": {
+      "text": "Partai Buruh Australia Barat",
+      "src_hash": "d5207a9832be"
+    },
+    "pn_lib": {
+      "text": "WA Liberal Party",
+      "src_hash": "99c14538b9b9"
+    },
+    "pn_grn": {
+      "text": "WA Greens",
+      "src_hash": "af853be3b690"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (WA)",
+      "src_hash": "f4362e0b55e3"
+    },
+    "pd_lab": {
+      "text": "Sedang memerintah. Premier Roger Cook",
+      "src_hash": "e8be199ef3f5"
+    },
+    "pd_lib": {
+      "text": "Oposisi. Pemimpin Basil Zempilas",
+      "src_hash": "713d9839e682"
+    },
+    "pd_grn": {
+      "text": "Tidak ada kursi di Majelis Legislatif",
+      "src_hash": "4a43efeb8b97"
+    },
+    "pd_on": {
+      "text": "1 kursi Majelis Legislatif, dimenangkan pada pemilihan sela Secret Harbour tanggal 29 Agustus 2026",
+      "src_hash": "1c125200b4be"
+    },
+    "ctx": {
+      "text": "Pemilihan umum Australia Barat yang terakhir diselenggarakan pada 8 Maret 2025{1}. Australia Barat memiliki masa jabatan tetap empat tahun, dengan pemilihan pada Sabtu kedua di bulan Maret, sehingga pemilihan berikutnya diperkirakan pada 10 Maret 2029{2}. Tanggal tersebut diasumsikan, bukan diumumkan; konfirmasikan di situs Komisi Pemilihan Umum Australia Barat.",
+      "src_hash": "53c9bf568fe1"
+    }
+  },
+  "bullets": {
+    "wa.energy.lab.1": {
+      "text": "Anggaran 2026-27 (7 Mei 2026) mencakup $2,6 miliar untuk proyek air dan energi, di antaranya Kalgoorlie Vanadium Battery, proyek percontohan besi dan baja hijau, serta Made in WA Energy Affordability Investment Program.",
+      "src_hash": "0b3334ad4ab9"
+    },
+    "wa.energy.lab.2": {
+      "text": "Anggaran tersebut mencakup $647 juta untuk Westport, dengan $529 juta untuk peningkatan Anketell Road, dan $973 juta untuk jaringan Western Power guna memperluas kapasitas di wilayah Selatan.",
+      "src_hash": "d00c1a616d5e"
+    },
+    "wa.energy.lab.3": {
+      "text": "$51 juta untuk bantuan tagihan energi: Energy Assistance Payment, Dependent Child Rebate, Air Conditioning Allowance dan Energy Ahead.",
+      "src_hash": "c17b6fe1f3b0"
+    },
+    "wa.energy.lib.1": {
+      "text": "Juru bicara energi Partai Liberal WA, Steve Thomas, mengatakan kebijakan partai memungkinkan perpanjangan usia pembangkit batu bara yang ada, \"jika diperlukan dan memungkinkan\", hingga energi terbarukan yang didukung pembangkit gas dan penyimpanan mampu memenuhi kebutuhan negara bagian.",
+      "src_hash": "af103aa49ca5"
+    },
+    "wa.energy.lib.2": {
+      "text": "Thomas mengatakan pemerintah Partai Buruh negara bagian telah mengadopsi sebagian kebijakan energi Partai Liberal pada pemilu 2025. Ia menunjuk pada rencana pemerintah untuk menambah 300 megawatt pembangkit gas, serta langkah pemerintah menjauh dari penutupan pembangkit listrik tenaga batu bara milik negara pada September 2029.",
+      "src_hash": "094437eabad2"
+    },
+    "wa.energy.lib.3": {
+      "text": "Thomas mengatakan pemerintah tertinggal lima sampai sepuluh tahun dari rencana energi terbarukannya sendiri, dan penundaan Whole of System Plan akan membuatnya semakin tertinggal. Ia mengatakan Partai Liberal berkomitmen pada transisi energi yang lebih bersih dengan biaya yang terjangkau bagi konsumen.",
+      "src_hash": "b8646f3fb864"
+    },
+    "wa.energy.on.1": {
+      "text": "Partai federal One Nation mengatakan Australia seharusnya keluar dari Perjanjian Paris dan mengakhiri target net zero. Pemimpinnya, Pauline Hanson, juga mengatakan ia akan membubarkan departemen perubahan iklim federal.",
+      "src_hash": "2ab8b38208bd"
+    },
+    "wa.energy.on.2": {
+      "text": "Kebijakan gas federal One Nation menyatakan partai itu akan \"mendorong produksi gas dan minyak yang lebih besar\" serta membentuk dana kekayaan nasional. Hanson menyebut skema cadangan gas 20 persen yang diusulkan pemerintah federal sebagai \"inkonstitusional\" dan mengisyaratkan kemungkinan menggugat ke High Court.",
+      "src_hash": "c78e2e537263"
+    },
+    "wa.energy.on.3": {
+      "text": "Partai One Nation yang dipimpin secara federal mengusulkan pembangkit listrik tenaga nuklir dan air di samping batu bara. Hanson mengatakan pembangkit nuklir dapat dibangun dengan biaya sekitar $6,5 miliar per unit di lokasi pembangkit listrik tenaga batu bara yang sudah ada, dengan memanfaatkan jalur transmisinya.",
+      "src_hash": "986668c0aa73"
+    },
+    "wa.energy.grn.1": {
+      "text": "Tajuk rencana Partai Hijau pada Juni 2026 berpendapat bahwa LNG bukan bahan bakar transisi yang sesungguhnya, dengan mengutip data emisi siklus hidup.",
+      "src_hash": "3c059a08b5b4"
+    },
+    "wa.housing.lab.1": {
+      "text": "Anggaran 2026-27 menambahkan $4,7 miliar untuk perumahan, sehingga total investasi perumahan baru sejak 2021 mencapai $10,8 miliar.",
+      "src_hash": "e852ce144ac2"
+    },
+    "wa.housing.lab.2": {
+      "text": "Perumahan sosial dan terjangkau mendapatkan tambahan $1,5 miliar, dan $375 juta mendanai 500 rumah dengan skema kepemilikan bersama. Paket pajak senilai $297 juta, termasuk keringanan bea meterai, diperkirakan membantu sekitar 6.000 pembeli rumah pertama setiap tahun.",
+      "src_hash": "3f3e5eb31e69"
+    },
+    "wa.housing.lib.1": {
+      "text": "Koalisi federal mengusulkan Dana Infrastruktur Perumahan senilai $5 miliar untuk membuka hingga 400.000 rumah, dengan setidaknya $1,5 miliar dialokasikan untuk wilayah regional, pedesaan, dan terpencil di Australia. Koalisi juga mengusulkan pembatasan migrasi berdasarkan jumlah penyelesaian rumah serta mencadangkan skema uang muka 5 persen hanya untuk warga negara Australia.",
+      "src_hash": "a7bada8c18f2"
+    },
+    "wa.housing.on.1": {
+      "text": "Sumber-sumber tidak memuat kebijakan perumahan One Nation yang khusus untuk WA. Platform federal One Nation akan memberi pemilik rumah asing di Australia waktu dua tahun untuk menjual properti mereka atau properti tersebut akan disita oleh pemerintah.",
+      "src_hash": "678274212e19"
+    },
+    "wa.housing.on.2": {
+      "text": "Barnaby Joyce awalnya mengatakan bahwa penduduk tetap yang bukan warga negara juga harus menjual. Kemudian ia mengatakan kebijakan tersebut tidak berlaku untuk penduduk tetap, dan Hanson menegaskan bahwa langkah-langkah tersebut tidak akan memengaruhi mereka.",
+      "src_hash": "9de01fa71a7b"
+    },
+    "wa.housing.grn.1": {
+      "text": "Sebelum pemilu (Februari 2025), Partai Hijau mengusulkan batas permanen untuk kenaikan sewa sebesar inflasi CPI ditambah 10%, meniru model di ACT, serta pembekuan sewa selama dua tahun.",
+      "src_hash": "f6fb6f509672"
+    },
+    "wa.transport.lab.1": {
+      "text": "Anggaran 2026-27 mencakup $33,7 juta untuk menjadikan transportasi umum gratis pada hari Minggu sebagai kebijakan permanen, $36,4 juta untuk transportasi umum gratis bagi pelajar, dan $6 juta untuk Skema Pembatasan Tarif Pesawat Zona Regional.",
+      "src_hash": "df4cdeb33d20"
+    },
+    "wa.transport.lab.2": {
+      "text": "Anggaran ini juga mencakup Pembayaran Dukungan BBM sebesar $100 yang menelan biaya $198 juta, serta pemangkasan cukai BBM sebesar 32 sen per liter selama tiga bulan yang menelan biaya $33,1 juta.",
+      "src_hash": "6d247b85c462"
+    },
+    "wa.transport.lib.1": {
+      "text": "Partai Liberal WA menyatakan bahwa Pemerintahan Liberal yang dipimpin Basil Zempilas akan membangun Stasiun Karnup di Jalur Mandurah. Pemerintah akan mengalokasikan $90 juta, dengan pembangunan dimulai pada 2029.",
+      "src_hash": "12e7e0784450"
+    },
+    "wa.transport.lib.2": {
+      "text": "Partai Liberal menyatakan bahwa angka $90 juta didasarkan pada informasi publik dan proyek sebanding, termasuk Stasiun Lakelands, yang selesai pada 2023 dengan biaya sekitar $72 juta. Mereka menyatakan bahwa biaya akhir akan disempurnakan melalui desain rinci, pengadaan, dan pengembangan proyek.",
+      "src_hash": "d58844f86236"
+    },
+    "wa.transport.on.1": {
+      "text": "Pemimpin One Nation di tingkat federal, Pauline Hanson, mendukung penyelesaian Inland Rail dan kemudian memperpanjangnya hingga Gladstone. Ia juga mendukung dihidupkannya kembali skema Bradfield untuk mengalihkan aliran air hujan musim hujan dari Queensland Utara ke Cekungan Murray-Darling. Sumber-sumber yang ada tidak memuat kebijakan transportasi One Nation yang khusus untuk WA.",
+      "src_hash": "1fbb3c9eca16"
+    },
+    "wa.transport.grn.1": {
+      "text": "Tidak ditemukan kebijakan transportasi Partai Hijau WA dalam sumber-sumber yang dibaca.",
+      "src_hash": "813078ec7cb3"
+    },
+    "wa.budget.lab.1": {
+      "text": "Anggaran 2026-27 Pemerintah WA memperkirakan surplus operasional sebesar $3,5 miliar pada 2025-26 dan $2,4 miliar pada 2026-27, dengan surplus lanjutan di setiap tahun berikutnya. Anggaran ini juga mencakup program infrastruktur senilai $44,3 miliar selama empat tahun.",
+      "src_hash": "36c8dbbd672a"
+    },
+    "wa.budget.lab.2": {
+      "text": "Inisiatif baru utama meliputi $9,1 miliar untuk kesehatan dan kesehatan mental, $4,7 miliar untuk pasokan dan keterjangkauan perumahan, lebih dari $1 miliar untuk keringanan biaya hidup, dan tambahan $1,9 miliar untuk pendidikan dan pelatihan. Langkah biaya hidup tersebut mencakup Fuel Support Payment sekali bayar sebesar $100 bagi semua warga Australia Barat yang memiliki SIM yang masih berlaku.",
+      "src_hash": "0804fcf1b13a"
+    },
+    "wa.budget.lib.1": {
+      "text": "Liberal WA mengatakan bahwa Pemerintahan Liberal Nasional akan menaikkan ambang bebas pajak penggajian dari $1 juta menjadi $1,5 juta, yang menurut mereka akan menghapus pajak penggajian bagi 3.500 bisnis dan memberikan keringanan kepada sekitar 14.500 pemberi kerja. Mereka mengatakan bahwa sebuah bisnis dengan total penggajian $2 juta akan melihat tarif efektifnya turun dari 3,17 persen menjadi 1,72 persen.",
+      "src_hash": "2fa795bf6ecb"
+    },
+    "wa.budget.lib.2": {
+      "text": "Liberal WA memperkirakan reformasi pajak penggajian ini akan menelan biaya $300 juta per tahun. Mereka mengatakan angka itu $85 juta lebih rendah dibandingkan tambahan pajak penggajian yang dipungut dari bisnis di WA pada tahun anggaran terakhir.",
+      "src_hash": "fdcc8326205f"
+    },
+    "wa.budget.lib.3": {
+      "text": "Liberal WA mengatakan bahwa penerimaan pajak penggajian tahunan naik dari $3,3 miliar pada 2017-18 menjadi $6,2 miliar pada tahun anggaran terakhir, dan bahwa ambang batasnya belum berubah sejak 2020.",
+      "src_hash": "70086d753f57"
+    },
+    "wa.budget.on.1": {
+      "text": "Hanson mengatakan bahwa One Nation di tingkat federal akan “memangkas Departemen Perubahan Iklim, sehingga menghemat $30 miliar dalam prosesnya.” Ia juga mengatakan partai itu akan memperkenalkan kebijakan gas yang memungkinkan pemerintah mengambil saham dalam proyek-proyek domestik dan menggunakan hasilnya untuk melunasi utang.",
+      "src_hash": "2b0879c66ea4"
+    },
+    "wa.budget.on.2": {
+      "text": "Satu analisis menyatakan bahwa kebijakan biaya hidup federal One Nation dapat membebani anggaran lebih dari $90 miliar. Kebijakan tersebut mencakup pemangkasan separuh cukai bahan bakar selama tiga tahun, penghapusan GST atas asuransi, dan pembagian pendapatan (income splitting). Analisis itu menyebutkan bahwa para ekonom mempertanyakan apakah pemangkasan belanja yang diusulkan akan mampu menutupinya.",
+      "src_hash": "6c07c845fbc4"
+    },
+    "wa.budget.grn.1": {
+      "text": "Anggota DPR dari Partai Greens menyatakan kecewa terhadap APBN Negara Bagian WA, tanpa memberikan rincian (tajuk rencana tertanggal 2 Juli 2026).",
+      "src_hash": "8a7e010e2172"
+    },
+    "wa.services.lab.1": {
+      "text": "Kesehatan: APBN 2026-27 mencakup $9,1 miliar untuk kesehatan dan kesehatan mental, termasuk $6,5 miliar untuk layanan rumah sakit garis depan, serta $1,5 miliar untuk infrastruktur kesehatan dan Dana Pembangunan Rumah Sakit (Building Hospitals Fund). Sekitar 900 tempat tidur rumah sakit tambahan akan segera beroperasi.",
+      "src_hash": "51497fed2bcb"
+    },
+    "wa.services.lab.2": {
+      "text": "Pendidikan: tambahan $1,9 miliar untuk pendidikan dan pelatihan, $124 juta untuk melanjutkan TAFE berbiaya rendah dan gratis pada 2027, serta $90 juta untuk Tunjangan Pelajar WA (WA Student Assistance Payment) ketiga sebesar $150 per siswa sekolah dasar atau taman kanak-kanak dan $250 per siswa sekolah menengah.",
+      "src_hash": "e07d18fb1b8f"
+    },
+    "wa.services.lib.1": {
+      "text": "Zempilas berjanji membangun rumah sakit baru di Yanchep pada Juni 2026. Tidak disebutkan biayanya.",
+      "src_hash": "b5c073c08c47"
+    },
+    "wa.services.on.1": {
+      "text": "Federal One Nation mengusulkan Komisi Kerajaan untuk menyelidiki pengelolaan COVID-19 oleh pemerintah Australia dan menentang kewajiban vaksin COVID-19. Partai ini juga ingin \"meninjau\" obat-obatan senilai $3 miliar yang disetujui untuk skema manfaat farmasi selama pandemi.",
+      "src_hash": "f17144feaf79"
+    },
+    "wa.services.on.2": {
+      "text": "Federal One Nation berjanji menarik Australia dari Organisasi Kesehatan Dunia dan membubarkan Therapeutic Goods Administration, dengan memindahkan \"fungsi esensialnya\" ke departemen kesehatan. Partai ini juga mengusulkan penambahan foto identitas pada kartu Medicare.",
+      "src_hash": "a79d216d40ee"
+    },
+    "wa.services.grn.1": {
+      "text": "Tidak ditemukan kebijakan kesehatan, pendidikan, atau hukum negara bagian WA dari Partai Hijau dalam sumber yang dibaca.",
+      "src_hash": "6fbef2c28417"
+    },
+    "wa.other.lab.1": {
+      "text": "Strategi Tenaga Kerja WA 2026–2030 adalah rencana lima tahun Pemerintah Negara Bagian untuk membangun tenaga kerja bagi industri prioritas, termasuk perumahan, infrastruktur, energi bersih, pertahanan, dan perawatan. Strategi ini menetapkan lima prioritas yang akan dilaksanakan melalui 40 tindakan yang ditargetkan.",
+      "src_hash": "320122eeac1a"
+    },
+    "wa.other.lab.2": {
+      "text": "Program Subsidi Visa Konstruksi memberikan hibah hingga $10.000 untuk biaya migrasi tenaga terampil, seperti biaya agen, biaya visa, dan biaya relokasi. Jalur industri Pertahanan kini tersedia di bawah Program Migrasi Nominasi Negara Bagian, hanya melalui jalur visa Subkelas 190.",
+      "src_hash": "9b4c778db33b"
+    },
+    "wa.other.lib.1": {
+      "text": "Koalisi federal, yang mencakup Partai Liberal, menyatakan akan memangkas migrasi neto luar negeri menjadi 100.000 per tahun selama dua tahun pertama, lalu sekitar 160.000 pada tahun keempat. Koalisi juga menyatakan akan mengurangi jumlah pemegang visa sementara sekitar 650.000 selama empat tahun. Sumber-sumber yang ada tidak memuat kebijakan migrasi Partai Liberal WA di tingkat negara bagian.",
+      "src_hash": "522bd7cf3a67"
+    },
+    "wa.other.lib.2": {
+      "text": "Koalisi federal menyatakan akan menghapus Visa Lulusan Sementara dan membatasi sebagian besar pemohon sekunder untuk visa pelajar. Koalisi memperkirakan paket ini akan berdampak pada anggaran sekitar $260 juta selama empat tahun, dan menyatakan bahwa mereka bekerja sama dengan Kantor Anggaran Parlemen.",
+      "src_hash": "7ef879ef8c1b"
+    },
+    "wa.other.on.1": {
+      "text": "Pauline Hanson mengatakan belum ada kesepakatan dengan Partai Liberal WA mengenai preferensi untuk pemilihan sela negara bagian Secret Harbour yang akan datang. Ia juga mengatakan dirinya \"pasti\" ingin bekerja sama dengan Pemimpin Oposisi WA Basil Zempilas, yang telah menyatakan terbuka untuk bekerja sama dengan One Nation.",
+      "src_hash": "84b97a419d02"
+    },
+    "wa.other.on.2": {
+      "text": "Rencana imigrasi One Nation tingkat federal akan memangkas 750.000 pemegang visa sementara dan pelanggar masa tinggal visa dalam tiga tahun, sehingga migrasi bersih luar negeri menjadi negatif selama periode tersebut. Setelah itu, batas migrasi bersih luar negeri sebesar 130.000 per tahun akan berlaku.",
+      "src_hash": "e1dd05111d02"
+    },
+    "wa.other.on.3": {
+      "text": "One Nation tingkat federal juga mengusulkan pemangkasan kuota penerimaan pengungsi tahunan dari 20.000 menjadi 2.000 tempat serta penghapusan visa orang tua. Hanson mengatakan langkah ini akan memangkas belanja migrasi sebesar $100 miliar selama satu dekade, berdasarkan analisis One Nation terhadap data Perbendaharaan yang belum dimodelkan oleh Kantor Anggaran Parlemen.",
+      "src_hash": "691235121db5"
+    },
+    "wa.other.grn.1": {
+      "text": "Tidak ditemukan kebijakan negara bagian lain Partai Hijau WA dalam sumber yang dibaca.",
+      "src_hash": "8aced7fa9a69"
+    },
+    "wa.polls.1": {
+      "text": "DemosAU (dilaporkan 27 Agustus 2026, 658 responden): Buruh 33%, One Nation 21% (naik 3), Liberal 21% (turun 2), Hijau 12%, Nasional 4%. Dua partai dengan preferensi, berdasarkan arus preferensi sebelumnya: Buruh 54, Koalisi 46. Premier pilihan: Cook 46, Zempilas 32.",
+      "src_hash": "daa63b774140"
+    },
+    "wa.polls.2": {
+      "text": "Kursi di Majelis Legislatif yang beranggotakan 59 orang, sebagaimana diperoleh dari halaman pemilu dan pemilihan sela: Buruh 45, Liberal 6, Nasional 6, One Nation 1, independen 1, Hijau 0. Buruh memenangkan 46 kursi pada Maret 2025; Paul Papalia mengundurkan diri dan One Nation memenangkan kursinya di Secret Harbour pada 29 Agustus 2026; Jonathan Huston meninggalkan Liberal pada Juni 2026.",
+      "src_hash": "42ccb124b6a0"
+    }
+  }
+}

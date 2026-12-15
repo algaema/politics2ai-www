@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Bầu cử Tây Úc 2029: So sánh chính sách các đảng",
+      "src_hash": "ce31a4680159"
+    },
+    "sub": {
+      "text": "Lao động, Tự do, One Nation, Xanh. Những gì mỗi đảng đã làm hoặc đề xuất kể từ cuộc bầu cử tháng 3 năm 2025. Mỗi điểm đều có nguồn được đánh số; “không tìm thấy” nghĩa là các nguồn đã đọc không nêu nội dung này. Cập nhật lần cuối ngày 15 tháng 12 năm 2026.",
+      "src_hash": "f0e31f8c4629"
+    },
+    "notice": {
+      "text": "Đảng Lao động đã cầm quyền Tây Úc kể từ cuộc bầu cử tháng 3 năm 2025. Các mục của đảng này là quyết định của chính phủ và các biện pháp trong Ngân sách; các mục của những đảng khác là đề xuất và có thể thay đổi trước cuộc bầu cử tiếp theo. Đảng Quốc gia WA (6 ghế) và các ứng viên độc lập không được đề cập. Trang web của One Nation tại WA đã từ chối truy cập tự động, còn Đảng Tự do và Đảng Xanh có rất ít chính sách có thể đọc được, nên các cột của họ còn sơ sài.",
+      "src_hash": "3659cc975bf0"
+    },
+    "cdLabel": {
+      "text": "Đếm ngược đến ngày bỏ phiếu, thứ Bảy 10 tháng 3 năm 2029 (8:00 sáng AWST, ngày giả định)",
+      "src_hash": "b959be53a1a2"
+    },
+    "termLine": {
+      "text": "Nhiệm kỳ: từ ngày 8 tháng 3 năm 2025 đến ngày 10 tháng 3 năm 2029 (giả định). Đã trôi qua {p}%.",
+      "src_hash": "81314ca49430"
+    },
+    "polled": {
+      "text": "Ngày bầu cử đã đến hoặc đã qua. Hãy kiểm tra kết quả tại Ủy ban Bầu cử Tây Australia.",
+      "src_hash": "c7cc50564e74"
+    },
+    "noteB": {
+      "text": "Các con số ngân sách là tuyên bố của Chính phủ trong các thông cáo báo chí của chính phủ. Các tuyên bố về chi phí hoặc tác động được trình bày như tuyên bố của đảng đó. Số ghế được suy ra từ trang bầu cử và trang bầu cử phụ, và chưa được đối chiếu với danh sách nghị sĩ của Quốc hội. Chỉ tìm thấy một cuộc thăm dò bang sau bầu cử, do DemosAU thực hiện.",
+      "src_hash": "6c409bb897eb"
+    },
+    "pn_lab": {
+      "text": "Đảng Lao động Tây Australia",
+      "src_hash": "d5207a9832be"
+    },
+    "pn_lib": {
+      "text": "Đảng Tự do WA",
+      "src_hash": "99c14538b9b9"
+    },
+    "pn_grn": {
+      "text": "Đảng Xanh WA",
+      "src_hash": "af853be3b690"
+    },
+    "pn_on": {
+      "text": "One Nation của Pauline Hanson (WA)",
+      "src_hash": "f4362e0b55e3"
+    },
+    "pd_lab": {
+      "text": "Đang cầm quyền. Thủ hiến Roger Cook",
+      "src_hash": "e8be199ef3f5"
+    },
+    "pd_lib": {
+      "text": "Đối lập. Lãnh đạo Basil Zempilas",
+      "src_hash": "713d9839e682"
+    },
+    "pd_grn": {
+      "text": "Không có ghế trong Quốc hội bang",
+      "src_hash": "4a43efeb8b97"
+    },
+    "pd_on": {
+      "text": "1 ghế Hạ viện bang, giành được tại cuộc bầu cử phụ Secret Harbour ngày 29 tháng 8 năm 2026",
+      "src_hash": "1c125200b4be"
+    },
+    "ctx": {
+      "text": "Cuộc bầu cử bang Tây Úc gần nhất được tổ chức vào ngày 8 tháng 3 năm 2025{1}. Tây Úc có nhiệm kỳ cố định bốn năm, với các cuộc bầu cử vào thứ Bảy thứ hai của tháng 3, nên cuộc bầu cử kế tiếp dự kiến vào ngày 10 tháng 3 năm 2029{2}. Ngày này là giả định, chưa được công bố; hãy xác nhận trên trang web của Ủy ban Bầu cử Tây Úc.",
+      "src_hash": "53c9bf568fe1"
+    }
+  },
+  "bullets": {
+    "wa.energy.lab.1": {
+      "text": "Ngân sách 2026-27 (ngày 7 tháng 5 năm 2026) bao gồm 2,6 tỷ đô la cho các dự án nước và năng lượng, trong đó có Pin Vanadi Kalgoorlie, các dự án thí điểm sắt và thép xanh, và Chương trình Đầu tư Khả năng chi trả Năng lượng Made in WA.",
+      "src_hash": "0b3334ad4ab9"
+    },
+    "wa.energy.lab.2": {
+      "text": "Ngân sách bao gồm 647 triệu đô la cho Westport, trong đó 529 triệu đô la cho nâng cấp đường Anketell, và 973 triệu đô la cho mạng lưới của Western Power nhằm mở rộng công suất ở khu vực phía Nam.",
+      "src_hash": "d00c1a616d5e"
+    },
+    "wa.energy.lab.3": {
+      "text": "51 triệu đô la hỗ trợ giảm hóa đơn năng lượng: Khoản thanh toán Hỗ trợ Năng lượng, Khoản giảm giá cho Trẻ em phụ thuộc, Trợ cấp Điều hòa không khí và Energy Ahead.",
+      "src_hash": "c17b6fe1f3b0"
+    },
+    "wa.energy.lib.1": {
+      "text": "Phát ngôn viên năng lượng của Đảng Tự do WA, Steve Thomas, cho biết chính sách của đảng cho phép kéo dài tuổi thọ của các tổ máy phát điện than hiện có, \"khi cần thiết và khi có thể\", cho đến khi năng lượng tái tạo được hỗ trợ bởi phát điện khí đốt và lưu trữ có thể đáp ứng nhu cầu của bang.",
+      "src_hash": "af103aa49ca5"
+    },
+    "wa.energy.lib.2": {
+      "text": "Thomas nói chính phủ Lao động bang đã áp dụng một số phần trong chính sách năng lượng bầu cử 2025 của Đảng Tự do. Ông viện dẫn việc chuẩn bị bổ sung 300 megawatt điện khí và việc chuyển hướng khỏi đóng cửa các nhà máy điện than thuộc sở hữu nhà nước vào tháng 9 năm 2029.",
+      "src_hash": "094437eabad2"
+    },
+    "wa.energy.lib.3": {
+      "text": "Thomas nói chính phủ đang chậm hơn kế hoạch năng lượng tái tạo của chính mình từ 5 đến 10 năm, và việc trì hoãn Kế hoạch Toàn hệ thống (Whole of System Plan) sẽ khiến họ tụt lại xa hơn. Ông nói Đảng Tự do cam kết thực hiện quá trình chuyển đổi năng lượng sạch hơn với chi phí người tiêu dùng có thể chi trả.",
+      "src_hash": "b8646f3fb864"
+    },
+    "wa.energy.on.1": {
+      "text": "Đảng One Nation liên bang nói Australia nên rút khỏi Hiệp định Paris và chấm dứt mục tiêu phát thải ròng bằng không. Lãnh đạo Pauline Hanson cũng nói bà sẽ bãi bỏ bộ phụ trách biến đổi khí hậu liên bang.",
+      "src_hash": "2ab8b38208bd"
+    },
+    "wa.energy.on.2": {
+      "text": "Chính sách khí đốt của One Nation liên bang nói đảng sẽ \"khuyến khích sản xuất thêm khí đốt và dầu\" và thành lập quỹ tài sản quốc gia. Hanson đã gọi đề xuất dành 20% khí đốt cho thị trường trong nước của chính phủ liên bang là \"vi hiến\" và nêu khả năng đưa ra Tòa án Tối cao để thách thức.",
+      "src_hash": "c78e2e537263"
+    },
+    "wa.energy.on.3": {
+      "text": "Đảng One Nation liên bang đề xuất phát điện hạt nhân và thủy điện song song với than đá. Hanson nói rằng các nhà máy điện hạt nhân có thể được xây dựng với chi phí khoảng 6,5 tỷ đô la mỗi nhà máy, trên địa điểm của các nhà máy nhiệt điện than hiện có, và tận dụng hệ thống đường dây truyền tải của chúng.",
+      "src_hash": "986668c0aa73"
+    },
+    "wa.energy.grn.1": {
+      "text": "Bài xã luận của Đảng Xanh vào tháng 6 năm 2026 lập luận rằng LNG không phải là nhiên liệu chuyển tiếp thực sự, dựa trên dữ liệu phát thải trong toàn bộ vòng đời.",
+      "src_hash": "3c059a08b5b4"
+    },
+    "wa.housing.lab.1": {
+      "text": "Ngân sách 2026-27 bổ sung 4,7 tỷ đô la cho nhà ở, nâng tổng đầu tư nhà ở mới kể từ năm 2021 lên 10,8 tỷ đô la.",
+      "src_hash": "e852ce144ac2"
+    },
+    "wa.housing.lab.2": {
+      "text": "Nhà ở xã hội và nhà ở giá cả phải chăng được cấp thêm 1,5 tỷ đô la, còn 375 triệu đô la tài trợ cho 500 căn nhà theo hình thức đồng sở hữu. Gói ưu đãi thuế trị giá 297 triệu đô la, bao gồm giảm thuế trước bạ, dự kiến sẽ giúp khoảng 6.000 người mua nhà lần đầu mỗi năm.",
+      "src_hash": "3f3e5eb31e69"
+    },
+    "wa.housing.lib.1": {
+      "text": "Liên minh đối lập liên bang đề xuất Quỹ Hạ tầng Nhà ở trị giá 5 tỷ đô la nhằm mở khóa tối đa 400.000 căn nhà, trong đó ít nhất 1,5 tỷ đô la được dành cho vùng nông thôn, vùng sâu vùng xa và khu vực regional, rural and remote Australia. Đề xuất cũng nêu việc giới hạn lượng di cư theo số nhà ở hoàn thành và dành riêng chương trình hỗ trợ đặt cọc 5% cho công dân Úc.",
+      "src_hash": "a7bada8c18f2"
+    },
+    "wa.housing.on.1": {
+      "text": "Các nguồn tin không đưa ra chính sách nhà ở riêng cho WA của One Nation. Cương lĩnh liên bang của One Nation sẽ cho chủ sở hữu nước ngoài đang có nhà ở Úc hai năm để bán tài sản, nếu không chính phủ sẽ thu hồi.",
+      "src_hash": "678274212e19"
+    },
+    "wa.housing.on.2": {
+      "text": "Barnaby Joyce ban đầu nói rằng những người thường trú nhân không phải công dân cũng sẽ phải bán. Sau đó ông nói chính sách không áp dụng cho thường trú nhân, và Hanson xác nhận các biện pháp này sẽ không ảnh hưởng đến họ.",
+      "src_hash": "9de01fa71a7b"
+    },
+    "wa.housing.grn.1": {
+      "text": "Trước cuộc bầu cử (tháng 2 năm 2025), Đảng Xanh đề xuất giới hạn vĩnh viễn mức tăng tiền thuê nhà ở mức CPI cộng 10%, theo mô hình của ACT, cùng với việc đóng băng tiền thuê nhà trong hai năm.",
+      "src_hash": "f6fb6f509672"
+    },
+    "wa.transport.lab.1": {
+      "text": "Ngân sách 2026-27 bao gồm 33,7 triệu đô la để biến dịch vụ giao thông công cộng miễn phí vào Chủ nhật thành vĩnh viễn, 36,4 triệu đô la cho giao thông công cộng miễn phí đối với học sinh và 6 triệu đô la cho Chương trình Giới hạn Giá vé máy bay Khu vực.",
+      "src_hash": "df4cdeb33d20"
+    },
+    "wa.transport.lab.2": {
+      "text": "Ngân sách cũng bao gồm khoản Hỗ trợ Nhiên liệu 100 đô la với chi phí 198 triệu đô la, và việc giảm thuế tiêu thụ đặc biệt nhiên liệu 32 xu mỗi lít trong ba tháng với chi phí 33,1 triệu đô la.",
+      "src_hash": "6d247b85c462"
+    },
+    "wa.transport.lib.1": {
+      "text": "Đảng Tự do Tây Úc cho biết Chính phủ Tự do do Basil Zempilas lãnh đạo sẽ xây dựng Ga Karnup trên Tuyến Mandurah. Chính phủ sẽ phân bổ 90 triệu đô la, với việc thi công bắt đầu vào năm 2029.",
+      "src_hash": "12e7e0784450"
+    },
+    "wa.transport.lib.2": {
+      "text": "Đảng Tự do cho biết con số 90 triệu đô la dựa trên thông tin công khai và các dự án tương tự, bao gồm Ga Lakelands, được hoàn thành năm 2023 với chi phí khoảng 72 triệu đô la. Đảng cho biết chi phí cuối cùng sẽ được điều chỉnh thông qua thiết kế chi tiết, mua sắm và phát triển dự án.",
+      "src_hash": "d58844f86236"
+    },
+    "wa.transport.on.1": {
+      "text": "Lãnh đạo One Nation cấp liên bang, Pauline Hanson, ủng hộ việc hoàn thành Inland Rail và sau đó mở rộng tuyến này đến Gladstone. Bà cũng ủng hộ việc khôi phục đề án Bradfield nhằm chuyển nước mưa mùa mưa từ Bắc Queensland sang lưu vực Murray-Darling. Các nguồn tin không đưa ra chính sách giao thông riêng của One Nation dành cho WA.",
+      "src_hash": "1fbb3c9eca16"
+    },
+    "wa.transport.grn.1": {
+      "text": "Không tìm thấy chính sách giao thông của Đảng Xanh WA trong các nguồn tin đã đọc.",
+      "src_hash": "813078ec7cb3"
+    },
+    "wa.budget.lab.1": {
+      "text": "Ngân sách 2026-27 của Chính phủ WA dự báo thặng dư hoạt động 3,5 tỷ đô la trong 2025-26 và 2,4 tỷ đô la trong 2026-27, với các thặng dư tiếp theo trong từng năm dự báo sau đó. Ngân sách cũng bao gồm chương trình hạ tầng 44,3 tỷ đô la trong bốn năm.",
+      "src_hash": "36c8dbbd672a"
+    },
+    "wa.budget.lab.2": {
+      "text": "Các sáng kiến mới chính gồm 9,1 tỷ đô la cho y tế và sức khỏe tâm thần, 4,7 tỷ đô la cho nguồn cung và khả năng chi trả nhà ở, hơn 1 tỷ đô la hỗ trợ giảm bớt chi phí sinh hoạt, và thêm 1,9 tỷ đô la cho giáo dục và đào tạo. Các biện pháp về chi phí sinh hoạt gồm khoản Hỗ trợ Nhiên liệu một lần 100 đô la dành cho mọi người dân Western Australia có bằng lái xe còn hiệu lực.",
+      "src_hash": "0804fcf1b13a"
+    },
+    "wa.budget.lib.1": {
+      "text": "Đảng Tự do Tây Úc cho biết nếu Chính phủ Liên minh Tự do Quốc gia được thành lập, ngưỡng miễn thuế trả lương sẽ được nâng từ 1 triệu đô la lên 1,5 triệu đô la. Đảng này nói điều đó sẽ xóa bỏ thuế trả lương đối với 3.500 doanh nghiệp và giảm gánh nặng cho khoảng 14.500 chủ lao động. Đảng cũng nói rằng một doanh nghiệp có quỹ lương 2 triệu đô la sẽ thấy tỷ lệ thuế thực tế giảm từ 3,17% xuống 1,72%.",
+      "src_hash": "2fa795bf6ecb"
+    },
+    "wa.budget.lib.2": {
+      "text": "Đảng Tự do Tây Úc ước tính cải cách thuế trả lương này sẽ tốn 300 triệu đô la mỗi năm. Đảng cho biết con số này thấp hơn 85 triệu đô la so với khoản thuế trả lương bổ sung mà Tây Úc đã thu từ các doanh nghiệp trong năm tài chính vừa qua.",
+      "src_hash": "fdcc8326205f"
+    },
+    "wa.budget.lib.3": {
+      "text": "Đảng Tự do Tây Úc cho biết số thuế trả lương thu hằng năm đã tăng từ 3,3 tỷ đô la trong năm 2017-18 lên 6,2 tỷ đô la trong năm tài chính vừa qua, và ngưỡng miễn thuế không thay đổi kể từ năm 2020.",
+      "src_hash": "70086d753f57"
+    },
+    "wa.budget.on.1": {
+      "text": "Bà Hanson nói Đảng One Nation liên bang sẽ \"cắt bỏ Bộ Biến đổi Khí hậu, qua đó tiết kiệm 30 tỷ đô la\". Bà cũng cho biết đảng sẽ đưa ra một chính sách khí đốt, theo đó chính phủ có thể nắm cổ phần trong các dự án trong nước và dùng lợi nhuận thu được để trả nợ.",
+      "src_hash": "2b0879c66ea4"
+    },
+    "wa.budget.on.2": {
+      "text": "Một phân tích cho rằng các chính sách sinh hoạt liên bang của One Nation có thể khiến ngân sách tốn hơn 90 tỷ đô la. Các chính sách này bao gồm giảm một nửa thuế tiêu thụ đặc biệt nhiên liệu trong ba năm, bỏ thuế GST đối với bảo hiểm và chia sẻ thu nhập, và phân tích cho biết các nhà kinh tế đặt câu hỏi liệu việc cắt giảm chi tiêu được đề xuất có đủ bù đắp các khoản này hay không.",
+      "src_hash": "6c07c845fbc4"
+    },
+    "wa.budget.grn.1": {
+      "text": "Các nghị sĩ Greens cho biết họ không hài lòng với Ngân sách WA, nhưng không đưa ra chi tiết nào (bài xã luận đề ngày 2 tháng 7 năm 2026).",
+      "src_hash": "8a7e010e2172"
+    },
+    "wa.services.lab.1": {
+      "text": "Y tế: Ngân sách 2026-27 bao gồm 9,1 tỷ đô la cho y tế và sức khỏe tâm thần, trong đó có 6,5 tỷ đô la cho các dịch vụ bệnh viện tuyến đầu và 1,5 tỷ đô la cho cơ sở hạ tầng y tế và Quỹ Xây dựng Bệnh viện. Khoảng 900 giường bệnh viện bổ sung sẽ được đưa vào hoạt động.",
+      "src_hash": "51497fed2bcb"
+    },
+    "wa.services.lab.2": {
+      "text": "Giáo dục: thêm 1,9 tỷ đô la cho giáo dục và đào tạo, 124 triệu đô la để tiếp tục chương trình TAFE học phí thấp và miễn phí trong năm 2027, và 90 triệu đô la cho khoản Hỗ trợ Học sinh WA lần thứ ba, mức 150 đô la cho mỗi học sinh tiểu học hoặc mẫu giáo và 250 đô la cho mỗi học sinh trung học.",
+      "src_hash": "e07d18fb1b8f"
+    },
+    "wa.services.lib.1": {
+      "text": "Zempilas đã hứa xây một bệnh viện mới ở Yanchep vào tháng 6 năm 2026. Không có thông tin nào về chi phí.",
+      "src_hash": "b5c073c08c47"
+    },
+    "wa.services.on.1": {
+      "text": "Đảng One Nation liên bang đề xuất thành lập một Ủy ban Hoàng gia điều tra việc chính quyền Úc quản lý COVID-19 và phản đối các yêu cầu bắt buộc tiêm vắc-xin COVID-19. Đảng này cũng muốn \"rà soát\" 3 tỷ đô la thuốc đã được phê duyệt đưa vào Chương trình Lợi ích Dược phẩm trong thời kỳ đại dịch.",
+      "src_hash": "f17144feaf79"
+    },
+    "wa.services.on.2": {
+      "text": "Đảng One Nation liên bang đã hứa rút Úc khỏi Tổ chức Y tế Thế giới và bãi bỏ Cơ quan Quản lý Hàng hóa Trị liệu, đồng thời chuyển \"các chức năng thiết yếu\" của cơ quan này sang Bộ Y tế. Đảng này cũng đề xuất thêm ảnh nhận dạng vào thẻ Medicare.",
+      "src_hash": "a79d216d40ee"
+    },
+    "wa.services.grn.1": {
+      "text": "Không tìm thấy chính sách y tế, giáo dục hay tư pháp cấp bang nào của Đảng Xanh WA trong các nguồn đã đọc.",
+      "src_hash": "6fbef2c28417"
+    },
+    "wa.other.lab.1": {
+      "text": "Chiến lược Lực lượng lao động WA 2026–2030 là kế hoạch năm năm của Chính quyền Tiểu bang nhằm xây dựng lực lượng lao động cho các ngành ưu tiên, bao gồm nhà ở, hạ tầng, năng lượng sạch, quốc phòng và chăm sóc. Chiến lược đặt ra năm ưu tiên, được thực hiện thông qua 40 hành động có mục tiêu.",
+      "src_hash": "320122eeac1a"
+    },
+    "wa.other.lab.2": {
+      "text": "Chương trình Trợ cấp Visa cho Ngành Xây dựng cung cấp khoản tài trợ lên đến 10.000 đô la cho các chi phí di trú tay nghề như phí đại lý, phí visa và chi phí chuyển chỗ ở. Hiện đã có một nhánh dành cho ngành công nghiệp quốc phòng thuộc Chương trình Di trú được Tiểu bang Đề cử, chỉ thông qua lộ trình visa Subclass 190.",
+      "src_hash": "9b4c778db33b"
+    },
+    "wa.other.lib.1": {
+      "text": "Liên minh đối lập liên bang, bao gồm Đảng Tự do, cho biết sẽ cắt giảm di cư thuần ở mức 100.000 người mỗi năm trong hai năm đầu, sau đó khoảng 160.000 người vào năm thứ tư. Liên minh cũng cho biết sẽ giảm số lượng người giữ visa tạm thời khoảng 650.000 người trong bốn năm. Các nguồn tin không đưa ra chính sách di cư của Đảng Tự do tiểu bang WA.",
+      "src_hash": "522bd7cf3a67"
+    },
+    "wa.other.lib.2": {
+      "text": "Liên minh đối lập liên bang cho biết sẽ bãi bỏ Visa Tốt nghiệp Tạm thời và hạn chế hầu hết người nộp đơn visa du học phụ. Liên minh ước tính gói chính sách này sẽ có tác động ngân sách khoảng 260 triệu đô la trong bốn năm, và cho biết đã làm việc cùng Văn phòng Ngân sách Quốc hội.",
+      "src_hash": "7ef879ef8c1b"
+    },
+    "wa.other.on.1": {
+      "text": "Pauline Hanson cho biết chưa có thỏa thuận nào với Đảng Tự do WA về việc phân bổ phiếu ưu tiên cho cuộc bầu cử phụ cấp bang Secret Harbour sắp tới. Bà cũng nói bà \"chắc chắn\" muốn làm việc với Lãnh tụ phe đối lập WA Basil Zempilas, người đã nói rằng ông sẵn sàng hợp tác với One Nation.",
+      "src_hash": "84b97a419d02"
+    },
+    "wa.other.on.2": {
+      "text": "Kế hoạch nhập cư liên bang của One Nation sẽ cắt giảm 750.000 người có thị thực tạm thời và người ở quá hạn thị thực trong vòng ba năm, khiến mức di cư ròng từ nước ngoài trở thành âm trong giai đoạn đó. Sau đó, trần di cư ròng từ nước ngoài 130.000 người mỗi năm sẽ được áp dụng.",
+      "src_hash": "e1dd05111d02"
+    },
+    "wa.other.on.3": {
+      "text": "One Nation liên bang cũng đề xuất giảm số lượng người tị nạn tiếp nhận hằng năm từ 20.000 suất xuống còn 2.000 và bãi bỏ thị thực cha mẹ. Hanson nói việc này sẽ cắt giảm chi tiêu cho di cư 100 tỷ đô la trong thập kỷ, dựa trên phân tích của One Nation về dữ liệu Kho bạc mà Văn phòng Ngân sách Quốc hội chưa mô hình hóa.",
+      "src_hash": "691235121db5"
+    },
+    "wa.other.grn.1": {
+      "text": "Không tìm thấy chính sách khác của Đảng Xanh WA ở cấp bang trong các nguồn đã đọc.",
+      "src_hash": "8aced7fa9a69"
+    },
+    "wa.polls.1": {
+      "text": "DemosAU (được đưa tin ngày 27 tháng 8 năm 2026, 658 người được khảo sát): Lao động 33%, One Nation 21% (tăng 3), Tự do 21% (giảm 2), Xanh 12%, Quốc gia 4%. Hai đảng ưu tiên, theo dòng phiếu ưu tiên trước đó: Lao động 54, Liên minh 46. Thủ hiến được ưa thích: Cook 46, Zempilas 32.",
+      "src_hash": "daa63b774140"
+    },
+    "wa.polls.2": {
+      "text": "Số ghế trong Quốc hội Bang 59 ghế, được suy ra từ các trang bầu cử và bầu cử phụ: Lao động 45, Tự do 6, Quốc gia 6, One Nation 1, độc lập 1, Xanh 0. Lao động giành 46 ghế vào tháng 3 năm 2025; Paul Papalia từ chức và One Nation giành ghế Secret Harbour của ông vào ngày 29 tháng 8 năm 2026; Jonathan Huston rời Đảng Tự do vào tháng 6 năm 2026.",
+      "src_hash": "42ccb124b6a0"
+    }
+  }
+}
