@@ -1,0 +1,226 @@
+{
+  "strings": {
+    "title": {
+      "text": "Halalan sa Northern Territory 2028: Paghahambing ng mga Patakaran ng Partido",
+      "src_hash": "77deb0f4d134"
+    },
+    "sub": {
+      "text": "Country Liberals, Labor, Greens, One Nation. Ano ang ginawa o iminungkahi ng bawat partido mula nang halalan noong Agosto 2024. May numerong sanggunian ang bawat punto; ang “hindi natagpuan” ay nangangahulugang hindi ito binanggit ng mga sanggunian na nabasa. Huling na-update noong 15 Dis 2026.",
+      "src_hash": "5d5e03abbbb1"
+    },
+    "notice": {
+      "text": "Ang Country Liberal Party ang namumuno sa Territory mula nang halalan noong 24 Agosto 2024. Ang mga entry nito ay mga desisyon ng pamahalaan at mga hakbang sa Badyet; ang mga entry ng ibang partido ay mga panukala at maaaring magbago bago ang susunod na halalan. May ilang entry ng Greens na galing sa kampanya noong 2024 at minarkahan bilang sinabi bago ang halalan. Kaunti lang ang patakarang inanunsyo ng Territory Labor na maaaring basahin, at tumanggi ang website ng One Nation sa awtomatikong pag-access, kaya halos walang laman ang mga column na iyon.",
+      "src_hash": "f4f9828ba051"
+    },
+    "cdLabel": {
+      "text": "Bilang paatras hanggang araw ng botohan, Sabado, 26 Agosto 2028 (8:00 am ACST, ipinapalagay na petsa)",
+      "src_hash": "4c31f8059ab6"
+    },
+    "termLine": {
+      "text": "Termino: 24 Agosto 2024 hanggang 26 Agosto 2028 (ipinapalagay). {p}% na ang lumipas.",
+      "src_hash": "2a359bfc5322"
+    },
+    "polled": {
+      "text": "Dumating o lumipas na ang araw ng botohan. Tingnan ang Northern Territory Electoral Commission para sa mga resulta.",
+      "src_hash": "a76156d06f2b"
+    },
+    "noteB": {
+      "text": "Ang mga datos ng badyet ay galing sa buod ng Grant Thornton at sa isang pahayag ng pamahalaan na muling inilathala ng Mirage News, dahil tumanggi ang mga papeles ng badyet sa awtomatikong pag-access. Ang mga pahayag tungkol sa gastos o epekto ay ipinapakitang pahayag ng partidong iyon. Walang petsa ang pahina ng plataporma ng Greens para sa 2026 at kakaunti ang detalye nito. Walang nakitang poll ng hangarin sa pagboto sa Northern Territory; ipinapakita sa halip ang mga resulta ng by-election.",
+      "src_hash": "6a0eddce3eec"
+    },
+    "pn_lab": {
+      "text": "Territory Labor",
+      "src_hash": "cf4af664491c"
+    },
+    "pn_lib": {
+      "text": "Country Liberal Party",
+      "src_hash": "0c119a63f902"
+    },
+    "pn_grn": {
+      "text": "NT Greens",
+      "src_hash": "7a079d6011b8"
+    },
+    "pn_on": {
+      "text": "One Nation (Northern Territory)",
+      "src_hash": "8667a24268ef"
+    },
+    "pd_lab": {
+      "text": "Oposisyon. Lider si Selena Uibo; pangalawang lider si Ed Smelt",
+      "src_hash": "c15d8f3e4dc8"
+    },
+    "pd_lib": {
+      "text": "Nasa pamahalaan mula Agosto 2024. Punong Ministro Lia Finocchiaro",
+      "src_hash": "d80022579f29"
+    },
+    "pd_grn": {
+      "text": "Walang puwesto sa Asembleya mula nang halalan sa Nightcliff noong 7 Marso 2026",
+      "src_hash": "5bebcd06995a"
+    },
+    "pd_on": {
+      "text": "Walang puwesto sa Asembleya",
+      "src_hash": "54777f27915d"
+    },
+    "ctx": {
+      "text": "Ginanap ang huling halalan sa Northern Territory noong 24 Agosto 2024{1}. Ginaganap ang halalan sa ikaapat na Sabado ng Agosto ng ikaapat na taon pagkatapos ng huli, kaya inaasahan ang susunod sa 26 Agosto 2028{2}. Ipinapalagay ang petsang iyon, hindi inihayag; kumpirmahin ito sa site ng Northern Territory Electoral Commission.",
+      "src_hash": "813bebf3440c"
+    }
+  },
+  "bullets": {
+    "nt.energy.lib.1": {
+      "text": "Ang Climate Resilience Plan ng pamahalaan ng CLP ay naglilista bilang unang aksyon nito ang pagpapabilis ng \"produksyon ng enerhiyang mababa ang emisyon, kabilang ang mula sa Beetaloo Subbasin\". Inaprubahan din ni Chief Minister Lia Finocchiaro ang plano ng Santos na mag-drill ng 12 balon sa Beetaloo Basin.",
+      "src_hash": "c5f077cc6390"
+    },
+    "nt.energy.lib.2": {
+      "text": "Inalis ng pamahalaan ng CLP noong Marso 2025 ang batas na target ng Labor na 50 porsyentong renewable energy. Sinabi rin nitong ang target na 43 porsyentong pagbawas ng emisyon para sa 2030, na ipinangako ng CLP bago ang halalan noong 2024, \"ay hindi kasalukuyang patakaran ng pamahalaan\". Sinabi ng Environment Minister na hindi nagbago ang pangakong net zero pagsapit ng 2050.",
+      "src_hash": "9e4f81da97cf"
+    },
+    "nt.energy.lib.3": {
+      "text": "Binuwag ng pamahalaan ng CLP ang patakaran ng Labor na nag-aatas sa ilang malalaking emitter na bumuo ng mga plano sa pagbabawas ng greenhouse gas. Lumikha ito ng tungkulin ng Territory Coordinator na may awtoridad na i-override ang 32 batas ng teritoryo upang mapabilis ang mga pag-unlad na may \"economic significance\".",
+      "src_hash": "f9b4ca8554c1"
+    },
+    "nt.energy.lab.1": {
+      "text": "Walang patakaran sa enerhiya ng Territory Labor na inihayag mula nang halalan noong Agosto 2024 ang natagpuan sa mga pinagkunang binasa.",
+      "src_hash": "2e7eb9f61f93"
+    },
+    "nt.energy.grn.1": {
+      "text": "Ipagbawal ang fracking, itigil ang Middle Arm precinct at ilipat sa renewables ang $1.5 bilyon na nakalaan para dito, kasama ang 150 MW / 600 MWh na baterya para sa grid ng Darwin-Katherine (kampanya sa halalan ng Agosto 2024).",
+      "src_hash": "631b437b859e"
+    },
+    "nt.energy.grn.2": {
+      "text": "Solar, insulation at air-conditioning para sa lahat ng public housing, at pananatili ng feed-in rate na 26 sentimo kada kWh para sa mga naunang solar customer hanggang 2028 (kampanya sa halalan ng Agosto 2024).",
+      "src_hash": "e71636d9b418"
+    },
+    "nt.energy.on.1": {
+      "text": "Walang nabasang patakaran ng One Nation Northern Territory: tumanggi ang website ng partido sa awtomatikong pag-access, at wala itong upuan sa Territory.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.housing.lib.1": {
+      "text": "Ang bagong patakaran sa public housing ng pamahalaang CLP ay pumapalit sa sistemang red card, kung saan maaaring palayasin ang mga nangungupahan kapag umabot sa anim na demerit point, ng sistemang tatlong strike. Ang maliliit na paglabag sa anti-social behaviour ay may isang strike, ang katamtamang paglabag ay dalawang strike, at ang malalaking paglabag ay tatlong strike; ang mga umiiral na demerit point ay kinokonberte sa strike nang isa-sa-isa.",
+      "src_hash": "9de0691ec7e2"
+    },
+    "nt.housing.lab.1": {
+      "text": "Walang patakaran ng Territory Labor sa pabahay ang nakita sa mga binasang pinagmulan.",
+      "src_hash": "4f4d3295b92c"
+    },
+    "nt.housing.grn.1": {
+      "text": "Sinasabi ng 2026 platform na \"Ang pabahay ay karapatang pantao\" at may link sa plano para sa pabahay at kawalan ng tirahan. Walang detalye ang pahina.",
+      "src_hash": "9079199cbc4a"
+    },
+    "nt.housing.on.1": {
+      "text": "Walang binasang patakaran ng One Nation sa Northern Territory: tumanggi ang website ng partido sa awtomatikong pag-access, at wala itong upuan sa Territory.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.transport.lib.1": {
+      "text": "Kasama sa Budget ng 2026-27 ang $130 milyong pakete para sa mga rehiyong sinalanta ng baha: $100 milyong Flood Recovery Fund at $30.5 milyong Roads Repair Package. Iniulat din ng Grant Thornton ang $60 milyon para sa imprastrukturang pangkalsada sa loob ng $2.7 bilyong programa sa imprastraktura.",
+      "src_hash": "26a1e8e7862e"
+    },
+    "nt.transport.lab.1": {
+      "text": "Walang patakaran sa transportasyon ng Territory Labor na nakita sa mga sanggunian na binasa.",
+      "src_hash": "6fd39cf3821d"
+    },
+    "nt.transport.grn.1": {
+      "text": "Walang patakaran sa transportasyon ng NT Greens na nakita sa mga sanggunian na binasa.",
+      "src_hash": "127e87b7f575"
+    },
+    "nt.transport.on.1": {
+      "text": "Walang patakaran ng One Nation Northern Territory na nabasa: tumanggi ang website ng partido sa awtomatikong pag-access, at wala itong upuan sa Territory.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.budget.lib.1": {
+      "text": "Naglaan ang badyet ng gobyernong CLP para sa 2026-27 ng rekord na $1.7 bilyon para sa batas at kaayusan, kabilang ang $654 milyon para sa NT Police at $524 milyon para sa Corrections. Naglaan din ito ng $250 milyon para sa work camps sa Katherine at Darwin, $15 milyon para sa disenyo ng mga bagong kulungan sa Darwin, at $48 milyon sa loob ng apat na taon para sa 212 police public safety officers.",
+      "src_hash": "14fd856bf54c"
+    },
+    "nt.budget.lib.2": {
+      "text": "Ayon sa badyet, ang netong utang ay inaasahang aabot sa $12.55 bilyon sa 2026-27, at tataas ang netong utang bawat tao mula $57,500 patungong $61,800. Inaasahan din nitong magkakaroon ng $42.0 milyong kakulangan sa operasyon sa 2026-27, at magkakaroon ng sobra simula 2027-28.",
+      "src_hash": "1bef418aed6a"
+    },
+    "nt.budget.lab.1": {
+      "text": "Sa tugon ng Pinuno ng Oposisyon na si Selena Uibo sa Badyet noong Mayo 2025, binanggit ang netong utang na $10.55 bilyon, na tataas nang halos $14 bilyon pagsapit ng 2028-29.",
+      "src_hash": "56f7ba7b6c21"
+    },
+    "nt.budget.grn.1": {
+      "text": "Walang nakitang patakaran ng NT Greens para sa Badyet 2026 sa mga sanggunian na nabasa.",
+      "src_hash": "b511ab00f909"
+    },
+    "nt.budget.on.1": {
+      "text": "Walang nabasang patakaran ng One Nation Northern Territory: tumanggi ang website ng partido sa awtomatikong pag-access, at wala itong upuan sa Territory.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.services.lib.1": {
+      "text": "Naglaan ang badyet ng gobyernong CLP ng NT para sa 2026-27 ng $2.62 bilyon para sa kalusugan, kabilang ang $18.3 milyon kada taon para sa bagong 32-kamang modular na ward sa Royal Darwin Hospital at $10 milyon kada taon para palawakin ang road ambulance services. Naglaan din ito ng rekord na $2.7 bilyon para sa imprastraktura, kabilang ang mga kalsada.",
+      "src_hash": "1bc961b6cf21"
+    },
+    "nt.services.lib.2": {
+      "text": "Kasama sa badyet ng 2026-27 ang rekord na $1.7 bilyon para sa batas at kaayusan: $654 milyon para sa NT Police, $524 milyon para sa Corrections, at $250 milyon para sa justice services. Naglaan din ito ng $48 milyon sa loob ng apat na taon para sa 212 bagong police public safety officer at $15 milyon para magdisenyo ng mga bagong bilangguan sa Darwin.",
+      "src_hash": "d4ebf940c8ff"
+    },
+    "nt.services.lib.3": {
+      "text": "Binabawasan ng badyet ng 2026-27 ang pondo para sa mental health mula $135 milyon patungong $130 milyon, at ang pondo para sa domestic, family and sexual violence services mula $71 milyon patungong $63 milyon. Binabawasan din nito ng humigit-kumulang $5 milyon ang pondo para sa Aboriginal town camps at homelands.",
+      "src_hash": "9ce3751cc73b"
+    },
+    "nt.services.lab.1": {
+      "text": "Sinasabi ng federal na Labor Government na namumuhunan ito ng $24.6 milyon sa medical school ng Charles Darwin University, na magsisimula ng unang intake sa Pebrero na may 40 estudyanteng papasok kada taon. Sinasabi nito na pagsapit ng 2030, magkakaroon ang paaralan ng 200 domestic na estudyante ng medisina sa anumang oras.",
+      "src_hash": "d03bb74c755d"
+    },
+    "nt.services.lab.2": {
+      "text": "Sinabi ng pederal na Pamahalaang Labor na itinalaga nito ang Ozcare bilang piniling tagapagbigay ng serbisyo para magtayo at magpatakbo ng bagong pasilidad para sa mga matatanda sa Palmerston na may hindi bababa sa 120 kama. Ang lupa ay ibibigay ng Pamahalaan ng Teritoryo.",
+      "src_hash": "618be4123f55"
+    },
+    "nt.services.lab.3": {
+      "text": "Sinabi ng pederal na Pamahalaang Labor na walong Medicare Urgent Care Clinics na ang naihatid sa Northern Territory, at may isa pa sa Darwin na paparating. Sinabi nitong lampas 100,000 ang bisitang naitala ng mga klinika.",
+      "src_hash": "0430e458d1e1"
+    },
+    "nt.services.grn.1": {
+      "text": "Binabanggit ng plataporma ng 2026 ang planong ibalik sa pampublikong pamamahala ang mga serbisyo ng ambulansya at isang plano sa childcare para tugunan ang kakulangan, at kabilang sa mga laban na nakalista sa unahan ang \"mga batang nakakulong\", ngunit walang detalye tungkol sa hustisya para sa kabataan.",
+      "src_hash": "9060dd74c572"
+    },
+    "nt.services.on.1": {
+      "text": "Walang nabasang patakaran ng One Nation Northern Territory: tumanggi ang website ng partido sa awtomatikong pag-access, at wala itong upuan sa Teritoryo.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.other.lib.1": {
+      "text": "Inalis ng pamahalaan ng CLP ang proseso ng merits review na nagpapahintulot sa mga komunidad na hamunin ang mga desisyon tungkol sa mga proyektong petrolyo at lisensya sa tubig. Noong 2025, lumikha ito ng tungkulin ng territory coordinator na may awtoridad na i-override ang 32 batas ng teritoryo upang mapabilis ang mga proyektong may \"economic significance\". Nakalista sa Climate Resilience Plan nito, bilang unang aksyon, ang pagpapabilis ng produksyon ng enerhiyang mababa ang emisyon, kabilang ang mula sa Beetaloo Subbasin.",
+      "src_hash": "253474a5bf89"
+    },
+    "nt.other.lib.2": {
+      "text": "Ibinaba ng pamahalaan ng CLP ang edad ng criminal responsibility sa 10, muling ipinakilala ang spit hoods sa youth detention, at pinalawak ang mandatory sentencing. Ipinakilala rin nito ang mga reporma sa piyansa na tinatawag na \"Declan's Law\".",
+      "src_hash": "9d68151f3ce2"
+    },
+    "nt.other.lab.1": {
+      "text": "Tumaas ang caucus ng Labor mula 4 patungong 6 na MP sa pamamagitan ng dalawang by-election noong 2026, sa Nightcliff (7 Marso) at sa Mulka (Setyembre).",
+      "src_hash": "e8d96a16abc3"
+    },
+    "nt.other.grn.1": {
+      "text": "Kabilang sa plataporma ang Treaty at truth-telling, at isang planong \"Healthy Country, Thriving Nature\". Natalo ng Greens ang nag-iisa nilang upuan, ang Nightcliff, kay Labor sa by-election noong 7 Marso 2026.",
+      "src_hash": "724a5cb1dc93"
+    },
+    "nt.other.on.1": {
+      "text": "Ang federal na plano ng One Nation ay magbabawas ng 750,000 na puwesto sa imigrasyon sa loob ng tatlong taon, pangunahin mula sa mga may pansamantalang visa at sa mga hindi mamamayan na lampas na sa kanilang visa. Sinabi ni Pauline Hanson na magiging negatibo ang net overseas migration sa loob ng tatlong taon, at pagkatapos nito ay may limitasyong 130,000 kada taon.",
+      "src_hash": "a493a91387e8"
+    },
+    "nt.other.on.2": {
+      "text": "Ibabawas ng federal na plano ang mga puwesto para sa internasyonal na estudyante mula 590,000 patungong 350,000, at ang mga visa para sa pamilya ng mga bihasang migrante ay gagawing zero. Pananatilihin ang mga programa para sa seasonal na manggagawa, kabilang ang working holiday makers at ang PALM scheme.",
+      "src_hash": "9dee1c380922"
+    },
+    "nt.other.on.3": {
+      "text": "Bibigyan ng federal na patakaran ng One Nation ng tatlong buwan ang mga lampas sa visa upang umalis, o haharapin ang habambuhay na pagbabawal. Ipapatigil din nito ang migrasyon mula sa mga bansang may markang \"do not travel\" at tatapusin ang legal na tulong na pinondohan ng buwis para sa mga apela sa visa.",
+      "src_hash": "639260040c32"
+    },
+    "nt.polls.1": {
+      "text": "Walang nakitang poll ng intensyon sa pagboto sa Northern Territory mula nang halalan noong Agosto 2024 sa mga sanggunian na binasa.",
+      "src_hash": "f04ba7ec0fed"
+    },
+    "nt.polls.2": {
+      "text": "By-election sa Nightcliff, 7 Marso 2026, matapos magbitiw ang MP ng Greens na si Kat McNamara dahil sa kalusugan: nanalo si Ed Smelt ng Labor, na may 28.6% ng unang mga preperensya at 51.6% pagkatapos ng mga preperensya, laban sa pinuno ng Greens na si Suki Dorras-Walker na may 33.9% sa unang mga preperensya. Nakuha ng Labor ang puwesto mula sa Greens.",
+      "src_hash": "b23d92363858"
+    },
+    "nt.polls.3": {
+      "text": "By-election sa Mulka, Setyembre 2026, matapos magbitiw ang independyenteng si Yingiya Mark Guyula: nanalo si Yiwarr McGrath ng Labor na may humigit-kumulang 77% ng boto laban sa isang independyente. Hindi tumakbo ang CLP. Ang turnout ay 38.0%.",
+      "src_hash": "200ab96100fa"
+    },
+    "nt.polls.4": {
+      "text": "Mga puwesto sa 25-puwestong Legislative Assembly: CLP 17, Labor 6, independyente 2, Greens 0, One Nation 0.",
+      "src_hash": "728e162839e2"
+    }
+  }
+}

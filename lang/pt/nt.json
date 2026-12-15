@@ -1,0 +1,226 @@
+{
+  "strings": {
+    "title": {
+      "text": "Eleição do Território do Norte de 2028: Comparação das Políticas dos Partidos",
+      "src_hash": "77deb0f4d134"
+    },
+    "sub": {
+      "text": "Country Liberals, Labor, Greens, One Nation. O que cada partido fez ou propôs desde a eleição de agosto de 2024. Cada ponto traz uma fonte numerada; “não encontrado” significa que as fontes consultadas não o declaravam. Última atualização: 15 dez. 2026.",
+      "src_hash": "5d5e03abbbb1"
+    },
+    "notice": {
+      "text": "O Country Liberal Party governa o Território desde a eleição de 24 de agosto de 2024. As suas entradas são decisões do governo e medidas do Orçamento; as entradas dos outros partidos são propostas e podem mudar antes da próxima eleição. Algumas entradas dos Greens datam da campanha de 2024 e estão marcadas como declaradas antes da eleição. O Trabalhismo do Território anunciou poucas políticas que pudessem ser analisadas, e o site do One Nation recusou o acesso automatizado, pelo que essas colunas estão em grande parte vazias.",
+      "src_hash": "f4f9828ba051"
+    },
+    "cdLabel": {
+      "text": "Contagem regressiva para o dia da votação, sábado, 26 de agosto de 2028 (8:00 ACST, data presumida)",
+      "src_hash": "4c31f8059ab6"
+    },
+    "termLine": {
+      "text": "Mandato: 24 de agosto de 2024 a 26 de agosto de 2028 (presumido). {p}% decorrido.",
+      "src_hash": "2a359bfc5322"
+    },
+    "polled": {
+      "text": "O dia da votação chegou ou já passou. Consulte a Comissão Eleitoral do Território do Norte para ver os resultados.",
+      "src_hash": "a76156d06f2b"
+    },
+    "noteB": {
+      "text": "Os valores do orçamento provêm do resumo da Grant Thornton e de um comunicado do governo republicado pela Mirage News, porque os documentos orçamentais recusaram acesso automatizado. As declarações sobre custos ou efeitos são apresentadas como afirmações desse partido. A página da plataforma de 2026 dos Verdes não tem data e tem poucos pormenores específicos. Não foi encontrada nenhuma sondagem de intenção de voto no Território do Norte; em vez disso, são apresentados os resultados das eleições parciais.",
+      "src_hash": "6a0eddce3eec"
+    },
+    "pn_lab": {
+      "text": "Trabalhistas do Território",
+      "src_hash": "cf4af664491c"
+    },
+    "pn_lib": {
+      "text": "Partido Liberal do Território (Country Liberal Party)",
+      "src_hash": "0c119a63f902"
+    },
+    "pn_grn": {
+      "text": "Verdes do NT (NT Greens)",
+      "src_hash": "7a079d6011b8"
+    },
+    "pn_on": {
+      "text": "Uma Nação (One Nation) do Território do Norte",
+      "src_hash": "8667a24268ef"
+    },
+    "pd_lab": {
+      "text": "Oposição. Líder Selena Uibo; vice-líder Ed Smelt",
+      "src_hash": "c15d8f3e4dc8"
+    },
+    "pd_lib": {
+      "text": "No governo desde agosto de 2024. Chefe de Governo (Chief Minister) Lia Finocchiaro",
+      "src_hash": "d80022579f29"
+    },
+    "pd_grn": {
+      "text": "Sem cadeira na Assembleia desde a eleição parcial de Nightcliff, em 7 de março de 2026",
+      "src_hash": "5bebcd06995a"
+    },
+    "pd_on": {
+      "text": "Sem cadeiras na Assembleia",
+      "src_hash": "54777f27915d"
+    },
+    "ctx": {
+      "text": "A última eleição do Território do Norte foi realizada em 24 de agosto de 2024{1}. As eleições são realizadas no quarto sábado de agosto do quarto ano após a anterior, por isso a próxima está prevista para 26 de agosto de 2028{2}. Essa data é presumida, não anunciada; confirme-a no site da Comissão Eleitoral do Território do Norte.",
+      "src_hash": "813bebf3440c"
+    }
+  },
+  "bullets": {
+    "nt.energy.lib.1": {
+      "text": "O Plano de Resiliência Climática do governo da CLP lista, como sua primeira medida, acelerar \"a produção de energia de baixas emissões, incluindo a proveniente da Sub-bacia de Beetaloo\". A Ministra-Chefe Lia Finocchiaro também aprovou o plano da Santos de perfurar 12 poços na Bacia de Beetaloo.",
+      "src_hash": "c5f077cc6390"
+    },
+    "nt.energy.lib.2": {
+      "text": "O governo da CLP abandonou a meta legislada pelo Partido Trabalhista de 50% de energia renovável em março de 2025. Também afirmou que a meta de redução de emissões de 43% para 2030, à qual a CLP se comprometeu antes das eleições de 2024, \"não é política atual do governo\". A Ministra do Meio Ambiente disse que o compromisso de emissões líquidas zero até 2050 não mudou.",
+      "src_hash": "9e4f81da97cf"
+    },
+    "nt.energy.lib.3": {
+      "text": "O governo da CLP extinguiu a política do Partido Trabalhista que exigia que determinados grandes emissores elaborassem planos de redução de gases de efeito estufa. Criou a função de Coordenador do Território, com autoridade para sobrepor 32 leis territoriais a fim de acelerar empreendimentos de \"significância econômica\".",
+      "src_hash": "f9b4ca8554c1"
+    },
+    "nt.energy.lab.1": {
+      "text": "Nenhuma política energética do Partido Trabalhista do Território anunciada desde as eleições de agosto de 2024 foi encontrada nas fontes consultadas.",
+      "src_hash": "2e7eb9f61f93"
+    },
+    "nt.energy.grn.1": {
+      "text": "Proibir o fracking, interromper o polo Middle Arm e redirecionar para energias renováveis os 1,5 mil milhões de dólares reservados para ele, com uma bateria de 150 MW / 600 MWh para a rede Darwin-Katherine (campanha eleitoral de agosto de 2024).",
+      "src_hash": "631b437b859e"
+    },
+    "nt.energy.grn.2": {
+      "text": "Painéis solares, isolamento e ar-condicionado para todas as habitações públicas, e manutenção da tarifa de injeção de 26 cêntimos por kWh para os clientes solares abrangidos por regime anterior até 2028 (campanha eleitoral de agosto de 2024).",
+      "src_hash": "e71636d9b418"
+    },
+    "nt.energy.on.1": {
+      "text": "Não foi lida nenhuma política do One Nation do Território do Norte: o site do partido recusou o acesso automatizado, e o partido não tem nenhum lugar no parlamento do Território.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.housing.lib.1": {
+      "text": "A nova política de habitação pública do governo da CLP substitui o sistema do cartão vermelho, segundo o qual os inquilinos podiam ser despejados ao atingir seis pontos de demérito, por um sistema de três advertências. As infrações menores de comportamento antissocial recebem uma advertência, as moderadas duas e as graves três, e os pontos de demérito existentes são convertidos em advertências, um para um.",
+      "src_hash": "9de0691ec7e2"
+    },
+    "nt.housing.lab.1": {
+      "text": "Nenhuma política de habitação do Trabalhista do Território foi encontrada nas fontes consultadas.",
+      "src_hash": "4f4d3295b92c"
+    },
+    "nt.housing.grn.1": {
+      "text": "A plataforma de 2026 diz \"A habitação é um direito humano\" e remete para um plano de habitação e de combate à situação de sem-abrigo. A página não dá pormenores.",
+      "src_hash": "9079199cbc4a"
+    },
+    "nt.housing.on.1": {
+      "text": "Não foi consultada nenhuma política do One Nation do Território do Norte: o site do partido recusou o acesso automatizado, e o partido não tem nenhum lugar no Território.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.transport.lib.1": {
+      "text": "O Orçamento de 2026-27 inclui um pacote de 130 milhões de dólares para as regiões afetadas por desastres: um Fundo de Recuperação de Inundações de 100 milhões de dólares e um Pacote de Reparação de Estradas de 30,5 milhões de dólares. A Grant Thornton também refere 60 milhões de dólares para infraestruturas rodoviárias, no âmbito de um programa de infraestruturas de 2,7 mil milhões de dólares.",
+      "src_hash": "26a1e8e7862e"
+    },
+    "nt.transport.lab.1": {
+      "text": "Nenhuma política de transporte do Partido Trabalhista do Território (Territory Labor) foi encontrada nas fontes consultadas.",
+      "src_hash": "6fd39cf3821d"
+    },
+    "nt.transport.grn.1": {
+      "text": "Nenhuma política de transporte do Partido Verde do Território do Norte (NT Greens) foi encontrada nas fontes consultadas.",
+      "src_hash": "127e87b7f575"
+    },
+    "nt.transport.on.1": {
+      "text": "Nenhuma política do One Nation do Território do Norte foi lida: o site do partido recusou acesso automatizado, e o partido não ocupa nenhuma cadeira no Território.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.budget.lib.1": {
+      "text": "O orçamento 2026-27 do governo da CLP aloca um recorde de US$ 1,7 bilhão para a lei e a ordem, incluindo US$ 654 milhões para a Polícia do Território do Norte (NT Police) e US$ 524 milhões para o Sistema Penitenciário (Corrections). Também prevê US$ 250 milhões para campos de trabalho em Katherine e Darwin, US$ 15 milhões para projetar novos presídios em Darwin, e US$ 48 milhões ao longo de quatro anos para 212 policiais de segurança pública.",
+      "src_hash": "14fd856bf54c"
+    },
+    "nt.budget.lib.2": {
+      "text": "O orçamento prevê uma dívida líquida de 12,55 mil milhões de dólares em 2026-27, com a dívida líquida per capita a subir para 61.800 dólares, a partir de 57.500 dólares. Prevê também um défice operacional de 42,0 milhões de dólares em 2026-27, com excedentes a partir de 2027-28.",
+      "src_hash": "1bef418aed6a"
+    },
+    "nt.budget.lab.1": {
+      "text": "A resposta da líder da oposição, Selena Uibo, ao Orçamento de maio de 2025 citou uma dívida líquida de 10,55 mil milhões de dólares, a subir para quase 14 mil milhões até 2028-29.",
+      "src_hash": "56f7ba7b6c21"
+    },
+    "nt.budget.grn.1": {
+      "text": "Não foi encontrada qualquer política orçamental dos Verdes do Território do Norte para 2026 nas fontes consultadas.",
+      "src_hash": "b511ab00f909"
+    },
+    "nt.budget.on.1": {
+      "text": "Não foi consultada nenhuma política do One Nation do Território do Norte: o sítio do partido recusou acesso automatizado, e o partido não tem qualquer lugar no Território.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.services.lib.1": {
+      "text": "O orçamento do Território do Norte de 2026-27 do governo da CLP destina US$ 2,62 bilhões à saúde, incluindo US$ 18,3 milhões por ano para uma nova enfermaria modular multiuso de 32 leitos no Royal Darwin Hospital e US$ 10 milhões por ano para ampliar os serviços de ambulância terrestre. Também fixa um recorde de US$ 2,7 bilhões para infraestrutura, incluindo estradas.",
+      "src_hash": "1bc961b6cf21"
+    },
+    "nt.services.lib.2": {
+      "text": "O orçamento de 2026-27 inclui um recorde de US$ 1,7 bilhão para lei e ordem: US$ 654 milhões para a Polícia do Território do Norte, US$ 524 milhões para o sistema prisional e US$ 250 milhões para serviços de justiça. Também prevê US$ 48 milhões ao longo de quatro anos para 212 novos policiais de segurança pública e US$ 15 milhões para projetar novos presídios em Darwin.",
+      "src_hash": "d4ebf940c8ff"
+    },
+    "nt.services.lib.3": {
+      "text": "O orçamento de 2026-27 reduz o financiamento da saúde mental de US$ 135 milhões para US$ 130 milhões e o financiamento dos serviços de violência doméstica, familiar e sexual de US$ 71 milhões para US$ 63 milhões. Também corta cerca de US$ 5 milhões do financiamento para os acampamentos de aborígenes e as terras de comunidades tradicionais.",
+      "src_hash": "9ce3751cc73b"
+    },
+    "nt.services.lab.1": {
+      "text": "O governo federal trabalhista afirma que está investindo US$ 24,6 milhões na faculdade de medicina da Charles Darwin University, que começa sua primeira turma em fevereiro com 40 alunos ingressantes por ano. Afirma que a faculdade terá 200 estudantes de medicina nacionais a qualquer momento até 2030.",
+      "src_hash": "d03bb74c755d"
+    },
+    "nt.services.lab.2": {
+      "text": "O Governo Trabalhista federal afirma ter nomeado a Ozcare como fornecedora preferencial para construir e operar uma nova instalação de cuidados para idosos em Palmerston, com pelo menos 120 leitos. O terreno deverá ser fornecido pelo Governo do Território.",
+      "src_hash": "618be4123f55"
+    },
+    "nt.services.lab.3": {
+      "text": "O Governo Trabalhista federal afirma que oito Clínicas de Atendimento Urgente Medicare já foram entregues no Território do Norte, com mais uma a caminho em Darwin. Segundo o governo, as clínicas registaram mais de 100.000 atendimentos.",
+      "src_hash": "0430e458d1e1"
+    },
+    "nt.services.grn.1": {
+      "text": "A plataforma de 2026 menciona um plano para reprivatizar... desprivatizar os serviços de ambulância e um plano para creches para enfrentar a escassez de vagas, e inclui \"crianças sendo trancadas\" entre as batalhas pela frente, sem detalhes específicos sobre justiça juvenil.",
+      "src_hash": "9060dd74c572"
+    },
+    "nt.services.on.1": {
+      "text": "Não foi analisada nenhuma política do One Nation do Território do Norte: o site do partido recusou acesso automatizado, e o partido não tem nenhum assento no Território.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.other.lib.1": {
+      "text": "O governo do CLP eliminou o processo de revisão de mérito que permitia às comunidades contestar decisões sobre projetos de petróleo e licenças de água. Em 2025 criou o cargo de coordenador territorial, com autoridade para sobrepor-se a 32 leis territoriais a fim de acelerar empreendimentos de \"significância econômica\". Seu Plano de Resiliência Climática coloca como primeira ação acelerar a produção de energia de baixas emissões, incluindo a proveniente da Sub-bacia de Beetaloo.",
+      "src_hash": "253474a5bf89"
+    },
+    "nt.other.lib.2": {
+      "text": "O governo do CLP reduziu a idade de responsabilidade criminal para 10 anos, reintroduziu os capuzes de contenção (spit hoods) em centros de detenção juvenil e ampliou as sentenças mínimas obrigatórias. Também introduziu reformas nas regras de fiança conhecidas como \"Lei de Declan\".",
+      "src_hash": "9d68151f3ce2"
+    },
+    "nt.other.lab.1": {
+      "text": "A bancada do Partido Trabalhista subiu de 4 para 6 deputados por meio de duas eleições suplementares em 2026, em Nightcliff (7 de março) e em Mulka (setembro).",
+      "src_hash": "e8d96a16abc3"
+    },
+    "nt.other.grn.1": {
+      "text": "A plataforma inclui o Tratado e o processo de verdade histórica, além de um plano intitulado \"País Saudável, Natureza Próspera\". Os Verdes perderam sua única cadeira, em Nightcliff, para o Partido Trabalhista na eleição suplementar de 7 de março de 2026.",
+      "src_hash": "724a5cb1dc93"
+    },
+    "nt.other.on.1": {
+      "text": "O plano federal do One Nation cortaria 750.000 vagas de imigração ao longo de três anos, principalmente de titulares de vistos temporários e de não cidadãos que permanecem além do prazo do visto. Pauline Hanson afirma que a migração líquida de longo prazo seria negativa ao longo dos três anos, com um teto de 130.000 por ano depois disso.",
+      "src_hash": "a493a91387e8"
+    },
+    "nt.other.on.2": {
+      "text": "O plano federal reduziria as vagas para estudantes internacionais de 590.000 para 350.000, e os vistos para familiares de migrantes qualificados seriam reduzidos a zero. Os programas de trabalhadores sazonais, incluindo os working holiday makers e o programa PALM, seriam mantidos.",
+      "src_hash": "9dee1c380922"
+    },
+    "nt.other.on.3": {
+      "text": "A política federal do One Nation daria aos que permanecem além do prazo do visto três meses para deixar o país, sob pena de proibição vitalícia. Também suspenderia a migração de países classificados como \"não viajar\" e acabaria com a assistência jurídica financiada pelos contribuintes para recursos de vistos.",
+      "src_hash": "639260040c32"
+    },
+    "nt.polls.1": {
+      "text": "Nenhuma pesquisa de intenção de voto no Território do Norte desde a eleição de agosto de 2024 foi encontrada nas fontes consultadas.",
+      "src_hash": "f04ba7ec0fed"
+    },
+    "nt.polls.2": {
+      "text": "Eleição parcial de Nightcliff, em 7 de março de 2026, após a renúncia da deputada dos Verdes Kat McNamara por motivos de saúde: Ed Smelt, do Labor, venceu, com 28,6% das primeiras preferências e 51,6% após a distribuição das preferências, contra a líder dos Verdes, Suki Dorras-Walker, com 33,9% das primeiras preferências. O Labor conquistou o assento aos Verdes.",
+      "src_hash": "b23d92363858"
+    },
+    "nt.polls.3": {
+      "text": "Eleição parcial de Mulka, em setembro de 2026, após a renúncia do independente Yingiya Mark Guyula: Yiwarr McGrath, do Labor, venceu com cerca de 77% dos votos contra um independente. O CLP não apresentou candidato. A participação foi de 38,0%.",
+      "src_hash": "200ab96100fa"
+    },
+    "nt.polls.4": {
+      "text": "Assentos na Assembleia Legislativa de 25 lugares: CLP 17, Labor 6, independentes 2, Verdes 0, One Nation 0.",
+      "src_hash": "728e162839e2"
+    }
+  }
+}

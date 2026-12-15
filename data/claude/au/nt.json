@@ -3,22 +3,33 @@
   "jurisdiction": "au",
   "election": "nt",
   "election_date": "2028-08-26",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-15",
   "provider": "claude",
   "model": "claude-sonnet-5-5",
   "party_sources": {
     "lib": [
       "nt.gtBudget",
-      "nt.mirageBudget"
+      "nt.mirageBudget",
+      "nt.2d35ba0a",
+      "nt.1cbb35b6",
+      "nt.406f4c2a",
+      "nt.dd38a469",
+      "nt.27527932",
+      "nt.90138f83",
+      "nt.b574f9d3",
+      "nt.4e0c60e7"
     ],
     "lab": [
-      "nt.wikiLabor"
+      "nt.wikiLabor",
+      "nt.6deb6252"
     ],
     "grn": [
       "nt.grnPlatform"
     ],
     "on": [
-      "nt.wiki2024"
+      "nt.wiki2024",
+      "nt.ed73d0bc",
+      "nt.c432f12c"
     ]
   },
   "date_sources": [
@@ -37,28 +48,41 @@
       "id": "nt.energy.lib.1",
       "topic": "energy",
       "party": "lib",
-      "text": "On 27 March 2025 the Government said it would scrap the former Labor government's target of 50% renewable generation by 2030, calling it \"unachievable\" and citing an \"unacceptable financial burden\" and rising power prices.",
+      "text": "The CLP government's Climate Resilience Plan lists as its first action accelerating \"the production of low emissions energy, including from the Beetaloo Subbasin\". Chief Minister Lia Finocchiaro has also approved Santos' plan to drill 12 wells in the Beetaloo Basin.",
       "claim_type": "fact",
       "source_ids": [
-        "nt.esdTarget"
+        "nt.2d35ba0a",
+        "nt.1cbb35b6"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2025-03-27"
+      "dated": "2026-06-27"
     },
     {
       "id": "nt.energy.lib.2",
       "topic": "energy",
       "party": "lib",
-      "text": "The 2026-27 Budget provides $225 million in power and water concessions and subsidies, and $19.7 million in 2026-27 for the Territory's contribution to reducing fuel excise.",
+      "text": "The CLP government dropped Labor's legislated 50 per cent renewable energy target in March 2025. It also said the 43 per cent emissions reduction target for 2030, which the CLP committed to before the 2024 election, \"is not current government policy\". The Environment Minister said the commitment to net zero by 2050 had not changed.",
       "claim_type": "fact",
       "source_ids": [
-        "nt.mirageBudget",
-        "nt.gtBudget"
+        "nt.406f4c2a"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-19"
+      "dated": "2025-06-19"
+    },
+    {
+      "id": "nt.energy.lib.3",
+      "topic": "energy",
+      "party": "lib",
+      "text": "The CLP government scrapped Labor's policy requiring certain large emitters to develop greenhouse gas abatement plans. It created a Territory Coordinator role with authority to override 32 territory laws to fast-track developments of \"economic significance\".",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.2d35ba0a"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-06-27"
     },
     {
       "id": "nt.energy.lab.1",
@@ -112,15 +136,14 @@
       "id": "nt.housing.lib.1",
       "topic": "housing",
       "party": "lib",
-      "text": "The 2026-27 Budget provides $1.8 billion for urban and remote housing. The HomeGrown Territory (up to $50,000) and FreshStart (up to $30,000) new home grants are extended to 30 September 2027.",
+      "text": "The CLP government's new public housing policy replaces the red card scheme, under which tenants could be evicted at six demerit points, with a three strikes system. Minor anti-social behaviour breaches attract one strike, moderate breaches two and significant breaches three, and existing demerit points convert to strikes one for one.",
       "claim_type": "fact",
       "source_ids": [
-        "nt.gtBudget",
-        "nt.mirageBudget"
+        "nt.dd38a469"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-19"
+      "dated": "2026-10-19"
     },
     {
       "id": "nt.housing.lab.1",
@@ -208,27 +231,28 @@
       "id": "nt.budget.lib.1",
       "topic": "budget",
       "party": "lib",
-      "text": "Treasurer Bill Yan delivered the 2026-27 Budget on 5 May 2026. It forecasts a general government deficit of $42 million in 2026-27, after a $95 million surplus in 2025-26.",
+      "text": "The CLP government's 2026-27 budget allocates a record $1.7 billion to law and order, including $654 million for NT Police and $524 million for Corrections. It also provides $250 million for work camps in Katherine and Darwin, $15 million to design new jails in Darwin, and $48 million over four years for 212 police public safety officers.",
       "claim_type": "fact",
       "source_ids": [
-        "nt.gtBudget"
+        "nt.27527932"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-05-06"
+      "dated": "2026-05-05"
     },
     {
       "id": "nt.budget.lib.2",
       "topic": "budget",
       "party": "lib",
-      "text": "Net debt is forecast at $12.55 billion for 2026-27. Payroll tax rises from 5.5% to 6.5% from 1 July 2026 for employers with Australia-wide wages of $100 million or more, raising about $25 million a year.",
+      "text": "The budget projects net debt of $12.55 billion in 2026-27, with net debt per capita rising to $61,800 from $57,500. It also forecasts a $42.0 million operating deficit in 2026-27, with surpluses from 2027-28.",
       "claim_type": "fact",
       "source_ids": [
-        "nt.gtBudget"
+        "nt.27527932",
+        "nt.90138f83"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-05-06"
+      "dated": "2026-05-05"
     },
     {
       "id": "nt.budget.lab.1",
@@ -269,68 +293,79 @@
       "id": "nt.services.lib.1",
       "topic": "services",
       "party": "lib",
-      "text": "Health: the 2026-27 Budget provides $2.62 billion for health services, including $130 million for health and hospital pressures, an $18.3 million 32-bed modular ward at Royal Darwin Hospital and free meningococcal B vaccinations.",
+      "text": "The CLP government's 2026-27 NT budget allocates $2.62 billion to health, including $18.3 million per year for a new 32-bed multipurpose modular ward at Royal Darwin Hospital and $10 million per year to expand road ambulance services. It also sets a record $2.7 billion for infrastructure, including roads.",
       "claim_type": "fact",
       "source_ids": [
-        "nt.gtBudget",
-        "nt.mirageBudget"
+        "nt.27527932"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-19"
+      "dated": "2026-05-05"
     },
     {
       "id": "nt.services.lib.2",
       "topic": "services",
       "party": "lib",
-      "text": "Education: $110 million for a new secondary special education school in Palmerston and free TAFE for eligible Territorians (2026-27 Budget).",
+      "text": "The 2026-27 budget includes a record $1.7 billion for law and order: $654 million for NT Police, $524 million for Corrections and $250 million for justice services. It also provides $48 million over four years for 212 new police public safety officers and $15 million to design new jails in Darwin.",
       "claim_type": "fact",
       "source_ids": [
-        "nt.mirageBudget"
+        "nt.27527932"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-19"
+      "dated": "2026-05-05"
     },
     {
       "id": "nt.services.lib.3",
       "topic": "services",
       "party": "lib",
-      "text": "Justice: Declan's Law created a presumption against bail for violent offences and some non-violent offences, and the May 2025 amendment Act requires judges to have a \"high degree of confidence\" that a bailed person will not reoffend. The Government says victims fell 8.6% between January and October 2025, while more than 5,800 people were refused bail (up 22%) and the average prison population rose 15%. NAAJA launched a High Court challenge in December 2025.",
+      "text": "The 2026-27 budget reduces mental health funding from $135 million to $130 million and domestic, family and sexual violence services funding from $71 million to $63 million. It also cuts funding for Aboriginal town camps and homelands by around $5 million.",
       "claim_type": "fact",
       "source_ids": [
-        "nt.nitBail"
+        "nt.27527932"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-01-12"
-    },
-    {
-      "id": "nt.services.lib.4",
-      "topic": "services",
-      "party": "lib",
-      "text": "The 2026-27 Budget provides $250 million for Corrections, including work camps in Darwin and Katherine.",
-      "claim_type": "fact",
-      "source_ids": [
-        "nt.mirageBudget"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-19"
+      "dated": "2026-05-05"
     },
     {
       "id": "nt.services.lab.1",
       "topic": "services",
       "party": "lab",
-      "text": "Opposition Leader Uibo said the May 2025 Budget was a \"missed opportunity\" to address the causes of crime, that promised youth boot camps and mandatory diversion had not appeared, and that Labor would invest more in prevention. Ed Smelt is shadow Attorney-General.",
+      "text": "The federal Labor Government says it is investing $24.6 million in the Charles Darwin University medical school, which starts its first intake in February with 40 commencing students per year. It says the school will have 200 domestic medical students at any one time by 2030.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.6deb6252"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-01-27"
+    },
+    {
+      "id": "nt.services.lab.2",
+      "topic": "services",
+      "party": "lab",
+      "text": "The federal Labor Government says it has nominated Ozcare as preferred provider to build and operate a new aged care facility in Palmerston with at least 120 beds. The land is to be provided by the Territory Government.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.6deb6252"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-01-27"
+    },
+    {
+      "id": "nt.services.lab.3",
+      "topic": "services",
+      "party": "lab",
+      "text": "The federal Labor Government says eight Medicare Urgent Care Clinics are already delivered in the Northern Territory, with another in Darwin on the way. It says the clinics have recorded over 100,000 visits.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nt.edhqReply",
-        "nt.nitShadow"
+        "nt.6deb6252"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-11-13"
+      "dated": "2026-01-27"
     },
     {
       "id": "nt.services.grn.1",
@@ -360,12 +395,29 @@
       "id": "nt.other.lib.1",
       "topic": "other",
       "party": "lib",
-      "text": "No CLP policy outside the Budget and justice measures above was found in the sources read.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
+      "text": "The CLP government scrapped the merits review process that let communities challenge petroleum project and water licence decisions. In 2025 it created a territory coordinator role with authority to override 32 territory laws to fast-track developments of \"economic significance\". Its Climate Resilience Plan lists accelerating low-emissions energy production, including from the Beetaloo Subbasin, as its first action.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.2d35ba0a"
+      ],
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": null
+      "dated": "2026-06-27"
+    },
+    {
+      "id": "nt.other.lib.2",
+      "topic": "other",
+      "party": "lib",
+      "text": "The CLP government lowered the age of criminal responsibility to 10, reintroduced spit hoods in youth detention and expanded mandatory sentencing. It also introduced \"Declan's Law\" bail reforms.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nt.b574f9d3",
+        "nt.2d35ba0a",
+        "nt.4e0c60e7"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-06-27"
     },
     {
       "id": "nt.other.lab.1",
@@ -399,12 +451,42 @@
       "id": "nt.other.on.1",
       "topic": "other",
       "party": "on",
-      "text": "No One Nation Northern Territory policy was read: the party's website refused automated access, and it holds no Territory seat.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
+      "text": "One Nation's federal plan would cut immigration by 750,000 places over three years, mainly from temporary visa holders and non-citizens overstaying visas. Pauline Hanson says net overseas migration would be net-negative over the three years, with a ceiling of 130,000 a year after that.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nt.ed73d0bc"
+      ],
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": null
+      "dated": "2026-09-13"
+    },
+    {
+      "id": "nt.other.on.2",
+      "topic": "other",
+      "party": "on",
+      "text": "The federal plan would cut international student places from 590,000 to 350,000, and visas for families of skilled migrants would be cut to zero. Seasonal worker programs, including working holiday makers and the PALM scheme, would be kept.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nt.c432f12c",
+        "nt.ed73d0bc"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-09-13"
+    },
+    {
+      "id": "nt.other.on.3",
+      "topic": "other",
+      "party": "on",
+      "text": "The federal One Nation policy would give visa overstayers three months to leave or face a lifetime ban. It would also pause migration from countries rated \"do not travel\" and end taxpayer-funded legal aid for visa appeals.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nt.ed73d0bc",
+        "nt.c432f12c"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-09-13"
     },
     {
       "id": "nt.polls.1",

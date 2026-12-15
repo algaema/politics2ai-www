@@ -1,0 +1,226 @@
+{
+  "strings": {
+    "title": {
+      "text": "Uchaguzi wa Northern Territory 2028: Ulinganisho wa Sera za Vyama",
+      "src_hash": "77deb0f4d134"
+    },
+    "sub": {
+      "text": "Country Liberals, Labor, Greens, One Nation. Kile ambacho kila chama kimefanya au kupendekeza tangu uchaguzi wa Agosti 2024. Kila hoja ina chanzo chenye nambari; “haijapatikana” inamaanisha kwamba vyanzo vilivyosomwa havikusema hilo. Imesasishwa mara ya mwisho 15 Desemba 2026.",
+      "src_hash": "5d5e03abbbb1"
+    },
+    "notice": {
+      "text": "Chama cha Country Liberal kimeongoza Territory tangu uchaguzi wa 24 Agosti 2024. Maingizo yake ni maamuzi ya serikali na hatua za Bajeti; maingizo ya vyama vingine ni mapendekezo na yanaweza kubadilika kabla ya uchaguzi ujao. Baadhi ya maingizo ya Greens yanatokana na kampeni ya 2024 na yameandikwa kama yaliyosemwa kabla ya uchaguzi. Labor ya Territory ilitangaza sera chache ambazo zingeweza kusomeka, na tovuti ya One Nation ilikataa ufikiaji wa kiotomatiki, kwa hiyo safu hizo zimejaa kwa kiasi kikubwa.",
+      "src_hash": "f4f9828ba051"
+    },
+    "cdLabel": {
+      "text": "Hesabu ya kurudi nyuma hadi siku ya kupiga kura, Jumamosi 26 Agosti 2028 (saa 8:00 asubuhi ACST, tarehe inayodhaniwa)",
+      "src_hash": "4c31f8059ab6"
+    },
+    "termLine": {
+      "text": "Muda: 24 Agosti 2024 hadi 26 Agosti 2028 (inadhaniwa). Asilimia {p} imepita.",
+      "src_hash": "2a359bfc5322"
+    },
+    "polled": {
+      "text": "Siku ya kupiga kura imefika au imepita. Angalia Tume ya Uchaguzi ya Northern Territory kwa matokeo.",
+      "src_hash": "a76156d06f2b"
+    },
+    "noteB": {
+      "text": "Takwimu za bajeti zinatokana na muhtasari wa Grant Thornton na taarifa ya serikali iliyochapishwa tena na Mirage News, kwa sababu karatasi za bajeti zilikataa ufikiaji wa kiotomatiki. Kauli kuhusu gharama au athari zinaonyeshwa kama dai la chama husika. Ukurasa wa jukwaa la Greens wa 2026 hauna tarehe na una maelezo machache mahususi. Hakuna kura ya maoni ya nia ya kupiga kura ya Northern Territory iliyopatikana; badala yake matokeo ya uchaguzi mdogo yanaonyeshwa.",
+      "src_hash": "6a0eddce3eec"
+    },
+    "pn_lab": {
+      "text": "Territory Labor",
+      "src_hash": "cf4af664491c"
+    },
+    "pn_lib": {
+      "text": "Chama cha Country Liberal",
+      "src_hash": "0c119a63f902"
+    },
+    "pn_grn": {
+      "text": "NT Greens",
+      "src_hash": "7a079d6011b8"
+    },
+    "pn_on": {
+      "text": "One Nation (Northern Territory)",
+      "src_hash": "8667a24268ef"
+    },
+    "pd_lab": {
+      "text": "Upinzani. Kiongozi Selena Uibo; naibu kiongozi Ed Smelt",
+      "src_hash": "c15d8f3e4dc8"
+    },
+    "pd_lib": {
+      "text": "Serikalini tangu Agosti 2024. Waziri Mkuu Lia Finocchiaro",
+      "src_hash": "d80022579f29"
+    },
+    "pd_grn": {
+      "text": "Hana kiti katika Bunge tangu uchaguzi mdogo wa Nightcliff wa 7 Machi 2026",
+      "src_hash": "5bebcd06995a"
+    },
+    "pd_on": {
+      "text": "Hana viti katika Bunge",
+      "src_hash": "54777f27915d"
+    },
+    "ctx": {
+      "text": "Uchaguzi wa mwisho wa Northern Territory ulifanyika tarehe 24 Agosti 2024{1}. Uchaguzi hufanyika Jumamosi ya nne ya Agosti katika mwaka wa nne baada ya uliopita, kwa hiyo unatarajiwa tarehe 26 Agosti 2028{2}. Tarehe hiyo ni dhana, haijatangazwa; thibitisha kwenye tovuti ya Northern Territory Electoral Commission.",
+      "src_hash": "813bebf3440c"
+    }
+  },
+  "bullets": {
+    "nt.energy.lib.1": {
+      "text": "Mpango wa Kustahimili Tabianchi wa serikali ya CLP unaorodhesha kama hatua yake ya kwanza kuharakisha \"uzalishaji wa nishati yenye utoaji mdogo wa hewa chafu, ikiwa ni pamoja na kutoka Beetaloo Subbasin\". Waziri Kiongozi Lia Finocchiaro pia ameidhinisha mpango wa Santos wa kuchimba visima 12 katika Beetaloo Basin.",
+      "src_hash": "c5f077cc6390"
+    },
+    "nt.energy.lib.2": {
+      "text": "Serikali ya CLP iliondoa lengo la kisheria la Labor la asilimia 50 la nishati mbadala mnamo Machi 2025. Pia ilisema kwamba lengo la kupunguza utoaji wa hewa chafu kwa asilimia 43 kufikia 2030, ambalo CLP iliahidi kabla ya uchaguzi wa 2024, \"si sera ya sasa ya serikali\". Waziri wa Mazingira alisema ahadi ya kufikia sifuri halisi kufikia 2050 haijabadilika.",
+      "src_hash": "9e4f81da97cf"
+    },
+    "nt.energy.lib.3": {
+      "text": "Serikali ya CLP ilifuta sera ya Labor inayozitaka baadhi ya kampuni kubwa zinazotoa hewa chafu kuandaa mipango ya kupunguza gesi chafu. Iliunda wadhifa wa Msimamizi wa Eneo wenye mamlaka ya kupindua sheria 32 za eneo ili kuharakisha miradi yenye \"umuhimu wa kiuchumi\".",
+      "src_hash": "f9b4ca8554c1"
+    },
+    "nt.energy.lab.1": {
+      "text": "Hakuna sera ya nishati ya Chama cha Labor cha Eneo iliyotangazwa tangu uchaguzi wa Agosti 2024 iliyopatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "2e7eb9f61f93"
+    },
+    "nt.energy.grn.1": {
+      "text": "Kupiga marufuku uchimbaji wa gesi kwa njia ya fracking, kusitisha eneo la Middle Arm na kuelekeza dola bilioni 1.5 zilizotengwa kwa ajili yake kwenye nishati mbadala, pamoja na betri ya 150 MW / 600 MWh kwa gridi ya Darwin-Katherine (kampeni ya uchaguzi ya Agosti 2024).",
+      "src_hash": "631b437b859e"
+    },
+    "nt.energy.grn.2": {
+      "text": "Nishati ya jua, insulation na viyoyozi kwa nyumba zote za umma, na kuendelea kutoa kiwango cha senti 26 kwa kWh kwa wateja wa nishati ya jua waliopewa haki ya zamani hadi 2028 (kampeni ya uchaguzi ya Agosti 2024).",
+      "src_hash": "e71636d9b418"
+    },
+    "nt.energy.on.1": {
+      "text": "Hakuna sera ya One Nation Northern Territory iliyosomwa: tovuti ya chama ilikataa ufikiaji wa kiotomatiki, na chama hakina kiti chochote katika Bunge la Territory.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.housing.lib.1": {
+      "text": "Sera mpya ya serikali ya CLP ya nyumba za umma inachukua nafasi ya mpango wa kadi nyekundu, ambao chini yake wapangaji wangeweza kufukuzwa wakifikia pointi sita za demerit, kwa mfumo wa migomo mitatu. Ukiukaji mdogo wa tabia isiyo ya kijamii hupata mgomo mmoja, ukiukaji wa wastani hupata migomo miwili na ukiukaji mkubwa hupata mitatu, na pointi za demerit zilizopo hubadilishwa kuwa migomo kwa uwiano wa moja kwa moja.",
+      "src_hash": "9de0691ec7e2"
+    },
+    "nt.housing.lab.1": {
+      "text": "Hakuna sera ya makazi ya Territory Labor iliyopatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "4f4d3295b92c"
+    },
+    "nt.housing.grn.1": {
+      "text": "Jukwaa la 2026 linasema \"Makazi ni haki ya binadamu\" na linaunganisha na mpango wa makazi na ukosefu wa makazi. Ukurasa hautoi maelezo mahususi.",
+      "src_hash": "9079199cbc4a"
+    },
+    "nt.housing.on.1": {
+      "text": "Hakuna sera ya One Nation ya Northern Territory iliyosomwa: tovuti ya chama ilikataa ufikiaji wa kiotomatiki, na chama hakina kiti chochote katika Territory.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.transport.lib.1": {
+      "text": "Bajeti ya 2026-27 inajumuisha kifurushi cha $130 milioni kwa maeneo yaliyoathiriwa na majanga: Mfuko wa Kurejesha Mafuriko wa $100 milioni na Kifurushi cha Ukarabati wa Barabara wa $30.5 milioni. Grant Thornton pia linaripoti $60 milioni kwa miundombinu ya barabara ndani ya mpango wa miundombinu wa $2.7 bilioni.",
+      "src_hash": "26a1e8e7862e"
+    },
+    "nt.transport.lab.1": {
+      "text": "Hakuna sera ya usafiri ya Chama cha Labor cha Northern Territory iliyopatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "6fd39cf3821d"
+    },
+    "nt.transport.grn.1": {
+      "text": "Hakuna sera ya usafiri ya Chama cha Greens cha NT iliyopatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "127e87b7f575"
+    },
+    "nt.transport.on.1": {
+      "text": "Hakuna sera ya Chama cha One Nation cha Northern Territory iliyosomwa: tovuti ya chama hicho ilikataa ufikiaji wa kiotomatiki, na chama hakina kiti chochote katika Territory.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.budget.lib.1": {
+      "text": "Bajeti ya serikali ya CLP ya 2026-27 inatenga rekodi ya dola bilioni 1.7 kwa sheria na utaratibu, ikiwemo dola milioni 654 kwa NT Police na dola milioni 524 kwa Corrections. Pia inatoa dola milioni 250 kwa kambi za kazi huko Katherine na Darwin, dola milioni 15 za kubuni magereza mapya Darwin, na dola milioni 48 kwa miaka minne kwa maafisa 212 wa usalama wa umma wa polisi.",
+      "src_hash": "14fd856bf54c"
+    },
+    "nt.budget.lib.2": {
+      "text": "Bajeti inakadiria deni halisi la dola bilioni 12.55 mwaka 2026-27, huku deni halisi kwa kila mtu likipanda hadi dola 61,800 kutoka dola 57,500. Pia inatabiri upungufu wa uendeshaji wa dola milioni 42.0 mwaka 2026-27, kukiwa na ziada kuanzia mwaka 2027-28.",
+      "src_hash": "1bef418aed6a"
+    },
+    "nt.budget.lab.1": {
+      "text": "Jibu la Kiongozi wa Upinzani Selena Uibo kwa Bajeti ya Mei 2025 lilitaja deni halisi la dola bilioni 10.55, likipanda hadi karibu bilioni 14 kufikia mwaka 2028-29.",
+      "src_hash": "56f7ba7b6c21"
+    },
+    "nt.budget.grn.1": {
+      "text": "Hakuna sera ya Bajeti ya Chama cha Greens cha NT ya mwaka 2026 iliyopatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "b511ab00f909"
+    },
+    "nt.budget.on.1": {
+      "text": "Hakuna sera ya One Nation Northern Territory iliyosomwa: tovuti ya chama ilikataa ufikiaji wa kiotomatiki, na chama hakina kiti katika Bunge la Eneo.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.services.lib.1": {
+      "text": "Bajeti ya NT ya serikali ya CLP ya 2026-27 inatenga dola bilioni 2.62 kwa afya, ikiwemo dola milioni 18.3 kwa mwaka kwa wodi mpya ya moduli ya vitanda 32 yenye matumizi mengi katika Hospitali ya Royal Darwin, na dola milioni 10 kwa mwaka kupanua huduma za gari la wagonjwa barabarani. Pia inaweka rekodi ya dola bilioni 2.7 kwa miundombinu, ikiwemo barabara.",
+      "src_hash": "1bc961b6cf21"
+    },
+    "nt.services.lib.2": {
+      "text": "Bajeti ya 2026-27 inajumuisha rekodi ya dola bilioni 1.7 kwa sheria na utaratibu: dola milioni 654 kwa Polisi wa NT, dola milioni 524 kwa Huduma za Marekebisho na dola milioni 250 kwa huduma za haki. Pia inatoa dola milioni 48 kwa miaka minne kwa maafisa wapya 212 wa usalama wa umma wa polisi na dola milioni 15 kubuni jela mpya huko Darwin.",
+      "src_hash": "d4ebf940c8ff"
+    },
+    "nt.services.lib.3": {
+      "text": "Bajeti ya 2026-27 inapunguza ufadhili wa afya ya akili kutoka dola milioni 135 hadi dola milioni 130, na ufadhili wa huduma za ukatili wa nyumbani, wa kifamilia na wa kingono kutoka dola milioni 71 hadi dola milioni 63. Pia inapunguza ufadhili kwa kambi za mji wa Waaborijini na makazi ya vijijini kwa takriban dola milioni 5.",
+      "src_hash": "9ce3751cc73b"
+    },
+    "nt.services.lab.1": {
+      "text": "Serikali ya Shirikisho ya Labor inasema inawekeza dola milioni 24.6 katika shule ya tiba ya Chuo Kikuu cha Charles Darwin, ambayo inaanza udahili wake wa kwanza Februari ikiwa na wanafunzi 40 wanaoanza kila mwaka. Inasema kufikia 2030 shule itakuwa na wanafunzi 200 wa ndani wa tiba wakati wowote.",
+      "src_hash": "d03bb74c755d"
+    },
+    "nt.services.lab.2": {
+      "text": "Serikali ya Leba ya shirikisho inasema imemteua Ozcare kuwa mtoa huduma anayependelewa kujenga na kuendesha kituo kipya cha huduma za wazee huko Palmerston chenye vitanda angalau 120. Ardhi itatolewa na Serikali ya Eneo.",
+      "src_hash": "618be4123f55"
+    },
+    "nt.services.lab.3": {
+      "text": "Serikali ya Leba ya shirikisho inasema kliniki nane za Medicare Urgent Care tayari zimeanzishwa katika Eneo la Kaskazini mwa Australia, huku nyingine moja ikitarajiwa Darwin. Inasema kliniki hizo zimerekodi zaidi ya ziara 100,000.",
+      "src_hash": "0430e458d1e1"
+    },
+    "nt.services.grn.1": {
+      "text": "Jukwaa la 2026 linataja mpango wa kurudisha huduma za ambulansi mikononi mwa serikali na kuziondoa kwenye umiliki wa binafsi, pamoja na mpango wa malezi ya watoto kushughulikia upungufu wa huduma hizo. Linaorodhesha \"watoto kufungiwa\" miongoni mwa mapambano yajayo, bila maelezo mahususi kuhusu haki ya vijana.",
+      "src_hash": "9060dd74c572"
+    },
+    "nt.services.on.1": {
+      "text": "Sera yoyote ya One Nation ya Eneo la Kaskazini haikusomwa: tovuti ya chama ilikataa ufikiaji wa kiotomatiki, na chama hakina kiti chochote katika Bunge la Eneo.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.other.lib.1": {
+      "text": "Serikali ya CLP ilifuta mchakato wa mapitio ya hoja za msingi ulioruhusu jamii kupinga maamuzi kuhusu miradi ya petroli na leseni za maji. Mwaka 2025 iliunda wadhifa wa msimamizi wa eneo wenye mamlaka ya kubatilisha sheria 32 za eneo ili kuharakisha miradi ya \"umuhimu wa kiuchumi\". Mpango wake wa Kustahimili Tabianchi unaorodhesha kuharakisha uzalishaji wa nishati yenye uzalishaji mdogo wa hewa chafu, ikiwemo kutoka Beetaloo Subbasin, kama hatua yake ya kwanza.",
+      "src_hash": "253474a5bf89"
+    },
+    "nt.other.lib.2": {
+      "text": "Serikali ya CLP ilishusha umri wa kuwajibika kwa makosa ya jinai hadi miaka 10, ikarejesha vifuniko vya kofia vya kuzuia kutema mate katika vituo vya kuwazuia vijana, na ikapanua hukumu za lazima. Pia ilianzisha mageuzi ya dhamana yaitwayo \"Sheria ya Declan\".",
+      "src_hash": "9d68151f3ce2"
+    },
+    "nt.other.lab.1": {
+      "text": "Kundi la wabunge wa Labor liliongezeka kutoka 4 hadi 6 kupitia chaguzi mbili ndogo za marudio za 2026, Nightcliff (7 Machi) na Mulka (Septemba).",
+      "src_hash": "e8d96a16abc3"
+    },
+    "nt.other.grn.1": {
+      "text": "Jukwaa linaorodhesha Mkataba na usemaji wa ukweli, pamoja na mpango wa \"Nchi Yenye Afya, Asili Inayostawi\". The Greens walipoteza kiti chao pekee, Nightcliff, kwa Labor katika uchaguzi mdogo wa marudio wa 7 Machi 2026.",
+      "src_hash": "724a5cb1dc93"
+    },
+    "nt.other.on.1": {
+      "text": "Mpango wa shirikisho wa One Nation ungepunguza uhamiaji kwa nafasi 750,000 ndani ya miaka mitatu, hasa kutoka kwa wenye viza za muda na wasio raia wanaokaa nchini baada ya viza zao kuisha. Pauline Hanson anasema uhamiaji halisi wa nje ya nchi ungekuwa hasi katika miaka mitatu hiyo, na kikomo cha 130,000 kwa mwaka baada ya hapo.",
+      "src_hash": "a493a91387e8"
+    },
+    "nt.other.on.2": {
+      "text": "Mpango wa shirikisho ungepunguza nafasi za wanafunzi wa kimataifa kutoka 590,000 hadi 350,000, na viza za familia za wahamiaji wenye ujuzi zingepunguzwa hadi sifuri. Mipango ya wafanyakazi wa msimu, ikiwa ni pamoja na wasafiri wa likizo ya kazi (working holiday makers) na mpango wa PALM, ingebaki.",
+      "src_hash": "9dee1c380922"
+    },
+    "nt.other.on.3": {
+      "text": "Sera ya shirikisho ya One Nation ingewapa waliokaa nchini kupita muda wa viza miezi mitatu ya kuondoka, vinginevyo wangekabiliwa na marufuku ya maisha yote. Pia ingesimamisha uhamiaji kutoka nchi zilizopewa hadhi ya \"usisafiri\" na kukomesha msaada wa kisheria unaofadhiliwa na walipa kodi kwa rufaa za viza.",
+      "src_hash": "639260040c32"
+    },
+    "nt.polls.1": {
+      "text": "Hakuna kura ya maoni ya nia ya kupiga kura ya Northern Territory tangu uchaguzi wa Agosti 2024 iliyopatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "f04ba7ec0fed"
+    },
+    "nt.polls.2": {
+      "text": "Uchaguzi mdogo wa Nightcliff, 7 Machi 2026, baada ya mbunge wa Greens Kat McNamara kujiuzulu kwa sababu za kiafya: Ed Smelt wa Labor alishinda, akipata 28.6% ya kura za kwanza na 51.6% baada ya kura za upendeleo, dhidi ya kiongozi wa Greens Suki Dorras-Walker aliyepata 33.9% ya kura za kwanza. Labor ilinyakua kiti hicho kutoka kwa Greens.",
+      "src_hash": "b23d92363858"
+    },
+    "nt.polls.3": {
+      "text": "Uchaguzi mdogo wa Mulka, Septemba 2026, baada ya mbunge huru Yingiya Mark Guyula kujiuzulu: Yiwarr McGrath wa Labor alishinda kwa takriban 77% ya kura dhidi ya mgombea huru. CLP haikusimamisha mgombea. Idadi ya waliopiga kura ilikuwa 38.0%.",
+      "src_hash": "200ab96100fa"
+    },
+    "nt.polls.4": {
+      "text": "Viti katika Bunge la Kutunga Sheria lenye viti 25: CLP 17, Labor 6, wagombea huru 2, Greens 0, One Nation 0.",
+      "src_hash": "728e162839e2"
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "strings": {
+    "title": {
+      "text": "Bầu cử Lãnh thổ Phía Bắc 2028: So sánh chính sách của các đảng",
+      "src_hash": "77deb0f4d134"
+    },
+    "sub": {
+      "text": "Đảng Tự do Quốc gia (Country Liberals), Lao động, Xanh, One Nation. Những việc mỗi đảng đã làm hoặc đề xuất kể từ cuộc bầu cử tháng 8 năm 2024. Mỗi nội dung đều có nguồn được đánh số; “không tìm thấy” nghĩa là các nguồn đã đọc không nêu nội dung đó. Cập nhật lần cuối ngày 15 tháng 12 năm 2026.",
+      "src_hash": "5d5e03abbbb1"
+    },
+    "notice": {
+      "text": "Đảng Tự do Quốc gia (Country Liberal Party) đã cầm quyền tại Lãnh thổ kể từ cuộc bầu cử ngày 24 tháng 8 năm 2024. Các mục của đảng này là quyết định của chính phủ và các biện pháp trong Ngân sách; các mục của các đảng khác là đề xuất và có thể thay đổi trước cuộc bầu cử tiếp theo. Một số mục của Đảng Xanh có từ chiến dịch năm 2024 và được đánh dấu là đã nói trước bầu cử. Đảng Lao động của Lãnh thổ đã công bố ít chính sách có thể đọc được, và trang web của One Nation từ chối truy cập tự động, nên các cột đó phần lớn còn trống.",
+      "src_hash": "f4f9828ba051"
+    },
+    "cdLabel": {
+      "text": "Đếm ngược đến ngày bỏ phiếu, thứ Bảy 26 tháng 8 năm 2028 (8:00 sáng ACST, ngày giả định)",
+      "src_hash": "4c31f8059ab6"
+    },
+    "termLine": {
+      "text": "Nhiệm kỳ: từ ngày 24 tháng 8 năm 2024 đến ngày 26 tháng 8 năm 2028 (giả định). Đã trôi qua {p}%.",
+      "src_hash": "2a359bfc5322"
+    },
+    "polled": {
+      "text": "Ngày bầu cử đã đến hoặc đã qua. Hãy xem kết quả trên trang của Ủy ban Bầu cử Lãnh thổ Bắc Úc.",
+      "src_hash": "a76156d06f2b"
+    },
+    "noteB": {
+      "text": "Các con số ngân sách lấy từ bản tóm tắt của Grant Thornton và một thông cáo của chính phủ do Mirage News đăng lại, vì các tài liệu ngân sách từ chối truy cập tự động. Các tuyên bố về chi phí hoặc tác động được hiển thị như là tuyên bố của đảng đó. Trang nền tảng năm 2026 của Đảng Xanh không ghi ngày tháng và có ít chi tiết cụ thể. Không tìm thấy cuộc thăm dò ý định bỏ phiếu nào tại Lãnh thổ Bắc Úc; thay vào đó hiển thị kết quả các cuộc bầu cử phụ.",
+      "src_hash": "6a0eddce3eec"
+    },
+    "pn_lab": {
+      "text": "Đảng Lao động Lãnh thổ",
+      "src_hash": "cf4af664491c"
+    },
+    "pn_lib": {
+      "text": "Country Liberal Party",
+      "src_hash": "0c119a63f902"
+    },
+    "pn_grn": {
+      "text": "NT Greens",
+      "src_hash": "7a079d6011b8"
+    },
+    "pn_on": {
+      "text": "One Nation (Northern Territory)",
+      "src_hash": "8667a24268ef"
+    },
+    "pd_lab": {
+      "text": "Đối lập. Lãnh đạo Selena Uibo; phó lãnh đạo Ed Smelt",
+      "src_hash": "c15d8f3e4dc8"
+    },
+    "pd_lib": {
+      "text": "Cầm quyền từ tháng 8 năm 2024. Thủ hiến Lia Finocchiaro",
+      "src_hash": "d80022579f29"
+    },
+    "pd_grn": {
+      "text": "Không có ghế trong Hội đồng Lập pháp kể từ cuộc bầu cử phụ Nightcliff ngày 7 tháng 3 năm 2026",
+      "src_hash": "5bebcd06995a"
+    },
+    "pd_on": {
+      "text": "Không có ghế trong Hội đồng Lập pháp",
+      "src_hash": "54777f27915d"
+    },
+    "ctx": {
+      "text": "Cuộc bầu cử Lãnh thổ Bắc Úc gần nhất được tổ chức vào ngày 24 tháng 8 năm 2024{1}. Các cuộc bầu cử được tổ chức vào thứ Bảy thứ tư của tháng Tám trong năm thứ tư sau lần bầu cử trước, vì vậy cuộc bầu cử tiếp theo dự kiến diễn ra vào ngày 26 tháng 8 năm 2028{2}. Ngày này là giả định, chưa được công bố; hãy xác nhận trên trang web của Northern Territory Electoral Commission.",
+      "src_hash": "813bebf3440c"
+    }
+  },
+  "bullets": {
+    "nt.energy.lib.1": {
+      "text": "Kế hoạch Ứng phó Khí hậu của chính phủ CLP liệt kê hành động đầu tiên là đẩy nhanh \"sản xuất năng lượng phát thải thấp, bao gồm từ Tiểu bồn địa Beetaloo\". Thủ hiến Lia Finocchiaro cũng đã phê duyệt kế hoạch của Santos khoan 12 giếng tại Bồn địa Beetaloo.",
+      "src_hash": "c5f077cc6390"
+    },
+    "nt.energy.lib.2": {
+      "text": "Chính phủ CLP đã bỏ mục tiêu 50% năng lượng tái tạo theo luật do Lao động đặt ra vào tháng 3 năm 2025. Chính phủ cũng nói mục tiêu giảm 43% phát thải vào năm 2030, mà CLP cam kết trước cuộc bầu cử năm 2024, \"không phải là chính sách hiện hành của chính phủ\". Bộ trưởng Môi trường cho biết cam kết đạt phát thải ròng bằng 0 vào năm 2050 không thay đổi.",
+      "src_hash": "9e4f81da97cf"
+    },
+    "nt.energy.lib.3": {
+      "text": "Chính phủ CLP đã hủy chính sách của Lao động yêu cầu một số đơn vị phát thải lớn xây dựng kế hoạch giảm phát thải khí nhà kính. Chính phủ cũng lập vị trí Điều phối viên Lãnh thổ, có thẩm quyền ghi đè 32 luật của lãnh thổ để đẩy nhanh các dự án có \"ý nghĩa kinh tế\".",
+      "src_hash": "f9b4ca8554c1"
+    },
+    "nt.energy.lab.1": {
+      "text": "Không tìm thấy chính sách năng lượng nào của Lao động Lãnh thổ được công bố kể từ cuộc bầu cử tháng 8 năm 2024 trong các nguồn đã đọc.",
+      "src_hash": "2e7eb9f61f93"
+    },
+    "nt.energy.grn.1": {
+      "text": "Cấm khai thác khí đá phiến (fracking), dừng khu Middle Arm và chuyển 1,5 tỷ đô la đã dành cho khu này sang năng lượng tái tạo, cùng với một hệ thống pin 150 MW / 600 MWh cho lưới điện Darwin-Katherine (chiến dịch bầu cử tháng 8 năm 2024).",
+      "src_hash": "631b437b859e"
+    },
+    "nt.energy.grn.2": {
+      "text": "Lắp điện mặt trời, cách nhiệt và điều hòa không khí cho toàn bộ nhà ở công cộng, đồng thời giữ mức giá mua điện 26 xu mỗi kWh cho khách hàng lắp điện mặt trời theo diện được bảo lưu đến năm 2028 (chiến dịch bầu cử tháng 8 năm 2024).",
+      "src_hash": "e71636d9b418"
+    },
+    "nt.energy.on.1": {
+      "text": "Không có chính sách nào của One Nation Northern Territory được đọc: trang web của đảng từ chối truy cập tự động, và đảng này không có ghế nào tại Lãnh thổ.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.housing.lib.1": {
+      "text": "Chính phủ CLP ban hành chính sách nhà ở công cộng mới, thay thế chế độ \"thẻ đỏ\" vốn cho phép trục xuất người thuê khi họ đạt sáu điểm vi phạm, bằng hệ thống \"ba gạch\". Vi phạm hành vi phản xã hội nhỏ bị tính một gạch, vi phạm mức trung bình hai gạch và vi phạm nghiêm trọng ba gạch; số điểm vi phạm hiện có được quy đổi thành gạch theo tỷ lệ một đổi một.",
+      "src_hash": "9de0691ec7e2"
+    },
+    "nt.housing.lab.1": {
+      "text": "Không tìm thấy chính sách nhà ở nào của Đảng Lao động Lãnh thổ trong các nguồn đã đọc.",
+      "src_hash": "4f4d3295b92c"
+    },
+    "nt.housing.grn.1": {
+      "text": "Cương lĩnh năm 2026 viết rằng \"Nhà ở là quyền con người\" và có liên kết tới một kế hoạch về nhà ở và tình trạng vô gia cư. Trang này không đưa ra chi tiết cụ thể nào.",
+      "src_hash": "9079199cbc4a"
+    },
+    "nt.housing.on.1": {
+      "text": "Không đọc được chính sách nào của One Nation Lãnh thổ Bắc: trang web của đảng từ chối truy cập tự động, và đảng không có ghế nào tại Lãnh thổ.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.transport.lib.1": {
+      "text": "Ngân sách 2026-27 bao gồm gói 130 triệu đô la cho các khu vực bị thiên tai: Quỹ Phục hồi Lũ lụt 100 triệu đô la và Gói Sửa chữa Đường bộ 30,5 triệu đô la. Grant Thornton cũng báo cáo 60 triệu đô la cho hạ tầng đường bộ trong chương trình hạ tầng 2,7 tỷ đô la.",
+      "src_hash": "26a1e8e7862e"
+    },
+    "nt.transport.lab.1": {
+      "text": "Không tìm thấy chính sách giao thông vận tải nào của Đảng Lao động Lãnh thổ Bắc Úc trong các nguồn đã đọc.",
+      "src_hash": "6fd39cf3821d"
+    },
+    "nt.transport.grn.1": {
+      "text": "Không tìm thấy chính sách giao thông vận tải nào của Đảng Xanh Lãnh thổ Bắc Úc trong các nguồn đã đọc.",
+      "src_hash": "127e87b7f575"
+    },
+    "nt.transport.on.1": {
+      "text": "Không đọc được chính sách nào của Một Dân Tộc tại Lãnh thổ Bắc Úc: trang web của đảng từ chối truy cập tự động, và đảng này không có ghế nào tại Lãnh thổ.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.budget.lib.1": {
+      "text": "Ngân sách 2026-27 của chính phủ CLP phân bổ kỷ lục 1,7 tỷ đô la cho pháp luật và trật tự, bao gồm 654 triệu đô la cho Cảnh sát NT và 524 triệu đô la cho Cải huấn. Ngân sách cũng dành 250 triệu đô la cho các trại lao động tại Katherine và Darwin, 15 triệu đô la để thiết kế nhà tù mới tại Darwin, và 48 triệu đô la trong bốn năm cho 212 nhân viên cảnh sát an toàn công cộng.",
+      "src_hash": "14fd856bf54c"
+    },
+    "nt.budget.lib.2": {
+      "text": "Ngân sách dự kiến nợ ròng 12,55 tỷ đô la trong năm tài chính 2026-27, với nợ ròng bình quân đầu người tăng lên 61.800 đô la từ mức 57.500 đô la. Ngân sách cũng dự báo thâm hụt hoạt động 42,0 triệu đô la trong năm tài chính 2026-27, và thặng dư từ năm 2027-28.",
+      "src_hash": "1bef418aed6a"
+    },
+    "nt.budget.lab.1": {
+      "text": "Bài phản hồi của Lãnh đạo phe đối lập Selena Uibo đối với Ngân sách tháng 5 năm 2025 nêu nợ ròng là 10,55 tỷ đô la, tăng lên gần 14 tỷ đô la vào năm 2028-29.",
+      "src_hash": "56f7ba7b6c21"
+    },
+    "nt.budget.grn.1": {
+      "text": "Không tìm thấy chính sách Ngân sách năm 2026 của Đảng Xanh Lãnh thổ phía Bắc trong các nguồn đã đọc.",
+      "src_hash": "b511ab00f909"
+    },
+    "nt.budget.on.1": {
+      "text": "Không đọc được chính sách nào của One Nation Lãnh thổ phía Bắc: trang web của đảng từ chối truy cập tự động, và đảng không có ghế nào tại Lãnh thổ.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.services.lib.1": {
+      "text": "Ngân sách NT 2026-27 của chính phủ CLP phân bổ 2,62 tỷ đô la cho y tế, trong đó có 18,3 triệu đô la mỗi năm cho một khu nội trú mô-đun đa năng mới 32 giường tại Bệnh viện Hoàng gia Darwin và 10 triệu đô la mỗi năm để mở rộng dịch vụ xe cứu thương đường bộ. Ngân sách cũng đặt mức kỷ lục 2,7 tỷ đô la cho hạ tầng, bao gồm đường bộ.",
+      "src_hash": "1bc961b6cf21"
+    },
+    "nt.services.lib.2": {
+      "text": "Ngân sách 2026-27 bao gồm mức kỷ lục 1,7 tỷ đô la cho pháp luật và trật tự: 654 triệu đô la cho Cảnh sát NT, 524 triệu đô la cho Cải huấn và 250 triệu đô la cho các dịch vụ tư pháp. Ngân sách cũng cung cấp 48 triệu đô la trong bốn năm cho 212 nhân viên an toàn công cộng cảnh sát mới và 15 triệu đô la để thiết kế các nhà tù mới tại Darwin.",
+      "src_hash": "d4ebf940c8ff"
+    },
+    "nt.services.lib.3": {
+      "text": "Ngân sách 2026-27 giảm kinh phí sức khỏe tâm thần từ 135 triệu đô la xuống 130 triệu đô la, và kinh phí các dịch vụ về bạo lực gia đình, bạo lực trong gia đình và bạo lực tình dục từ 71 triệu đô la xuống 63 triệu đô la. Ngân sách cũng cắt khoảng 5 triệu đô la kinh phí cho các trại thị trấn và vùng cư trú (homelands) của thổ dân.",
+      "src_hash": "9ce3751cc73b"
+    },
+    "nt.services.lab.1": {
+      "text": "Chính phủ Lao động liên bang cho biết họ đang đầu tư 24,6 triệu đô la vào trường y khoa của Đại học Charles Darwin, trường này bắt đầu đợt tuyển sinh đầu tiên vào tháng Hai với 40 sinh viên nhập học mỗi năm. Chính phủ cho biết đến năm 2030 trường sẽ có 200 sinh viên y khoa trong nước theo học tại một thời điểm.",
+      "src_hash": "d03bb74c755d"
+    },
+    "nt.services.lab.2": {
+      "text": "Chính phủ Lao động liên bang cho biết đã chọn Ozcare làm nhà cung cấp ưu tiên để xây dựng và vận hành một cơ sở chăm sóc người cao tuổi mới tại Palmerston, với ít nhất 120 giường. Đất sẽ do Chính phủ Lãnh thổ cung cấp.",
+      "src_hash": "618be4123f55"
+    },
+    "nt.services.lab.3": {
+      "text": "Chính phủ Lao động liên bang cho biết tám Phòng khám Chăm sóc Khẩn cấp Medicare đã được triển khai tại Lãnh thổ Phía Bắc, và một phòng khám nữa ở Darwin đang được triển khai. Chính phủ cho biết các phòng khám này đã ghi nhận hơn 100.000 lượt khám.",
+      "src_hash": "0430e458d1e1"
+    },
+    "nt.services.grn.1": {
+      "text": "Nền tảng năm 2026 đề cập kế hoạch đưa dịch vụ xe cứu thương trở lại khu vực công và một kế hoạch chăm sóc trẻ em nhằm giải quyết tình trạng thiếu hụt, đồng thời liệt kê \"trẻ em bị giam giữ\" trong số những cuộc đấu tranh phía trước, nhưng không có chi tiết cụ thể về tư pháp thanh thiếu niên.",
+      "src_hash": "9060dd74c572"
+    },
+    "nt.services.on.1": {
+      "text": "Không đọc được chính sách nào của One Nation Lãnh thổ Phía Bắc: trang web của đảng từ chối truy cập tự động, và đảng không có ghế nào tại Lãnh thổ.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.other.lib.1": {
+      "text": "Chính phủ CLP đã bãi bỏ quy trình thẩm định về giá trị (merits review), vốn cho phép cộng đồng phản đối các quyết định cấp phép dự án dầu khí và giấy phép nước. Năm 2025, chính phủ này lập chức vụ điều phối viên lãnh thổ, có quyền ghi đè lên 32 đạo luật của lãnh thổ để đẩy nhanh các dự án có \"ý nghĩa kinh tế\". Kế hoạch Khả năng chống chịu với khí hậu của đảng này xếp việc đẩy nhanh sản xuất năng lượng phát thải thấp, bao gồm từ Tiểu lưu vực Beetaloo, là hành động đầu tiên.",
+      "src_hash": "253474a5bf89"
+    },
+    "nt.other.lib.2": {
+      "text": "Chính phủ CLP đã hạ độ tuổi chịu trách nhiệm hình sự xuống 10, tái áp dụng việc trùm đầu bằng túi lưới (spit hood) trong trại giam thanh thiếu niên và mở rộng các bản án bắt buộc. Chính phủ cũng đưa ra các cải cách về tại ngoại mang tên \"Luật Declan\".",
+      "src_hash": "9d68151f3ce2"
+    },
+    "nt.other.lab.1": {
+      "text": "Nhóm nghị sĩ của Đảng Lao động tăng từ 4 lên 6 nghị sĩ thông qua hai cuộc bầu cử phụ năm 2026 ở Nightcliff (ngày 7 tháng 3) và Mulka (tháng 9).",
+      "src_hash": "e8d96a16abc3"
+    },
+    "nt.other.grn.1": {
+      "text": "Cương lĩnh nêu việc Hiệp ước và nói lên sự thật, cùng kế hoạch \"Đất nước lành mạnh, thiên nhiên phát triển\". Đảng Xanh đã mất ghế duy nhất của mình, Nightcliff, vào tay Đảng Lao động trong cuộc bầu cử phụ ngày 7 tháng 3 năm 2026.",
+      "src_hash": "724a5cb1dc93"
+    },
+    "nt.other.on.1": {
+      "text": "Kế hoạch liên bang của One Nation sẽ cắt giảm 750.000 suất nhập cư trong ba năm, chủ yếu từ những người có thị thực tạm thời và người không phải công dân ở quá hạn thị thực. Pauline Hanson nói rằng di cư thuần từ nước ngoài sẽ là số âm trong ba năm đó, sau đó có mức trần 130.000 người mỗi năm.",
+      "src_hash": "a493a91387e8"
+    },
+    "nt.other.on.2": {
+      "text": "Kế hoạch liên bang sẽ cắt giảm suất du học sinh quốc tế từ 590.000 xuống còn 350.000, và thị thực cho gia đình của người di cư có tay nghề sẽ bị cắt về không. Các chương trình lao động thời vụ, bao gồm Working Holiday và chương trình PALM, sẽ được giữ lại.",
+      "src_hash": "9dee1c380922"
+    },
+    "nt.other.on.3": {
+      "text": "Chính sách liên bang của One Nation sẽ cho những người ở quá hạn thị thực ba tháng để rời đi, nếu không sẽ phải đối mặt với lệnh cấm vĩnh viễn. Chính sách này cũng sẽ tạm dừng di cư từ các quốc gia được xếp hạng \"không nên đi du lịch\" và chấm dứt trợ giúp pháp lý do ngân sách nhà nước tài trợ cho các kháng cáo thị thực.",
+      "src_hash": "639260040c32"
+    },
+    "nt.polls.1": {
+      "text": "Không tìm thấy cuộc thăm dò ý định bỏ phiếu nào ở Lãnh thổ Bắc Úc kể từ cuộc bầu cử tháng 8 năm 2024 trong các nguồn đã đọc.",
+      "src_hash": "f04ba7ec0fed"
+    },
+    "nt.polls.2": {
+      "text": "Cuộc bầu cử phụ vào Hội đồng Nightcliff ngày 7 tháng 3 năm 2026, sau khi nghị sĩ Đảng Xanh Kat McNamara từ chức vì lý do sức khỏe: Ed Smelt của Đảng Lao động đã thắng, với 28,6% số phiếu ưu tiên đầu tiên và 51,6% sau khi chuyển phiếu ưu tiên, so với 33,9% số phiếu ưu tiên đầu tiên của lãnh đạo Đảng Xanh Suki Dorras-Walker. Đảng Lao động đã giành ghế này từ Đảng Xanh.",
+      "src_hash": "b23d92363858"
+    },
+    "nt.polls.3": {
+      "text": "Cuộc bầu cử phụ Mulka vào tháng 9 năm 2026, sau khi nghị sĩ độc lập Yingiya Mark Guyula từ chức: Yiwarr McGrath của Đảng Lao động đã thắng với khoảng 77% số phiếu, đối đầu một ứng viên độc lập. Đảng CLP không tranh cử. Tỷ lệ tham gia bỏ phiếu là 38,0%.",
+      "src_hash": "200ab96100fa"
+    },
+    "nt.polls.4": {
+      "text": "Số ghế trong Hội đồng Lập pháp gồm 25 ghế: CLP 17, Đảng Lao động 6, độc lập 2, Đảng Xanh 0, One Nation 0.",
+      "src_hash": "728e162839e2"
+    }
+  }
+}
