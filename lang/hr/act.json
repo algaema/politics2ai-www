@@ -1,0 +1,214 @@
+{
+  "strings": {
+    "title": {
+      "text": "Izbori u ACT-u 2028.: usporedba programa stranaka",
+      "src_hash": "cca53f02030f"
+    },
+    "sub": {
+      "text": "Labor, Liberal, Greens, One Nation. Što je svaka stranka učinila ili predložila od izbora u listopadu 2024. Svaka tvrdnja ima numerirani izvor; „nije pronađeno“ znači da pročitani izvori to ne navode. Zadnje ažuriranje: 15. prosinca 2026.",
+      "src_hash": "09ce2ab9739e"
+    },
+    "notice": {
+      "text": "Labor vlada ACT-om od izbora 19. listopada 2024. Njegovi unosi su odluke vlade i mjere proračuna, a unosi ostalih stranaka su prijedlozi i mogu se promijeniti prije sljedećih izbora. Četiri nezavisna zastupnika nisu obuhvaćena. One Nation nema mjesto u ACT-u, platformu ni registraciju, pa je njegov stupac prazan, a liberali još nisu objavili cjelovit skup programa.",
+      "src_hash": "120580d5c259"
+    },
+    "cdLabel": {
+      "text": "Odbrojavanje do dana glasovanja, subota, 21. listopada 2028. (8:00 AEDT)",
+      "src_hash": "558a3885fbfa"
+    },
+    "termLine": {
+      "text": "Mandat: 19. listopada 2024. do 21. listopada 2028. Proteklo je {p}%.",
+      "src_hash": "ed0610407c7f"
+    },
+    "polled": {
+      "text": "Dan izbora je nastupio ili je prošao. Rezultate provjerite na Elections ACT.",
+      "src_hash": "ca8d9e4767f7"
+    },
+    "noteB": {
+      "text": "Stavke Laburista o proračunu preuzete su iz dokumenta Trezora Budget at a Glance, koji ne navodi datum; proračun je predstavljen 10. lipnja 2026. Tvrdnje o troškovima ili učincima prikazane su kao tvrdnje te stranke. Jedino pronađeno anketno istraživanje za ACT je prvo istraživanje agencije DemosAU, iz srpnja 2026.",
+      "src_hash": "eb36795205c8"
+    },
+    "pn_lab": {
+      "text": "ACT Laburisti",
+      "src_hash": "2e2902a2980f"
+    },
+    "pn_lib": {
+      "text": "Canberra Liberals",
+      "src_hash": "0db56122978b"
+    },
+    "pn_grn": {
+      "text": "ACT Greens",
+      "src_hash": "dd98c8617982"
+    },
+    "pn_on": {
+      "text": "One Nation (ACT)",
+      "src_hash": "e44592024b80"
+    },
+    "pd_lab": {
+      "text": "Na vlasti. Glavni ministar Andrew Barr",
+      "src_hash": "c582fe197635"
+    },
+    "pd_lib": {
+      "text": "Oporba. Vođa Mark Parton; zamjenica Deborah Morris",
+      "src_hash": "21e924afa19f"
+    },
+    "pd_grn": {
+      "text": "Vođa Jo Clay (od 30. lipnja 2026.); zamjenik Andrew Braddock",
+      "src_hash": "654c5f0bdc28"
+    },
+    "pd_on": {
+      "text": "Nema mjesta, platforme ni registracije u ACT-u",
+      "src_hash": "debe97a0c496"
+    },
+    "ctx": {
+      "text": "Posljednji izbori u ACT-u održani su 19. listopada 2024.{1}. Elections ACT navodi da mandat sadašnjih članova završava 21. listopada 2028.{2}.",
+      "src_hash": "6c4d668dadfe"
+    }
+  },
+  "bullets": {
+    "act.energy.lab.1": {
+      "text": "Proračun za 2026.-27. (10. lipnja 2026.) podiže gornju granicu kredita za program Sustainable Household Scheme na 20.000 $ za sve proizvode za nove sudionike od 1. srpnja 2026. i dodaje električne teretne bicikle. Nastavlja program Renters' Home Energy Program i program Home Energy Support Program, financira zamjenu plinskih peći u školama električnim uređajima s reverzibilnim ciklusom (reverse-cycle) i financira Centar izvrsnosti za električna vozila pri TAFE-u uz Clean Energy Fund.",
+      "src_hash": "f2f6bf3e2461"
+    },
+    "act.energy.lab.2": {
+      "text": "Proračun ponavlja predanost Vlade cilju neto nula emisija do 2045.",
+      "src_hash": "5c40cc3a42c5"
+    },
+    "act.energy.lib.1": {
+      "text": "Voditelj Canberra Liberalsa Mark Parton kritizirao je planiranje postupnog ukidanja plina u Vladi ACT-a, rekavši da ono nije riješilo pitanje troškova elektrifikacije za kućanstva, poduzeća i stambene komplekse. Rekao je da ministar nije dao nikakvo jamstvo da će kućanstva i poduzeća biti nadoknađena za te troškove.",
+      "src_hash": "ffeb5e6ac39d"
+    },
+    "act.energy.lib.2": {
+      "text": "Parton kaže da vladino izvješće o budućim propisima za uređaje navodi kako će se druga faza savjetovanja održati „u narednim godinama“, bez navedenog roka. Kaže da će Liberalsi nastaviti pratiti troškove i učinke prijelaza s plina.",
+      "src_hash": "6e4c0c26ce46"
+    },
+    "act.energy.grn.1": {
+      "text": "Pri podnošenju ostavke s mjesta vođe u travnju 2026. Shane Rattenbury je kao postignuća Zelenih u vlasti istaknuo ukidanje plina, 100-postotnu obnovljivu električnu energiju i sve veću upotrebu električnih vozila.",
+      "src_hash": "1285735cb666"
+    },
+    "act.energy.on.1": {
+      "text": "One Nation nema politike, kandidate ni registraciju u ACT-u te nema mjesta u ACT-u.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.housing.lab.1": {
+      "text": "Proračun za 2026.-27. ulaže 770 milijuna dolara u nove i proširene stambene inicijative, uključujući više od 360 milijuna dolara za 450 dodatnih stanova u javnom stanovanju, u sklopu cilja od 13.200 domova javnog stanovanja do 2030. i 30.000 dodatnih domova omogućenih do 2030. Kupci prve nekretnine i ispunjavajući uvjete umirovljenici više ne plaćaju porez na promet nekretnina.",
+      "src_hash": "2a79c53ddb4b"
+    },
+    "act.housing.lab.2": {
+      "text": "Proračun prepolovljuje naknadu za promjenu namjene zemljišta (Lease Variation Charge) za ispunjavajuće projekte srednjeg segmenta (missing-middle), financira katalog nacrta \"Canberra House\" (Pattern Book) u iznosu od 1 milijun dolara te osigurava više od 180 milijuna dolara za popravke stanova javnog stanovanja, uključujući preuzimanje radova u vlastitu organizaciju.",
+      "src_hash": "6a7c1b9193be"
+    },
+    "act.housing.lib.1": {
+      "text": "Canberra Liberali tvrde da izvješće ACT-ova pravobranitelja „Falling through the gaps” potvrđuje propuste laburističke vlade u upravljanju popravcima javnih stanova. Vođa Mark Parton kaže da su stanari mjesecima, ponekad i godinama, čekali osnovno održavanje.",
+      "src_hash": "38db78a08f87"
+    },
+    "act.housing.lib.2": {
+      "text": "Canberra Liberali pozivaju vladu da odmah provede sve preporuke pravobranitelja i riješi zaostatak u održavanju. Sjenska ministrica za socijalno stanovanje i beskućništvo Chiaka Barry kaže da se Residential Tenancies Act jednako primjenjuje na privatne stanodavce i vladu ACT-a.",
+      "src_hash": "6680dd25c4f6"
+    },
+    "act.housing.grn.1": {
+      "text": "Zeleni kažu da je zahtjev vlade ACT-a za 5% javnih stanova u Thoroughbred Parku ispod cilja od 10% koji su oni predložili, iako to nazivaju korakom u dobrom smjeru. Navode više od 3.600 kućanstava na listi čekanja za javne stanove.",
+      "src_hash": "564af1f229d5"
+    },
+    "act.housing.on.1": {
+      "text": "One Nation nema politike, kandidate ni registraciju u ACT-u te nema nijedno mjesto u ACT-u.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.transport.lab.1": {
+      "text": "Dana 23. siječnja 2026. Vlada je objavila da je položena prva tračnica za 2A fazu lake tračničke linije (od City do Commonwealth Parka), a rad se očekuje prema planu za 2028. Proračunom se financira nastavak izgradnje produženja od Cityja do Wodena, smanjuje mjesečna gornja granica cijene karata za studente visokih učilišta i izdvaja 25 milijuna dolara za željezničku vezu Canberra–Sydney.",
+      "src_hash": "02c8c56d54d6"
+    },
+    "act.transport.lib.1": {
+      "text": "Canberra Liberals predlažu namjenske autobusne trake od Cityja do Wodena, koje bi bile dovršene do kraja 2027., umjesto 2B faze lake tračničke linije. Kažu da bi i dalje poštovali potpisani ugovor za 2A fazu od Alinga Streeta do Commonwealth Parka.",
+      "src_hash": "5c89e163a37c"
+    },
+    "act.transport.lib.2": {
+      "text": "Canberra Liberals kažu da bi 2B faza mogla koštati više od 5 milijardi dolara. Vlada ACT-a nije objavila trošak projekta, navodeći da se on ne može potvrditi dok su u tijeku planiranje, pregovori o ugovorima i odobrenja.",
+      "src_hash": "d22d50ed1440"
+    },
+    "act.transport.lib.3": {
+      "text": "Canberra Liberals tvrde da će se u sljedećem desetljeću trebati 500 novih autobusa te da bi se električni autobusi mogli sastavljati lokalno. Vođa stranke Elizabeth Lee opisuje politiku kao paket vrijedan 450 milijuna dolara koji ovisi o drugim čimbenicima i kaže da bi prošla postupak procjene troškova ACT Treasury.",
+      "src_hash": "943f24389458"
+    },
+    "act.transport.grn.1": {
+      "text": "U svom odgovoru na proračun (12. lipnja 2026.) Zeleni su izjavili da se sljedeća faza lake željeznice odgađa na 2029./30., da Woden neće biti dosegnut do druge polovice sljedećeg desetljeća te da nema planiranja za 3. fazu do Belconnena. Zalažu se za besplatan javni prijevoz za nositelje povlaštenih kartica i studente.",
+      "src_hash": "0a357b2b8770"
+    },
+    "act.transport.on.1": {
+      "text": "Pauline Hanson's One Nation nema politike, kandidate ni registraciju u ACT-u te nema mandat u ACT-u.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.budget.lab.1": {
+      "text": "Proračun za 2026./27. (10. lipnja 2026., blagajnik Chris Steel) procjenjuje manjak od 323,4 milijuna dolara u 2026./27., koji će se poboljšati do viška od 244,2 milijuna dolara do 2028./29. Prilagođava program infrastrukture održivosti, uspostavlja Fond za restrukturiranje i ograničava vanjske izvođače.",
+      "src_hash": "cdaf7d59dcd7"
+    },
+    "act.budget.lib.1": {
+      "text": "Kanberski liberali kažu da bi uveli Povelju o odgovornosti za proračun. Ona bi zahtijevala da vlade potpuno objavljuju dug, kamate, nepokrivene obveze, infrastrukturne obveze i dugoročne fiskalne rizike.",
+      "src_hash": "c8e9351ca7c8"
+    },
+    "act.budget.lib.2": {
+      "text": "Canberra Liberals su se također obvezali na cijenu od 50 centi za autobusne i laki tračnički prijevoz u cijeloj mreži javnog prijevoza ACT-a. Gospodin Parton kaže da će stranka objaviti dodatne politike o troškovima života, malim poduzećima i financijskoj disciplini.",
+      "src_hash": "5d6004042b48"
+    },
+    "act.budget.grn.1": {
+      "text": "ACT Greens kažu da su ostvarili stavke u ACT proračunu za 2026-27., uključujući povratak fonda za pomoć pri plaćanju najamnine, električne teretne bicikle u okviru Programa održivih kućanstava te višu granicu zaduženja Programa održivih kućanstava do 20k $. Također kažu da su osigurali stabilnije financiranje za sektor zajednice.",
+      "src_hash": "5ac1a7ec5421"
+    },
+    "act.budget.grn.2": {
+      "text": "Greens podupiru poreznu reformu, navodeći pristojbu na kratkoročni smještaj za koju kažu da će u 2027/8. prikupiti više od 6 milijuna $ te „porez na velike korporacije”. Kažu da je Labor ukinuo lanjsku zdravstvenu pristojbu.",
+      "src_hash": "933d444c62ca"
+    },
+    "act.budget.grn.3": {
+      "text": "Greens kažu da su zabrinuti zbog dugoročnog saveznog financiranja zdravstva, uključujući ono za Thriving Kids, te da Laborov plan učvršćuje pad javnih stambenih jedinica u odnosu na broj stanovnika. Također kažu da Labor ne isporučuje mrežu javnog prijevoza koja je stanovnicima Canberre potrebna.",
+      "src_hash": "9ea40b581c87"
+    },
+    "act.budget.on.1": {
+      "text": "Jedna nacija nema politike, kandidate ni registraciju u ACT-u, kao ni mjesto u ACT-u.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.services.lab.1": {
+      "text": "Zdravstvo: nove inicijative vrijedne više od 910 milijuna dolara tijekom četiri godine, uključujući 1,3 milijarde dolara tijekom sedam godina za novu bolnicu Northside (oko 1,5 milijardi dolara tijekom deset godina), pri čemu se glavna gradnja očekuje da počne 2027./28. i više od 200 novih bolničkih kreveta.",
+      "src_hash": "7f0644b0c84a"
+    },
+    "act.services.lib.1": {
+      "text": "Liberali iz Canberre predlažu pilot-program Safer Summer koji bi policiji dao dodatne ovlasti za pretresanje osoba u Civicu, Braddonu i drugim zabavnim četvrtima. Predlažu i ponovnu kriminalizaciju posjedovanja i korištenja metamfetamina, više usluga liječenja i rehabilitacije, namjenske timove za uklanjanje grafita te zakone protiv druženja usmjerene na bande motociklista izvan zakona.",
+      "src_hash": "dcb389c36b8f"
+    },
+    "act.services.lib.2": {
+      "text": "Što se tiče zdravstva, Canberra Liberals kažu da će osigurati centre za hitnu pomoć bez najave u Južnom Tuggeranongu, Zapadnom Belconnenu, Sjevernom Gungahlinu i Unutarnjem Jugu, za koje procjenjuju da bi godišnje donijeli oko 200.000 dodatnih termina kod obiteljskih liječnika. Obvezuju se i na 70.000 planiranih (izbornih) kirurških zahvata u sljedećem mandatu, novu bolnicu na sjevernoj strani grada te kraljevsko povjerenstvo za zdravstveni sustav ACT-a.",
+      "src_hash": "524e2cef8999"
+    },
+    "act.services.grn.1": {
+      "text": "Zeleni žele da se porezne olakšice za privatne škole preispitaju i preusmjere u javne škole te su pozdravili ukidanje zdravstvene pristojbe.",
+      "src_hash": "1dea3caf9aaa"
+    },
+    "act.services.on.1": {
+      "text": "One Nation nema politike, kandidate ni registraciju u ACT-u te nema ni jedno mjesto u ACT-u.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.other.lab.1": {
+      "text": "Proračun ukida porez na promet nekretnina (stamp duty) za kupce prve nekretnine, osigurava 37,5 milijuna dolara za proširenje košarkaškog stadiona Belconnen te financira povećanje od 25 posto za umjetničke organizacije.",
+      "src_hash": "187538bf04c7"
+    },
+    "act.other.lib.1": {
+      "text": "Canberra liberali su u previranjima nakon što su dva zastupnika u 2026. napustila stranku. Parton se obvezao da će „ujediniti stranku” i kaže da će cjelovit skup politika biti predstavljen prije izbora 2028.",
+      "src_hash": "a7166df6a6e2"
+    },
+    "act.other.grn.1": {
+      "text": "Dana 16. rujna 2026. Zeleni su prekinuli sporazum s laburistima, isključili novi sporazum prije izbora i izjavili da ne razmatraju stvaranje vlade s liberalima.",
+      "src_hash": "cb80a31aecd1"
+    },
+    "act.other.on.1": {
+      "text": "One Nation nema politike, kandidate ni registraciju u ACT-u te nema nijedno mjesto u ACT-u.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.polls.1": {
+      "text": "DemosAU (2. do 16. srpnja 2026., 979 birača): laburisti 32% (34,1% na izborima 2024.), liberali 21% (33,5%), Zeleni 11% (12,2%), One Nation 14%, opći nezavisni kandidat 19%. Ocjene preferiranog vođe, pozitivno/neutralno/negativno: Barr 33/29/38, Parton 26/48/28.",
+      "src_hash": "a1b666355f7c"
+    },
+    "act.polls.2": {
+      "text": "Mjesta u Zakonodavnoj skupštini s 25 mjesta: Labor 10, Liberali 7, Zeleni 4, nezavisni 4. Dvije liberalke, Leanne Castley (3. lipnja 2026.) i Peter Cain (28. studenoga 2026.), napustile su stranku i djeluju izvan nje, a Thomas Emerson napustio je skupinu Independents for Canberra u veljači 2025. Rebecca Vassarotti zamijenila je Shanea Rattenburyja u Zelenima 4. lipnja 2026.",
+      "src_hash": "2c9b84cfeaa9"
+    }
+  }
+}

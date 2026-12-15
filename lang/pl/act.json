@@ -1,0 +1,218 @@
+{
+  "strings": {
+    "title": {
+      "text": "Wybory w ACT 2028: porównanie programów partii",
+      "src_hash": "cca53f02030f"
+    },
+    "sub": {
+      "text": "Labor, Liberal, Greens, One Nation. Co każda z partii zrobiła lub zaproponowała od wyborów w październiku 2024 roku. Każdy punkt ma ponumerowane źródło; „nie znaleziono” oznacza, że przeczytane źródła tego nie podawały. Ostatnia aktualizacja: 15 grudnia 2026 roku.",
+      "src_hash": "09ce2ab9739e"
+    },
+    "notice": {
+      "text": "Labor rządzi w ACT od wyborów 19 października 2024 roku. Jej wpisy dotyczą decyzji rządu i środków budżetowych; wpisy pozostałych partii to propozycje, które mogą ulec zmianie przed następnymi wyborami. Czterech niezależnych kandydatów nie zostało uwzględnionych. One Nation nie ma mandatu, platformy ani rejestracji w ACT, dlatego jej kolumna jest pusta, a Liberals nie opublikowali jeszcze pełnego zestawu propozycji programowych.",
+      "src_hash": "120580d5c259"
+    },
+    "cdLabel": {
+      "text": "Odliczanie do dnia głosowania, sobota 21 października 2028 (8:00 AEDT)",
+      "src_hash": "558a3885fbfa"
+    },
+    "termLine": {
+      "text": "Kadencja: 19 października 2024 – 21 października 2028. Upłynęło {p}%.",
+      "src_hash": "ed0610407c7f"
+    },
+    "polled": {
+      "text": "Dzień wyborów już nadszedł lub minął. Wyniki sprawdź w serwisie Elections ACT.",
+      "src_hash": "ca8d9e4767f7"
+    },
+    "noteB": {
+      "text": "Pozycje dotyczące budżetu ACT Labor pochodzą z publikacji Treasury „Budget at a Glance”, która nie podaje daty; budżet przedstawiono 10 czerwca 2026 r. Stwierdzenia o kosztach lub skutkach są przedstawiane jako twierdzenia danej partii. Jedyny znaleziony sondaż dotyczący ACT to pierwszy sondaż DemosAU z lipca 2026 r.",
+      "src_hash": "eb36795205c8"
+    },
+    "pn_lab": {
+      "text": "ACT Labor",
+      "src_hash": "2e2902a2980f"
+    },
+    "pn_lib": {
+      "text": "Canberra Liberals",
+      "src_hash": "0db56122978b"
+    },
+    "pn_grn": {
+      "text": "ACT Greens",
+      "src_hash": "dd98c8617982"
+    },
+    "pn_on": {
+      "text": "One Nation (ACT)",
+      "src_hash": "e44592024b80"
+    },
+    "pd_lab": {
+      "text": "U władzy. Chief Minister Andrew Barr",
+      "src_hash": "c582fe197635"
+    },
+    "pd_lib": {
+      "text": "Opozycja. Lider: Mark Parton; zastępczyni: Deborah Morris",
+      "src_hash": "21e924afa19f"
+    },
+    "pd_grn": {
+      "text": "Lider: Jo Clay (od 30 czerwca 2026); zastępca: Andrew Braddock",
+      "src_hash": "654c5f0bdc28"
+    },
+    "pd_on": {
+      "text": "Brak mandatów, platformy i rejestracji w ACT",
+      "src_hash": "debe97a0c496"
+    },
+    "ctx": {
+      "text": "Ostatnie wybory w ACT odbyły się 19 października 2024{1}. Elections ACT podaje, że kadencja obecnych członków upływa 21 października 2028{2}.",
+      "src_hash": "6c4d668dadfe"
+    }
+  },
+  "bullets": {
+    "act.energy.lab.1": {
+      "text": "Budżet na lata 2026–27 (10 czerwca 2026) podnosi limit pożyczki w ramach Sustainable Household Scheme do 20 000 dolarów dla wszystkich produktów, dla nowych uczestników od 1 lipca 2026, i dodaje elektryczne rowery towarowe. Kontynuuje programy Renters' Home Energy Program i Home Energy Support Program, finansuje wymianę gazowych pieców na elektryczne urządzenia typu reverse-cycle w szkołach oraz finansuje Electric Vehicle TAFE Centre of Excellence z Clean Energy Fund.",
+      "src_hash": "f2f6bf3e2461"
+    },
+    "act.energy.lab.2": {
+      "text": "Budżet potwierdza ponownie zobowiązanie rządu do osiągnięcia zerowej emisji netto do 2045 roku.",
+      "src_hash": "5c40cc3a42c5"
+    },
+    "act.energy.lib.1": {
+      "text": "Lider Canberra Liberals Mark Parton skrytykował planowanie rezygnacji z gazu przez rząd ACT, twierdząc, że nie uwzględnia ono kosztów elektryfikacji dla gospodarstw domowych, firm i kompleksów mieszkaniowych. Według niego minister nie dał żadnej gwarancji zwrotu tych kosztów gospodarstwom domowym i firmom.",
+      "src_hash": "ffeb5e6ac39d"
+    },
+    "act.energy.lib.2": {
+      "text": "Parton twierdzi, że w raporcie rządu dotyczącym przyszłych przepisów o urządzeniach gazowych zapowiedziano drugi etap konsultacji, który nastąpi „w nadchodzących latach”, bez podania terminu. Stwierdza, że Liberałowie będą nadal monitorować koszty i skutki przejścia z gazu.",
+      "src_hash": "6e4c0c26ce46"
+    },
+    "act.energy.grn.1": {
+      "text": "Po ustąpieniu ze stanowiska lidera w kwietniu 2026 roku Shane Rattenbury wskazał jako osiągnięcia Zielonych w rządzie wycofanie gazu, 100% energii elektrycznej ze źródeł odnawialnych oraz upowszechnienie pojazdów elektrycznych.",
+      "src_hash": "1285735cb666"
+    },
+    "act.energy.on.1": {
+      "text": "One Nation nie ma w ACT żadnych stanowisk, kandydatów ani rejestracji ani mandatu.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.housing.lab.1": {
+      "text": "Budżet na lata 2026-27 przeznacza 770 mln dolarów na nowe i rozszerzone inicjatywy mieszkaniowe, w tym ponad 360 mln dolarów na 450 kolejnych mieszkań komunalnych, w ramach dążenia do 13 200 mieszkań komunalnych do 2030 roku oraz 30 000 dodatkowych domów umożliwionych do 2030 roku. Kupujący pierwsze mieszkanie oraz uprawnieni emeryci nie płacą już podatku od czynności cywilnoprawnych (stamp duty).",
+      "src_hash": "2a79c53ddb4b"
+    },
+    "act.housing.lab.2": {
+      "text": "Budżet zmniejsza o połowę opłatę za zmianę przeznaczenia gruntu (Lease Variation Charge) w przypadku kwalifikujących się inwestycji w zabudowę typu „missing middle”, finansuje program wzorcowych projektów „Canberra House” (Pattern Book) w wysokości 1 mln dolarów oraz zapewnia ponad 180 mln dolarów na remonty mieszkań komunalnych, w tym przejęcie napraw we własnym zakresie (insourcing).",
+      "src_hash": "6a7c1b9193be"
+    },
+    "act.housing.lib.1": {
+      "text": "Canberra Liberals twierdzą, że raport rzecznika ACT „Falling through the gaps” potwierdza błędy w zarządzaniu przez rządzącą Partię Pracy naprawami lokali komunalnych. Liderka Mark Parton mówi, że lokatorzy czekali na podstawowe naprawy miesiącami, a czasem latami.",
+      "src_hash": "38db78a08f87"
+    },
+    "act.housing.lib.2": {
+      "text": "Canberra Liberals wzywają rząd do natychmiastowego wdrożenia wszystkich zaleceń rzecznika oraz do usunięcia zaległości w naprawach. Cieniowa minister ds. mieszkalnictwa socjalnego i bezdomności Chiaka Barry mówi, że ustawa o najmie lokali mieszkalnych (Residential Tenancies Act) obowiązuje w jednakowym stopniu prywatnych wynajmujących i rząd ACT.",
+      "src_hash": "6680dd25c4f6"
+    },
+    "act.housing.grn.1": {
+      "text": "Zieloni mówią, że wymóg rządu ACT, aby 5% lokali w Thoroughbred Park stanowiło mieszkania komunalne, jest niższy od proponowanego przez nich celu 10%, choć nazywają to krokiem we właściwym kierunku. Wskazują, że na liście oczekujących na mieszkanie komunalne jest ponad 3600 gospodarstw domowych.",
+      "src_hash": "564af1f229d5"
+    },
+    "act.housing.on.1": {
+      "text": "One Nation nie ma w ACT żadnych programów, kandydatów ani rejestracji, a także nie ma tam mandatu.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.transport.lab.1": {
+      "text": "23 stycznia 2026 roku rząd poinformował, że ułożono pierwszy tor dla etapu 2A linii lekkiej kolei (City–Commonwealth Park), a uruchomienie zaplanowano zgodnie z harmonogramem na 2028 rok. Budżet finansuje dalszą realizację przedłużenia z City do Woden, obniża miesięczną górną granicę opłat za przejazdy dla studentów szkół wyższych oraz przeznacza 25 milionów dolarów na kolej Canberra–Sydney.",
+      "src_hash": "02c8c56d54d6"
+    },
+    "act.transport.lib.1": {
+      "text": "Liberałowie z Canberry proponują wydzielone pasy dla autobusów z City do Woden, które miałyby zostać ukończone do końca 2027 roku, zamiast etapu 2B lekkiej kolei. Twierdzą, że nadal dotrzymaliby podpisanej umowy na etap 2A od Alinga Street do Commonwealth Park.",
+      "src_hash": "5c89e163a37c"
+    },
+    "act.transport.lib.2": {
+      "text": "Liberałowie z Canberry twierdzą, że etap 2B może kosztować ponad 5 miliardów dolarów. Rząd ACT nie podał kosztu projektu, wskazując, że nie można go potwierdzić, dopóki trwają planowanie, negocjacje kontraktowe i procedury zatwierdzania.",
+      "src_hash": "d22d50ed1440"
+    },
+    "act.transport.lib.3": {
+      "text": "Liberałowie z Canberry twierdzą, że w ciągu najbliższej dekady potrzebnych będzie 500 nowych autobusów oraz że autobusy elektryczne mogłyby być montowane lokalnie. Liderka Elizabeth Lee opisuje tę politykę jako pakiet o wartości 450 milionów dolarów, który zależy od innych czynników, i mówi, że przeszedłby on proces wyceny w ramach Skarbu ACT.",
+      "src_hash": "943f24389458"
+    },
+    "act.transport.grn.1": {
+      "text": "W odpowiedzi na budżet (12 czerwca 2026) Zieloni stwierdzili, że kolejny etap lekkiej kolei został przesunięty na lata 2029–30, Woden nie zostanie osiągnięte przed znacznym upływem następnej dekady, a nie ma planowania etapu 3 do Belconnen. Chcą bezpłatnego publicznego transportu dla posiadaczy kart ulgowych i studentów.",
+      "src_hash": "0a357b2b8770"
+    },
+    "act.transport.on.1": {
+      "text": "One Nation nie ma polityk, kandydatów ani rejestracji w Australijskim Terytorium Stołecznym i nie ma tam mandatu.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.budget.lab.1": {
+      "text": "Budżet na lata 2026–27 (10 czerwca 2026, skarbnik Chris Steel) przewiduje deficyt w wysokości 323,4 mln dolarów w 2026–27, który poprawi się do nadwyżki 244,2 mln dolarów w 2028–29. Dostosowuje program inwestycji infrastrukturalnych pod kątem zrównoważoności, tworzy Fundusz Restrukturyzacji i ogranicza zewnętrznych wykonawców.",
+      "src_hash": "cdaf7d59dcd7"
+    },
+    "act.budget.lib.1": {
+      "text": "Canberra Liberals twierdzą, że wprowadziliby Kartę Odpowiedzialności Budżetowej. Wymagałaby ona od rządów pełnego ujawniania długu, kosztów odsetek, niezabezpieczonych zobowiązań, zobowiązań infrastrukturalnych i długoterminowych ryzyk fiskalnych.",
+      "src_hash": "c8e9351ca7c8"
+    },
+    "act.budget.lib.2": {
+      "text": "Kanberyjscy Liberałowie zobowiązali się również do wprowadzenia biletów w cenie 50 centów na autobusy i lekką kolej w całej sieci publicznego transportu ACT. Pan Parton twierdzi, że partia opublikuje kolejne propozycje dotyczące kosztów życia, małych przedsiębiorstw i dyscypliny finansowej.",
+      "src_hash": "5d6004042b48"
+    },
+    "act.budget.grn.1": {
+      "text": "Zieloni z ACT twierdzą, że wynegocjowali pozycje w budżecie ACT na 2026–27, w tym powrót funduszu ulgi czynszowej, elektryczne rowery cargo w ramach Programu Zrównoważonego Gospodarstwa Domowego oraz wyższy limit pożyczek w tym programie, sięgający do 20 tys. dolarów. Twierdzą także, że zapewnili bardziej stabilne finansowanie sektora społecznego.",
+      "src_hash": "5ac1a7ec5421"
+    },
+    "act.budget.grn.2": {
+      "text": "Zieloni popierają reformę podatkową, wskazując na krótkoterminową opłatę za zakwaterowanie, która ich zdaniem przyniesie ponad 6 mln dolarów w latach 2027/8, oraz „podatek od wielkich korporacji”. Twierdzą, że Labor zrezygnował z zeszłorocznej opłaty zdrowotnej.",
+      "src_hash": "933d444c62ca"
+    },
+    "act.budget.grn.3": {
+      "text": "Zieloni wyrażają obawy o długoterminowe federalne finansowanie opieki zdrowotnej, w tym dla programu Thriving Kids, oraz twierdzą, że plan Labor utrwala spadek liczby mieszkań komunalnych w stosunku do liczby ludności. Twierdzą też, że Labor nie zapewnia sieci transportu publicznego, jakiej potrzebują mieszkańcy Canberry.",
+      "src_hash": "9ea40b581c87"
+    },
+    "act.budget.on.1": {
+      "text": "Jedno Państwo (One Nation) nie ma polityki, kandydatów ani rejestracji w ACT i nie ma tam żadnego mandatu.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.services.lab.1": {
+      "text": "Zdrowie: nowe inicjatywy o wartości ponad 910 mln dolarów w ciągu czterech lat, w tym 1,3 mld dolarów w ciągu siedmiu lat na nowy szpital Northside (około 1,5 mld dolarów w ciągu dekady), z główną budową przewidzianą na rozpoczęcie w latach 2027–28 oraz ponad 200 nowymi łóżkami szpitalnymi.",
+      "src_hash": "7f0644b0c84a"
+    },
+    "act.services.lab.2": {
+      "text": "Edukacja: 253 mln dolarów w ciągu czterech lat, w tym ponad 46 mln dolarów na etap 2 szkoły Whitlam i drugi college w Gungahlin oraz bezpłatne przedszkole dla czterolatków w szkołach publicznych w latach 2026 i 2027. Inicjatywy w zakresie wymiaru sprawiedliwości, policji i służb ratowniczych łącznie wynoszą 198,3 mln dolarów w ciągu czterech lat, w tym 18,9 mln dolarów na 24 nowe etaty w Prokuraturze Generalnej (Director of Public Prosecutions).",
+      "src_hash": "d15ecb31d8c0"
+    },
+    "act.services.lib.1": {
+      "text": "Kanberyjscy Liberałowie (Canberra Liberals) proponują pilotaż „Bezpiecznego Lata” (Safer Summer), dający policji dodatkowe uprawnienia do kontroli osób metodą przeszukania ręcznego (wanding) w Civic, Braddon i innych dzielnicach rozrywkowych. Proponują też ponowne uznanie posiadania i używania metamfetaminy za przestępstwo, więcej usług leczenia i rehabilitacji, wyspecjalizowane zespoły usuwania graffiti oraz przepisy antykonsorcyjne wymierzone w gangi motocyklowe.",
+      "src_hash": "dcb389c36b8f"
+    },
+    "act.services.lib.2": {
+      "text": "W kwestii zdrowia Canberra Liberals deklarują, że zapewnią punkty opieki bez wcześniejszej rejestracji w South Tuggeranong, West Belconnen, North Gungahlin i Inner South, co według ich szacunków dałoby około 200 000 dodatkowych wizyt u lekarza rodzinnego rocznie. Zobowiązują się również do 70 000 zabiegów planowych w następnej kadencji, nowego szpitala na northside oraz Królewskiej Komisji ds. systemu opieki zdrowotnej ACT.",
+      "src_hash": "524e2cef8999"
+    },
+    "act.services.grn.1": {
+      "text": "Zieloni chcą przeglądu ulg podatkowych dla prywatnych szkół i przekierowania ich na szkoły publiczne, a także z zadowoleniem przyjęli zniesienie składki zdrowotnej.",
+      "src_hash": "1dea3caf9aaa"
+    },
+    "act.services.on.1": {
+      "text": "One Nation nie ma w ACT żadnych programów, kandydatów ani rejestracji oraz nie ma mandatu w ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.other.lab.1": {
+      "text": "Budżet znosi podatek od czynności prawnych cywilnoprawnych (stamp duty) dla osób kupujących pierwsze mieszkanie, przeznacza 37,5 mln dolarów na rozbudowę Belconnen Basketball Stadium oraz finansuje 25-procentowy wzrost dotacji dla organizacji artystycznych.",
+      "src_hash": "187538bf04c7"
+    },
+    "act.other.lib.1": {
+      "text": "Kanberyjscy liberałowie pogrążają się w kryzysie po tym, jak w 2026 roku dwóch posłów MLA opuściło partię. Parton zapowiedział, że „zjednoczy partię”, i twierdzi, że pełny pakiet polityk zostanie przedstawiony przed wyborami w 2028 roku.",
+      "src_hash": "a7166df6a6e2"
+    },
+    "act.other.grn.1": {
+      "text": "16 września 2026 roku Zieloni zakończyli porozumienie z Partią Pracy, wykluczyli zawarcie nowego przed wyborami i oświadczyli, że nie rozważają tworzenia rządu z liberałami.",
+      "src_hash": "cb80a31aecd1"
+    },
+    "act.other.on.1": {
+      "text": "One Nation nie ma w ACT polityk, kandydatów ani rejestracji ani mandatu w tym terytorium.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.polls.1": {
+      "text": "DemosAU (2–16 lipca 2026 roku, 979 wyborców): Partia Pracy 32% (34,1% w wyborach w 2024 roku), liberałowie 21% (33,5%), Zieloni 11% (12,2%), One Nation 14%, niezależni ogółem 19%. Ocena preferowanych liderów, pozytywna/neutralna/negatywna: Barr 33/29/38, Parton 26/48/28.",
+      "src_hash": "a1b666355f7c"
+    },
+    "act.polls.2": {
+      "text": "Mandaty w 25-mandatowym Zgromadzeniu Ustawodawczym: Partia Pracy 10, Liberałowie 7, Zieloni 4, niezależni 4. Dwoje liberałów, Leanne Castley (3 czerwca 2026) i Peter Cain (28 listopada 2026), opuściło partię i zasiada poza jej klubem, a Thomas Emerson opuścił Niezależnych w lutym 2025 r. i przeszedł do grupy Independents for Canberra. Rebecca Vassarotti zastąpiła Shane'a Rattenbury'ego w klubie Zielonych 4 czerwca 2026.",
+      "src_hash": "2c9b84cfeaa9"
+    }
+  }
+}
