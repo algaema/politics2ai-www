@@ -10,7 +10,7 @@ import { pageMetadata } from '@/metadata';
 import { useTheme } from '@/theme';
 
 export function generateMetadata(): Metadata {
-  return pageMetadata('/au', 'Australian elections: party policy comparisons',
+  return pageMetadata('/au', 'Election Countdown for Australia',
     'AI-generated, sourced comparisons of party policies for Australian federal, state and territory elections. Informational and educational.');
 }
 
