@@ -66,17 +66,9 @@
     }
   },
   "bullets": {
-    "vic.energy.lib.1": {
-      "text": "Koalisi mengatakan akan membatalkan jalur transmisi VNI West dan mencabut kewenangan pengambilalihan paksa serta denda bagi petani yang menolak memberikan akses lahan. Koalisi juga mengatakan akan mengizinkan proyek gas konvensional baru dan membuka kembali Victoria untuk eksplorasi gas.",
-      "src_hash": "653d0a05c23f"
-    },
     "vic.energy.lib.2": {
       "text": "Koalisi mengusulkan Persyaratan Keamanan Energi, dengan industri menawar dalam lelang untuk memasok kapasitas firm. Koalisi menggambarkannya sebagai \"netral secara teknologi\", tetapi mengatakan pembangkit berbahan bakar gas diperkirakan akan menyediakan sebagian besar kapasitas firming.",
       "src_hash": "002792ebe380"
-    },
-    "vic.energy.lib.3": {
-      "text": "Koalisi mengatakan akan mencabut persyaratan untuk mengganti peralatan gas tertentu dengan peralatan listrik, serta mendukung taman surya perkotaan untuk atap komersial dan industri. Koalisi memberikan suara mendukung undang-undang untuk nol emisi bersih pada 2045 dan 95% listrik terbarukan pada 2035.",
-      "src_hash": "1a79c5d9b532"
     },
     "vic.energy.grn.1": {
       "text": "Partai Hijau Victoria mengatakan akan menginvestasikan tambahan $2 miliar ke State Electricity Commission untuk membangun energi terbarukan milik publik dalam skala besar, serta mendirikan pengecer listrik publik di bawah SEC. Mereka juga akan memastikan empat unit Yallourn ditutup sesuai rencana pada 2028, melarang pengeboran minyak dan gas di perairan Victoria, dan menggandakan royalti bagi perusahaan batu bara dan gas.",
@@ -85,10 +77,6 @@
     "vic.energy.grn.2": {
       "text": "Partai Greens mengusulkan voucher Greens Power senilai hingga $3.000 untuk penyewa dan hingga $1.500 untuk pemilik yang menghuni rumahnya sendiri, yang dapat digunakan untuk panel surya, baterai, insulasi, dan peralatan listrik hemat energi. Kebijakan energi negara bagian mereka juga menyerukan pinjaman yang didukung pemerintah untuk peningkatan efisiensi rumah tangga, panel surya, dan baterai, dengan pembayaran ditangguhkan hingga rumah tersebut dijual.",
       "src_hash": "6863f30641e1"
-    },
-    "vic.energy.lab.1": {
-      "text": "Target yang diatur undang-undang di Victoria adalah emisi nol bersih pada 2045 dan pengurangan emisi sebesar 75-80% pada 2035. Negara bagian ini juga memiliki target listrik terbarukan yang diatur undang-undang, yaitu 65% pada 2030 dan 95% pada 2035.",
-      "src_hash": "e7862041750e"
     },
     "vic.energy.lab.2": {
       "text": "Pemerintah Buruh menandatangani kesepakatan dengan Iberdrola untuk membangun VNI West, jalur transmisi sepanjang 240 kilometer senilai $7,6 miliar, dan Buruh tetap berkomitmen pada proyek ini. Premier Ben Carroll telah memulai peninjauan biaya atas Western Renewables Link.",

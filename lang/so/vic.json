@@ -66,17 +66,9 @@
     }
   },
   "bullets": {
-    "vic.energy.lib.1": {
-      "text": "Isbahaysigu wuxuu sheegay inuu joojin doono mashruuca khadka korontada ee VNI West, oo wuxuu soo celin doonaa awoodaha dhul-qabsiga khasabka ah iyo ciqaabaha beeraleyda diida in dhulkooda la galo. Wuxuu sidoo kale sheegay inuu oggolaan doono mashaariic gaas caadi ah oo cusub, iyo inuu dib u furi doono Victoria si loo baaro gaaska.",
-      "src_hash": "653d0a05c23f"
-    },
     "vic.energy.lib.2": {
       "text": "Isbahaysigu wuxuu soo jeedinayaa Shuruudda Amniga Tamarta, oo shirkadaha ku tartami doonaan tartan dalab (auction) ah si ay u bixiyaan awood korontada joogtada ah. Wuxuu taas ku tilmaamay \"mid aan teknolojiyad xulasho lahayn\", laakiin wuxuu sheegay in korontada gaasta ku shaqeysa ay bixin doonto inta badan awoodda joogtada ah.",
       "src_hash": "002792ebe380"
-    },
-    "vic.energy.lib.3": {
-      "text": "Isbahaysigu wuxuu sheegay inuu joojin doono shuruudaha ah in qalabka gaasta qaarkood lagu beddelo kuwa korontada, wuxuuna taageeri doonaa beerta qorraxda ee magaalooyinka oo ku taal saqafyada ganacsiyada iyo warshadaha. Wuxuu u codeeyay sharciga net zero ilaa 2045 iyo korontada dib loo soo celin karo ee ah 95% ilaa 2035.",
-      "src_hash": "1a79c5d9b532"
     },
     "vic.energy.grn.1": {
       "text": "Greens-ka Victoria waxay sheegeen inay maalgelin doonaan $2 bilyan oo dheeri ah Guddiga Korontada ee Gobolka (SEC) si loo dhiso tamar-soo-celin dadweyne oo ballaaran, iyo inay dhex-dhigi doonaan iibiye korontada dadweynaha oo ka tirsan SEC. Waxay sidoo kale hubin doonaan in afarta unug ee Yallourn ay xirmaan sida qorshuhu yahay sannadka 2028, inay mamnuucaan macdan-qodista saliidda iyo gaasta badaha Victoria, iyo inay laba-jibbaaraan lacagaha royalty ee shirkadaha dhuxusha iyo gaasta.",
@@ -85,10 +77,6 @@
     "vic.energy.grn.2": {
       "text": "Greens waxay soo jeedinaysaa lacag-tikidh Greens Power oo qiimaheedu yahay ilaa $3,000 kireystayaasha iyo ilaa $1,500 milkiilayaasha degganaanta, oo lagu isticmaali karo qalabka qorraxda, batteries-ka, dhismaha dhexe ee kulaylka ilaaliya (insulation) iyo qalabka korontada ee waxtarka leh. Siyaasadda tamarta gobolkooda ayaa sidoo kale dalbanaysa amaahyo ay dawladdu taageerto oo loogu talagalay hagaajinta waxtarka guriga, panels-ka qorraxda iyo batteries-ka, iyadoo bixinta lagu dhigayo ilaa guriga la iibiyo.",
       "src_hash": "6863f30641e1"
-    },
-    "vic.energy.lab.1": {
-      "text": "Yoolalka sharciga ku qoran ee Victoria waa eber karbon (net zero) ilaa 2045 iyo dhimista qiiqa 75-80% ilaa 2035. Gobolka sidoo kale wuxuu leeyahay yoolalka sharciga ah ee korontada dib loo soo celin karo oo ah 65% ilaa 2030 iyo 95% ilaa 2035.",
-      "src_hash": "e7862041750e"
     },
     "vic.energy.lab.2": {
       "text": "Dowladda Labor waxay heshiis la gashay Iberdrola si ay u dhisto VNI West, khad korontada oo dherigiisu yahay 240 kilomitir oo qiimihiisu yahay $7.6 bilyan, Labor-na weli way ku dadaashaa. Premier Ben Carroll wuxuu bilaabay dib-u-eegis kharashka Western Renewables Link.",
