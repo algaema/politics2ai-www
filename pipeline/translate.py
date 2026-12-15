@@ -1,6 +1,11 @@
 """Translate what changed: bullets and UI strings whose English text has no translation yet, or a stale one.
 
 python -m pipeline.translate --election nsw --from out --out out [--lang it] [--provider claude]
+python -m pipeline.translate --ui [--lang it] [--provider claude]
+
+--ui translates the shared interface strings (lang/en/ui.json: headings, buttons, notices) that a language is missing
+or that changed since they were translated (lang/ui-src.json records the hash of the English each key was translated
+from), and writes them straight into lang/<code>/ui.json for review in a PR.
 
 Reads the dataset a research run wrote (--from/<election>.json) and the repo's current lang/ files, asks the
 provider's translate model for each language's missing or stale items, and writes only those to
@@ -85,6 +90,9 @@ def profile(root, code):
     return {'allowed': allowed, 'dominant': grouped.most_common(1)[0][0], 'cjk': grouped['CJK'] / total >= 0.2}
 
 
+PLACEHOLDER = re.compile(r'\{\w+\}')   # {d}, {p}: filled in by the site, must survive untranslated
+
+
 def problem(english, translated, prof=None):
     """Why a translation is refused, or None. Digits must survive (a translation may add some: 119億 for 11.9 billion;
     for Chinese, Japanese and Korean zeros are ignored, as 100,000 is written 10万). The writing system must be the
@@ -93,6 +101,8 @@ def problem(english, translated, prof=None):
         return 'empty'
     if len(translated) > MAX_LEN * len(english) + 100:
         return 'much longer than the English'
+    if sorted(PLACEHOLDER.findall(translated)) != sorted(PLACEHOLDER.findall(english)):
+        return 'a {placeholder} was changed'
     have, need = digits(translated), digits(NOT_REQUIRED.sub('', english))
     if prof and prof['cjk']:
         have, need = Counter({k: v for k, v in have.items() if k != '0'}), Counter({k: v for k, v in need.items() if k != '0'})
@@ -122,10 +132,18 @@ def items_for(data, strings):
     return out
 
 
-def translate_language(gw, provider, code, label, bcp47, todo, prof=None):
+UI_NOTE = """
+- These items are the website's interface text: headings, button and link labels, short status words and notices. Use
+  the wording a {language} website would use for each (a button label stays short). {{d}} and {{p}} stand for a date
+  and a party name: keep them exactly as written, braces included, where they fit the sentence."""
+
+
+def translate_language(gw, provider, code, label, bcp47, todo, prof=None, ui=False):
     """Returns ({key: text}, {key: reason it was refused}) for the items in todo ({key: English})."""
     done, failed = {}, {}
     system = SYSTEM.format(language=label, bcp47=bcp47)
+    if ui:
+        system = system.replace('\nReply with JSON', UI_NOTE.format(language=label) + '\nReply with JSON')
     pending = dict(todo)
     for attempt in range(2):
         keys = list(pending)
@@ -212,14 +230,72 @@ def translate_election(gw, provider, election_id, data, root=ROOT, only=None, wo
     return out, head + [''] + lines
 
 
+def ui_todo(root, code):
+    """{key: English} of the shared strings lang/<code>/ui.json is missing or holds a stale translation of."""
+    en = json.loads((root / 'lang/en/ui.json').read_text())
+    have = json.loads((root / 'lang' / code / 'ui.json').read_text())
+    seen = json.loads((root / 'lang/ui-src.json').read_text()) if (root / 'lang/ui-src.json').exists() else {}
+    return {k: v for k, v in en.items() if k not in have or (k in seen and seen[k] != src_hash(v))}
+
+
+def translate_ui(gw, provider, root=ROOT, only=None, workers=WORKERS):
+    """Translates the shared strings into every language that needs them and writes lang/<code>/ui.json (in the
+    English's key order) and lang/ui-src.json. Returns the report lines."""
+    en = json.loads((root / 'lang/en/ui.json').read_text())
+    meta = {l['code']: l for l in json.loads((root / 'config/languages.json').read_text())}
+    work = [(code, label, meta[code]['bcp47'], ui_todo(root, code), profile(root, code))
+            for code, label in languages(root) if not only or code == only]
+    work = [w for w in work if w[3]]
+
+    def run(w):
+        code, label, bcp47, todo, prof = w
+        try:
+            return code, translate_language(gw, provider, code, label, bcp47, todo, prof, ui=True)
+        except Exception as e:
+            return code, e
+
+    lines, missed = [], set()
+    with ThreadPoolExecutor(workers) as pool:
+        for (code, label, _, todo, _), (_, res) in zip(work, pool.map(run, work)):
+            if isinstance(res, Exception):
+                lines.append(f'- {label} ({code}): not translated ({type(res).__name__})')
+                missed |= set(todo)
+                continue
+            done, failed = res
+            f = root / 'lang' / code / 'ui.json'
+            have = json.loads(f.read_text())
+            have.update({k: t for k, t in done.items() if k in en})
+            f.write_text(json.dumps({k: have[k] for k in en if k in have}, indent=2, ensure_ascii=False) + '\n')
+            missed |= set(failed)
+            lines.append(f'- {label} ({code}): {len(done)} of {len(todo)} translated'
+                         + (f'; kept in English: {", ".join(f"{k} ({w})" for k, w in failed.items())}' if failed else ''))
+    # Record the English each key now stands for, except where a language kept an old translation of a changed key:
+    # that key keeps its old hash so the next run retries it.
+    seen = json.loads((root / 'lang/ui-src.json').read_text()) if (root / 'lang/ui-src.json').exists() else {}
+    seen = {k: seen.get(k) if k in missed and k in seen else src_hash(v) for k, v in en.items()}
+    (root / 'lang/ui-src.json').write_text(json.dumps(seen, indent=2) + '\n')
+    head = [f'## Interface strings ({provider}, {gw.model_for(provider, "translate")})', '',
+            f'{len(work)} language(s) needed strings. Estimated cost: ${gw.spent_usd:.2f}.'
+            + (' Some stayed in English: see below.' if missed else '')]
+    return head + [''] + lines
+
+
 def main(argv=None, root=ROOT, gw=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument('--election', required=True)
+    ap.add_argument('--ui', action='store_true', help='translate the shared interface strings in lang/')
+    ap.add_argument('--election')
     ap.add_argument('--provider', default='claude')
-    ap.add_argument('--from', dest='src', required=True, help='the research run output directory')
-    ap.add_argument('--out', required=True)
+    ap.add_argument('--from', dest='src', help='the research run output directory')
+    ap.add_argument('--out')
     ap.add_argument('--lang', default=None, help='one language code, for a trial')
     a = ap.parse_args(argv)
+    if not re.fullmatch(r'[a-z]+', a.provider):
+        sys.exit('bad provider id')
+    if a.ui:
+        print('\n'.join(translate_ui(gw or Gateway.load(), a.provider, root, only=a.lang)))
+        return
+    if not (a.election and a.src and a.out):
+        ap.error('--election, --from and --out are required without --ui')
     if not re.fullmatch(r'[a-z]+', a.election) or not re.fullmatch(r'[a-z]+', a.provider):
         sys.exit('bad election or provider id')
     data = json.loads((Path(a.src) / f'{a.election}.json').read_text())

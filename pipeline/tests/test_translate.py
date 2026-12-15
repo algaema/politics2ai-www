@@ -156,3 +156,41 @@ def test_script_check_catches_a_reply_in_the_wrong_language(tmp_path):
     assert 'another script' in T.problem('Housing money.', 'الموازنة للإسكان サウス', prof)
     assert 'script' in T.problem('Housing money.', 'Housing money in English.', prof)
     assert T.profile(root, 'ja') is None   # too little text to learn from
+
+
+def test_placeholders_must_survive():
+    assert T.problem('Move {p} earlier', 'Sposta {p} prima') is None
+    assert 'placeholder' in T.problem('Said since the {d} election', 'Detto dalle elezioni del {data}')
+
+
+def test_ui_strings_missing_or_changed_are_translated_and_written_in_english_order(tmp_path):
+    root = make_root(tmp_path)
+    en = {'share': 'Copy link', 'since': 'Said since the {d} election', 'aiNotice': 'AI-generated content.'}
+    (root / 'lang/en/ui.json').write_text(json.dumps(en))
+    (root / 'lang/it/ui.json').write_text(json.dumps({'aiNotice': 'vecchio', 'share': 'Copia'}))
+    (root / 'lang/ja/ui.json').write_text(json.dumps({'aiNotice': '古い'}))
+    # aiNotice changed since it was translated; share did not
+    (root / 'lang/ui-src.json').write_text(json.dumps({'aiNotice': 'stale0000000', 'share': src_hash('Copy link')}))
+    g = gw(fake)
+    lines = T.translate_ui(g, 'claude', root)
+    it = json.loads((root / 'lang/it/ui.json').read_text())
+    assert list(it) == ['share', 'since', 'aiNotice']
+    assert it['share'] == 'Copia' and it['since'] == '[IT] Said since the {d} election' and it['aiNotice'] == '[IT] AI-generated content.'
+    assert json.loads((root / 'lang/ja/ui.json').read_text())['share'] == '[JA] Copy link'
+    assert 'interface text' in g.seen[0][0]
+    assert json.loads((root / 'lang/ui-src.json').read_text()) == {k: src_hash(v) for k, v in en.items()}
+    assert any('Italiano (it): 2 of 2' in l for l in lines)
+    g2 = gw(fake)
+    T.translate_ui(g2, 'claude', root)
+    assert g2.seen == []   # everything current now
+
+
+def test_ui_string_a_language_refused_keeps_its_old_hash(tmp_path):
+    root = make_root(tmp_path)
+    (root / 'lang/en/ui.json').write_text(json.dumps({'since': 'Said since the {d} election'}))
+    for c in ('it', 'ja'):
+        (root / 'lang' / c / 'ui.json').write_text(json.dumps({'since': 'old'}))
+    (root / 'lang/ui-src.json').write_text(json.dumps({'since': 'stale0000000'}))
+    T.translate_ui(gw(lambda s, items: json.dumps({'items': {k: 'no placeholder' for k in items}})), 'claude', root)
+    assert json.loads((root / 'lang/ui-src.json').read_text()) == {'since': 'stale0000000'}
+    assert json.loads((root / 'lang/it/ui.json').read_text()) == {'since': 'old'}
