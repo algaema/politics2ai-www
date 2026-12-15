@@ -2,7 +2,7 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, loadElections, readJson } from './lib.mjs';
+import { ROOT, loadElections, readJson, readYaml } from './lib.mjs';
 
 const DIST = path.join(ROOT, 'app/dist');
 const file = (f) => path.join(DIST, f);
@@ -21,6 +21,7 @@ for (const f of [hubPage, ...loadElections().map((e) => `au/${e.id}.html`), '404
   if (!f || !pages.includes(f)) { errors.push(`missing page ${f ?? '/au'}`); continue; }
   const html = text(f);
   for (const k of ['aiNotice', 'sourceGap', 'digital', 'purpose']) if (!html.includes(ui[k])) errors.push(`${f}: ${k} is not in the static HTML`);
+  if (!html.includes(readYaml('config/site.yaml').authorisation)) errors.push(`${f}: the authorisation is not in the static HTML`);
   if ((html.match(/<title[ >]/g) ?? []).length !== 1) errors.push(`${f}: needs exactly one <title>`);
   if (f !== '404.html' && !html.includes('property="og:title"')) errors.push(`${f}: no Open Graph title`);
 }
