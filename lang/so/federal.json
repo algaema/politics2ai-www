@@ -1,0 +1,278 @@
+{
+  "strings": {
+    "title": {
+      "text": "Doorashada Federaalka Australia: Barbardhigga Siyaasadaha Xisbiyada",
+      "src_hash": "2d8e7ee12d5c"
+    },
+    "sub": {
+      "text": "Labor, Liberal-National Coalition, One Nation, Greens. Waxa kasta oo xisbi kasta sameeyay ama soo jeedisay tan iyo doorashadii Maajo 2025. Qodob kasta waxa uu leeyahay isha lambar la siiyay. Cusboonaysiintii ugu dambeysay: 15 Diseembar 2026.",
+      "src_hash": "17c9bf62ddaa"
+    },
+    "notice": {
+      "text": "Ma jiro doorasho federaal ah oo la wacay. Qoraalada Labor waa go'aannada dowladda ama tallaabooyinka miisaaniyadda; qoraalada xisbiyada kale waa soo jeedin iyo jihooyin barnaamij, waxana ay isbedeli karaan ka hor doorashada xigta.",
+      "src_hash": "13b15e359c04"
+    },
+    "cdLabel": {
+      "text": "Tirinta dib u celinta ilaa taariikhda ugu dambeysa ee suurta galka ah ee doorashada xigta ee Golaha Wakiilada: Sabti 23 Sebtembar 2028, saacad 8:00 subaxnimo AEST (taariikh la malaynayo). Taariikhda dhabta ah ayaa laga yaabaa inay hore u timaado.",
+      "src_hash": "bad889e68119"
+    },
+    "noteB": {
+      "text": "Labour waa dawladda, sidaas darteed qoraalladeeda waa go'aano iyo tallaabooyin miisaaniyad; qoraalada kale waa soo jeedin. “Platform” waxa uu tilmaamayaa siyaasadda joogtada ah ee xisbiga, halkii uu ka ahaan lahaa ogeysiis dhowaan la sameeyay. Bayaanada ku saabsan kharashyada ama natiijooyinka waxaa lagu muujiyaa inay yihiin dacwadda xisbigaas. Qoraalada One Nation waxa ay ka yimaadeen soo koobid hadal ah oo Pauline Hanson ka jeediyay Juun 2026, sababtoo ah bogga internetka ee xisbiga ayaa diiday helitaanka otomaatiga ah.",
+      "src_hash": "07bb7a3a76ea"
+    },
+    "pn_lab": {
+      "text": "Australian Labor Party",
+      "src_hash": "b92292e16f2f"
+    },
+    "pn_lib": {
+      "text": "Isbahaysiga Liberal-National",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Australian Greens",
+      "src_hash": "bce55fa62ea9"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation",
+      "src_hash": "b14c4bc33ee9"
+    },
+    "pd_lab": {
+      "text": "Dowlad ayay ku jirtaa. Dib ayaa loogu doortay doorashadii 3-ta May 2025. Ra'iisul wasaare Anthony Albanese",
+      "src_hash": "82928cd46d9a"
+    },
+    "pd_lib": {
+      "text": "Mucaaradka. Hogaamiyaha Liberal waa Angus Taylor; hogaamiyaha Nationals waa Matt Canavan",
+      "src_hash": "9dd3d8ee3f1f"
+    },
+    "pd_grn": {
+      "text": "Hogaamiyaha David Shoebridge (laga bilaabo 30 September 2026)",
+      "src_hash": "e67623858b36"
+    },
+    "pd_on": {
+      "text": "Hogaamiyaha Pauline Hanson",
+      "src_hash": "d2a8fff724ca"
+    },
+    "ctx": {
+      "text": "Doorashadii federaalka ee ugu dambeysay waxaa la qabtay 3 May 2025{1}. Doorashooyinka federaalka ma leh taariikh go'an. Maktabadda Baarlamaanka waxay siisay 23 September 2028 taariikhda ugu dambeysa ee doorashada Golaha Wakiilada, iyo 20 May 2028 taariikhda ugu dambeysa ee doorashada Golaha Wakiilada iyo nus Golaha Guurtida oo la qabto isla markaa{2}. Boggan wuxuu tirinayaa ilaa 23 September 2028; Ra'iisul wasaaraha ayaa suurtogal ah inuu doorashada ka hor dhigo.",
+      "src_hash": "b4b40786784b"
+    }
+  },
+  "bullets": {
+    "federal.energy.lab.1": {
+      "text": "Qorshaha Kaydinta Gaasta Gudaha, oo lagu dhawaaqay 22 December 2025: dhoofiyeyaasha gaasta xeebta bari ee dalka inay u kaydiyaan Australia 15% ilaa 25% wax soo saarkooda, waxaana la filayaa inuu bilaabmo 2027.",
+      "src_hash": "5cdaa9b3dcb2"
+    },
+    "federal.energy.lab.2": {
+      "text": "Miisaaniyadda 2026-27: in ka badan $10bn ayaa loo ayaxaadiyay bixinta shidaalka, oo ay ku jiraan $3.2bn oo kaydka dowladda leedahay ee hal bilyan litir oo dizel iyo shidaalka diyaaradaha ah.",
+      "src_hash": "e4e1414c5778"
+    },
+    "federal.energy.lab.3": {
+      "text": "Miisaaniyadda 2026-27: waxay joojinaysaa maalgelinta barnaamijka hydrogen-ka cagaaran iyo barnaamijyada Solar Sunshot iyo Battery Breakthrough, taasoo keenaysa kaydinta $1.3bn muddo toban sano ah.",
+      "src_hash": "fb8894ccaca7"
+    },
+    "federal.energy.lib.1": {
+      "text": "Isbahaysigu wuxuu sheegay in Dowlad Taylor Coalition ay tirtiri doonto waajibaadka net zero, tirtiri doonto Safeguard Mechanism, ka saari doonto mamnuucidda nukliyeerka, oo ay joojin doonto afarta aag ee dabaysha badda ee offshore wind. Waxay sidoo kale sheegtay inay taageeri doonto dhuxusha, gaaska, biyaha, nukliyeerka, baytariyada iyo tamarta dib loo cusboonaysiin karo \"meelaha saxda ah\", iyo inay la shaqayn doonto milkiilayaasha warshadaha dhuxusha si soo saarku u socdo.",
+      "src_hash": "06890cea7163"
+    },
+    "federal.energy.lib.2": {
+      "text": "Isbahaysiga wuxuu soo jeedinayaa in kaydka shidaalka la laba jibbaaro ilaa 60 maalmood, iyo in la aasaaso 800 milyan oo doolar oo Australian Fuel Security Facility ah, si loo taageero in ka badan 1 bilyan oo litir oo kaydka shidaalka cusub ah. Wuxuu sidoo kale soo jeedinayaa Fuel Price Shield, kaas oo cashuurta shidaalka 50 boqolkiiba hoos u dhigi doono marka qiimaha batroolka ee adduunka uu sii joogo ka sarreeya 100 doolar oo Mareykan ah hal bariil muddo laba toddobaad ah.",
+      "src_hash": "b68db1f19f46"
+    },
+    "federal.energy.lib.3": {
+      "text": "Qorshaha Isbahaysiga, sida loo sharraxay, wuxuu ku lug leeyahay in la joojiyo siyaasadaha hawlaha hawada ee gawaarida iyo warshadaha, in la dayo afar aag oo shidaal badda ka hoosaysa (offshore wind zones), iyo in la baabi'iyo Sharciga Isbadalka Cimilada si loo meesha ka saaro bartilmaameedyada eber saafi ah ee sharciga ku qoran. Malcolm Turnbull wuxuu sheegay in tani ay keeni doonto qiimaha korontada oo kor u kaca, iyo in ay dhaawici doonto maalgashiga shabakadda korontada.",
+      "src_hash": "60dad7c2c798"
+    },
+    "federal.energy.on.1": {
+      "text": "One Nation wuxuu soo jeedinayaa in la beddelo Cashuurta Kheyraadka Batroolka (PRRT) ee mashaariicda gaaska cusub, oo lagu beddelo royalti Commonwealth oo go'an oo ku saabsan wax soo saarka. Mashaariicda hadda jira waxay ku sii jiri doonaan nidaamka PRRT ee la ilaaliyey (grandfathered). Hanson ma siin heer ama saadaalin dakhli, in kasta oo ABC ay sheegtay in heer 10 boqolkiiba la soo sheegay.",
+      "src_hash": "3e2c0c693252"
+    },
+    "federal.energy.on.2": {
+      "text": "One Nation wuxuu soo jeedinayaa jebin cashuur 30 boqolkiiba oo sahaminta ah, taasoo lagu beddelayo in Commonwealth-ku xaq u yeelan doono inuu iibsado 30 boqolkiiba saamiga mashaariicda cusub. Hanson wuxuu sheegay in dowladdu gaasheeda suuqa gudaha u jihayn karto, faa'iidooyinkana ku rakibi karto sanduuq maalgelin dowladeed oo madax-bannaan (sovereign wealth fund).",
+      "src_hash": "7d628ff0fa0f"
+    },
+    "federal.energy.on.3": {
+      "text": "Siyaasadda la daabacay ee One Nation waxay dalbanaysaa in $6.8bn lagu bixiyo dhisidda hal reactor oo nuclear ah goob ay taageerto wada-tashiga bulshada. Hanson ayaa sidoo kale sheegay in laba reactor lagu dhisi lagu dhisi xeebta bari, iyo in lacag canshuurta dadweynaha la siiyo si power station-ka dhuxulka ee Loy Yang u sii shaqeeyo.",
+      "src_hash": "04745c63ff91"
+    },
+    "federal.energy.grn.1": {
+      "text": "Greens waxay qorsheynaysaa inay sharci ku dejiso 75% hoos u dhigista qiiqa 2030 iyo net-zero 2035, iyadoo ujeedadu tahay 100% tamar cusub ee dib loo cusbooneysiin karo 2030, oo ay maamusho Taskforce Qaran oo ah Ficil Cimilada. Qorshaha siyaasadeed ee xisbiga ayaa sidoo kale dalbanaya korontada 100% dib loo cusbooneysiin karo \"sida ugu dhakhsaha badan ee suurtagal ah\" iyo maalgelin dadweyne oo lagu maalgeliyo shabakadaha gudbinta.",
+      "src_hash": "eb3bed8227a3"
+    },
+    "federal.energy.grn.2": {
+      "text": "Greens waxay qorsheynaysaa in ay mamnuucdo dhamaan mashaariicda cusub ee dhuxulka, batroolka iyo gaasta, ay jaretiso ogolaanshaha baadhista, oo ay tallaabo-tallaabo uga baxdo korontada dhuxulka 2030 iyadoo jadwal qaran oo xidhitaanka ay maamusho AEMO. Qorshahooda siyaasadeed ayaa sidoo kale dalbanaya in si nidaamsan loo joojiyo soo saarista, isticmaalka iyo dhoofinta shidaalka fosil ilaa eber, iyo in la joojiyo deeqaha shidaalka fosil.",
+      "src_hash": "a226e269d164"
+    },
+    "federal.energy.grn.3": {
+      "text": "Greens waxay soo jeedinayaan in dib loo soo celiyo qiimaha kaarboonka $100 halkii tan loogu talagalay kuwa wasakheeya ee sanadkiiba ugu yaraan 25,000 tan soo saara, iyo in qorshahaas laga mamnuuco xisaabinta qaybta caalamiga ah ee offsets.",
+      "src_hash": "c707830d4172"
+    },
+    "federal.housing.lab.1": {
+      "text": "Budeedda 2026-27: Negative gearing waxaa loo xaddidi doonaa guryaha cusub oo keliya laga bilaabo 1 July 2027. Maalgashiga la sameeyay ka hor 7:30pm AEST 12 May 2026 ma saamayn doono. Dowladdu waxay sheegtay in tan ay caawin doonto 75,000 qof inay guri iibsadaan muddo toban sano ah.",
+      "src_hash": "53dcc7e30380"
+    },
+    "federal.housing.lab.2": {
+      "text": "Mamnuucidda maalgashatada shisheeye ee iibsashada guryaha jira waxaa la kordhiyay ilaa bartamihii 2029.",
+      "src_hash": "b2b995091b3c"
+    },
+    "federal.housing.lab.3": {
+      "text": "Lacag dheeri ah oo $2bn ah oo loogu talagalay waddooyinka, biyaha iyo kaabayaasha kale ee loo baahan yahay guryaha cusub. Dowladdu waxay sheegtay in tan ay taageeri doonto ilaa 65,000 guri muddo toban sano ah.",
+      "src_hash": "726f4f082a08"
+    },
+    "federal.housing.lib.1": {
+      "text": "Xisbiga Coalition wuxuu sheegay in uu sannad kasta xadidi doono tirada guud ee socdaalka dibadda ee soo galaya iyadoo lagu salaynayo tirada guryaha cusub ee dhammaystirmaya Australia. Wasiirka Guryaha wuxuu tirada dhammaystirka u soo gudbin doonaa Baarlamaanka sannad kasta, waxaana uu dejin doonaa xadka sannadka soo socda.",
+      "src_hash": "bd3f08dae89e"
+    },
+    "federal.housing.lib.2": {
+      "text": "Ismaamulku wuxuu soo jeedinayaa Sanduuq Kaabayaasha Guryaha oo ah $5 bilyan, oo loogu talagalay biyaha, nidaamka wasakhda, korontada iyo waddooyinka, kaasoo sheegaya inuu furi karo ilaa 400,000 guri, iyadoo ugu yaraan $1.5 bilyan (30 boqolkiiba) loo ilaaliyo gobollada, miyiga iyo meelaha fog-fog ah. Waxa kale oo uu sheegayaa in jebinta Koodhka Dhismaha Qaranka, iyadoo la ilaalinayo heerarka amniga aasaasiga ah, ay hoos u dhigi karto kharashka guri cusub ilaa $70,000.",
+      "src_hash": "96d3540d1c6f"
+    },
+    "federal.housing.lib.3": {
+      "text": "Ismaamulku wuxuu doonayaa in qorshaha hantidhowrka 5 boqolkiiba loo xaddido muwaadiniinta Australia, iyo in la tirtiro isbeddelada cashuurta guryaha ee Labor, kuwaas oo uu sheegay inay si kale u kharribi doonaan ugu yaraan 35,000 oo guri cusub. Qiyaasahiisa kharashka, oo ay qiimeeyeen Xafiiska Miisaaniyadda Baarlamaanka (Parliamentary Budget Office), ayaa muujinaya $4.7 bilyan oo kaydsi isku dhafan ah oo ka timaada iska daynta Help to Buy, sanduuqa guryaha bulshada, dhiirigelinta cashuurta ee build-to-rent, iyo lacagaha loo bixiyo gobolada oo buuxiya bartilmaameedyada bixinta guryaha.",
+      "src_hash": "34a564bf62d8"
+    },
+    "federal.housing.on.1": {
+      "text": "Qorshaha guryaha ee One Nation wuxuu siin doonaa milkiileyaasha ajnabiga ah ee guryaha Australia laba sano oo ay guryahooda ku iibiyaan Australiyaan, haddii kale dowladda ayaa dib u qabsan doonta. Pauline Hanson waxay sheegtay inuu khuseeyo dadka haysta viisooyinka ku meel gaarka ah iyo dadka ajnabiga ah ee ku nool dibadda, uusan khuseyn degganaanshaha joogtada ah, waxaana uu joojin doonaa ardayda caalamiga ah, dadka aan degganaanshaha joogtada ahayn iyo kuwa aan muwaadin ahayn inay iibsadaan guryaha mustaqbalka.",
+      "src_hash": "c7a6cab81bf6"
+    },
+    "federal.housing.on.2": {
+      "text": "Hanson waxay dhibaatada guryaha ku xidhaysaa soo galootiga, iyadoo sheegaysa in sababta ugu weyn ee baahida loo qabo ay tahay soo galoot badan. One Nation waxay soo saartay qiyaas ay sheegtay inuu muujinayo in qorshaheeda ah in soo galootiga dibadda ee saafiga ah lagu dhimo 130,000 saddex sano gudahood, uu kireeystayaasha ka badbaadin doono $2000 ilaa $4300 sanadkiiba.",
+      "src_hash": "d67b42554910"
+    },
+    "federal.housing.grn.1": {
+      "text": "Barnaamij: in la xaaqo taxa guryaha (negative gearing) iyo in la baabi'iyo dhimista iyo ka-dhaafista canshuurta faa'iidada hantida guryaha (capital gains tax) ee guryaha.",
+      "src_hash": "f5dc9875654e"
+    },
+    "federal.housing.grn.2": {
+      "text": "Barnaamij: qaybta guryaha dadweynaha iyo kuwa bulshada si weyn loo kordhiyo, iyadoo guryaha dadweynaha iyo kuwa bulshada aan qiimahoodu ka badnaan 25% dakhliga qoyska.",
+      "src_hash": "a26b1415c2b1"
+    },
+    "federal.budget.lab.1": {
+      "text": "Miisaaniyadda 2026-27 (12 May 2026): dhimista 50% ee canshuurta faa'iidada hantida (capital gains tax) waxaa lagu beddelayaa kor u qaadista qiimaha lacagta (inflation indexation) laga bilaabo 1 July 2027, iyadoo la leeyahay canshuur ugu yaraan 30% oo ku saabsan faa'iidada la gaadhay. Guryaha cusub waa laga dhaafay.",
+      "src_hash": "b91701aebb25"
+    },
+    "federal.budget.lab.2": {
+      "text": "Canshuur-ka-dhimista \"$250 Working Australians Tax Offset\" laga bilaabo July 2028, oo kharash ahaan doona $6.4bn muddo afar sano ah.",
+      "src_hash": "6c80a7ac9494"
+    },
+    "federal.budget.lab.3": {
+      "text": "Hoos-u-dhaca miisaaniyadda ee $31.5bn (1.0% wax soo saarka gudaha ee GDP) sannadka 2026-27. Saadaasha Khasnadda waxay saadaalinaysaa in isbeddellada miisaaniyadda ay kor u qaadi doonaan $77bn muddada toban sano ee ilaa 2036-37.",
+      "src_hash": "fcbeea446c4d"
+    },
+    "federal.budget.lib.1": {
+      "text": "Coalition-ku wuxuu sheegay inuu leeyahay xirmo kaydinta miisaaniyadda ah oo $31 bilyan ah oo daboolaysa 2028-29 ilaa 2031-32. Waxay sheegtay in xirmadaasi ay miisaaniyadda ka dhigi doonto mid $22 bilyan ka wanaagsan afar sano kadib markii la maalgeliyo Tax Back Guarantee-ka oo $20 bilyan ah.",
+      "src_hash": "3e07bea439a6"
+    },
+    "federal.budget.lib.2": {
+      "text": "Isbahaysiga wuxuu sheegay in Tax Back Guarantee-ku uu kor u qaadi doono heerarka canshuurta dakhliga ee la xidhiidha kicinta qiimaha (inflation), isagoo beddelaya Working Australians Tax Offset-ka Labor. Cashuur-bixiye caadi ah, wuxuu sheegay in tani micnaheedu tahay $250 oo dheeraad ah sannadka koowaad, oo kordhaya ilaa $500, $750 iyo $1,000 sannadaha soo socda.",
+      "src_hash": "3eb5b52b57a6"
+    },
+    "federal.budget.lib.3": {
+      "text": "Isbahaysiga wuxuu sheegay inuu dib u soo rogi doono xadidaad waajib ah oo canshuurta ku saabsan, inuu xaddidi doono kordhinta kharashka si ka hooseeya kobaca dhaqaalaha, oo uu ujeedo ka dhigan doono dib u soo celinta dheeraadka (surplus). Wuxuu sidoo kale soo jeediyay Future Generations Fund oo keydin doonta 80 senti oo ka mid ah doolar kasta oo ah faa'iido kheyraad oo ka badan saadaasha, si loo bixiyo deymaha loona maalgeliyo kaabayaasha.",
+      "src_hash": "91b4200b2066"
+    },
+    "federal.budget.on.1": {
+      "text": "Hal Nation waxay ballan qaadday inay saddex sano hoos u dhigto canshuurta shidaalka, dhigto kala qaybsanaanta dakhliga labada qof ee ilmo ama qof ku tiirsan, ka saarto canshuurta GST ee qandaraasyada caymiska, iyo inay ka saarto canshuurta khamriga laga iibiyo bararka. Waxay sidoo kale ballan qaadday maalgelin dheeraad ah oo Medicare ah, xadka dakhliga pensionka ee sare oo ka hor imanaya in gargaarka dawladda la lumiyo, iyo heer canshuur-ka-xor ah oo $35,000 ah oo hawlgabka loogu talagalay.",
+      "src_hash": "65e35832f6ce"
+    },
+    "federal.budget.on.2": {
+      "text": "Pauline Hanson, jawaabteeda miisaaniyadda federaalka, waxay ballan qaadday inay kala qaybsanaanta dakhliga u fidiso dhammaan qoysaska. Waxay sheegtay in canshuur-dhimista 68¢ maalinle ee miisaaniyadda \"si buuxda loo baabi'in doonaa kor u kaca heerarka canshuurta\".",
+      "src_hash": "661c2749b25d"
+    },
+    "federal.budget.on.3": {
+      "text": "Warbixin ayaa sheegaysa in siyaasadaha muhiimka ah ee kharashka nolosha ee Hal Nation ay kharash ka dhigi karaan miisaaniyadda federaalka in ka badan $90 bilyan. Waxay sheegaysaa in dhaqaaleyahannadu su'aal ka keenayaan in xad-dhaafka kharashka ay xisbigu soo jeediyay ay ku filan yihiin inay daboolaan kharashkaas.",
+      "src_hash": "69361abd4f42"
+    },
+    "federal.budget.grn.1": {
+      "text": "Waxay ku baaqday Labor inay ka saarto $33bn oo ah canshuur-dhimista hantida guryaha, lacagtaasna ay u isticmaasho caawinta qoysaska (war-saxaafadeed xisbiga, 13 June 2026).",
+      "src_hash": "9e82392c8347"
+    },
+    "federal.budget.grn.2": {
+      "text": "Bishii Juun 2026 Golaha Senate-ka ayuu taageeray xirmada canshuuraha ee Xisbiga Shaqaalaha, isagoo ansixiyay wax ka bedel xidhaya godka u ogolaa maalgashiga guryaha ee sanduuqyada hawlgalinta naftooda ee is-maamulka ah.",
+      "src_hash": "fd72b05142b1"
+    },
+    "federal.services.lab.1": {
+      "text": "Miisaaniyadda 2026-27: $25bn oo dheeraad ah muddo shan sano ah oo loogu talagalay isbitaallada dadweynaha, iyadoo laga gaaray heshiis lala yeelanayo gobollada iyo dhulalka.",
+      "src_hash": "6df230ba16df"
+    },
+    "federal.services.lab.2": {
+      "text": "Miisaaniyadda 2026-27: lacag-celinta caymiska caafimaadka ee gaarka ah ee dadka ka weyn 65 sano loo dhimay heerka dadka da'doodu ka yar tahay.",
+      "src_hash": "3918c3dba281"
+    },
+    "federal.services.lab.3": {
+      "text": "Miisaaniyadda 2026-27: $1bn oo loogu talagalay 5,000 oo sariir oo dheeraad ah oo daryeelka da'da, iyo $450m oo loogu talagalay tallaalka RSV ee bilaashka ah dadka ka weyn 75 sano iyo dadka asaliga ah ee ka weyn 60 sano.",
+      "src_hash": "ba8ae1d11c27"
+    },
+    "federal.services.lib.1": {
+      "text": "Ma jirin wax siyaasad caafimaad ama waxbarasho oo Coalition ah oo laga helay ilaha la akhriyay. Taylor wuxuu ku dhaleeceeyay isbeddelka lacag-celinta caafimaadka gaarka ah ee dadka da'doodu ka weyn tahay 65 sano, laakiin ma uu ballan qaadin in la soo celin doono.",
+      "src_hash": "944f97128410"
+    },
+    "federal.services.on.1": {
+      "text": "One Nation waxay ballan qaadday in ay Australia ka saari doonto Ururka Caafimaadka Adduunka iyo in ay joojin doonto Hay'adda Alaabta Daawada ee Therapeutic Goods Administration, iyadoo \"shaqooyinkeeda muhiimka ah\" loo wareejin doono waaxda caafimaadka. Waxay sidoo kale soo jeedinaysaa in kaarka Medicare lagu daro sawir aqoonsi.",
+      "src_hash": "531b6d06ec26"
+    },
+    "federal.services.on.2": {
+      "text": "Peter Breadon oo ka tirsan Grattan Institute wuxuu sheegay in TGA hore u tahay qayb ka mid ah waaxda caafimaadka oo inta badan lacagteeda laga helo dib-u-soo-celinta kharashka. Wuxuu sidoo kale sheegay in lacagta 3 bilyan oo dollar ee Medicare ee One Nation tilmaamtay ay khuseyso ku-dhicidda shuruudaha ee bixiyeyaasha, ma aha khiyaano ay dadweynuhu sameeyeen.",
+      "src_hash": "2be57be57633"
+    },
+    "federal.services.grn.1": {
+      "text": "Barnaamijka: daryeelka ilkaha oo dadweynaha oo dhan loo bixiyo lacag dowladu bixiso, iyo helitaan bilaash ah oo dhakhaatiirta guryaha (GP) iyo adeegyada kale ee caafimaadka aasaasiga ah.",
+      "src_hash": "79113fa4d778"
+    },
+    "federal.services.grn.2": {
+      "text": "Jukeyn: shirkad dawlad leh oo soo saarta dawooyinka iyo tallaalka.",
+      "src_hash": "8d6e0aa5ee86"
+    },
+    "federal.other.lab.1": {
+      "text": "Miisaaniyadda 2026-27: barnaamijka joogtada ah ee socdaalka oo lagu hayo 185,000 meel, iyo xakameyn adag oo ku saabsan viisooyinka Working Holiday Maker.",
+      "src_hash": "4f9c614104d5"
+    },
+    "federal.other.lab.2": {
+      "text": "Miisaaniyadda 2026-27: kobaca NDIS oo loo dhimayo ilaa 10% ilaa 5% ilaa 6% sanadkiiba.",
+      "src_hash": "9a0688f3f6b8"
+    },
+    "federal.other.lib.1": {
+      "text": "Coalition-ku wuxuu sheegay inuu kala bixi doono Viisooyinka Ardayda Ku Meel Gaarka ah, wuxuuna xaddidi doonaa inta badan codsadayaasha labaad ee viisooyinka ardayda, wuxuuna xaddidi doonaa bilowga ardayda caalamiga ah ilaa 240,000. Waxa kale oo uu soo jeediyay in la kala badhdho soo galitaanka caawimada bini'aadantinimada ilaa 10,000 sanadkiiba, iyo in la yareeyo viisooyinka bridging-ka ah ee ka ku dhawaad 414,000 ilaa 20,000.",
+      "src_hash": "93e2c92fbe22"
+    },
+    "federal.other.lib.2": {
+      "text": "Ittifaaqa ayaa sheegaya in, iyada oo ay la shaqeynayso Xafiiska Miisaaniyadda Baarlamaanka, ay qiyaasayso in xirmada socdaalka ay saamayn miisaaniyadeed togan ku yeelan doonto qiyaastii $260 milyan muddo afar sano ah. Waxay sheegaysaa in qiyaasaha buuxa la sii deyn doono ka hor doorashada xigta, ABC-na wuxuu xusayaa in aanu sii dayn qaabaynta saamaynta dhaqaale ee ballaaran.",
+      "src_hash": "e57d6333a9ad"
+    },
+    "federal.other.on.1": {
+      "text": "Socdaalka ka yara dhig in ka badan 570,000 marka loo eego heerarkiisa hadda, oo ka soo masaafuriso 75,000 qof oo ay u yaqaanno socdaalayaal sharci darro ah, oo ay ku jiraan kuwa fiisoyinkooda dhaafa.",
+      "src_hash": "fd2c1432580f"
+    },
+    "federal.other.on.2": {
+      "text": "ABC ka dhig adeeg lacag bixin ah magaalooyinka, oo SBS xir.",
+      "src_hash": "61f52ffedf93"
+    },
+    "federal.other.grn.1": {
+      "text": "Barnaamij: jooji xabsiga socdaalka ee waajibka ah iyo kan aan xadidnayn, oo mar kasta si loo sii daayo marka hubinta caafimaadka, amniga iyo aqoonsiga la dhammeeyo, ugu badnaan toddobo maalmood gudahood.",
+      "src_hash": "6d1db0b896fd"
+    },
+    "federal.polls.1": {
+      "text": "Newspoll, 15 ilaa 18 Noofambar 2026 (1,229 qof): Labor 27%, One Nation 27%, Coalition 22%, Greens 14%, kuwa kale 10%. Net approval-ka Albanese wuxuu ahaa -31, taas oo ah heerkii ugu hooseeyay ee uu weligiis gaaro.",
+      "src_hash": "7fc86c8b24f6"
+    },
+    "federal.polls.2": {
+      "text": "Newspoll, 3 ilaa 7 Agoosto 2026 (1,242 qof): Labor 29%, One Nation 29%, Coalition 18%, Greens 14%, kuwa kale 10%.",
+      "src_hash": "8260ce98324e"
+    },
+    "federal.polls.3": {
+      "text": "Doorashadii 3 May 2025, Labor waxay ku guulaysatay 94 kursi oo ka mid ah 150-ka kursi ee Golaha Wakiilada, Coalition waxay heshay 43, Greens na 1.",
+      "src_hash": "7726b8a197ac"
+    },
+    "federal.polls.4": {
+      "text": "Angus Taylor wuxuu ku beddelay Sussan Ley hogaamiyaha Liberal iyo Hogaamiyaha Mucaaradka bishii Febraayo 2026. Matt Canavan ayaa hogaamiya Nationals.",
+      "src_hash": "c6c31d98b024"
+    },
+    "federal.polls.5": {
+      "text": "David Shoebridge waxa uu noqday hogaamiyaha Greens 30 Sebtembar 2026 kadib markii Larissa Waters ay iska casushay sababo caafimaad awgood. Ku xigeenka hogaamiyaha waa Steph Hodgins-May.",
+      "src_hash": "9287b8526ab4"
+    },
+    "federal.polls.6": {
+      "text": "One Nation waxay haysaa laba kursi oo Golaha Wakiilada ah: Farrer, oo ay ku guuleysatay doorashada dib-u-yimaadda, iyo New England, kaas oo xildhibaankiisa Barnaby Joyce uu xisbiga ku biiray Nationals-ka Diseembar 2025. Waxay sidoo kale haysaa afar kursi oo Golaha Sare ah.",
+      "src_hash": "756bbd4b5999"
+    }
+  }
+}

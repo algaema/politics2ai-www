@@ -1,0 +1,274 @@
+{
+  "strings": {
+    "title": {
+      "text": "Elección federal australiana: comparación de políticas de los partidos",
+      "src_hash": "2d8e7ee12d5c"
+    },
+    "sub": {
+      "text": "Laborista, Coalición Liberal-Nacional, One Nation, Verdes. Lo que cada partido ha hecho o propuesto desde las elecciones de mayo de 2025. Cada punto lleva una fuente numerada. Última actualización: 15 dic 2026.",
+      "src_hash": "17c9bf62ddaa"
+    },
+    "notice": {
+      "text": "No se ha convocado ninguna elección federal. Las entradas del Partido Laborista son decisiones de gobierno o medidas presupuestarias; las de los demás partidos son propuestas y posiciones programáticas, y pueden cambiar antes de la próxima elección.",
+      "src_hash": "13b15e359c04"
+    },
+    "cdLabel": {
+      "text": "Cuenta regresiva hasta la fecha más tardía posible para la próxima elección de la Cámara de Representantes: sábado 23 de septiembre de 2028, 8:00 a. m. AEST (fecha supuesta). La fecha real podría ser anterior.",
+      "src_hash": "bad889e68119"
+    },
+    "noteB": {
+      "text": "El Partido Laborista está en el gobierno, por lo que sus entradas son decisiones y medidas presupuestarias; las demás entradas son propuestas. «Plataforma» indica la política vigente de un partido y no un anuncio reciente. Las afirmaciones sobre costos o efectos se muestran como afirmación de ese partido. Las entradas de One Nation provienen de un resumen de un discurso de Pauline Hanson de junio de 2026, porque el sitio web del partido rechazó el acceso automatizado.",
+      "src_hash": "07bb7a3a76ea"
+    },
+    "pn_lab": {
+      "text": "Partido Laborista Australiano",
+      "src_hash": "b92292e16f2f"
+    },
+    "pn_lib": {
+      "text": "Coalición Liberal-Nacional",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Los Verdes de Australia",
+      "src_hash": "bce55fa62ea9"
+    },
+    "pn_on": {
+      "text": "Una Nación de Pauline Hanson",
+      "src_hash": "b14c4bc33ee9"
+    },
+    "pd_lab": {
+      "text": "En el gobierno. Reelegido en las elecciones del 3 de mayo de 2025. Primer ministro Anthony Albanese",
+      "src_hash": "82928cd46d9a"
+    },
+    "pd_lib": {
+      "text": "Oposición. Líder del Partido Liberal, Angus Taylor; líder de los Nacionales, Matt Canavan",
+      "src_hash": "9dd3d8ee3f1f"
+    },
+    "pd_grn": {
+      "text": "Líder, David Shoebridge (desde el 30 de septiembre de 2026)",
+      "src_hash": "e67623858b36"
+    },
+    "pd_on": {
+      "text": "Líder, Pauline Hanson",
+      "src_hash": "d2a8fff724ca"
+    },
+    "ctx": {
+      "text": "Las últimas elecciones federales se celebraron el 3 de mayo de 2025{1}. Las elecciones federales no tienen fecha fija. La Biblioteca Parlamentaria indica el 23 de septiembre de 2028 como la fecha límite para una elección de la Cámara de Representantes, y el 20 de mayo de 2028 como la fecha límite para una elección conjunta de la Cámara y de la mitad del Senado{2}. Esta página cuenta atrás hasta el 23 de septiembre de 2028; la primera ministra o el primer ministro puede convocar las elecciones antes.",
+      "src_hash": "b4b40786784b"
+    }
+  },
+  "bullets": {
+    "federal.energy.lab.1": {
+      "text": "Esquema Nacional de Reserva de Gas, anunciado el 22 de diciembre de 2025: los exportadores de gas de la costa este deberán reservar entre el 15 % y el 25 % de su producción para uso australiano, con inicio previsto en 2027.",
+      "src_hash": "5cdaa9b3dcb2"
+    },
+    "federal.energy.lab.2": {
+      "text": "Presupuesto 2026-27: más de 10 000 millones de dólares para el suministro de combustible, incluida una reserva de 3200 millones de dólares, de propiedad estatal, de mil millones de litros de gasóleo y combustible para aviones.",
+      "src_hash": "e4e1414c5778"
+    },
+    "federal.energy.lab.3": {
+      "text": "Presupuesto 2026-27: pone fin a la financiación de un programa de hidrógeno verde y de los programas Solar Sunshot y Battery Breakthrough, lo que supone un ahorro de 1300 millones de dólares en diez años.",
+      "src_hash": "fb8894ccaca7"
+    },
+    "federal.energy.lib.1": {
+      "text": "La Coalición afirma que un Gobierno de la Coalición Taylor eliminaría los mandatos de cero emisiones netas, eliminaría el Mecanismo de Salvaguarda, levantaría la prohibición de la energía nuclear y cancelaría cuatro zonas de energía eólica marina. También afirma que respaldaría el carbón, el gas, la hidroelectricidad, la energía nuclear, las baterías y las renovables «en los lugares adecuados», y que trabajaría con los propietarios de centrales de carbón para mantener la generación en funcionamiento.",
+      "src_hash": "06890cea7163"
+    },
+    "federal.energy.lib.2": {
+      "text": "La Coalición propone duplicar las reservas de combustible a 60 días y crear un Fondo Australiano de Seguridad de Combustibles de 800 millones de dólares australianos para respaldar más de 1000 millones de litros de nueva capacidad de almacenamiento de combustible. También propone un Escudo de Precios de Combustible que reduce a la mitad el impuesto a los combustibles cuando el precio mundial del petróleo se mantiene por encima de US$100 por barril durante dos semanas.",
+      "src_hash": "b68db1f19f46"
+    },
+    "federal.energy.lib.3": {
+      "text": "El plan de la Coalición, tal como se describe, implica eliminar las políticas de emisiones para vehículos e industria, abandonar cuatro zonas de energía eólica marina y derogar la Ley de Cambio Climático para eliminar los objetivos legislados de cero neto. Malcolm Turnbull afirma que esto provocaría facturas de electricidad más altas y debilitaría la inversión en la red eléctrica.",
+      "src_hash": "60dad7c2c798"
+    },
+    "federal.energy.on.1": {
+      "text": "One Nation propone reemplazar el Impuesto sobre la Renta de Recursos Petrolíferos (PRRT) en los nuevos proyectos de gas por una regalía federal fija sobre la producción. Los proyectos existentes seguirían bajo un régimen de PRRT con cláusula de derechos adquiridos. Hanson no indicó una tasa ni previsiones de ingresos, aunque la ABC informa que se ha mencionado una tasa del 10 por ciento.",
+      "src_hash": "3e2c0c693252"
+    },
+    "federal.energy.on.2": {
+      "text": "One Nation propone una exención fiscal del 30 por ciento para la exploración, a cambio de que la Mancomunidad tenga la opción de comprar una participación del 30 por ciento en los nuevos proyectos. Hanson afirma que el gobierno podría destinar su gas al mercado interno y canalizar los beneficios a un fondo soberano de inversión.",
+      "src_hash": "7d628ff0fa0f"
+    },
+    "federal.energy.on.3": {
+      "text": "La política publicada de One Nation prevé gastar 6,8 mil millones de dólares en la construcción de un reactor nuclear en un emplazamiento respaldado por consultas con la comunidad. Hanson también ha dicho que deberían construirse dos reactores en la costa este y que la financiación pública debería mantener en funcionamiento la central de carbón Loy Yang.",
+      "src_hash": "04745c63ff91"
+    },
+    "federal.energy.grn.1": {
+      "text": "Los Verdes planean legislar un recorte de emisiones del 75 % para 2030 y la neutralidad de carbono para 2035, con el objetivo de alcanzar el 100 % de energías renovables para 2030, coordinado por una Fuerza de Tarea Nacional de Acción Climática. La plataforma de políticas del partido también pide que la electricidad sea 100 % renovable «lo antes posible» e inversión pública en las redes de transmisión.",
+      "src_hash": "eb3bed8227a3"
+    },
+    "federal.energy.grn.2": {
+      "text": "Los Verdes planean prohibir todos los nuevos proyectos de carbón, petróleo y gas, cancelar los permisos de exploración y eliminar gradualmente la generación eléctrica con carbón para 2030, con un calendario nacional de cierres gestionado por AEMO. Su plataforma también pide una eliminación ordenada de la extracción, el consumo y la exportación de combustibles fósiles hasta llegar a cero, y la eliminación de los subsidios a los combustibles fósiles.",
+      "src_hash": "a226e269d164"
+    },
+    "federal.energy.grn.3": {
+      "text": "Los Verdes proponen restablecer un precio del carbono de 100 dólares por tonelada para los grandes contaminadores que emitan al menos 25.000 toneladas al año, y prohibir las compensaciones internacionales en el marco de ese esquema.",
+      "src_hash": "c707830d4172"
+    },
+    "federal.housing.lab.2": {
+      "text": "La prohibición a los inversores extranjeros de comprar viviendas existentes se amplía hasta mediados de 2029.",
+      "src_hash": "b2b995091b3c"
+    },
+    "federal.housing.lab.3": {
+      "text": "Otros 2.000 millones de dólares para carreteras, agua y otras infraestructuras necesarias para la vivienda nueva. El gobierno afirma que esto respaldará hasta 65.000 viviendas en diez años.",
+      "src_hash": "726f4f082a08"
+    },
+    "federal.housing.lib.1": {
+      "text": "La Coalición afirma que limitaría la migración neta de ultramar cada año al número de viviendas nuevas terminadas en Australia. El ministro de Vivienda informaría anualmente al Parlamento de la cifra de viviendas terminadas, y fijaría el tope del año siguiente.",
+      "src_hash": "bd3f08dae89e"
+    },
+    "federal.housing.lib.2": {
+      "text": "La Coalición propone un Fondo de Infraestructura de Vivienda de 5.000 millones de dólares para agua, alcantarillado, energía y carreteras, que, según afirma, desbloquearía hasta 400.000 viviendas, con al menos 1.500 millones de dólares (30 por ciento) reservados exclusivamente para zonas regionales, rurales y remotas. También afirma que recortar el Código Nacional de la Construcción, manteniendo las normas básicas de seguridad, reduciría el costo de una vivienda nueva hasta en 70.000 dólares.",
+      "src_hash": "96d3540d1c6f"
+    },
+    "federal.housing.lib.3": {
+      "text": "La Coalición propone reservar el esquema de depósito del 5 por ciento para ciudadanos australianos y eliminar los cambios tributarios de vivienda del Partido Laborista, que, según afirma, costarían al menos 35.000 viviendas nuevas. Sus cálculos, evaluados por la Oficina Presupuestaria Parlamentaria, muestran un ahorro combinado de 4.700 millones de dólares al abandonar Ayuda para Comprar, el fondo de vivienda social, los incentivos fiscales para construcción para alquiler y los pagos a los estados que cumplan con las metas de oferta de vivienda.",
+      "src_hash": "34a564bf62d8"
+    },
+    "federal.housing.on.1": {
+      "text": "La plataforma de vivienda de One Nation daría a los propietarios extranjeros de viviendas en Australia dos años para vender su propiedad a un australiano o que el gobierno se la quite. Pauline Hanson dijo que se aplica a titulares de visados temporales y a ciudadanos extranjeros residentes en el exterior, no a residentes permanentes, y que impediría que estudiantes internacionales, residentes no permanentes y no ciudadanos compren propiedades en el futuro.",
+      "src_hash": "c7a6cab81bf6"
+    },
+    "federal.housing.on.2": {
+      "text": "Hanson vincula la crisis de vivienda con la inmigración, y afirma que el mayor impulsor de la demanda es la alta inmigración. One Nation publicó un modelo que, según afirma, demuestra que su plan de reducir la migración neta de ultramar a 130.000 personas en tres años ahorraría a los inquilinos entre 2.000 y 4.300 dólares al año.",
+      "src_hash": "d67b42554910"
+    },
+    "federal.housing.grn.1": {
+      "text": "Propuesta: eliminar gradualmente el negative gearing (deducción de pérdidas inmobiliarias) y suprimir los descuentos y exenciones del impuesto sobre las ganancias de capital en inmuebles.",
+      "src_hash": "f5dc9875654e"
+    },
+    "federal.housing.grn.2": {
+      "text": "Propuesta: una proporción mucho mayor de vivienda pública, con vivienda pública y comunitaria que no cueste más del 25% de los ingresos del hogar.",
+      "src_hash": "a26b1415c2b1"
+    },
+    "federal.budget.lab.1": {
+      "text": "Presupuesto 2026-27 (12 de mayo de 2026): el descuento del 50% en el impuesto sobre las ganancias de capital se sustituirá por la indexación por inflación a partir del 1 de julio de 2027, con un impuesto mínimo del 30% sobre las ganancias realizadas. Las viviendas nuevas están exentas.",
+      "src_hash": "b91701aebb25"
+    },
+    "federal.budget.lab.2": {
+      "text": "Un Working Australians Tax Offset de 250 $ a partir de julio de 2028, con un coste de 6.400 millones de $ durante cuatro años.",
+      "src_hash": "6c80a7ac9494"
+    },
+    "federal.budget.lab.3": {
+      "text": "Déficit presupuestario de 31.500 millones de dólares (1,0 % del PIB) para 2026-27. El Tesoro prevé que los cambios presupuestarios recaudarán 77.000 millones de dólares a lo largo de diez años, hasta 2036-37.",
+      "src_hash": "fcbeea446c4d"
+    },
+    "federal.budget.lib.1": {
+      "text": "La Coalición afirma que tiene un paquete de ahorros presupuestarios de 31.000 millones de dólares que abarca de 2028-29 a 2031-32. Afirma que, tras financiar la Garantía de Devolución Fiscal de 20.000 millones de dólares, el paquete dejaría al presupuesto 22.000 millones de dólares mejor en cuatro años.",
+      "src_hash": "3e07bea439a6"
+    },
+    "federal.budget.lib.2": {
+      "text": "La Coalición afirma que su Garantía de Devolución Fiscal indexaría los umbrales del impuesto sobre la renta a la inflación, sustituyendo el Descuento Fiscal para Trabajadores Australianos del Laborismo. Para un contribuyente típico, afirma que esto supone 250 dólares adicionales en el primer año, que aumentarían a 500, 750 y 1.000 dólares en los años siguientes.",
+      "src_hash": "3eb5b52b57a6"
+    },
+    "federal.budget.lib.3": {
+      "text": "La Coalición afirma que volvería a imponer un límite vinculante a los impuestos, moderaría el crecimiento del gasto hasta que sea inferior al crecimiento económico y se propondría volver al superávit. También propone un Fondo para Generaciones Futuras que destinaría 80 centavos de cada dólar de las ganancias extraordinarias de recursos por encima de lo previsto a reducir la deuda y financiar infraestructuras.",
+      "src_hash": "91b4200b2066"
+    },
+    "federal.budget.on.1": {
+      "text": "One Nation ha prometido reducir a la mitad el impuesto especial sobre los combustibles durante tres años, introducir la división de ingresos para parejas con personas a cargo, eliminar el GST de las pólizas de seguro y suprimir el impuesto especial sobre el alcohol vendido en bares. También ha prometido más financiación para Medicare, un mayor margen de ingresos para pensionistas antes de perder prestaciones y un umbral libre de impuestos de 35.000 $ para jubilados.",
+      "src_hash": "65e35832f6ce"
+    },
+    "federal.budget.on.2": {
+      "text": "En su respuesta al presupuesto federal, Pauline Hanson prometió extender la división de ingresos a todas las familias. Dijo que la rebaja fiscal de 68¢ diarios del presupuesto \"quedará completamente anulada por el arrastre de tramos\".",
+      "src_hash": "661c2749b25d"
+    },
+    "federal.budget.on.3": {
+      "text": "Un informe señala que las políticas emblemáticas de One Nation sobre el coste de la vida podrían costar al presupuesto federal más de 90.000 millones de dólares. Indica que los economistas cuestionan que los recortes de gasto propuestos por el partido lleguen a compensarlas.",
+      "src_hash": "69361abd4f42"
+    },
+    "federal.budget.grn.1": {
+      "text": "Pidió al Partido Laborista que elimine 33.000 millones de $ en concesiones fiscales sobre la propiedad y use el dinero para aliviar los hogares (comunicado del partido, 13 de junio de 2026).",
+      "src_hash": "9e82392c8347"
+    },
+    "federal.budget.grn.2": {
+      "text": "Apoyó el paquete fiscal del Partido Laborista en el Senado en junio de 2026, con una enmienda que cierra una laguna para los fondos de pensiones autogestionados que invierten en vivienda.",
+      "src_hash": "fd72b05142b1"
+    },
+    "federal.services.lab.1": {
+      "text": "Presupuesto 2026-27: 25.000 millones de dólares adicionales durante cinco años para los hospitales públicos, en virtud de un acuerdo con los estados y territorios.",
+      "src_hash": "6df230ba16df"
+    },
+    "federal.services.lab.2": {
+      "text": "Presupuesto 2026-27: el reembolso del seguro privado de salud para personas mayores de 65 años se reduce a la tasa aplicable a las demás edades.",
+      "src_hash": "3918c3dba281"
+    },
+    "federal.services.lab.3": {
+      "text": "Presupuesto 2026-27: 1.000 millones de dólares para 5.000 camas adicionales en residencias de personas mayores, y 450 millones de dólares para vacunas gratuitas contra el VRS para personas mayores de 75 años y para personas indígenas mayores de 60 años.",
+      "src_hash": "ba8ae1d11c27"
+    },
+    "federal.services.lib.1": {
+      "text": "No se encontró ninguna política de salud o educación de la Coalición en las fuentes consultadas. Taylor criticó el cambio en el reembolso de salud privada para mayores de 65 años, pero no se comprometió a revertirlo.",
+      "src_hash": "944f97128410"
+    },
+    "federal.services.on.1": {
+      "text": "One Nation ha prometido retirar a Australia de la Organización Mundial de la Salud y eliminar la Administración de Bienes Terapéuticos (TGA), integrando sus \"funciones esenciales\" en el departamento de salud. También propone añadir identificación con fotografía a las tarjetas de Medicare.",
+      "src_hash": "531b6d06ec26"
+    },
+    "federal.services.on.2": {
+      "text": "Peter Breadon, del Grattan Institute, afirma que la TGA ya forma parte del departamento de salud y que se financia principalmente mediante recuperación de costos. También sostiene que la cifra de 3.000 millones de dólares en Medicare que cita One Nation se refiere al incumplimiento por parte de prestadores, no al fraude de la ciudadanía.",
+      "src_hash": "2be57be57633"
+    },
+    "federal.services.grn.1": {
+      "text": "Plataforma: atención dental financiada con fondos públicos para todas las personas, y acceso gratuito a médicos generales y a otra atención primaria de salud.",
+      "src_hash": "79113fa4d778"
+    },
+    "federal.services.grn.2": {
+      "text": "Plataforma: un fabricante de medicamentos y vacunas de propiedad pública.",
+      "src_hash": "8d6e0aa5ee86"
+    },
+    "federal.other.lab.1": {
+      "text": "Presupuesto 2026-27: el programa de migración permanente se mantiene en 185.000 plazas, con un control más estricto de los visados de Working Holiday Maker.",
+      "src_hash": "4f9c614104d5"
+    },
+    "federal.other.lab.2": {
+      "text": "Presupuesto 2026-27: el crecimiento del NDIS se reducirá de alrededor del 10 % a entre el 5 % y el 6 % anual.",
+      "src_hash": "9a0688f3f6b8"
+    },
+    "federal.other.lib.1": {
+      "text": "La Coalición afirma que eliminaría los visados temporales para graduados, restringiría a la mayoría de los solicitantes secundarios los visados de estudiante y limitaría los inicios de estudiantes internacionales a 240.000. También propone reducir a la mitad la admisión humanitaria, hasta 10.000 al año, y recortar los visados puente de alrededor de 414.000 a 20.000.",
+      "src_hash": "93e2c92fbe22"
+    },
+    "federal.other.lib.2": {
+      "text": "La Coalición afirma que, trabajando con la Oficina Presupuestaria Parlamentaria, calcula que el paquete migratorio tendría un impacto presupuestario positivo de alrededor de 260 millones de dólares a lo largo de cuatro años. Dice que los cálculos completos se publicarán antes de las próximas elecciones, y la ABC señala que no ha publicado modelos del impacto económico más amplio.",
+      "src_hash": "e57d6333a9ad"
+    },
+    "federal.other.on.1": {
+      "text": "Reducir la inmigración en más de 570.000 personas respecto de los niveles actuales y deportar a 75.000 personas que denomina migrantes ilegales, incluidos los que exceden la duración de sus visados.",
+      "src_hash": "fd2c1432580f"
+    },
+    "federal.other.on.2": {
+      "text": "Convertir la ABC en un servicio de suscripción en las ciudades y cerrar la SBS.",
+      "src_hash": "61f52ffedf93"
+    },
+    "federal.other.grn.1": {
+      "text": "Plataforma: poner fin a la detención migratoria obligatoria e indefinida, con la liberación una vez completadas las verificaciones de salud, seguridad e identidad, en un plazo máximo de siete días.",
+      "src_hash": "6d1db0b896fd"
+    },
+    "federal.polls.1": {
+      "text": "Newspoll, del 15 al 18 de noviembre de 2026 (1.229 personas): Laborista 27 %, One Nation 27 %, Coalición 22 %, Verdes 14 %, otros 10 %. La aprobación neta de Albanese fue de -31, su mínimo histórico.",
+      "src_hash": "7fc86c8b24f6"
+    },
+    "federal.polls.2": {
+      "text": "Newspoll, del 3 al 7 de agosto de 2026 (1.242 personas): Laborista 29 %, One Nation 29 %, Coalición 18 %, Verdes 14 %, otros 10 %.",
+      "src_hash": "8260ce98324e"
+    },
+    "federal.polls.3": {
+      "text": "En las elecciones del 3 de mayo de 2025, el Partido Laborista obtuvo 94 de los 150 escaños de la Cámara de Representantes, la Coalición 43 y los Verdes 1.",
+      "src_hash": "7726b8a197ac"
+    },
+    "federal.polls.4": {
+      "text": "Angus Taylor sustituyó a Sussan Ley como líder del Partido Liberal y líder de la oposición en febrero de 2026. Matt Canavan encabeza el Partido Nacional.",
+      "src_hash": "c6c31d98b024"
+    },
+    "federal.polls.5": {
+      "text": "David Shoebridge se convirtió en líder de los Verdes el 30 de septiembre de 2026, después de que Larissa Waters dejara el cargo por motivos de salud. La líder adjunta es Steph Hodgins-May.",
+      "src_hash": "9287b8526ab4"
+    },
+    "federal.polls.6": {
+      "text": "One Nation tiene dos escaños en la Cámara de Representantes: Farrer, ganado en una elección parcial, y New England, cuyo miembro, Barnaby Joyce, se unió al partido desde los Nationals en diciembre de 2025. También tiene cuatro escaños en el Senado.",
+      "src_hash": "756bbd4b5999"
+    }
+  }
+}

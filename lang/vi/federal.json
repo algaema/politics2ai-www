@@ -1,0 +1,278 @@
+{
+  "strings": {
+    "title": {
+      "text": "Bầu cử Liên bang Australia: So sánh chính sách các đảng",
+      "src_hash": "2d8e7ee12d5c"
+    },
+    "sub": {
+      "text": "Lao động, Liên minh Tự do–Quốc gia, One Nation, Xanh. Những gì mỗi đảng đã làm hoặc đề xuất kể từ cuộc bầu cử tháng 5 năm 2025. Mỗi điểm đều có nguồn được đánh số. Cập nhật lần cuối ngày 15 tháng 12 năm 2026.",
+      "src_hash": "17c9bf62ddaa"
+    },
+    "notice": {
+      "text": "Chưa có cuộc bầu cử liên bang nào được triệu tập. Các mục của Lao động là quyết định của chính phủ hoặc biện pháp ngân sách; các mục của các đảng khác là đề xuất và quan điểm trong cương lĩnh, và có thể thay đổi trước cuộc bầu cử tiếp theo.",
+      "src_hash": "13b15e359c04"
+    },
+    "cdLabel": {
+      "text": "Đếm ngược đến ngày muộn nhất có thể cho cuộc bầu cử Hạ viện tiếp theo: Thứ Bảy ngày 23 tháng 9 năm 2028, 8:00 sáng AEST (ngày giả định). Ngày thực tế có thể sớm hơn.",
+      "src_hash": "bad889e68119"
+    },
+    "noteB": {
+      "text": "Đảng Lao động đang cầm quyền, nên các mục của đảng này là quyết định và biện pháp ngân sách; các mục khác là đề xuất. “Nền tảng” đánh dấu chính sách lập trường lâu dài của một đảng chứ không phải thông báo gần đây. Các tuyên bố về chi phí hoặc tác động được thể hiện như khẳng định của đảng đó. Các mục của One Nation được lấy từ bản tóm tắt bài phát biểu của Pauline Hanson vào tháng 6 năm 2026, vì trang web của đảng từ chối truy cập tự động.",
+      "src_hash": "07bb7a3a76ea"
+    },
+    "pn_lab": {
+      "text": "Đảng Lao động Úc",
+      "src_hash": "b92292e16f2f"
+    },
+    "pn_lib": {
+      "text": "Liên minh Tự do–Quốc gia",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Đảng Xanh Úc",
+      "src_hash": "bce55fa62ea9"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation",
+      "src_hash": "b14c4bc33ee9"
+    },
+    "pd_lab": {
+      "text": "Đang cầm quyền. Tái đắc cử trong cuộc bầu cử ngày 3 tháng 5 năm 2025. Thủ tướng Anthony Albanese",
+      "src_hash": "82928cd46d9a"
+    },
+    "pd_lib": {
+      "text": "Đối lập. Lãnh đạo Đảng Tự do Angus Taylor; lãnh đạo Đảng Quốc gia Matt Canavan",
+      "src_hash": "9dd3d8ee3f1f"
+    },
+    "pd_grn": {
+      "text": "Lãnh đạo David Shoebridge (từ ngày 30 tháng 9 năm 2026)",
+      "src_hash": "e67623858b36"
+    },
+    "pd_on": {
+      "text": "Lãnh đạo Pauline Hanson",
+      "src_hash": "d2a8fff724ca"
+    },
+    "ctx": {
+      "text": "Cuộc bầu cử liên bang gần nhất được tổ chức vào ngày 3 tháng 5 năm 2025{1}. Các cuộc bầu cử liên bang không có ngày cố định. Thư viện Quốc hội nêu ngày 23 tháng 9 năm 2028 là thời điểm muộn nhất cho cuộc bầu cử Hạ viện, và ngày 20 tháng 5 năm 2028 là thời điểm muộn nhất cho cuộc bầu cử đồng thời Hạ viện và một nửa Thượng viện{2}. Trang này đếm ngược đến ngày 23 tháng 9 năm 2028; Thủ tướng có thể tổ chức cuộc bầu cử sớm hơn.",
+      "src_hash": "b4b40786784b"
+    }
+  },
+  "bullets": {
+    "federal.energy.lab.1": {
+      "text": "Chương trình Dự trữ Khí đốt Trong nước, được công bố ngày 22 tháng 12 năm 2025: các nhà xuất khẩu khí đốt ở bờ biển phía đông phải dành 15% đến 25% sản lượng của họ cho nhu cầu sử dụng tại Úc, dự kiến bắt đầu vào năm 2027.",
+      "src_hash": "5cdaa9b3dcb2"
+    },
+    "federal.energy.lab.2": {
+      "text": "Ngân sách 2026-27: hơn 10 tỷ đô la cho nguồn cung nhiên liệu, bao gồm khoản dự trữ do chính phủ sở hữu trị giá 3,2 tỷ đô la, gồm một tỷ lít dầu diesel và nhiên liệu phản lực.",
+      "src_hash": "e4e1414c5778"
+    },
+    "federal.energy.lab.3": {
+      "text": "Ngân sách 2026-27: chấm dứt tài trợ cho một chương trình hydro xanh cùng các chương trình Solar Sunshot và Battery Breakthrough, tiết kiệm 1,3 tỷ đô la trong mười năm.",
+      "src_hash": "fb8894ccaca7"
+    },
+    "federal.energy.lib.1": {
+      "text": "Liên minh cho biết Chính phủ Liên minh Taylor sẽ bãi bỏ các nghĩa vụ đạt phát thải ròng bằng không, bãi bỏ Cơ chế Bảo vệ Phát thải, dỡ bỏ lệnh cấm năng lượng hạt nhân và hủy bỏ bốn khu vực điện gió ngoài khơi. Liên minh cũng cho biết sẽ hỗ trợ than, khí đốt, thủy điện, hạt nhân, pin và năng lượng tái tạo \"ở những nơi phù hợp\", đồng thời làm việc với chủ sở hữu nhà máy điện than để duy trì việc phát điện.",
+      "src_hash": "06890cea7163"
+    },
+    "federal.energy.lib.2": {
+      "text": "Liên minh đề xuất tăng gấp đôi dự trữ nhiên liệu lên 60 ngày và thành lập Cơ sở An ninh Nhiên liệu Úc trị giá 800 triệu đô la Úc để hỗ trợ việc bổ sung hơn 1 tỷ lít sức chứa lưu trữ nhiên liệu mới. Liên minh cũng đề xuất một Cơ chế Bảo vệ Giá Nhiên liệu, theo đó thuế nhiên liệu sẽ giảm một nửa khi giá dầu thô toàn cầu duy trì trên 100 đô la Mỹ một thùng trong hai tuần.",
+      "src_hash": "b68db1f19f46"
+    },
+    "federal.energy.lib.3": {
+      "text": "Theo mô tả, kế hoạch của Liên minh bao gồm việc bãi bỏ các chính sách phát thải đối với phương tiện giao thông và ngành công nghiệp, từ bỏ bốn khu vực phát triển điện gió ngoài khơi và hủy bỏ Đạo luật Biến đổi Khí hậu để loại bỏ các mục tiêu phát thải ròng bằng không được luật pháp quy định. Malcolm Turnbull cho rằng điều này sẽ khiến hóa đơn tiền điện tăng cao hơn và làm suy yếu đầu tư vào lưới điện.",
+      "src_hash": "60dad7c2c798"
+    },
+    "federal.energy.on.1": {
+      "text": "One Nation đề xuất thay thế Thuế Tài nguyên Dầu khí (PRRT) đối với các dự án khí đốt mới bằng một khoản tiền bản quyền cố định của Khối thịnh vượng chung tính trên sản lượng khai thác. Các dự án hiện có sẽ tiếp tục áp dụng chế độ PRRT được bảo lưu, và bà Hanson chưa đưa ra mức thuế suất hay dự báo doanh thu, mặc dù ABC cho biết đã có thông tin về mức 10 phần trăm.",
+      "src_hash": "3e2c0c693252"
+    },
+    "federal.energy.on.2": {
+      "text": "One Nation đề xuất giảm thuế 30 phần trăm đối với hoạt động thăm dò, đổi lại Khối thịnh vượng chung có quyền lựa chọn mua 30 phần trăm cổ phần trong các dự án mới. Bà Hanson cho rằng chính phủ có thể chỉ định dành khí đốt của mình cho thị trường trong nước và đưa lợi nhuận vào quỹ đầu tư có chủ quyền.",
+      "src_hash": "7d628ff0fa0f"
+    },
+    "federal.energy.on.3": {
+      "text": "Chính sách đã công bố của One Nation kêu gọi chi 6,8 tỷ USD để xây một lò phản ứng hạt nhân tại một địa điểm được sự ủng hộ qua tham vấn cộng đồng. Ông Hanson cũng đã nói rằng nên xây hai lò phản ứng ở bờ biển phía đông và rằng ngân sách đóng thuế nên tiếp tục hỗ trợ để nhà máy nhiệt điện than Loy Yang hoạt động.",
+      "src_hash": "04745c63ff91"
+    },
+    "federal.energy.grn.1": {
+      "text": "Đảng Xanh lên kế hoạch đưa vào luật mục tiêu cắt giảm 75% lượng phát thải đến năm 2030 và đạt phát thải ròng bằng 0 vào năm 2035, với mục tiêu 100% năng lượng tái tạo vào năm 2030, do một Lực lượng Đặc nhiệm Hành động Khí hậu Quốc gia điều phối. Nền tảng chính sách của đảng cũng kêu gọi điện 100% từ năng lượng tái tạo \"càng sớm càng tốt\" và đầu tư công vào mạng lưới truyền tải.",
+      "src_hash": "eb3bed8227a3"
+    },
+    "federal.energy.grn.2": {
+      "text": "Đảng Xanh lên kế hoạch cấm mọi dự án than, dầu và khí đốt mới, hủy bỏ giấy phép thăm dò, và loại bỏ dần điện than vào năm 2030 theo lộ trình đóng cửa toàn quốc do AEMO quản lý. Nền tảng của đảng cũng kêu gọi loại bỏ có trật tự việc khai thác, tiêu thụ và xuất khẩu nhiên liệu hóa thạch về không, cùng với việc bãi bỏ trợ cấp nhiên liệu hóa thạch.",
+      "src_hash": "a226e269d164"
+    },
+    "federal.energy.grn.3": {
+      "text": "Đảng Xanh đề xuất khôi phục giá carbon 100 USD mỗi tấn đối với các doanh nghiệp gây ô nhiễm lớn phát thải ít nhất 25.000 tấn mỗi năm, và cấm sử dụng tín chỉ bù trừ quốc tế trong cơ chế này.",
+      "src_hash": "c707830d4172"
+    },
+    "federal.housing.lab.1": {
+      "text": "Ngân sách 2026-27: giới hạn khấu trừ thua lỗ đầu tư (negative gearing) chỉ áp dụng cho nhà mới từ ngày 1 tháng 7 năm 2027. Các khoản đầu tư thực hiện trước 19 giờ 30 phút (giờ AEST) ngày 12 tháng 5 năm 2026 không bị ảnh hưởng. Chính phủ cho biết điều này sẽ giúp 75.000 người mua được nhà trong vòng mười năm.",
+      "src_hash": "53dcc7e30380"
+    },
+    "federal.housing.lab.2": {
+      "text": "Lệnh cấm nhà đầu tư nước ngoài mua nhà đang có sẵn được gia hạn đến giữa năm 2029.",
+      "src_hash": "b2b995091b3c"
+    },
+    "federal.housing.lab.3": {
+      "text": "Bổ sung 2 tỷ đô la cho đường xá, nước và các cơ sở hạ tầng khác cần thiết cho nhà ở mới. Chính phủ cho biết điều này sẽ hỗ trợ tới 65.000 căn nhà trong vòng mười năm.",
+      "src_hash": "726f4f082a08"
+    },
+    "federal.housing.lib.1": {
+      "text": "Liên minh (Coalition) cho biết sẽ giới hạn mức di cư ròng từ nước ngoài hằng năm ở mức bằng số nhà mới hoàn thành tại Úc. Bộ trưởng Nhà ở sẽ báo cáo số liệu nhà hoàn thành lên Quốc hội hằng năm, và số liệu này sẽ được dùng để đặt mức trần cho năm tiếp theo.",
+      "src_hash": "bd3f08dae89e"
+    },
+    "federal.housing.lib.2": {
+      "text": "Liên minh đề xuất Quỹ Hạ tầng Nhà ở trị giá 5 tỷ đô la Úc dành cho hệ thống cấp nước, thoát nước, điện và đường giao thông, và cho rằng quỹ này có thể mở khóa tới 400.000 căn nhà, trong đó ít nhất 1,5 tỷ đô la Úc (30%) được dành riêng cho các khu vực nông thôn, vùng sâu vùng xa và khu vực trong nước. Liên minh cũng cho rằng việc cắt giảm Bộ luật Xây dựng Quốc gia, đồng thời giữ lại các tiêu chuẩn an toàn cốt lõi, sẽ giảm chi phí xây một căn nhà mới tới 70.000 đô la Úc.",
+      "src_hash": "96d3540d1c6f"
+    },
+    "federal.housing.lib.3": {
+      "text": "Liên minh đề xuất dành chương trình đặt cọc 5% chỉ cho công dân Úc và bãi bỏ các thay đổi về thuế nhà ở của Lao động, mà theo Liên minh sẽ khiến ít nhất 35.000 căn nhà mới không được xây. Các ước tính chi phí của Liên minh, được Văn phòng Ngân sách Quốc hội thẩm định, cho thấy tổng tiết kiệm 4,7 tỷ đô la Úc từ việc từ bỏ Help to Buy, quỹ nhà ở xã hội, các ưu đãi thuế đối với mô hình cho thuê nhà xây dựng để cho thuê, và các khoản thanh toán cho các bang đáp ứng mục tiêu nguồn cung nhà ở.",
+      "src_hash": "34a564bf62d8"
+    },
+    "federal.housing.on.1": {
+      "text": "Nền tảng nhà ở của One Nation sẽ cho chủ sở hữu nước ngoài đối với nhà tại Úc hai năm để bán tài sản cho người Úc, nếu không chính phủ sẽ tịch thu. Pauline Hanson cho biết điều này áp dụng đối với người giữ thị thực tạm thời và công dân nước ngoài đang cư trú ở nước ngoài, chứ không áp dụng đối với thường trú nhân, và sẽ ngăn du học sinh, cư dân không thường trú và người không phải công dân mua bất động sản trong tương lai.",
+      "src_hash": "c7a6cab81bf6"
+    },
+    "federal.housing.on.2": {
+      "text": "Hanson liên kết khủng hoảng nhà ở với nhập cư, nói rằng động lực lớn nhất của nhu cầu là nhập cư cao. One Nation công bố mô hình tính toán mà đảng này cho rằng cho thấy kế hoạch giảm di cư thuần từ nước ngoài xuống còn 130.000 người trong ba năm sẽ giúp người thuê nhà tiết kiệm từ 2.000 đến 4.300 đô la Úc mỗi năm.",
+      "src_hash": "d67b42554910"
+    },
+    "federal.housing.grn.1": {
+      "text": "Cương lĩnh: loại bỏ dần khoản lỗ đòn bẩy (negative gearing) và bãi bỏ các khoản giảm trừ và miễn thuế đối với lợi nhuận vốn từ bất động sản.",
+      "src_hash": "f5dc9875654e"
+    },
+    "federal.housing.grn.2": {
+      "text": "Cương lĩnh: tăng đáng kể tỷ lệ nhà ở công, với nhà ở công và nhà ở cộng đồng không vượt quá 25% thu nhập hộ gia đình.",
+      "src_hash": "a26b1415c2b1"
+    },
+    "federal.budget.lab.1": {
+      "text": "Ngân sách 2026-27 (12 tháng 5 năm 2026): khoản giảm 50% thuế lợi nhuận vốn sẽ được thay thế bằng điều chỉnh theo lạm phát từ ngày 1 tháng 7 năm 2027, với mức thuế tối thiểu 30% đối với lợi nhuận vốn đã thực hiện. Nhà ở mới được miễn.",
+      "src_hash": "b91701aebb25"
+    },
+    "federal.budget.lab.2": {
+      "text": "Khoản bù trừ thuế dành cho người lao động (Working Australians Tax Offset) 250 đô la từ tháng 7 năm 2028, tốn 6,4 tỷ đô la trong bốn năm.",
+      "src_hash": "6c80a7ac9494"
+    },
+    "federal.budget.lab.3": {
+      "text": "Thâm hụt ngân sách 31,5 tỷ đô la (1,0% GDP) cho năm 2026-27. Kho bạc dự báo các thay đổi ngân sách sẽ thu thêm 77 tỷ đô la trong mười năm đến 2036-37.",
+      "src_hash": "fcbeea446c4d"
+    },
+    "federal.budget.lib.1": {
+      "text": "Liên minh nói họ có gói tiết kiệm ngân sách 31 tỷ đô la, bao gồm giai đoạn 2028-29 đến 2031-32. Liên minh cho biết gói này sẽ giúp Ngân sách khá hơn 22 tỷ đô la trong bốn năm, sau khi đã tài trợ cho Cam kết Hoàn thuế 20 tỷ đô la.",
+      "src_hash": "3e07bea439a6"
+    },
+    "federal.budget.lib.2": {
+      "text": "Liên minh nói Cam kết Hoàn thuế của họ sẽ điều chỉnh các ngưỡng thuế thu nhập theo lạm phát, thay thế Khoản bù đắp thuế cho người lao động Úc của Lao động. Đối với một người nộp thuế điển hình, họ cho biết điều này có nghĩa là thêm 250 đô la trong năm đầu tiên, tăng lên 500, 750 và 1.000 đô la trong các năm tiếp theo.",
+      "src_hash": "3eb5b52b57a6"
+    },
+    "federal.budget.lib.3": {
+      "text": "Liên minh nói họ sẽ tái áp dụng mức trần ràng buộc đối với thuế, hạn chế tăng trưởng chi tiêu xuống dưới mức tăng trưởng kinh tế, và đặt mục tiêu quay lại thặng dư. Họ cũng đề xuất Quỹ Thế hệ Tương lai, sẽ tích lũy 80 xu trên mỗi đô la thu nhập tài nguyên bất ngờ vượt mức dự báo để trả nợ và tài trợ hạ tầng.",
+      "src_hash": "91b4200b2066"
+    },
+    "federal.budget.on.1": {
+      "text": "One Nation đã hứa cắt giảm một nửa thuế tiêu thụ đặc biệt đối với nhiên liệu trong ba năm, áp dụng chia thu nhập cho các cặp vợ chồng có người phụ thuộc, bỏ thuế GST đối với các hợp đồng bảo hiểm, và xóa bỏ thuế tiêu thụ đặc biệt đối với rượu bán tại quán bar. Đảng này cũng hứa tăng tài trợ cho Medicare, nâng mức thu nhập được miễn trừ của người hưu trí trước khi mất trợ cấp phúc lợi, và đặt ngưỡng miễn thuế 35.000 đô la cho người nghỉ hưu.",
+      "src_hash": "65e35832f6ce"
+    },
+    "federal.budget.on.2": {
+      "text": "Trong phản hồi về ngân sách liên bang, Pauline Hanson hứa mở rộng chia thu nhập cho mọi gia đình. Bà nói đợt giảm thuế 68 xu mỗi ngày trong ngân sách \"sẽ bị xóa sạch hoàn toàn bởi lạm phát kéo lên bậc thuế\".",
+      "src_hash": "661c2749b25d"
+    },
+    "federal.budget.on.3": {
+      "text": "Một báo cáo cho rằng các chính sách chi phí sinh hoạt chủ chốt của One Nation có thể khiến ngân sách liên bang tốn hơn 90 tỷ đô la. Báo cáo nói các nhà kinh tế nghi ngờ liệu các khoản cắt giảm chi tiêu mà đảng đề xuất có đủ để bù đắp chi phí đó hay không.",
+      "src_hash": "69361abd4f42"
+    },
+    "federal.budget.grn.1": {
+      "text": "Kêu gọi Lao động bãi bỏ 33 tỷ đô la ưu đãi thuế bất động sản và dùng số tiền này để hỗ trợ hộ gia đình (tuyên bố của đảng, 13 tháng 6 năm 2026).",
+      "src_hash": "9e82392c8347"
+    },
+    "federal.budget.grn.2": {
+      "text": "Đã ủng hộ gói thuế của Đảng Lao động tại Thượng viện vào tháng 6 năm 2026, kèm theo một tu chính án nhằm đóng lỗ hổng đối với các quỹ hưu trí tự quản đầu tư vào nhà ở.",
+      "src_hash": "fd72b05142b1"
+    },
+    "federal.services.lab.1": {
+      "text": "Ngân sách 2026-27: bổ sung 25 tỷ đô la trong năm năm cho các bệnh viện công, theo thỏa thuận với các bang và vùng lãnh thổ.",
+      "src_hash": "6df230ba16df"
+    },
+    "federal.services.lab.2": {
+      "text": "Ngân sách 2026-27: giảm mức hoàn thuế bảo hiểm y tế tư nhân đối với người trên 65 tuổi xuống bằng mức áp dụng cho các độ tuổi khác.",
+      "src_hash": "3918c3dba281"
+    },
+    "federal.services.lab.3": {
+      "text": "Ngân sách 2026-27: 1 tỷ đô la cho 5.000 giường chăm sóc người cao tuổi bổ sung, và 450 triệu đô la cho vắc-xin RSV miễn phí cho người trên 75 tuổi và người bản địa trên 60 tuổi.",
+      "src_hash": "ba8ae1d11c27"
+    },
+    "federal.services.lib.1": {
+      "text": "Không tìm thấy chính sách y tế hoặc giáo dục nào của Liên minh trong các nguồn đã đọc. Taylor chỉ trích thay đổi về khoản hoàn trả bảo hiểm y tế tư nhân đối với người từ 65 tuổi trở lên nhưng không cam kết đảo ngược thay đổi này.",
+      "src_hash": "944f97128410"
+    },
+    "federal.services.on.1": {
+      "text": "One Nation hứa sẽ rút Australia khỏi Tổ chức Y tế Thế giới và giải thể Cơ quan Quản lý Hàng hóa Y tế (TGA), chuyển \"các chức năng thiết yếu\" của cơ quan này sang Bộ Y tế. Đảng cũng đề xuất thêm ảnh chân dung vào thẻ Medicare.",
+      "src_hash": "531b6d06ec26"
+    },
+    "federal.services.on.2": {
+      "text": "Peter Breadon thuộc Viện Grattan cho biết TGA vốn đã là một phần của Bộ Y tế và phần lớn được tài trợ thông qua cơ chế thu hồi chi phí. Ông cũng nói con số 3 tỷ đô la Mỹ về Medicare mà One Nation viện dẫn liên quan đến việc các nhà cung cấp không tuân thủ quy định, chứ không phải gian lận từ phía người dân.",
+      "src_hash": "2be57be57633"
+    },
+    "federal.services.grn.1": {
+      "text": "Nền tảng: chăm sóc nha khoa do công quỹ tài trợ cho mọi người, và tiếp cận miễn phí với bác sĩ đa khoa cùng các dịch vụ chăm sóc sức khỏe ban đầu khác.",
+      "src_hash": "79113fa4d778"
+    },
+    "federal.services.grn.2": {
+      "text": "Nền tảng: một nhà sản xuất thuốc và vắc-xin thuộc sở hữu công.",
+      "src_hash": "8d6e0aa5ee86"
+    },
+    "federal.other.lab.1": {
+      "text": "Ngân sách 2026-27: chương trình di cư thường trực được giữ ở mức 185.000 suất, đồng thời siết chặt việc kiểm soát thị thực Working Holiday Maker.",
+      "src_hash": "4f9c614104d5"
+    },
+    "federal.other.lab.2": {
+      "text": "Ngân sách 2026-27: mức tăng trưởng của NDIS sẽ được cắt từ khoảng 10% xuống còn 5% đến 6% mỗi năm.",
+      "src_hash": "9a0688f3f6b8"
+    },
+    "federal.other.lib.1": {
+      "text": "Liên minh (Coalition) cho biết sẽ bãi bỏ Thị thực Tốt nghiệp Tạm thời (Temporary Graduate Visa), hạn chế hầu hết người nộp đơn phụ thuộc đối với thị thực du học, và giới hạn số sinh viên quốc tế nhập học mới ở mức 240.000. Đảng này cũng đề xuất giảm một nửa hạn ngạch nhân đạo xuống còn 10.000 người mỗi năm, và cắt giảm thị thực tạm trú (bridging visa) từ khoảng 414.000 xuống còn 20.000.",
+      "src_hash": "93e2c92fbe22"
+    },
+    "federal.other.lib.2": {
+      "text": "Liên minh cho biết, phối hợp với Văn phòng Ngân sách Quốc hội, họ ước tính gói chính sách nhập cư sẽ có tác động ngân sách tích cực khoảng 260 triệu đô la trong bốn năm. Liên minh nói sẽ công bố đầy đủ các tính toán chi phí trước cuộc bầu cử tiếp theo, và ABC lưu ý rằng họ chưa công bố mô hình về tác động kinh tế rộng hơn.",
+      "src_hash": "e57d6333a9ad"
+    },
+    "federal.other.on.1": {
+      "text": "Cắt giảm nhập cư hơn 570.000 người so với mức hiện tại, và trục xuất 75.000 người mà đảng này gọi là người di cư bất hợp pháp, bao gồm những người ở lại quá thời hạn thị thực.",
+      "src_hash": "fd2c1432580f"
+    },
+    "federal.other.on.2": {
+      "text": "Biến ABC thành dịch vụ thu phí đăng ký ở các thành phố và đóng cửa SBS.",
+      "src_hash": "61f52ffedf93"
+    },
+    "federal.other.grn.1": {
+      "text": "Cương lĩnh: chấm dứt việc giam giữ nhập cư bắt buộc và vô thời hạn, với việc thả người sau khi hoàn tất kiểm tra sức khỏe, an ninh và danh tính trong tối đa bảy ngày.",
+      "src_hash": "6d1db0b896fd"
+    },
+    "federal.polls.1": {
+      "text": "Newspoll, từ 15 đến 18 tháng 11 năm 2026 (1.229 người): Lao động 27%, One Nation 27%, Liên minh 22%, Xanh 14%, khác 10%. Mức độ tín nhiệm ròng của Albanese là -31, mức thấp kỷ lục đối với ông.",
+      "src_hash": "7fc86c8b24f6"
+    },
+    "federal.polls.2": {
+      "text": "Newspoll, từ 3 đến 7 tháng 8 năm 2026 (1.242 người): Lao động 29%, One Nation 29%, Liên minh 18%, Xanh 14%, khác 10%.",
+      "src_hash": "8260ce98324e"
+    },
+    "federal.polls.3": {
+      "text": "Tại cuộc bầu cử ngày 3 tháng 5 năm 2025, Lao động giành 94 trong số 150 ghế Hạ viện, Liên minh 43 ghế và Xanh 1 ghế.",
+      "src_hash": "7726b8a197ac"
+    },
+    "federal.polls.4": {
+      "text": "Angus Taylor thay thế Sussan Ley làm lãnh đạo Đảng Tự do và Lãnh tụ phe đối lập vào tháng 2 năm 2026. Matt Canavan lãnh đạo Đảng Quốc gia.",
+      "src_hash": "c6c31d98b024"
+    },
+    "federal.polls.5": {
+      "text": "David Shoebridge trở thành lãnh đạo Đảng Xanh vào ngày 30 tháng 9 năm 2026, sau khi Larissa Waters từ chức vì lý do sức khỏe. Phó lãnh đạo là Steph Hodgins-May.",
+      "src_hash": "9287b8526ab4"
+    },
+    "federal.polls.6": {
+      "text": "One Nation nắm hai ghế tại Hạ viện: Farrer, giành được qua cuộc bầu cử phụ, và New England, nơi nghị sĩ Barnaby Joyce gia nhập đảng từ Đảng Quốc gia vào tháng 12 năm 2025. Đảng này cũng nắm bốn ghế tại Thượng viện.",
+      "src_hash": "756bbd4b5999"
+    }
+  }
+}

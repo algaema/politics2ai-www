@@ -1,0 +1,278 @@
+{
+  "strings": {
+    "title": {
+      "text": "Palota Feterale a Ausetalia: Faatusatusaga o Faiga Faavae a Vaega Faapolokiki",
+      "src_hash": "2d8e7ee12d5c"
+    },
+    "sub": {
+      "text": "Labor, Liberal-National Coalition, One Nation, Greens. O le mea na faia po o le mea na faamatalaina e vaega uma talu ai le palota o Me 2025. O mataupu uma o loo i ai se faamatala numera. Faafouina mulimuli: 15 Tesema 2026.",
+      "src_hash": "17c9bf62ddaa"
+    },
+    "notice": {
+      "text": "E leai se palota feterale ua valaauina. O faamatalaga a Labor o ni fuafuaga a le malo po o ni faiga o le tupe; o faamatalaga a isi vaega o ni talosaga ma ni faiga o le faavae, ma e mafai ona suia a'o leʻi oo i le palota a le lumanaʻi.",
+      "src_hash": "13b15e359c04"
+    },
+    "cdLabel": {
+      "text": "Faitau i tua mo le aso sili ona tuai mo le palota a le lumanaʻi a le Fale o Sui: Aso Gafua 23 Setema 2028, 8:00 i le taeao AEST (aso ua fuafuaina). O le aso moni e mafai ona muamua atu.",
+      "src_hash": "bad889e68119"
+    },
+    "noteB": {
+      "text": "O le Labor o loo i le malo, o lana au o ni faderale ma ni fuafuaga tupe; o isi au o ni fuafuaga. “Platform” o loo faailoa ai le tulafono tumau a le pati, ae le o se faaiuga talu ai nei. O tala e uiga i tupe pe aafiaga o tala lea a lena pati. O au a One Nation o loo sau mai se aotelega o se malanoa a Pauline Hanson ia Iuni 2026, aua o le upega tafaʻilagi a le pati na teena le faʻaaogaina e ala i faiga otometi.",
+      "src_hash": "07bb7a3a76ea"
+    },
+    "pn_lab": {
+      "text": "Australian Labor Party",
+      "src_hash": "b92292e16f2f"
+    },
+    "pn_lib": {
+      "text": "Liberal-National Coalition",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Australian Greens",
+      "src_hash": "bce55fa62ea9"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation",
+      "src_hash": "b14c4bc33ee9"
+    },
+    "pd_lab": {
+      "text": "I le pulega. Toe filifilia i le palota o le aso 3 o Me 2025. Palemia Anthony Albanese",
+      "src_hash": "82928cd46d9a"
+    },
+    "pd_lib": {
+      "text": "Tetee. Taitai o le Liberal, Angus Taylor; Taitai o le Nationals, Matt Canavan",
+      "src_hash": "9dd3d8ee3f1f"
+    },
+    "pd_grn": {
+      "text": "Taitai David Shoebridge (talu mai le 30 Setema 2026)",
+      "src_hash": "e67623858b36"
+    },
+    "pd_on": {
+      "text": "Taitai Pauline Hanson",
+      "src_hash": "d2a8fff724ca"
+    },
+    "ctx": {
+      "text": "Na faia le palota fa'aletonu mulimuli i le 3 Me 2025{1}. E leai ni aso tumau mo palota fa'aletonu. Ua tuuina mai e le Faletusi Paremene le aso mulimuli 23 Setema 2028 mo se palota mo le Faletusi o Sui Fa'ailoga, ma le 20 Me 2028 mo se palota mo le Faletusi ma le afa o le Senate e faia fa'atasi{2}. O lenei itulau e fa'agaoioi ai le faitau aso i le 23 Setema 2028; e mafai ona vave ona valaau e le Palemia le palota.",
+      "src_hash": "b4b40786784b"
+    }
+  },
+  "bullets": {
+    "federal.energy.lab.1": {
+      "text": "Fa'atonuga o le Teuina o Gasi i le Atunu'u, fa'asalalauina i le 22 Tesema 2025: o tagata fa'atau gasi i le talafatai i sasa'e e teu le 15% e o'o i le 25% o a latou gaosiga mo le fa'aaogaina i Ausetalia, ma e fa'amoemoe e amata i le 2027.",
+      "src_hash": "5cdaa9b3dcb2"
+    },
+    "federal.energy.lab.2": {
+      "text": "Tusi Tupe 2026-27: silisili atu i le $10bn mo le tu'uina atu o malosi, e aofia ai le $3.2bn o se teuga a le malo o 1 biliona lita o taisela ma jet fuel.",
+      "src_hash": "e4e1414c5778"
+    },
+    "federal.energy.lab.3": {
+      "text": "Tusi Tupe 2026-27: faaiuina le tupe mo se polokalama hydrogen lanumeaina ma polokalama Solar Sunshot ma Battery Breakthrough, ma fa'aseesea'i ai le $1.3bn i le sefululima tausaga.",
+      "src_hash": "fb8894ccaca7"
+    },
+    "federal.energy.lib.1": {
+      "text": "Ua fai mai le Coalition e faapea o le Malo a Taylor Coalition o le a faaumatia faatulafonoga net zero, faaumatia le Safeguard Mechanism, aveese le faasaaina o nuklea, ma faamuta ni galuega malosi sami e fa. E faapea foi o le a lagolagoina koale, gasi, hydro, nuklea, pateri ma malosi faafou \"i nofoaga sa'o\", ma galulue ma tagata nugaosi koale e faaauau ai le gaosiga o malosi.",
+      "src_hash": "06890cea7163"
+    },
+    "federal.energy.lib.2": {
+      "text": "E fuafua e le Coalition le faalua o le teuina o suauu i aso e 60 ma se Australian Fuel Security Facility e $800 miliona e lagolagoina ai le faaopoopoina o sili atu i le 1 piliona lita o potu teuina o suauu fou. E fuafua foi e le Coalition se Fuel Price Shield e faaitiitia ai le afa o le tupe-faatau o suauu pe a tumau le tau o suauu o le lalolagi i luga o US$100 i se tasi pale mo lua vaiaso.",
+      "src_hash": "b68db1f19f46"
+    },
+    "federal.energy.lib.3": {
+      "text": "O le fuafuaga a le Coalition, e pei ona faamatalaina, o loo aofia ai le aveesea o tulafono faatau-tumau mo taavale ma pisinisi, le lafoai o vaega e fa o gataifale i fafo, ma le faaumatia o le Climate Change Act e aveese ai sprinkle o sini net zero na faatulafonoina. Malcolm Turnbull o loo fai mai o lenei mea e mafua ai ni totogi eletise sili atu ma e faaleagaina ai tupe-teuina i le gridi.",
+      "src_hash": "60dad7c2c798"
+    },
+    "federal.energy.on.1": {
+      "text": "E fuafua e One Nation le suitulaga o le Petroleum Resource Rent Tax i poloketi kesi fou ma se totogi tuufaatasi a le Commonwealth mo le gaosiga. O poloketi o loo i ai o le a tumau i lalo o se faiga PRRT ua faatagaina, ae e le o tuuina atu e Hanson se fua po o ni valaauga o tupe, e ui lava ina fai mai le ABC na lipotia se fua e 10 pasene.",
+      "src_hash": "3e2c0c693252"
+    },
+    "federal.energy.on.2": {
+      "text": "E fuafua e One Nation se aveesea o tupe-tau e 30 pasene mo su'esu'ega, i sui o le avanoa o le Commonwealth e filifili ai e faatau se vaega e 30 pasene i poloketi fou. Fai mai Hanson e mafai e le malo ona faatonu lana kesi i le maketi i totonu ma tuu atu tupe mai ai i se sovereign wealth fund.",
+      "src_hash": "7d628ff0fa0f"
+    },
+    "federal.energy.on.3": {
+      "text": "O le faiga faavae a One Nation ua lomia e manaʻo ai e faaaogaina le $6.8bn e fausia ai le tasi faamalama niukalia i se nofoaga ua lagolagoina e feutagaiga a le nuu. Ua faapea foi e Hanson e tatau ona fausia faamalama e lua i le gataifale i sasae, ma e tatau ona faaauau le galuega o le faamalama eletise koale Loy Yang i lagolago a tupe a tagata totogi tekisi.",
+      "src_hash": "04745c63ff91"
+    },
+    "federal.energy.grn.1": {
+      "text": "O le Greens e fuafua e pasia se tulafono mo le faaitiitia o le 75% o faaumiga i le 2030 ma le net-zero i le 2035, ma le sini o le 100% renewables i le 2030, faatautaia e se National Climate Action Taskforce. O le faiga faavae a le faapotopotoga e manaʻomia foi le 100% eletise faaola \"as soon as possible\" ma tupe a le malo mo upegatafaʻi o feso'ota'iga.",
+      "src_hash": "eb3bed8227a3"
+    },
+    "federal.energy.grn.2": {
+      "text": "O le Greens e fuafua e faasaina galuega fou uma o koale, suauu ma kesi, faamalolo permits o suʻesuʻega, ma faagesegese le faamalama eletise koale i le 2030 ma se taimi faamau o faagasologa e AEMO. O lo latou faiga faavae e manaʻomia foi le faagesegese o le faʻaaogaina, faʻatauina ma faʻafeagai ma le suauu ma kesi i le zero, ma le aveesea o lagolago tupe mo suauu ma kesi.",
+      "src_hash": "a226e269d164"
+    },
+    "federal.energy.grn.3": {
+      "text": "O le Greens e faamamafa e toe faatuina le tau carbon $100 i le tone mo tagata faaleaogaina tetele e faaleaogaina e le itiiti ifo i le 25,000 tone i le tausaga, ma faasaina offsets faavaomalo i lea faiga.",
+      "src_hash": "c707830d4172"
+    },
+    "federal.housing.lab.1": {
+      "text": "Iuga Tau 2026-27: o le negative gearing e faatapulaaina i fale fou mai le aso 1 Iulai 2027. E le aafiaina ni faigaluega na faia aʻo leʻi oʻo i le 7:30pm AEST i le aso 12 Me 2026. Ua fai mai le malo e fesoasoani lenei mea i tagata e 75,000 e faatau ai se fale i le lua sefulu tausaga.",
+      "src_hash": "53dcc7e30380"
+    },
+    "federal.housing.lab.2": {
+      "text": "O le faatagaga e le mafai ai i tagata faigaluega mai fafo ona faatau fale o loo iai ua faalautele i le ogatotonu o le 2029.",
+      "src_hash": "b2b995091b3c"
+    },
+    "federal.housing.lab.3": {
+      "text": "Se isi $2bn mo auala, vai ma isi faavae e manaomia mo fale fou. Ua fai mai le malo o lenei mea e lagolagoina ai fale e oo i le 65,000 i le lua sefulu tausaga.",
+      "src_hash": "726f4f082a08"
+    },
+    "federal.housing.lib.1": {
+      "text": "Ua fai mai le Coalition e faatapulaaina e ia le malaga mai fafo i tausaga uma e tusa ai ma le numera o fale fou ua uma faia i Ausetalia. O le Minista o Fale o le a lipoti i le Palamene le numera o fale ua uma faia i tausaga uma, ma o le a ia faia foi le tapulaa mo le tausaga e sosoo ai.",
+      "src_hash": "bd3f08dae89e"
+    },
+    "federal.housing.lib.2": {
+      "text": "Ua fuafua e le Coalition se Faletupe Atinae mo Fale e $5 piliona mo vai, paipa mea palapala, eletise ma auala, lea e fai mai ai e mafai ona tatala ai fale e oo i 400,000. E tusa ma le $1.5 piliona (30 pasene) o loo tauimasaina mo itumalo, nuu tuaoi ma mamao. E fai mai foi o le faaitiitia o le National Construction Code, ae tumau ai tulafono sili o le saogalemu, e mafai ona faaitiitia ai le tau o se fale fou e oo i $70,000.",
+      "src_hash": "96d3540d1c6f"
+    },
+    "federal.housing.lib.3": {
+      "text": "Ua fuafua e le Coalition e tuuina le polokalame o le 5 pasene o le totogi muamua naʻo tagata Aositalia, ma faaumatia suiga o le Labor i tulafono o tupe mo fale, lea e fai mai o le a faaleagaina ai ni fale fou e le itiiti ifo i 35,000. O ana fuafuaga tau, na iloiloina e le Parliamentary Budget Office, e faaalia ai o le $4.7 piliona o tupe faaitiitia tuufaatasi mai le lafoaʻia o Help to Buy, le faletupe mo fale lautele, faamalosiga tau mo fale faamalumalu-e-faatau, ma totogi i setete o loo fausia ai sini o fale.",
+      "src_hash": "34a564bf62d8"
+    },
+    "federal.housing.on.1": {
+      "text": "O le polokalame a One Nation mo fale e tuuina atu i tagata nonofo i fafo o fale i Aositalia e lua tausaga e faatau ai lo latou fale i se tagata Aositalia, pe aveesea e le malo. Fai mai Pauline Hanson e aoga lenei i tagata e maua visa faaletausaga ma tagata nonofo i fafo, ae le o tagata nofo tumau, ma o le a taofia ai tamaiti aoga mai fafo, tagata nonofo faaletausaga ma tagata le o tagata Aositalia ona faatau fale mo le lumanai.",
+      "src_hash": "c7a6cab81bf6"
+    },
+    "federal.housing.on.2": {
+      "text": "Ua fesootai e Hanson le faigata o fale ma le malaga mai, ma fai mai o le mea sili ona mafua ai le manaʻo i fale o le tele o le malaga mai. Ua tatalo e One Nation se faataitaiga na latou faaalia, e fai mai, o lana fuafuaga e faaitiitia ai le malaga mai i le 130,000 i tolu tausaga e faaleleia ai le tupe o tagata faafaigaluega e $2000 i le $4300 i le tausaga.",
+      "src_hash": "d67b42554910"
+    },
+    "federal.housing.grn.1": {
+      "text": "Fuafuaga: faaitiitia i le faaumatia le negative gearing ma aveese faatagaga ma le tuuesea o totogi tupe mo le tupe tupu mai fale.",
+      "src_hash": "f5dc9875654e"
+    },
+    "federal.housing.grn.2": {
+      "text": "Fuafuaga: o se vaega tele lava o fale a le malo ma fale a le nuu, ma o fale a le malo ma fale a le nuu e le sili ona totogi i le 25% o tupe a aiga.",
+      "src_hash": "a26b1415c2b1"
+    },
+    "federal.budget.lab.1": {
+      "text": "Tuʻuga o tupe 2026-27 (12 Mē 2026): o le faaitiitiga 50% o le totogi tupe mo tupe tupu o le fefiloi ua suia ma le faaopoopoina o tupe faatatau i le faaitiitiga mai 1 Iulai 2027, ma se totogi tupe e itiiti ifo i le 30% mo tupe tupu ua maua. O fale fou e le aafiaina.",
+      "src_hash": "b91701aebb25"
+    },
+    "federal.budget.lab.2": {
+      "text": "Se Faaopoopoga Totogi Tupe Tagata Faigaluega Aukilia o le $250 mai Iulai 2028, e totogi ai le $6.4bn i tausaga e fa.",
+      "src_hash": "6c80a7ac9494"
+    },
+    "federal.budget.lab.3": {
+      "text": "Faaletonu o le Budget o le $31.5bn (1.0% o le GDP) mo le 2026-27. Ua valaauina e le Treasury e faaopoopo ai e suiga o le budget le $77bn i le sefulu tausaga e oo atu i le 2036-37.",
+      "src_hash": "fcbeea446c4d"
+    },
+    "federal.budget.lib.1": {
+      "text": "Ua fai mai le Coalition e iai lana fuafuaga o faaitiitiga o tupe e $31 piliona i le budget mo le 2028-29 e oo atu i le 2031-32. Ua fai mai e tuu ai e le fuafuaga le Budget e sili atu le lelei e $22 piliona i le fa tausaga, ina ua maeʻa ona totogi le $20 piliona o le Tax Back Guarantee.",
+      "src_hash": "3e07bea439a6"
+    },
+    "federal.budget.lib.2": {
+      "text": "Ua fai mai le Coalition o lana Tax Back Guarantee o le a faatatau ai tapulaʻa o totogi tupe tau i le faaletupe (inflation), e sui ai le Working Australians Tax Offset a Labor. Mo se tagata totogi tupe tau masani, ua fai mai o lona uiga e $250 faaopoopo i le tausaga muamua, e faaosoosoo i le $500, $750 ma le $1,000 i tausaga o le na sosoo mai.",
+      "src_hash": "3eb5b52b57a6"
+    },
+    "federal.budget.lib.3": {
+      "text": "Ua fai mai le Coalition o le a toe faia ai se tapulaʻa e le mafai ona suia mo tupe tau, faatoʻilalo le tupu o tupe faaalu i le itiiti atu nai lo le tupu o le tamaoaiga, ma faamoemoe e toe foi i se tupe lelei. Ua faaalia foi se Future Generations Fund e teuina ai le 80 seni o tala taitasi o tupe maua mai punaoa e sili atu nai lo le fuafuaga, e totogi ai aitalafu ma faatupe ai faavaega o fausaga.",
+      "src_hash": "91b4200b2066"
+    },
+    "federal.budget.on.1": {
+      "text": "Ua folafola e One Nation e faʻaitiitia le totogi excise i suau'u mo tolu tausaga, faʻatinoina le faʻavaevaeina o tupe mo ulumatua o aiga, aveese le GST i luga o faʻamaʻiga inisiua, ma faʻamuta le excise i luga o oloa o le inu e faatau i faleinu. Ua folafola foʻi le faʻaopoopoina o tupe mo Medicare, se tapulaʻa maualuga o tupe e mafai ona maua e tagata matutua e aʻo le'i aveesea le fesoasoani a le malo, ma se tapulaʻa e leai ai se tax mo tagata litaea e $35,000.",
+      "src_hash": "65e35832f6ce"
+    },
+    "federal.budget.on.2": {
+      "text": "I lana tali i le tusi faʻatonuga a le malo mo tupe, na folafola e Pauline Hanson e faalautele le faʻavaevaeina o tupe i aiga uma. Na ia fai mai o le faʻaitiitia o tax e 68¢ i aso taʻitasi o le tusi faʻatonuga \"o le a faʻaumatia atoatoa e le bracket creep\".",
+      "src_hash": "661c2749b25d"
+    },
+    "federal.budget.on.3": {
+      "text": "Ua fai mai se lipoti e mafai ona lafoina e faiga autu a One Nation e faʻatau i le tau o le ola i le tupe a le malo e silia ma $90 biliona. Ua fesiligia foi e tagata tau tupe pe o le a latalata le faʻaitiitia o tupe ua folafola e le pati i le faʻatumuina o ia tau.",
+      "src_hash": "69361abd4f42"
+    },
+    "federal.budget.grn.1": {
+      "text": "Na valaau i le Labor e aveese le $33bn o faʻaitiitiga o tax i fanua ma faʻaaogaina ia tupe mo le fesoasoani i aiga (faʻamatalaga a le pati, 13 Iuni 2026).",
+      "src_hash": "9e82392c8347"
+    },
+    "federal.budget.grn.2": {
+      "text": "Na lagolago le Labor i le faiga o tupe o le Senate ia Iuni 2026, ma se fetuutuunaiga e tapunia ai se faamalosiloga mo faletupe super e pulea e le tagata lava ia e faatupe ai fale nofoaga.",
+      "src_hash": "fd72b05142b1"
+    },
+    "federal.services.lab.1": {
+      "text": "Tauala Tupe 2026-27: $25 piliona faaopoopo i le lima tausaga mo falemai lautele, i lalo o se maliega ma setete ma teritori.",
+      "src_hash": "6df230ba16df"
+    },
+    "federal.services.lab.2": {
+      "text": "Tauala Tupe 2026-27: o le totogi a le puipuiga o soifua maloloina mo tagata e sili atu i le 65 tausaga ua faaitiitia i le fua mo isi vaega o tausaga.",
+      "src_hash": "3918c3dba281"
+    },
+    "federal.services.lab.3": {
+      "text": "Tauala Tupe 2026-27: $1 piliona mo nofoaga moe faaopoopo e 5,000 mo tagata matutua, ma $450 miliona mo vaccine RSV e le totogi mo tagata e sili atu i le 75 tausaga ma tagata Indigenous e sili atu i le 60 tausaga.",
+      "src_hash": "ba8ae1d11c27"
+    },
+    "federal.services.lib.1": {
+      "text": "E leai se faiga o le Coalition e uiga i le soifua maloloina poo aoga na maua i faamatalaga na suesuea. Na faitio e Taylor le suiga o le totogi a le malo mo tagata matutua e 65 tausaga ma luga, ae na te le faamaoni e toe faasaina.",
+      "src_hash": "944f97128410"
+    },
+    "federal.services.on.1": {
+      "text": "Ua folafola e One Nation e toe ave Ausetalia mai le World Health Organization ma faaumatia le Therapeutic Goods Administration, ma faaulu ana \"galuega taua\" i le matagaluega o soifua maloloina. E faatautaia foi le faaopoopoina o ata ID i kāta Medicare.",
+      "src_hash": "531b6d06ec26"
+    },
+    "federal.services.on.2": {
+      "text": "Ua fai mai Peter Breadon o le Grattan Institute e faapea o le TGA o loo iai ua oo i le matagaluega o soifua maloloina ma e masani ona totogi e ala i totogi faaaogā. Ua fai mai foi e faapea o le $3bn o le Medicare na taua e One Nation e faatatau i le le usitaia e tagata tausia, ae le o le faaseseina e tagata lautele.",
+      "src_hash": "2be57be57633"
+    },
+    "federal.services.grn.1": {
+      "text": "Faamatalaga o le faiga: tautoga o tausiga niao e totogi e le malo mo tagata uma, ma avanoa e leai se totogi i GP ma isi tausiga soifua maloloina muamua.",
+      "src_hash": "79113fa4d778"
+    },
+    "federal.services.grn.2": {
+      "text": "Platform: a publicly owned manufacturer of medicines and vaccines.",
+      "src_hash": "8d6e0aa5ee86"
+    },
+    "federal.other.lab.1": {
+      "text": "2026-27 Budget: permanent migration program kept at 185,000 places, with tighter control of Working Holiday Maker visas.",
+      "src_hash": "4f9c614104d5"
+    },
+    "federal.other.lab.2": {
+      "text": "2026-27 Budget: NDIS growth to be cut from about 10% to 5% to 6% a year.",
+      "src_hash": "9a0688f3f6b8"
+    },
+    "federal.other.lib.1": {
+      "text": "The Coalition says it would abolish Temporary Graduate Visas, restrict most secondary applicants for student visas, and cap international student commencements at 240,000. It also proposes halving the humanitarian intake to 10,000 a year and cutting bridging visas from about 414,000 to 20,000.",
+      "src_hash": "93e2c92fbe22"
+    },
+    "federal.other.lib.2": {
+      "text": "E fai mai le Coalition, faʻatasi ma le Parliamentary Budget Office, e manatu e tusa ma le $260 miliona le aafiaga lelei i le tupe o le faʻasologa o malaga i le faʻasologa o fa tausaga. E fai mai o le a faʻasalalauina atoatoa le faʻatatauga tupe a o leʻi faia le palota o le isi taimi. E taʻu mai e le ABC, e leʻi faʻasalalauina e le Coalition se faʻataʻitaʻiga o le aafiaga lautele o le tamaoaiga.",
+      "src_hash": "e57d6333a9ad"
+    },
+    "federal.other.on.1": {
+      "text": "Faʻaitiitia le malaga i totonu o le atunuʻu e sili atu i le 570,000 mai le tulaga o le taimi nei, ma tuliesea le 75,000 tagata e taʻua e ia o malaga faasaʻo, e aofia ai i latou o loo sili atu le umi o latou visa.",
+      "src_hash": "fd2c1432580f"
+    },
+    "federal.other.on.2": {
+      "text": "Faia le ABC ma se auaunaga e totogi i le taimi o aai i taaʻaga, ma tapunia le SBS.",
+      "src_hash": "61f52ffedf93"
+    },
+    "federal.other.grn.1": {
+      "text": "Polokalame: faaiuina le faamalosia ma le faaauauina tumau o le tuumau i le faletuumau o malaga; tuuina atu i le tagata pe a uma siaki o le soifua maloloina, le puipuiga ma le faamaoniga o le igoa, i totonu o le aso e le sili atu i le fitu.",
+      "src_hash": "6d1db0b896fd"
+    },
+    "federal.polls.1": {
+      "text": "Newspoll, 15 i le 18 o Novema 2026 (tagata e 1,229): Labor 27%, One Nation 27%, Coalition 22%, Greens 14%, isi 10%. O le faatauvaaga lelei o Albanese o -31, o le maualalo sili lea ona lauiloa mo ia.",
+      "src_hash": "7fc86c8b24f6"
+    },
+    "federal.polls.2": {
+      "text": "Newspoll, 3 i le 7 o Aukuso 2026 (tagata e 1,242): Labor 29%, One Nation 29%, Coalition 18%, Greens 14%, isi 10%.",
+      "src_hash": "8260ce98324e"
+    },
+    "federal.polls.3": {
+      "text": "I le palota o le 3 o Me 2025, na manumalo ai Labor i nofoa e 94 i le 150 o nofoa o le Fale Faitulafono, Coalition i le 43 ma Greens i le 1.",
+      "src_hash": "7726b8a197ac"
+    },
+    "federal.polls.4": {
+      "text": "Ia Fepuari 2026, na suia ai Angus Taylor ia Sussan Ley o le taitai o le Liberal ma le Taitai o le Faafitauli. O Matt Canavan o le taitai o le Nationals.",
+      "src_hash": "c6c31d98b024"
+    },
+    "federal.polls.5": {
+      "text": "Na filifilia David Shoebridge ma avea ko le taitai o le Greens i le aso 30 Setema 2026 ina ua tu ese Larissa Waters ona o mafuaaga o lona soifua maloloina. O le sui taitai o Steph Hodgins-May.",
+      "src_hash": "9287b8526ab4"
+    },
+    "federal.polls.6": {
+      "text": "E iai le One Nation ni nofoa e lua i le Fale Faitaulaga: Farrer, na manumalo i se faitaga toe filifiliga, ma New England, o lona sui paremene o Barnaby Joyce na auai i le pati mai le Nationals i Tesema 2025. E iai foi ana nofoa e fa i le Senate.",
+      "src_hash": "756bbd4b5999"
+    }
+  }
+}

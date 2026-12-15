@@ -1,0 +1,278 @@
+{
+  "strings": {
+    "title": {
+      "text": "Uchaguzi Mkuu wa Shirikisho la Australia: Ulinganisho wa Sera za Vyama",
+      "src_hash": "2d8e7ee12d5c"
+    },
+    "sub": {
+      "text": "Labor, Muungano wa Liberal-National, One Nation, Greens. Kila chama kimefanya au kimependekeza nini tangu uchaguzi wa Mei 2025. Kila hoja ina chanzo chenye nambari. Ilisasishwa mara ya mwisho tarehe 15 Desemba 2026.",
+      "src_hash": "17c9bf62ddaa"
+    },
+    "notice": {
+      "text": "Hakuna uchaguzi mkuu wa shirikisho ulioitishwa. Maingizo ya Labor ni maamuzi ya serikali au hatua za bajeti; maingizo ya vyama vingine ni mapendekezo na misimamo ya majukwaa, na yanaweza kubadilika kabla ya uchaguzi ujao.",
+      "src_hash": "13b15e359c04"
+    },
+    "noteB": {
+      "text": "Labor iko madarakani, kwa hiyo maingizo yake ni maamuzi na hatua za bajeti; maingizo mengine ni mapendekezo. “Platform” inaonyesha sera rasmi ya chama, si tangazo la hivi karibuni. Kauli kuhusu gharama au athari zinaonyeshwa kama dai la chama husika. Maingizo ya One Nation yanatokana na muhtasari wa hotuba ya Pauline Hanson ya Juni 2026, kwa sababu tovuti ya chama hicho ilikataa ufikiaji wa kiotomatiki.",
+      "src_hash": "07bb7a3a76ea"
+    },
+    "pn_lab": {
+      "text": "Australian Labor Party",
+      "src_hash": "b92292e16f2f"
+    },
+    "pn_lib": {
+      "text": "Muungano wa Liberal-National",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Australian Greens",
+      "src_hash": "bce55fa62ea9"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation",
+      "src_hash": "b14c4bc33ee9"
+    },
+    "pd_lab": {
+      "text": "Iko serikalini. Imechaguliwa tena katika uchaguzi wa 3 Mei 2025. Waziri Mkuu Anthony Albanese",
+      "src_hash": "82928cd46d9a"
+    },
+    "pd_lib": {
+      "text": "Upinzani. Kiongozi wa Liberal Angus Taylor; kiongozi wa Nationals Matt Canavan",
+      "src_hash": "9dd3d8ee3f1f"
+    },
+    "pd_grn": {
+      "text": "Kiongozi David Shoebridge (tangu 30 Septemba 2026)",
+      "src_hash": "e67623858b36"
+    },
+    "pd_on": {
+      "text": "Kiongozi Pauline Hanson",
+      "src_hash": "d2a8fff724ca"
+    },
+    "ctx": {
+      "text": "Uchaguzi wa mwisho wa shirikisho ulifanyika tarehe 3 Mei 2025{1}. Chaguzi za shirikisho hazina tarehe maalum iliyowekwa. Maktaba ya Bunge inatoa tarehe 23 Septemba 2028 kama tarehe ya mwisho ya uchaguzi wa Baraza la Wawakilishi, na tarehe 20 Mei 2028 kama ya mwisho kwa uchaguzi wa Baraza la Wawakilishi na nusu ya Seneti unaofanyika pamoja{2}. Ukurasa huu unahesabu kurudi nyuma hadi 23 Septemba 2028; Waziri Mkuu anaweza kutangaza uchaguzi mapema zaidi.",
+      "src_hash": "b4b40786784b"
+    },
+    "cdLabel": {
+      "text": "Muda uliosalia hadi tarehe ya mwisho inayowezekana kwa uchaguzi ujao wa Baraza la Wawakilishi: Jumamosi tarehe 23 Septemba 2028, saa 8:00 asubuhi AEST (tarehe inayodhaniwa). Tarehe halisi inaweza kuwa mapema zaidi.",
+      "src_hash": "bad889e68119"
+    }
+  },
+  "bullets": {
+    "federal.energy.lab.1": {
+      "text": "Mpango wa Uhifadhi wa Gesi ya Ndani, uliotangazwa tarehe 22 Desemba 2025: wauzaji wa gesi nje wa pwani ya mashariki kuhifadhi asilimia 15 hadi 25 ya uzalishaji wao kwa matumizi ya Australia, unatarajiwa kuanza mwaka 2027.",
+      "src_hash": "5cdaa9b3dcb2"
+    },
+    "federal.energy.lab.2": {
+      "text": "Bajeti ya 2026-27: zaidi ya dola bilioni 10 kwa ajili ya ugavi wa mafuta, ikiwa ni pamoja na hifadhi ya serikali inayomilikiwa ya dola bilioni 3.2 ya lita bilioni moja za dizeli na mafuta ya ndege.",
+      "src_hash": "e4e1414c5778"
+    },
+    "federal.energy.lab.3": {
+      "text": "Bajeti ya 2026-27: inamaliza ufadhili wa mpango wa hidrojeni ya kijani na mipango ya Solar Sunshot na Battery Breakthrough, ikiokoa dola bilioni 1.3 kwa miaka kumi.",
+      "src_hash": "fb8894ccaca7"
+    },
+    "federal.energy.lib.1": {
+      "text": "Muungano wa Upinzani unasema Serikali ya Muungano ya Taylor ingefuta mamlaka ya sifuri-net, ingefuta Utaratibu wa Ulinzi wa Utoaji wa Hewa, ingeondoa marufuku ya nishati ya nyuklia na kufuta kanda nne za nishati ya upepo baharini. Pia inasema ingeunga mkono makaa ya mawe, gesi, maji, nyuklia, betri na nishati mbadala \"mahali panapofaa\" na kufanya kazi na wamiliki wa mitambo ya makaa ya mawe ili kuendeleza uzalishaji wa umeme.",
+      "src_hash": "06890cea7163"
+    },
+    "federal.energy.lib.2": {
+      "text": "Muungano wa Coalition unapendekeza kuongeza mara mbili akiba ya mafuta hadi siku 60, pamoja na Kituo cha Usalama wa Mafuta cha Australia chenye thamani ya $800 milioni ili kusaidia uhifadhi wa zaidi ya lita bilioni 1 za mafuta mapya. Pia unapendekeza Kinga ya Bei ya Mafuta, ambayo ingepunguza kodi ya mafuta kwa nusu bei ya mafuta duniani ikibaki juu ya US$100 kwa pipa kwa wiki mbili.",
+      "src_hash": "b68db1f19f46"
+    },
+    "federal.energy.lib.3": {
+      "text": "Mpango wa Coalition, kama ulivyoelezwa, unahusisha kuondoa sera za uzalishaji wa hewa chafu kwa magari na viwanda, kuachana na maeneo manne ya nishati ya upepo baharini, na kufuta Sheria ya Mabadiliko ya Tabianchi ili kuondoa malengo ya kisheria ya sifuri halisi. Malcolm Turnbull anasema hatua hizi zingesababisha bili za umeme kupanda na kudhoofisha uwekezaji katika gridi ya taifa.",
+      "src_hash": "60dad7c2c798"
+    },
+    "federal.energy.on.1": {
+      "text": "One Nation inapendekeza kubadilisha Kodi ya Faida ya Rasilimali za Petroli (PRRT) kwa miradi mipya ya gesi kwa malipo ya kifalme ya Jumuiya ya Madola yasiyobadilika kwenye uzalishaji. Miradi iliyopo ingebaki chini ya mpango wa PRRT wa haki zilizopatikana (grandfathered). Hanson hakutoa kiwango wala makadirio ya mapato, ingawa ABC inasema kiwango cha asilimia 10 kimeripotiwa.",
+      "src_hash": "3e2c0c693252"
+    },
+    "federal.energy.on.2": {
+      "text": "One Nation inapendekeza punguzo la kodi la asilimia 30 kwa utafutaji, kwa malipo ya kwamba Jumuiya ya Madola ina chaguo la kununua hisa ya asilimia 30 katika miradi mipya. Hanson anasema serikali inaweza kuelekeza gesi yake kwenye soko la ndani na kuweka faida katika mfuko wa utajiri wa taifa (sovereign wealth fund).",
+      "src_hash": "7d628ff0fa0f"
+    },
+    "federal.energy.on.3": {
+      "text": "Sera iliyochapishwa ya One Nation inataka dola bilioni 6.8 zitumike kujenga kinu kimoja cha nyuklia katika eneo linaloungwa mkono kupitia mashauriano ya jamii. Hanson pia amesema vinu viwili vijengwe pwani ya mashariki, na kwamba fedha za walipakodi ziendelee kuweka kituo cha umeme wa makaa ya mawe cha Loy Yang kikifanya kazi.",
+      "src_hash": "04745c63ff91"
+    },
+    "federal.energy.grn.1": {
+      "text": "Greens wanapanga kutunga sheria ya kupunguza uzalishaji wa hewa chafu kwa 75% kufikia 2030 na kufikia sifuri-wavu kufikia 2035, wakiwa na lengo la nishati ya kurejesha upya kwa 100% kufikia 2030, likiratibiwa na Kikosi Kazi cha Kitaifa cha Hatua za Tabianchi. Jukwaa la sera la chama pia linataka umeme wa kurejesha upya kwa 100% \"haraka iwezekanavyo\" na uwekezaji wa umma katika mitandao ya usambazaji.",
+      "src_hash": "eb3bed8227a3"
+    },
+    "federal.energy.grn.2": {
+      "text": "Greens wanapanga kupiga marufuku miradi yote mipya ya makaa ya mawe, mafuta na gesi, kufuta vibali vya utafutaji, na kuondoa polepole umeme unaotokana na makaa ya mawe kufikia 2030, huku ratiba ya kitaifa ya kufunga vituo ikisimamiwa na AEMO. Jukwaa lao pia linataka kuondolewa kwa utaratibu wa uchimbaji, matumizi na usafirishaji wa nishati ya visukuku hadi kufikia sifuri, na kuondolewa kwa ruzuku za nishati ya visukuku.",
+      "src_hash": "a226e269d164"
+    },
+    "federal.energy.grn.3": {
+      "text": "Greens wanapendekeza kurejeshwa kwa bei ya kaboni ya $100 kwa tani kwa wachafuzi wakubwa wanaotoa angalau tani 25,000 kwa mwaka, na kupigwa marufuku kwa fidia za kaboni za kimataifa chini ya mpango huo.",
+      "src_hash": "c707830d4172"
+    },
+    "federal.housing.lab.1": {
+      "text": "Bajeti ya 2026-27: negative gearing itapunguzwa kwa nyumba mpya pekee kuanzia 1 Julai 2027. Uwekezaji uliofanywa kabla ya saa 7:30 usiku AEST tarehe 12 Mei 2026 hautaathiriwa. Serikali inasema hatua hii itawasaidia watu 75,000 kununua nyumba ndani ya miaka kumi.",
+      "src_hash": "53dcc7e30380"
+    },
+    "federal.housing.lab.2": {
+      "text": "Marufuku ya wawekezaji wa kigeni kununua nyumba zilizopo imeongezwa hadi katikati ya 2029.",
+      "src_hash": "b2b995091b3c"
+    },
+    "federal.housing.lab.3": {
+      "text": "Dola bilioni 2 ($2bn) zaidi kwa barabara, maji na miundombinu mingine inayohitajika kwa nyumba mpya. Serikali inasema hii itasaidia hadi nyumba 65,000 ndani ya miaka kumi.",
+      "src_hash": "726f4f082a08"
+    },
+    "federal.housing.lib.1": {
+      "text": "Coalition inasema ingeweka kikomo cha uhamiaji halisi wa nje ya nchi kila mwaka sawa na idadi ya nyumba mpya zilizokamilika nchini Australia. Waziri wa Makazi angeripoti takwimu ya nyumba zilizokamilika kwa Parliament kila mwaka, na takwimu hiyo ingetumika kuweka kikomo cha mwaka unaofuata.",
+      "src_hash": "bd3f08dae89e"
+    },
+    "federal.housing.lib.2": {
+      "text": "Muungano unapendekeza Mfuko wa Miundombinu ya Makazi wa dola bilioni 5 kwa ajili ya maji, mifereji ya maji taka, umeme na barabara, ambao unasema unaweza kufungua makazi hadi 400,000. Angalau dola bilioni 1.5 (asilimia 30) zingetengwa kwa maeneo ya mikoani, vijijini na ya mbali. Pia unasema kupunguza Kanuni ya Kitaifa ya Ujenzi, huku viwango muhimu vya usalama vikibaki, kungepunguza gharama ya nyumba mpya kwa hadi dola 70,000.",
+      "src_hash": "96d3540d1c6f"
+    },
+    "federal.housing.lib.3": {
+      "text": "Muungano unapendekeza kuhifadhi mpango wa amana ya asilimia 5 kwa raia wa Australia pekee, na kufuta mabadiliko ya kodi ya makazi ya Labor, ambayo unasema vinginevyo vingegharimu angalau makazi mapya 35,000. Makadirio yake, yaliyotathminiwa na Ofisi ya Bajeti ya Bunge, yanaonyesha akiba ya jumla ya dola bilioni 4.7 kutokana na kuachana na Help to Buy, mfuko wa makazi ya kijamii, motisha za kodi kwa majengo ya kukodishwa, na malipo kwa majimbo yanayofikia malengo ya ugavi wa makazi.",
+      "src_hash": "34a564bf62d8"
+    },
+    "federal.housing.on.1": {
+      "text": "Jukwaa la makazi la One Nation lingewapa wamiliki wa kigeni wa makazi nchini Australia miaka miwili ya kuuza mali yao kwa raia wa Australia, la sivyo serikali iichukue. Pauline Hanson alisema linahusu wenye viza za muda na raia wa kigeni wanaoishi nje ya nchi, si wakazi wa kudumu, na kwamba lingezuia wanafunzi wa kimataifa, wakazi wasio wa kudumu na wasio raia kununua mali za baadaye.",
+      "src_hash": "c7a6cab81bf6"
+    },
+    "federal.housing.on.2": {
+      "text": "Hanson anaunganisha mgogoro wa makazi na uhamiaji, akisema kwamba chanzo kikubwa cha mahitaji ni uhamiaji wa juu. One Nation imetoa uigaji ambao unasema unaonyesha kwamba mpango wake wa kupunguza uhamiaji halisi wa nje hadi 130,000 ndani ya miaka mitatu ungeokoa wapangaji kati ya dola 2000 na 4300 kwa mwaka.",
+      "src_hash": "d67b42554910"
+    },
+    "federal.housing.grn.1": {
+      "text": "Jukwaa: kuondoa hatua ya kupunguza kodi kupitia hasara ya mapato ya nyumba (negative gearing) na kufuta punguzo na misamaha ya kodi ya faida ya mtaji (capital gains tax) kwenye mali.",
+      "src_hash": "f5dc9875654e"
+    },
+    "federal.housing.grn.2": {
+      "text": "Jukwaa: sehemu kubwa zaidi ya nyumba za umma, huku nyumba za umma na za jamii zisizozidi 25% ya mapato ya kaya.",
+      "src_hash": "a26b1415c2b1"
+    },
+    "federal.budget.lab.1": {
+      "text": "Bajeti ya 2026-27 (12 Mei 2026): punguzo la kodi la 50% kwenye faida ya mtaji litabadilishwa na marekebisho ya thamani kwa mfumuko wa bei kuanzia 1 Julai 2027, pamoja na kodi ya chini ya 30% kwenye faida zilizopatikana. Nyumba mpya zimesamehewa.",
+      "src_hash": "b91701aebb25"
+    },
+    "federal.budget.lab.2": {
+      "text": "Punguzo la kodi la dola 250 kwa Wafanyakazi wa Australia kuanzia Julai 2028, gharama ya dola bilioni 6.4 kwa miaka minne.",
+      "src_hash": "6c80a7ac9494"
+    },
+    "federal.budget.lab.3": {
+      "text": "Nakisi ya bajeti ya dola bilioni 31.5 (asilimia 1.0 ya Pato la Taifa la Ndani, GDP) kwa 2026-27. Hazina inatabiri kwamba mabadiliko ya bajeti yataongeza dola bilioni 77 katika miaka kumi hadi 2036-37.",
+      "src_hash": "fcbeea446c4d"
+    },
+    "federal.budget.lib.1": {
+      "text": "Muungano wa Coalition unasema una mpango wa kuokoa dola bilioni 31 ndani ya bajeti, unaohusu 2028-29 hadi 2031-32. Unasema mpango huo ungeacha Bajeti ikiwa na dola bilioni 22 zaidi katika miaka minne, baada ya kufadhili Dhamana ya Kurudishiwa Kodi ya dola bilioni 20.",
+      "src_hash": "3e07bea439a6"
+    },
+    "federal.budget.lib.2": {
+      "text": "Muungano wa Coalition unasema Dhamana yake ya Kurudishiwa Kodi ingefunga viwango vya kodi ya mapato kwa mfumuko wa bei, badala ya Punguzo la Kodi kwa Wafanyakazi wa Australia la Labor. Kwa mlipakodi wa kawaida, unasema hii inamaanisha dola 250 za ziada mwaka wa kwanza, zikipanda hadi dola 500, dola 750 na dola 1,000 katika miaka inayofuata.",
+      "src_hash": "3eb5b52b57a6"
+    },
+    "federal.budget.lib.3": {
+      "text": "Muungano wa Coalition unasema ungerejesha kikomo cha lazima kwa kodi, ungezuia ukuaji wa matumizi kuwa chini ya ukuaji wa uchumi, na ungelenga kurudi kwenye ziada ya bajeti. Pia unapendekeza Mfuko wa Vizazi Vijavyo utakaohifadhi senti 80 kati ya kila dola ya faida za rasilimali zinazozidi makadirio, ili kulipa deni na kufadhili miundombinu.",
+      "src_hash": "91b4200b2066"
+    },
+    "federal.budget.on.1": {
+      "text": "One Nation imeahidi kupunguza nusu ya kodi ya mafuta kwa miaka mitatu, kuanzisha mgawanyo wa mapato kwa wanandoa wenye wategemezi, kuondoa GST kwenye sera za bima, na kufuta kodi ya bidhaa (excise) kwenye pombe inayouzwa kwenye baa. Pia imeahidi ufadhili zaidi wa Medicare, posho kubwa zaidi ya mapato ya wastaafu kabla ya kupoteza msaada wa ustawi, na kiwango cha mapato kisichotozwa kodi cha $35,000 kwa wastaafu.",
+      "src_hash": "65e35832f6ce"
+    },
+    "federal.budget.on.2": {
+      "text": "Katika jibu lake kwa bajeti ya shirikisho, Pauline Hanson aliahidi kupanua mgawanyo wa mapato kwa familia zote. Alisema kupunguzwa kwa kodi kwa senti 68 kwa siku katika bajeti \"kutafutwa kabisa na ongezeko la kodi kutokana na mabadiliko ya viwango\".",
+      "src_hash": "661c2749b25d"
+    },
+    "federal.budget.on.3": {
+      "text": "Ripoti moja inasema sera kuu za One Nation za gharama za maisha zinaweza kugharimu bajeti ya shirikisho zaidi ya dola bilioni 90. Inasema wachumi wanahoji kama kupunguzwa kwa matumizi kunakopendekezwa na chama hicho kungekaribia kulipia gharama hizo.",
+      "src_hash": "69361abd4f42"
+    },
+    "federal.budget.grn.1": {
+      "text": "Alitoa wito kwa Labor kuondoa punguzo la kodi ya mali lenye thamani ya dola bilioni 33 na kutumia fedha hizo kwa msaada wa kaya (taarifa ya chama, 13 Juni 2026).",
+      "src_hash": "9e82392c8347"
+    },
+    "federal.budget.grn.2": {
+      "text": "Labor iliunga mkono kifurushi chake cha kodi katika Seneti mwezi Juni 2026, pamoja na marekebisho yanayofunga mwanya wa kisheria kwa mifuko ya hifadhi ya uzeeni inayojisimamia yenyewe inayowekeza katika nyumba.",
+      "src_hash": "fd72b05142b1"
+    },
+    "federal.services.lab.1": {
+      "text": "Bajeti ya 2026-27: dola bilioni 25 za ziada kwa miaka mitano kwa hospitali za umma, chini ya makubaliano na mataifa na maeneo ya mamlaka.",
+      "src_hash": "6df230ba16df"
+    },
+    "federal.services.lab.2": {
+      "text": "Bajeti ya 2026-27: punguzo la bima ya afya binafsi kwa watu zaidi ya miaka 65 limepunguzwa hadi kiwango kilicho kwa umri mwingine.",
+      "src_hash": "3918c3dba281"
+    },
+    "federal.services.lab.3": {
+      "text": "Bajeti ya 2026-27: dola bilioni 1 kwa vitanda 5,000 zaidi vya huduma za wazee, na dola milioni 450 kwa chanjo za bure za RSV kwa watu zaidi ya miaka 75 na watu wa asili zaidi ya miaka 60.",
+      "src_hash": "ba8ae1d11c27"
+    },
+    "federal.services.lib.1": {
+      "text": "Hakuna sera ya afya au elimu ya Muungano iliyopatikana katika vyanzo vilivyosomwa. Taylor alikosoa mabadiliko ya punguzo la kibinafsi la afya kwa wenye umri wa zaidi ya miaka 65 lakini hakuahidi kulibatilisha.",
+      "src_hash": "944f97128410"
+    },
+    "federal.services.on.1": {
+      "text": "One Nation imeahidi kujiondoa Australia kutoka Shirika la Afya Duniani na kufuta Mamlaka ya Bidhaa za Tiba (TGA), ikihamisha \"kazi zake muhimu\" kwenye idara ya afya. Pia inapendekeza kuongeza kitambulisho chenye picha kwenye kadi za Medicare.",
+      "src_hash": "531b6d06ec26"
+    },
+    "federal.services.on.2": {
+      "text": "Peter Breadon wa Taasisi ya Grattan anasema TGA tayari ni sehemu ya idara ya afya na inafadhiliwa zaidi kwa njia ya urejeshaji wa gharama. Pia anasema takwimu ya dola bilioni 3 za Medicare ambayo One Nation inaitaja inahusu wasambazaji kutotii kanuni, si udanganyifu wa wananchi.",
+      "src_hash": "2be57be57633"
+    },
+    "federal.services.grn.1": {
+      "text": "Jukwaa: huduma ya meno inayofadhiliwa na umma kwa kila mtu, na upatikanaji bure wa madaktari wa jumla na huduma nyingine za msingi za afya.",
+      "src_hash": "79113fa4d778"
+    },
+    "federal.services.grn.2": {
+      "text": "Jukwaa: mtengenezaji wa dawa na chanjo unaomilikiwa na umma.",
+      "src_hash": "8d6e0aa5ee86"
+    },
+    "federal.other.lab.1": {
+      "text": "Bajeti ya 2026-27: mpango wa uhamiaji wa kudumu umehifadhiwa kwa nafasi 185,000, pamoja na udhibiti mkali zaidi wa viza za Working Holiday Maker.",
+      "src_hash": "4f9c614104d5"
+    },
+    "federal.other.lab.2": {
+      "text": "Bajeti ya 2026-27: ukuaji wa NDIS utapunguzwa kutoka takriban 10% hadi 5% hadi 6% kwa mwaka.",
+      "src_hash": "9a0688f3f6b8"
+    },
+    "federal.other.lib.1": {
+      "text": "Muungano (Coalition) unasema ungefuta Viza za Wahitimu wa Muda (Temporary Graduate Visas), kuzuia maombi mengi ya wategemezi wa pili kwa viza za wanafunzi, na kuweka kikomo cha wanafunzi wa kimataifa wanaoanza masomo kuwa 240,000. Pia unapendekeza kupunguza nusu ya idadi ya wahamiaji wa kibinadamu hadi 10,000 kwa mwaka, na kupunguza viza za muda (bridging visas) kutoka takriban 414,000 hadi 20,000.",
+      "src_hash": "93e2c92fbe22"
+    },
+    "federal.other.lib.2": {
+      "text": "Muungano (Coalition) unasema kwamba, ukishirikiana na Ofisi ya Bajeti ya Bunge, unakadiria kwamba mpango wa uhamiaji ungeleta athari chanya ya bajeti ya takriban dola milioni 260 kwa miaka minne. Unasema gharama kamili zitatolewa kabla ya uchaguzi ujao, na ABC inabainisha kwamba haijatoa muundo wa athari pana za kiuchumi.",
+      "src_hash": "e57d6333a9ad"
+    },
+    "federal.other.on.1": {
+      "text": "Kupunguza uhamiaji kwa zaidi ya 570,000 kutoka viwango vya sasa, na kuwafukuza watu 75,000 inaowaita wahamiaji haramu, wakiwemo wanaokaa nchini baada ya viza zao kuisha muda.",
+      "src_hash": "fd2c1432580f"
+    },
+    "federal.other.on.2": {
+      "text": "Kufanya ABC kuwa huduma ya usajili katika miji, na kufunga SBS.",
+      "src_hash": "61f52ffedf93"
+    },
+    "federal.other.grn.1": {
+      "text": "Ajenda ya chama: kukomesha kizuizini cha lazima na cha muda usiojulikana kwa wahamiaji, na kuachiliwa mara tu ukaguzi wa afya, usalama na utambulisho utakapokamilika ndani ya siku saba zisizozidi.",
+      "src_hash": "6d1db0b896fd"
+    },
+    "federal.polls.1": {
+      "text": "Newspoll, 15 hadi 18 Novemba 2026 (watu 1,229): Labor 27%, One Nation 27%, Coalition 22%, Greens 14%, wengine 10%. Kiwango cha kuidhinishwa kwa Albanese (net approval) kilikuwa -31, kiwango cha chini kabisa kwake.",
+      "src_hash": "7fc86c8b24f6"
+    },
+    "federal.polls.2": {
+      "text": "Newspoll, 3 hadi 7 Agosti 2026 (watu 1,242): Labor 29%, One Nation 29%, Coalition 18%, Greens 14%, wengine 10%.",
+      "src_hash": "8260ce98324e"
+    },
+    "federal.polls.3": {
+      "text": "Katika uchaguzi wa 3 Mei 2025, Labor ilishinda viti 94 kati ya 150 vya Baraza la Wawakilishi, Coalition 43 na Greens 1.",
+      "src_hash": "7726b8a197ac"
+    },
+    "federal.polls.4": {
+      "text": "Angus Taylor alichukua nafasi ya Sussan Ley kama kiongozi wa Liberal na Kiongozi wa Upinzani mnamo Februari 2026. Matt Canavan anaongoza Nationals.",
+      "src_hash": "c6c31d98b024"
+    },
+    "federal.polls.5": {
+      "text": "David Shoebridge alikuwa kiongozi mpya wa Greens tarehe 30 Septemba 2026 baada ya Larissa Waters kujiuzulu kwa sababu za kiafya. Naibu kiongozi ni Steph Hodgins-May.",
+      "src_hash": "9287b8526ab4"
+    },
+    "federal.polls.6": {
+      "text": "One Nation ina viti viwili vya Baraza la Wawakilishi: Farrer, kilichoshindwa katika uchaguzi mdogo, na New England, ambapo mbunge wake Barnaby Joyce alijiunga na chama hicho kutoka Nationals mnamo Desemba 2025. Pia kina viti vinne vya Seneti.",
+      "src_hash": "756bbd4b5999"
+    }
+  }
+}
