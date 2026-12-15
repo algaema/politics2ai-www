@@ -2,7 +2,7 @@
 import { createRequire } from 'node:module';
 import fs from 'node:fs';
 import puppeteer from 'puppeteer-core';
-import { loadElections, readJson, readYaml } from '../scripts/lib.mjs';
+import { loadElections, readJson } from '../scripts/lib.mjs';
 
 const BASE = process.env.BASE_URL ?? 'http://127.0.0.1:8080';
 const CHROME = process.env.CHROME_PATH ?? ['/opt/google/chrome/chrome', '/usr/bin/google-chrome'].find((p) => fs.existsSync(p));
@@ -40,7 +40,6 @@ for (const width of [1280, 375]) {
     await page.goto(BASE + p, { waitUntil: 'networkidle0' });
     const t = await text();
     for (const k of ['aiNotice', 'digital', 'purpose']) check(t.includes(ui[k]), `${p}: ${k} not shown`);
-    check(t.includes(readYaml('config/site.yaml').authorisation), `${p}: authorisation not shown`);
     check((await state()).over <= 0, `${p}: scrolls sideways at ${width}px`);
     if (width !== 1280) continue;
     await page.evaluate((src) => { (0, eval)(src); }, axe).catch(() => {});

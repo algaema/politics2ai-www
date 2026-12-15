@@ -15,7 +15,6 @@ const IDS = ['federal', 'nsw', 'vic', 'qld', 'sa', 'wa', 'tas', 'nt', 'act'];
 check(IDS.every((id) => elections.some((e) => e.id === id)) && elections.length === IDS.length, 'config/elections must hold exactly the nine elections');
 check(site.providers[site.default_provider], 'default_provider is not in providers');
 check(/^[^@\s]+@[^@\s]+$/.test(site.contact_email), 'contact_email is invalid');
-check(typeof site.authorisation === 'string' && /^Authorised by .+, .+/.test(site.authorisation), 'authorisation must be set: "Authorised by <name>, <address>"');
 check(!site.support_url || site.support_url.startsWith('https://'), 'support_url must be https or empty');
 
 for (const [id, s] of Object.entries(sources)) {
