@@ -210,3 +210,15 @@ def test_election_names_and_notes_become_ui_strings_and_are_translated(tmp_path)
         'share': 'Copy link', 'name_nsw': 'New South Wales', 'name_sa': 'South Australia', 'note_sa': 'Assumed: third Saturday.'}
     assert json.loads((root / 'lang/it/ui.json').read_text())['name_nsw'] == '[IT] New South Wales'
     assert 'election names' in g.seen[0][0]
+
+
+def test_apply_creates_an_elections_first_file_for_a_language(tmp_path):
+    root = make_root(tmp_path)
+    (root / 'lang/ja/qld.json').unlink()
+    src = tmp_path / 'out' / 'translations'
+    src.mkdir(parents=True)
+    (src / 'ja.json').write_text(json.dumps({'bullets': {'qld.housing.lab.1': {'text': '57億ドル、6,500戸', 'src_hash': src_hash(EN_B1)}}},
+                                            ensure_ascii=False))
+    A.merge_translations(root, 'qld', DATA, src)
+    ja = json.loads((root / 'lang/ja/qld.json').read_text())
+    assert ja == {'strings': {}, 'bullets': {'qld.housing.lab.1': {'text': '57億ドル、6,500戸', 'src_hash': src_hash(EN_B1)}}}
