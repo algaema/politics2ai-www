@@ -20,7 +20,8 @@ for (const [from, to, code] of [['/', '/au', 302], ['/nsw', '/au/nsw', 301], ['/
 check((await head('/au/nope')).status === 404, '/au/nope is not a 404');
 for (const p of ['/au', '/au/nsw', '/api/v1/manifest.json']) {
   const r = await head(p);
-  check(r.status === 200 && r.headers.get('content-security-policy') && r.headers.get('x-content-type-options'), `${p}: status or security headers`);
+  check(r.status === 200 && r.headers.get('content-security-policy') && r.headers.get('x-content-type-options')
+    && /max-age=\d{7,}/.test(r.headers.get('strict-transport-security') ?? ''), `${p}: status or security headers`);
 }
 
 const browser = await puppeteer.launch({ executablePath: CHROME, args: ['--no-sandbox'] });
