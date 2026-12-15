@@ -16,12 +16,15 @@ export function useNow(every = 1000) {
 }
 
 const POLLING_HOURS = 10; // 8am to 6pm
-/** Only for a confirmed or called date: an assumed or unset date gets no status. */
+/** "Upcoming" only within 3 months (91 days, as in pipeline/plan.py) of polls opening. */
+const UPCOMING_DAYS = 91;
+/** Only for a confirmed or called date: an assumed or unset date gets no status. None before mount (now null),
+ *  since the static HTML can't know how far away polling day is. */
 export function statusOf(e: Election, now: number | null): 'upcoming' | 'in_progress' | 'concluded' | null {
-  if (e.date_basis !== 'official' || !e.polls_open) return null;
-  if (now === null) return 'upcoming';
+  if (e.date_basis !== 'official' || !e.polls_open || now === null) return null;
   const open = Date.parse(e.polls_open);
-  return now < open ? 'upcoming' : now < open + POLLING_HOURS * 3600e3 ? 'in_progress' : 'concluded';
+  if (now < open) return open - now <= UPCOMING_DAYS * 86400e3 ? 'upcoming' : null;
+  return now < open + POLLING_HOURS * 3600e3 ? 'in_progress' : 'concluded';
 }
 
 export function Countdown({ target, compact }: { target: string; compact?: boolean }) {
