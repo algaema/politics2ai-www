@@ -72,6 +72,11 @@ for (const e of elections) {
 
 // The statements that must appear on every page in every language.
 const uiEn = readJson('lang/en/ui.json');
+// Election names and date notes are translated as interface strings; `python -m pipeline.translate --ui` copies them in.
+for (const e of elections) {
+  check(uiEn[`name_${e.id}`] === e.name, `lang/en/ui.json: name_${e.id} must be "${e.name}" (run python -m pipeline.translate --ui)`);
+  check(uiEn[`note_${e.id}`] === (e.date_note ?? undefined), `lang/en/ui.json: note_${e.id} must match the config's date_note (run python -m pipeline.translate --ui)`);
+}
 for (const { code } of languages) {
   const f = `lang/${code}/ui.json`;
   if (!exists(f)) { errors.push(`${f} is missing`); continue; }

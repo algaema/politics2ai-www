@@ -53,5 +53,21 @@
   "shuffle": "Faasuaʻi",
   "orderDefault": "Faasologa autu",
   "moveEarlier": "Faʻavave le {p} i luma",
-  "moveLater": "Faʻatuai le {p} i tua"
+  "moveLater": "Faʻatuai le {p} i tua",
+  "name_act": "Teritori o le Malo Tele Ausetalia",
+  "name_federal": "Feterale",
+  "note_federal": "Ua manatu: le aso sili ona mulimuli e mafai ai ona faia se palota mo le Fale o Sui Faitino, mai le Faletusi Palemene. O le Palemia e filifilia le aso moni, ma atonu e muamua atu.",
+  "name_nsw": "New South Wales",
+  "name_nt": "Teritori i Matu",
+  "note_nt": "Ua manatu: Aso Toonai lona fa o Aok 2028, e tusa ma le tulafono a Teritori i Matu mo le taimi tumau o palota.",
+  "name_qld": "Kuiniselani",
+  "note_qld": "Ua manatu: Aso Toonai mulimuli o Oketopa 2028, e tusa ma le tulafono a Kuiniselani mo le taimi tumau o palota.",
+  "name_sa": "Ausetalia i Saute",
+  "note_sa": "Ua manatu: Aso Tofi o Mati 2030, e tusa ma le tulafono o le faʻatulagaina o le taimi tumau a Saute Ausetalia.",
+  "name_tas": "Tasimania",
+  "note_tas": "Ua manatu, o se tusiga tau le aso sili ona tele lava e mafai ai. O le taimi o le Fale o le Faigaloga e iu i le tusa ma le aso 5 o Aukuso 2029 (fa tausaga mai le toe avanoa o tusi a le aso 5 o Aukuso 2025), ona faʻatasi ai lea ma se palota. E mafai ona valaʻauina muamua.",
+  "name_vic": "Victoria",
+  "note_vic": "Ua manatu: o le Aso Toonai muamua o Novema 2030, e tusa ma le tulafono a Victoria mo le faʻatulagaga o taimi tumau.",
+  "name_wa": "Western Australia",
+  "note_wa": "Ua manatu: o le Aso Toonai lona lua o Mati 2029, e tusa ma le tulafono a Western Australia mo le faʻatulagaga o taimi tumau."
 }

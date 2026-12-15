@@ -53,5 +53,21 @@
   "shuffle": "Mischen",
   "orderDefault": "Standardreihenfolge",
   "moveEarlier": "{p} nach oben verschieben",
-  "moveLater": "{p} nach unten verschieben"
+  "moveLater": "{p} nach unten verschieben",
+  "name_act": "Australisches Hauptstadtterritorium",
+  "name_federal": "Bund",
+  "note_federal": "Angenommen: der spätestmögliche Termin für eine Wahl zum Repräsentantenhaus laut Parliamentary Library. Der Premierminister legt den tatsächlichen Termin fest, der auch früher liegen kann.",
+  "name_nsw": "New South Wales",
+  "name_nt": "Northern Territory",
+  "note_nt": "Angenommen: vierter Samstag im August 2028, gemäß der festen Wahlperiodenregelung des Northern Territory.",
+  "name_qld": "Queensland",
+  "note_qld": "Angenommen: letzter Samstag im Oktober 2028, gemäß der festen Wahlperiodenregelung von Queensland.",
+  "name_sa": "Südaustralien",
+  "note_sa": "Angenommen: dritter Samstag im März 2030, nach der festen Wahlperiodenregelung Südaustraliens.",
+  "name_tas": "Tasmanien",
+  "note_tas": "Angenommen, eine Schätzung für etwa den spätestmöglichen Termin. Die Wahlperiode des Repräsentantenhauses endet etwa am 5. August 2029 (vier Jahre nach der Rücksendung der Wahlausschreiben am 5. August 2025), danach folgt eine Wahl. Sie kann auch früher ausgerufen werden.",
+  "name_vic": "Victoria",
+  "note_vic": "Angenommen: letzter Samstag im November 2030, gemäß der festen Amtszeitregel von Victoria.",
+  "name_wa": "Western Australia",
+  "note_wa": "Angenommen: zweiter Samstag im März 2029, gemäß der festen Amtszeitregel von Western Australia."
 }

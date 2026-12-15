@@ -53,5 +53,21 @@
   "shuffle": "Ħawwad",
   "orderDefault": "Ordni default",
   "moveEarlier": "Ċaqlaq {p} qabel",
-  "moveLater": "Ċaqlaq {p} wara"
+  "moveLater": "Ċaqlaq {p} wara",
+  "name_act": "Territorju Kapitali Awstraljan",
+  "name_federal": "Federali",
+  "note_federal": "Ipotesi: l-aħħar data possibbli għal elezzjoni tal-Kamra tar-Rappreżentanti, mill-Librerija Parlamentari. Il-Prim Ministru jiddetermina d-data attwali, li tista' tkun qabel.",
+  "name_nsw": "New South Wales",
+  "name_nt": "It-Territorju tat-Tramuntana",
+  "note_nt": "Assunt: it-tieni Sibt ta' Awwissu 2028, skont ir-regola ta' terminu fiss tat-Territorju tat-Tramuntana.",
+  "name_qld": "Queensland",
+  "note_qld": "Assunt: l-aħħar Sibt ta' Ottubru 2028, skont ir-regola ta' terminu fiss tal-Queensland.",
+  "name_sa": "Awstralja t'Isfel",
+  "note_sa": "Ipprezunt: it-Tielet Sibt ta' Marzu 2030, skont ir-regola tat-termini fissi ta' Awstralja t'Isfel.",
+  "name_tas": "Tasmania",
+  "note_tas": "Ipprezunt, stima ta' madwar l-aktar data tard possibbli. It-terminu tal-Kamra tal-Assemblea jintemm madwar 5 ta' Awwissu 2029 (erba' snin mill-ħruġ tal-writs fil-5 ta' Awwissu 2025), u wara dan issir elezzjoni. Din tista' tiġi mħabbra qabel.",
+  "name_vic": "Victoria",
+  "note_vic": "Ipoteżi: l-aħħar Sibt ta' Novembru 2030, skont ir-regola ta' terminu fiss ta' Victoria.",
+  "name_wa": "Western Australia",
+  "note_wa": "Ipoteżi: it-tieni Sibt ta' Marzu 2029, skont ir-regola ta' terminu fiss ta' Western Australia."
 }

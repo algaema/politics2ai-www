@@ -137,11 +137,41 @@ export function useI18n(election?: string) {
       setLang,
       iso,
       u: (k: UiKey) => iso(pack?.ui[k] ?? uiEn[k]),
+      /** A date (YYYY-MM-DD…) in the page's language, e.g. "27 March 2027" or "2027年3月27日". */
+      date: (d: string, weekday = false) => iso(formatDate(d, lang, weekday)),
+      /** An election's name and date note, translated where the language has them. */
+      electionName: (e: { id: string; name: string }) => iso((pack?.ui as Record<string, string> | undefined)?.[`name_${e.id}`] ?? e.name),
+      dateNote: (e: { id: string; date_note: string | null }) =>
+        e.date_note ? iso((pack?.ui as Record<string, string> | undefined)?.[`note_${e.id}`] ?? e.date_note) : null,
       /** Election-specific string, e.g. title or pn_lab */
       s: (k: string) => iso(tr?.strings[k] ?? en[k] ?? ''),
       bullet: (id: string, english: string) => iso(tr?.bullets[id] ?? english),
     };
   }, [lang, pack, failed, setLang, election]);
+}
+
+const MONTHS = 'January February March April May June July August September October November December'.split(' ');
+const DAYS = 'Sunday Monday Tuesday Wednesday Thursday Friday Saturday'.split(' ');
+
+/** English as the site has always written it ("Saturday 27 March 2027"); other languages through Intl, always in the
+ * Gregorian calendar with Western digits so a date matches the years and amounts in the text around it. A language
+ * Intl has no names for (it would answer in another language) gets the English form. */
+export function formatDate(d: string, lang = 'en', weekday = false): string {
+  const [y, m, day] = d.slice(0, 10).split('-').map(Number);
+  const english = `${weekday ? `${DAYS[new Date(Date.UTC(y, m - 1, day)).getUTCDay()]} ` : ''}${day} ${MONTHS[m - 1]} ${y}`;
+  const l = LANGUAGES.find((x) => x.code === lang);
+  if (!l || l.code === 'en' || typeof Intl === 'undefined') return english;
+  try {
+    const f = new Intl.DateTimeFormat(`${l.bcp47}-u-ca-gregory-nu-latn`, {
+      day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC', ...(weekday ? { weekday: 'long' } : {}),
+    });
+    const got = f.resolvedOptions().locale.split('-')[0];
+    const want = l.bcp47.split('-')[0];
+    if (got !== want && !(want === 'prs' && got === 'fa')) return english;   // Dari is served by Intl's Afghan Persian
+    return f.format(new Date(Date.UTC(y, m - 1, day)));
+  } catch {
+    return english;
+  }
 }
 
 /** Wrap Latin and digit runs in Unicode isolates so names and amounts keep their own direction in RTL text. */

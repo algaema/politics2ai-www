@@ -1,7 +1,7 @@
 import type { Metadata } from 'expo-router/server';
 import { StyleSheet, View } from 'react-native';
 import { Countdown, statusOf, useNow } from '@/components/Countdown';
-import { DateInfo, formatDate } from '@/components/DateInfo';
+import { DateInfo } from '@/components/DateInfo';
 import { Shell } from '@/components/Shell';
 import { H, Nav, T } from '@/components/ui';
 import { ELECTIONS, SITE } from '@/content';
@@ -16,7 +16,7 @@ export function generateMetadata(): Metadata {
 
 export default function Hub() {
   const t = useTheme();
-  const { u } = useI18n();
+  const { u, date, electionName } = useI18n();
   const now = useNow(60000);
   return (
     <Shell home title={u('hubTitle')}>
@@ -28,12 +28,12 @@ export default function Hub() {
           const status = statusOf(e, now);
           return (
             <View key={e.id} role="listitem" style={[s.card, { backgroundColor: t.card, borderColor: t.line }]}>
-              <H level={2} style={s.name}><Nav href={`/au/${e.id}`} style={s.name}>{e.name}</Nav></H>
+              <H level={2} style={s.name}><Nav href={`/au/${e.id}`} style={s.name}>{electionName(e)}</Nav></H>
               {status && <T small style={[s.badge, { borderColor: t.line }]}>{u(status)}</T>}
               <DateInfo e={e} />
               {e.polls_open && <Countdown target={e.polls_open} compact />}
               <T small muted>
-                {data ? `${u('aiView')}: ${SITE.providers[SITE.default_provider]} · ${u('updated')}: ${formatDate(data.updated_at)}` : u('notPublished')}
+                {data ? `${u('aiView')}: ${SITE.providers[SITE.default_provider]} · ${u('updated')}: ${date(data.updated_at)}` : u('notPublished')}
               </T>
             </View>
           );

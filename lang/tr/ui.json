@@ -53,5 +53,21 @@
   "shuffle": "Karıştır",
   "orderDefault": "Varsayılan sıralama",
   "moveEarlier": "{p} sıralamasını yukarı taşı",
-  "moveLater": "{p} sıralamasını aşağı taşı"
+  "moveLater": "{p} sıralamasını aşağı taşı",
+  "name_act": "Avustralya Başkent Bölgesi",
+  "name_federal": "Federal",
+  "note_federal": "Varsayım: Parlamento Kütüphanesi'ne göre Temsilciler Meclisi seçimi için mümkün olan en geç tarih. Gerçek tarihi Başbakan belirler ve bu tarih daha erken olabilir.",
+  "name_nsw": "Yeni Güney Galler",
+  "name_nt": "Kuzey Bölgesi",
+  "note_nt": "Varsayım: Kuzey Bölgesi'nin sabit dönem kuralına göre, Ağustos 2028'in dördüncü Cumartesi günü.",
+  "name_qld": "Queensland",
+  "note_qld": "Varsayım: Queensland'in sabit dönem kuralına göre, Ekim 2028'in son Cumartesi günü.",
+  "name_sa": "Güney Avustralya",
+  "note_sa": "Varsayım: Güney Avustralya'nın sabit dönem kuralı uyarınca, 2030 Mart ayının üçüncü Cumartesi günü.",
+  "name_tas": "Tasmanya",
+  "note_tas": "Varsayım, en geç olası tarihe yakın bir tahmin. Temsilciler Meclisi'nin dönemi, 5 Ağustos 2025'teki seçim yazılarının iadesinden dört yıl sonra, yaklaşık 5 Ağustos 2029'da sona eriyor ve ardından bir seçim yapılıyor. Seçim bundan daha erken de ilan edilebilir.",
+  "name_vic": "Victoria",
+  "note_vic": "Varsayım: Victoria'nın sabit dönem kuralına göre, Kasım 2030'un son Cumartesi günü.",
+  "name_wa": "Batı Avustralya",
+  "note_wa": "Varsayım: Batı Avustralya'nın sabit dönem kuralına göre, Mart 2029'un ikinci Cumartesi günü."
 }

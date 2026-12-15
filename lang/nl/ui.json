@@ -53,5 +53,21 @@
   "shuffle": "Willekeurig",
   "orderDefault": "Standaardvolgorde",
   "moveEarlier": "{p} eerder zetten",
-  "moveLater": "{p} later zetten"
+  "moveLater": "{p} later zetten",
+  "name_act": "Australisch Hoofdstedelijk Territorium",
+  "name_federal": "Federaal",
+  "note_federal": "Aangenomen: de uiterst mogelijke datum voor een verkiezing van het Huis van Afgevaardigden, volgens de Parliamentary Library. De premier bepaalt de werkelijke datum, die eerder kan liggen.",
+  "name_nsw": "Nieuw-Zuid-Wales",
+  "name_nt": "Northern Territory",
+  "note_nt": "Aangenomen: vierde zaterdag in augustus 2028, volgens de vaste-termijnregel van het Northern Territory.",
+  "name_qld": "Queensland",
+  "note_qld": "Aangenomen: laatste zaterdag in oktober 2028, volgens de vaste-termijnregel van Queensland.",
+  "name_sa": "Zuid-Australië",
+  "note_sa": "Aangenomen: derde zaterdag van maart 2030, volgens de vaste-termijnregel van Zuid-Australië.",
+  "name_tas": "Tasmanië",
+  "note_tas": "Aangenomen, een schatting van ongeveer de uiterst mogelijke datum. De zittingsperiode van het Huis van Afgevaardigden eindigt ongeveer op 5 augustus 2029 (vier jaar na de terugkeer van de verkiezingsbrieven op 5 augustus 2025), waarna een verkiezing volgt. Ze kan eerder worden uitgeschreven.",
+  "name_vic": "Victoria",
+  "note_vic": "Aangenomen: de laatste zaterdag van november 2030, volgens de vaste zittingsperiode van Victoria.",
+  "name_wa": "West-Australië",
+  "note_wa": "Aangenomen: de tweede zaterdag van maart 2029, volgens de vaste zittingsperiode van West-Australië."
 }

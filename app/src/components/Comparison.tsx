@@ -1,10 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Platform, Pressable, Share, StyleSheet, Text, View } from 'react-native';
 import { Countdown, useNow } from '@/components/Countdown';
-import { formatDate } from '@/components/DateInfo';
 import { A, H, Note, T } from '@/components/ui';
 import { SITE, isTranslated } from '@/content';
-import { readHash, useI18n, type UiKey } from '@/i18n';
+import { formatDate, readHash, useI18n, type UiKey } from '@/i18n';
 import { PARTY_COLOUR, useTheme } from '@/theme';
 import type { Bullet, Content, Election } from '@/types';
 
@@ -51,7 +50,7 @@ export function Comparison({ e, content }: { e: Election; content: Content }) {
       <T muted>{str('sub')}</T>
       {!!str('notice') && <Note colour={t.warn}><T>{str('notice')}</T></Note>}
       <T small muted>
-        {u('aiView')}: {SITE.providers[content.provider]} ({content.model ?? u('modelUnknown')}) · {u('updated')}: {formatDate(content.updated_at)}
+        {u('aiView')}: {SITE.providers[content.provider]} ({content.model ?? u('modelUnknown')}) · {u('updated')}: {formatDate(content.updated_at, lang)}
       </T>
 
       <View style={[st.panel, { backgroundColor: t.card, borderColor: t.line }]}>
@@ -213,8 +212,8 @@ function Item({ b, e, refs }: { b: Bullet; e: Election; refs: React.ReactNode })
   const election = e.id;
   const { bullet, u, lang } = useI18n(election);
   const when = [
-    e.term_start && u(b.phase).replace('{d}', formatDate(e.term_start)),
-    b.dated ? u('dated').replace('{d}', formatDate(b.dated)) : b.retrieved_at && u('checked').replace('{d}', formatDate(b.retrieved_at)),
+    e.term_start && u(b.phase).replace('{d}', formatDate(e.term_start, lang)),
+    b.dated ? u('dated').replace('{d}', formatDate(b.dated, lang)) : b.retrieved_at && u('checked').replace('{d}', formatDate(b.retrieved_at, lang)),
   ].filter(Boolean).join(' · ');
   // Where the reader can hover (a mouse), the date line is a tooltip on the bullet instead of a line under it. Touch
   // screens, the app and pages without JavaScript keep the line, so the dates are never out of reach.

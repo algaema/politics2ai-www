@@ -53,5 +53,21 @@
   "shuffle": "Shuffle",
   "orderDefault": "Default order",
   "moveEarlier": "Move {p} earlier",
-  "moveLater": "Move {p} later"
+  "moveLater": "Move {p} later",
+  "name_act": "Australian Capital Territory",
+  "name_federal": "Federal",
+  "note_federal": "Assumed: the latest possible date for a House of Representatives election, from the Parliamentary Library. The Prime Minister sets the actual date, which may be earlier.",
+  "name_nsw": "New South Wales",
+  "name_nt": "Northern Territory",
+  "note_nt": "Assumed: fourth Saturday in August 2028, under the Northern Territory's fixed-term rule.",
+  "name_qld": "Queensland",
+  "note_qld": "Assumed: last Saturday in October 2028, under Queensland's fixed-term rule.",
+  "name_sa": "South Australia",
+  "note_sa": "Assumed: third Saturday in March 2030, under South Australia's fixed-term rule.",
+  "name_tas": "Tasmania",
+  "note_tas": "Assumed, an estimate of about the latest possible date. The House of Assembly's term ends about 5 August 2029 (four years from the return of the writs on 5 August 2025), and an election follows. It can be called earlier.",
+  "name_vic": "Victoria",
+  "note_vic": "Assumed: last Saturday in November 2030, under Victoria's fixed-term rule.",
+  "name_wa": "Western Australia",
+  "note_wa": "Assumed: second Saturday in March 2029, under Western Australia's fixed-term rule."
 }
