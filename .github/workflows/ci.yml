@@ -33,6 +33,8 @@ jobs:
       - run: npm ci && npm --prefix app ci
       - name: Validate content, unit tests, type check
         run: npm run validate && npm run content && npm test && npm run typecheck
+      - name: iOS app bundle (Metro and Hermes on Linux; the binary itself is built by EAS)
+        run: npm --prefix app run export:ios
       - name: Pipeline tests (fake model, no network, no keys)
         run: python3 -m pip install -r pipeline/requirements-test.txt && python3 -m pytest -q pipeline
       - name: Balance and wording across parties (report only, never fails)

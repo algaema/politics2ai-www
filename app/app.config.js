@@ -4,18 +4,27 @@ const locales = languages.map((l) => l.bcp47);
 
 module.exports = {
   expo: {
-    name: 'Politics2AI',
+    // The name under the icon on the home screen (iOS shows about 12 characters in full). The App Store name,
+    // "Election Countdown for Australia", is set in App Store Connect.
+    name: 'Election Countdown',
     slug: 'politics2ai',
     scheme: 'politics2ai',
-    version: '0.1.0',
+    version: '1.0.0',
     orientation: 'default',
     icon: './assets/icon.png',
     userInterfaceStyle: 'automatic',
     plugins: [
       ['expo-router', { sitemap: false }],
       ['expo-localization', { supportsRTL: true, forcesRTL: false, supportedLocales: locales }],
+      // Reminders are local notifications scheduled on the device: no push, so no APNs entitlement or server.
+      ['expo-notifications', { enableRemoteNotifications: false }],
     ],
-    ios: { supportsTablet: true, bundleIdentifier: 'site.politics2ai.app' },
+    ios: {
+      supportsTablet: true,
+      bundleIdentifier: 'site.politics2ai.app',
+      // Only HTTPS through the system: no export-compliance paperwork for App Store Connect.
+      config: { usesNonExemptEncryption: false },
+    },
     android: {
       package: 'site.politics2ai.app',
       adaptiveIcon: {

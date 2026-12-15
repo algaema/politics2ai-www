@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a73d4"/><stop offset="1" stop-color="#163f80"/></linearGradient></defs><rect width="1024" height="1024" fill="url(#g)"/>
+  <!-- countdown ring: three quarters done -->
+  <circle cx="512" cy="430" r="250" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="44"/>
+  <path d="M512 180 A250 250 0 1 1 262 430" fill="none" stroke="#ffffff" stroke-width="44" stroke-linecap="round"/>
+  <!-- ballot paper with a tick, going into the box -->
+  <rect x="402" y="300" width="220" height="250" rx="18" fill="#ffffff"/>
+  <path d="M452 430 l45 45 l80 -95" fill="none" stroke="#1f5fb4" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- ballot box -->
+  <rect x="262" y="600" width="500" height="250" rx="34" fill="#ffffff"/>
+  <rect x="372" y="640" width="280" height="30" rx="15" fill="#1f5fb4"/>
+</svg>

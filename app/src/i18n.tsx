@@ -36,7 +36,8 @@ function systemLang(): string {
   return 'en';
 }
 
-async function fetchJson(path: string) {
+/** GET /api/v1/<path> from the site (the apps use the live site; the web page its own origin). */
+export async function fetchJson(path: string) {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), 10000);
   try {
