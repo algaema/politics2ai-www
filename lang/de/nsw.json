@@ -5,8 +5,8 @@
       "src_hash": "ba17a56f618e"
     },
     "sub": {
-      "text": "Labor, Liberal-National-Koalition, Greens, One Nation. Jeder Punkt trägt eine nummerierte Quelle; „nicht gefunden“ bedeutet, dass die durchsuchten Quellen dies nicht angeben. Zuletzt aktualisiert am 14. Dez. 2026.",
-      "src_hash": "92efc804c05c"
+      "text": "Labor, Liberal-National-Koalition, Grüne, One Nation. Jeder Punkt trägt eine nummerierte Quelle; „nicht gefunden“ bedeutet, dass die durchsuchten Quellen dies nicht angeben. Zuletzt aktualisiert: 15. Dezember 2026.",
+      "src_hash": "ea2d3421555b"
     },
     "cdLabel": {
       "text": "Countdown bis zum Wahltag, Samstag, 13. März 2027 (8:00 Uhr, Sommerzeit Ostaustraliens)",
@@ -63,64 +63,56 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Die Übersicht zum Haushalt 2026–27 von New South Wales nennt zinslose Darlehen in Höhe von 480,0 Mio. $ und Preisnachlässe in Höhe von 77,1 Mio. $ im Rahmen des Programms Home Energy Saver sowie eine fortgeführte Finanzierung von 2,5 Mrd. $ über die Transmission Acceleration Facility. Außerdem heißt es, die Electricity Infrastructure Roadmap unterstütze private Investitionen von bis zu 77,0 Mrd. $.",
-      "src_hash": "981e4740ad8b"
-    },
-    "nsw.energy.lab.2": {
-      "text": "Am 6. Mai 2026 brachte die Regierung von New South Wales den Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026 ein, der es der Energieministerin bzw. dem Energieminister ermöglichen würde, die vorrangigsten erneuerbaren Projekte zu bestimmen und für beschleunigte Genehmigungen zu priorisieren. Die Regierung erklärt, der Gesetzentwurf hebe Anforderungen an Umwelt- und Gemeindeprüfungen nicht auf.",
-      "src_hash": "e5c091de93b3"
+      "text": "Das NSW-Budget 2026–27 stellt 480,0 Millionen AUD an zinslosen Darlehen und 77,1 Millionen AUD an Rabatten im Rahmen des Programms Home Energy Saver bereit. Außerdem werden über die Transmission Acceleration Facility weitere 2,5 Milliarden AUD bereitgestellt, darunter 224,8 Millionen AUD für neue Übertragungsinfrastruktur, die bis 2029 2,5 Gigawatt Netzkapazität unterstützen sollen.",
+      "src_hash": "cbccf338334e"
     },
     "nsw.energy.lib.1": {
-      "text": "Der achtpunktige Energieplan der föderalen Koalition, über den die ABC am 23. September 2026 berichtete, würde vier Offshore-Windzonen aufheben, darunter Hunter und Illawarra. Außerdem würde er den Climate Change Act 2022, den Safeguard Mechanism und den New Vehicle Efficiency Standard aufheben.",
-      "src_hash": "84a37dc85ac3"
+      "text": "Eine vorgeschlagene politische Position der NSW-Opposition würde die New England Renewable Energy Zone drastisch zurückfahren. Die Zone ist eine von fünf in NSW ausgewiesenen Zonen und ist darauf ausgelegt, bis zu acht Gigawatt zu unterstützen.",
+      "src_hash": "6de83fe3c35c"
     },
     "nsw.energy.lib.2": {
-      "text": "Laut dem veröffentlichten Plan der föderalen Koalition würde sie das Verbot der Kernenergie aufheben und innerhalb von 30 Tagen nach ihrer Wahl einen Gesetzentwurf einbringen. Sie würde Kohle, Gas, Wasserkraft, Kernenergie, Batterien und erneuerbare Energien \"an den richtigen Standorten\" unterstützen.",
-      "src_hash": "eadea7880542"
+      "text": "Die föderale Koalition erklärt, sie würde vier Offshore-Windzonen, darunter Hunter und Illawarra, aufheben und das Climate Change Act 2022 aufheben. Außerdem würde sie den Safeguard Mechanism abschaffen, den New Vehicle Efficiency Standard aufheben und alle gesetzlichen Verbote der Kernenergie streichen.",
+      "src_hash": "4adfbceb076d"
+    },
+    "nsw.energy.lib.3": {
+      "text": "Die föderale Koalition erklärt, sie würde mit den Betreibern von Kohlekraftwerken zusammenarbeiten, um diese Stromerzeugung \"so lange und so intensiv wie möglich\" am Laufen zu halten. Außerdem erklärt sie, sie würde Kohle, Gas, Wasserkraft, Kernkraft, Batterien und erneuerbare Energien \"an den richtigen Standorten\" unterstützen und innerhalb von 30 Tagen nach ihrer Wahl einen entsprechenden Gesetzentwurf einbringen.",
+      "src_hash": "fb1167acbd56"
     },
     "nsw.energy.grn.1": {
-      "text": "Die energiepolitische Position der Greens NSW unterstützt gesetzlich verankerte, verbindliche Ziele, die im Laufe der Zeit auf 100 % des in NSW erzeugten Stroms bis 2030 ansteigen. Außerdem unterstützt sie die Verpflichtung aller Behörden der Landesregierung von NSW, 100 % erneuerbare Energie zu beziehen.",
-      "src_hash": "c41604689474"
-    },
-    "nsw.energy.grn.2": {
-      "text": "In dem Programm heißt es, die Verbrennung fossiler Brennstoffe oder von Holz aus alten Wäldern \"muss rasch auslaufen\". Außerdem unterstützt die Partei die Abschaffung direkter und indirekter Subventionen für fossile Brennstoffe.",
-      "src_hash": "940b5713a24c"
-    },
-    "nsw.energy.grn.3": {
-      "text": "Das Programm unterstützt verbindliche Mindeststandards für die Energieeffizienz von Mietwohnungen, einschließlich öffentlichem und gemeinnützigem Wohnraum. Außerdem befürwortet es Netto-Null-Emissionen für alle neuen und grundlegend sanierten Gebäude bis 2035.",
-      "src_hash": "02f74ab6c5da"
+      "text": "Die Grünen NSW schlagen verbindliche Mindeststandards für die Energieeffizienz von Mietwohnungen vor, einschließlich öffentlichen und gemeinnützigen Wohnungen. Zudem schlagen sie eine Treibhausgas-Schwelle vor, nach der Projekte mit energiebedingten Emissionen von mehr als 10.000 Tonnen CO2e pro Jahr Effizienzmaßnahmen mit einer Amortisationszeit von vier Jahren oder weniger umsetzen müssen.",
+      "src_hash": "8271f9863306"
     },
     "nsw.energy.on.1": {
-      "text": "Am 28. August 2026 erklärte der Vorsitzende von One Nation in New South Wales, Mike Newman, seine Partei werde die Verbote des Uranabbaus aufheben, in kohlebefeuerte und Kernkraftwerke investieren und die erneuerbaren Energiezonen des Bundesstaates aufgeben. Den Plan, das Kohlekraftwerk Eraring zu schließen, nannte er \"wirtschaftlichen Selbstmord\".",
-      "src_hash": "d28e66b467d3"
+      "text": "Der Vorsitzende von NSW One Nation, Mike Newman, erklärt, er würde das Verbot des Uranbergbaus aufheben, und Kohle und Kernkraft sollten Teil des künftigen Energiemixes des Bundesstaates sein. Den Plan, das Kohlekraftwerk Eraring zu schließen, bezeichnete er als \"wirtschaftlichen Selbstmord\".",
+      "src_hash": "50733b5bea5a"
     },
     "nsw.energy.on.2": {
-      "text": "Herr Newman sagte, er würde gern ein Kernkraftwerk und ein Atommülllager im Hunter beherbergen, vorbehaltlich einer öffentlichen Konsultation. Er sagte, Kohle und Kernkraft sollten Teil des Energiemixes der Zukunft des Bundesstaates sein.",
-      "src_hash": "047ae7559f6e"
+      "text": "Newman erklärt, er würde gern ein Kernkraftwerk und eine Atommülldeponie in der Hunter-Region aufnehmen, vorbehaltlich einer öffentlichen Konsultation. Die Partei hat außerdem versprochen, die renewable energy zones des Bundesstaates aufzugeben.",
+      "src_hash": "84104d89dad4"
     },
     "nsw.housing.lab.1": {
-      "text": "Die Regierung Minns (Labor) brachte am 3. Juni 2025 den Community Housing Providers (Adoption of National Law) Amendment Bill 2025 ein. Er würde ein öffentliches Register aller erschwinglichen Wohnungen schaffen, eine neue Kategorie von Affordable Housing Managers einführen und Bauträgern untersagen, Belegungsbescheinigungen zu erhalten, sofern kein registrierter Manager bestellt ist.",
-      "src_hash": "f6594a3fc412"
+      "text": "Das Budget 2026-27 von New South Wales investiert in eine Anlage für Modern Methods of Construction zur Herstellung vorgefertigter und modularer Wohnungsbauten. Die Ausschreibung in zwei Stufen soll in den kommenden Wochen beginnen. Außerdem stellt es 32,3 Millionen $ über vier Jahre bereit, um das System der Baugenehmigungen zu modernisieren, darunter 1,6 Millionen $ für einen Regulierungsrahmen und ein nationales Zertifizierungssystem für diese Methoden.",
+      "src_hash": "58ac09520f79"
     },
     "nsw.housing.lab.2": {
-      "text": "Der Haushalt von NSW für 2026-27, vorgelegt am 23. Juni 2026, umfasst eine Modern Methods of Construction Innovation Facility für vorgefertigten und modularen Wohnungsbau sowie 32,3 Millionen $ über vier Jahre zur Modernisierung des Genehmigungssystems für Bauvorhaben. Außerdem sind 4 Millionen $ für den Housing Innovation in Construction Fund und das Housing Innovation Network Grants Program vorgesehen, das am 29. Juni geöffnet wird.",
-      "src_hash": "49fb21a265ea"
+      "text": "Das Budget enthält eine Rekordinvestition von 6,6 Milliarden $ in 8.400 neue Sozialwohnungen, zusätzliche 80,0 Millionen $ für die Pre-Sale Finance Guarantee sowie 5,2 Milliarden $ für vier Wasserinfrastrukturprojekte, um Wohnungsbau in Western Sydney zu ermöglichen. Ebenfalls enthalten sind 39,0 Millionen $ für das Temporary-Accommodation-Programm für Menschen, die obdachlos sind oder von Obdachlosigkeit bedroht sind.",
+      "src_hash": "3b16d45ca96f"
     },
     "nsw.housing.lab.3": {
-      "text": "Ab dem 1. Juli 2026 entfällt die Ausländer-Kaufsteuer („foreign purchaser surcharge duty“) von 9 % für Investitionen in Build-to-Rent- und Seniorenwohnanlagen mit mehr als 50 Wohneinheiten. In der Mitteilung der Regierung heißt es, die Baugenehmigungen für Wohnungen seien im vergangenen Jahr um 13,5 Prozent gestiegen; genannt wird zudem eine Investition von 6,6 Milliarden $ in 8.400 neue Sozialwohnungen.",
-      "src_hash": "f7157ad38279"
+      "text": "Ab dem 1. Juli 2026 wird die Erwerbsabgabe von 9 % für ausländische Käufer bei Build-to-Rent-Investitionen und Investitionen in Seniorenwohnanlagen mit mehr als 50 Wohneinheiten entfallen. Die Regierung der Minns Labor Party erklärt, dass die Baugenehmigungen in diesem Jahr um 13,5 Prozent gestiegen sind und die Planungsgenehmigungen 30 Prozent schneller erteilt werden.",
+      "src_hash": "0bdd43cbd5b2"
     },
     "nsw.housing.lib.1": {
-      "text": "Die Vorsitzende der NSW-Liberalen, Kellie Sloane, kündigte an, dass eine Koalitionsregierung, falls sie im März gewählt wird, den Gemeinden die Befugnis geben würde, die Wohnungsbaureformen der Labor-Partei für niedrige und mittlere Bebauung zu streichen. Die Reformen erlauben Gebäude mit bis zu sechs Geschossen innerhalb von 800 Metern um 171 Stadtzentren und Verkehrsknotenpunkte und sollen voraussichtlich in fünf Jahren 112.000 Wohnungen ermöglichen.",
-      "src_hash": "d6f5c0cf6a27"
+      "text": "Die Vorsitzende der Liberalen, Kellie Sloane, erklärt, eine Regierung der Koalition würde es den Gemeinden erlauben, die Reformen der Labor-Partei zum Wohnungsbau mit niedriger und mittlerer Bebauung zu streichen. Diese Reformen erlauben Gebäude mit bis zu sechs Geschossen innerhalb von 800 Metern um 171 Stadtzentren und Verkehrsknotenpunkte. Für sie werden in fünf Jahren 112.000 Wohnungen erwartet.",
+      "src_hash": "fb188a6b9893"
     },
     "nsw.housing.lib.2": {
-      "text": "Im Rahmen der Politik würden die Wohnungsbauziele unverändert bleiben. Gemeinden könnten eigene Masterpläne erstellen, wenn sie zeigen, dass diese dieselbe Anzahl an Wohnungen ermöglichen würden, und falls kein alternativer Plan genehmigt würde, würden die bestehenden Regelungen gelten.",
-      "src_hash": "aa14ebc035c0"
+      "text": "Laut der Wohnungsbaupolitik der NSW-Koalition würden die Wohnungsbauziele unverändert bleiben. Kommunen könnten eigene Masterpläne erstellen, sofern sie nachweisen, dass sie dieselbe Zahl an Wohnungen realisieren würden, und die bestehenden Regelungen würden gelten, falls kein alternativer Plan genehmigt wird.",
+      "src_hash": "c90fb501237b"
     },
     "nsw.housing.lib.3": {
-      "text": "Sloane sagte, die aktuellen Reformen hätten \"ein konfrontatives Planungssystem\" geschaffen. Der Artikel weist darauf hin, dass die aktuellen Regeln für niedrige und mittlere Bebauung, anders als einige andere Planungsänderungen der Labor-Partei, es den Gemeinden nicht erlauben, die Politik außer Kraft zu setzen.",
-      "src_hash": "d09619e3ac6c"
+      "text": "Das Wohnungsbau-Paket der föderalen Koalition umfasst einen Housing Infrastructure Fund in Höhe von 5 Milliarden US-Dollar, der nach Angaben der Koalition bis zu 400.000 Wohnungen erschließen würde. Außerdem schlägt sie vor, den National Construction Code zu kürzen, was nach eigenen Angaben die Kosten für den Bau eines neuen Hauses um bis zu 70.000 US-Dollar senken würde.",
+      "src_hash": "d5bc1edbf9d3"
     },
     "nsw.housing.grn.1": {
       "text": "Der Mietplan der Grünen für die Wahl 2027 sieht einen Mietstopp für 12 Monate vor, wobei Vermieter verpflichtet wären, seit dem 30. Juni 2026 erhobene Erhöhungen zurückzuzahlen. Danach würden Mietsteigerungen auf 2 % pro Jahr begrenzt, an das Objekt gebunden, und 2-Jahres-Festmietverträge würden zum Standard.",
@@ -135,8 +127,16 @@
       "src_hash": "4fda74c53f27"
     },
     "nsw.transport.lab.1": {
-      "text": "In einer Mitteilung vom 6. November 2026 erklärte die Minns-Labor-Regierung, sie werde im Falle einer Wiederwahl Anweisungen erlassen, die es den Gemeinden erlauben, mehr als 900 Millionen US-Dollar der bereits eingezogenen kommunalen Infrastrukturbeiträge auszugeben. Damit sollen lokale Straßen, Parks und Gemeinschaftseinrichtungen vorgezogen werden, und zwar aus mehr als 4,6 Milliarden US-Dollar, die die Gemeinden halten.",
-      "src_hash": "fffeed0fb41a"
+      "text": "Das Transport Affordability Package der NSW-Regierung läuft über 12 Monate. Es umfasst 100 US-Dollar Nachlass auf die Fahrzeugzulassung, eine auf 50 US-Dollar pro Woche gesenkte Mautobergrenze und Opal-Fahrpreise, die auf dem Stand von 2025 eingefroren werden. Außerdem fließen 2,6 Millionen US-Dollar in die Modernisierung von FuelCheck und in die Durchsetzung korrekter Meldungen von Kraftstoffpreisen.",
+      "src_hash": "721c7f437c60"
+    },
+    "nsw.transport.lab.2": {
+      "text": "Der Haushalt sieht neue Investitionen von 2,4 Milliarden US-Dollar für Stufe 2 der Parramatta Light Rail vor. Außerdem sind 6,5 Milliarden US-Dollar über 10 Jahre für das Programm New Electric Bus vorgesehen, das neue Elektrobusse und Depots für Elektrobusse umfasst.",
+      "src_hash": "4263865ebbf7"
+    },
+    "nsw.transport.lab.3": {
+      "text": "Der Haushalt sieht 2,1 Milliarden US-Dollar pro Jahr für die Instandhaltung des schweren Schienenverkehrs vor, was er als Rekord bezeichnet. Außerdem enthält er 121,6 Millionen US-Dollar für den Ausbau des Rail Operations Centre und die Einrichtung schneller Einsatzteams für Störfälle im Netz von Sydney Trains.",
+      "src_hash": "cc062cadf48d"
     },
     "nsw.transport.lib.1": {
       "text": "Speakman sagte, die Koalition werde Ankündigungen machen, „lange vor der nächsten Wahl“. Er sagte nicht, wie die Projekte finanziert werden sollen, und erklärte, die Partei werde „eine ganze Reihe“ von Optionen prüfen.",
@@ -147,36 +147,32 @@
       "src_hash": "6306dc37fad8"
     },
     "nsw.transport.grn.1": {
-      "text": "Zu den politischen Zielen der Grünen gehört es, den Bau von Stadtautobahnen zu beenden und diese Mittel stattdessen in Infrastruktur für aktive und öffentliche Verkehrsmittel umzuleiten. Außerdem wollen sie Public-Private-Partnership-Modelle für Verkehrsprojekte schrittweise abschaffen.",
-      "src_hash": "0ee96b60a57e"
+      "text": "Zu den politischen Zielen der Grünen gehört es, den Bau von Stadtautobahnen zu beenden und diese Mittel stattdessen für aktive und öffentliche Verkehrsmittel umzuwidmen. Außerdem wollen sie Public-Private-Partnership-Modelle für Verkehrsprojekte schrittweise abschaffen.",
+      "src_hash": "c87248cbe933"
     },
     "nsw.transport.on.1": {
       "text": "Keine Verkehrspolitik gefunden.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "Der Haushalt von New South Wales für 2026–27 wurde am 23. Juni 2026 von Schatzmeister Daniel Mookhey vorgelegt. Er rechnet mit Gesamteinnahmen von 130,7 Mrd. Dollar und einem Defizit von 2,3 Mrd. Dollar für 2026-27 (nach 3 Mrd. Dollar im Haushaltsjahr 2025-26), mit einer Rückkehr zum Überschuss ab 2027-28.",
-      "src_hash": "40bef149b881"
+      "text": "Der Haushalt sieht eine Erhöhung der Gesundheitsausgaben um 10,3 Milliarden US-Dollar sowie 9,2 Milliarden US-Dollar über vier Jahre für neue und modernisierte Schulen vor. Außerdem umfasst er ein Infrastrukturprogramm über 116,7 Milliarden US-Dollar, das nach Angaben der Regierung größer ist als jedes bisherige Programm einer NSW-Regierung.",
+      "src_hash": "e3d66313ad32"
     },
     "nsw.budget.lab.2": {
-      "text": "Der Haushalt sieht eine Erhöhung der Gesundheitsausgaben um 10,3 Mrd. $, 9,2 Mrd. $ für Schulen und eine Erhöhung der Mittel für Dienste bei häuslicher und familiärer Gewalt an vorderster Front um 50 % vor. Außerdem nennt das Regierungsmaterial für die Medien ein Infrastrukturprogramm über 116,7 Mrd. $.",
-      "src_hash": "9d1becd07108"
-    },
-    "nsw.budget.lab.3": {
-      "text": "Ein 12-monatiges Paket zur Verkehrserschwinglichkeit umfasst insgesamt 561,4 Mio. $, darunter eine wöchentliche Mautobergrenze von 50 $ (gesenkt von 60 $) und einen Rabatt von 100 $ auf die Zulassung privater Fahrzeuge. Die neue Mautobergrenze gilt ab dem 6. Juli 2026 für 12 Monate.",
-      "src_hash": "833cf6ecb64e"
+      "text": "Ein 12-monatiges Paket zur Verkehrsbezahlbarkeit beläuft sich auf 561,4 Mio. $. Es umfasst eine Senkung der Mautobergrenze von 60 $ auf 50 $ pro Woche, in Kraft ab dem 6. Juli 2026, sowie einen Rabatt von 100 $ auf die Zulassung privater Fahrzeuge (80 $ für Motorräder).",
+      "src_hash": "ffd2489e48bf"
     },
     "nsw.budget.lib.1": {
-      "text": "In ihrer Antwort auf den Haushalt schlug die Oppositionsführerin Kellie Sloane vor, die Schwelle für die Lohnsummensteuer von 1,2 Mio. $ auf 1,5 Mio. $ anzuheben, mit Anpassung an den Verbraucherpreisindex. Außerdem schlug sie vor, den Satz von 5,45 % auf 4,75 % für Unternehmen mit einer Lohnsumme von unter 10 Mio. $ zu senken.",
-      "src_hash": "113758575774"
+      "text": "In ihrer Haushaltsantwort schlug die Koalition vor, die Freigrenze für die Lohnsummensteuer von 1,2 Millionen auf 1,5 Millionen US-Dollar anzuheben und an den Verbraucherpreisindex zu koppeln. Außerdem schlug sie vor, den Satz von 5,45 % auf 4,75 % für Unternehmen mit einer Lohnsumme von unter 10 Millionen US-Dollar zu senken.",
+      "src_hash": "3f1bc99e18b2"
     },
     "nsw.budget.lib.2": {
-      "text": "Die Liberalen sagen, die Änderungen würden etwa 4000 Unternehmen aus dem System der Lohnsummensteuer herausnehmen. Der Herald berichtete, ein Unternehmen mit einer Lohnsumme von 2 Mio. $ zahle derzeit 43.600 $ und würde unter dem Vorschlag 23.750 $ zahlen.",
-      "src_hash": "9e1f1f3680e0"
+      "text": "Nach dem Vorschlag würde ein Unternehmen mit jährlichen Löhnen von 2 Millionen US-Dollar 23.750 US-Dollar Lohnsummensteuer statt 43.600 US-Dollar zahlen. Die Liberalen behaupten, die Änderungen würden etwa 4000 Unternehmen aus dem System der Lohnsummensteuer herausnehmen.",
+      "src_hash": "0101b3a9d074"
     },
     "nsw.budget.lib.3": {
-      "text": "Die Koalition sagt, sie werde den Einnahmeausfall ausgleichen, doch der Herald berichtete, dass sie am Mittwoch keine Details nannte. Die Haushaltsunterlagen rechnen mit 943 Millionen Dollar mehr an Lohnsummensteuer über vier Jahre.",
-      "src_hash": "747ea2df7809"
+      "text": "Die Koalition sagt, sie werde Wege finden, die entgangenen Einnahmen auszugleichen, hatte jedoch bei der Ankündigung des Vorhabens keine Einzelheiten genannt. Die Haushaltsunterlagen des Landes rechnen in den nächsten vier Jahren mit 943 Millionen US-Dollar mehr Lohnsummensteuer.",
+      "src_hash": "f4eb91f5c55a"
     },
     "nsw.budget.grn.1": {
       "text": "Die Lohnobergrenze im öffentlichen Dienst abschaffen.",
@@ -199,80 +195,76 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "Das NSW-Budget 2026-27 wurde am 23. Juni 2026 von Schatzmeister Daniel Mookhey (Labor) vorgelegt. Es umfasst 11,9 Milliarden Dollar für den Bau und die Modernisierung von Krankenhäusern sowie weitere 10,3 Milliarden Dollar, um die Leistungen auszuweiten und Personal zu bezahlen.",
-      "src_hash": "fce9076618ac"
+      "text": "Der Haushalt der Regierung von New South Wales für 2026–27 umfasst eine Erhöhung der Gesundheitsausgaben um 10,3 Milliarden US-Dollar, 9,2 Milliarden US-Dollar für Schulen und eine Erhöhung der Mittel für Dienste an vorderster Front bei häuslicher und familiärer Gewalt um 50 %.",
+      "src_hash": "de8c3d93ec7d"
     },
     "nsw.services.lab.2": {
-      "text": "Das Budget 2026-27 stellt über vier Jahre 9,2 Milliarden Dollar für neue und modernisierte Schulen bereit, darunter 4,1 Milliarden Dollar für Western Sydney. Außerdem sind 126,2 Millionen Dollar für die NSW Police Force und die NSW Crime Commission vorgesehen.",
-      "src_hash": "c80fc2ba3b61"
+      "text": "Der Haushalt umfasst 3,0 Milliarden US-Dollar für regionale Krankenhäuser und Gesundheitseinrichtungen, 2,3 Milliarden US-Dollar für neue und modernisierte regionale Schulen sowie 910,9 Millionen US-Dollar zur Wiederherstellung von Straßen, die durch Naturkatastrophen beschädigt wurden. Für Western Sydney sind 4,1 Milliarden US-Dollar für Schulen, 3,8 Milliarden US-Dollar für Krankenhäuser und 3,5 Milliarden US-Dollar für Verkehrsinfrastruktur und Straßen vorgesehen.",
+      "src_hash": "aada4e3f2e99"
     },
     "nsw.services.lab.3": {
-      "text": "Auf einer Konferenz der Police Association im Mai 2026 kündigte Premierminister Chris Minns eine vierte jährliche Klasse an der Polizeiakademie in Goulburn an. Ziel ist es, die Polizeirekrutierung um 30 % zu steigern, um offene Stellen zu besetzen.",
-      "src_hash": "cfe18f4fe326"
+      "text": "Die Regierung von Minns Labor erklärt, sie werde im Oktober einen Gesetzentwurf für Workplace Protection Orders einbringen, zunächst für Einzelhandelsarbeitsplätze. Ein Verstoß gegen eine Anordnung würde mit bis zu zwei Jahren Haft, einer Geldstrafe von 5.500 US-Dollar oder beidem geahndet, und die Gesetze würden nach drei Jahren überprüft.",
+      "src_hash": "7b1b7f655e52"
     },
     "nsw.services.lib.1": {
-      "text": "Die Oppositionsführerin Kellie Sloane kündigte an, nach der Wahl im März ein Gesetz einzubringen, das Polizeibeamte umfassender vor strafrechtlicher und zivilrechtlicher Haftung bei Verfolgungsfahrten schützt, die zu Todesfällen oder Verletzungen führen. Dieser Schutz würde nur gelten, wenn die Beamten ehrlich, rechtmäßig und ohne Fahrlässigkeit gehandelt haben; eine zivilrechtliche Haftung würde auf den Staat übertragen.",
-      "src_hash": "a1c7b4d5fb42"
+      "text": "Die Oppositionsführerin in New South Wales, Kellie Sloane, erklärt, eine Regierung der Koalition würde nach der Märzwahl ein Gesetz einbringen, um Polizeibeamte zu schützen, die an Verfolgungsjagden beteiligt sind, bei denen Todesfälle oder Verletzungen entstehen. Der Schutz würde nur gelten, wenn die Beamten ehrlich, rechtmäßig und ohne Fahrlässigkeit gehandelt haben, wobei eine etwaige zivilrechtliche Haftung auf den Staat übergehen würde.",
+      "src_hash": "73ad201c5b4d"
     },
     "nsw.services.lib.2": {
-      "text": "Sloane sagte, die Schutzregelungen würden sich wahrscheinlich über Verfolgungsfahrten hinaus auf \"alle Dienstpflichten\" erstrecken, einschließlich des Einsatzes von Distanzelektroimpulsgeräten (Tasern), wobei die Einzelheiten noch ausgearbeitet werden müssten. Die Gesetze sollten sich an Regelungen im Northern Territory und in South Australia orientieren.",
-      "src_hash": "1093dfe306cd"
-    },
-    "nsw.services.lib.3": {
-      "text": "Der Kandidat der Liberalen, Mick Willan, sagte, der Vorschlag stehe im Zusammenhang mit dem Halten von Polizeikräften. Der Jahresbericht der NSW Police 2025-26 zeigte, dass die Polizei zum 30. Juni 2.704 Beamte unter ihrer genehmigten Sollstärke lag.",
-      "src_hash": "7672aa30a152"
+      "text": "Der Schulplan der föderalen Koalition (in den Quellen erscheint keine NSW-spezifische Schulpolitik) sieht eine Rückkehr zur einjährigen Lehrerzulassung, Erklärungen über erwartetes Verhalten von Schülerinnen und Schülern sowie einen Weg von Veteranen in den Lehrberuf vor. Er erklärt, dass bestehende Finanzierungsvereinbarungen mit den Bundesstaaten und Territorien eingehalten würden.",
+      "src_hash": "e84f5ebbb669"
     },
     "nsw.services.grn.1": {
-      "text": "Die Gesundheitspolitik der Grünen in New South Wales zielt auf öffentlich finanzierte Kliniken, die primäre, fachärztliche und verwandte Gesundheitsversorgung ohne Zuzahlungen anbieten. Außerdem sollen die Zuzahlungen für verschreibungspflichtige Arzneimittel, die im Pharmaceutical Benefits Scheme gelistet sind, abgeschafft werden.",
-      "src_hash": "334015a65af2"
+      "text": "Die Grünen in NSW erklären, dass die Primärversorgung ohne Zuzahlungen verfügbar sein soll, ebenso Zahnmedizin und psychische Gesundheitsdienste. Außerdem heißt es, das private Gesundheitssystem solle keine öffentlichen Subventionen erhalten, und die Subventionen sollten von der privaten Krankenversicherung in das öffentliche Gesundheitssystem umgeleitet werden.",
+      "src_hash": "a4daad2d15e0"
     },
     "nsw.services.grn.2": {
-      "text": "Die Gesundheitspolitik der NSW-Grünen sieht vor, dass Zahnarzt- und psychische Gesundheitsleistungen ohne Eigenbeteiligung verfügbar sein sollten. Außerdem zielt sie darauf ab, öffentliche Subventionen von privaten Krankenversicherungen in das öffentliche Gesundheitssystem umzulenken.",
-      "src_hash": "d96a93aa9b4a"
-    },
-    "nsw.services.grn.3": {
-      "text": "Die Bildungspolitik der NSW-Grünen zielt darauf ab, alle öffentlichen Schulen mit mindestens 100 % des Schooling Resource Standard plus bedarfsabhängigen Zuschlägen zu finanzieren. Außerdem soll zwei Jahre lang kostenloser öffentlicher Vorschulunterricht angeboten und die gesamte öffentliche Finanzierung der VET-Ausbildung zu 100 % an TAFE gelenkt werden.",
-      "src_hash": "30500bfe9029"
+      "text": "Die Grünen in NSW erklären, dass sie alle öffentlichen Schulen auf mindestens 100 % des Schooling Resource Standard (plus bedarfsabhängige Zuschläge) finanzieren wollen. Zudem sagen sie, sie würden zwei Jahre kostenlosen öffentlichen Vorschulunterricht für alle Kinder bereitstellen und alle Gebühren und Entgelte für TAFE-Lernende abschaffen.",
+      "src_hash": "3947f6f7b29c"
     },
     "nsw.services.on.1": {
       "text": "Laut der Website der Partei gehen jährlich bis zu 3 Mrd. $ durch betrügerische Ansprüche und Missbrauch von Medicare verloren. Peter Breadon vom Grattan Institute erklärte, die genannte Zahl aus einer Überprüfung von 2023 beziehe sich auf die Nichteinhaltung von Vorschriften durch Leistungserbringer und nicht auf Betrug durch die Öffentlichkeit.",
       "src_hash": "1221172c2f1c"
     },
     "nsw.other.lab.1": {
-      "text": "Die Regierung von NSW hat den ersten State Migration Plan von NSW veröffentlicht, mit einem strategischen Überblick für 2024–28. Er legt Prioritäten für die Migration fest, unter anderem die Deckung des Fachkräftebedarfs in Bereichen mit kritischem Mangel.",
-      "src_hash": "5dbcb128ab77"
+      "text": "Der State Migration Plan von NSW setzt strategische Prioritäten für 2024–28, darunter die Nutzung der Migration zur Deckung des Fachkräftebedarfs in Bereichen mit kritischem Mangel. Er nennt sechs Critical Skills Areas: Bauwesen, Netto-Null und Energiewende, Pflege und Betreuung, Digitales und Cybersicherheit, Landwirtschaft und Agrar- und Ernährungswirtschaft sowie fortgeschrittene Fertigung.",
+      "src_hash": "8c5f3207e901"
     },
     "nsw.other.lab.2": {
-      "text": "Der Plan nennt sechs Critical Skills Areas: Bau, Netto-Null und Energiewende, Pflege- und Unterstützungswirtschaft, Digitales und Cybersicherheit, Landwirtschaft und Agrarlebensmittel sowie fortschrittliche Fertigung. Er stellt fest, dass deren Bedarf \"voraussichtlich nicht vollständig durch inländische Qualifizierung gedeckt\" werden kann und durch Migration unterstützt werden kann.",
-      "src_hash": "0224f31a143b"
+      "text": "Der Plan besagt, dass der Bedarf dieser sechs Bereiche durch inländische Qualifizierung wahrscheinlich nicht vollständig gedeckt werden kann und durch Migration unterstützt werden kann. Er erklärt, die Bundesregierung sei für die Durchführung des Einwanderungssystems zuständig und NSW arbeite mit ihr an gemeinsamen Prioritäten zusammen.",
+      "src_hash": "28a495b6a347"
     },
     "nsw.other.lab.3": {
-      "text": "Der Plan besagt, dass die australische Bundesregierung für die Umsetzung des Einwanderungssystems zuständig ist und dass NSW bei gemeinsamen Prioritäten mit ihr zusammenarbeitet. Er nennt ein nationales mehrjähriges Planungsmodell, das die Migrationsbemühungen auf allen Regierungsebenen aufeinander abstimmen würde.",
-      "src_hash": "8a4ff3da0cc0"
+      "text": "Was die nationalen Migrationszahlen betrifft, wo die Quellen keine NSW-spezifische Politik angeben: Die Einwanderungsministerin der föderalen Labor-Regierung, Tony Burke, sagt, sie wolle die jährliche Nettozuwanderung aus dem Ausland bis 2028 von etwa 292.130 auf 225.000 senken. Das Paket umfasst außerdem ein Losverfahren für das Working-Holiday-Maker-Programm und strengere Regeln für Studentenvisa.",
+      "src_hash": "ebe36d1b4b4d"
     },
     "nsw.other.lib.1": {
-      "text": "Die föderale Koalition aus Liberalen und Nationalen hat am 6. Oktober 2026 eine Migrationspolitik angekündigt. Sie schlägt eine jährliche Nettozuwanderung aus dem Ausland von 100.000 für zwei Jahre vor, danach 130.000 im dritten Jahr und 160.000 im vierten Jahr, sowie eine Kürzung um rund 650.000 Inhaber befristeter Visa über vier Jahre.",
-      "src_hash": "3f89bcd0dbf0"
+      "text": "Die föderale Koalition schlägt vor, die jährliche Nettozuwanderung aus dem Ausland in den Jahren 2028-29 und 2029-30 auf 100.000 zu senken, danach auf 130.000 im Jahr 2030-31 und auf 160.000 im Jahr 2031-32. Außerdem schlägt sie vor, den Bestand an Inhabern befristeter Visa innerhalb von vier Jahren um etwa 650.000 zu verringern.",
+      "src_hash": "c8d7d7e28e60"
     },
     "nsw.other.lib.2": {
-      "text": "Der Plan würde die Temporary Graduate Visas abschaffen, wobei Visa nach dem Studium für Studierende der Promotion, der Gesundheitsberufe, der Bildung und regionaler Universitäten erhalten bleiben. Er würde die Zahl der Studienbeginne internationaler Studierender auf 240.000 senken, die humanitäre Aufnahme auf 10.000 Plätze pro Jahr halbieren und das permanente Fachkräfteprogramm weiterhin auf 185.000 begrenzen.",
-      "src_hash": "27ef25d122e4"
+      "text": "Die föderale Koalition schlägt vor, die Temporary Graduate Visas abzuschaffen, mit Ausnahme von Studierenden der Promotion, der Gesundheits- und Bildungsbereiche sowie regionaler Universitäten. Die Zahl der neu beginnenden internationalen Studierenden würde auf 240.000 begrenzt, und das Programm für qualifizierte Zuwanderung bliebe bei jährlich 185.000 Plätzen gedeckelt.",
+      "src_hash": "92db16f05455"
     },
     "nsw.other.lib.3": {
-      "text": "Die Koalition erklärt, sie habe mit dem Parlamentarischen Haushaltsbüro zusammengearbeitet, und schätzt einen Haushaltsgewinn von rund 260 Millionen $ über vier Jahre. ABC News berichtet, dass keine Modellrechnung zu den breiteren wirtschaftlichen Auswirkungen veröffentlicht wurde und dass Kostenschätzungen näher an der Bundestagswahl 2028 versprochen werden.",
-      "src_hash": "148f6ec0d949"
+      "text": "Die föderale Koalition erklärt, sie habe mit dem Parlamentarischen Haushaltsbüro zusammengearbeitet, und schätzt, dass das Paket über vier Jahre einen geringen positiven Haushaltseffekt von etwa 260 Millionen US-Dollar hätte. Sie sagt, das Paket werde in die Kostenberechnungen aufgenommen, die vor der nächsten Wahl veröffentlicht werden.",
+      "src_hash": "6b13ebca07ee"
     },
     "nsw.other.grn.1": {
-      "text": "Der nationale Einwanderungsplan der Grünen sieht vor, die humanitäre Aufnahme auf 50.000 Plätze pro Jahr auszuweiten, zusätzlich zu einem unbegrenzten privaten Patenschaftsprogramm. Außerdem schlagen sie vor, die Offshore-Inhaftierung zu beenden und eine Höchstdauer von 7 Tagen für die Einwanderungshaft einzuführen.",
-      "src_hash": "399a0388eff9"
+      "text": "Die Einwanderungspläne der bundesweiten Grünen würden das humanitäre Aufnahmekontingent auf 50.000 Plätze pro Jahr erhöhen und ein Programm für private Patenschaften ohne Obergrenze hinzufügen. Außerdem würden sie die Offshore-Internierung beenden: Menschen, die sich noch in Papua-Neuguinea oder Nauru befinden, würden nach Australien gebracht, mit der Option auf dauerhafte Niederlassung.",
+      "src_hash": "a57b654a0dae"
     },
     "nsw.other.grn.2": {
-      "text": "SBS News (19. Juni 2026) berichtet, die Grünen seien die einzige große Partei, die keine Kürzung der gesamten Migrationszahlen vorschlägt. Sie lehnen einen Zusammenhang zwischen Migration und Wohnungsmarkt ab und setzen stattdessen auf Schutz für Mieter, das Angebot an öffentlichem und bezahlbarem Wohnraum sowie eine Besteuerung wohlhabender Immobilieninvestoren.",
-      "src_hash": "7e0ba2d5cee3"
+      "text": "Die bundesweiten Grünen schlagen nicht vor, die Gesamtzahl der Zuwanderung zu senken, und erklären, dass Australien \"von Einwanderung profitiert\". Beim Wohnen lehnen sie eine Verbindung zur Migration ab und verweisen stattdessen auf Mieterschutz, das Angebot an öffentlichem und bezahlbarem Wohnraum sowie eine Besteuerung wohlhabender Immobilieninvestoren.",
+      "src_hash": "b3e0a037d998"
     },
     "nsw.other.on.1": {
-      "text": "Eine ältere NSW-Politikseite sagt, Australier sollten bei offenen Stellen Vorrang haben. Undatiert; Einwanderung ist überwiegend Bundessache.",
-      "src_hash": "62d82a8a17e7"
+      "text": "Die bundesweite Partei One Nation schlägt vor, die Migration über drei Jahre um 750.000 Plätze zu senken, wodurch die Nettozuwanderung in diesem Zeitraum negativ würde. Danach würde sie eine Obergrenze für die Nettozuwanderung von 130.000 pro Jahr beibehalten.",
+      "src_hash": "56b4f767de16"
+    },
+    "nsw.other.on.2": {
+      "text": "Die bundesweite Partei One Nation schlägt vor, die Zahl der Studienplätze für internationale Studierende von 590.000 auf 350.000 zu senken und die Zahl der Personen mit befristetem Absolventenvisum von 270.000 auf 40.000. Visa für Familienangehörige internationaler Studierender und für Fachkräfte würden auf null gekürzt, Visaüberzieher würden lebenslang gesperrt, und die Programme PALM und Working Holiday Maker blieben erhalten.",
+      "src_hash": "6e8e46f71446"
     },
     "nsw.polls.1": {
       "text": "Labor hat 46 von 93 Sitzen, einen weniger als die Mehrheit.",

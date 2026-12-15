@@ -5,8 +5,8 @@
       "src_hash": "ba17a56f618e"
     },
     "sub": {
-      "text": "Labor, Koalisi Liberal-Nasional, Greens, One Nation. Setiap poin memuat sumber bernomor; “not found” berarti sumber yang dicari tidak menyebutkannya. Terakhir diperbarui 14 Desember 2026.",
-      "src_hash": "92efc804c05c"
+      "text": "Labor, Liberal-National Coalition, Greens, One Nation. Setiap poin memuat sumber bernomor; “not found” berarti sumber yang dicari tidak menyebutkannya. Terakhir diperbarui 15 Des 2026.",
+      "src_hash": "ea2d3421555b"
     },
     "cdLabel": {
       "text": "Hitung mundur menuju hari pemungutan suara, Sabtu 13 Maret 2027 (pukul 08.00, waktu musim panas Australia Timur)",
@@ -63,64 +63,56 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Ikhtisar Anggaran NSW 2026–27 mencantumkan $480,0 juta dalam bentuk pinjaman bebas bunga dan $77,1 juta dalam bentuk diskon di bawah program Home Energy Saver, serta pendanaan berkelanjutan sebesar $2,5 miliar melalui Transmission Acceleration Facility. Dokumen itu juga menyatakan bahwa Electricity Infrastructure Roadmap mendukung investasi swasta hingga $77,0 miliar.",
-      "src_hash": "981e4740ad8b"
-    },
-    "nsw.energy.lab.2": {
-      "text": "Pada 6 Mei 2026 Pemerintah NSW memperkenalkan Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026, yang akan memungkinkan Menteri Energi mengidentifikasi dan memprioritaskan proyek energi terbarukan dengan prioritas tertinggi untuk persetujuan yang dipercepat. Pemerintah menyatakan bahwa RUU ini tidak menghapus persyaratan penilaian lingkungan atau masyarakat.",
-      "src_hash": "e5c091de93b3"
+      "text": "Anggaran NSW 2026–27 menyediakan pinjaman bebas bunga sebesar $480,0 juta dan potongan harga sebesar $77,1 juta di bawah program Home Energy Saver. Anggaran ini juga menyediakan pendanaan lanjutan sebesar $2,5 miliar melalui Transmission Acceleration Facility, termasuk $224,8 juta untuk infrastruktur transmisi baru, yang mendukung kapasitas jaringan 2,5 gigawatt pada 2029.",
+      "src_hash": "cbccf338334e"
     },
     "nsw.energy.lib.1": {
-      "text": "Rencana energi delapan poin Koalisi federal, yang dilaporkan ABC pada 23 September 2026, akan mencabut empat zona angin lepas pantai, termasuk Hunter dan Illawarra. Rencana itu juga akan mencabut Climate Change Act 2022, mekanisme pengaman, dan New Vehicle Efficiency Standard.",
-      "src_hash": "84a37dc85ac3"
+      "text": "Usulan kebijakan oposisi NSW akan secara drastis memangkas New England Renewable Energy Zone. Zona ini adalah salah satu dari lima zona yang ditetapkan di NSW dan dirancang untuk mendukung hingga delapan gigawatt.",
+      "src_hash": "6de83fe3c35c"
     },
     "nsw.energy.lib.2": {
-      "text": "Rencana resmi Koalisi federal menyatakan bahwa mereka akan mencabut larangan pembangkit listrik tenaga nuklir dan mengajukan undang-undang dalam waktu 30 hari setelah terpilih. Rencana itu menyatakan akan mendukung batu bara, gas, tenaga air, nuklir, baterai, dan energi terbarukan \"di tempat yang tepat\".",
-      "src_hash": "eadea7880542"
+      "text": "Koalisi federal menyatakan akan mencabut empat zona tenaga angin lepas pantai, termasuk Hunter dan Illawarra, serta mencabut Climate Change Act 2022. Koalisi ini juga akan menghapus safeguard mechanism, mencabut New Vehicle Efficiency Standard, dan mencabut seluruh larangan legislatif terhadap energi nuklir.",
+      "src_hash": "4adfbceb076d"
+    },
+    "nsw.energy.lib.3": {
+      "text": "Koalisi federal menyatakan akan bekerja sama dengan pemilik pembangkit listrik tenaga batu bara untuk menjaga pembangkit tersebut tetap beroperasi \"selama mungkin dan semaksimal mungkin\". Koalisi juga menyatakan akan mendukung batu bara, gas, hidro, nuklir, baterai, dan energi terbarukan \"di tempat yang tepat\", serta memperkenalkan undang-undang dalam waktu 30 hari setelah terpilih.",
+      "src_hash": "fb1167acbd56"
     },
     "nsw.energy.grn.1": {
-      "text": "Kebijakan energi Greens NSW mendukung target yang diatur undang-undang dan bersifat mengikat, yang meningkat seiring waktu hingga 100% listrik yang dihasilkan di NSW pada tahun 2030. Kebijakan ini juga mendukung kewajiban bagi semua lembaga pemerintah NSW untuk membeli 100% energi terbarukan.",
-      "src_hash": "c41604689474"
-    },
-    "nsw.energy.grn.2": {
-      "text": "Kebijakan ini menyatakan bahwa pembakaran bahan bakar fosil atau kayu dari hutan tua \"harus segera dihentikan secara bertahap\". Kebijakan ini juga mendukung penghapusan subsidi langsung dan tidak langsung untuk bahan bakar fosil.",
-      "src_hash": "940b5713a24c"
-    },
-    "nsw.energy.grn.3": {
-      "text": "Kebijakan ini mendukung standar efisiensi energi minimum yang wajib untuk hunian sewa, termasuk perumahan publik dan perumahan komunitas. Kebijakan ini juga mendukung emisi nol bersih untuk semua bangunan baru dan bangunan yang direnovasi secara substansial pada tahun 2035.",
-      "src_hash": "02f74ab6c5da"
+      "text": "Partai Hijau NSW mengusulkan standar efisiensi energi minimum yang wajib untuk hunian sewa, termasuk perumahan umum dan perumahan komunitas. Mereka juga mengusulkan pemicu gas rumah kaca yang mewajibkan proyek pembangunan dengan emisi terkait energi di atas 10.000 ton CO2e per tahun untuk menerapkan langkah efisiensi dengan periode pengembalian investasi empat tahun atau kurang.",
+      "src_hash": "8271f9863306"
     },
     "nsw.energy.on.1": {
-      "text": "Pada 28 Agustus 2026, pemimpin One Nation di NSW, Mike Newman, menyatakan bahwa partainya akan mencabut larangan penambangan uranium, berinvestasi pada pembangkit listrik tenaga batu bara dan nuklir, serta meninggalkan zona energi terbarukan negara bagian. Ia menyebut rencana penutupan pembangkit listrik tenaga batu bara Eraring sebagai \"bunuh diri ekonomi\".",
-      "src_hash": "d28e66b467d3"
+      "text": "Pemimpin One Nation NSW Mike Newman menyatakan akan membatalkan larangan penambangan uranium, dan bahwa batu bara serta nuklir seharusnya menjadi bagian dari bauran energi masa depan negara bagian. Ia menyebut rencana penutupan pembangkit listrik tenaga batu bara Eraring sebagai \"bunuh diri ekonomi\".",
+      "src_hash": "50733b5bea5a"
     },
     "nsw.energy.on.2": {
-      "text": "Newman mengatakan ia akan senang menjadi tuan rumah bagi sebuah pembangkit listrik tenaga nuklir dan tempat pembuangan limbah nuklir di Hunter, dengan tunduk pada konsultasi publik. Ia mengatakan batu bara dan nuklir seharusnya menjadi bagian dari bauran energi masa depan negara bagian.",
-      "src_hash": "047ae7559f6e"
+      "text": "Newman menyatakan bersedia menjadi tuan rumah bagi pembangkit listrik tenaga nuklir dan tempat pembuangan limbah nuklir di Hunter, dengan syarat melalui konsultasi publik. Partai tersebut juga berjanji untuk meninggalkan zona energi terbarukan negara bagian.",
+      "src_hash": "84104d89dad4"
     },
     "nsw.housing.lab.1": {
-      "text": "Pemerintah Buruh Minns memperkenalkan Rancangan Undang-Undang Perubahan Community Housing Providers (Adoption of National Law) 2025 pada 3 Juni 2025. RUU ini akan membuat daftar publik untuk semua hunian terjangkau, membentuk kategori baru Affordable Housing Managers, dan melarang pengembang mendapatkan sertifikat penghunian kecuali seorang manajer terdaftar telah ditunjuk.",
-      "src_hash": "f6594a3fc412"
+      "text": "Anggaran NSW 2026-27 berinvestasi pada fasilitas Modern Methods of Construction untuk perumahan prefabrikasi dan modular, dengan tender dua tahap yang akan dibuka dalam beberapa minggu mendatang. Anggaran ini juga menyediakan $32,3 juta selama empat tahun untuk memodernisasi sistem persetujuan bangunan, termasuk $1,6 juta untuk kerangka regulasi dan sistem sertifikasi nasional bagi metode-metode ini.",
+      "src_hash": "58ac09520f79"
     },
     "nsw.housing.lab.2": {
-      "text": "APBN NSW 2026-27, yang disampaikan pada 23 Juni 2026, mencakup Modern Methods of Construction Innovation Facility untuk perumahan pabrikan dan modular, serta 32,3 juta dolar selama empat tahun untuk memodernisasi sistem persetujuan bangunan. APBN ini juga mencakup 4 juta dolar untuk Housing Innovation in Construction Fund dan Housing Innovation Network Grants Program, yang dibuka pada 29 Juni.",
-      "src_hash": "49fb21a265ea"
+      "text": "Anggaran ini mencakup investasi rekor $6,6 miliar untuk 8.400 rumah perumahan sosial baru, tambahan $80,0 juta untuk Pre-Sale Finance Guarantee, dan $5,2 miliar untuk empat proyek infrastruktur air guna membuka perumahan di Sydney Barat. Anggaran ini juga mencakup $39,0 juta untuk program Temporary Accommodation bagi orang yang mengalami atau berisiko mengalami tunawisma.",
+      "src_hash": "3b16d45ca96f"
     },
     "nsw.housing.lab.3": {
-      "text": "Mulai 1 Juli 2026, bea materai surcharge 9% bagi pembeli asing akan dihapuskan untuk investasi build-to-rent dan perumahan pensiun dengan lebih dari 50 unit hunian. Siaran pers Pemerintah menyatakan bahwa persetujuan perumahan meningkat 13,5 persen dalam setahun terakhir dan menyebutkan investasi 6,6 miliar dolar untuk 8.400 unit hunian sosial baru.",
-      "src_hash": "f7157ad38279"
+      "text": "Mulai 1 Juli 2026, bea tambahan 9% bagi pembeli asing akan dibebaskan untuk investasi build-to-rent dan perumahan lansia yang memiliki lebih dari 50 unit hunian. Pemerintah Buruh Minns menyatakan bahwa persetujuan perumahan naik 13,5 persen tahun ini dan persetujuan perencanaan 30 persen lebih cepat.",
+      "src_hash": "0bdd43cbd5b2"
     },
     "nsw.housing.lib.1": {
-      "text": "Pemimpin Partai Liberal NSW, Kellie Sloane, mengumumkan bahwa pemerintahan Koalisi, jika terpilih pada bulan Maret, akan memberi pemerintah daerah kewenangan untuk membatalkan reformasi perumahan dengan bangunan rendah dan menengah milik Partai Buruh. Reformasi tersebut memungkinkan bangunan setinggi enam lantai dalam radius 800 meter dari 171 pusat kota dan simpul transportasi, dan diperkirakan akan menghasilkan 112.000 rumah dalam lima tahun.",
-      "src_hash": "d6f5c0cf6a27"
+      "text": "Pemimpin Partai Liberal Kellie Sloane mengatakan bahwa pemerintahan Koalisi akan memungkinkan pemerintah daerah membatalkan reformasi perumahan rendah dan menengah milik Buruh. Reformasi tersebut memungkinkan bangunan setinggi enam lantai dalam radius 800 meter dari 171 pusat kota dan simpul transportasi, dan diproyeksikan menghasilkan 112.000 rumah dalam lima tahun.",
+      "src_hash": "fb188a6b9893"
     },
     "nsw.housing.lib.2": {
-      "text": "Berdasarkan kebijakan ini, target perumahan akan tetap sama. Pemerintah daerah dapat membuat rencana induk sendiri jika menunjukkan bahwa rencana tersebut akan menghasilkan jumlah rumah yang sama, dan jika tidak ada rencana alternatif yang disetujui, pengaturan yang ada akan berlaku.",
-      "src_hash": "aa14ebc035c0"
+      "text": "Berdasarkan kebijakan Koalisi NSW, target perumahan akan tetap sama. Pemerintah daerah dapat menyusun rencana induk mereka sendiri jika menunjukkan bahwa rencana tersebut akan menghasilkan jumlah rumah yang sama, dan pengaturan yang ada akan berlaku jika tidak ada rencana alternatif yang disetujui.",
+      "src_hash": "c90fb501237b"
     },
     "nsw.housing.lib.3": {
-      "text": "Sloane mengatakan bahwa reformasi saat ini telah menciptakan \"sistem perencanaan yang penuh permusuhan\". Artikel itu mencatat bahwa, tidak seperti beberapa perubahan perencanaan Partai Buruh lainnya, aturan perumahan rendah dan menengah yang berlaku saat ini tidak memungkinkan pemerintah daerah untuk mengesampingkan kebijakan tersebut.",
-      "src_hash": "d09619e3ac6c"
+      "text": "Paket peningkatan pasokan perumahan Koalisi federal mencakup Dana Infrastruktur Perumahan senilai $5 miliar, yang menurut mereka dapat membuka jalan bagi hingga 400.000 rumah. Paket ini juga mengusulkan pemangkasan National Construction Code, yang menurut mereka dapat menurunkan biaya membangun rumah baru hingga $70.000.",
+      "src_hash": "d5bc1edbf9d3"
     },
     "nsw.housing.grn.1": {
       "text": "Rencana sewa Partai Hijau untuk pemilihan umum 2027 mengusulkan pembekuan sewa selama 12 bulan, dengan pemilik properti diwajibkan untuk mengembalikan kenaikan yang dibebankan sejak 30 Juni 2026. Setelah itu, kenaikan sewa akan dibatasi maksimal 2% per tahun, dikaitkan dengan properti, dan kontrak sewa berjangka tetap 2 tahun akan menjadi standar.",
@@ -135,8 +127,16 @@
       "src_hash": "4fda74c53f27"
     },
     "nsw.transport.lab.1": {
-      "text": "Dalam siaran pers tanggal 6 November 2026, Pemerintah Buruh Minns menyatakan bahwa jika terpilih kembali, pemerintah akan mengeluarkan arahan yang memungkinkan pemerintah daerah membelanjakan lebih dari $900 juta dari kontribusi infrastruktur lokal yang telah terkumpul. Pemerintah menyatakan bahwa langkah ini akan mempercepat pembangunan jalan lokal, taman, dan fasilitas komunitas, dari lebih dari $4,6 miliar yang dipegang oleh pemerintah daerah.",
-      "src_hash": "fffeed0fb41a"
+      "text": "Paket Keterjangkauan Transportasi Pemerintah NSW berlaku selama 12 bulan. Paket ini mencakup potongan $100 untuk registrasi mobil, batas atas tol yang diturunkan menjadi $50 per minggu, serta tarif Opal yang dibekukan pada harga 2025. Sebanyak $2,6 juta juga akan dialokasikan untuk meningkatkan FuelCheck dan menegakkan pelaporan harga bahan bakar yang akurat.",
+      "src_hash": "721c7f437c60"
+    },
+    "nsw.transport.lab.2": {
+      "text": "Anggaran ini menyediakan investasi baru sebesar $2,4 miliar untuk Parramatta Light Rail tahap 2. Anggaran ini juga menyediakan $6,5 miliar selama 10 tahun untuk program New Electric Bus, yang mencakup bus listrik baru dan depo bus listrik.",
+      "src_hash": "4263865ebbf7"
+    },
+    "nsw.transport.lab.3": {
+      "text": "Anggaran ini mencakup $2,1 miliar per tahun untuk pemeliharaan kereta api berat (heavy rail), yang digambarkannya sebagai rekor. Anggaran ini juga mencakup $121,6 juta untuk memperluas Rail Operations Centre dan membentuk tim respons insiden cepat di jaringan Sydney Trains.",
+      "src_hash": "cc062cadf48d"
     },
     "nsw.transport.lib.1": {
       "text": "Speakman mengatakan Koalisi akan mengumumkan rencana \"jauh sebelum pemilu berikutnya\". Ia tidak menyebutkan bagaimana proyek-proyek tersebut akan dibiayai dan mengatakan partainya akan mengkaji \"berbagai macam\" pilihan.",
@@ -147,36 +147,32 @@
       "src_hash": "6306dc37fad8"
     },
     "nsw.transport.grn.1": {
-      "text": "Tujuan kebijakan Partai Hijau antara lain mengakhiri pembangunan jalan tol kota dan mengalihkan dana tersebut ke infrastruktur transportasi aktif dan umum. Mereka juga bertujuan menghapus secara bertahap pengaturan Kemitraan Publik-Swasta (Public Private Partnership) untuk proyek transportasi.",
-      "src_hash": "0ee96b60a57e"
+      "text": "Tujuan kebijakan Partai Hijau (Greens) antara lain mengakhiri pembangunan jalan tol kota dan mengalihkan dana tersebut ke transportasi aktif dan transportasi umum. Mereka juga bertujuan menghapus secara bertahap pengaturan Public Private Partnership untuk proyek transportasi.",
+      "src_hash": "c87248cbe933"
     },
     "nsw.transport.on.1": {
       "text": "Tidak ditemukan kebijakan transportasi.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "Anggaran NSW 2026–27 diumumkan pada 23 Juni 2026 oleh Menteri Keuangan Daniel Mookhey. Anggaran ini memproyeksikan total pendapatan sebesar $130,7 miliar dan defisit sebesar $2,3 miliar untuk 2026-27 (turun dari $3 miliar pada 2025-26), dengan kembali mencapai surplus mulai 2027-28.",
-      "src_hash": "40bef149b881"
+      "text": "Anggaran ini mencakup kenaikan pendanaan kesehatan sebesar $10,3 miliar dan $9,2 miliar selama empat tahun untuk sekolah baru dan sekolah yang ditingkatkan. Anggaran ini juga mencakup program infrastruktur senilai $116,7 miliar, yang menurut Pemerintah lebih besar daripada program yang pernah dijalankan Pemerintah NSW sebelumnya.",
+      "src_hash": "e3d66313ad32"
     },
     "nsw.budget.lab.2": {
-      "text": "Anggaran tersebut mencakup kenaikan dana kesehatan sebesar $10,3 miliar, $9,2 miliar untuk sekolah, dan kenaikan 50% pada dana layanan garis depan untuk kekerasan domestik dan keluarga. Sebuah program infrastruktur senilai $116,7 miliar juga tercantum dalam materi media pemerintah.",
-      "src_hash": "9d1becd07108"
-    },
-    "nsw.budget.lab.3": {
-      "text": "Paket Keterjangkauan Transportasi selama 12 bulan berjumlah total $561,4 juta, termasuk batas tarif tol $50 per minggu (turun dari $60) dan diskon registrasi kendaraan pribadi sebesar $100. Batas tarif tol baru berlaku mulai 6 Juli 2026 selama 12 bulan.",
-      "src_hash": "833cf6ecb64e"
+      "text": "Paket Keterjangkauan Transportasi selama 12 bulan berjumlah $561,4 juta. Paket ini mencakup pemangkasan batas atas tarif tol dari $60 menjadi $50 per minggu, berlaku mulai 6 Juli 2026, serta diskon registrasi kendaraan pribadi sebesar $100 ($80 untuk sepeda motor).",
+      "src_hash": "ffd2489e48bf"
     },
     "nsw.budget.lib.1": {
-      "text": "Dalam tanggapan anggarannya, Pemimpin Oposisi Kellie Sloane mengusulkan menaikkan ambang pajak penggajian dari $1,2 juta menjadi $1,5 juta, yang disesuaikan dengan indeks harga konsumen. Ia juga mengusulkan penurunan tarif dari 5,45% menjadi 4,75% bagi bisnis dengan total penggajian di bawah $10 juta.",
-      "src_hash": "113758575774"
+      "text": "Dalam tanggapannya terhadap anggaran, Koalisi mengusulkan menaikkan ambang batas pajak penggajian dari $1,2 juta menjadi $1,5 juta, yang disesuaikan dengan indeks harga konsumen. Koalisi juga mengusulkan penurunan tarif dari 5,45% menjadi 4,75% bagi bisnis dengan total penggajian di bawah $10 juta.",
+      "src_hash": "3f1bc99e18b2"
     },
     "nsw.budget.lib.2": {
-      "text": "Kaum Liberal mengatakan perubahan tersebut akan mengeluarkan sekitar 4.000 bisnis dari sistem pajak penggajian. The Herald melaporkan bahwa bisnis dengan penggajian $2 juta saat ini membayar $43.600 dan akan membayar $23.750 berdasarkan usulan tersebut.",
-      "src_hash": "9e1f1f3680e0"
+      "text": "Berdasarkan usulan tersebut, bisnis dengan upah tahunan sebesar $2 juta akan membayar pajak penggajian sebesar $23.750, bukan $43.600. Partai Liberal mengklaim perubahan ini akan mengeluarkan sekitar 4000 bisnis dari sistem pajak penggajian.",
+      "src_hash": "0101b3a9d074"
     },
     "nsw.budget.lib.3": {
-      "text": "Koalisi mengatakan akan menutup kekurangan pendapatan, tetapi Herald melaporkan bahwa pada hari Rabu koalisi tidak memberikan rincian. Dokumen anggaran memperkirakan tambahan pajak penggajian sebesar $943 juta selama empat tahun.",
-      "src_hash": "747ea2df7809"
+      "text": "Koalisi menyatakan akan mencari cara untuk menutup penerimaan yang hilang, tetapi belum memberikan rincian ketika kebijakan ini diumumkan. Dokumen anggaran negara bagian memperkirakan penerimaan pajak penggajian akan bertambah $943 juta selama empat tahun ke depan.",
+      "src_hash": "f4eb91f5c55a"
     },
     "nsw.budget.grn.1": {
       "text": "Menghapus batas kenaikan gaji sektor publik.",
@@ -199,80 +195,76 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "Anggaran NSW 2026-27 disampaikan pada 23 Juni 2026 oleh Bendahara dari Partai Buruh, Daniel Mookhey. Anggaran ini mencakup $11,9 miliar untuk membangun dan meningkatkan rumah sakit, serta tambahan $10,3 miliar untuk meningkatkan layanan dan membayar gaji staf.",
-      "src_hash": "fce9076618ac"
+      "text": "Anggaran Pemerintah NSW 2026–27 mencakup kenaikan pendanaan kesehatan sebesar $10,3 miliar, $9,2 miliar untuk sekolah, serta kenaikan 50% pada pendanaan layanan garis depan untuk kekerasan dalam rumah tangga dan kekerasan domestik.",
+      "src_hash": "de8c3d93ec7d"
     },
     "nsw.services.lab.2": {
-      "text": "Anggaran 2026-27 menyediakan $9,2 miliar selama empat tahun untuk sekolah baru dan sekolah yang ditingkatkan, termasuk $4,1 miliar untuk Sydney Barat. Anggaran ini juga menyediakan $126,2 juta untuk NSW Police Force dan NSW Crime Commission.",
-      "src_hash": "c80fc2ba3b61"
+      "text": "Anggaran tersebut mencakup $3,0 miliar untuk rumah sakit regional dan fasilitas kesehatan, $2,3 miliar untuk sekolah regional baru dan yang ditingkatkan, serta $910,9 juta untuk memperbaiki jalan yang rusak akibat bencana alam. Untuk Sydney Barat, anggaran ini mencakup $4,1 miliar untuk sekolah, $3,8 miliar untuk rumah sakit, dan $3,5 miliar untuk infrastruktur transportasi dan jalan.",
+      "src_hash": "aada4e3f2e99"
     },
     "nsw.services.lab.3": {
-      "text": "Dalam konferensi Police Association pada Mei 2026, Premier Chris Minns mengumumkan kelas tahunan keempat di akademi kepolisian di Goulburn. Tujuannya adalah meningkatkan perekrutan polisi sebesar 30% untuk mengisi kekosongan staf.",
-      "src_hash": "cfe18f4fe326"
+      "text": "Pemerintah Buruh Minns menyatakan akan memperkenalkan undang-undang pada Oktober untuk Perintah Perlindungan Tempat Kerja, yang awalnya diberlakukan untuk tempat kerja ritel. Pelanggaran terhadap perintah tersebut dapat dikenai hukuman penjara hingga dua tahun, denda $5.500, atau keduanya, dan undang-undang tersebut akan ditinjau setelah tiga tahun.",
+      "src_hash": "7b1b7f655e52"
     },
     "nsw.services.lib.1": {
-      "text": "Pemimpin Oposisi Kellie Sloane berjanji akan memperkenalkan undang-undang setelah pemilu Maret yang memberi petugas polisi perlindungan yang lebih luas dari tanggung jawab pidana dan perdata dalam pengejaran yang mengakibatkan kematian atau cedera. Perlindungan itu hanya berlaku jika petugas bertindak jujur, sesuai hukum, dan tanpa kelalaian, dengan tanggung jawab perdata apa pun dialihkan kepada negara.",
-      "src_hash": "a1c7b4d5fb42"
+      "text": "Pemimpin Oposisi NSW Kellie Sloane mengatakan bahwa pemerintahan Koalisi akan memperkenalkan undang-undang setelah pemilihan Maret untuk melindungi petugas polisi yang terlibat dalam pengejaran yang menyebabkan kematian atau cedera. Perlindungan hanya berlaku jika petugas bertindak jujur, sesuai hukum, dan tanpa kelalaian, dengan tanggung jawab perdata apa pun dialihkan kepada negara bagian.",
+      "src_hash": "73ad201c5b4d"
     },
     "nsw.services.lib.2": {
-      "text": "Sloane mengatakan perlindungan tersebut kemungkinan akan meluas melampaui pengejaran hingga mencakup \"semua tugas\", termasuk penggunaan taser, dengan rincian yang masih akan dibahas. Ia mengatakan undang-undang tersebut akan dibuat meniru skema di Northern Territory dan South Australia.",
-      "src_hash": "1093dfe306cd"
-    },
-    "nsw.services.lib.3": {
-      "text": "Kandidat Liberal Mick Willan mengatakan usulan itu terkait dengan upaya mempertahankan personel polisi. Laporan tahunan NSW Police 2025-26 menunjukkan kepolisian berada 2.704 petugas di bawah kekuatan resminya per 30 Juni.",
-      "src_hash": "7672aa30a152"
+      "text": "Rencana pendidikan Koalisi federal (tidak ada kebijakan pendidikan khusus NSW dalam sumber-sumber) mengusulkan kembali akreditasi guru satu tahun, pernyataan harapan perilaku bagi siswa, dan jalur dari veteran menjadi guru. Rencana tersebut menyatakan akan menghormati perjanjian pendanaan yang ada dengan negara bagian dan wilayah teritorial.",
+      "src_hash": "e84f5ebbb669"
     },
     "nsw.services.grn.1": {
-      "text": "Kebijakan kesehatan Greens NSW bertujuan menghadirkan klinik yang didanai publik yang menawarkan layanan kesehatan primer, spesialis, dan layanan kesehatan terkait tanpa biaya langsung dari kantong pasien. Kebijakan ini juga bertujuan menghapus biaya bersama untuk obat resep yang tercantum dalam Pharmaceutical Benefits Scheme.",
-      "src_hash": "334015a65af2"
+      "text": "Kebijakan The Greens NSW menyatakan bahwa layanan kesehatan primer harus tersedia tanpa biaya out-of-pocket, dan layanan kesehatan gigi serta kesehatan mental harus tersedia tanpa biaya out-of-pocket. Kebijakan ini juga menyatakan bahwa sistem kesehatan swasta tidak boleh menerima subsidi publik dan bahwa subsidi harus dialihkan dari asuransi kesehatan swasta ke sistem kesehatan publik.",
+      "src_hash": "a4daad2d15e0"
     },
     "nsw.services.grn.2": {
-      "text": "Kebijakan kesehatan The Greens NSW menyatakan bahwa layanan kesehatan gigi dan kesehatan mental seharusnya tersedia tanpa biaya out-of-pocket. Kebijakan ini juga bertujuan untuk mengalihkan subsidi publik dari asuransi kesehatan swasta ke sistem kesehatan masyarakat.",
-      "src_hash": "d96a93aa9b4a"
-    },
-    "nsw.services.grn.3": {
-      "text": "Kebijakan pendidikan The Greens NSW bertujuan untuk mendanai semua sekolah negeri hingga minimal 100% dari Schooling Resource Standard ditambah pembobotan berbasis kebutuhan. Kebijakan ini juga bertujuan untuk menyediakan dua tahun prasekolah negeri gratis dan mengalokasikan 100% dana VET negeri ke TAFE.",
-      "src_hash": "30500bfe9029"
+      "text": "The Greens NSW menyatakan akan mendanai seluruh sekolah negeri hingga sekurang-kurangnya 100% dari Schooling Resource Standard (ditambah pembobotan berbasis kebutuhan). Mereka juga menyatakan akan menyediakan dua tahun prasekolah negeri gratis untuk semua anak serta menghapus semua biaya dan pungutan bagi peserta didik TAFE.",
+      "src_hash": "3947f6f7b29c"
     },
     "nsw.services.on.1": {
       "text": "Situs web partai menyebutkan bahwa hingga $3 miliar hilang setiap tahun akibat klaim palsu dan penyalahgunaan Medicare. Peter Breadon dari Grattan Institute mengatakan bahwa angka tinjauan 2023 yang dikutip itu terkait dengan ketidakpatuhan penyedia layanan, bukan penipuan oleh masyarakat.",
       "src_hash": "1221172c2f1c"
     },
     "nsw.other.lab.1": {
-      "text": "Pemerintah NSW menerbitkan NSW State Migration Plan pertama, dengan gambaran strategis untuk 2024–28. Rencana ini menetapkan prioritas migrasi, termasuk memenuhi kebutuhan keterampilan di bidang yang sangat kekurangan tenaga kerja.",
-      "src_hash": "5dbcb128ab77"
+      "text": "NSW State Migration Plan menetapkan prioritas strategis untuk 2024–28, termasuk menggunakan migrasi untuk memenuhi kebutuhan keterampilan di bidang-bidang dengan kekurangan kritis. Rencana ini menyebut enam Critical Skills Areas: konstruksi, net zero dan transisi energi, perawatan dan dukungan, digital dan siber, pertanian dan agrifood, serta manufaktur maju.",
+      "src_hash": "8c5f3207e901"
     },
     "nsw.other.lab.2": {
-      "text": "Rencana tersebut menyebutkan enam Critical Skills Areas: konstruksi, net zero dan transisi energi, ekonomi perawatan dan dukungan, digital dan siber, pertanian dan agrifood, serta manufaktur canggih. Rencana ini menyatakan bahwa kebutuhan di bidang-bidang tersebut \"tidak mungkin sepenuhnya terpenuhi melalui pelatihan keterampilan domestik\" dan dapat didukung oleh migrasi.",
-      "src_hash": "0224f31a143b"
+      "text": "Rencana tersebut menyatakan bahwa kebutuhan keenam bidang itu kemungkinan tidak akan sepenuhnya terpenuhi melalui peningkatan keterampilan dalam negeri dan dapat didukung oleh migrasi. Rencana itu juga menyatakan bahwa Pemerintah Australia bertanggung jawab menjalankan sistem imigrasi, dan NSW bekerja sama dengan pemerintah tersebut atas prioritas bersama.",
+      "src_hash": "28a495b6a347"
     },
     "nsw.other.lab.3": {
-      "text": "Rencana tersebut menyatakan bahwa Pemerintah Australia bertanggung jawab atas penyelenggaraan sistem imigrasi, dan bahwa NSW bekerja sama dengan pemerintah pusat dalam prioritas bersama. Rencana itu mencantumkan model perencanaan multi-tahun nasional yang akan menyelaraskan upaya migrasi di semua tingkat pemerintahan.",
-      "src_hash": "8a4ff3da0cc0"
+      "text": "Mengenai tingkat migrasi nasional, di mana sumber tidak memberikan kebijakan khusus NSW, Menteri Imigrasi dari pemerintah federal Partai Buruh, Tony Burke, mengatakan ia ingin migrasi bersih dari luar negeri turun dari sekitar 292.130 menjadi 225.000 per tahun pada 2028. Paket tersebut juga mencakup sistem undian untuk program Working Holiday Maker serta aturan visa pelajar yang lebih ketat.",
+      "src_hash": "ebe36d1b4b4d"
     },
     "nsw.other.lib.1": {
-      "text": "Koalisi Liberal-Nasional federal mengumumkan kebijakan migrasi pada 6 Oktober 2026. Koalisi ini mengusulkan migrasi bersih dari luar negeri sebesar 100.000 per tahun selama dua tahun, lalu 130.000 pada tahun ketiga dan 160.000 pada tahun keempat, serta pengurangan sekitar 650.000 pemegang visa sementara dalam empat tahun.",
-      "src_hash": "3f89bcd0dbf0"
+      "text": "Koalisi federal mengusulkan pemangkasan migrasi bersih dari luar negeri menjadi 100.000 per tahun pada 2028-29 dan 2029-30, lalu 130.000 pada 2030-31 dan 160.000 pada 2031-32. Koalisi juga mengusulkan pengurangan jumlah pemegang visa sementara sekitar 650.000 selama empat tahun.",
+      "src_hash": "c8d7d7e28e60"
     },
     "nsw.other.lib.2": {
-      "text": "Rencana tersebut akan menghapus Visa Lulusan Sementara, dengan visa pascastudi tetap dipertahankan bagi mahasiswa S3, kesehatan, pendidikan, dan universitas daerah. Rencana itu juga akan memangkas jumlah mahasiswa internasional baru menjadi 240.000, memangkas separuh kuota kemanusiaan menjadi 10.000 tempat per tahun, dan mempertahankan program keterampilan permanen dengan batas 185.000.",
-      "src_hash": "27ef25d122e4"
+      "text": "Koalisi federal mengusulkan penghapusan Temporary Graduate Visa, kecuali bagi mahasiswa PhD, kesehatan, pendidikan, dan universitas regional. Koalisi juga akan membatasi jumlah mahasiswa internasional baru pada 240.000 dan mempertahankan program keterampilan permanen dengan batas 185.000 tempat per tahun.",
+      "src_hash": "92db16f05455"
     },
     "nsw.other.lib.3": {
-      "text": "Koalisi menyatakan telah bekerja sama dengan Kantor Anggaran Parlemen dan memperkirakan keuntungan anggaran sekitar $260 juta dalam empat tahun. ABC News melaporkan bahwa tidak ada pemodelan dampak ekonomi yang lebih luas yang dirilis, dan perhitungan biaya dijanjikan menjelang pemilihan umum federal 2028.",
-      "src_hash": "148f6ec0d949"
+      "text": "Koalisi federal menyatakan telah bekerja sama dengan Parliamentary Budget Office dan memperkirakan paket tersebut akan memberikan dampak anggaran positif kecil sekitar $260 juta selama empat tahun. Koalisi menyatakan paket ini akan dimasukkan dalam perhitungan biaya yang dirilis sebelum pemilihan umum berikutnya.",
+      "src_hash": "6b13ebca07ee"
     },
     "nsw.other.grn.1": {
-      "text": "Rencana imigrasi nasional Partai Hijau mengusulkan perluasan kuota kemanusiaan menjadi 50.000 tempat per tahun, ditambah program sponsor swasta tanpa batas. Partai ini juga mengusulkan penghentian penahanan lepas pantai dan pemberlakuan batas 7 hari untuk penahanan imigrasi.",
-      "src_hash": "399a0388eff9"
+      "text": "Rencana imigrasi Partai Hijau federal akan memperluas kuota kemanusiaan menjadi 50.000 tempat per tahun dan menambahkan program sponsor swasta tanpa batas. Rencana ini juga akan mengakhiri penahanan lepas pantai, dengan membawa orang yang masih berada di Papua Nugini atau Nauru ke Australia dengan opsi pemukiman permanen.",
+      "src_hash": "a57b654a0dae"
     },
     "nsw.other.grn.2": {
-      "text": "SBS News (19 Juni 2026) melaporkan bahwa Partai Hijau adalah satu-satunya partai besar yang tidak mengusulkan pemangkasan jumlah migrasi secara keseluruhan. Partai ini menolak keterkaitan antara migrasi dan perumahan, dan justru menekankan perlindungan penyewa, penyediaan perumahan publik dan terjangkau, serta pajak bagi investor properti kaya.",
-      "src_hash": "7e0ba2d5cee3"
+      "text": "Partai Hijau federal tidak mengusulkan pemangkasan jumlah migrasi secara keseluruhan dan menyatakan bahwa Australia \"mendapat manfaat dari imigrasi\". Terkait perumahan, mereka menolak keterkaitan dengan migrasi dan menunjuk pada perlindungan penyewa, penyediaan perumahan publik dan terjangkau, serta pajak bagi investor properti kaya.",
+      "src_hash": "b3e0a037d998"
     },
     "nsw.other.on.1": {
-      "text": "Halaman kebijakan NSW yang lebih lama menyebut warga Australia harus mendapat prioritas atas lowongan kerja. Tanpa tanggal; imigrasi sebagian besar urusan federal.",
-      "src_hash": "62d82a8a17e7"
+      "text": "Partai One Nation federal mengusulkan pemangkasan migrasi sebanyak 750.000 tempat selama tiga tahun, sehingga migrasi bersih luar negeri menjadi negatif pada periode tersebut. Setelah itu, partai ini akan mempertahankan batas migrasi bersih luar negeri sebesar 130.000 per tahun.",
+      "src_hash": "56b4f767de16"
+    },
+    "nsw.other.on.2": {
+      "text": "Partai One Nation federal mengusulkan pengurangan tempat mahasiswa internasional dari 590.000 menjadi 350.000 dan jumlah pemegang visa lulusan sementara dari 270.000 menjadi 40.000. Partai ini akan memangkas visa bagi keluarga mahasiswa internasional dan pekerja terampil menjadi nol, melarang seumur hidup para pelanggar masa visa (overstayer), serta mempertahankan program PALM dan working holiday maker.",
+      "src_hash": "6e8e46f71446"
     },
     "nsw.polls.1": {
       "text": "Partai Buruh memegang 46 dari 93 kursi, kurang satu dari mayoritas.",
