@@ -1,0 +1,226 @@
+{
+  "strings": {
+    "title": {
+      "text": "Pemilihan Wilayah Utara 2028: Perbandingan Kebijakan Partai",
+      "src_hash": "77deb0f4d134"
+    },
+    "sub": {
+      "text": "Country Liberals, Labor, Greens, One Nation. Apa yang telah dilakukan atau diusulkan masing-masing partai sejak pemilihan 24 Agustus 2024. Setiap poin memuat sumber bernomor; “tidak ditemukan” berarti sumber yang dibaca tidak menyebutkannya. Terakhir diperbarui 15 Des 2026.",
+      "src_hash": "5d5e03abbbb1"
+    },
+    "notice": {
+      "text": "Country Liberal Party telah memerintah Wilayah sejak pemilihan 24 Agustus 2024. Entri partai ini adalah keputusan pemerintah dan langkah-langkah Anggaran; entri partai lain adalah usulan dan dapat berubah sebelum pemilihan berikutnya. Beberapa entri Greens berasal dari kampanye 2024 dan ditandai sebagai yang disampaikan sebelum pemilihan. Territory Labor mengumumkan sedikit kebijakan yang dapat dibaca, dan situs web One Nation menolak akses otomatis, sehingga kolom-kolom tersebut sebagian besar kosong.",
+      "src_hash": "f4f9828ba051"
+    },
+    "cdLabel": {
+      "text": "Hitung mundur menuju hari pemungutan suara, Sabtu, 26 Agustus 2028 (pukul 08.00 ACST, tanggal yang diasumsikan)",
+      "src_hash": "4c31f8059ab6"
+    },
+    "termLine": {
+      "text": "Masa jabatan: 24 Agustus 2024 hingga 26 Agustus 2028 (diasumsikan). {p}% telah berlalu.",
+      "src_hash": "2a359bfc5322"
+    },
+    "polled": {
+      "text": "Hari pemungutan suara telah tiba atau sudah berlalu. Periksa Northern Territory Electoral Commission untuk hasilnya.",
+      "src_hash": "a76156d06f2b"
+    },
+    "noteB": {
+      "text": "Angka anggaran berasal dari ringkasan Grant Thornton dan siaran pemerintah yang diunggah ulang oleh Mirage News, karena dokumen anggaran menolak akses otomatis. Pernyataan tentang biaya atau dampak ditampilkan sebagai klaim partai tersebut. Halaman platform 2026 milik Partai Hijau tidak bertanggal dan hanya memuat sedikit rincian. Tidak ditemukan jajak pendapat niat memilih di Northern Territory; sebagai gantinya ditampilkan hasil pemilihan sela.",
+      "src_hash": "6a0eddce3eec"
+    },
+    "pn_lab": {
+      "text": "Territory Labor",
+      "src_hash": "cf4af664491c"
+    },
+    "pn_lib": {
+      "text": "Country Liberal Party",
+      "src_hash": "0c119a63f902"
+    },
+    "pn_grn": {
+      "text": "NT Greens",
+      "src_hash": "7a079d6011b8"
+    },
+    "pn_on": {
+      "text": "One Nation (Northern Territory)",
+      "src_hash": "8667a24268ef"
+    },
+    "pd_lab": {
+      "text": "Oposisi. Pemimpin Selena Uibo; wakil Ed Smelt",
+      "src_hash": "c15d8f3e4dc8"
+    },
+    "pd_lib": {
+      "text": "Berkuasa sejak Agustus 2024. Kepala Menteri Lia Finocchiaro",
+      "src_hash": "d80022579f29"
+    },
+    "pd_grn": {
+      "text": "Tidak memiliki kursi di Majelis sejak pemilihan sela Nightcliff pada 7 Maret 2026",
+      "src_hash": "5bebcd06995a"
+    },
+    "pd_on": {
+      "text": "Tidak memiliki kursi di Majelis",
+      "src_hash": "54777f27915d"
+    },
+    "ctx": {
+      "text": "Pemilihan Northern Territory yang terakhir diselenggarakan pada 24 Agustus 2024{1}. Pemilihan diadakan pada Sabtu keempat di bulan Agustus, pada tahun keempat setelah pemilihan terakhir, sehingga pemilihan berikutnya diperkirakan pada 26 Agustus 2028{2}. Tanggal tersebut bersifat asumsi, bukan pengumuman resmi; silakan konfirmasi di situs Northern Territory Electoral Commission.",
+      "src_hash": "813bebf3440c"
+    }
+  },
+  "bullets": {
+    "nt.energy.lib.1": {
+      "text": "Rencana Ketahanan Iklim pemerintah CLP mencantumkan sebagai tindakan pertamanya percepatan \"produksi energi rendah emisi, termasuk dari Subcekungan Beetaloo\". Kepala Menteri Lia Finocchiaro juga telah menyetujui rencana Santos untuk mengebor 12 sumur di Cekungan Beetaloo.",
+      "src_hash": "c5f077cc6390"
+    },
+    "nt.energy.lib.2": {
+      "text": "Pemerintah CLP membatalkan target energi terbarukan 50 persen yang diatur undang-undang oleh Labor pada Maret 2025. Pemerintah juga menyatakan bahwa target pengurangan emisi 43 persen untuk 2030, yang telah dijanjikan CLP sebelum pemilu 2024, \"bukan kebijakan pemerintah saat ini\". Menteri Lingkungan Hidup menyatakan bahwa komitmen untuk mencapai nol emisi bersih pada 2050 tidak berubah.",
+      "src_hash": "9e4f81da97cf"
+    },
+    "nt.energy.lib.3": {
+      "text": "Pemerintah CLP menghapus kebijakan Labor yang mewajibkan emitor besar tertentu menyusun rencana pengurangan gas rumah kaca. Pemerintah juga membentuk jabatan Koordinator Teritori dengan kewenangan untuk mengesampingkan 32 undang-undang teritori guna mempercepat proyek-proyek dengan \"signifikansi ekonomi\".",
+      "src_hash": "f9b4ca8554c1"
+    },
+    "nt.energy.lab.1": {
+      "text": "Tidak ditemukan kebijakan energi Labor Teritori yang diumumkan sejak pemilu Agustus 2024 dalam sumber-sumber yang dibaca.",
+      "src_hash": "2e7eb9f61f93"
+    },
+    "nt.energy.grn.1": {
+      "text": "Melarang fracking, menghentikan kawasan Middle Arm dan mengalihkan $1,5 miliar yang disisihkan untuknya ke energi terbarukan, dengan baterai 150 MW / 600 MWh untuk jaringan Darwin-Katherine (kampanye pemilu Agustus 2024).",
+      "src_hash": "631b437b859e"
+    },
+    "nt.energy.grn.2": {
+      "text": "Panel surya, insulasi dan pendingin udara untuk semua perumahan publik, serta mempertahankan tarif feed-in 26 sen per kWh bagi pelanggan surya yang sudah ada hingga 2028 (kampanye pemilu Agustus 2024).",
+      "src_hash": "e71636d9b418"
+    },
+    "nt.energy.on.1": {
+      "text": "Tidak ada kebijakan One Nation Northern Territory yang dapat dibaca: situs web partai menolak akses otomatis, dan partai ini tidak memegang kursi di Teritori.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.housing.lib.1": {
+      "text": "Kebijakan perumahan publik baru pemerintah CLP menggantikan skema kartu merah, yang memungkinkan penyewa diusir saat mencapai enam poin pelanggaran, dengan sistem tiga peringatan. Pelanggaran perilaku antisosial ringan mendapat satu peringatan, pelanggaran sedang dua peringatan, dan pelanggaran berat tiga peringatan, sedangkan poin pelanggaran yang ada dikonversi menjadi peringatan satu banding satu.",
+      "src_hash": "9de0691ec7e2"
+    },
+    "nt.housing.lab.1": {
+      "text": "Tidak ditemukan kebijakan perumahan Partai Buruh Wilayah Utara dalam sumber yang dibaca.",
+      "src_hash": "4f4d3295b92c"
+    },
+    "nt.housing.grn.1": {
+      "text": "Platform 2026 menyatakan \"Perumahan adalah hak asasi manusia\" dan menautkan ke rencana perumahan dan tunawisma. Halaman tersebut tidak memberikan rincian.",
+      "src_hash": "9079199cbc4a"
+    },
+    "nt.housing.on.1": {
+      "text": "Tidak ada kebijakan One Nation Wilayah Utara yang dibaca: situs web partai menolak akses otomatis, dan partai ini tidak memegang kursi di Wilayah tersebut.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.transport.lib.1": {
+      "text": "Anggaran 2026-27 mencakup paket senilai $130 juta untuk wilayah yang terdampak bencana: Dana Pemulihan Banjir sebesar $100 juta dan Paket Perbaikan Jalan sebesar $30,5 juta. Grant Thornton juga melaporkan $60 juta untuk infrastruktur jalan dalam program infrastruktur senilai $2,7 miliar.",
+      "src_hash": "26a1e8e7862e"
+    },
+    "nt.transport.lab.1": {
+      "text": "Tidak ditemukan kebijakan transportasi Partai Buruh Wilayah Utara (Territory Labor) dalam sumber yang dibaca.",
+      "src_hash": "6fd39cf3821d"
+    },
+    "nt.transport.grn.1": {
+      "text": "Tidak ditemukan kebijakan transportasi Partai Hijau NT dalam sumber yang dibaca.",
+      "src_hash": "127e87b7f575"
+    },
+    "nt.transport.on.1": {
+      "text": "Tidak ada kebijakan One Nation Northern Territory yang dibaca: situs web partai menolak akses otomatis, dan partai ini tidak memegang kursi di Wilayah Utara.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.budget.lib.1": {
+      "text": "Anggaran pemerintah CLP untuk 2026-27 mengalokasikan rekor $1,7 miliar untuk hukum dan ketertiban, termasuk $654 juta untuk Kepolisian NT dan $524 juta untuk Pemasyarakatan. Anggaran ini juga menyediakan $250 juta untuk kamp kerja di Katherine dan Darwin, $15 juta untuk merancang penjara baru di Darwin, serta $48 juta selama empat tahun untuk 212 petugas keselamatan publik kepolisian.",
+      "src_hash": "14fd856bf54c"
+    },
+    "nt.budget.lib.2": {
+      "text": "Anggaran memproyeksikan utang bersih sebesar $12,55 miliar pada 2026-27, dengan utang bersih per kapita naik menjadi $61.800 dari $57.500. Anggaran ini juga memperkirakan defisit operasional sebesar $42,0 juta pada 2026-27, dengan surplus mulai 2027-28.",
+      "src_hash": "1bef418aed6a"
+    },
+    "nt.budget.lab.1": {
+      "text": "Tanggapan Pemimpin Oposisi Selena Uibo terhadap Anggaran Mei 2025 menyebut utang bersih sebesar $10,55 miliar, yang naik hingga hampir $14 miliar pada 2028-29.",
+      "src_hash": "56f7ba7b6c21"
+    },
+    "nt.budget.grn.1": {
+      "text": "Tidak ditemukan kebijakan Anggaran 2026 dari Partai Hijau NT dalam sumber yang dibaca.",
+      "src_hash": "b511ab00f909"
+    },
+    "nt.budget.on.1": {
+      "text": "Tidak ada kebijakan One Nation Northern Territory yang dapat dibaca: situs web partai menolak akses otomatis, dan partai ini tidak memegang kursi di Teritori.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.services.lib.1": {
+      "text": "Anggaran NT 2026-27 dari pemerintah CLP mengalokasikan $2,62 miliar untuk kesehatan, termasuk $18,3 juta per tahun untuk bangsal modular serbaguna baru dengan 32 tempat tidur di Royal Darwin Hospital dan $10 juta per tahun untuk memperluas layanan ambulans darat. Anggaran ini juga menetapkan rekor $2,7 miliar untuk infrastruktur, termasuk jalan.",
+      "src_hash": "1bc961b6cf21"
+    },
+    "nt.services.lib.2": {
+      "text": "Anggaran 2026-27 mencakup rekor $1,7 miliar untuk hukum dan ketertiban: $654 juta untuk Kepolisian NT, $524 juta untuk Pemasyarakatan dan $250 juta untuk layanan peradilan. Anggaran ini juga menyediakan $48 juta selama empat tahun untuk 212 petugas keselamatan publik kepolisian yang baru dan $15 juta untuk merancang penjara baru di Darwin.",
+      "src_hash": "d4ebf940c8ff"
+    },
+    "nt.services.lib.3": {
+      "text": "Anggaran 2026-27 menurunkan pendanaan kesehatan mental dari $135 juta menjadi $130 juta dan pendanaan layanan kekerasan domestik, keluarga, dan seksual dari $71 juta menjadi $63 juta. Anggaran ini juga memangkas pendanaan untuk perkemahan kota Aborigin dan wilayah homeland sekitar $5 juta.",
+      "src_hash": "9ce3751cc73b"
+    },
+    "nt.services.lab.1": {
+      "text": "Pemerintah Federal Partai Buruh menyatakan sedang berinvestasi sebesar $24,6 juta di sekolah kedokteran Charles Darwin University, yang memulai angkatan pertamanya pada Februari dengan 40 mahasiswa baru per tahun. Pemerintah menyatakan sekolah tersebut akan memiliki 200 mahasiswa kedokteran domestik pada waktu tertentu pada 2030.",
+      "src_hash": "d03bb74c755d"
+    },
+    "nt.services.lab.2": {
+      "text": "Pemerintah Buruh federal menyatakan telah menunjuk Ozcare sebagai penyedia pilihan untuk membangun dan mengoperasikan fasilitas perawatan lansia baru di Palmerston dengan setidaknya 120 tempat tidur. Lahannya akan disediakan oleh Pemerintah Teritori.",
+      "src_hash": "618be4123f55"
+    },
+    "nt.services.lab.3": {
+      "text": "Pemerintah Buruh federal menyatakan bahwa delapan Klinik Perawatan Darurat Medicare sudah beroperasi di Northern Territory, dengan satu lagi di Darwin yang sedang dalam proses. Disebutkan bahwa klinik-klinik tersebut telah mencatat lebih dari 100.000 kunjungan.",
+      "src_hash": "0430e458d1e1"
+    },
+    "nt.services.grn.1": {
+      "text": "Platform 2026 menyebutkan rencana untuk menghapus privatisasi layanan ambulans dan rencana penitipan anak untuk mengatasi kekurangan, serta mencantumkan \"anak-anak dikurung\" di antara pertempuran yang akan datang, tanpa rincian soal peradilan remaja.",
+      "src_hash": "9060dd74c572"
+    },
+    "nt.services.on.1": {
+      "text": "Tidak ada kebijakan One Nation Northern Territory yang dapat dibaca: situs web partai menolak akses otomatis, dan partai ini tidak memegang kursi di Teritori.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.other.lib.1": {
+      "text": "Pemerintah CLP menghapus proses tinjauan substansi yang memungkinkan komunitas menggugat keputusan terkait proyek minyak bumi dan izin air. Pada 2025, pemerintah membentuk jabatan koordinator wilayah dengan kewenangan untuk mengesampingkan 32 undang-undang wilayah demi mempercepat pembangunan yang memiliki \"signifikansi ekonomi\". Rencana Ketahanan Iklimnya mencantumkan percepatan produksi energi rendah emisi, termasuk dari Subcekungan Beetaloo, sebagai tindakan pertamanya.",
+      "src_hash": "253474a5bf89"
+    },
+    "nt.other.lib.2": {
+      "text": "Pemerintah CLP menurunkan usia pertanggungjawaban pidana menjadi 10 tahun, memperkenalkan kembali tudung ludah di tahanan anak, dan memperluas hukuman minimum wajib. Pemerintah juga memperkenalkan reformasi jaminan \"Undang-Undang Declan\".",
+      "src_hash": "9d68151f3ce2"
+    },
+    "nt.other.lab.1": {
+      "text": "Fraksi Partai Buruh naik dari 4 menjadi 6 anggota DPRD melalui dua pemilihan sela pada 2026, yaitu Nightcliff (7 Maret) dan Mulka (September).",
+      "src_hash": "e8d96a16abc3"
+    },
+    "nt.other.grn.1": {
+      "text": "Platform ini mencantumkan Perjanjian (Treaty) dan pengungkapan kebenaran (truth-telling) serta rencana \"Negeri Sehat, Alam Berkembang\". Partai Hijau kehilangan satu-satunya kursi, Nightcliff, ke Partai Buruh dalam pemilihan sela 7 Maret 2026.",
+      "src_hash": "724a5cb1dc93"
+    },
+    "nt.other.on.1": {
+      "text": "Rencana federal One Nation akan memangkas imigrasi sebanyak 750.000 tempat selama tiga tahun, terutama dari pemegang visa sementara dan warga non-warga negara yang melebihi masa berlaku visa. Pauline Hanson mengatakan migrasi neto luar negeri akan bernilai negatif selama tiga tahun tersebut, dengan batas maksimum 130.000 per tahun setelah itu.",
+      "src_hash": "a493a91387e8"
+    },
+    "nt.other.on.2": {
+      "text": "Rencana federal tersebut akan memangkas tempat mahasiswa internasional dari 590.000 menjadi 350.000, dan visa untuk keluarga migran terampil akan dipangkas menjadi nol. Program pekerja musiman, termasuk working holiday makers dan skema PALM, akan dipertahankan.",
+      "src_hash": "9dee1c380922"
+    },
+    "nt.other.on.3": {
+      "text": "Kebijakan federal One Nation akan memberi pelanggar visa yang melebihi masa berlaku tiga bulan untuk meninggalkan negara atau menghadapi larangan seumur hidup. Kebijakan ini juga akan menghentikan sementara migrasi dari negara-negara yang berstatus \"do not travel\" dan menghentikan bantuan hukum yang didanai pembayar pajak untuk banding visa.",
+      "src_hash": "639260040c32"
+    },
+    "nt.polls.1": {
+      "text": "Tidak ditemukan jajak pendapat niat memilih di Wilayah Utara sejak pemilihan Agustus 2024 dalam sumber yang dibaca.",
+      "src_hash": "f04ba7ec0fed"
+    },
+    "nt.polls.2": {
+      "text": "Pemilihan sela Nightcliff, 7 Maret 2026, setelah anggota Majelis Legislatif dari Partai Hijau Kat McNamara mengundurkan diri karena alasan kesehatan: Ed Smelt dari Partai Buruh menang dengan 28,6% suara preferensi pertama dan 51,6% setelah preferensi, melawan pemimpin Partai Hijau Suki Dorras-Walker yang meraih 33,9% suara preferensi pertama. Partai Buruh merebut kursi tersebut dari Partai Hijau.",
+      "src_hash": "b23d92363858"
+    },
+    "nt.polls.3": {
+      "text": "Pemilihan sela Mulka, September 2026, setelah independen Yingiya Mark Guyula mengundurkan diri: Yiwarr McGrath dari Partai Buruh menang dengan sekitar 77% suara melawan seorang independen. CLP tidak mencalonkan diri. Tingkat partisipasi pemilih sebesar 38,0%.",
+      "src_hash": "200ab96100fa"
+    },
+    "nt.polls.4": {
+      "text": "Kursi di Majelis Legislatif yang beranggotakan 25 kursi: CLP 17, Partai Buruh 6, independen 2, Partai Hijau 0, One Nation 0.",
+      "src_hash": "728e162839e2"
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "strings": {
+    "title": {
+      "text": "Izbori u Sjevernom teritoriju 2028.: usporedba stranačkih politika",
+      "src_hash": "77deb0f4d134"
+    },
+    "sub": {
+      "text": "Country Liberals, Labor, Greens, One Nation. Što je svaka stranka učinila ili predložila od izbora u kolovozu 2024. Svaka točka ima numerirani izvor; „nije pronađeno” znači da pročitani izvori to nisu navodili. Posljednje ažuriranje: 15. prosinca 2026.",
+      "src_hash": "5d5e03abbbb1"
+    },
+    "notice": {
+      "text": "Country Liberal Party vodi Teritorij od izbora 24. kolovoza 2024. Njezini unosi su vladine odluke i proračunske mjere; unosi ostalih stranaka su prijedlozi i mogu se promijeniti prije sljedećih izbora. Neki unosi Greensa datiraju iz kampanje 2024. i označeni su kao rečeno prije izbora. Territory Labor je objavio malo politika koje su se mogle pročitati, a web-stranica One Nation odbila je automatizirani pristup, pa su ti stupci uglavnom prazni.",
+      "src_hash": "f4f9828ba051"
+    },
+    "cdLabel": {
+      "text": "Odbrojavanje do dana glasovanja, subota 26. kolovoza 2028. (8:00 ACST, pretpostavljeni datum)",
+      "src_hash": "4c31f8059ab6"
+    },
+    "termLine": {
+      "text": "Mandat: od 24. kolovoza 2024. do 26. kolovoza 2028. (pretpostavljeno). Proteklo {p} %.",
+      "src_hash": "2a359bfc5322"
+    },
+    "polled": {
+      "text": "Dan izbora je nastupio ili je prošao. Rezultate provjerite na stranici Izborne komisije Sjevernog teritorija (Northern Territory Electoral Commission).",
+      "src_hash": "a76156d06f2b"
+    },
+    "noteB": {
+      "text": "Podaci o proračunu potječu iz sažetka tvrtke Grant Thornton i priopćenja vlade koje je ponovno objavio Mirage News, jer proračunski dokumenti nisu dopustili automatizirani pristup. Tvrdnje o troškovima ili učincima prikazane su kao tvrdnje dotične stranke. Stranica platforme Zelenih iz 2026. nije datirana i sadrži malo konkretnih podataka. Nije pronađeno nijedno anketno istraživanje o namjeri glasanja u Sjevernom teritoriju, pa su umjesto toga prikazani rezultati dopunskih izbora.",
+      "src_hash": "6a0eddce3eec"
+    },
+    "pn_lab": {
+      "text": "Territory Labor",
+      "src_hash": "cf4af664491c"
+    },
+    "pn_lib": {
+      "text": "Country Liberal Party",
+      "src_hash": "0c119a63f902"
+    },
+    "pn_grn": {
+      "text": "NT Greens",
+      "src_hash": "7a079d6011b8"
+    },
+    "pn_on": {
+      "text": "One Nation (Sjeverni teritorij)",
+      "src_hash": "8667a24268ef"
+    },
+    "pd_lab": {
+      "text": "Opozicija. Vođa Selena Uibo; zamjenik Ed Smelt",
+      "src_hash": "c15d8f3e4dc8"
+    },
+    "pd_lib": {
+      "text": "U vlasti od kolovoza 2024. Glavna ministrica Lia Finocchiaro",
+      "src_hash": "d80022579f29"
+    },
+    "pd_grn": {
+      "text": "Nema mjesta u Skupštini od dopunskih izbora u Nightcliffu 7. ožujka 2026.",
+      "src_hash": "5bebcd06995a"
+    },
+    "pd_on": {
+      "text": "Nema mjesta u Skupštini",
+      "src_hash": "54777f27915d"
+    },
+    "ctx": {
+      "text": "Posljednji izbori u Sjevernom teritoriju održani su 24. kolovoza 2024.{1}. Izbori se održavaju u četvrtu subotu u kolovozu četvrte godine nakon prethodnih, pa se sljedeći očekuje 26. kolovoza 2028.{2}. Taj datum je pretpostavljen, a ne objavljen; provjerite ga na stranici Izborne komisije Sjevernog teritorija.",
+      "src_hash": "813bebf3440c"
+    }
+  },
+  "bullets": {
+    "nt.energy.lib.1": {
+      "text": "Plan CLP-ove vlade za otpornost na klimu na prvo mjesto stavlja ubrzavanje „proizvodnje energije s niskim emisijama, uključujući iz podbazena Beetaloo”. Glavna ministrica Lia Finocchiaro odobrila je i Santosov plan bušenja 12 bušotina u bazenu Beetaloo.",
+      "src_hash": "c5f077cc6390"
+    },
+    "nt.energy.lib.2": {
+      "text": "CLP-ova vlada je u ožujku 2025. odbacila zakonski utvrđeni cilj Laburista da 50 posto energije dolazi iz obnovljivih izvora. Također je rekla da cilj smanjenja emisija za 43 posto do 2030., za koji se CLP obvezao prije izbora 2024., „nije aktualna vladina politika”. Ministar okoliša rekao je da obveza postizanja neto nulte emisije do 2050. nije promijenjena.",
+      "src_hash": "9e4f81da97cf"
+    },
+    "nt.energy.lib.3": {
+      "text": "CLP-ova vlada ukinula je politiku Laburista koja je od određenih velikih onečišćivača zahtijevala izradu planova za smanjenje emisija stakleničkih plinova. Uspostavila je ulogu Koordinatora teritorija s ovlastima da poništi 32 teritorijalna zakona kako bi ubrzala projekte „ekonomskog značaja”.",
+      "src_hash": "f9b4ca8554c1"
+    },
+    "nt.energy.lab.1": {
+      "text": "U pročitanim izvorima nije pronađena nijedna energetska politika Laburista za teritorij objavljena od izbora u kolovozu 2024.",
+      "src_hash": "2e7eb9f61f93"
+    },
+    "nt.energy.grn.1": {
+      "text": "Zabrana frackinga, zaustavljanje četvrti Middle Arm i preusmjeravanje 1,5 milijardi dolara predviđenih za nju u obnovljive izvore, uz bateriju od 150 MW / 600 MWh za mrežu Darwin-Katherine (kampanja za izbore u kolovozu 2024.).",
+      "src_hash": "631b437b859e"
+    },
+    "nt.energy.grn.2": {
+      "text": "Solarni paneli, izolacija i klimatizacija za sve javne stambene objekte te zadržavanje otkupne cijene od 26 centi po kWh za kupce solarnih sustava s postojećim ugovorima do 2028. (kampanja za izbore u kolovozu 2024.).",
+      "src_hash": "e71636d9b418"
+    },
+    "nt.energy.on.1": {
+      "text": "Nije pronađena nijedna politika stranke One Nation Northern Territory: web-stranica stranke onemogućila je automatizirani pristup, a stranka nema nijedno mjesto u teritorijalnoj skupštini.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.housing.lib.1": {
+      "text": "Nova javna stambena politika vlade CLP-a zamjenjuje shemu crvenog kartona, prema kojoj su stanari mogli biti iseljeni nakon šest kaznenih bodova, sustavom tri upozorenja. Manja kršenja pravila o antisocijalnom ponašanju donose jedno upozorenje, umjerena dva, a ozbiljna tri, a postojeći kaznreni bodovi pretvaraju se u upozorenja jedan prema jedan.",
+      "src_hash": "9de0691ec7e2"
+    },
+    "nt.housing.lab.1": {
+      "text": "U pregledanim izvorima nije pronađena politika stanovanja stranke Territory Labor.",
+      "src_hash": "4f4d3295b92c"
+    },
+    "nt.housing.grn.1": {
+      "text": "Platforma iz 2026. kaže \"Stanovanje je ljudsko pravo\" i upućuje na plan za stanovanje i beskućništvo. Stranica ne daje nikakve konkretne detalje.",
+      "src_hash": "9079199cbc4a"
+    },
+    "nt.housing.on.1": {
+      "text": "Nije pročitana politika stranke One Nation Northern Territory: web-stranica stranke odbila je automatizirani pristup, a stranka nema nijedno mjesto u parlamentu Sjevernog teritorija.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.transport.lib.1": {
+      "text": "Proračun za 2026.–27. uključuje paket od 130 milijuna dolara za regije pogođene katastrofama: fond Flood Recovery Fund od 100 milijuna dolara i Roads Repair Package od 30,5 milijuna dolara. Grant Thornton također navodi 60 milijuna dolara za cestovnu infrastrukturu unutar programa infrastrukture vrijednog 2,7 milijardi dolara.",
+      "src_hash": "26a1e8e7862e"
+    },
+    "nt.transport.lab.1": {
+      "text": "U pročitanim izvorima nije pronađena nijedna prometna politika stranke Territory Labor.",
+      "src_hash": "6fd39cf3821d"
+    },
+    "nt.transport.grn.1": {
+      "text": "U pročitanim izvorima nije pronađena nijedna prometna politika stranke NT Greens.",
+      "src_hash": "127e87b7f575"
+    },
+    "nt.transport.on.1": {
+      "text": "Nije pročitana nijedna politika stranke One Nation Northern Territory: web-stranica stranke odbila je automatizirani pristup, a stranka nema nijedan mandat u parlamentu teritorija.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.budget.lib.1": {
+      "text": "Proračun vlade CLP-a za 2026./27. dodjeljuje rekordnih 1,7 milijardi dolara za zakon i red, uključujući 654 milijuna dolara za NT Police i 524 milijuna dolara za Corrections. Predviđa i 250 milijuna dolara za radne kampove u Katherineu i Darwinu, 15 milijuna dolara za projektiranje novih zatvora u Darwinu te 48 milijuna dolara tijekom četiri godine za 212 policijskih službenika za javnu sigurnost.",
+      "src_hash": "14fd856bf54c"
+    },
+    "nt.budget.lib.2": {
+      "text": "Proračun predviđa neto dug od 12,55 milijardi $ u 2026./27., pri čemu neto dug po stanovniku raste na 61.800 $ s 57.500 $. Također predviđa operativni manjak od 42,0 milijuna $ u 2026./27., a viškovi se očekuju od 2027./28.",
+      "src_hash": "1bef418aed6a"
+    },
+    "nt.budget.lab.1": {
+      "text": "Odgovor vođe oporbe Selene Uibo na proračun iz svibnja 2025. naveo je neto dug od 10,55 milijardi dolara, koji će do 2028.–2029. porasti na gotovo 14 milijardi dolara.",
+      "src_hash": "56f7ba7b6c21"
+    },
+    "nt.budget.grn.1": {
+      "text": "U pročitanim izvorima nije pronađena nijedna politika Zelenih Sjevernog teritorija za proračun 2026.",
+      "src_hash": "b511ab00f909"
+    },
+    "nt.budget.on.1": {
+      "text": "Nije pročitana nijedna politika stranke One Nation za Sjeverni teritorij: web-stranica stranke onemogućila je automatizirani pristup, a stranka nema nijedno mjesto u teritorijalnoj skupštini.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.services.lib.1": {
+      "text": "Proračun vlade CLP-a za Sjeverni teritorij za 2026./27. za zdravstvo izdvaja 2,62 milijarde dolara, uključujući 18,3 milijuna dolara godišnje za novi višenamjenski modularni odjel s 32 kreveta u bolnici Royal Darwin Hospital i 10 milijuna dolara godišnje za proširenje cestovne hitne medicinske pomoći. Također određuje rekordnih 2,7 milijardi dolara za infrastrukturu, uključujući ceste.",
+      "src_hash": "1bc961b6cf21"
+    },
+    "nt.services.lib.2": {
+      "text": "Proračun za 2026./27. uključuje rekordnih 1,7 milijardi dolara za javni red i sigurnost: 654 milijuna dolara za policiju NT-a, 524 milijuna dolara za kaznionice i 250 milijuna dolara za pravosudne usluge. Također osigurava 48 milijuna dolara tijekom četiri godine za 212 novih policijskih službenika za javnu sigurnost i 15 milijuna dolara za projektiranje novih zatvora u Darwinu.",
+      "src_hash": "d4ebf940c8ff"
+    },
+    "nt.services.lib.3": {
+      "text": "Proračun za 2026./27. smanjuje financiranje mentalnog zdravlja s 135 na 130 milijuna dolara te financiranje usluga za žrtve nasilja u obitelji i seksualnog nasilja s 71 na 63 milijuna dolara. Također smanjuje financiranje aboridžinskih naselja i domova oko 5 milijuna dolara.",
+      "src_hash": "9ce3751cc73b"
+    },
+    "nt.services.lab.1": {
+      "text": "Savezna laburistička vlada navodi da ulaže 24,6 milijuna dolara u medicinski fakultet Sveučilišta Charles Darwin, koji počinje s prvim upisom u veljači, s 40 studenata koji upisuju svake godine. Navodi i da će do 2030. na fakultetu u bilo kojem trenutku biti 200 domaćih studenata medicine.",
+      "src_hash": "d03bb74c755d"
+    },
+    "nt.services.lab.2": {
+      "text": "Savezna laburistička vlada kaže da je tvrtku Ozcare imenovala za preferiranog pružatelja usluga za izgradnju i upravljanje novim domom za starije osobe u Palmerstonu, s najmanje 120 kreveta. Zemljište će osigurati vlada Teritorija.",
+      "src_hash": "618be4123f55"
+    },
+    "nt.services.lab.3": {
+      "text": "Savezna laburistička vlada kaže da su u Sjevernom teritoriju već isporučene osam Medicare klinika za hitnu skrb, a još jedna je na putu u Darwinu. Kaže da su klinike zabilježile više od 100.000 posjeta.",
+      "src_hash": "0430e458d1e1"
+    },
+    "nt.services.grn.1": {
+      "text": "Platforma za 2026. spominje plan de-privatizacije hitne medicinske pomoći i plan za dječje vrtiće kojim bi se riješila nestašica, a među predstojećim borbama navodi \"djecu koja su zatvorena\", bez konkretnih podataka o pravosuđu za maloljetnike.",
+      "src_hash": "9060dd74c572"
+    },
+    "nt.services.on.1": {
+      "text": "Politika stranke One Nation Northern Territory nije pregledana: web-stranica stranke odbila je automatizirani pristup, a stranka nema mjesto u teritorijalnom parlamentu.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.other.lib.1": {
+      "text": "Vlada CLP-a ukinula je proces preispitivanja kojim su zajednice mogle osporiti odluke o projektima naftnih polja i dozvolama za vodu. Godine 2025. stvorila je ulogu koordinatora teritorija s ovlastima da nadjača 32 teritorijalna zakona kako bi ubrzala razvojne projekte od „ekonomskog značaja“. Njezin Plan klimatske otpornosti na prvom mjestu navodi ubrzanje proizvodnje energije s niskim emisijama, uključujući onu iz podbazena Beetaloo.",
+      "src_hash": "253474a5bf89"
+    },
+    "nt.other.lib.2": {
+      "text": "Vlada CLP-a snizila je dob kaznene odgovornosti na 10, ponovno uvela maske protiv pljuvanja (spit hoods) u pritvoru za maloljetnike i proširila obvezne kazne. Također je uvela reforme jamstva pod nazivom „Declanov zakon“.",
+      "src_hash": "9d68151f3ce2"
+    },
+    "nt.other.lab.1": {
+      "text": "Klupa laburista narasla je s 4 na 6 zastupnika kroz dvoje dopunskih izbora 2026. godine, u Nightcliffu (7. ožujka) i Mulki (u rujnu).",
+      "src_hash": "e8d96a16abc3"
+    },
+    "nt.other.grn.1": {
+      "text": "Platforma navodi Treaty i istinu o prošlosti te plan „Zdrava zemlja, bujna priroda“. Zeleni su na dopunskim izborima 7. ožujka 2026. izgubili jedino svoje mjesto, Nightcliff, u korist laburista.",
+      "src_hash": "724a5cb1dc93"
+    },
+    "nt.other.on.1": {
+      "text": "Federalni plan stranke One Nation predviđa smanjenje useljavanja za 750.000 mjesta tijekom tri godine, uglavnom među imateljima privremenih viza i osobama bez državljanstva koje ostaju duže od dopuštenog na vizi. Pauline Hanson kaže da bi neto useljavanje iz inozemstva tijekom tih triju godina bilo negativno, a nakon toga bi ograničenje iznosilo 130.000 godišnje.",
+      "src_hash": "a493a91387e8"
+    },
+    "nt.other.on.2": {
+      "text": "Federalni plan bi smanjio broj mjesta za međunarodne studente s 590.000 na 350.000, a vize za obitelji kvalificiranih migranata bi se smanjile na nulu. Programi sezonskih radnika, uključujući radne odmore i shemu PALM, ostali bi na snazi.",
+      "src_hash": "9dee1c380922"
+    },
+    "nt.other.on.3": {
+      "text": "Federalna politika stranke One Nation dala bi osobama koje ostaju duže od dopuštenog na vizi tri mjeseca za odlazak, inače bi dobile doživotnu zabranu ulaska. Također bi se obustavilo useljavanje iz zemalja označenih oznakom „ne putujte” i ukinula bi se pravna pomoć financirana iz poreznih sredstava za žalbe na vize.",
+      "src_hash": "639260040c32"
+    },
+    "nt.polls.1": {
+      "text": "U izvorima koje smo pregledali nije pronađena nijedna anketa o namjerama glasanja u Sjevernom teritoriju od izbora u kolovozu 2024.",
+      "src_hash": "f04ba7ec0fed"
+    },
+    "nt.polls.2": {
+      "text": "Dopunski izbori u Nightcliffu, 7. ožujka 2026., nakon što je zastupnica Zelenih Kat McNamara podnijela ostavku iz zdravstvenih razloga: pobijedio je laburist Ed Smelt s 28,6% prvih preferencijskih glasova i 51,6% nakon preraspodjele preferencija, protiv vođe Zelenih Suki Dorras-Walker, koja je imala 33,9% prvih preferencijskih glasova. Laburisti su mjesto osvojili od Zelenih.",
+      "src_hash": "b23d92363858"
+    },
+    "nt.polls.3": {
+      "text": "Dopunski izbori u Mulki, rujan 2026., nakon što je nezavisni zastupnik Yingiya Mark Guyula podnio ostavku: laburist Yiwarr McGrath pobijedio je s oko 77% glasova protiv jednog nezavisnog kandidata. CLP nije istaknuo kandidata. Odaziv birača iznosio je 38,0%.",
+      "src_hash": "200ab96100fa"
+    },
+    "nt.polls.4": {
+      "text": "Mjesta u Zakonodavnoj skupštini s 25 mjesta: CLP 17, Laburisti 6, nezavisni 2, Zeleni 0, One Nation 0.",
+      "src_hash": "728e162839e2"
+    }
+  }
+}

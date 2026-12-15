@@ -1,0 +1,226 @@
+{
+  "strings": {
+    "title": {
+      "text": "Elezzjoni tat-Territorju tat-Tramuntana 2028: Qabbil tal-Politika tal-Partiti",
+      "src_hash": "77deb0f4d134"
+    },
+    "sub": {
+      "text": "Country Liberals, Labor, Greens, One Nation. Dak li kull partit għamel jew ippropona mill-elezzjoni tal-Awwissu 2024. Kull punt għandu sors numerat; “ma nstabx” ifisser li s-sorsi li ġew moqrija ma semmewx dan. Aġġornat l-aħħar fil-15 ta' Diċembru 2026.",
+      "src_hash": "5d5e03abbbb1"
+    },
+    "notice": {
+      "text": "Il-Country Liberal Party ilu jmexxi t-Territorju mill-elezzjoni tal-24 ta' Awwissu 2024. Id-dħul tiegħu huma deċiżjonijiet tal-gvern u miżuri tal-Baġit; dawk tal-partiti l-oħra huma proposti u jistgħu jinbidlu qabel l-elezzjoni li jmiss. Xi dħul tal-Greens jmur lura għall-kampanja tal-2024 u hu mmarkat bħala li ntqal qabel l-elezzjoni. Il-Labor tat-Territorju ħabbar ftit politiki li setgħu jinqraw, u s-sit web ta' One Nation irrifjuta aċċess awtomatiku, għalhekk il-kolonni tagħhom huma fil-biċċa l-kbira vojta.",
+      "src_hash": "f4f9828ba051"
+    },
+    "cdLabel": {
+      "text": "Konta lura għall-ġurnata tal-votazzjoni, is-Sibt 26 ta' Awwissu 2028 (8:00 a.m. ACST, data assunta)",
+      "src_hash": "4c31f8059ab6"
+    },
+    "termLine": {
+      "text": "Terminu: 24 ta' Awwissu 2024 sal-26 ta' Awwissu 2028 (ipotizzat). {p}% minnu għadda.",
+      "src_hash": "2a359bfc5322"
+    },
+    "polled": {
+      "text": "Il-jum tal-votazzjoni wasal jew għadda. Ara n-Northern Territory Electoral Commission għar-riżultati.",
+      "src_hash": "a76156d06f2b"
+    },
+    "noteB": {
+      "text": "Iċ-ċifri tal-baġit ġejjin mis-sommarju ta' Grant Thornton u minn stqarrija tal-gvern ripubblikata minn Mirage News, għax id-dokumenti tal-baġit ma pprovdewx aċċess awtomatiku. Id-dikjarazzjonijiet dwar l-ispejjeż jew l-effetti jintwerew bħala t-talba ta' dak il-partit. Il-paġna tal-pjattaforma tal-Greens għall-2026 mhix datata u fiha ftit dettalji speċifiċi. Ma nstab l-ebda sondaġġ dwar l-intenzjoni tal-votazzjoni fit-Territorju tat-Tramuntana; minflok qed jintwerew ir-riżultati tal-elezzjonijiet suppletivi.",
+      "src_hash": "6a0eddce3eec"
+    },
+    "pn_lab": {
+      "text": "Labour tat-Territorju",
+      "src_hash": "cf4af664491c"
+    },
+    "pn_lib": {
+      "text": "Country Liberal Party",
+      "src_hash": "0c119a63f902"
+    },
+    "pn_grn": {
+      "text": "NT Greens",
+      "src_hash": "7a079d6011b8"
+    },
+    "pn_on": {
+      "text": "One Nation (Northern Territory)",
+      "src_hash": "8667a24268ef"
+    },
+    "pd_lab": {
+      "text": "Oppożizzjoni. Mexxej: Selena Uibo; viċi mexxej: Ed Smelt",
+      "src_hash": "c15d8f3e4dc8"
+    },
+    "pd_lib": {
+      "text": "Fil-gvern mill-Awwissu 2024. Chief Minister Lia Finocchiaro",
+      "src_hash": "d80022579f29"
+    },
+    "pd_grn": {
+      "text": "Ma għandu l-ebda siġġu fl-Assemblea mill-elezzjoni suppletiva ta' Nightcliff tas-7 ta' Marzu 2026",
+      "src_hash": "5bebcd06995a"
+    },
+    "pd_on": {
+      "text": "L-ebda siġġu fl-Assemblea",
+      "src_hash": "54777f27915d"
+    },
+    "ctx": {
+      "text": "L-aħħar elezzjoni tat-Territorju tat-Tramuntana saret fl-24 ta' Awwissu 2024{1}. L-elezzjonijiet isiru fl-erba' Sibt ta' Awwissu tas-sena ir-raba' wara l-aħħar, għalhekk l-elezzjoni li jmiss hija mistennija fis-26 ta' Awwissu 2028{2}. Din id-data hija assunta, mhix imħabbra; ikkonfermaha fuq is-sit tal-Northern Territory Electoral Commission.",
+      "src_hash": "813bebf3440c"
+    }
+  },
+  "bullets": {
+    "nt.energy.lib.1": {
+      "text": "Il-pjan ta' Reżiljenza għat-Tibdil fil-Klima tal-gvern CLP jelenka bħala l-ewwel azzjoni tiegħu l-aċċelerazzjoni ta' \"il-produzzjoni ta' enerġija b'emissjonijiet baxxi, inklużi dik mis-Subbażin ta' Beetaloo\". Il-Kap Ministru Lia Finocchiaro approva wkoll il-pjan ta' Santos biex jaħfru 12-il bir fil-Bażin ta' Beetaloo.",
+      "src_hash": "c5f077cc6390"
+    },
+    "nt.energy.lib.2": {
+      "text": "Il-gvern CLP tbiegħed mill-mira leġislata tal-Labour ta' 50 fil-mija għall-enerġija rinnovabbli f'Marzu 2025. Qal ukoll li l-mira ta' tnaqqis ta' 43 fil-mija fl-emissjonijiet għall-2030, li s-CLP impenja ruħha għaliha qabel l-elezzjoni tal-2024, \"mhijiex il-politika attwali tal-gvern\". Il-Ministru tal-Ambjent qal li l-impenn għal zero nett sal-2050 ma nbidilx.",
+      "src_hash": "9e4f81da97cf"
+    },
+    "nt.energy.lib.3": {
+      "text": "Il-gvern CLP ħassar il-politika tal-Labour li titlob lil ċerti emittenti kbar jiżviluppaw pjanijiet ta' tnaqqis tal-gassijiet serra. Ħoloq rwol ta' Koordinatur tat-Territorju b'awtorità biex jissospendi 32 liġi territorjali sabiex jaċċelera żviluppi ta' \"sinifikanza ekonomika\".",
+      "src_hash": "f9b4ca8554c1"
+    },
+    "nt.energy.lab.1": {
+      "text": "Ma nstab l-ebda pjan ta' enerġija tal-Labour tat-Territorju mħabbar mill-elezzjoni ta' Awwissu 2024 fis-sorsi li ġew moqrija.",
+      "src_hash": "2e7eb9f61f93"
+    },
+    "nt.energy.grn.1": {
+      "text": "Tipprojbixxi l-fracking, twaqqaf iż-żona tal-Middle Arm u ridirieġi l-$1.5 biljun imqiegħda għaliha lejn enerġija rinnovabbli, b'batterija ta' 150 MW / 600 MWh għall-grilja ta' Darwin-Katherine (kampanja elettorali ta' Awwissu 2024).",
+      "src_hash": "631b437b859e"
+    },
+    "nt.energy.grn.2": {
+      "text": "Pannelli solari, iżolament u kundizzjonar tal-arja għad-djar kollha tal-kera pubblika, u żamma tar-rata ta' 26 cents għal kull kWh għall-klijenti tas-solar li diġà għandhom dik ir-rata sal-2028 (kampanja elettorali ta' Awwissu 2024).",
+      "src_hash": "e71636d9b418"
+    },
+    "nt.energy.on.1": {
+      "text": "Ma nqraet l-ebda politika tal-One Nation Northern Territory: il-websajt tal-partit ma ħallietx aċċess awtomatizzat, u l-partit ma għandu l-ebda siġġu fit-Territorju.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.housing.lib.1": {
+      "text": "Il-politika ġdida tal-gvern tal-CLP għall-kera pubblika tieħu post l-iskema tal-'red card', li taħtha l-kerrejja setgħu jiġu evitti meta jilħqu sitt punti ta' demerit, b'sistema ta' tliet strajks. Ksur ħafif ta' mġieba antisoċjali jġib strajk wieħed, ksur moderat tnejn u ksur serju tlieta, u l-punti ta' demerit eżistenti jinbidlu f'strajks, wieħed għal kull punt.",
+      "src_hash": "9de0691ec7e2"
+    },
+    "nt.housing.lab.1": {
+      "text": "Ma nstabet l-ebda politika ta' Territory Labor dwar id-djar fis-sorsi li ġew eżaminati.",
+      "src_hash": "4f4d3295b92c"
+    },
+    "nt.housing.grn.1": {
+      "text": "Il-pjattaforma tal-2026 tgħid \"L-akkomodazzjoni hija dritt uman\" u tgħaqqad ma' pjan dwar id-djar u l-faqar mill-djar. Il-paġna ma tagħti ebda dettall speċifiku.",
+      "src_hash": "9079199cbc4a"
+    },
+    "nt.housing.on.1": {
+      "text": "Ma ġiet eżaminata l-ebda politika ta' One Nation Northern Territory: il-websajt tal-partit ċaħad l-aċċess awtomatizzat, u l-partit ma għandu l-ebda siġġu fit-Territorju.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.transport.lib.1": {
+      "text": "Il-Baġit 2026-27 jinkludi pakkett ta' $130 miljun għal reġjuni milquta mid-diżastri: Flood Recovery Fund ta' $100 miljun u Roads Repair Package ta' $30.5 miljun. Grant Thornton jirrapporta wkoll $60 miljun għall-infrastruttura tat-toroq f'programm ta' infrastruttura ta' $2.7 biljun.",
+      "src_hash": "26a1e8e7862e"
+    },
+    "nt.transport.lab.1": {
+      "text": "Ma nstab l-ebda politika tat-trasport tal-Labour tat-Territorju fis-sorsi li ġew eżaminati.",
+      "src_hash": "6fd39cf3821d"
+    },
+    "nt.transport.grn.1": {
+      "text": "Ma nstab l-ebda politika tat-trasport tal-NT Greens fis-sorsi li ġew eżaminati.",
+      "src_hash": "127e87b7f575"
+    },
+    "nt.transport.on.1": {
+      "text": "Ma ġiet eżaminata l-ebda politika ta' One Nation Northern Territory: il-websajt tal-partit irrifjuta l-aċċess awtomatiku, u l-partit ma jżommx l-ebda siġġu fit-Territorju.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.budget.lib.1": {
+      "text": "Il-baġit tal-2026-27 tal-gvern tal-CLP jallokka rekord ta' $1.7 biljun għall-liġi u l-ordni, inkluż $654 miljun għall-NT Police u $524 miljun għall-Corrections. Jipprovdi wkoll $250 miljun għal kampijiet tax-xogħol f'Katherine u f'Darwin, $15-il miljun biex jiġu ddisinjati ħabsijiet ġodda f'Darwin, u $48 miljun fuq erba' snin għal 212 uffiċjal tas-sigurtà pubblika tal-pulizija.",
+      "src_hash": "14fd856bf54c"
+    },
+    "nt.budget.lib.2": {
+      "text": "Il-baġit jipproġetta dejn nett ta' $12.55 biljun fl-2026-27, b'id-dejn nett għal kull persuna jiżdied minn $57,500 għal $61,800. Jibbaża wkoll defiċit operattiv ta' $42.0 miljun fl-2026-27, b'surplus mill-2027-28 'il quddiem.",
+      "src_hash": "1bef418aed6a"
+    },
+    "nt.budget.lab.1": {
+      "text": "It-tweġiba tal-Kap tal-Oppożizzjoni Selena Uibo għall-Baġit ta' Mejju 2025 ssemmi dejn nett ta' $10.55 biljun, li jiżdied sa kważi $14 biljun sal-2028-29.",
+      "src_hash": "56f7ba7b6c21"
+    },
+    "nt.budget.grn.1": {
+      "text": "Ma nstabet l-ebda politika tal-Baġit tal-Greens tan-NT għall-2026 fis-sorsi li ġew eżaminati.",
+      "src_hash": "b511ab00f909"
+    },
+    "nt.budget.on.1": {
+      "text": "Ma ġiet eżaminata l-ebda politika tal-One Nation Northern Territory: il-websajt tal-partit irrifjuta aċċess awtomatizzat, u l-partit ma għandu l-ebda siġġu fit-Territorju.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.services.lib.1": {
+      "text": "Il-gvern tal-CLP għall-baġit tat-Territorju tat-Tramuntana (NT) għall-2026-27 jallokka $2.62 biljun għas-saħħa, inklużi $18.3 miljun fis-sena għal sala mediċi modulari ġdida b'32 sodda fl-Isptar Royal Darwin u $10 miljun fis-sena biex jiġu espansi s-servizzi tal-ambulanzi tat-triq. Jistabbilixxi wkoll rekord ta' $2.7 biljun għall-infrastruttura, inklużi t-toroq.",
+      "src_hash": "1bc961b6cf21"
+    },
+    "nt.services.lib.2": {
+      "text": "Il-baġit tal-2026-27 jinkludi rekord ta' $1.7 biljun għall-liġi u l-ordni: $654 miljun għall-Pulizija tat-NT, $524 miljun għall-Korrezzjonijiet u $250 miljun għas-servizzi tal-ġustizzja. Jipprovdi wkoll $48 miljun fuq erba' snin għal 212 uffiċjal ġdid tal-pulizija għas-sigurtà pubblika u $15-il miljun biex jiġu ddisinjati ħabsijiet ġodda f'Darwin.",
+      "src_hash": "d4ebf940c8ff"
+    },
+    "nt.services.lib.3": {
+      "text": "Il-baġit tal-2026-27 inaqqas il-finanzjament għas-saħħa mentali minn $135 miljun għal $130 miljun, u l-finanzjament għas-servizzi tal-vjolenza domestika, familjari u sesswali minn $71 miljun għal $63 miljun. Inaqqas ukoll il-finanzjament għall-kampijiet urbani tal-Aborigeni u l-artijiet tad-dar b'madwar $5 miljun.",
+      "src_hash": "9ce3751cc73b"
+    },
+    "nt.services.lab.1": {
+      "text": "Il-Gvern Laburista federali jgħid li qed jinvesti $24.6 miljun fl-iskola tal-mediċina tal-Università Charles Darwin, li tibda l-ewwel grupp tagħha f'Frar b'40 student li jibdew kull sena. Jgħid li sal-2030 l-iskola jkollha 200 student domestiku tal-mediċina fi kwalunkwe ħin.",
+      "src_hash": "d03bb74c755d"
+    },
+    "nt.services.lab.2": {
+      "text": "Qeda Federali tal-Labour tgħid li nominat lil Ozcare bħala l-fornitur preferut biex jibni u jħaddem faċilità ġdida għall-kura tal-anzjani f'Palmerston b'mill-inqas 120 sodda. L-art għandha tiġi pprovduta mill-Gvern tat-Territorju.",
+      "src_hash": "618be4123f55"
+    },
+    "nt.services.lab.3": {
+      "text": "Il-Gvern Federali tal-Labour jgħid li tmien Klinika ta' Kura Urgenti tal-Medicare diġà ġew ikkonsenjati fit-Territorju tat-Tramuntana, b'oħra oħra f'Darwin fi triqtha. Jgħid li l-klinika rreġistraw aktar minn 100,000 żjara.",
+      "src_hash": "0430e458d1e1"
+    },
+    "nt.services.grn.1": {
+      "text": "Il-pjattaforma tal-2026 issemmi pjan biex jiġu deprivatizzati s-servizzi tal-ambulanza u pjan għat-tfal biex jindirizza n-nuqqasijiet, u telenka \"tfal miżmuma ġewwa\" fost il-battalji li jkun hemm quddiemna, mingħajr dettalji speċifiċi dwar il-ġustizzja taż-żgħażagħ.",
+      "src_hash": "9060dd74c572"
+    },
+    "nt.services.on.1": {
+      "text": "Ma ġiet eżaminata l-ebda politika ta' One Nation Northern Territory: il-websajt tal-partit irrifjuta aċċess awtomatizzat, u l-partit ma għandu l-ebda siġġu fit-Territorju.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.other.lib.1": {
+      "text": "Il-gvern tal-CLP ħassar il-proċess ta' reviżjoni tal-meriti li kien jippermetti lill-komunitajiet jisfidaw deċiżjonijiet dwar proġetti taż-żejt u liċenzji tal-ilma. Fl-2025 ħoloq rwol ta' koordinatur tat-territorju bl-awtorità li jinjora 32 liġi territorjali sabiex jaċċelera żviluppi ta' \"sinifikanza ekonomika\". Il-Pjan tiegħu għar-Reżiljenza Klimatika jelenka bħala l-ewwel azzjoni l-aċċelerazzjoni tal-produzzjoni ta' enerġija b'emissjonijiet baxxi, inkluża dik mis-Subbażin ta' Beetaloo.",
+      "src_hash": "253474a5bf89"
+    },
+    "nt.other.lib.2": {
+      "text": "Il-gvern tal-CLP baxxa l-età tar-responsabbiltà kriminali għal 10 snin, reintroduċa \"spit hoods\" fid-detenzjoni taż-żgħażagħ u espanda s-sentenzi obbligatorji. Introduċa wkoll riformi fil-kawtela msejħa \"Declan's Law\".",
+      "src_hash": "9d68151f3ce2"
+    },
+    "nt.other.lab.1": {
+      "text": "Il-kaukus tal-Labor żdied minn 4 għal 6 deputati permezz ta' żewġ elezzjonijiet suppletivi tal-2026, Nightcliff (7 ta' Marzu) u Mulka (f'Settembru).",
+      "src_hash": "e8d96a16abc3"
+    },
+    "nt.other.grn.1": {
+      "text": "Il-pjattaforma telenka Trattat u rrakkont tal-verità, u pjan \"Healthy Country, Thriving Nature\". Il-Greens telfu l-unika siġġu tagħhom, Nightcliff, favur il-Labor fl-elezzjoni suppletiva tas-7 ta' Marzu 2026.",
+      "src_hash": "724a5cb1dc93"
+    },
+    "nt.other.on.1": {
+      "text": "Il-pjan federali ta' One Nation jnaqqas l-immigrazzjoni b'750,000 post matul tliet snin, primarjament minn detenturi ta' viża temporanja u minn non-ċittadini li jgħaddu l-viża tagħhom. Pauline Hanson tgħid li l-migrazzjoni netta minn barra l-pajjiż tkun negattiva netta matul it-tliet snin, b'limitu ta' 130,000 fis-sena wara dan.",
+      "src_hash": "a493a91387e8"
+    },
+    "nt.other.on.2": {
+      "text": "Il-pjan federali jnaqqas il-postijiet għal studenti internazzjonali minn 590,000 għal 350,000, u l-viżas għall-familji ta' migranti b'ħiliet jitnaqqsu għal żero. Il-programmi għall-ħaddiema staġjonali, inklużi l-working holiday makers u l-iskema PALM, jinżammu.",
+      "src_hash": "9dee1c380922"
+    },
+    "nt.other.on.3": {
+      "text": "Il-politika federali ta' One Nation tagħti lil dawk li jgħaddu l-viża tagħhom tliet xhur biex jitilqu, inkella jiffaċċjaw projbizzjoni għal ħajjithom. Tieqaf ukoll il-migrazzjoni minn pajjiżi kklassifikati bħala \"do not travel\", u tintemm l-għajnuna legali mħallsa minn dawk li jħallsu t-taxxa għall-appelli dwar il-viża.",
+      "src_hash": "639260040c32"
+    },
+    "nt.polls.1": {
+      "text": "Ma nstab l-ebda sondaġġ dwar l-intenzjoni tal-votazzjoni fit-Territorju ta' Fuq mill-elezzjoni ta' Awwissu 2024 fis-sorsi li ġew eżaminati.",
+      "src_hash": "f04ba7ec0fed"
+    },
+    "nt.polls.2": {
+      "text": "Elezzjoni suppletiva f'Nightcliff, 7 ta' Marzu 2026, wara li l-MP tal-Greens Kat McNamara irriżenja għal raġunijiet ta' saħħa: Ed Smelt tal-Labor rebaħ, b'28.6% tal-ewwel preferenzi u 51.6% wara l-preferenzi, kontra s-ss. Suki Dorras-Walker tal-Greens, li kellu 33.9% tal-ewwel preferenzi. Il-Labor ħa s-siġġu mingħand il-Greens.",
+      "src_hash": "b23d92363858"
+    },
+    "nt.polls.3": {
+      "text": "Elezzjoni suppletiva f'Mulka, Settembru 2026, wara li l-indipendenti Yingiya Mark Guyula irriżenja: Yiwarr McGrath tal-Labor rebaħ b'madwar 77% tal-voti kontra indipendenti. Il-CLP ma kkandidatax. Il-parteċipazzjoni kienet 38.0%.",
+      "src_hash": "200ab96100fa"
+    },
+    "nt.polls.4": {
+      "text": "Siġġijiet fl-Assemblea Leġiżlattiva ta' 25 siġġu: CLP 17, Labor 6, indipendenti 2, Greens 0, One Nation 0.",
+      "src_hash": "728e162839e2"
+    }
+  }
+}

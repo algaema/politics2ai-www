@@ -1,0 +1,226 @@
+{
+  "strings": {
+    "title": {
+      "text": "Wahl im Northern Territory 2028: Vergleich der Parteiprogramme",
+      "src_hash": "77deb0f4d134"
+    },
+    "sub": {
+      "text": "Country Liberals, Labor, Greens, One Nation. Was jede Partei seit der Wahl im August 2024 getan oder vorgeschlagen hat. Jeder Punkt trägt eine nummerierte Quelle; „nicht gefunden“ bedeutet, dass die gelesenen Quellen dies nicht angeben. Zuletzt aktualisiert am 15. Dezember 2026.",
+      "src_hash": "5d5e03abbbb1"
+    },
+    "notice": {
+      "text": "Die Country Liberal Party regiert das Territory seit der Wahl am 24. August 2024. Ihre Einträge sind Regierungsentscheidungen und Haushaltsmaßnahmen; die Einträge der anderen Parteien sind Vorschläge und können sich vor der nächsten Wahl ändern. Einige Einträge der Greens stammen aus dem Wahlkampf 2024 und sind als vor der Wahl geäußert gekennzeichnet. Territory Labor hat nur wenige auswertbare Programmpunkte angekündigt, und die Website von One Nation hat automatisierten Zugriff verweigert, weshalb diese Spalten größtenteils leer sind.",
+      "src_hash": "f4f9828ba051"
+    },
+    "cdLabel": {
+      "text": "Countdown bis zum Wahltag, Samstag, 26. August 2028 (8:00 Uhr ACST, angenommenes Datum)",
+      "src_hash": "4c31f8059ab6"
+    },
+    "termLine": {
+      "text": "Legislaturperiode: 24. August 2024 bis 26. August 2028 (angenommen). {p} % verstrichen.",
+      "src_hash": "2a359bfc5322"
+    },
+    "polled": {
+      "text": "Der Wahltag ist gekommen oder vorüber. Ergebnisse finden Sie bei der Northern Territory Electoral Commission.",
+      "src_hash": "a76156d06f2b"
+    },
+    "noteB": {
+      "text": "Haushaltszahlen stammen aus der Zusammenfassung von Grant Thornton und einer Regierungsmitteilung, die von Mirage News erneut veröffentlicht wurde, weil die Haushaltsunterlagen den automatisierten Zugriff verweigerten. Aussagen über Kosten oder Auswirkungen werden als Behauptung der jeweiligen Partei ausgewiesen. Die Plattformseite der Grünen von 2026 ist undatiert und enthält wenige konkrete Angaben. Es wurde keine Umfrage zur Wahlabsicht im Northern Territory gefunden; stattdessen werden die Ergebnisse der Nachwahlen angezeigt.",
+      "src_hash": "6a0eddce3eec"
+    },
+    "pn_lab": {
+      "text": "Territory Labor",
+      "src_hash": "cf4af664491c"
+    },
+    "pn_lib": {
+      "text": "Country Liberal Party",
+      "src_hash": "0c119a63f902"
+    },
+    "pn_grn": {
+      "text": "NT Greens",
+      "src_hash": "7a079d6011b8"
+    },
+    "pn_on": {
+      "text": "One Nation (Northern Territory)",
+      "src_hash": "8667a24268ef"
+    },
+    "pd_lab": {
+      "text": "Opposition. Vorsitzende Selena Uibo; stellvertretender Vorsitzender Ed Smelt",
+      "src_hash": "c15d8f3e4dc8"
+    },
+    "pd_lib": {
+      "text": "Seit August 2024 in der Regierung. Chief Minister Lia Finocchiaro",
+      "src_hash": "d80022579f29"
+    },
+    "pd_grn": {
+      "text": "Kein Sitz in der Legislative seit der Nachwahl in Nightcliff am 7. März 2026",
+      "src_hash": "5bebcd06995a"
+    },
+    "pd_on": {
+      "text": "Keine Sitze in der Legislative",
+      "src_hash": "54777f27915d"
+    },
+    "ctx": {
+      "text": "Die letzte Wahl im Northern Territory fand am 24. August 2024 statt{1}. Wahlen finden am vierten Samstag im August des vierten Jahres nach der letzten Wahl statt, sodass die nächste voraussichtlich am 26. August 2028 erwartet wird{2}. Dieser Termin ist angenommen, nicht angekündigt; bitte auf der Website der Northern Territory Electoral Commission prüfen.",
+      "src_hash": "813bebf3440c"
+    }
+  },
+  "bullets": {
+    "nt.energy.lib.1": {
+      "text": "Der Klimaresilienzplan der CLP-Regierung nennt als erste Maßnahme die Beschleunigung der „Erzeugung von Energie mit niedrigen Emissionen, auch aus dem Beetaloo-Teilbecken“. Die Chief Minister Lia Finocchiaro hat außerdem den Plan von Santos genehmigt, im Beetaloo-Becken 12 Bohrungen niederzubringen.",
+      "src_hash": "c5f077cc6390"
+    },
+    "nt.energy.lib.2": {
+      "text": "Die CLP-Regierung hat im März 2025 das gesetzlich verankerte Ziel der Labor-Regierung von 50 Prozent erneuerbarer Energie gestrichen. Außerdem erklärte sie, das Ziel einer Emissionsreduktion um 43 Prozent bis 2030, zu dem sich die CLP vor der Wahl 2024 verpflichtet hatte, ‛ist nicht aktuelle Regierungspolitik“. Der Umweltminister sagte, die Verpflichtung zur Netto-Null bis 2050 habe sich nicht geändert.",
+      "src_hash": "9e4f81da97cf"
+    },
+    "nt.energy.lib.3": {
+      "text": "Die CLP-Regierung hat die Labor-Politik abgeschafft, nach der bestimmte große Emittenten Pläne zur Verringerung von Treibhausgasen erstellen mussten. Sie hat die Funktion eines Territory Coordinator geschaffen, der befugt ist, 32 Territoriumsgesetze außer Kraft zu setzen, um Vorhaben von „wirtschaftlicher Bedeutung“ zu beschleunigen.",
+      "src_hash": "f9b4ca8554c1"
+    },
+    "nt.energy.lab.1": {
+      "text": "In den gelesenen Quellen wurde keine energiepolitische Maßnahme der Territory Labor seit der Wahl im August 2024 gefunden.",
+      "src_hash": "2e7eb9f61f93"
+    },
+    "nt.energy.grn.1": {
+      "text": "Fracking verbieten, das Projekt Middle Arm stoppen und die dafür vorgesehenen 1,5 Milliarden US-Dollar in erneuerbare Energien umleiten, mit einer 150-MW-/600-MWh-Batterie für das Netz Darwin-Katherine (Wahlkampf zur Wahl im August 2024).",
+      "src_hash": "631b437b859e"
+    },
+    "nt.energy.grn.2": {
+      "text": "Solaranlagen, Dämmung und Klimaanlagen für alle öffentlichen Wohnungen sowie die Beibehaltung des Einspeisetarifs von 26 Cent pro kWh für Solarkunden mit Bestandsschutz bis 2028 (Wahlkampf zur Wahl im August 2024).",
+      "src_hash": "e71636d9b418"
+    },
+    "nt.energy.on.1": {
+      "text": "Es wurde keine Politik der One Nation Northern Territory eingelesen: Die Website der Partei verweigerte den automatisierten Zugriff, und die Partei hält keinen Sitz im Territorium.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.housing.lib.1": {
+      "text": "Die neue Wohnungspolitik der CLP-Regierung für öffentlichen Wohnraum ersetzt das Rote-Karte-System, nach dem Mieter bei sechs Strafpunkten ausgewiesen werden konnten, durch ein System mit drei Verwarnungen. Geringfügige Verstöße gegen das sozial unverträgliche Verhalten ziehen eine Verwarnung nach sich, mittlere Verstöße zwei und schwerwiegende Verstöße drei, und bestehende Strafpunkte werden eins zu eins in Verwarnungen umgewandelt.",
+      "src_hash": "9de0691ec7e2"
+    },
+    "nt.housing.lab.1": {
+      "text": "In den gelesenen Quellen wurde keine Wohnungspolitik der Labor-Partei des Northern Territory gefunden.",
+      "src_hash": "4f4d3295b92c"
+    },
+    "nt.housing.grn.1": {
+      "text": "Die Plattform von 2026 sagt \"Wohnen ist ein Menschenrecht\" und verweist auf einen Plan für Wohnen und Obdachlosigkeit. Die Seite nennt keine Einzelheiten.",
+      "src_hash": "9079199cbc4a"
+    },
+    "nt.housing.on.1": {
+      "text": "Es wurde keine Politik von One Nation im Northern Territory gelesen: Die Website der Partei verweigerte den automatisierten Zugriff, und die Partei hält keinen Sitz im Territorium.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.transport.lib.1": {
+      "text": "Der Haushalt 2026-27 enthält ein Paket von 130 Millionen US-Dollar für von Katastrophen betroffene Regionen: einen Hochwasser-Wiederaufbaufonds über 100 Millionen US-Dollar und ein Straßenreparaturpaket über 30,5 Millionen US-Dollar. Grant Thornton berichtet außerdem von 60 Millionen US-Dollar für Straßeninfrastruktur innerhalb eines Infrastrukturprogramms über 2,7 Milliarden US-Dollar.",
+      "src_hash": "26a1e8e7862e"
+    },
+    "nt.transport.lab.1": {
+      "text": "In den gelesenen Quellen wurde keine Verkehrspolitik der Northern Territory Labor gefunden.",
+      "src_hash": "6fd39cf3821d"
+    },
+    "nt.transport.grn.1": {
+      "text": "In den gelesenen Quellen wurde keine Verkehrspolitik der NT Greens gefunden.",
+      "src_hash": "127e87b7f575"
+    },
+    "nt.transport.on.1": {
+      "text": "Es wurde keine Politik von One Nation Northern Territory gelesen: Die Website der Partei verweigerte den automatisierten Zugriff, und die Partei hält kein Mandat im Territorium.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.budget.lib.1": {
+      "text": "Der Haushalt der CLP-Regierung für 2026-27 stellt einen Rekordbetrag von 1,7 Milliarden US-Dollar für Recht und Ordnung bereit, darunter 654 Millionen US-Dollar für die NT Police und 524 Millionen US-Dollar für den Strafvollzug. Außerdem sind 250 Millionen US-Dollar für Arbeitslager in Katherine und Darwin, 15 Millionen US-Dollar für die Planung neuer Gefängnisse in Darwin sowie 48 Millionen US-Dollar über vier Jahre für 212 Polizei-Beamte für die öffentliche Sicherheit vorgesehen.",
+      "src_hash": "14fd856bf54c"
+    },
+    "nt.budget.lib.2": {
+      "text": "Der Haushalt prognostiziert für 2026-27 eine Nettoverschuldung von 12,55 Mrd. $, wobei die Nettoverschuldung pro Kopf von 57.500 $ auf 61.800 $ steigt. Außerdem wird für 2026-27 ein operatives Defizit von 42,0 Mio. $ prognostiziert, ab 2027-28 mit Überschüssen.",
+      "src_hash": "1bef418aed6a"
+    },
+    "nt.budget.lab.1": {
+      "text": "In der Erwiderung der Oppositionsführerin Selena Uibo auf den Haushalt vom Mai 2025 wurde eine Nettoverschuldung von 10,55 Mrd. $ genannt, die bis 2028-29 auf fast 14 Mrd. $ steigen werde.",
+      "src_hash": "56f7ba7b6c21"
+    },
+    "nt.budget.grn.1": {
+      "text": "In den gelesenen Quellen wurde keine Haushaltspolitik der NT Greens für 2026 gefunden.",
+      "src_hash": "b511ab00f909"
+    },
+    "nt.budget.on.1": {
+      "text": "Es wurde keine Politik von One Nation Northern Territory gelesen: Die Website der Partei verweigerte den automatisierten Zugriff, und die Partei hält kein Mandat im Territorium.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.services.lib.1": {
+      "text": "Der CLP-Regierung zufolge sieht der NT-Haushalt 2026/27 2,62 Milliarden US-Dollar für das Gesundheitswesen vor, darunter 18,3 Millionen US-Dollar pro Jahr für eine neue modulare Station mit 32 Betten am Royal Darwin Hospital und 10 Millionen US-Dollar pro Jahr für den Ausbau des bodengebundenen Rettungsdienstes. Außerdem sind für die Infrastruktur, einschließlich Straßen, rekordverdächtige 2,7 Milliarden US-Dollar eingeplant.",
+      "src_hash": "1bc961b6cf21"
+    },
+    "nt.services.lib.2": {
+      "text": "Der Haushalt 2026/27 umfasst rekordverdächtige 1,7 Milliarden US-Dollar für Recht und Ordnung: 654 Millionen US-Dollar für die NT Police, 524 Millionen US-Dollar für den Strafvollzug und 250 Millionen US-Dollar für Justizdienste. Zudem sind über vier Jahre 48 Millionen US-Dollar für 212 neue Polizeibeamte für die öffentliche Sicherheit vorgesehen sowie 15 Millionen US-Dollar für die Planung neuer Gefängnisse in Darwin.",
+      "src_hash": "d4ebf940c8ff"
+    },
+    "nt.services.lib.3": {
+      "text": "Der Haushalt 2026/27 senkt die Mittel für psychische Gesundheit von 135 Millionen US-Dollar auf 130 Millionen US-Dollar und die Mittel für Dienste bei häuslicher, familiärer und sexualisierter Gewalt von 71 Millionen US-Dollar auf 63 Millionen US-Dollar. Außerdem werden die Mittel für Aborigine-Siedlungen (Town Camps) und Homelands um rund 5 Millionen US-Dollar gekürzt.",
+      "src_hash": "9ce3751cc73b"
+    },
+    "nt.services.lab.1": {
+      "text": "Die föderale Labor-Regierung gibt an, 24,6 Millionen US-Dollar in die medizinische Fakultät der Charles Darwin University zu investieren, die mit ihrem ersten Jahrgang im Februar startet und jährlich 40 Studienanfängerinnen und -anfänger aufnimmt. Sie erklärt, die Fakultät werde bis 2030 jederzeit 200 inländische Medizinstudierende haben.",
+      "src_hash": "d03bb74c755d"
+    },
+    "nt.services.lab.2": {
+      "text": "Die föderale Labor-Regierung erklärt, sie habe Ozcare als bevorzugten Anbieter nominiert, um in Palmerston eine neue Pflegeeinrichtung mit mindestens 120 Betten zu errichten und zu betreiben. Das Grundstück soll von der Territorialregierung bereitgestellt werden.",
+      "src_hash": "618be4123f55"
+    },
+    "nt.services.lab.3": {
+      "text": "Die föderale Labor-Regierung erklärt, im Northern Territory seien bereits acht Medicare Urgent Care Clinics eröffnet, eine weitere sei in Darwin in Planung. Die Kliniken hätten mehr als 100.000 Besuche verzeichnet.",
+      "src_hash": "0430e458d1e1"
+    },
+    "nt.services.grn.1": {
+      "text": "Die Plattform von 2026 nennt einen Plan zur Re-Kommunalisierung der Rettungsdienste sowie einen Kinderbetreuungsplan gegen den Mangel an Plätzen und führt \"Kinder, die eingesperrt werden\" unter den kommenden Auseinandersetzungen auf; konkrete Angaben zur Jugendjustiz fehlen.",
+      "src_hash": "9060dd74c572"
+    },
+    "nt.services.on.1": {
+      "text": "Es wurde keine Politik der One Nation Northern Territory gelesen: Die Website der Partei verweigerte den automatisierten Zugriff, und die Partei hält kein Mandat im Territorium.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.other.lib.1": {
+      "text": "Die CLP-Regierung hat das Verfahren zur inhaltlichen Überprüfung abgeschafft, mit dem Gemeinden Entscheidungen zu Erdölprojekten und Wassergenehmigungen anfechten konnten. Im Jahr 2025 schuf sie die Funktion eines Territoriumskoordinators mit der Befugnis, 32 Territoriumsgesetze außer Kraft zu setzen, um Vorhaben von \"wirtschaftlicher Bedeutung\" zu beschleunigen. Ihr Klimaresilienzplan nennt als erste Maßnahme die Beschleunigung der Erzeugung emissionsarmer Energie, auch aus dem Beetaloo-Subbecken.",
+      "src_hash": "253474a5bf89"
+    },
+    "nt.other.lib.2": {
+      "text": "Die CLP-Regierung hat das Mindestalter für die strafrechtliche Verantwortlichkeit auf 10 Jahre gesenkt, in Jugendhaftanstalten wieder Spuckhauben eingeführt und obligatorische Mindeststrafen ausgeweitet. Außerdem hat sie Kautionsreformen unter dem Namen \"Declan's Law\" eingeführt.",
+      "src_hash": "9d68151f3ce2"
+    },
+    "nt.other.lab.1": {
+      "text": "Die Fraktion der Labor-Partei ist durch zwei Nachwahlen im Jahr 2026, in Nightcliff (7. März) und in Mulka (September), von 4 auf 6 Abgeordnete gewachsen.",
+      "src_hash": "e8d96a16abc3"
+    },
+    "nt.other.grn.1": {
+      "text": "Das Programm nennt Treaty und Truth-telling sowie einen Plan mit dem Titel \"Healthy Country, Thriving Nature\". Die Grünen haben ihren einzigen Sitz, Nightcliff, bei der Nachwahl am 7. März 2026 an Labor verloren.",
+      "src_hash": "724a5cb1dc93"
+    },
+    "nt.other.on.1": {
+      "text": "Der Bundesplan von One Nation würde die Einwanderung über drei Jahre um 750.000 Plätze senken, vor allem bei Inhabern befristeter Visa und bei Nicht-Staatsbürgern, die ihr Visum überziehen. Pauline Hanson sagt, die Nettozuwanderung aus dem Ausland wäre über die drei Jahre negativ, danach gäbe es eine Obergrenze von 130.000 pro Jahr.",
+      "src_hash": "a493a91387e8"
+    },
+    "nt.other.on.2": {
+      "text": "Der Bundesplan würde die Plätze für internationale Studierende von 590.000 auf 350.000 senken, und Visa für Familienangehörige von Fachkräften-Migranten würden auf null gekürzt. Saisonarbeitsprogramme, darunter Working Holiday Makers und das PALM-Programm, blieben erhalten.",
+      "src_hash": "9dee1c380922"
+    },
+    "nt.other.on.3": {
+      "text": "Die Bundespolitik von One Nation würde Visa-Überziehern drei Monate geben, um das Land zu verlassen, andernfalls drohe ein lebenslanges Einreiseverbot. Außerdem würde die Migration aus Ländern mit der Einstufung \"do not travel\" ausgesetzt und die aus Steuermitteln finanzierte Rechtshilfe für Visa-Berufungsverfahren beendet.",
+      "src_hash": "639260040c32"
+    },
+    "nt.polls.1": {
+      "text": "In den gelesenen Quellen wurde keine Umfrage zur Wahlabsicht im Northern Territory seit der Wahl im August 2024 gefunden.",
+      "src_hash": "f04ba7ec0fed"
+    },
+    "nt.polls.2": {
+      "text": "Nachwahl in Nightcliff am 7. März 2026, nachdem die Grünen-Abgeordnete Kat McNamara aus gesundheitlichen Gründen zurückgetreten war: Ed Smelt von Labor gewann mit 28,6 % der Erstpräferenzen und 51,6 % nach Präferenzverteilung gegen die Spitzenkandidatin der Grünen, Suki Dorras-Walker, die 33,9 % der Erstpräferenzen erhielt. Labor gewann den Sitz von den Grünen.",
+      "src_hash": "b23d92363858"
+    },
+    "nt.polls.3": {
+      "text": "Nachwahl in Mulka im September 2026, nachdem der unabhängige Abgeordnete Yingiya Mark Guyula zurückgetreten war: Yiwarr McGrath von Labor gewann mit etwa 77 % der Stimmen gegen einen unabhängigen Kandidaten. Die CLP trat nicht an. Die Wahlbeteiligung lag bei 38,0 %.",
+      "src_hash": "200ab96100fa"
+    },
+    "nt.polls.4": {
+      "text": "Sitze in der Legislativversammlung mit 25 Sitzen: CLP 17, Labor 6, Unabhängige 2, Grüne 0, One Nation 0.",
+      "src_hash": "728e162839e2"
+    }
+  }
+}

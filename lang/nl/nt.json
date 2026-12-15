@@ -1,0 +1,226 @@
+{
+  "strings": {
+    "title": {
+      "text": "Verkiezingen Northern Territory 2028: vergelijking partijstandpunten",
+      "src_hash": "77deb0f4d134"
+    },
+    "sub": {
+      "text": "Country Liberals, Labor, Greens, One Nation. Wat elke partij sinds de verkiezingen van augustus 2024 heeft gedaan of voorgesteld. Elk punt heeft een genummerde bron; “niet gevonden” betekent dat de gelezen bronnen dit niet vermeldden. Laatst bijgewerkt 15 dec 2026.",
+      "src_hash": "5d5e03abbbb1"
+    },
+    "notice": {
+      "text": "De Country Liberal Party regeert het Territory sinds de verkiezingen van 24 augustus 2024. De vermeldingen daarvan betreffen regeringsbesluiten en begrotingsmaatregelen; de vermeldingen van de andere partijen zijn voorstellen en kunnen nog veranderen vóór de volgende verkiezingen. Sommige vermeldingen van de Greens dateren uit de campagne van 2024 en zijn gemarkeerd als vóór de verkiezing gezegd. Territory Labor kondigde weinig beleid aan dat leesbaar was, en de website van One Nation weigerde geautomatiseerde toegang, daarom zijn die kolommen grotendeels leeg.",
+      "src_hash": "f4f9828ba051"
+    },
+    "cdLabel": {
+      "text": "Aftellen tot de stemdag, zaterdag 26 augustus 2028 (8:00 uur ACST, veronderstelde datum)",
+      "src_hash": "4c31f8059ab6"
+    },
+    "termLine": {
+      "text": "Zittingsperiode: 24 augustus 2024 tot 26 augustus 2028 (aangenomen). {p}% verstreken.",
+      "src_hash": "2a359bfc5322"
+    },
+    "polled": {
+      "text": "De verkiezingsdag is aangebroken of voorbij. Raadpleeg de Northern Territory Electoral Commission voor de resultaten.",
+      "src_hash": "a76156d06f2b"
+    },
+    "noteB": {
+      "text": "De begrotingscijfers komen uit de samenvatting van Grant Thornton en uit een overheidsbericht dat door Mirage News opnieuw is gepubliceerd, omdat de begrotingsdocumenten geen geautomatiseerde toegang toestonden. Uitspraken over kosten of effecten worden weergegeven als de claim van die partij. De platformpagina van de Greens uit 2026 is niet gedateerd en bevat weinig concrete details. Er is geen peiling over stemintenties in het Northern Territory gevonden; in plaats daarvan worden de resultaten van de tussentijdse verkiezingen getoond.",
+      "src_hash": "6a0eddce3eec"
+    },
+    "pn_lab": {
+      "text": "Territory Labor",
+      "src_hash": "cf4af664491c"
+    },
+    "pn_lib": {
+      "text": "Country Liberal Party",
+      "src_hash": "0c119a63f902"
+    },
+    "pn_grn": {
+      "text": "NT Greens",
+      "src_hash": "7a079d6011b8"
+    },
+    "pn_on": {
+      "text": "One Nation (Northern Territory)",
+      "src_hash": "8667a24268ef"
+    },
+    "pd_lab": {
+      "text": "Oppositie. Leider Selena Uibo; plaatsvervanger Ed Smelt",
+      "src_hash": "c15d8f3e4dc8"
+    },
+    "pd_lib": {
+      "text": "In de regering sinds augustus 2024. Hoofdminister Lia Finocchiaro",
+      "src_hash": "d80022579f29"
+    },
+    "pd_grn": {
+      "text": "Geen zetel in de Assemblee sinds de tussentijdse verkiezing van Nightcliff op 7 maart 2026",
+      "src_hash": "5bebcd06995a"
+    },
+    "pd_on": {
+      "text": "Geen zetels in de Assemblee",
+      "src_hash": "54777f27915d"
+    },
+    "ctx": {
+      "text": "De laatste verkiezing van het Northern Territory vond plaats op 24 augustus 2024{1}. Verkiezingen worden gehouden op de vierde zaterdag van augustus in het vierde jaar na de vorige, dus de volgende wordt naar verwachting gehouden op 26 augustus 2028{2}. Die datum is aangenomen, niet aangekondigd; controleer haar op de website van de Northern Territory Electoral Commission.",
+      "src_hash": "813bebf3440c"
+    }
+  },
+  "bullets": {
+    "nt.energy.lib.1": {
+      "text": "Het Klimaatweerbaarheidsplan van de CLP-regering noemt als eerste actie het versnellen van \"de productie van energie met lage emissies, ook uit de Beetaloo-subbekken\". Hoofdminister Lia Finocchiaro heeft bovendien het plan van Santos goedgekeurd om 12 putten te boren in het Beetaloo-bekken.",
+      "src_hash": "c5f077cc6390"
+    },
+    "nt.energy.lib.2": {
+      "text": "De CLP-regering schrapte in maart 2025 Labors wettelijk vastgelegde doelstelling van 50 procent hernieuwbare energie. Ook zei zij dat het emissiereductiedoel van 43 procent voor 2030, waartoe de CLP zich vóór de verkiezingen van 2024 had verbonden, \"geen huidig regeringsbeleid is\". De minister van Milieu zei dat de toezegging om in 2050 netto nul te bereiken niet was veranderd.",
+      "src_hash": "9e4f81da97cf"
+    },
+    "nt.energy.lib.3": {
+      "text": "De CLP-regering schrapte Labors beleid dat bepaalde grote emittenten verplichtte plannen voor de reductie van broeikasgassen op te stellen. Zij creëerde een functie van Territory Coordinator met de bevoegdheid om 32 territoriale wetten opzij te zetten om ontwikkelingen van \"economisch belang\" te versnellen.",
+      "src_hash": "f9b4ca8554c1"
+    },
+    "nt.energy.lab.1": {
+      "text": "In de geraadpleegde bronnen is geen energiebeleid van Territory Labor gevonden dat na de verkiezingen van augustus 2024 is aangekondigd.",
+      "src_hash": "2e7eb9f61f93"
+    },
+    "nt.energy.grn.1": {
+      "text": "Fracking verbieden, het Middle Arm-gebied stopzetten en de daarvoor gereserveerde 1,5 miljard dollar herbestemmen voor hernieuwbare energie, met een batterij van 150 MW / 600 MWh voor het elektriciteitsnet van Darwin-Katherine (campagne voor de verkiezingen van augustus 2024).",
+      "src_hash": "631b437b859e"
+    },
+    "nt.energy.grn.2": {
+      "text": "Zonnepanelen, isolatie en airconditioning voor alle sociale huurwoningen, en behoud van het terugleveringstarief van 26 cent per kWh voor zonnepaneelklanten met overgangsrecht tot 2028 (campagne voor de verkiezingen van augustus 2024).",
+      "src_hash": "e71636d9b418"
+    },
+    "nt.energy.on.1": {
+      "text": "Er is geen beleid van One Nation Northern Territory gelezen: de website van de partij weigerde geautomatiseerde toegang, en de partij heeft geen zetel in het Territory.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.housing.lib.1": {
+      "text": "Het nieuwe beleid voor sociale huisvesting van de CLP-regering vervangt de rode-kaartregeling, waarbij huurders bij zes strafpunten uit hun woning gezet konden worden, door een drie-strikes-systeem. Lichte overtredingen van antisociaal gedrag leveren één strike op, matige overtredingen twee en ernstige overtredingen drie, en bestaande strafpunten worden één op één omgezet in strikes.",
+      "src_hash": "9de0691ec7e2"
+    },
+    "nt.housing.lab.1": {
+      "text": "In de geraadpleegde bronnen is geen beleid van Territory Labor over huisvesting gevonden.",
+      "src_hash": "4f4d3295b92c"
+    },
+    "nt.housing.grn.1": {
+      "text": "Het platform voor 2026 stelt \"Wonen is een mensenrecht\" en verwijst naar een plan voor huisvesting en dakloosheid. De pagina geeft geen concrete details.",
+      "src_hash": "9079199cbc4a"
+    },
+    "nt.housing.on.1": {
+      "text": "Er is geen beleid van One Nation Northern Territory gelezen: de website van de partij weigerde geautomatiseerde toegang, en de partij heeft geen zetel in het Territory.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.transport.lib.1": {
+      "text": "De begroting 2026-27 omvat een pakket van 130 miljoen dollar voor door rampen getroffen regio's: een Flood Recovery Fund van 100 miljoen dollar en een Roads Repair Package van 30,5 miljoen dollar. Grant Thornton meldt ook 60 miljoen dollar voor wegeninfrastructuur binnen een infrastructuurprogramma van 2,7 miljard dollar.",
+      "src_hash": "26a1e8e7862e"
+    },
+    "nt.transport.lab.1": {
+      "text": "In de geraadpleegde bronnen is geen transportbeleid van Territory Labor gevonden.",
+      "src_hash": "6fd39cf3821d"
+    },
+    "nt.transport.grn.1": {
+      "text": "In de geraadpleegde bronnen is geen transportbeleid van de NT Greens gevonden.",
+      "src_hash": "127e87b7f575"
+    },
+    "nt.transport.on.1": {
+      "text": "Er is geen beleid van One Nation Northern Territory gelezen: de website van de partij weigerde geautomatiseerde toegang, en de partij heeft geen zetel in het Territory.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.budget.lib.1": {
+      "text": "De CLP-regering maakt in de begroting 2026-27 een recordbedrag van 1,7 miljard dollar vrij voor recht en orde, waaronder 654 miljoen dollar voor NT Police en 524 miljoen dollar voor Corrections. Daarnaast wordt 250 miljoen dollar uitgetrokken voor werkkampen in Katherine en Darwin, 15 miljoen dollar voor het ontwerp van nieuwe gevangenissen in Darwin, en 48 miljoen dollar over vier jaar voor 212 politieagenten voor openbare veiligheid.",
+      "src_hash": "14fd856bf54c"
+    },
+    "nt.budget.lib.2": {
+      "text": "Het begrotingsvoorstel raamt de nettoschuld voor 2026-27 op $12,55 miljard, waarbij de nettoschuld per hoofd van de bevolking stijgt van $57.500 naar $61.800. Ook voorspelt het een operationeel tekort van $42,0 miljoen in 2026-27, met overschotten vanaf 2027-28.",
+      "src_hash": "1bef418aed6a"
+    },
+    "nt.budget.lab.1": {
+      "text": "De reactie van oppositieleider Selena Uibo op de begroting van mei 2025 noemde een nettoschuld van $10,55 miljard, die tegen 2028-29 zou oplopen tot bijna $14 miljard.",
+      "src_hash": "56f7ba7b6c21"
+    },
+    "nt.budget.grn.1": {
+      "text": "In de bronnen die zijn gelezen, is geen beleid van de NT Greens voor de begroting van 2026 gevonden.",
+      "src_hash": "b511ab00f909"
+    },
+    "nt.budget.on.1": {
+      "text": "Er is geen beleid van One Nation Northern Territory gelezen: de website van de partij weigerde geautomatiseerde toegang, en de partij heeft geen zetel in het Territorium.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.services.lib.1": {
+      "text": "De CLP-regering begroot in de NT-begroting voor 2026-27 $2,62 miljard voor gezondheidszorg, waaronder $18,3 miljoen per jaar voor een nieuwe modulaire afdeling met 32 bedden in het Royal Darwin Hospital en $10 miljoen per jaar om de ambulancediensten over de weg uit te breiden. Ook wordt een recordbedrag van $2,7 miljard vastgelegd voor infrastructuur, waaronder wegen.",
+      "src_hash": "1bc961b6cf21"
+    },
+    "nt.services.lib.2": {
+      "text": "De begroting voor 2026-27 omvat een recordbedrag van $1,7 miljard voor recht en orde: $654 miljoen voor NT Police, $524 miljoen voor Corrections en $250 miljoen voor justitiële diensten. Ook is er $48 miljoen over vier jaar voor 212 nieuwe politieagenten voor openbare veiligheid en $15 miljoen voor het ontwerpen van nieuwe gevangenissen in Darwin.",
+      "src_hash": "d4ebf940c8ff"
+    },
+    "nt.services.lib.3": {
+      "text": "De begroting voor 2026-27 verlaagt de financiering van geestelijke gezondheidszorg van $135 miljoen naar $130 miljoen en de financiering van diensten voor huiselijk, familie- en seksueel geweld van $71 miljoen naar $63 miljoen. Ook wordt de financiering voor Aboriginal town camps en homelands met ongeveer $5 miljoen verlaagd.",
+      "src_hash": "9ce3751cc73b"
+    },
+    "nt.services.lab.1": {
+      "text": "De federale Labor-regering zegt $24,6 miljoen te investeren in de medische faculteit van de Charles Darwin University, die start met een eerste lichting in februari met 40 nieuwe studenten per jaar. Ze zegt dat de faculteit tegen 2030 op elk moment 200 medische studenten uit Australië zal hebben.",
+      "src_hash": "d03bb74c755d"
+    },
+    "nt.services.lab.2": {
+      "text": "De federale Labor-regering zegt dat zij Ozcare heeft aangewezen als voorkeursaanbieder om een nieuwe verzorgingstehuis met minstens 120 bedden in Palmerston te bouwen en te exploiteren. Het land wordt door de Territoriumregering ter beschikking gesteld.",
+      "src_hash": "618be4123f55"
+    },
+    "nt.services.lab.3": {
+      "text": "De federale Labor-regering zegt dat er in het Northern Territory al acht Medicare Urgent Care Clinics zijn gerealiseerd, en dat er nog één in Darwin onderweg is. Zij zegt dat de klinieken meer dan 100.000 bezoeken hebben geregistreerd.",
+      "src_hash": "0430e458d1e1"
+    },
+    "nt.services.grn.1": {
+      "text": "Het platform van 2026 vermeldt een plan om ambulancediensten te de-privatiseren en een kinderopvangplan om tekorten aan te pakken, en noemt \"kinderen die worden opgesloten\" onder de komende strijdpunten, zonder specifieke maatregelen voor jeugdjustitie.",
+      "src_hash": "9060dd74c572"
+    },
+    "nt.services.on.1": {
+      "text": "Er is geen beleid van One Nation Northern Territory gelezen: de website van de partij weigerde geautomatiseerde toegang, en de partij heeft geen zetel in het Territorium.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.other.lib.1": {
+      "text": "De CLP-regering schrapte het proces van inhoudelijke toetsing waarmee gemeenschappen konden bezwaar maken tegen beslissingen over vergunningen voor aardolieprojecten en waterlicenties. In 2025 creëerde zij de functie van territoriumcoördinator, met de bevoegdheid om 32 territoriale wetten terzijde te schuiven om ontwikkelingen van \"economische betekenis\" versneld mogelijk te maken. Haar Klimaatbestendigheidsplan noemt als eerste actie het versnellen van de productie van energie met lage emissies, onder meer uit de Beetaloo Subbasin.",
+      "src_hash": "253474a5bf89"
+    },
+    "nt.other.lib.2": {
+      "text": "De CLP-regering verlaagde de leeftijd van strafrechtelijke verantwoordelijkheid naar 10 jaar, voerde opnieuw spuugkappen in jeugddetentie in en breidde verplichte minimumstraffen uit. Ook introduceerde zij hervormingen van de voorlopige invrijheidstelling onder de naam \"Declan's Law\".",
+      "src_hash": "9d68151f3ce2"
+    },
+    "nt.other.lab.1": {
+      "text": "De Labor-fractie groeide van 4 naar 6 parlementsleden via twee tussentijdse verkiezingen in 2026, in Nightcliff (7 maart) en Mulka (september).",
+      "src_hash": "e8d96a16abc3"
+    },
+    "nt.other.grn.1": {
+      "text": "Het platform noemt verdrag en waarheidsvertelling en een plan \"Healthy Country, Thriving Nature\". De Greens verloren hun enige zetel, Nightcliff, aan Labor bij de tussentijdse verkiezing van 7 maart 2026.",
+      "src_hash": "724a5cb1dc93"
+    },
+    "nt.other.on.1": {
+      "text": "Het federale plan van One Nation zou de immigratie over drie jaar met 750.000 plaatsen verminderen, vooral van houders van tijdelijke visa en niet-burgers die hun visum overschrijden. Pauline Hanson zegt dat de netto migratie over de drie jaar netto-negatief zou zijn, met daarna een plafond van 130.000 per jaar.",
+      "src_hash": "a493a91387e8"
+    },
+    "nt.other.on.2": {
+      "text": "Het federale plan zou het aantal plaatsen voor internationale studenten terugbrengen van 590.000 naar 350.000, en visa voor gezinnen van geschoolde migranten zouden naar nul worden teruggebracht. Seizoensarbeidsprogramma's, waaronder working holiday makers en de PALM-regeling, zouden behouden blijven.",
+      "src_hash": "9dee1c380922"
+    },
+    "nt.other.on.3": {
+      "text": "Het federale One Nation-beleid zou visumoverschrijders drie maanden geven om te vertrekken, anders volgt een levenslang verbod. Het zou ook migratie uit landen met de classificatie \"do not travel\" pauzeren en door de belastingbetaler gefinancierde rechtsbijstand voor visumberoepen beëindigen.",
+      "src_hash": "639260040c32"
+    },
+    "nt.polls.1": {
+      "text": "In de geraadpleegde bronnen is geen opiniepeiling over de intentie om te stemmen in het Northern Territory gevonden sinds de verkiezingen van augustus 2024.",
+      "src_hash": "f04ba7ec0fed"
+    },
+    "nt.polls.2": {
+      "text": "Tussentijdse verkiezing in Nightcliff, 7 maart 2026, nadat Greens-parlementslid Kat McNamara om gezondheidsredenen ontslag had genomen: Labor-kandidaat Ed Smelt won met 28,6% van de eerstevoorkeurstemmen en 51,6% na verdeling van de voorkeurstemmen, tegen de eerstevoorkeurstemmen van de Greens-leider Suki Dorras-Walker, die 33,9% behaalde. Labor veroverde de zetel van de Greens.",
+      "src_hash": "b23d92363858"
+    },
+    "nt.polls.3": {
+      "text": "Tussentijdse verkiezing in Mulka, september 2026, nadat onafhankelijke Yingiya Mark Guyula ontslag had genomen: Labor-kandidaat Yiwarr McGrath won met ongeveer 77% van de stemmen tegen een onafhankelijke kandidaat. De CLP stelde geen kandidaat. De opkomst was 38,0%.",
+      "src_hash": "200ab96100fa"
+    },
+    "nt.polls.4": {
+      "text": "Zetels in de Wetgevende Vergadering met 25 zetels: CLP 17, Labor 6, onafhankelijken 2, Greens 0, One Nation 0.",
+      "src_hash": "728e162839e2"
+    }
+  }
+}

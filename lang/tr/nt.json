@@ -1,0 +1,226 @@
+{
+  "strings": {
+    "title": {
+      "text": "Kuzey Bölgesi Seçimi 2028: Parti Politikaları Karşılaştırması",
+      "src_hash": "77deb0f4d134"
+    },
+    "sub": {
+      "text": "Country Liberals, Labor, Greens, One Nation. Her partinin Ağustos 2024 seçiminden bu yana yaptığı veya önerdiği işler. Her madde numaralı bir kaynağa dayanır; “bulunamadı”, okunan kaynakların bunu belirtmediği anlamına gelir. Son güncelleme: 15 Ara 2026.",
+      "src_hash": "5d5e03abbbb1"
+    },
+    "notice": {
+      "text": "Country Liberal Party, 24 Ağustos 2024 seçiminden bu yana Bölge'yi yönetmektedir. Bu partinin maddeleri hükümet kararları ve Bütçe tedbirleridir; diğer partilerin maddeleri ise önerilerdir ve bir sonraki seçimden önce değişebilir. Greens maddelerinin bazıları 2024 kampanyasından kalmadır ve seçimden önce söylenmiş olarak işaretlenmiştir. Territory Labor okunabilir nitelikte az politika açıkladı; One Nation'ın web sitesi otomatik erişimi reddetti. Bu nedenle bu sütunlar büyük ölçüde boştur.",
+      "src_hash": "f4f9828ba051"
+    },
+    "cdLabel": {
+      "text": "Seçim gününe geri sayım, Cumartesi 26 Ağustos 2028 (08:00 ACST, varsayılan tarih)",
+      "src_hash": "4c31f8059ab6"
+    },
+    "termLine": {
+      "text": "Dönem: 24 Ağustos 2024 ile 26 Ağustos 2028 arası (varsayılan). Sürenin %{p}'si geçti.",
+      "src_hash": "2a359bfc5322"
+    },
+    "polled": {
+      "text": "Seçim günü geldi ya da geçti. Sonuçlar için Kuzey Bölgesi Seçim Komisyonu'nu kontrol edin.",
+      "src_hash": "a76156d06f2b"
+    },
+    "noteB": {
+      "text": "Bütçe rakamları Grant Thornton'ın özetinden ve Mirage News'in yeniden paylaştığı bir hükümet açıklamasından alınmıştır, çünkü Bütçe belgeleri otomatik erişime izin vermemiştir. Maliyet veya etkilere ilişkin ifadeler o partinin iddiası olarak gösterilmektedir. Yeşiller'in 2026 tarihli platform sayfası tarihsizdir ve somut ayrıntıları azdır. Kuzey Bölgesi için bir oy niyeti anketi bulunamamıştır; bunun yerine ara seçim sonuçları gösterilmektedir.",
+      "src_hash": "6a0eddce3eec"
+    },
+    "pn_lab": {
+      "text": "Bölge İşçi Partisi",
+      "src_hash": "cf4af664491c"
+    },
+    "pn_lib": {
+      "text": "Country Liberal Party",
+      "src_hash": "0c119a63f902"
+    },
+    "pn_grn": {
+      "text": "NT Greens",
+      "src_hash": "7a079d6011b8"
+    },
+    "pn_on": {
+      "text": "One Nation (Northern Territory)",
+      "src_hash": "8667a24268ef"
+    },
+    "pd_lab": {
+      "text": "Muhalefet. Lider Selena Uibo; genel başkan yardımcısı Ed Smelt",
+      "src_hash": "c15d8f3e4dc8"
+    },
+    "pd_lib": {
+      "text": "Ağustos 2024'ten beri iktidarda. Başbakan (Chief Minister) Lia Finocchiaro",
+      "src_hash": "d80022579f29"
+    },
+    "pd_grn": {
+      "text": "7 Mart 2026 Nightcliff ara seçiminden beri Meclis'te sandalyesi yok",
+      "src_hash": "5bebcd06995a"
+    },
+    "pd_on": {
+      "text": "Meclis'te sandalyesi yok",
+      "src_hash": "54777f27915d"
+    },
+    "ctx": {
+      "text": "Northern Territory'deki son eyalet seçimi 24 Ağustos 2024 tarihinde yapıldı{1}. Seçimler, bir önceki seçimden sonraki dördüncü yılın Ağustos ayındaki dördüncü Cumartesi günü yapılır; bu nedenle bir sonrakinin 26 Ağustos 2028 tarihinde yapılması beklenmektedir{2}. Bu tarih varsayımsaldır, resmen açıklanmamıştır; Northern Territory Electoral Commission sitesinden doğrulayın.",
+      "src_hash": "813bebf3440c"
+    }
+  },
+  "bullets": {
+    "nt.energy.lib.1": {
+      "text": "CLP-hükûmetinin İklim Dayanıklılık Planı, ilk eylem olarak \"Beetaloo Alt Havzası'ndan elde edilenler dahil düşük emisyonlu enerji üretiminin\" hızlandırılmasını sıralıyor. Başbakan Lia Finocchiaro, Santos'un Beetaloo Havzası'nda 12 kuyu açma planını da onayladı.",
+      "src_hash": "c5f077cc6390"
+    },
+    "nt.energy.lib.2": {
+      "text": "CLP hükûmeti, Labor'un yasayla belirlediği yüzde 50 yenilenebilir enerji hedefini Mart 2025'te kaldırdı. Ayrıca CLP'nin 2024 seçimlerinden önce taahhüt ettiği, 2030 için yüzde 43 emisyon azaltım hedefinin \"mevcut hükûmet politikası olmadığını\" söyledi. Çevre Bakanı, 2050'ye kadar net sıfır taahhüdünün değişmediğini belirtti.",
+      "src_hash": "9e4f81da97cf"
+    },
+    "nt.energy.lib.3": {
+      "text": "CLP hükûmeti, Labor'un belirli büyük emisyon kaynaklarından sera gazı azaltım planları geliştirmelerini isteyen politikasını kaldırdı. \"Ekonomik öneme sahip\" projeleri hızlandırmak amacıyla 32 bölge yasasını geçersiz kılma yetkisine sahip bir Bölge Koordinatörü görevi oluşturdu.",
+      "src_hash": "f9b4ca8554c1"
+    },
+    "nt.energy.lab.1": {
+      "text": "Okunan kaynaklarda, Ağustos 2024 seçiminden bu yana Bölge Labor'unun açıkladığı herhangi bir enerji politikasına rastlanmadı.",
+      "src_hash": "2e7eb9f61f93"
+    },
+    "nt.energy.grn.1": {
+      "text": "Fracking'i yasaklamak, Middle Arm bölgesini durdurmak ve bunun için ayrılan 1,5 milyar dolarlık ödeneği yenilenebilir enerjiye yönlendirmek; Darwin-Katherine şebekesi için 150 MW / 600 MWh'lik bir batarya kurmak (Ağustos 2024 seçim kampanyası).",
+      "src_hash": "631b437b859e"
+    },
+    "nt.energy.grn.2": {
+      "text": "Tüm kamu konutlarına güneş paneli, yalıtım ve klima kurmak; mevcut güneş paneli müşterilerine kWh başına 26 sent olan besleme tarifesini 2028'e kadar korumak (Ağustos 2024 seçim kampanyası).",
+      "src_hash": "e71636d9b418"
+    },
+    "nt.energy.on.1": {
+      "text": "Hiçbir One Nation Northern Territory politikası okunamadı: partinin web sitesi otomatik erişimi reddetti ve partinin Bölge Meclisi'nde hiç koltuğu yok.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.housing.lib.1": {
+      "text": "CLP hükümetinin yeni kamu konutu politikası, kiracıların altı ceza puanında tahliye edilebildiği kırmızı kart sistemini, üç uyarı sistemiyle değiştiriyor. Küçük toplum dışı davranış ihlalleri bir uyarı, orta düzeydeki ihlaller iki uyarı, ciddi ihlaller üç uyarı gerektiriyor; mevcut ceza puanları ise birebir uyarıya dönüştürülüyor.",
+      "src_hash": "9de0691ec7e2"
+    },
+    "nt.housing.lab.1": {
+      "text": "Okunan kaynaklarda Territory Labor'ın konut politikasına dair bir bilgi bulunamadı.",
+      "src_hash": "4f4d3295b92c"
+    },
+    "nt.housing.grn.1": {
+      "text": "2026 platformu \"Konut bir insan hakkıdır\" diyor ve bir konut ve evsizlik planına bağlantı veriyor. Sayfa herhangi bir ayrıntı vermiyor.",
+      "src_hash": "9079199cbc4a"
+    },
+    "nt.housing.on.1": {
+      "text": "One Nation Northern Territory'nin politikası okunamadı: partinin web sitesi otomatik erişimi engelledi ve Territory'de hiçbir koltuğu yok.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.transport.lib.1": {
+      "text": "2026-27 Bütçesi, afetten etkilenen bölgeler için 130 milyon dolarlık bir paket içeriyor: 100 milyon dolarlık bir Sel Kurtarma Fonu ve 30,5 milyon dolarlık bir Yol Onarım Paketi. Grant Thornton ayrıca 2,7 milyar dolarlık bir altyapı programı içinde yol altyapısı için 60 milyon dolar bildiriyor.",
+      "src_hash": "26a1e8e7862e"
+    },
+    "nt.transport.lab.1": {
+      "text": "Okuduğumuz kaynaklarda Northern Territory Labor'ın ulaşım politikasına rastlanmadı.",
+      "src_hash": "6fd39cf3821d"
+    },
+    "nt.transport.grn.1": {
+      "text": "Okuduğumuz kaynaklarda NT Greens'in ulaşım politikasına rastlanmadı.",
+      "src_hash": "127e87b7f575"
+    },
+    "nt.transport.on.1": {
+      "text": "Hiçbir One Nation Northern Territory politikası okunmadı: partinin web sitesi otomatik erişimi reddetti ve Bölge'de hiçbir koltuğu yok.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.budget.lib.1": {
+      "text": "CLP hükümetinin 2026-27 bütçesi, kamu düzeni ve güvenliğine rekor 1,7 milyar $ ayırıyor; bunun içinde NT Police için 654 milyon $ ve Corrections için 524 milyon $ yer alıyor. Ayrıca Katherine ve Darwin'deki çalışma kampları için 250 milyon $, Darwin'de yeni cezaevlerinin tasarımı için 15 milyon $ ve 212 polis kamu güvenliği görevlisi için dört yıl boyunca 48 milyon $ ayrılıyor.",
+      "src_hash": "14fd856bf54c"
+    },
+    "nt.budget.lib.2": {
+      "text": "Bütçe, 2026-27 yılında 12,55 milyar dolarlık net borç öngörüyor; kişi başına düşen net borç 57.500 dolardan 61.800 dolara yükseliyor. Ayrıca 2026-27'de 42,0 milyon dolarlık işletme açığı tahmin ediyor; 2027-28'den itibaren fazla verilmesi bekleniyor.",
+      "src_hash": "1bef418aed6a"
+    },
+    "nt.budget.lab.1": {
+      "text": "Muhalefet Lideri Selena Uibo'nun Mayıs 2025 Bütçesine yanıtında, net borcun 10,55 milyar dolar olduğu ve 2028-29'a kadar neredeyse 14 milyar dolara yükseleceği belirtildi.",
+      "src_hash": "56f7ba7b6c21"
+    },
+    "nt.budget.grn.1": {
+      "text": "Okunan kaynaklarda NT Yeşiller'in 2026 Bütçesine ilişkin bir politika bulunamadı.",
+      "src_hash": "b511ab00f909"
+    },
+    "nt.budget.on.1": {
+      "text": "Hiçbir One Nation Northern Territory politikası okunamadı: partinin web sitesi otomatik erişimi reddetti ve Bölge'de hiçbir koltuğu yok.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.services.lib.1": {
+      "text": "CLP hükümetinin 2026-27 Kuzey Bölgesi bütçesi sağlığa 2,62 milyar dolar ayırıyor; bunun içinde Royal Darwin Hastanesi için yeni, 32 yataklı çok amaçlı modüler bir servis için yılda 18,3 milyon dolar ve kara ambulans hizmetlerini genişletmek için yılda 10 milyon dolar yer alıyor. Bütçe ayrıca yollar dahil altyapı için rekor düzeyde 2,7 milyar dolar ayırıyor.",
+      "src_hash": "1bc961b6cf21"
+    },
+    "nt.services.lib.2": {
+      "text": "2026-27 bütçesi, hukuk ve düzen için rekor düzeyde 1,7 milyar dolar içeriyor: Kuzey Bölgesi Polisi için 654 milyon dolar, Islahevleri için 524 milyon dolar ve adalet hizmetleri için 250 milyon dolar. Ayrıca 212 yeni polis kamu güvenliği görevlisi için dört yıl boyunca 48 milyon dolar ve Darwin'de yeni cezaevlerinin tasarımı için 15 milyon dolar sağlanıyor.",
+      "src_hash": "d4ebf940c8ff"
+    },
+    "nt.services.lib.3": {
+      "text": "2026-27 bütçesi, ruh sağlığı finansmanını 135 milyon dolardan 130 milyon dolara ve aile içi, aile ve cinsel şiddet hizmetlerinin finansmanını 71 milyon dolardan 63 milyon dolara düşürüyor. Ayrıca Aborijin kasabası kampları ve yerli topluluk bölgeleri (homelands) için finansmanı yaklaşık 5 milyon dolar kesiyor.",
+      "src_hash": "9ce3751cc73b"
+    },
+    "nt.services.lab.1": {
+      "text": "Federal İşçi Partisi hükümeti, Charles Darwin Üniversitesi tıp fakültesine 24,6 milyon dolar yatırım yaptığını belirtiyor; fakülte Şubat ayında, yılda 40 başlayan öğrenciyle ilk dönemine başlayacak. Hükümet, 2030 yılına kadar okulda aynı anda 200 yerli tıp öğrencisi bulunacağını söylüyor.",
+      "src_hash": "d03bb74c755d"
+    },
+    "nt.services.lab.2": {
+      "text": "Federal İşçi Hükümeti, Palmerston'da en az 120 yataklı yeni bir yaşlı bakım tesisi inşa edip işletmek üzere Ozcare'i tercih edilen sağlayıcı olarak belirlediğini söylüyor. Arazi Toprak Hükümeti tarafından sağlanacak.",
+      "src_hash": "618be4123f55"
+    },
+    "nt.services.lab.3": {
+      "text": "Federal İşçi Hükümeti, Kuzey Toprakları'nda şimdiden sekiz Medicare Acil Bakım Kliniği hizmet verdiğini ve Darwin'de bir tane daha yolda olduğunu söylüyor. Hükümete göre klinikler 100.000'den fazla ziyaret kaydetmiş.",
+      "src_hash": "0430e458d1e1"
+    },
+    "nt.services.grn.1": {
+      "text": "2026 platformu, ambulans hizmetlerini özelleştirmeden geri alma planına ve eksiklikleri gidermeye yönelik bir çocuk bakımı planına değiniyor; önümüzdeki mücadeleler arasında \"çocukların kilitlenmesi\"ni sayıyor, ancak gençlik adalet sistemine ilişkin somut bir ayrıntı yok.",
+      "src_hash": "9060dd74c572"
+    },
+    "nt.services.on.1": {
+      "text": "One Nation Kuzey Toprakları politikası okunamadı: partinin web sitesi otomatik erişimi engelledi ve Toprak Meclisi'nde hiç koltuğu yok.",
+      "src_hash": "488d0045e8f2"
+    },
+    "nt.other.lib.1": {
+      "text": "CLP hükümeti, toplulukların petrol projesi ve su lisansı kararlarına itiraz etmesine olanak tanıyan esasa ilişkin inceleme sürecini kaldırdı. 2025'te, \"ekonomik öneme\" sahip gelişmeleri hızlandırmak için 32 bölge yasasını geçersiz kılma yetkisine sahip bir bölge koordinatörü görevi oluşturdu. İklim Dayanıklılık Planı, Beetaloo Alt Havzası'ndan elde edilenler dahil olmak üzere düşük emisyonlu enerji üretiminin hızlandırılmasını ilk eylem olarak listeliyor.",
+      "src_hash": "253474a5bf89"
+    },
+    "nt.other.lib.2": {
+      "text": "CLP hükümeti suç sorumluluk yaşını 10'a indirdi, gençlik tutukevlerinde tükürük maskelerini (spit hoods) yeniden getirdi ve zorunlu cezaların kapsamını genişletti. Ayrıca \"Declan Yasası\" adlı kefalet reformlarını tanıttı.",
+      "src_hash": "9d68151f3ce2"
+    },
+    "nt.other.lab.1": {
+      "text": "İşçi Partisi'nin meclis üyesi sayısı, 2026'daki iki ara seçim olan Nightcliff (7 Mart) ve Mulka (Eylül) sayesinde 4'ten 6'ya yükseldi.",
+      "src_hash": "e8d96a16abc3"
+    },
+    "nt.other.grn.1": {
+      "text": "Platform, Antlaşma ve hakikati ifşa etme (truth-telling) ile \"Sağlıklı Ülke, Gelişen Doğa\" planını listeliyor. Yeşiller, 7 Mart 2026 ara seçiminde tek koltuğu olan Nightcliff'i İşçi Partisi'ne kaybetti.",
+      "src_hash": "724a5cb1dc93"
+    },
+    "nt.other.on.1": {
+      "text": "Tek Ulusun federal planı, özellikle geçici vize sahipleri ve vizesinin süresini aşan vatandaş olmayanlar arasından, üç yıl içinde 750.000 kişilik göç kotasını azaltacak. Pauline Hanson, üç yıl boyunca net denizaşırı göçün negatif olacağını ve bundan sonra yılda 130.000 ile sınırlandırılacağını söylüyor.",
+      "src_hash": "a493a91387e8"
+    },
+    "nt.other.on.2": {
+      "text": "Federal plan, uluslararası öğrenci kontenjanını 590.000'den 350.000'e düşürecek ve nitelikli göçmenlerin aileleri için verilen vizeler sıfıra indirilecek. Tatil yaparken çalışan gençler (working holiday makers) ve PALM programı dahil olmak üzere mevsimlik işçi programları korunacak.",
+      "src_hash": "9dee1c380922"
+    },
+    "nt.other.on.3": {
+      "text": "Tek Ulusun federal politikasına göre, vizesinin süresini aşan kişilere ülkeden ayrılmaları için üç ay süre verilecek, aksi takdirde ömür boyu yasak uygulanacak. Ayrıca \"seyahat etmeyin\" olarak derecelendirilen ülkelerden göç durdurulacak ve vize itirazlarında devlet tarafından finanse edilen ücretsiz hukuki yardım sona erdirilecek.",
+      "src_hash": "639260040c32"
+    },
+    "nt.polls.1": {
+      "text": "Okunan kaynaklarda Ağustos 2024 seçiminden bu yana Kuzey Toprakları'na ilişkin herhangi bir oy verme niyeti anketi bulunamadı.",
+      "src_hash": "f04ba7ec0fed"
+    },
+    "nt.polls.2": {
+      "text": "7 Mart 2026'da yapılan Nightcliff ara seçimi: Yeşiller Partisi milletvekili Kat McNamara sağlık nedenleriyle istifa ettikten sonra, İşçi Partisi'nden Ed Smelt kazandı. Smelt, ilk tercihlerin %28,6'sını ve tercihler dağıtıldıktan sonra %51,6'sını alırken, ilk tercihlerde %33,9 oy alan Yeşiller'in adayı Suki Dorras-Walker'ın karşısında yer aldı. İşçi Partisi bu koltuğu Yeşiller'den aldı.",
+      "src_hash": "b23d92363858"
+    },
+    "nt.polls.3": {
+      "text": "Eylül 2026'da yapılan Mulka ara seçimi: Bağımsız milletvekili Yingiya Mark Guyula istifa ettikten sonra, İşçi Partisi'nden Yiwarr McGrath bir bağımsız adaya karşı yaklaşık %77 oyla kazandı. CLP aday göstermedi. Katılım oranı %38,0 oldu.",
+      "src_hash": "200ab96100fa"
+    },
+    "nt.polls.4": {
+      "text": "25 koltuklu Yasama Meclisi'ndeki sandalye dağılımı: CLP 17, İşçi Partisi 6, bağımsızlar 2, Yeşiller 0, One Nation 0.",
+      "src_hash": "728e162839e2"
+    }
+  }
+}
