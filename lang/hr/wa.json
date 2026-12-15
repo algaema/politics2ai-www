@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Izbori u Zapadnoj Australiji 2029.: usporedba stranačkih politika",
+      "src_hash": "ce31a4680159"
+    },
+    "sub": {
+      "text": "Laburisti, Liberali, One Nation, Zeleni. Što je svaka stranka učinila ili predložila od izbora u ožujku 2025. Svaka tvrdnja ima numerirani izvor; „nije pronađeno” znači da pročitani izvori to ne navode. Posljednje ažuriranje: 15. prosinca 2026.",
+      "src_hash": "f0e31f8c4629"
+    },
+    "notice": {
+      "text": "Laburisti vladaju Zapadnom Australijom od izbora u ožujku 2025. Njihovi unosi odnose se na odluke vlade i mjere iz proračuna; unosi ostalih stranaka su prijedlozi i mogu se promijeniti prije sljedećih izbora. Nationals WA (6 mandata) i nezavisni kandidati nisu obuhvaćeni. Službena web-stranica stranke One Nation u WA odbila je automatizirani pristup, a Liberali i Zeleni imali su malo čitljivih politika, pa su ti stupci oskudni.",
+      "src_hash": "3659cc975bf0"
+    },
+    "cdLabel": {
+      "text": "Odbrojavanje do dana glasovanja, subota 10. ožujka 2029. (8:00 ujutro po AWST-u, pretpostavljeni datum)",
+      "src_hash": "b959be53a1a2"
+    },
+    "termLine": {
+      "text": "Mandat: 8. ožujka 2025. do 10. ožujka 2029. (pretpostavka). Proteklo {p}%.",
+      "src_hash": "81314ca49430"
+    },
+    "polled": {
+      "text": "Dan izbora je nastupio ili je prošao. Rezultate provjerite na stranici Izborne komisije Zapadne Australije.",
+      "src_hash": "c7cc50564e74"
+    },
+    "noteB": {
+      "text": "Brojke o proračunu su vlastite tvrdnje Vlade iz njezinih priopćenja za medije. Tvrdnje o troškovima ili učincima prikazane su kao tvrdnje te stranke. Broj mjesta izveden je iz stranice o izborima i stranice o dopunskim izborima te nije potvrđen prema popisu zastupnika parlamenta. Pronađeno je samo jedno državno istraživanje javnog mnijenja nakon izbora, od DemosAU.",
+      "src_hash": "6c409bb897eb"
+    },
+    "pn_lab": {
+      "text": "WA Labor",
+      "src_hash": "d5207a9832be"
+    },
+    "pn_lib": {
+      "text": "WA Liberal Party",
+      "src_hash": "99c14538b9b9"
+    },
+    "pn_grn": {
+      "text": "WA Greens",
+      "src_hash": "af853be3b690"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (WA)",
+      "src_hash": "f4362e0b55e3"
+    },
+    "pd_lab": {
+      "text": "U vlasti. Premijer Roger Cook",
+      "src_hash": "e8be199ef3f5"
+    },
+    "pd_lib": {
+      "text": "Oporba. Vođa Basil Zempilas",
+      "src_hash": "713d9839e682"
+    },
+    "pd_grn": {
+      "text": "Nema mjesta u Zakonodavnoj skupštini",
+      "src_hash": "4a43efeb8b97"
+    },
+    "pd_on": {
+      "text": "1 mjesto u Zakonodavnoj skupštini, osvojeno na dopunskim izborima u Secret Harboru 29. kolovoza 2026.",
+      "src_hash": "1c125200b4be"
+    },
+    "ctx": {
+      "text": "Posljednji izbori u Zapadnoj Australiji održani su 8. ožujka 2025.{1}. Zapadna Australija ima fiksne četverogodišnje mandate, a izbori se održavaju druge subote u ožujku, pa se sljedeći očekuje 10. ožujka 2029.{2}. Taj datum je pretpostavljen, a ne objavljen; provjerite ga na stranici Western Australian Electoral Commission.",
+      "src_hash": "53c9bf568fe1"
+    }
+  },
+  "bullets": {
+    "wa.energy.lab.1": {
+      "text": "Proračun za 2026.-27. (7. svibnja 2026.) uključuje 2,6 milijardi dolara za projekte vode i energije, među kojima su Kalgoorlie Vanadium Battery, pilot-projekti zelenog željeza i čelika te program Made in WA Energy Affordability Investment Program.",
+      "src_hash": "0b3334ad4ab9"
+    },
+    "wa.energy.lab.2": {
+      "text": "Proračun uključuje 647 milijuna dolara za Westport, od čega 529 milijuna dolara za modernizaciju Anketell Roada, te 973 milijuna dolara za mrežu Western Powera radi proširenja kapaciteta na jugu.",
+      "src_hash": "d00c1a616d5e"
+    },
+    "wa.energy.lab.3": {
+      "text": "51 milijun dolara za olakšice pri računima za energiju: Energy Assistance Payment, Dependent Child Rebate, Air Conditioning Allowance i Energy Ahead.",
+      "src_hash": "c17b6fe1f3b0"
+    },
+    "wa.energy.lib.1": {
+      "text": "Energetski glasnogovornik WA Liberala Steve Thomas kaže da politika stranke dopušta produljenje vijeka postojećih ugljenih elektrana \"gdje je to nužno i gdje je moguće\", sve dok obnovljivi izvori potpomognuti proizvodnjom na plin i pohranom ne mogu zadovoljiti potrebe države.",
+      "src_hash": "af103aa49ca5"
+    },
+    "wa.energy.lib.2": {
+      "text": "Thomas kaže da je državna laburistička vlada preuzela dijelove energetske politike liberala s izbora 2025. godine. Ističe da se vlada priprema dodati 300 megavata proizvodnje iz plina te da je odustala od zatvaranja državnih termoelektrana na ugljen u rujnu 2029. godine.",
+      "src_hash": "094437eabad2"
+    },
+    "wa.energy.lib.3": {
+      "text": "Thomas kaže da vlada kasni pet do deset godina za vlastitim planom obnovljivih izvora energije te da će odgađanje plana Whole of System Plan dodatno povećati to kašnjenje. Kaže da su liberali predani čišćoj energetskoj tranziciji po trošku koji si potrošači mogu priuštiti.",
+      "src_hash": "b8646f3fb864"
+    },
+    "wa.energy.on.1": {
+      "text": "Savezna stranka One Nation kaže da bi Australija trebala istupiti iz Pariškog sporazuma i okončati cilj neto nule. Vođa stranke Pauline Hanson također je rekla da bi ukinula savezno ministarstvo za klimatske promjene.",
+      "src_hash": "2ab8b38208bd"
+    },
+    "wa.energy.on.2": {
+      "text": "Savezna energetska politika stranke One Nation o plinu kaže da bi stranka \"poticala veću proizvodnju plina i nafte\" te osnovala nacionalni fond bogatstva. Hanson je predloženu shemu rezerviranja 20 posto plina, koju predlaže savezna vlada, nazvala \"neustavnom\" i najavila moguću tužbu pred Visokim sudom.",
+      "src_hash": "c78e2e537263"
+    },
+    "wa.energy.on.3": {
+      "text": "Federalna stranka One Nation predlaže nuklearnu i hidroenergiju uz ugljen. Hanson kaže da bi se nuklearne elektrane mogle izgraditi za oko 6,5 milijardi $ svaka, na postojećim lokacijama termoelektrana na ugljen, koristeći njihove dalekovode.",
+      "src_hash": "986668c0aa73"
+    },
+    "wa.energy.grn.1": {
+      "text": "Uvodnik Zelenih iz lipnja 2026. tvrdi da UPP nije pravo prijelazno gorivo, pozivajući se na podatke o emisijama tijekom cijelog životnog ciklusa.",
+      "src_hash": "3c059a08b5b4"
+    },
+    "wa.housing.lab.1": {
+      "text": "Proračun za 2026.–27. dodaje 4,7 milijardi $ za stanovanje, čime novo ulaganje u stanovanje od 2021. iznosi 10,8 milijardi $.",
+      "src_hash": "e852ce144ac2"
+    },
+    "wa.housing.lab.2": {
+      "text": "Socijalnom i pristupačnom stanovanju dodatno se daje 1,5 milijardi $, a 375 milijuna $ financira 500 domova s zajedničkim udjelom vlasništva. Porezni paket od 297 milijuna $, uključujući olakšicu za porez na promet nekretnina, trebao bi pomoći oko 6.000 kupaca prvog doma godišnje.",
+      "src_hash": "3f3e5eb31e69"
+    },
+    "wa.housing.lib.1": {
+      "text": "Federalna koalicija predlaže Fond za stambenu infrastrukturu vrijedan 5 milijardi dolara kako bi se otključalo do 400.000 domova, uz najmanje 1,5 milijardi dolara rezerviranih za regionalnu, ruralnu i udaljenu Australiju. Također predlaže ograničavanje migracija na broj završenih stambenih jedinica te rezerviranje sheme depozita od 5 posto isključivo za australske državljane.",
+      "src_hash": "a7bada8c18f2"
+    },
+    "wa.housing.on.1": {
+      "text": "Izvori ne navode nikakvu stambenu politiku stranke One Nation specifičnu za Zapadnu Australiju. Federalna platforma stranke One Nation predviđa da strani vlasnici domova u Australiji imaju dvije godine da prodaju svoju imovinu ili da im je vlada oduzme.",
+      "src_hash": "678274212e19"
+    },
+    "wa.housing.on.2": {
+      "text": "Barnaby Joyce je u početku rekao da bi i stalni rezidenti koji nisu državljani morali prodati imovinu. Kasnije je rekao da se politika ne odnosi na stalne rezidente, a Hanson je potvrdila da se mjere na njih neće odnositi.",
+      "src_hash": "9de01fa71a7b"
+    },
+    "wa.housing.grn.1": {
+      "text": "Prije izbora (veljača 2025.) Zeleni su predložili trajno ograničenje rasta najamnina na razinu inflacije (CPI) plus 10 %, po uzoru na Australski glavni teritorij (ACT), te dvogodišnje zamrzavanje najamnina.",
+      "src_hash": "f6fb6f509672"
+    },
+    "wa.transport.lab.1": {
+      "text": "Proračun za 2026./27. uključuje 33,7 milijuna dolara za trajno uvođenje besplatnog javnog prijevoza nedjeljom, 36,4 milijuna dolara za besplatan javni prijevoz za učenike i 6 milijuna dolara za regionalnu shemu ograničenja cijena zračnih karata.",
+      "src_hash": "df4cdeb33d20"
+    },
+    "wa.transport.lab.2": {
+      "text": "Također uključuje isplatu potpore za gorivo od 100 dolara, koja košta 198 milijuna dolara, te tromjesečno smanjenje trošarine na gorivo od 32 centa po litri, koje košta 33,1 milijun dolara.",
+      "src_hash": "6d247b85c462"
+    },
+    "wa.transport.lib.1": {
+      "text": "Liberalna stranka Zapadne Australije kaže da bi liberalna vlada na čelu s Basilom Zempilasom izgradila stanicu Karnup na liniji Mandurah. Za to bi osigurala 90 milijuna dolara, a izgradnja bi počela 2029. godine.",
+      "src_hash": "12e7e0784450"
+    },
+    "wa.transport.lib.2": {
+      "text": "Liberalci kažu da je iznos od 90 milijuna dolara utemeljen na javno dostupnim informacijama i usporedivim projektima, uključujući stanicu Lakelands, koja je dovršena 2023. za oko 72 milijuna dolara. Kažu da bi se konačni trošak precizirao kroz detaljno projektiranje, nabavu i razvoj projekta.",
+      "src_hash": "d58844f86236"
+    },
+    "wa.transport.on.1": {
+      "text": "Federalna vođa stranke One Nation Pauline Hanson podržala je dovršetak željezničke pruge Inland Rail, a zatim i njezino produženje do Gladstonea. Podržala je i oživljavanje projekta Bradfield, kojim bi se otpadne vode sjevernog Queenslanda iz vlažnog razdoblja preusmjerile u slivno područje Murray-Darling. Izvori ne navode nikakvu politiku stranke One Nation o prometu specifičnu za Zapadnu Australiju.",
+      "src_hash": "1fbb3c9eca16"
+    },
+    "wa.transport.grn.1": {
+      "text": "U pročitanim izvorima nije pronađena politika stranke Greens o prometu u Zapadnoj Australiji.",
+      "src_hash": "813078ec7cb3"
+    },
+    "wa.budget.lab.1": {
+      "text": "Proračun vlade Zapadne Australije za 2026.–27. predviđa operativni višak od 3,5 milijardi dolara u 2025.–26. i 2,4 milijarde dolara u 2026.–27., uz daljnje viškove u svakoj narednoj godini. Također uključuje infrastrukturni program vrijedan 44,3 milijarde dolara u razdoblju od četiri godine.",
+      "src_hash": "36c8dbbd672a"
+    },
+    "wa.budget.lab.2": {
+      "text": "Ključne nove inicijative uključuju 9,1 milijardu dolara za zdravstvo i mentalno zdravlje, 4,7 milijardi dolara za opskrbu stanovanjem i pristupačnost stanovanja, više od 1 milijarde dolara pomoći za troškove života te dodatnih 1,9 milijardi dolara za obrazovanje i osposobljavanje. Mjere za troškove života uključuju jednokratnu naknadu od 100 dolara, Fuel Support Payment, za sve stanovnike Zapadne Australije s važećom vozačkom dozvolom.",
+      "src_hash": "0804fcf1b13a"
+    },
+    "wa.budget.lib.1": {
+      "text": "WA Liberali tvrde da bi Liberalna nacionalna vlada podigla neoporezivi prag poreza na plaće s 1 milijun dolara na 1,5 milijuna dolara, čime bi, kako kažu, porez na plaće bio ukinut za 3.500 poduzeća, a olakšanje bi dobilo oko 14.500 poslodavaca. Tvrde da bi poduzeće s plaćama od 2 milijuna dolara vidjelo pad efektivne stope s 3,17 posto na 1,72 posto.",
+      "src_hash": "2fa795bf6ecb"
+    },
+    "wa.budget.lib.2": {
+      "text": "WA Liberali procjenjuju da bi reforma poreza na plaće koštala 300 milijuna dolara godišnje. Kažu da je to 85 milijuna dolara manje od dodatnog poreza na plaće koji je prikupljen od poduzeća u Zapadnoj Australiji u posljednjoj fiskalnoj godini.",
+      "src_hash": "fdcc8326205f"
+    },
+    "wa.budget.lib.3": {
+      "text": "WA Liberali kažu da su godišnji prihodi od poreza na plaće porasli s 3,3 milijarde dolara u 2017.–2018. na 6,2 milijarde dolara u posljednjoj fiskalnoj godini te da prag nije mijenjan od 2020.",
+      "src_hash": "70086d753f57"
+    },
+    "wa.budget.on.1": {
+      "text": "Hanson je rekla da bi savezna stranka One Nation \"ukinula Odjel za klimatske promjene, time uštedjevši 30 milijardi dolara\". Također je rekla da bi stranka uvela plinsku politiku prema kojoj bi vlada mogla preuzeti udio u domaćim projektima i koristiti prihode za otplatu duga.",
+      "src_hash": "2b0879c66ea4"
+    },
+    "wa.budget.on.2": {
+      "text": "Jedna analiza navodi da bi savezne politike One Nationa za troškove života mogle proračun koštati više od 90 milijardi dolara. Te politike uključuju prepolovljenje trošarina na gorivo na tri godine, ukidanje PDV-a (GST) na osiguranje i raspodjelu dohotka unutar obitelji, a analiza kaže da ekonomisti dovode u pitanje hoće li predložena smanjenja izdataka to pokriti.",
+      "src_hash": "6c07c845fbc4"
+    },
+    "wa.budget.grn.1": {
+      "text": "Zastupnici Zelenih rekli su da nisu zadovoljni proračunom Zapadne Australije, bez navođenja pojedinosti (uvodnik od 2. srpnja 2026.).",
+      "src_hash": "8a7e010e2172"
+    },
+    "wa.services.lab.1": {
+      "text": "Zdravstvo: proračun za 2026./27. uključuje 9,1 milijardu dolara za zdravstvo i mentalno zdravlje, uključujući 6,5 milijardi dolara za prve linije bolničkih usluga te 1,5 milijardi dolara za zdravstvenu infrastrukturu i Fond za izgradnju bolnica. Otprilike 900 dodatnih bolničkih kreveta uskoro počinje s radom.",
+      "src_hash": "51497fed2bcb"
+    },
+    "wa.services.lab.2": {
+      "text": "Obrazovanje: dodatnih 1,9 milijardi dolara za obrazovanje i osposobljavanje, 124 milijuna dolara za nastavak strukovnog obrazovanja (TAFE) s niskim ili bez školarine u 2027., te 90 milijuna dolara za treću isplatu pomoći studentima Zapadne Australije od 150 dolara po učeniku osnovne škole ili predškole i 250 dolara po srednjoškolcu.",
+      "src_hash": "e07d18fb1b8f"
+    },
+    "wa.services.lib.1": {
+      "text": "Zempilas je u lipnju 2026. obećao novu bolnicu u Yanchepu. Trošak nije naveden.",
+      "src_hash": "b5c073c08c47"
+    },
+    "wa.services.on.1": {
+      "text": "Savezna stranka One Nation predlaže kraljevsku komisiju o upravljanju bolesti COVID-19 od strane australskih vlada i protivi se obveznim cjepivima protiv COVID-19. Također želi „pregledati” 3 milijarde dolara lijekova odobrenih za program farmaceutskih naknada tijekom pandemije.",
+      "src_hash": "f17144feaf79"
+    },
+    "wa.services.on.2": {
+      "text": "Savezna stranka One Nation obećala je da će Australiju povući iz Svjetske zdravstvene organizacije i ukinuti Therapeutic Goods Administration, prenoseći njezine „ključne funkcije” u zdravstveno ministarstvo. Također je predložila dodavanje fotografije na osobne iskaznice Medicare.",
+      "src_hash": "a79d216d40ee"
+    },
+    "wa.services.grn.1": {
+      "text": "U pregledanim izvorima nije pronađena nijedna politika Zelenih Zapadne Australije u području zdravstva, obrazovanja ili pravosuđa.",
+      "src_hash": "6fbef2c28417"
+    },
+    "wa.other.lab.1": {
+      "text": "Strategija radne snage WA 2026.–2030. petogodišnji je plan Vlade savezne države za izgradnju radne snage za prioritetne industrije, uključujući stambeni sektor, infrastrukturu, čistu energiju, obranu i skrb. Sadrži pet prioriteta koji će se ostvarivati kroz 40 ciljanih mjera.",
+      "src_hash": "320122eeac1a"
+    },
+    "wa.other.lab.2": {
+      "text": "Program subvencija za vize u građevinarstvu (Construction Visa Subsidy Program) dodjeljuje bespovratna sredstva do 10.000 $ za troškove useljavanja, primjerice naknade agentima, vizne pristojbe i preseljenje. Tok za obrambenu industriju sada je dostupan u okviru Programa migracije uz državnu nominaciju (State Nominated Migration Program), isključivo putem puta vize podklase 190.",
+      "src_hash": "9b4c778db33b"
+    },
+    "wa.other.lib.1": {
+      "text": "Savezna koalicija, u koju spadaju liberali, navodi da bi neto useljavanje iz inozemstva smanjila na 100.000 godišnje u prve dvije godine, a zatim na oko 160.000 u četvrtoj godini. Također navodi da bi broj nositelja privremenih viza smanjila za oko 650.000 tijekom četiri godine. Izvori ne sadrže migracijsku politiku liberala na razini savezne države WA.",
+      "src_hash": "522bd7cf3a67"
+    },
+    "wa.other.lib.2": {
+      "text": "Savezna koalicija navodi da bi ukinula privremene vize za diplomante (Temporary Graduate Visas) i ograničila većinu sekundarnih prijava za studentske vize. Procjenjuje da bi paket imao proračunski učinak od oko 260 milijuna $ tijekom četiri godine i navodi da je surađivala s Parlamentarnim uredom za proračun (Parliamentary Budget Office).",
+      "src_hash": "7ef879ef8c1b"
+    },
+    "wa.other.on.1": {
+      "text": "Pauline Hanson je rekla da nije postignut nikakav dogovor s WA Liberalima o preferencijama za predstojeće državne dopunske izbore u Secret Harboru. Rekla je i da bi \"zasigurno\" željela surađivati s vođom oporbe u Zapadnoj Australiji Basilom Zempilasom, koji je rekao da je otvoren za suradnju s One Nationom.",
+      "src_hash": "84b97a419d02"
+    },
+    "wa.other.on.2": {
+      "text": "Savezni imigracijski plan One Nationa predviđa smanjenje za 750.000 nositelja privremenih viza i osoba koje ostaju dulje od dopuštenog roka u trogodišnjem razdoblju, zbog čega bi neto useljavanje iz inozemstva u tom razdoblju bilo negativno. Nakon toga primjenjivao bi se gornji prag neto useljavanja iz inozemstva od 130.000 godišnje.",
+      "src_hash": "e1dd05111d02"
+    },
+    "wa.other.on.3": {
+      "text": "Savezni One Nation također predlaže smanjenje godišnjeg prihvata izbjeglica s 20.000 mjesta na 2.000 i ukidanje roditeljskih viza. Hanson kaže da bi to tijekom desetljeća smanjilo izdatke za migraciju za 100 milijardi dolara, na temelju analize One Nationa podataka Trezora koju Ured parlamentarnog proračuna nije modelirao.",
+      "src_hash": "691235121db5"
+    },
+    "wa.other.grn.1": {
+      "text": "U pročitanim izvorima nije pronađena druga državna politika WA Zelenih.",
+      "src_hash": "8aced7fa9a69"
+    },
+    "wa.polls.1": {
+      "text": "DemosAU (objavljeno 27. kolovoza 2026., 658 ispitanika): Labor 33 %, One Nation 21 % (gore 3), Liberal 21 % (dolje 2), Zeleni 12 %, Nationals 4 %. Dvostranački preferirani ishod, prema prethodnim tokovima preferencija: Labor 54, koalicija 46. Preferirani premijer: Cook 46, Zempilas 32.",
+      "src_hash": "daa63b774140"
+    },
+    "wa.polls.2": {
+      "text": "Mjesta u Zakonodavnoj skupštini od 59 mjesta, izvedena iz stranica o izborima i dopunskim izborima: Labor 45, Liberal 6, Nationals 6, One Nation 1, nezavisni 1, Zeleni 0. Labor je osvojio 46 mjesta u ožujku 2025.; Paul Papalia je podnio ostavku, a One Nation je 29. kolovoza 2026. osvojio njegovo mjesto Secret Harbour; Jonathan Huston napustio je Liberale u lipnju 2026.",
+      "src_hash": "42ccb124b6a0"
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Palota a Australia i Sisifo 2029: Faatusatusaga o Faiga Faaupuga a Pati",
+      "src_hash": "ce31a4680159"
+    },
+    "sub": {
+      "text": "Labor, Liberal, One Nation, Greens. O mea na faia po o mea na fuafuaina e pati ta'itasi talu ai le palota o Mati 2025. O so'o se fa'amatalaga e i ai lona numera faavaega; \"e le o maua\" o lona uiga e le o taua i punaoa na faitauina. Na faafouina ia 15 Dec 2026.",
+      "src_hash": "f0e31f8c4629"
+    },
+    "notice": {
+      "text": "Labor o loo pule i Australia i Sisifo talu ai le palota o Mati 2025. O ana fa'amatalaga o ni faderal a le malo ma ni fuafuaga o le Tupe Faatau; o fa'amatalaga a isi pati o ni fuafuaga ma e mafai ona suia a'o le'i palota le isi. O le Nationals WA (6 nofoa) ma tagata tuto'atasi e le o aofia. Na teena e le upegatafa'ilagi a One Nation WA le fa'aulufaleina otometi, ma o le Liberal ma Greens e laiti lo latou fuafuaga e mafai ona faitauina, o lea e laiti ai nei koluma.",
+      "src_hash": "3659cc975bf0"
+    },
+    "cdLabel": {
+      "text": "Faitau aso i le aso palota, Aso Toonai 10 Mati 2029 (8:00 i le taeao AWST, aso ua manatu i ai)",
+      "src_hash": "b959be53a1a2"
+    },
+    "termLine": {
+      "text": "Vaitau: 8 Mati 2025 i le 10 Mati 2029 (ua fa'amanatuina). {p}% ua pau.",
+      "src_hash": "81314ca49430"
+    },
+    "polled": {
+      "text": "Ua oo mai pe ua mavae le aso palota. Va'ai i le Western Australian Electoral Commission mo taunuuga.",
+      "src_hash": "c7cc50564e74"
+    },
+    "noteB": {
+      "text": "O fa'atusatusaga o tupe o finauga a le Malo lava ia mai ana fa'amatalaga i le midia. O fa'amatalaga e uiga i tau po'o aafiaga ua fa'aalia o finauga a lena pati. O le numera o nofoa e fa'atupuina mai le itulau o palota ma le itulau o palota fa'apitoa, ae e le'i fa'amaonia i le lisi a le Palemene o sui. Na'o le tasi le fuafuaga a le setete ua mulimuli ane palota, mai le DemosAU, na maua.",
+      "src_hash": "6c409bb897eb"
+    },
+    "pn_lab": {
+      "text": "WA Labor",
+      "src_hash": "d5207a9832be"
+    },
+    "pn_lib": {
+      "text": "Pati Liberal o WA",
+      "src_hash": "99c14538b9b9"
+    },
+    "pn_grn": {
+      "text": "Pati Greens o WA",
+      "src_hash": "af853be3b690"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (WA)",
+      "src_hash": "f4362e0b55e3"
+    },
+    "pd_lab": {
+      "text": "I le malo. Palemia Roger Cook",
+      "src_hash": "e8be199ef3f5"
+    },
+    "pd_lib": {
+      "text": "Autipoti. Taitai o Basil Zempilas",
+      "src_hash": "713d9839e682"
+    },
+    "pd_grn": {
+      "text": "Leai se nofoa i le Legislative Assembly",
+      "src_hash": "4a43efeb8b97"
+    },
+    "pd_on": {
+      "text": "1 nofoa i le Legislative Assembly, na manumalo ai i le palota faʻapitoa i Secret Harbour i le 29 Aukuso 2026",
+      "src_hash": "1c125200b4be"
+    },
+    "ctx": {
+      "text": "O le palota mulimuli a Western Australia na faia i le 8 Mati 2025{1}. E fa tausaga le faʻatulagaina o le termi a Western Australia, ma palota i le Aso Sāturi lona lua o Mati, o lea e faʻamoemoeina ai le palota sosoo i le 10 Mati 2029{2}. O lenei aso ua faʻapitoa, ae le o se faʻasalalauga; faʻamautinoa i le upega tafaʻilagi a le Western Australian Electoral Commission.",
+      "src_hash": "53c9bf568fe1"
+    }
+  },
+  "bullets": {
+    "wa.energy.lab.1": {
+      "text": "Le Tuʻuga 2026-27 (7 Me 2026) e aofia ai $2.6 piliona mo galuega o vai ma eletise, e aofia ai le Kalgoorlie Vanadium Battery, galuega fa'ata'ita'i mo lanu u'amea ma maa e fa'aaogaina ai le malosi mama, ma le Made in WA Energy Affordability Investment Program.",
+      "src_hash": "0b3334ad4ab9"
+    },
+    "wa.energy.lab.2": {
+      "text": "E aofia ai i le Tuʻuga $647 miliona mo Westport, ma $529 miliona mo faʻafouga o Anketell Road, ma $973 miliona mo le neteuka a Western Power e faʻalauteleina ai le malosi i Saute.",
+      "src_hash": "d00c1a616d5e"
+    },
+    "wa.energy.lab.3": {
+      "text": "$51 miliona mo le fesoasoani i bili eletise: le Energy Assistance Payment, Dependent Child Rebate, Air Conditioning Allowance ma Energy Ahead.",
+      "src_hash": "c17b6fe1f3b0"
+    },
+    "wa.energy.lib.1": {
+      "text": "Steve Thomas, le failauga o le eletise a WA Liberal, fai mai e faʻatagaina e faiga faʻavae a le pati le faʻaauauina o le ola o mea gaosi eletise koale o loʻo iai, \"pe a manaʻomia ma pe a mafai\", seʻia oo ina mafai ai ona faʻafetaia manaʻoga o le setete e renewables na lagolagoina e gaosiga kasa ma teugaga.",
+      "src_hash": "af103aa49ca5"
+    },
+    "wa.energy.lib.2": {
+      "text": "Ua fai mai Thomas o le malo Lēpa a le setete ua faaaogaina nisi vaega o le faiga malamalama a le Liberal i le palota o le 2025. Ua ia taʻua lana sauniga e faaopoopo ai le 300 megawatts o gasi, ma lona suia ese mai le tapunia o fale eletise koale a le setete i le Setema 2029.",
+      "src_hash": "094437eabad2"
+    },
+    "wa.energy.lib.3": {
+      "text": "Ua fai mai Thomas o le malo ua lima i le sefulu tausaga ua tuai i lana lava polokalame o malosi e toe faafou, ma o le faatuai o le Whole of System Plan o le a sili ai ona tuai. Ua ia fai mai o le Liberal ua tuuto atu i se suiga o malosi e sili ona mama, ma i se tau e mafai ona totogi e tagata faaaoga.",
+      "src_hash": "b8646f3fb864"
+    },
+    "wa.energy.on.1": {
+      "text": "Ua fai mai le vaega feterale One Nation e tatau ia Ausetalia ona toe tuua le Feagaiga o Paris ma faaiuina le net zero. Ua faapea foi e le taitai o Pauline Hanson o le a faaumatia e ia le matagaluega feterale mo le suiga o le tau.",
+      "src_hash": "2ab8b38208bd"
+    },
+    "wa.energy.on.2": {
+      "text": "Ua fai mai le faiga gasi a le feterale One Nation o le a \"faalauiloaina le gaosiga o gasi ma suauu\" ma faatuina se faletupe a le atunuu mo mea tau tupe. Ua taʻua e Hanson le polokalame a le malo feterale o le 20 pasene o gasi e tapunia mo le atunuu \"e le faatagaina i le Faavae\", ma ua ia faailoa se avanoa o le luitau i le Faamasinoga Maualuga.",
+      "src_hash": "c78e2e537263"
+    },
+    "wa.energy.on.3": {
+      "text": "O le pati One Nation a le Feterale o loo fautua ai le malosiaga nukuliā ma le malosiaga vai faatasi ai ma le koale. Ua fai mai Hanson e mafai ona fausia fale malosiaga nukuliā e tusa ma le $6.5b ia tasi i luga o nofoaga o fale malosiaga koale o loo i ai, ma faaaogaina ai a latou laina o le faafeagaiga.",
+      "src_hash": "986668c0aa73"
+    },
+    "wa.energy.grn.1": {
+      "text": "O le faamatalaga a le Greens ia Iuni 2026 e finau ai e le o le LNG se malosiaga moni mo le suiga, ma faaaoga ai fa'amaumauga o le gasegase mai le amataga e oo i le iuga.",
+      "src_hash": "3c059a08b5b4"
+    },
+    "wa.housing.lab.1": {
+      "text": "O le Tusigaigoa 2026-27 e faaopoopo ai le $4.7 piliona mo fale, ma faaauau ai le tupe fou mo fale talu mai le 2021 i le $10.8 piliona.",
+      "src_hash": "e852ce144ac2"
+    },
+    "wa.housing.lab.2": {
+      "text": "E faaopoopo atu le $1.5 piliona mo fale lautele ma fale e mafai ona totogi, ma o le $375 miliona e faamalosia ai fale e 500 o loo faasoa ai le tulaga. O se faiga tupe tatau e aofia ai le fesoasoani mo le tupe tatau fa'atau fanua, e fuafuaina e fesoasoani i tagata e tusa ma le 6,000 i le tausaga, e $297 miliona.",
+      "src_hash": "3f3e5eb31e69"
+    },
+    "wa.housing.lib.1": {
+      "text": "Ua fautua e le Coalition a le feterale se Faatinoga o Fale Atinaʻe e $5 piliona e faʻatagaina ai le 400,000 fale, ma o le $1.5 piliona o loʻo teuina mo itumalo, tuaoi ma mamao o Ausetalia. Ua fautua foi e tapunia le malaga i le numera o fale o loʻo faʻamaeaina, ma teuina le faiga o le 5 pasene o tupe muamua mo tagata Ausetalia naʻo ia.",
+      "src_hash": "a7bada8c18f2"
+    },
+    "wa.housing.on.1": {
+      "text": "E leai ni faamatalaga o loʻo maua e faatatau i le faiga a One Nation mo fale i WA. O le faiga a One Nation a le feterale o le a tuʻuina atu i tagata nofo fale i Ausetalia o le lua tausaga e faatau ai o latou fale pe a le faia e le malo.",
+      "src_hash": "678274212e19"
+    },
+    "wa.housing.on.2": {
+      "text": "Muamua na fai mai Barnaby Joyce o tagata nofo tumau e le o ni sitiseni e tatau foi ona faatau. Mulimuli ane na ia fai mai e le faʻaaogaina le faiga i tagata nofo tumau, ma na faamautu e Hanson e le aafia ai i latou faiga ua faamatalaina.",
+      "src_hash": "9de01fa71a7b"
+    },
+    "wa.housing.grn.1": {
+      "text": "A o le lumanaʻi le palota (Fepuari 2025), na fautua ai e le Greens se tapulaʻa tumau i le siʻitia o totogi fale e CPI ma le 10%, faʻatatau i le ACT, ma se taofiga o totogi fale mo lua tausaga.",
+      "src_hash": "f6fb6f509672"
+    },
+    "wa.transport.lab.1": {
+      "text": "E aofia i le Tuʻuga Tupe 2026-27 le $33.7 miliona e faia ai le felauaiga lautele avanoa i Aso Sami e tumau ai, le $36.4 miliona mo le felauaiga lautele avanoa mo tamaiti aoga, ma le $6 miliona mo le Regional Airfare Zone Cap Scheme.",
+      "src_hash": "df4cdeb33d20"
+    },
+    "wa.transport.lab.2": {
+      "text": "E aofia foi ai se Totogi Lagolago Penisini $100 e totogia ai le $198 miliona, ma se faaitiitiga o le tatau penisini 32 seniti i le lita mo masina e tolu e totogia ai le $33.1 miliona.",
+      "src_hash": "6d247b85c462"
+    },
+    "wa.transport.lib.1": {
+      "text": "O loo fai mai le Pati Liberal a WA e fausia e se Malo Liberal e taitaia e Basil Zempilas le Nofoaga o Karnup i le Laina Mandurah. E tuʻuina atu ai le $90 miliona, ma e amata le fausiaga i le 2029.",
+      "src_hash": "12e7e0784450"
+    },
+    "wa.transport.lib.2": {
+      "text": "O loo fai mai le Liberals o le tupe $90 miliona e faavae i faamatalaga lautele ma galuega tutusa, e aofia ai le Nofoaga o Lakelands, na uma ona fausia i le 2023 mo se tupe e tusa ma le $72 miliona. Latou te fai mai o le tupe mulimuli ane faaleleia e ala i le mamanu auiliili, faatauga ma le atinaʻeina o le galuega.",
+      "src_hash": "d58844f86236"
+    },
+    "wa.transport.on.1": {
+      "text": "Na taitai o le One Nation i le feterale, Pauline Hanson, na lagolago i le faauuina o le Inland Rail ma le faaauupegaina o ai i Gladstone. Na lagolago foi o ia i le toe faafouina o le poloaiga a Bradfield e faafesuiaʻi ai le vai o le taumafanafana o North Queensland i le Murray-Darling Basin. E leʻi maua i faamaoniga le faiga faapitoa a One Nation mo le transport i Western Australia.",
+      "src_hash": "1fbb3c9eca16"
+    },
+    "wa.transport.grn.1": {
+      "text": "E leʻi maua se faiga a le Greens i Western Australia mo le transport i faamaoniga na faitauina.",
+      "src_hash": "813078ec7cb3"
+    },
+    "wa.budget.lab.1": {
+      "text": "O le Budget a le Malo o Western Australia mo le 2026-27 o loʻo faamuamua ai se faaupuga faagaioi o le $3.5 piliona mo le 2025-26 ma le $2.4 piliona mo le 2026-27, ma isi faaupuga i tausaga o le lumana'i. E aofia ai foi se polokalame o faatupumoana o le $44.3 piliona i le faavaʻa o fa tausaga.",
+      "src_hash": "36c8dbbd672a"
+    },
+    "wa.budget.lab.2": {
+      "text": "O faagaioiga fou autu e aofia ai le $9.1 piliona mo le soifua maloloina ma le soifua maloloina o le mafaufau, le $4.7 piliona mo le faaopoopoina o fale nofoaga ma le lava o le tau, ma le silia ma le $1 piliona mo le faamāfanafanaina o le tau o oloa ola, ma le $1.9 piliona faaopoopo mo aʻoaʻoga ma faiga aʻoaʻo. O faafitauli o le tau o oloa ola e aofia ai le $100 Fuel Support Payment e tasi taimi mo tagata uma o Western Australia o loʻo i ai se laisene taʻavale aogā.",
+      "src_hash": "0804fcf1b13a"
+    },
+    "wa.budget.lib.1": {
+      "text": "Fai mai le Liberal i WA o le a faatupulaia e le Malo Liberal National le tapulaa o le totogi o le tupe faigaluega mai le $1 miliona i le $1.5 miliona, ma fai mai o lea o le a faaumatia ai le totogi o le tupe faigaluega mo pisinisi e 3,500 ma fesoasoani i le tusa ma le 14,500 tagata faigaluega. Latou te fai mai o le pisinisi e $2 miliona le tupe faigaluega o le a pa'ū lona fua aoga mai le 3.17 pasene i le 1.72 pasene.",
+      "src_hash": "2fa795bf6ecb"
+    },
+    "wa.budget.lib.2": {
+      "text": "Ua fuafua e le Liberal i WA e $300 miliona le tau o le suiga o le totogi o le tupe faigaluega i le tausaga. Latou te fai mai o lea e $85 miliona itiiti nai lo le tupe faigaluega faaopoopo na aoina mai pisinisi i WA i le tausaga tupe mulimuli.",
+      "src_hash": "fdcc8326205f"
+    },
+    "wa.budget.lib.3": {
+      "text": "Fai mai le Liberal i WA na siitia le aoina o le totogi o le tupe faigaluega i tausaga uma mai le $3.3 piliona i le 2017-18 i le $6.2 piliona i le tausaga tupe mulimuli, ma na le o suia le tapulaa talu ai le 2020.",
+      "src_hash": "70086d753f57"
+    },
+    "wa.budget.on.1": {
+      "text": "Fai mai Hanson, o le One Nation i le feterale o le \"a faaumatia le Matagaluega o Suiga o le Tau, ma faaleleia ai le $30 piliona i lea gaioiga.\" Na ia fai atu foi o le a faia e le pati se faiga o kasa e mafai ai e le malo ona maua se vaega i galuega i le atunuu ma faaaogaina tupe maua e totogi ai aitalafu.",
+      "src_hash": "2b0879c66ea4"
+    },
+    "wa.budget.on.2": {
+      "text": "Ua fai mai se suesuega e mafai ona totogi e faiga faigofie o le ola a One Nation i le feterale le silia ma le $90 piliona i le pajeti. O faiga ia e aofia ai le faaitiitia i le afa o le totogi o suavai mo tolu tausaga, le aveesea o le GST i le faamaumauga, ma le vaevaeina o tupe o le aiga. Ua fesili le au tusitala tau tupe pe o le faaitiitia o tupe ua fuafuaina e faamalieina ai ia totogi.",
+      "src_hash": "6c07c845fbc4"
+    },
+    "wa.budget.grn.1": {
+      "text": "Na fai mai sui paremene o le Greens ua latou le fiafia i le Pajeti a WA, ae e leai ni faamatalaga (tusi faamatalaga o le aso 2 Iulai 2026).",
+      "src_hash": "8a7e010e2172"
+    },
+    "wa.services.lab.1": {
+      "text": "Soifua maloloina: o le Pajeti 2026-27 e aofia ai le $9.1 piliona mo soifua maloloina ma soifua maloloina o le mafaufau, e aofia ai le $6.5 piliona mo tautua i falemai o luma, ma le $1.5 piliona mo faavae o soifua maloloina ma le Fund mo Fausiaina o Falemai. E tusa ma le 900 nofoaga moe faaopoopo i falemai o loo sau e faaaogaina.",
+      "src_hash": "51497fed2bcb"
+    },
+    "wa.services.lab.2": {
+      "text": "Aoga: le $1.9 piliona faaopoopo mo aoga ma aoaoga, $124 miliona e faaauau ai le TAFE e totogi maualalo pe leai se totogi i le 2027, ma $90 miliona mo le Tupe Lagolago a Tamaiti Aoga a WA lona tolu, o le $150 mo tamaiti o aoga autu po o kindergarten ma $250 mo tamaiti o aoga maualuga.",
+      "src_hash": "e07d18fb1b8f"
+    },
+    "wa.services.lib.1": {
+      "text": "Na folafola e Zempilas se falemai fou i Yanchep ia Iuni 2026. E leai se tau na tuuina mai.",
+      "src_hash": "b5c073c08c47"
+    },
+    "wa.services.on.1": {
+      "text": "Ua fuafua e One Nation a Ausetalia se Komisi Tautupu (Royal Commission) e suesue ai le pulega a malo o Ausetalia i le COVID-19, ma tetee i fuafuaga e manaomia ai ia maua vaccine COVID-19. Ua manao foi e \"suesue\" le $3bn o vailaau na faatagaina mo le Pharmaceutical Benefits Scheme i le taimi o le faalavelave.",
+      "src_hash": "f17144feaf79"
+    },
+    "wa.services.on.2": {
+      "text": "Ua folafola e One Nation a Ausetalia e toe aveese Ausetalia mai le World Health Organization ma tape le Therapeutic Goods Administration, ma tuu ana \"galuega taua\" i le matagaluega o soifua maloloina. Ua fuafua foi e faaopoopo le faailoga ata i kaati Medicare.",
+      "src_hash": "a79d216d40ee"
+    },
+    "wa.services.grn.1": {
+      "text": "Leai se faiga a Greens o Ueseterni Ausetalia mo soifua maloloina, aoga po o faamasinoga a le setete na maua i faamatalaga na suesuega.",
+      "src_hash": "6fbef2c28417"
+    },
+    "wa.other.lab.1": {
+      "text": "Le WA Workforce Strategy 2026–2030 o le fuafuaga a le Malo o le Setete mo le lima tausaga e fausia ai le aufaigaluega mo ituaiga o galuega e taua, e aofia ai fale, faavaa, malosi mama, puipuiga ma tausiga. E faavaaia ai ni mataupu e lima, e faatinoina e ala i gaoioiga e 40 ua faamoemoeina.",
+      "src_hash": "320122eeac1a"
+    },
+    "wa.other.lab.2": {
+      "text": "O le Construction Visa Subsidy Program e tuʻuina atu ai totogi e oo i le $10,000 mo masani o le faaofuina o tagata poto, e pei o totogi a sui, totogi visa, ma le feaveaʻi. O se vaega mo le Defence industry o loo avanoa nei i lalo o le State Nominated Migration Program, faatasi ai ma le ala visa Subclass 190 naʻo lea.",
+      "src_hash": "9b4c778db33b"
+    },
+    "wa.other.lib.1": {
+      "text": "O le federal Coalition, o loo aofia ai le Liberals, fai mai o le a faaitiitia le net overseas migration i le 100,000 i tausaga e lua muamua, ona lata ane lea i le tusa ma le 160,000 i le tausaga e fa. Fai mai foi o le a faaitiitia le aofaʻi o tagata o loo i ai visa faʻataimi i le tusa ma le 650,000 i luga o fa tausaga. O faamatalaga e le o aofia ai se faiga o malaga a le WA Liberal state.",
+      "src_hash": "522bd7cf3a67"
+    },
+    "wa.other.lib.2": {
+      "text": "O le federal Coalition fai mai o le a aveesea ai le Temporary Graduate Visas ma faatapulaaina le tele o talosaga lona lua mo visa a tamaiti aoga. Fuafua e tusa ma le $260 million le aafiaga i le tupe i luga o fa tausaga o lenei faiga, ma fai mai na galulue faatasi ma le Parliamentary Budget Office.",
+      "src_hash": "7ef879ef8c1b"
+    },
+    "wa.other.on.1": {
+      "text": "Pauline Hanson ta fai mai e leai se feagaiga na faia ma le WA Liberals e uiga i palota muamua mo le palota faʻafuaseʻi a le setete o Secret Harbour o loo i luma. Na ia fai mai foi e \"moni lava\" o le a ia manaʻo e galulue faʻatasi ma le Taitai o le Faʻafitauli a WA Basil Zempilas, o ē ua fai mai o loo ia naunau e galulue ma One Nation.",
+      "src_hash": "84b97a419d02"
+    },
+    "wa.other.on.2": {
+      "text": "O le fuafuaga a One Nation e uiga i femalagaaiga a le feterale o le a faʻaitiitia ai le 750,000 o tagata e iai visa faʻatalitali ma ē ua sili le taimi o latou visa, ina ia avea ai le faʻaulufaleina net overseas migration ma le leai i lena vaitau e tolu tausaga. Ina ua mavae lena vaitau, o le a faʻaaogaina se tapulaʻa net overseas migration e 130,000 i le tausaga.",
+      "src_hash": "e1dd05111d02"
+    },
+    "wa.other.on.3": {
+      "text": "O le feterale One Nation e fuafua foi e faʻaitiitia le aofaʻi o tagata sui-malaga e 20,000 i le tausaga i le 2,000 ma faʻamuta visa a matua. Fai mai Hanson o lenei mea o le a faʻaitiitia ai le totogi mo femalagaaiga i le $100 biliona i le sefulu tausaga, e faʻavae i le suʻesuʻega a One Nation i faamaumauga a Treasury lea e leʻi faʻataʻitaʻia e le Parliamentary Budget Office.",
+      "src_hash": "691235121db5"
+    },
+    "wa.other.grn.1": {
+      "text": "Leai se faiga faʻapitoa a le WA Greens i isi setete na maua i faʻamatalaga na faitauina.",
+      "src_hash": "8aced7fa9a69"
+    },
+    "wa.polls.1": {
+      "text": "DemosAU (lipotia i le 27 Aukuso 2026, tagata tali 658): Labor 33%, One Nation 21% (sili ai 3), Liberal 21% (vaivai ai 2), Greens 12%, Nationals 4%. Filifiliga faʻapitoa e lua, i luga o faiga muamua o palota: Labor 54, Coalition 46. Palemia filifilia: Cook 46, Zempilas 32.",
+      "src_hash": "daa63b774140"
+    },
+    "wa.polls.2": {
+      "text": "Nofoaga i le Fale Faitulafono 59 nofoaga, e pei ona maua mai i itu o le filifiliga ma filifiliga faʻapitoa: Labor 45, Liberal 6, Nationals 6, One Nation 1, tagata tuʻuatoa 1, Greens 0. Na manumalo le Labor i nofoaga 46 ia Mati 2025; Paul Papalia na tuʻua lona nofoaga, ona manumalo lea o One Nation i lona nofoaga Secret Harbour i le 29 Aukuso 2026; Jonathan Huston na tuua le Liberal ia Iuni 2026.",
+      "src_hash": "42ccb124b6a0"
+    }
+  }
+}

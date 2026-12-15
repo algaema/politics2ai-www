@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Elezzjoni tal-Awstralja tal-Punent 2029: Tqabbil tal-Politika tal-Partiti",
+      "src_hash": "ce31a4680159"
+    },
+    "sub": {
+      "text": "Labor, Liberal, One Nation, Greens. Dak li kull partit għamel jew ippropona mill-elezzjoni ta' Marzu 2025 'il quddiem. Kull punt għandu sors numerat; “ma nstabx” ifisser li s-sorsi li ġew qraati ma semmewx dan. L-aħħar aġġornament: 15 ta' Diċembru 2026.",
+      "src_hash": "f0e31f8c4629"
+    },
+    "notice": {
+      "text": "Labor ilu jmexxi l-Awstralja tal-Punent mill-elezzjoni ta' Marzu 2025. L-entrati tiegħu huma deċiżjonijiet tal-gvern u miżuri tal-Baġit; l-entrati tal-partiti l-oħra huma proposti u jistgħu jinbidlu qabel l-elezzjoni li jmiss. In-Nationals WA (6 siġġijiet) u l-indipendenti mhumiex koperti. Is-sit web ta' One Nation fl-WA irrifjuta aċċess awtomatiku, u l-Liberals u l-Greens kellhom ftit politika li tinqara, għalhekk dawk il-kolonni huma kemmxejn fqar.",
+      "src_hash": "3659cc975bf0"
+    },
+    "cdLabel": {
+      "text": "Konto lura għall-jum tal-votazzjoni, is-Sibt 10 ta' Marzu 2029 (8:00 am AWST, data assunta)",
+      "src_hash": "b959be53a1a2"
+    },
+    "termLine": {
+      "text": "Mandat: 8 ta' Marzu 2025 sal-10 ta' Marzu 2029 (ipotizzat). {p}% minnhom għaddew.",
+      "src_hash": "81314ca49430"
+    },
+    "polled": {
+      "text": "Il-jum tal-votazzjoni wasal jew għadda. Ara l-Kummissjoni Elettorali tal-Awstralja tal-Punent għar-riżultati.",
+      "src_hash": "c7cc50564e74"
+    },
+    "noteB": {
+      "text": "Iċ-ċifri tal-baġit huma pretensjonijiet tal-Gvern stess mid-dikjarazzjonijiet tal-media tiegħu. Dikjarazzjonijiet dwar l-ispejjeż jew l-effetti jintwerew bħala pretensjoni ta' dak il-partit. L-għadd tas-siġġijiet huwa derivat mill-paġna dwar l-elezzjoni u mill-paġna dwar l-elezzjonijiet suppletivi, u ma ġiex ikkonfermat mal-lista tal-membri tal-Parlament. Sab biss sondaġġ statali wara l-elezzjoni wieħed, dak ta' DemosAU.",
+      "src_hash": "6c409bb897eb"
+    },
+    "pn_lab": {
+      "text": "Partit Laburista tal-Punent tal-Awstralja",
+      "src_hash": "d5207a9832be"
+    },
+    "pn_lib": {
+      "text": "Il-Partit Liberali ta' WA",
+      "src_hash": "99c14538b9b9"
+    },
+    "pn_grn": {
+      "text": "Il-Ħodor ta' WA",
+      "src_hash": "af853be3b690"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (WA)",
+      "src_hash": "f4362e0b55e3"
+    },
+    "pd_lab": {
+      "text": "Fil-gvern. Premier Roger Cook",
+      "src_hash": "e8be199ef3f5"
+    },
+    "pd_lib": {
+      "text": "Opposizzjoni. Mexxi Basil Zempilas",
+      "src_hash": "713d9839e682"
+    },
+    "pd_grn": {
+      "text": "Ebda siġġu fl-Assemblea Leġiżlattiva",
+      "src_hash": "4a43efeb8b97"
+    },
+    "pd_on": {
+      "text": "Siġġu 1 fl-Assemblea Leġiżlattiva, miksub fl-elezzjoni suppletiva ta' Secret Harbour fid-29 ta' Awwissu 2026",
+      "src_hash": "1c125200b4be"
+    },
+    "ctx": {
+      "text": "L-aħħar elezzjoni ta' Western Australia saret fit-8 ta' Marzu 2025{1}. Western Australia għandha termini fissi ta' erba' snin, b'elezzjonijiet fit-tieni Sabat ta' Marzu, u għalhekk l-elezzjoni li jmiss hija mistennija fl-10 ta' Marzu 2029{2}. Din id-data hija assunta, mhux imħabbra; ikkonfermaha fuq is-sit tal-Western Australian Electoral Commission.",
+      "src_hash": "53c9bf568fe1"
+    }
+  },
+  "bullets": {
+    "wa.energy.lab.1": {
+      "text": "Il-Budget 2026-27 (7 ta' Mejju 2026) jinkludi $2.6 biljun għal proġetti tal-ilma u tal-enerġija, fosthom il-Kalgoorlie Vanadium Battery, proġetti pilota tal-ħadid u l-azzar ekoloġiċi, u l-Made in WA Energy Affordability Investment Program.",
+      "src_hash": "0b3334ad4ab9"
+    },
+    "wa.energy.lab.2": {
+      "text": "Il-Budget jinkludi $647 miljun għal Westport, b'$529 miljun għat-titjib tal-Anketell Road, u $973 miljun għan-netwerk ta' Western Power biex tiżdied il-kapaċità fin-Nofsinhar.",
+      "src_hash": "d00c1a616d5e"
+    },
+    "wa.energy.lab.3": {
+      "text": "$51 miljun għall-għajnuna fuq il-bills tal-enerġija: l-Energy Assistance Payment, id-Dependent Child Rebate, l-Air Conditioning Allowance u l-Energy Ahead.",
+      "src_hash": "c17b6fe1f3b0"
+    },
+    "wa.energy.lib.1": {
+      "text": "Steve Thomas, il-kelliem dwar l-enerġija tal-Partit Liberali tal-WA, jgħid li l-politika tal-partit tippermetti li tiġi estiża l-ħajja tal-ġeneraturi eżistenti tal-faħam, \"fejn ikun meħtieġ u fejn ikun possibbli\", sakemm l-enerġiji rinnovabbli appoġġati minn ġenerazzjoni bil-gass u ħażna jkunu jistgħu jilħqu l-ħtiġijiet tal-istat.",
+      "src_hash": "af103aa49ca5"
+    },
+    "wa.energy.lib.2": {
+      "text": "Thomas jgħid li l-gvern Laburista tal-istat adotta partijiet mill-politika dwar l-enerġija tal-Partit Liberali għall-elezzjoni tal-2025. Jindika li qed jippreparaw iż-żieda ta' 300 megawatt ta' ġenerazzjoni bil-gass, u li qed jitbiegħdu mill-bidla mill-għeluq ta' stazzjonijiet tal-enerġija bil-faħam fil-proprjetà tal-istat f'Settembru 2029.",
+      "src_hash": "094437eabad2"
+    },
+    "wa.energy.lib.3": {
+      "text": "Thomas jgħid li l-gvern huwa ħames sa għaxar snin wara l-pjan tiegħu stess għall-enerġija rinnovabbli, u li d-dewmien fil-Whole of System Plan se jġagħlu jibqa' lura aktar. Jgħid li l-Liberali huma impenjati għal tranżizzjoni tal-enerġija aktar nadifa b'kost li l-konsumaturi jistgħu jlaħħqu magħha.",
+      "src_hash": "b8646f3fb864"
+    },
+    "wa.energy.on.1": {
+      "text": "Il-partit federali One Nation jgħid li l-Awstralja għandha titlaq mill-Ftehim ta' Pariġi u ttemm in-net zero. Il-mexxejja Pauline Hanson qalet ukoll li tħassar id-dipartiment federali għall-bidla fil-klima.",
+      "src_hash": "2ab8b38208bd"
+    },
+    "wa.energy.on.2": {
+      "text": "Il-politika federali tal-gass ta' One Nation tgħid li l-partit \"iħeġġeġ aktar produzzjoni tal-gass u taż-żejt\" u jistabbilixxi fond nazzjonali tal-ġid. Hanson sejħet l-iskema federali proposta ta' riserva tal-gass ta' 20 fil-mija \"mhux kostituzzjonali\" u indikat sfida possibbli quddiem il-High Court.",
+      "src_hash": "c78e2e537263"
+    },
+    "wa.energy.on.3": {
+      "text": "Il-partit federali One Nation jipproponi enerġija nukleari u idroelettrika flimkien mal-faħam. Hanson tgħid li l-impjanti nukleari setgħu jinbnew b'madwar $6.5b kull wieħed fuq is-siti eżistenti tal-impjanti tal-enerġija li jaħdmu bil-faħam, billi jintużaw il-linji tat-trasmissjoni tagħhom.",
+      "src_hash": "986668c0aa73"
+    },
+    "wa.energy.grn.1": {
+      "text": "L-editorjal tal-Greens ta' Ġunju 2026 jargumenta li l-LNG mhuwiex karburant ġenwin ta' tranżizzjoni, filwaqt li jiċċita data dwar l-emissjonijiet matul iċ-ċiklu tal-ħajja.",
+      "src_hash": "3c059a08b5b4"
+    },
+    "wa.housing.lab.1": {
+      "text": "il-Baġit 2026-27 iżid $4.7 biljun għall-akkomodazzjoni, li b'hekk l-investiment ġdid fl-akkomodazzjoni mill-2021 sal-lum jilħaq $10.8 biljun.",
+      "src_hash": "e852ce144ac2"
+    },
+    "wa.housing.lab.2": {
+      "text": "L-akkomodazzjoni soċjali u affordabbli tirċievi $1.5 biljun addizzjonali, u $375 miljun jiffinanzjaw 500 dar b'sjieda kondiviża. Pakkett fiskali ta' $297 miljun, li jinkludi sollievu mill-stamp duty, mistenni jgħin madwar 6,000 xerrej ta' dar għall-ewwel darba kull sena.",
+      "src_hash": "3f3e5eb31e69"
+    },
+    "wa.housing.lib.1": {
+      "text": "Il-Koalizzjoni federali tipproponi Fond ta' Infrastruttura tad-Djar ta' $5 biljun biex jiftaħ sa 400,000 dar, b'mill-inqas $1.5 biljun riżervati għall-Awstralja reġjonali, rurali u remota. Tipproponi wkoll li l-migrazzjoni tiġi limitata skont il-kompletazzjonijiet tad-djar, u li l-iskema tad-depożitu ta' 5 fil-mija tiġi riżervata għaċ-ċittadini Awstraljani.",
+      "src_hash": "a7bada8c18f2"
+    },
+    "wa.housing.on.1": {
+      "text": "Is-sorsi ma jagħtu l-ebda politika tad-djar ta' One Nation speċifika għall-WA. Il-pjattaforma federali ta' One Nation tagħti lill-proprjetarji barranin ta' djar fl-Awstralja sentejn biex ibigħu l-proprjetà tagħhom jew biex il-gvern jirrepossedixxiha.",
+      "src_hash": "678274212e19"
+    },
+    "wa.housing.on.2": {
+      "text": "Barnaby Joyce qal l-ewwel li r-residenti permanenti li mhumiex ċittadini kellhom ukoll ibigħu. Aktar tard qal li l-politika ma testendix għar-residenti permanenti, u Hanson ikkonfermat li l-miżuri ma jaffettwawhomx.",
+      "src_hash": "9de01fa71a7b"
+    },
+    "wa.housing.grn.1": {
+      "text": "Qabel l-elezzjoni (Frar 2025) il-Greens ipproponew limitu permanenti fuq iż-żidiet fil-kera ta' CPI u 10%, immodellat fuq l-ACT, u waqfien tal-kera għal sentejn.",
+      "src_hash": "f6fb6f509672"
+    },
+    "wa.transport.lab.1": {
+      "text": "Il-Baġit 2026-27 jinkludi $33.7 miljun biex it-trasport pubbliku bla ħlas tal-Ħadd isir permanenti, $36.4 miljun għat-trasport pubbliku bla ħlas għall-istudenti tal-iskola u $6 miljun għall-Iskema tal-Limitu tal-Ħlas tal-Ajruport Reġjonali.",
+      "src_hash": "df4cdeb33d20"
+    },
+    "wa.transport.lab.2": {
+      "text": "Jinkludi wkoll Ħlas ta' Appoġġ għall-Fjuwil ta' $100 li jiswa $198 miljun, u tnaqqis ta' 32 ċenteżmu għal kull litru fl-aċċiża fuq il-fjuwil għal tliet xhur li jiswa $33.1 miljun.",
+      "src_hash": "6d247b85c462"
+    },
+    "wa.transport.lib.1": {
+      "text": "Il-Partit Liberali tal-Punent tal-Awstralja jgħid li Gvern Liberali mmexxi minn Basil Zempilas ibni Stazzjon ta' Karnup fuq il-Linja ta' Mandurah. Jallokka $90 miljun, bil-kostruzzjoni tibda fl-2029.",
+      "src_hash": "12e7e0784450"
+    },
+    "wa.transport.lib.2": {
+      "text": "Il-Liberali jgħidu li l-figura ta' $90 miljun hija bbażata fuq informazzjoni pubblika u proġetti simili, inkluż Stazzjon ta' Lakelands, li ġie kkompletat fl-2023 b'madwar $72 miljun. Jgħidu li l-kost finali jiġi rfinut permezz tad-disinn dettaljat, il-prokurar u l-iżvilupp tal-proġett.",
+      "src_hash": "d58844f86236"
+    },
+    "wa.transport.on.1": {
+      "text": "Il-mexxej federali ta' One Nation, Pauline Hanson, appoġġa t-tlestija tal-Inland Rail u mbagħad l-estensjoni tiegħu sa Gladstone. Hija appoġġat ukoll it-tfakkir mill-ġdid tal-iskema ta' Bradfield biex l-ilma tal-ħarifa ta' North Queensland jinħawwel fil-Murray-Darling Basin. Is-sorsi ma jagħtu l-ebda politika ta' trasport ta' One Nation speċifika għall-WA.",
+      "src_hash": "1fbb3c9eca16"
+    },
+    "wa.transport.grn.1": {
+      "text": "Ma nstab l-ebda politika ta' trasport tal-Greens tal-WA fis-sorsi li qrajt.",
+      "src_hash": "813078ec7cb3"
+    },
+    "wa.budget.lab.1": {
+      "text": "Il-Baġit tal-Gvern tal-WA għall-2026-27 jipproġetta surplus operattiv ta' $3.5 biljun fl-2025-26 u $2.4 biljun fl-2026-27, b'surplus ieħor f'kull sena sussegwenti. Fih ukoll programm ta' infrastruttura ta' $44.3 biljun fuq erba' snin.",
+      "src_hash": "36c8dbbd672a"
+    },
+    "wa.budget.lab.2": {
+      "text": "Inizjattivi ewlenin ġodda jinkludu $9.1 biljun għas-saħħa u s-saħħa mentali, $4.7 biljun għall-provvista u l-affordabbiltà tad-djar, aktar minn $1 biljun ta' għajnuna għall-ħajja tal-kost, u $1.9 biljun addizzjonali għall-edukazzjoni u t-taħriġ. Il-miżuri tal-kost tal-ħajja jinkludu Pagament ta' Appoġġ għall-Fuel ta' darba ta' $100 għal kull Australjan tal-Punent b'liċenzja valida tas-sewqan.",
+      "src_hash": "0804fcf1b13a"
+    },
+    "wa.budget.lib.1": {
+      "text": "Il-Liberali tal-WA jgħidu li Gvern Nazzjonali Liberali jżid il-limitu ta' eżenzjoni mit-taxxa fuq il-pagi minn $1 miljun għal $1.5 miljun, u dan, skont huma, inaqqas it-taxxa fuq il-pagi għal 3,500 negozju u jagħti sollievu lil madwar 14,500 min iħaddem. Jgħidu li negozju b'pagi ta' $2 miljun ikollu r-rata effettiva tiegħu tinżel minn 3.17 fil-mija għal 1.72 fil-mija.",
+      "src_hash": "2fa795bf6ecb"
+    },
+    "wa.budget.lib.2": {
+      "text": "Il-Liberali tal-WA jistmaw li r-riforma fit-taxxa fuq il-pagi tiswa $300 miljun fis-sena. Jgħidu li dan huwa $85 miljun inqas mit-taxxa addizzjonali fuq il-pagi li nġabret minn negozji tal-WA fl-aħħar sena finanzjarja.",
+      "src_hash": "fdcc8326205f"
+    },
+    "wa.budget.lib.3": {
+      "text": "Il-Liberali tal-WA jgħidu li l-ġbir annwali tat-taxxa fuq il-pagi tela' minn $3.3 biljun fl-2017-18 għal $6.2 biljun fl-aħħar sena finanzjarja, u li l-limitu ma nbidilx mill-2020.",
+      "src_hash": "70086d753f57"
+    },
+    "wa.budget.on.1": {
+      "text": "Hanson qalet li One Nation federali \"se tneħħi d-Dipartiment għat-Tibdil fil-Klima, u b'hekk tiffranka $30 biljun.\" Qalet ukoll li l-partit se jintroduċi politika dwar il-gass li permezz tagħha l-gvern jista' jieħu sehem f'proġetti domestiċi u juża l-qligħ biex inaqqas id-dejn.",
+      "src_hash": "2b0879c66ea4"
+    },
+    "wa.budget.on.2": {
+      "text": "Mentõ analiżi waħda tgħid li l-politiki federali ta' One Nation dwar il-kost tal-għajxien jistgħu jiswew lill-baġit aktar minn $90 biljun. Il-politiki jinkludu t-tnaqqis għal nofs tat-taxxa tal-aċċiż fuq il-fjuwil għal tliet snin, it-tneħħija tal-GST fuq l-assigurazzjoni u l-kisba tad-dħul maqsum, u l-analiżi tgħid li l-ekonomisti jiddubitaw jekk it-tnaqqis propost fin-nefqa jkoprix dawn l-ispejjeż.",
+      "src_hash": "6c07c845fbc4"
+    },
+    "wa.budget.grn.1": {
+      "text": "Id-Deputati tal-Greens qalu li ma kinux kuntenti bil-Baġit tal-WA, mingħajr ma ngħataw dettall (editorjal datat 2 ta' Lulju 2026).",
+      "src_hash": "8a7e010e2172"
+    },
+    "wa.services.lab.1": {
+      "text": "Saħħa: il-Baġit 2026-27 jinkludi $9.1 biljun għas-saħħa u s-saħħa mentali, inklużi $6.5 biljun għas-servizzi ospedalieri tal-linja ta' quddiem, u $1.5 biljun għall-infrastruttura tas-saħħa u l-Fond għall-Bini tal-Ispedali. Madwar 900 sodda addizzjonali tal-isptar qed jiġu mqegħda fis-seħħ.",
+      "src_hash": "51497fed2bcb"
+    },
+    "wa.services.lab.2": {
+      "text": "Edukazzjoni: $1.9 biljun addizzjonali għall-edukazzjoni u t-taħriġ, $124 miljun biex ikompli t-TAFE b'tariffa baxxa u mingħajr tariffa fl-2027, u $90 miljun għat-tielet Pagament ta' Assistenza għall-Istudenti tal-WA ta' $150 għal kull student tal-iskola primarja jew tal-kindergarten u $250 għal kull student tas-sekondarja.",
+      "src_hash": "e07d18fb1b8f"
+    },
+    "wa.services.lib.1": {
+      "text": "Zempilas wiegħed sptar ġdid f'Yanchep f'Ġunju 2026. Ma ngħata l-ebda kost.",
+      "src_hash": "b5c073c08c47"
+    },
+    "wa.services.on.1": {
+      "text": "Federal One Nation tipproponi Kummissjoni Rjali dwar it-tmexxija tal-COVID-19 mill-gvernijiet Awstraljani u topponi mandati tal-vaċċin kontra l-COVID-19. Tixtieq ukoll li \"tirrevedi\" $3bn f'mediċini approvati għall-iskema tal-benefiċċji farmaċewtiċi matul il-pandemija.",
+      "src_hash": "f17144feaf79"
+    },
+    "wa.services.on.2": {
+      "text": "Federal One Nation wiegħdet li tirtira l-Awstralja mill-Organizzazzjoni Dinjija tas-Saħħa u li tħassar l-Amministrazzjoni tal-Oġġetti Terapewtiċi, filwaqt li tgħaddi l-\"funzjonijiet essenzjali\" tagħha lid-dipartiment tas-saħħa. Ipproponiet ukoll li jiżdied ID bir-ritratt fuq il-karti Medicare.",
+      "src_hash": "a79d216d40ee"
+    },
+    "wa.services.grn.1": {
+      "text": "Ma nstab l-ebda pożizzjoni tal-WA Greens dwar is-saħħa, l-edukazzjoni jew il-ġustizzja fl-istat tal-Punent tal-Awstralja fis-sorsi li ġew eżaminati.",
+      "src_hash": "6fbef2c28417"
+    },
+    "wa.other.lab.1": {
+      "text": "L-Istrateġija tal-Forza tax-Xogħol tal-WA 2026–2030 hija l-pjan ta' ħames snin tal-Gvern tal-Istat biex jinbena l-forza tax-xogħol għall-industriji prijoritarji, inklużi l-akkomodazzjoni, l-infrastruttura, l-enerġija nadifa, id-difiża u l-kura. Tistabbilixxi ħames prijoritajiet, li jiġu mwettqa permezz ta' 40 azzjoni mmirata.",
+      "src_hash": "320122eeac1a"
+    },
+    "wa.other.lab.2": {
+      "text": "Il-Programm ta' Sussidju għall-Viża tal-Kostruzzjoni jipprovdi għotjiet sa $10,000 għall-ispejjeż tal-migrazzjoni tal-ħaddiema speċjalizzati, bħal tariffi tal-aġenti, tariffi tal-viża u trasferiment. Issa hemm disponibbli taqsima għall-industrija tad-difiża taħt il-Programm ta' Migrazzjoni Nominata mill-Istat, permezz tat-triq tal-viża Subclass 190 biss.",
+      "src_hash": "9b4c778db33b"
+    },
+    "wa.other.lib.1": {
+      "text": "Il-Koalizzjoni federali, li tinkludi l-Liberali, tgħid li tnaqqas il-migrazzjoni netta barranija għal 100,000 fis-sena għall-ewwel sentejn, u mbagħad għal madwar 160,000 fis-sena fis-sena erbgħa. Tgħid ukoll li tnaqqas l-ammont ta' detenturi ta' viża temporanja b'madwar 650,000 matul erba' snin. Is-sorsi ma jagħtu l-ebda politika tal-migrazzjoni tal-Liberali tal-Istat tal-WA.",
+      "src_hash": "522bd7cf3a67"
+    },
+    "wa.other.lib.2": {
+      "text": "Il-Koalizzjoni federali tgħid li tabolixxi l-Viżi Temporanji għall-Gradwati u tirrestrinġi l-biċċa l-kbira tal-applikanti sekondarji għal viżi tal-istudent. Tistma li l-pakkett ikollu impatt fuq il-baġit ta' madwar $260 miljun matul erba' snin, u tgħid li ħadmet mal-Parliamentary Budget Office.",
+      "src_hash": "7ef879ef8c1b"
+    },
+    "wa.other.on.1": {
+      "text": "Pauline Hanson qalet li ma ntlaħaq l-ebda ftehim mal-Liberals tal-WA dwar il-preferenzi għall-elezzjoni suppletiva statali li ġejja ta' Secret Harbour. Qalet ukoll li \"definittivament\" tixtieq taħdem ma' Basil Zempilas, il-Kap tal-Oppożizzjoni tal-WA, li qal li huwa miftuħ li jaħdem ma' One Nation.",
+      "src_hash": "84b97a419d02"
+    },
+    "wa.other.on.2": {
+      "text": "Il-pjan federali ta' One Nation dwar l-immigrazzjoni jnaqqas 750,000 detentur ta' viża temporanja u persuni li jibqgħu fl-Awstralja wara li tiskadi l-viża tagħhom fi żmien tliet snin, b'hekk l-immigrazzjoni netta oltremari tkun negattiva matul dak il-perjodu. Wara dan, jiġi applikat limitu ta' 130,000 fis-sena għall-immigrazzjoni netta oltremari.",
+      "src_hash": "e1dd05111d02"
+    },
+    "wa.other.on.3": {
+      "text": "One Nation federali jipproponi wkoll li t-tqassim annwali tar-refuġjati jitnaqqas minn 20,000 post għal 2,000, u li jitħassru l-viżi tal-ġenituri. Hanson tgħid li dan inaqqas l-infiq fuq l-immigrazzjoni b'$100 biljun matul id-deċennju, abbażi ta' analiżi ta' One Nation dwar dejta tat-Teżor li l-Uffiċċju Parlamentari tal-Baġit ma mmudellax.",
+      "src_hash": "691235121db5"
+    },
+    "wa.other.grn.1": {
+      "text": "Ma nstab l-ebda pożizzjoni oħra statali tal-Greens tal-WA fis-sorsi li ġew moqrija.",
+      "src_hash": "8aced7fa9a69"
+    },
+    "wa.polls.1": {
+      "text": "DemosAU (ippubblikat fis-27 ta' Awwissu 2026, 658 respondent): Labor 33%, One Nation 21% (fuq 3), Liberal 21% (taħt 2), Greens 12%, Nationals 4%. Preferenza bi tnejn, skont it-trasferimenti ta' preferenzi preċedenti: Labor 54, Koalizzjoni 46. Prim ministru preferut: Cook 46, Zempilas 32.",
+      "src_hash": "daa63b774140"
+    },
+    "wa.polls.2": {
+      "text": "Siġġijiet fl-Assemblea Leġiżlattiva ta' 59 siġġu, kif iddedotti mill-paġni tal-elezzjoni u tal-elezzjonijiet suppletivi: Labor 45, Liberal 6, Nationals 6, One Nation 1, indipendenti 1, Greens 0. Labor rebaħ 46 siġġu f'Marzu 2025; Paul Papalia rriżenja u One Nation rebaħ is-siġġu tiegħu ta' Secret Harbour fid-29 ta' Awwissu 2026; Jonathan Huston telaq mill-Liberals f'Ġunju 2026.",
+      "src_hash": "42ccb124b6a0"
+    }
+  }
+}

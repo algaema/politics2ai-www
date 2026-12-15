@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Landtagswahl in Westaustralien 2029: Vergleich der Parteiprogramme",
+      "src_hash": "ce31a4680159"
+    },
+    "sub": {
+      "text": "Labor, Liberal, One Nation, Grüne. Was jede Partei seit der Wahl im März 2025 getan oder vorgeschlagen hat. Jeder Punkt trägt eine nummerierte Quelle; „nicht gefunden“ bedeutet, dass die gelesenen Quellen dies nicht angeben. Zuletzt aktualisiert am 15. Dezember 2026.",
+      "src_hash": "f0e31f8c4629"
+    },
+    "notice": {
+      "text": "Labor regiert Westaustralien seit der Wahl im März 2025. Die Einträge zu Labor sind Regierungsentscheidungen und Haushaltsmaßnahmen; die Einträge der anderen Parteien sind Vorschläge und können sich vor der nächsten Wahl ändern. Die Nationals WA (6 Sitze) und unabhängige Abgeordnete sind nicht erfasst. Die WA-Website von One Nation verweigerte den automatisierten Zugriff, und Liberale und Grüne hatten wenig lesbare Programmaussagen, weshalb diese Spalten dünn ausfallen.",
+      "src_hash": "3659cc975bf0"
+    },
+    "cdLabel": {
+      "text": "Countdown bis zum Wahltag, Samstag, 10. März 2029 (8:00 Uhr AWST, angenommenes Datum)",
+      "src_hash": "b959be53a1a2"
+    },
+    "termLine": {
+      "text": "Legislaturperiode: 8. März 2025 bis 10. März 2029 (angenommen). {p} % verstrichen.",
+      "src_hash": "81314ca49430"
+    },
+    "polled": {
+      "text": "Der Wahltag ist gekommen oder bereits vergangen. Ergebnisse finden Sie bei der Western Australian Electoral Commission.",
+      "src_hash": "c7cc50564e74"
+    },
+    "noteB": {
+      "text": "Haushaltszahlen sind eigene Angaben der Regierung aus deren Medienmitteilungen. Aussagen zu Kosten oder Auswirkungen werden als Behauptung der jeweiligen Partei dargestellt. Die Sitzzahl wurde aus der Wahlseite und der Nachwahlseite abgeleitet und nicht anhand der Mitgliederliste des Parlaments bestätigt. Es wurde nur eine Landtagsumfrage nach der Wahl gefunden, von DemosAU.",
+      "src_hash": "6c409bb897eb"
+    },
+    "pn_lab": {
+      "text": "WA Labor",
+      "src_hash": "d5207a9832be"
+    },
+    "pn_lib": {
+      "text": "WA Liberal Party",
+      "src_hash": "99c14538b9b9"
+    },
+    "pn_grn": {
+      "text": "WA Greens",
+      "src_hash": "af853be3b690"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (WA)",
+      "src_hash": "f4362e0b55e3"
+    },
+    "pd_lab": {
+      "text": "An der Regierung. Premier Roger Cook",
+      "src_hash": "e8be199ef3f5"
+    },
+    "pd_lib": {
+      "text": "Opposition. Vorsitzender Basil Zempilas",
+      "src_hash": "713d9839e682"
+    },
+    "pd_grn": {
+      "text": "Kein Sitz in der Legislativversammlung",
+      "src_hash": "4a43efeb8b97"
+    },
+    "pd_on": {
+      "text": "1 Sitz in der Legislativversammlung, gewonnen bei der Nachwahl in Secret Harbour am 29. August 2026",
+      "src_hash": "1c125200b4be"
+    },
+    "ctx": {
+      "text": "Die letzte Wahl in Western Australia fand am 8. März 2025{1} statt. Western Australia hat feste Amtszeiten von vier Jahren, mit Wahlen am zweiten Samstag im März, daher wird die nächste voraussichtlich am 10. März 2029{2} stattfinden. Dieses Datum ist eine Annahme und nicht angekündigt; bitte auf der Website der Western Australian Electoral Commission überprüfen.",
+      "src_hash": "53c9bf568fe1"
+    }
+  },
+  "bullets": {
+    "wa.energy.lab.1": {
+      "text": "Der Haushalt 2026/27 (7. Mai 2026) umfasst 2,6 Milliarden US-Dollar für Wasser- und Energieprojekte, darunter die Kalgoorlie Vanadium Battery, Pilotprojekte für grünes Eisen und grünen Stahl sowie das Programm Made in WA Energy Affordability Investment.",
+      "src_hash": "0b3334ad4ab9"
+    },
+    "wa.energy.lab.2": {
+      "text": "Der Haushalt sieht 647 Millionen US-Dollar für Westport vor, davon 529 Millionen US-Dollar für den Ausbau der Anketell Road, sowie 973 Millionen US-Dollar für das Netz von Western Power, um die Kapazität im Süden zu erweitern.",
+      "src_hash": "d00c1a616d5e"
+    },
+    "wa.energy.lab.3": {
+      "text": "51 Millionen US-Dollar für Entlastung bei den Energierechnungen: die Energy Assistance Payment, den Dependent Child Rebate, die Air Conditioning Allowance und Energy Ahead.",
+      "src_hash": "c17b6fe1f3b0"
+    },
+    "wa.energy.lib.1": {
+      "text": "Der Energiesprecher der WA Liberal, Steve Thomas, sagt, die Politik der Partei sehe vor, die Laufzeit bestehender Kohlekraftwerke zu verlängern, \"wo nötig und wo möglich\", bis erneuerbare Energien, gestützt durch Gaskraftwerke und Speicher, den Bedarf des Bundesstaates decken können.",
+      "src_hash": "af103aa49ca5"
+    },
+    "wa.energy.lib.2": {
+      "text": "Thomas sagt, die Labor-Regierung des Bundesstaates habe Teile der Energiepolitik der Liberalen aus dem Wahlkampf 2025 übernommen. Er verweist darauf, dass sie 300 Megawatt an Gaskraftwerkskapazität hinzufügen will, und darauf, dass sie vom Plan abrückt, die staatseigenen Kohlekraftwerke im September 2029 stillzulegen.",
+      "src_hash": "094437eabad2"
+    },
+    "wa.energy.lib.3": {
+      "text": "Thomas sagt, die Regierung liege fünf bis zehn Jahre hinter ihrem eigenen Plan für erneuerbare Energien zurück, und die Verzögerung des Whole of System Plan werde sie noch weiter zurückwerfen. Die Liberalen seien einer saubereren Energiewende zu Kosten verpflichtet, die sich Verbraucher leisten können.",
+      "src_hash": "b8646f3fb864"
+    },
+    "wa.energy.on.1": {
+      "text": "Die Bundespartei One Nation sagt, Australien solle aus dem Pariser Abkommen austreten und das Netto-Null-Ziel aufgeben. Parteichefin Pauline Hanson hat außerdem erklärt, sie würde das Bundesministerium für Klimawandel abschaffen.",
+      "src_hash": "2ab8b38208bd"
+    },
+    "wa.energy.on.2": {
+      "text": "Die Gaspolitik der Bundespartei One Nation besagt, die Partei würde \"mehr Gas- und Ölförderung fördern\" und einen nationalen Vermögensfonds einrichten. Hanson hat das von der Bundesregierung geplante Gasreservierungssystem von 20 Prozent als \"verfassungswidrig\" bezeichnet und eine mögliche Klage vor dem High Court angekündigt.",
+      "src_hash": "c78e2e537263"
+    },
+    "wa.energy.on.3": {
+      "text": "Die föderale One-Nation-Partei schlägt Kern- und Wasserkraft neben Kohle vor. Hanson sagt, Kernkraftwerke könnten an den bestehenden Standorten kohlebefeuerter Kraftwerke mit deren Stromleitungen für etwa 6,5 Mrd. $ je Anlage gebaut werden.",
+      "src_hash": "986668c0aa73"
+    },
+    "wa.energy.grn.1": {
+      "text": "Die Grünen argumentieren in ihrem Leitartikel vom Juni 2026 unter Verweis auf Daten zu den Lebenszyklusemissionen, dass LNG kein echter Übergangsbrennstoff ist.",
+      "src_hash": "3c059a08b5b4"
+    },
+    "wa.housing.lab.1": {
+      "text": "Der Haushalt 2026/27 stellt zusätzlich 4,7 Mrd. $ für Wohnungsbau bereit und erhöht die seit 2021 neuen Wohnungsbauinvestitionen damit auf 10,8 Mrd. $.",
+      "src_hash": "e852ce144ac2"
+    },
+    "wa.housing.lab.2": {
+      "text": "Für sozialen und erschwinglichen Wohnungsbau gibt es weitere 1,5 Mrd. $, und 375 Mio. $ finanzieren 500 Wohnungen mit geteiltem Eigentum. Ein Steuerpaket über 297 Mio. $, zu dem auch die Entlastung bei der Stempelsteuer gehört, soll jährlich etwa 6.000 Erstkäufern helfen.",
+      "src_hash": "3f3e5eb31e69"
+    },
+    "wa.housing.lib.1": {
+      "text": "Die föderale Koalition schlägt einen Housing Infrastructure Fund (Fonds für Wohnungsbauinfrastruktur) über 5 Milliarden US-Dollar vor, um bis zu 400.000 Wohnungen zu erschließen, wobei mindestens 1,5 Milliarden US-Dollar für regionale, ländliche und abgelegene Gebiete Australiens reserviert sind. Außerdem schlägt sie vor, die Zuwanderung an die Zahl der fertiggestellten Wohnungen zu koppeln, und das Programm für die 5-Prozent-Anzahlung australischen Staatsbürgern vorzubehalten.",
+      "src_hash": "a7bada8c18f2"
+    },
+    "wa.housing.on.1": {
+      "text": "Die Quellen enthalten keine westaustralien-spezifische Wohnungspolitik von One Nation. Die föderale Plattform von One Nation würde ausländischen Eigentümern von Wohnungen in Australien zwei Jahre Zeit geben, ihren Besitz zu verkaufen, andernfalls würde die Regierung ihn zwangsweise einziehen.",
+      "src_hash": "678274212e19"
+    },
+    "wa.housing.on.2": {
+      "text": "Barnaby Joyce sagte zunächst, dauerhaft ansässige Ausländer ohne Staatsbürgerschaft müssten ebenfalls verkaufen. Später erklärte er, die Richtlinie gelte nicht für dauerhaft ansässige Ausländer, und Hanson bestätigte, dass die Maßnahmen sie nicht betreffen würden.",
+      "src_hash": "9de01fa71a7b"
+    },
+    "wa.housing.grn.1": {
+      "text": "Vor der Wahl (Februar 2025) schlugen die Grünen eine dauerhafte Begrenzung der Mieterhöhungen auf die Inflationsrate (CPI) plus 10 Prozent vor, nach dem Vorbild des ACT, sowie einen zweijährigen Mietstopp.",
+      "src_hash": "f6fb6f509672"
+    },
+    "wa.transport.lab.1": {
+      "text": "Der Haushalt 2026-27 sieht 33,7 Millionen US-Dollar vor, um den kostenlosen öffentlichen Nahverkehr am Sonntag dauerhaft einzuführen, 36,4 Millionen US-Dollar für kostenlosen öffentlichen Nahverkehr für Schülerinnen und Schüler sowie 6 Millionen US-Dollar für das Regional Airfare Zone Cap Scheme.",
+      "src_hash": "df4cdeb33d20"
+    },
+    "wa.transport.lab.2": {
+      "text": "Außerdem enthält er eine Kraftstoff-Unterstützungszahlung von 100 US-Dollar, die 198 Millionen US-Dollar kostet, sowie eine für drei Monate geltende Senkung der Kraftstoffverbrauchsteuer um 32 Cent pro Liter, die 33,1 Millionen US-Dollar kostet.",
+      "src_hash": "6d247b85c462"
+    },
+    "wa.transport.lib.1": {
+      "text": "Die Liberale Partei von Westaustralien erklärt, eine von Basil Zempilas geführte liberale Regierung würde die Karnup Station an der Mandurah Line bauen. Dafür würden 90 Millionen US-Dollar bereitgestellt, der Bau würde 2029 beginnen.",
+      "src_hash": "12e7e0784450"
+    },
+    "wa.transport.lib.2": {
+      "text": "Die Liberalen sagen, die Summe von 90 Millionen US-Dollar beruhe auf öffentlichen Informationen und vergleichbaren Projekten, darunter die Lakelands Station, die 2023 für rund 72 Millionen US-Dollar fertiggestellt wurde. Die endgültigen Kosten würden im Zuge der detaillierten Planung, der Beschaffung und der Projektentwicklung präzisiert.",
+      "src_hash": "d58844f86236"
+    },
+    "wa.transport.on.1": {
+      "text": "Die föderale Vorsitzende von One Nation, Pauline Hanson, befürwortete die Fertigstellung der Inland Rail und anschließend deren Verlängerung bis Gladstone. Außerdem unterstützte sie die Wiederbelebung des Bradfield-Plans, um den Regenzeitabfluss aus Nordqueensland in das Murray-Darling-Becken umzuleiten. Die Quellen enthalten keine WA-spezifische Verkehrspolitik von One Nation.",
+      "src_hash": "1fbb3c9eca16"
+    },
+    "wa.transport.grn.1": {
+      "text": "In den ausgewerteten Quellen wurde keine Verkehrspolitik der Grünen in Westaustralien gefunden.",
+      "src_hash": "813078ec7cb3"
+    },
+    "wa.budget.lab.1": {
+      "text": "Der Haushalt der Regierung von Westaustralien für 2026-27 prognostiziert einen Betriebsüberschuss von 3,5 Milliarden $ im Jahr 2025-26 und von 2,4 Milliarden $ im Jahr 2026-27, mit weiteren Überschüssen in jedem der folgenden Jahre. Zudem umfasst er ein Infrastrukturprogramm über vier Jahre in Höhe von 44,3 Milliarden $.",
+      "src_hash": "36c8dbbd672a"
+    },
+    "wa.budget.lab.2": {
+      "text": "Zu den wichtigsten neuen Initiativen gehören 9,1 Milliarden $ für Gesundheit und psychische Gesundheit, 4,7 Milliarden $ für das Wohnungsangebot und die Wohnungsbezahlbarkeit, über 1 Milliarde $ Entlastung bei den Lebenshaltungskosten sowie zusätzliche 1,9 Milliarden $ für Bildung und Ausbildung. Die Maßnahmen zur Lebenshaltungskosten umfassen eine einmalige Kraftstoff-Unterstützungszahlung von 100 $ für alle Westaustralierinnen und Westaustralier mit einem gültigen Führerschein.",
+      "src_hash": "0804fcf1b13a"
+    },
+    "wa.budget.lib.1": {
+      "text": "Die WA-Liberalen erklären, eine liberal-nationale Regierung würde die Lohnsummensteuer-Freigrenze von 1 Million auf 1,5 Millionen US-Dollar anheben. Dadurch würde die Lohnsummensteuer für 3.500 Unternehmen abgeschafft und rund 14.500 Arbeitgeber würden entlastet. Ein Unternehmen mit einer Lohnsumme von 2 Millionen US-Dollar würde seinen effektiven Steuersatz nach ihren Angaben von 3,17 Prozent auf 1,72 Prozent senken.",
+      "src_hash": "2fa795bf6ecb"
+    },
+    "wa.budget.lib.2": {
+      "text": "Die WA-Liberalen schätzen, dass die Reform der Lohnsummensteuer jährlich 300 Millionen US-Dollar kosten würde. Das seien 85 Millionen US-Dollar weniger als die zusätzliche Lohnsummensteuer, die im vergangenen Haushaltsjahr von Unternehmen in WA eingenommen wurde.",
+      "src_hash": "fdcc8326205f"
+    },
+    "wa.budget.lib.3": {
+      "text": "Die WA-Liberalen erklären, die jährlichen Einnahmen aus der Lohnsummensteuer seien von 3,3 Milliarden US-Dollar im Jahr 2017/18 auf 6,2 Milliarden US-Dollar im vergangenen Haushaltsjahr gestiegen, und die Freigrenze sei seit 2020 nicht angepasst worden.",
+      "src_hash": "70086d753f57"
+    },
+    "wa.budget.on.1": {
+      "text": "Hanson sagte, die föderale One Nation würde das \"Klimawandel-Ministerium abschaffen und dabei 30 Milliarden US-Dollar einsparen\". Außerdem sagte sie, die Partei würde eine Gaspolitik einführen, nach der die Regierung sich an inländischen Projekten beteiligen und die Erträge zur Schuldentilgung verwenden könnte.",
+      "src_hash": "2b0879c66ea4"
+    },
+    "wa.budget.on.2": {
+      "text": "Eine Analyse sagt, die bundesweiten Maßnahmen der One Nation gegen die Lebenshaltungskosten könnten den Haushalt mehr als 90 Milliarden US-Dollar kosten. Zu den Maßnahmen gehören die Halbierung der Kraftstoffsteuer für drei Jahre sowie die Abschaffung der GST auf Versicherungen und das Einkommenssplitting; die Analyse nennt Ökonomen, die bezweifeln, dass die vorgeschlagenen Ausgabenkürzungen dies decken würden.",
+      "src_hash": "6c07c845fbc4"
+    },
+    "wa.budget.grn.1": {
+      "text": "Abgeordnete der Grünen sagten, sie seien mit dem Haushalt von Western Australia unzufrieden, ohne Details zu nennen (Leitartikel vom 2. Juli 2026).",
+      "src_hash": "8a7e010e2172"
+    },
+    "wa.services.lab.1": {
+      "text": "Gesundheit: Der Haushalt 2026-27 enthält 9,1 Milliarden US-Dollar für Gesundheit und psychische Gesundheit, darunter 6,5 Milliarden US-Dollar für die vorderste Front der Krankenhausversorgung sowie 1,5 Milliarden US-Dollar für die Gesundheitsinfrastruktur und den Building Hospitals Fund. Rund 900 zusätzliche Krankenhausbetten gehen in Betrieb.",
+      "src_hash": "51497fed2bcb"
+    },
+    "wa.services.lab.2": {
+      "text": "Bildung: zusätzliche 1,9 Milliarden US-Dollar für Bildung und Ausbildung, 124 Millionen US-Dollar für die Fortführung des gebührenarmen und gebührenfreien TAFE im Jahr 2027 sowie 90 Millionen US-Dollar für eine dritte WA Student Assistance Payment von 150 US-Dollar je Grundschul- oder Vorschulkind und 250 US-Dollar je Schüler der weiterführenden Schule.",
+      "src_hash": "e07d18fb1b8f"
+    },
+    "wa.services.lib.1": {
+      "text": "Zempilas versprach im Juni 2026 ein neues Krankenhaus in Yanchep. Kosten wurden nicht genannt.",
+      "src_hash": "b5c073c08c47"
+    },
+    "wa.services.on.1": {
+      "text": "Die föderale One Nation schlägt eine Royal Commission zur Verwaltung von COVID-19 durch australische Regierungen vor und lehnt COVID-19-Impfpflichten ab. Außerdem will sie „überprüfen“ lassen, wofür während der Pandemie 3 Mrd. $ an Medikamenten in das Pharmaceutical Benefits Scheme aufgenommen wurden.",
+      "src_hash": "f17144feaf79"
+    },
+    "wa.services.on.2": {
+      "text": "Die föderale One Nation hat versprochen, Australien aus der Weltgesundheitsorganisation zu lösen und die Therapeutic Goods Administration abzuschaffen, wobei ihre „wesentlichen Funktionen“ in das Gesundheitsministerium überführt würden. Zudem schlägt sie vor, Medicare-Karten um ein Foto-Ausweisdokument zu ergänzen.",
+      "src_hash": "a79d216d40ee"
+    },
+    "wa.services.grn.1": {
+      "text": "In den gelesenen Quellen wurde keine Gesundheits-, Bildungs- oder Justizpolitik der Greens in Westaustralien gefunden.",
+      "src_hash": "6fbef2c28417"
+    },
+    "wa.other.lab.1": {
+      "text": "Die WA-Arbeitskräftestrategie 2026–2030 ist der Fünfjahresplan der Landesregierung zur Qualifizierung von Arbeitskräften für vorrangige Branchen, darunter Wohnungsbau, Infrastruktur, saubere Energie, Verteidigung und Pflege. Sie legt fünf Prioritäten fest, die über 40 gezielte Maßnahmen umgesetzt werden sollen.",
+      "src_hash": "320122eeac1a"
+    },
+    "wa.other.lab.2": {
+      "text": "Das Construction Visa Subsidy Program gewährt Zuschüsse von bis zu 10.000 $ für Kosten der qualifizierten Zuwanderung, etwa Agentengebühren, Visagebühren und Umzugskosten. Ein Verteidigungsindustrie-Zweig ist nun im State Nominated Migration Program verfügbar, und zwar ausschließlich über den Visumsweg Subclass 190.",
+      "src_hash": "9b4c778db33b"
+    },
+    "wa.other.lib.1": {
+      "text": "Die föderale Koalition, zu der die Liberalen gehören, erklärt, sie würde die Netto-Zuwanderung aus Übersee in den ersten zwei Jahren auf 100.000 pro Jahr senken und im vierten Jahr auf etwa 160.000. Außerdem erklärt sie, den Bestand an Inhabern befristeter Visa über vier Jahre um rund 650.000 verringern zu wollen. Die Quellen enthalten keine Zuwanderungspolitik der Liberalen auf Ebene des Bundesstaates WA.",
+      "src_hash": "522bd7cf3a67"
+    },
+    "wa.other.lib.2": {
+      "text": "Die föderale Koalition erklärt, sie würde die Temporary Graduate Visas abschaffen und die meisten Zweitantragsteller für Studentenvisa einschränken. Sie schätzt die Haushaltswirkung des Pakets auf etwa 260 Millionen $ über vier Jahre und erklärt, sie habe dafür mit dem Parliamentary Budget Office zusammengearbeitet.",
+      "src_hash": "7ef879ef8c1b"
+    },
+    "wa.other.on.1": {
+      "text": "Pauline Hanson sagte, bei den Präferenzen für die bevorstehende Nachwahl zum Landtag im Wahlkreis Secret Harbour sei keine Vereinbarung mit den WA Liberals getroffen worden. Sie sagte außerdem, sie würde \"auf jeden Fall\" gern mit dem Oppositionsführer von WA, Basil Zempilas, zusammenarbeiten, der erklärt hat, er sei offen für eine Zusammenarbeit mit One Nation.",
+      "src_hash": "84b97a419d02"
+    },
+    "wa.other.on.2": {
+      "text": "Der bundesweite Einwanderungsplan von One Nation würde über drei Jahre 750.000 Inhaber befristeter Visa und Visa-Überschreiter abbauen, wodurch die Nettozuwanderung in diesem Zeitraum negativ würde. Danach würde eine Obergrenze für die Nettozuwanderung von 130.000 pro Jahr gelten.",
+      "src_hash": "e1dd05111d02"
+    },
+    "wa.other.on.3": {
+      "text": "One Nation auf Bundesebene schlägt außerdem vor, die jährliche Aufnahme von Flüchtlingen von 20.000 Plätzen auf 2.000 zu senken und Elternvisa abzuschaffen. Hanson sagt, dies würde die Ausgaben für Migration über das Jahrzehnt um 100 Milliarden US-Dollar senken, basierend auf einer Analyse von One Nation zu Daten des Finanzministeriums, die das Parlamentarische Haushaltsbüro nicht modelliert hat.",
+      "src_hash": "691235121db5"
+    },
+    "wa.other.grn.1": {
+      "text": "In den gelesenen Quellen wurde keine sonstige Landespolitik der WA Greens gefunden.",
+      "src_hash": "8aced7fa9a69"
+    },
+    "wa.polls.1": {
+      "text": "DemosAU (veröffentlicht am 27. August 2026, 658 Befragte): Labor 33 %, One Nation 21 % (plus 3), Liberal 21 % (minus 2), Grüne 12 %, Nationals 4 %. Zweiparteien-Präferenz nach den bisherigen Präferenzströmen: Labor 54, Koalition 46. Bevorzugter Premier: Cook 46, Zempilas 32.",
+      "src_hash": "daa63b774140"
+    },
+    "wa.polls.2": {
+      "text": "Sitze in der Legislativversammlung mit 59 Sitzen, abgeleitet aus den Seiten zur Wahl und zu Nachwahlen: Labor 45, Liberal 6, Nationals 6, One Nation 1, unabhängig 1, Grüne 0. Labor gewann im März 2025 46 Sitze; Paul Papalia trat zurück, und One Nation gewann seinen Wahlkreis Secret Harbour am 29. August 2026; Jonathan Huston verließ die Liberalen im Juni 2026.",
+      "src_hash": "42ccb124b6a0"
+    }
+  }
+}

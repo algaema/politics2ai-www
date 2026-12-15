@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Doorashada Galbeedka Australia 2029: Isbarbardhigga Siyaasadaha Xisbiyada",
+      "src_hash": "ce31a4680159"
+    },
+    "sub": {
+      "text": "Labor, Liberal, One Nation, Greens. Waxa ay xisbi walba sameeyeen ama soo jeediyeen tan iyo doorashadii Maarso 2025. Dhibic walba waxaa ku xiran ilaha lambar la siiyay; “lama helin” waxa uu macnaynayaa in ilaha la akhriyay aysan sheegin. Waxa la cusboonaysiiyay 15 Dec 2026.",
+      "src_hash": "f0e31f8c4629"
+    },
+    "notice": {
+      "text": "Labor waxa ay maamulaysay Galbeedka Australia tan iyo doorashadii Maarso 2025. Gelitaankeeda waa go'aamo dawladeed iyo tallaabooyin miisaaniyadda; gelitaanka xisbiyada kale waa soo jeedin, waxayna isbeddeli karaan ka hor doorashada xigta. Nationals WA (6 kursi) iyo madaxbannaanida lama daboolin. Websaayidka One Nation ee WA wuu diiday helitaanka otomaatiga, Liberal iyo Greens siyaasad la akhrin karo oo yar ayay lahaayeen, sidaas darteed tiirarkaas waa kuwo yar.",
+      "src_hash": "3659cc975bf0"
+    },
+    "cdLabel": {
+      "text": "Tirinta dib-u-dhaca ilaa maalinta codbixinta, Sabtida 10 Maarso 2029 (8:00 subaxnimo AWST, taariikh la qaatay)",
+      "src_hash": "b959be53a1a2"
+    },
+    "termLine": {
+      "text": "Muddada: 8-ka Maarso 2025 ilaa 10-ka Maarso 2029 (la qaatay). {p}% ayaa la soo dhaafay.",
+      "src_hash": "81314ca49430"
+    },
+    "polled": {
+      "text": "Maalinta codbixinta ayaa timid ama way dhaaftay. Natiijooyinka eeg Guddiga Doorashada Galbeedka Australia (Western Australian Electoral Commission).",
+      "src_hash": "c7cc50564e74"
+    },
+    "noteB": {
+      "text": "Tirooyinka miisaaniyadda waa sheegashooyinka Dowladda laftiisa ee warbaahinta. Sheegashooyinka kharashka ama saamaynta waxa lagu muujiyaa inay yihiin sheegashada xisbigaas. Tirada kuraasta waxa laga soo qaaday bogga doorashada iyo bogga doorashada dib-u-dhigga, mana la xaqiijin liiska xubnaha Baarlamaanka. Waxa la helay hal sahan dowladeed oo doorashada ka dib lagu sameeyay, kaas oo ka yimid DemosAU oo keliya.",
+      "src_hash": "6c409bb897eb"
+    },
+    "pn_lab": {
+      "text": "WA Labor",
+      "src_hash": "d5207a9832be"
+    },
+    "pn_lib": {
+      "text": "WA Liberal Party",
+      "src_hash": "99c14538b9b9"
+    },
+    "pn_grn": {
+      "text": "WA Greens",
+      "src_hash": "af853be3b690"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (WA)",
+      "src_hash": "f4362e0b55e3"
+    },
+    "pd_lab": {
+      "text": "Waa dowladda hadda taliska haysa. Ra'iisul wasaaraha Roger Cook",
+      "src_hash": "e8be199ef3f5"
+    },
+    "pd_lib": {
+      "text": "Mucaarad. Hogaamiyaha Basil Zempilas",
+      "src_hash": "713d9839e682"
+    },
+    "pd_grn": {
+      "text": "Ma haysto kursi ku jira Golaha Sharciyeynta",
+      "src_hash": "4a43efeb8b97"
+    },
+    "pd_on": {
+      "text": "1 kursi oo Golaha Sharciyeynta ah, oo laga guuleystay doorashadii dib-u-doorashada ee Secret Harbour ee 29 Agoosto 2026",
+      "src_hash": "1c125200b4be"
+    },
+    "ctx": {
+      "text": "Doorashadii ugu dambeysay ee Western Australia waxaa la qabtay 8 Maarso 2025{1}. Western Australia waxay leedahay muddo sadex sano oo go'an, doorashooyinkana waxay dhacaan Sabtida labaad ee bisha Maarso, sidaas darteed doorashada soo socota waxaa la filayaa 10 Maarso 2029{2}. Taariikhdaas waa mid la malaynayo, ma aha mid la ogeysiiyay; xaqiiji boggaga Guddiga Doorashooyinka ee Western Australia.",
+      "src_hash": "53c9bf568fe1"
+    }
+  },
+  "bullets": {
+    "wa.energy.lab.1": {
+      "text": "Miisaaniyadda 2026-27 (7-dii May 2026) waxaa ku jira $2.6 bilyan oo loogu talagalay mashaariic biyo iyo tamar, oo ay ku jiraan Kalgoorlie Vanadium Battery, mashruucyada tijaabada ah ee birta iyo cusbada cagaaran (green iron and steel), iyo Made in WA Energy Affordability Investment Program.",
+      "src_hash": "0b3334ad4ab9"
+    },
+    "wa.energy.lab.2": {
+      "text": "Miisaaniyadda waxaa ku jira $647 milyan oo loogu talagalay Westport, oo ay ka mid yihiin $529 milyan oo loogu talagalay hagaajinta Anketell Road, iyo $973 milyan oo loogu talagalay shabakadda Western Power si loo ballaariyo awoodda Koonfurta.",
+      "src_hash": "d00c1a616d5e"
+    },
+    "wa.energy.lab.3": {
+      "text": "$51 milyan oo lagu caawinayo dhimista biilasha tamarta: Energy Assistance Payment, Dependent Child Rebate, Air Conditioning Allowance iyo Energy Ahead.",
+      "src_hash": "c17b6fe1f3b0"
+    },
+    "wa.energy.lib.1": {
+      "text": "Afhayeenka tamarta ee Xisbiga Liberal ee WA, Steve Thomas, wuxuu sheegay in siyaasadda xisbigu ay ogolaato in la kordhiyo nolosha dhuxusha ee shidaalka ah ee jirta, \"marka loo baahdo iyo marka suurtogal tahay\", ilaa tamarta dib loo cusboonaysiin karo iyo kaydinta, oo ay taageerto gaaska, ay awoodaan inay daboolaan baahiyaha gobolka.",
+      "src_hash": "af103aa49ca5"
+    },
+    "wa.energy.lib.2": {
+      "text": "Thomas wuxuu sheegayaa in dowladda Labor ee gobolka ay qaadatay qaar ka mid ah siyaasadda tamarta ee Liberal ee doorashadii 2025. Wuxuu tilmaamayaa inay diyaarinayso in lagu daro 300 megawatt oo tamar gaas ah, iyo inay ka tagtay xiridda warshadaha korontada dhuxusha ee milkiilaha gobolka ah bishii Sebtember 2029.",
+      "src_hash": "094437eabad2"
+    },
+    "wa.energy.lib.3": {
+      "text": "Thomas wuxuu sheegayaa in dowladdu ka dib tahay qorshihii tamarta dib loo cusboonaysiin karo ee ay lafteeda lahayd shan ilaa toban sano, iyo in dib u dhigista Whole of System Plan ay ka dhigi doonto mid ka sii dambeeya. Wuxuu sheegayaa in Liberal ay ballan qaadeen isbeddel tamar oo nadiif ah oo qiimihiisu macaamiisha awoodi karaan.",
+      "src_hash": "b8646f3fb864"
+    },
+    "wa.energy.on.1": {
+      "text": "Xisbiga federaalka ee One Nation wuxuu sheegayaa in Australia ay ka baxdo Heshiiska Paris oo ay joojiso net zero. Hoggaamiyaha Pauline Hanson ayaa sidoo kale sheegay inay tirtiri doonto waaxda federaalka ee isbedelka cimilada.",
+      "src_hash": "2ab8b38208bd"
+    },
+    "wa.energy.on.2": {
+      "text": "Siyaasadda gaaska ee federaalka ee One Nation wuxuu sheegayaa in xisbigu \"dhiirrigelin doono kordhinta soo saarista gaaska iyo saliidda\" oo uu dhisi doono sanduuq dhaqaale oo qaran. Hanson waxay ku tilmaantay qorshaha dowladda federaalka ee ah in 20 boqolkiiba gaaska la keydiyo \"mid aan waafaqsanayn dastuurka\", waxayna soo jeedisay in laga dacwoodo Maxkamadda Sare (High Court).",
+      "src_hash": "c78e2e537263"
+    },
+    "wa.energy.on.3": {
+      "text": "Xisbiga federaalka ee One Nation wuxuu soo jeedinayaa korontada nukliyeerka iyo tamaha biyaha, oo ay weheliyaan dhuxusha. Hanson wuxuu sheegay in xarumaha nukliyeerka la dhisi karo qiyaastii $6.5b midkiiba, meelaha xarumaha korontada dhuxusha ee hadda jira, iyagoo isticmaalaya khadadka gudbinta ee xarumahaas.",
+      "src_hash": "986668c0aa73"
+    },
+    "wa.energy.grn.1": {
+      "text": "Tafatirka Greens ee June 2026 wuxuu doodayaa in LNG aanu ahayn shidaal wareegid dhab ah, isagoo tilmaamaya xogta hawlaha wareegga nolosha ee hawaaga.",
+      "src_hash": "3c059a08b5b4"
+    },
+    "wa.housing.lab.1": {
+      "text": "Miisaaniyadda 2026-27 waxay ku dartaa $4.7 bilyan guryaha, taasoo kordhisa maalgashiga guryaha cusub ee laga bilaabo 2021 ilaa $10.8 bilyan.",
+      "src_hash": "e852ce144ac2"
+    },
+    "wa.housing.lab.2": {
+      "text": "Guryaha bulshada iyo kuwa la awoodi karo waxaa lagu daraa $1.5 bilyan, $375 milyan ayaa maalgelinaya 500 guri oo wadaag-sahamin leh. Xirmo canshuur oo $297 milyan ah, oo ay ku jiraan dhimista canshuurta guryaha (stamp duty), ayaa la filayaa inay caawiso qiyaastii 6,000 qof oo guri ku iibsanaya markii ugu horreysay sannadkiiba.",
+      "src_hash": "3f3e5eb31e69"
+    },
+    "wa.housing.lib.1": {
+      "text": "Mojihii federaal ee Coalition-ka wuxuu soo jeedinayaa Sanduuq Kaabayaasha Guryaha oo ah $5 bilyan si loo furo ilaa 400,000 guri, iyadoo ugu yaraan $1.5 bilyan loo ilaaliyo Australia gobollada, miyiga iyo meelaha fog. Wuxuu sidoo kale soo jeedinayaa in socdaalka lagu xaddido dhamaystirka guryaha, iyo in nidaamka dhigasha 5 boqolkiiba loogu talagalo kaliya muwaadiniinta Australia.",
+      "src_hash": "a7bada8c18f2"
+    },
+    "wa.housing.on.1": {
+      "text": "Ilaha ma bixiyaan siyaasad guri oo gaar u ah WA ee One Nation. Qorshaha federaalka ee One Nation wuxuu siin doonaa lahaanshaha guryaha Australia ee leh milkiileyaasha ajnabiga ah laba sano oo ay ku iibiyaan hantidooda ama dowladdu ay kala qaadato.",
+      "src_hash": "678274212e19"
+    },
+    "wa.housing.on.2": {
+      "text": "Barnaby Joyce markii hore wuxuu sheegay in qof deganaansho joogto ah oo aan muwaadin ahayn sidoo kale iibin lagu qasbi doono. Dambe wuxuu sheegay in siyaasadda aan ku fidin deganaanshaha joogtada ah, Hanson na waxay xaqiijisay in tallaabooyinkaasi aysan saameyn ku yeelan doonin iyaga.",
+      "src_hash": "9de01fa71a7b"
+    },
+    "wa.housing.grn.1": {
+      "text": "Doorashadii ka hor (Febraayo 2025) Greens waxay soo jeediyeen xaddidaad joogto ah oo kor u kaca kirada ah CPI + 10%, oo ku salaysan moodelka ACT, iyo joojin kirada laba sano ah.",
+      "src_hash": "f6fb6f509672"
+    },
+    "wa.transport.lab.1": {
+      "text": "Miisaaniyadda 2026-27 waxaa ku jira $33.7 milyan oo lagu sameynayo gaadiidka dadweynaha ee Axadaha bilaashka ah mid joogto ah, $36.4 milyan oo gaadiidka dadweynaha ee bilaashka ah ee ardayda dugsiga, iyo $6 milyan oo ah Regional Airfare Zone Cap Scheme.",
+      "src_hash": "df4cdeb33d20"
+    },
+    "wa.transport.lab.2": {
+      "text": "Waxa kale oo ku jira Lacag Taageero Shidaal oo $100 ah oo kharashkeedu yahay $198 milyan, iyo dhimista canshuurta shidaalka ee 32 senti litirkiiba muddo saddex bilood ah oo kharashkeedu yahay $33.1 milyan.",
+      "src_hash": "6d247b85c462"
+    },
+    "wa.transport.lib.1": {
+      "text": "Xisbiga Liberal ee WA wuxuu sheegay in Dawlad Liberal oo ay hogaamineyso Basil Zempilas ay dhisi doonto Saldhigga Karnup ee Khadka Mandurah. Waxay qoondayn doontaa $90 milyan, dhismuna wuxuu bilaabmi doonaa 2029.",
+      "src_hash": "12e7e0784450"
+    },
+    "wa.transport.lib.2": {
+      "text": "Liberalku waxay sheegayaan in qaddarka $90 milyan lagu salaysan yahay macluumaad dadweyne iyo mashaariic la mid ah, oo ay ku jiraan Saldhigga Lakelands, kaas oo la dhammeeyay 2023 qiimo qiyaastii $72 milyan ah. Waxay sheegayaan in kharashka ugu dambeeya lagu hagaajin doono naqshadeynta faahfaahsan, iibsashada iyo horumarinta mashruuca.",
+      "src_hash": "d58844f86236"
+    },
+    "wa.transport.on.1": {
+      "text": "Hogaamiyaha federaalka ee One Nation, Pauline Hanson, wuu taageeray in la dhammeeyo Inland Rail ka dibna la kordhiyo ilaa Gladstone. Waxay sidoo kale taageeratay in dib loo soo nooleeyo qorshaha Bradfield si loo jeediyo biyaha daadka xilliga roobka ee Waqooyiga Queensland ee loo galo Murray-Darling Basin. Ilaha la akhriyay ma bixin siyaasad gaar ah oo gaadiidka One Nation ee WA.",
+      "src_hash": "1fbb3c9eca16"
+    },
+    "wa.transport.grn.1": {
+      "text": "Ilaha la akhriyay lama helin siyaasadda gaadiidka ee Greens ee WA.",
+      "src_hash": "813078ec7cb3"
+    },
+    "wa.budget.lab.1": {
+      "text": "Miisaaniyadda Dowladda WA ee 2026-27 waxay saadaalisaa farqi hawlgal oo dhan $3.5 bilyan sannadka 2025-26 iyo $2.4 bilyan sannadka 2026-27, iyadoo sannadaha soo socda oo dhan lagu sii hayo farqi wanaagsan. Waxay sidoo kale ku jirtaa barnaamij kharash qorshe ah oo dhan $44.3 bilyan muddo afar sano ah.",
+      "src_hash": "36c8dbbd672a"
+    },
+    "wa.budget.lab.2": {
+      "text": "Hindisaha cusub ee muhiimka ah waxaa ka mid ah $9.1 bilyan oo loogu talagalay caafimaadka iyo caafimaadka maskaxda, $4.7 bilyan oo loogu talagalay bixinta guryaha iyo awoodda iyo jaaliyadda, in ka badan $1 bilyan oo caawimo kharashyada nolosha ah, iyo $1.9 bilyan oo dheeri ah oo loogu talagalay waxbarashada iyo tababarka. Tallaabooyinka kharashyada nolosha waxaa ka mid ah lacag hal mar ah oo ah $100 Fuel Support Payment oo loogu talagalay dhammaan dadka Western Australia ee haysta shatiga gaadiidka ee sax ah.",
+      "src_hash": "0804fcf1b13a"
+    },
+    "wa.budget.lib.1": {
+      "text": "Xisbiga Liberal ee WA wuxuu sheegay in Dowladda Qaranka ee Liberal ay kor u qaadi doonto heerka canshuurta mushahara ee aan lagu biirin karin, oo ka kordhaysa $1 milyan ilaa $1.5 milyan, taas oo sheegay inay ka saari doonto canshuurta mushahara 3,500 shirkadood oo ay kaaliyo qiyaastii 14,500 shaqo-bixiye. Waxay sheegeen in shirkad leh mushahara $2 milyan ah ay hoos u dhigi doonto heerka canshuurta ee dhabta ah ka 3.17 boqolkiiba ilaa 1.72 boqolkiiba.",
+      "src_hash": "2fa795bf6ecb"
+    },
+    "wa.budget.lib.2": {
+      "text": "Xisbiga Liberal ee WA wuxuu qiyaasay in dib-u-habaynta canshuurta mushahara ay kharash ahaan doonto $300 milyan sannad kasta. Waxay sheegeen in tani ka yar tahay $85 milyan marka loo barbardhigo canshuurta mushahara ee dheeraadka ah ee laga ururiyay shirkadaha WA sannadkii maaliyadeed ee la soo dhaafay.",
+      "src_hash": "fdcc8326205f"
+    },
+    "wa.budget.lib.3": {
+      "text": "Xisbiga Liberal ee WA wuxuu sheegay in ururinta sannadlaha ah ee canshuurta mushahara ay ka kordheen $3.3 bilyan sannadkii 2017-18 ilaa $6.2 bilyan sannadkii maaliyadeed ee la soo dhaafay, iyo in heerka aan weli la beddelin tan iyo 2020.",
+      "src_hash": "70086d753f57"
+    },
+    "wa.budget.on.1": {
+      "text": "Hanson waxay sheegtay in Xisbiga One Nation ee federaalka \"uu jari doono Waaxda Isbedelka Cimilada, taas oo keeni doonta kaydin $30 bilyan.\" Waxay sidoo kale sheegtay in xisbigu uu soo bandhigi doono siyaasad gaas ah oo dowladdu ku qaadan karto saami ku leedahay mashaariicda gudaha dalka, iyana ku isticmaali karto dakhliga laga helo si ay u yareyso deynta.",
+      "src_hash": "2b0879c66ea4"
+    },
+    "wa.budget.on.2": {
+      "text": "Hal falanqeyn ayaa sheegaya in siyaasadaha kharashka nolosha ee federaalka ee One Nation ay kharash ka geysan karaan miisaaniyadda in ka badan 90 bilyan oo doollar. Siyaasadaha waxaa ka mid ah in cashuurta shidaalka la badho muddo saddex sano ah, in cashuurta GST laga saaro caymiska iyo kala qaybsiga dakhliga, iyo falanqeyntu waxay sheegaysaa in dhaqaaleyahannada ay su'aal ka keenayaan in dhimista kharashyada la soo jeedsiyay ay ku filan doonto inay daboolaan.",
+      "src_hash": "6c07c845fbc4"
+    },
+    "wa.budget.grn.1": {
+      "text": "Xildhibaanada Greens waxay sheegeen in aysan ku faraxsanayn miisaaniyadda WA, iyaga oo aan faahfaahin la siin (tafatirka oo taariikhdiisu tahay 2 July 2026).",
+      "src_hash": "8a7e010e2172"
+    },
+    "wa.services.lab.1": {
+      "text": "Caafimaadka: Miisaaniyadda 2026-27 waxay ku jirtaa 9.1 bilyan oo doollar oo caafimaad iyo caafimaadka maskaxda, oo ay ku jiraan 6.5 bilyan oo doollar oo adeegyada isbitaallada hore ah, iyo 1.5 bilyan oo doollar oo dhismaha caafimaadka iyo Sanduuqa Dhismaha Isbitaallada. Qiyaastii 900 sariir oo isbitaal oo dheeraad ah ayaa diyaar noqonaya.",
+      "src_hash": "51497fed2bcb"
+    },
+    "wa.services.lab.2": {
+      "text": "Waxbarashada: 1.9 bilyan oo doollar oo dheeraad ah oo waxbarasho iyo tababar, 124 milyan oo doollar si loo sii wado TAFE oo kharash yar ama bilaash ah sanadka 2027, iyo 90 milyan oo doollar oo loogu talagalay Lacagta Caawinta Ardayda WA ee saddexaad oo ah 150 doollar ardayga dugsiga hoose ama dugsiga ubbaxa, iyo 250 doollar ardayga dugsiga dhexe.",
+      "src_hash": "e07d18fb1b8f"
+    },
+    "wa.services.lib.1": {
+      "text": "Zempilas wuxuu ballan qaaday isbitaal cusub oo ku yaal Yanchep bishii Juun 2026. Kharash lagama bixin.",
+      "src_hash": "b5c073c08c47"
+    },
+    "wa.services.on.1": {
+      "text": "Hay'adda Federal One Nation waxay soo jeedinaysaa in la sameeyo Guddi Boqortooyo (Royal Commission) oo baari doona sida dawladaha Australia u maareeyeen COVID-19, waxayna ka soo horjeesaa shuruucda looga dhigayo talaalka COVID-19. Waxay sidoo kale rabtaa in la \"dib u eego\" $3bn oo daawooyo ah oo la ansixiyay barnaamijka faa'iidooyinka daawada (pharmaceutical benefits scheme) inta lagu jiray faafitaanka cudurka.",
+      "src_hash": "f17144feaf79"
+    },
+    "wa.services.on.2": {
+      "text": "Hay'adda Federal One Nation waxay ballan qaadday inay Australia ka saarto Ururka Caafimaadka Adduunka (World Health Organization) iyo inay joojiso Hay'adda Alaabta Daawada ee Therapeutic Goods Administration, iyada oo \"shaqooyinkeeda muhiimka ah\" u wareejinaysa wasaaradda caafimaadka. Waxay sidoo kale soo jeedisay in kaararka Medicare lagu daro sawir aqoonsi (photo ID).",
+      "src_hash": "a79d216d40ee"
+    },
+    "wa.services.grn.1": {
+      "text": "Ilaha la akhriyay ma ku helin siyaasad gobol oo caafimaad, waxbarasho ama caddaalad oo ay leedahay WA Greens.",
+      "src_hash": "6fbef2c28417"
+    },
+    "wa.other.lab.1": {
+      "text": "Strategi Shaqaalaha WA 2026–2030 waa qorshaha shan-sano ee Dowladda Gobolka ee lagu dhisayo shaqaalaha warshadaha mudada muhiimka ah, oo ay ku jiraan guryaha, kaabayaasha, tamarta nadiifka ah, difaaca iyo daryeelka. Waxay dejinaysaa shan mudnaan, oo lagu fulinayo 40 ficil oo bartilmaameed ah.",
+      "src_hash": "320122eeac1a"
+    },
+    "wa.other.lab.2": {
+      "text": "Barnaamijka Deeqda Fiisaha Dhismaha wuxuu siiyaa deeqo ilaa $10,000 oo loogu talagalay kharashyada hijrada xirfadleyda, sida khidmadaha wakiilka, kharashyada fiisaha iyo guuritaanka. Hadda waxaa diyaar u ah qaybta warshadaha difaaca ee Barnaamijka Hijrada ee Gobolka ee la magacaabo, oo keliya marinka fiisaha Subclass 190.",
+      "src_hash": "9b4c778db33b"
+    },
+    "wa.other.lib.1": {
+      "text": "Isbahaysiga federaalka, oo ku jira Liberals-ka, wuxuu sheegay inuu hoos u dhigi doono hijrada badan ee dibadda ilaa 100,000 sanadkiiba sannadihii ugu horreeyay labada sano, ka dibna qiyaastii 160,000 sanadka afaraad. Wuxuu sidoo kale sheegay inuu yareyn doono tirada dadka haysta fiisaha ku meel gaarka ah qiyaastii 650,000 muddo afar sano ah. Ilaha lagu cabbiray ma bixiyaan siyaasadda hijrada ee Liberals-ka ee Gobolka WA.",
+      "src_hash": "522bd7cf3a67"
+    },
+    "wa.other.lib.2": {
+      "text": "Isbahaysiga federaalka wuxuu sheegay inuu baabi'in doono Fiisaha Ardayda Dhamaystiran ee Ku Meel-gaarka ah, wuxuuna xaddidi doono inta badan codsiyada labaad ee fiisaha ardayda. Wuxuu qiyaasay in xirmadan ay saamayn miisaaniyadeed ku yeelan doonto qiyaastii $260 milyan muddo afar sano ah, wuxuuna sheegay inuu la shaqeeyay Xafiiska Miisaaniyadda Baarlamaanka.",
+      "src_hash": "7ef879ef8c1b"
+    },
+    "wa.other.on.1": {
+      "text": "Pauline Hanson waxay sheegtay in aysan jirin heshiis lagu gaaray Liberaalka WA ee codadka dambe (preferences) ee doorashada gaarka ah ee gobolka Secret Harbour oo soo socota. Waxay sidoo kale sheegtay in ay \"hubaal\" jeclaan lahayd inay la shaqeyso Hogaamiyaha Mucaaradka WA Basil Zempilas, kaas oo sheegay inuu u furan yahay inuu la shaqeeyo One Nation.",
+      "src_hash": "84b97a419d02"
+    },
+    "wa.other.on.2": {
+      "text": "Qorshaha hijrada federaalka ee One Nation wuxuu dhimi doonaa 750,000 oo ka mid ah dadka haysta fiisooyin ku meel gaadh ah iyo kuwa ka dhaafay muddada fiisooyinkooda saddex sano gudahood, taasoo ka dhigi doonta isku dhafka hijrada dibada ee saafiga ah mid taban muddadaas. Ka dib, waxaa dhaqan galaya xad sare oo isku dhafka hijrada dibada ee saafiga ah oo ah 130,000 sanadkiiba.",
+      "src_hash": "e1dd05111d02"
+    },
+    "wa.other.on.3": {
+      "text": "One Nation ee federaalka ayaa sidoo kale soo jeedinaysa in tirada qaxootiga la aqbalo sanad walba laga dhigo 2,000 halkii ay ka ahayd 20,000 meelood, iyo in fiisooyinka waalidka la joojiyo. Hanson waxay sheegtay in tani ay dhimi doonto kharashka hijrada $100 bilyan muddada toddobaadka sano, iyada oo lagu salaynayo falanqaynta One Nation ee xogta Treasury, oo Xafiiska Miisaaniyadda Baarlamaanka aanu tusaale u samayn.",
+      "src_hash": "691235121db5"
+    },
+    "wa.other.grn.1": {
+      "text": "Siyaasad kale oo gobol ah oo Greens WA ah lagama helin ilaha la akhriyay.",
+      "src_hash": "8aced7fa9a69"
+    },
+    "wa.polls.1": {
+      "text": "DemosAU (la soo saaray 27 Agoosto 2026, 658 jawaab-bixiye): Labor 33%, One Nation 21% (kor 3), Liberal 21% (hoos 2), Greens 12%, Nationals 4%. Labor-ka iyo Isbahaysiga (labada xisbi ee la doorbidi karo) sida dhaqan ahaan loo raacay codsiyada hore: Labor 54, Isbahaysiga 46. Madaxa-weyne ee la doorbido: Cook 46, Zempilas 32.",
+      "src_hash": "daa63b774140"
+    },
+    "wa.polls.2": {
+      "text": "Kuraasta Golaha Sharciyeed ee 59 kuraas, sida laga soo qaatay bogagga doorashada iyo doorashooyinka dhexe: Labor 45, Liberal 6, Nationals 6, One Nation 1, madax-bannaan 1, Greens 0. Labor waxay ku guulaysatay 46 kuraas bishii Maarso 2025; Paul Papalia wuu iska casutay, One Nation na waxay ku guulaysatay kuraskiisa Secret Harbour 29 Agoosto 2026; Jonathan Huston wuxuu ka tegay Liberals bishii Juun 2026.",
+      "src_hash": "42ccb124b6a0"
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Halalan sa Western Australia 2029: Paghahambing ng mga Patakaran ng Partido",
+      "src_hash": "ce31a4680159"
+    },
+    "sub": {
+      "text": "Labor, Liberal, One Nation, Greens. Ano ang ginawa o iminungkahi ng bawat partido mula noong halalan noong Marso 2025. Bawat punto ay may numerong sanggunian; ang “hindi makita” ay nangangahulugang hindi binanggit ng mga sanggunian na nabasa. Huling na-update noong 15 Dis 2026.",
+      "src_hash": "f0e31f8c4629"
+    },
+    "notice": {
+      "text": "Ang Labor ang namumuno sa Western Australia mula noong halalan noong Marso 2025. Ang mga entry nito ay mga desisyon ng pamahalaan at mga hakbang sa Budget; ang mga entry ng ibang partido ay mga panukala at maaaring magbago bago ang susunod na halalan. Hindi saklaw ang Nationals WA (6 na puwesto) at mga independiyente. Tumanggi ang website ng One Nation sa WA sa awtomatikong pag-access, at kakaunti lamang ang nabasang patakaran ng Liberal at Greens, kaya manipis ang mga hanay na iyon.",
+      "src_hash": "3659cc975bf0"
+    },
+    "cdLabel": {
+      "text": "Pagbibilang pababa hanggang araw ng botohan, Sabado, 10 Marso 2029 (8:00 am AWST, ipinapalagay na petsa)",
+      "src_hash": "b959be53a1a2"
+    },
+    "termLine": {
+      "text": "Termino: 8 Marso 2025 hanggang 10 Marso 2029 (ipinalagay). {p}% ang lumipas.",
+      "src_hash": "81314ca49430"
+    },
+    "polled": {
+      "text": "Dumating o lumipas na ang araw ng botohan. Tingnan ang Western Australian Electoral Commission para sa mga resulta.",
+      "src_hash": "c7cc50564e74"
+    },
+    "noteB": {
+      "text": "Ang mga bilang ng badyet ay mga sariling pahayag ng Pamahalaan mula sa kanilang mga pahayag sa media. Ang mga pahayag tungkol sa gastos o epekto ay ipinapakita bilang pahayag ng partidong iyon. Ang bilang ng upuan ay hinango mula sa pahina ng halalan at pahina ng by-election at hindi pa nakumpirma laban sa listahan ng mga miyembro ng Parliyamento. Isang poll ng estado pagkatapos ng halalan, mula sa DemosAU, lamang ang natagpuan.",
+      "src_hash": "6c409bb897eb"
+    },
+    "pn_lab": {
+      "text": "WA Labor",
+      "src_hash": "d5207a9832be"
+    },
+    "pn_lib": {
+      "text": "WA Liberal Party",
+      "src_hash": "99c14538b9b9"
+    },
+    "pn_grn": {
+      "text": "WA Greens",
+      "src_hash": "af853be3b690"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (WA)",
+      "src_hash": "f4362e0b55e3"
+    },
+    "pd_lab": {
+      "text": "Nasa gobyerno. Premier Roger Cook",
+      "src_hash": "e8be199ef3f5"
+    },
+    "pd_lib": {
+      "text": "Oposisyon. Lider si Basil Zempilas",
+      "src_hash": "713d9839e682"
+    },
+    "pd_grn": {
+      "text": "Walang upuan sa Lehislatibong Asembleya",
+      "src_hash": "4a43efeb8b97"
+    },
+    "pd_on": {
+      "text": "1 upuan sa Lehislatibong Asembleya, nakuha sa by-election sa Secret Harbour noong 29 Agosto 2026",
+      "src_hash": "1c125200b4be"
+    },
+    "ctx": {
+      "text": "Ang huling halalan sa Western Australia ay ginanap noong 8 Marso 2025{1}. May nakatakdang apat na taong termino ang Western Australia, at ginaganap ang halalan tuwing ikalawang Sabado ng Marso, kaya inaasahang sa 10 Marso 2029 ang susunod na halalan{2}. Palagay lamang ang petsang iyon at hindi pa ito ipinapahayag; pakisuri ito sa website ng Western Australian Electoral Commission.",
+      "src_hash": "53c9bf568fe1"
+    }
+  },
+  "bullets": {
+    "wa.energy.lab.1": {
+      "text": "Kasama sa Badyet ng 2026-27 (7 Mayo 2026) ang $2.6 bilyon para sa mga proyektong tubig at enerhiya, kabilang ang Kalgoorlie Vanadium Battery, mga pilot project ng berdeng bakal at asero, at ang Made in WA Energy Affordability Investment Program.",
+      "src_hash": "0b3334ad4ab9"
+    },
+    "wa.energy.lab.2": {
+      "text": "Kasama sa Badyet ang $647 milyon para sa Westport, na may $529 milyon para sa pag-upgrade ng Anketell Road, at $973 milyon para sa network ng Western Power upang palakihin ang kapasidad sa Timog.",
+      "src_hash": "d00c1a616d5e"
+    },
+    "wa.energy.lab.3": {
+      "text": "$51 milyon para sa tulong sa bayarin sa enerhiya: ang Energy Assistance Payment, Dependent Child Rebate, Air Conditioning Allowance at Energy Ahead.",
+      "src_hash": "c17b6fe1f3b0"
+    },
+    "wa.energy.lib.1": {
+      "text": "Sinabi ng tagapagsalita ng WA Liberal sa enerhiya na si Steve Thomas na pinapayagan ng patakaran ng partido ang pagpapahaba ng buhay ng mga umiiral na coal generator, \"kung kinakailangan at kung posible\", hanggang sa makatugon ang mga renewable na suportado ng gas generation at storage sa pangangailangan ng estado.",
+      "src_hash": "af103aa49ca5"
+    },
+    "wa.energy.lib.2": {
+      "text": "Sinabi ni Thomas na inampon ng estadong pamahalaang Labor ang ilang bahagi ng patakarang enerhiya ng Liberal para sa halalan ng 2025. Itinuro niya ang paghahanda nitong magdagdag ng 300 megawatt na gas na pinagkukunan ng kuryente, at ang paglayo nito sa pagsasara ng mga pag-aari ng estadong planta ng kuryente mula sa karbon sa Setyembre 2029.",
+      "src_hash": "094437eabad2"
+    },
+    "wa.energy.lib.3": {
+      "text": "Sinabi ni Thomas na nasa likod ng sarili nitong plano sa renewable na enerhiya ng lima hanggang sampung taon ang pamahalaan, at lalo pa itong mahuhuli kapag ipinagpaliban ang Whole of System Plan. Sinabi niyang nakatuon ang mga Liberal sa mas malinis na paglipat sa enerhiya sa halagang kayang bayaran ng mga konsyumer.",
+      "src_hash": "b8646f3fb864"
+    },
+    "wa.energy.on.1": {
+      "text": "Sinasabi ng pederal na partidong One Nation na dapat umatras ang Australia sa Kasunduan sa Paris at wakasan ang net zero. Sinabi rin ng lider na si Pauline Hanson na bubuwagin niya ang pederal na departamento para sa pagbabago ng klima.",
+      "src_hash": "2ab8b38208bd"
+    },
+    "wa.energy.on.2": {
+      "text": "Sinasabi ng patakaran ng pederal na One Nation sa gas na \"hihikayatin ang mas maraming produksyon ng gas at langis\" at magtatatag ng pambansang wealth fund. Tinawag ni Hanson na \"labag sa konstitusyon\" ang iminumungkahing 20 porsyentong gas reservation scheme ng pederal na pamahalaan at nagbanggit ng posibleng paghamon sa High Court.",
+      "src_hash": "c78e2e537263"
+    },
+    "wa.energy.on.3": {
+      "text": "Iminumungkahi ng pederal na partidong One Nation ang nukleyar at hydro na enerhiya kasama ang karbon. Sinabi ni Hanson na maaaring magtayo ng mga planta ng nukleyar na nagkakahalaga ng mga $6.5b bawat isa sa mga kasalukuyang lugar ng planta ng kuryenteng pinapagana ng karbon, gamit ang mga linya ng transmisyon nito.",
+      "src_hash": "986668c0aa73"
+    },
+    "wa.energy.grn.1": {
+      "text": "Ayon sa editoryal ng Greens noong Hunyo 2026, hindi tunay na transisyonal na panggatong ang LNG, at binanggit nila ang datos ng emisyon sa buong life-cycle nito.",
+      "src_hash": "3c059a08b5b4"
+    },
+    "wa.housing.lab.1": {
+      "text": "Nagdaragdag ang Budget ng 2026-27 ng $4.7 bilyon para sa pabahay, kaya umabot sa $10.8 bilyon ang bagong pamumuhunan sa pabahay mula 2021.",
+      "src_hash": "e852ce144ac2"
+    },
+    "wa.housing.lab.2": {
+      "text": "Makakatanggap ang panlipunan at abot-kayang pabahay ng karagdagang $1.5 bilyon, at pondohan ng $375 milyon ang 500 bahay na may shared-equity. Inaasahang makakatulong ang $297 milyong pakete ng buwis, kabilang ang stamp duty relief, sa humigit-kumulang 6,000 unang beses na bibili ng bahay bawat taon.",
+      "src_hash": "3f3e5eb31e69"
+    },
+    "wa.housing.lib.1": {
+      "text": "Iminumungkahi ng federal na Coalition ang $5 bilyong Housing Infrastructure Fund upang mabuksan ang hanggang 400,000 tahanan, at hindi bababa sa $1.5 bilyon ang nakalaan para sa rehiyonal, rural at malayong bahagi ng Australia. Iminumungkahi rin nitong limitahan ang migrasyon batay sa bilang ng natapos na tahanan at ilaan ang 5 per cent deposit scheme para lamang sa mga mamamayang Australian.",
+      "src_hash": "a7bada8c18f2"
+    },
+    "wa.housing.on.1": {
+      "text": "Walang patakaran sa pabahay ng One Nation na partikular sa WA na ibinigay ng mga sanggunian. Ayon sa federal na plataporma ng One Nation, bibigyan ng dalawang taon ang mga dayuhang may-ari ng bahay sa Australia upang ibenta ang kanilang ari-arian, o kukunin ito ng pamahalaan.",
+      "src_hash": "678274212e19"
+    },
+    "wa.housing.on.2": {
+      "text": "Unang sinabi ni Barnaby Joyce na kailangan ding ibenta ng mga permanenteng residente na hindi mamamayan. Kalaunan, sinabi niyang hindi sakop ng patakaran ang mga permanenteng residente, at kinumpirma ni Hanson na hindi ito makakaapekto sa kanila.",
+      "src_hash": "9de01fa71a7b"
+    },
+    "wa.housing.grn.1": {
+      "text": "Bago ang halalan (Pebrero 2025), iminungkahi ng Greens ang permanenteng limitasyon sa pagtaas ng upa sa CPI plus 10%, batay sa modelo ng ACT, at dalawang taong pagyeyelo ng upa.",
+      "src_hash": "f6fb6f509672"
+    },
+    "wa.transport.lab.1": {
+      "text": "Kasama sa Badyet ng 2026-27 ang $33.7 milyon para gawing permanente ang libreng pampublikong transportasyon tuwing Linggo, $36.4 milyon para sa libreng pampublikong transportasyon para sa mga estudyanteng nasa paaralan, at $6 milyon para sa Regional Airfare Zone Cap Scheme.",
+      "src_hash": "df4cdeb33d20"
+    },
+    "wa.transport.lab.2": {
+      "text": "Kasama rin dito ang $100 na Fuel Support Payment na nagkakahalaga ng $198 milyon, at ang pagbabawas ng 32 sentimo kada litro sa fuel excise sa loob ng tatlong buwan, na nagkakahalaga ng $33.1 milyon.",
+      "src_hash": "6d247b85c462"
+    },
+    "wa.transport.lib.1": {
+      "text": "Sinabi ng WA Liberal Party na magtatayo ang isang Liberal Government na pinamumunuan ni Basil Zempilas ng Karnup Station sa Mandurah Line. Maglalaan ito ng $90 milyon, at magsisimula ang konstruksyon sa 2029.",
+      "src_hash": "12e7e0784450"
+    },
+    "wa.transport.lib.2": {
+      "text": "Sinabi ng mga Liberal na ang halagang $90 milyon ay batay sa pampublikong impormasyon at mga katulad na proyekto, kabilang ang Lakelands Station, na natapos noong 2023 sa halagang humigit-kumulang $72 milyon. Ayon sa kanila, pinong-pipino pa ang huling gastos sa pamamagitan ng detalyadong disenyo, pagkuha ng mga suplay at serbisyo, at pagpapaunlad ng proyekto.",
+      "src_hash": "d58844f86236"
+    },
+    "wa.transport.on.1": {
+      "text": "Iniendorso ng federal na lider ng One Nation na si Pauline Hanson ang pagkumpleto ng Inland Rail at ang pagpapalawig nito hanggang Gladstone. Iniendorso rin niya ang muling pagbuhay sa Bradfield scheme na maglilihis ng tubig-ulan sa panahon ng tag-ulan sa North Queensland patungo sa Murray-Darling Basin. Walang WA-specific na patakaran sa transportasyon ng One Nation na makikita sa mga pinagkunan.",
+      "src_hash": "1fbb3c9eca16"
+    },
+    "wa.transport.grn.1": {
+      "text": "Walang patakaran sa transportasyon ng WA Greens na natagpuan sa mga pinagkunan na nabasa.",
+      "src_hash": "813078ec7cb3"
+    },
+    "wa.budget.lab.1": {
+      "text": "Tinataya ng 2026-27 Budget ng WA Government ang operating surplus na $3.5 bilyon sa 2025-26 at $2.4 bilyon sa 2026-27, na may karagdagang surplus sa bawat susunod na taon. Kasama rin dito ang $44.3 bilyong programa sa imprastraktura sa loob ng apat na taon.",
+      "src_hash": "36c8dbbd672a"
+    },
+    "wa.budget.lab.2": {
+      "text": "Kabilang sa mga pangunahing bagong inisyatibo ang $9.1 bilyon para sa kalusugan at kalusugang pangkaisipan, $4.7 bilyon para sa suplay at abot-kayang pabahay, higit sa $1 bilyon para sa ginhawa sa gastusin sa pamumuhay, at karagdagang $1.9 bilyon para sa edukasyon at pagsasanay. Kabilang sa mga hakbang sa gastusin sa pamumuhay ang isahang $100 Fuel Support Payment para sa lahat ng taga-Western Australia na may balidong driver's licence.",
+      "src_hash": "0804fcf1b13a"
+    },
+    "wa.budget.lib.1": {
+      "text": "Sinasabi ng WA Liberals na ang isang Liberal National Government ay magtataas ng payroll tax-free threshold mula $1 milyon patungong $1.5 milyon, na, ayon sa kanila, ay magpapawala ng payroll tax para sa 3,500 negosyo at magbibigay ng ginhawa sa humigit-kumulang 14,500 employer. Sinasabi nila na ang negosyong may $2 milyong payroll ay makikitang bababa ang epektibong rate nito mula 3.17 porsyento patungong 1.72 porsyento.",
+      "src_hash": "2fa795bf6ecb"
+    },
+    "wa.budget.lib.2": {
+      "text": "Tinatantiya ng WA Liberals na ang reporma sa payroll tax ay magkakahalaga ng $300 milyon bawat taon. Sinasabi nila na ito ay $85 milyon na mas mababa kaysa sa karagdagang payroll tax na nakolekta mula sa mga negosyo sa WA noong nakaraang financial year.",
+      "src_hash": "fdcc8326205f"
+    },
+    "wa.budget.lib.3": {
+      "text": "Sinasabi ng WA Liberals na tumaas ang taunang koleksiyon ng payroll tax mula $3.3 bilyon noong 2017-18 patungong $6.2 bilyon noong nakaraang financial year, at na hindi nagbago ang threshold mula noong 2020.",
+      "src_hash": "70086d753f57"
+    },
+    "wa.budget.on.1": {
+      "text": "Sinabi ni Hanson na ang federal One Nation ay \"tatanggalin ang Climate Change Department, na makakatipid ng $30 bilyon sa proseso.\" Sinabi rin niya na magpapakilala ang partido ng isang gas policy kung saan maaaring kumuha ng stake ang pamahalaan sa mga domestic project at gamitin ang kita para bawasan ang utang.",
+      "src_hash": "2b0879c66ea4"
+    },
+    "wa.budget.on.2": {
+      "text": "Ayon sa isang pagsusuri, maaaring lumampas sa $90 bilyon ang gastos sa badyet ng mga patakarang pang-federal ng One Nation para sa gastusin ng pamumuhay. Kabilang sa mga patakaran ang pagbabawas sa excise ng gasolina ng kalahati sa loob ng tatlong taon, pag-aalis ng GST sa seguro, at income splitting. Sinasabi rin ng pagsusuri na pinag-aalinlanganan ng mga ekonomista kung sasapat ang iminumungkahing pagbabawas ng gastusin para sa mga ito.",
+      "src_hash": "6c07c845fbc4"
+    },
+    "wa.budget.grn.1": {
+      "text": "Sinabi ng mga mambabatas ng Greens na hindi sila nasiyahan sa Badyet ng WA, ngunit walang ibinigay na detalye (editoryal na may petsang 2 Hulyo 2026).",
+      "src_hash": "8a7e010e2172"
+    },
+    "wa.services.lab.1": {
+      "text": "Kalusugan: kasama sa Badyet 2026-27 ang $9.1 bilyon para sa kalusugan at kalusugang pangkaisipan, kabilang ang $6.5 bilyon para sa mga pangunahing serbisyo ng ospital, at $1.5 bilyon para sa imprastruktura ng kalusugan at sa Building Hospitals Fund. Mga 900 karagdagang kama sa ospital ang inaasahang magiging handa.",
+      "src_hash": "51497fed2bcb"
+    },
+    "wa.services.lab.2": {
+      "text": "Edukasyon: karagdagang $1.9 bilyon para sa edukasyon at pagsasanay, $124 milyon upang ipagpatuloy ang mababang-bayad at libreng TAFE sa 2027, at $90 milyon para sa ikatlong WA Student Assistance Payment na $150 bawat mag-aaral sa primarya o kindergarten at $250 bawat mag-aaral sa sekondarya.",
+      "src_hash": "e07d18fb1b8f"
+    },
+    "wa.services.lib.1": {
+      "text": "Nangako si Zempilas ng bagong ospital sa Yanchep noong Hunyo 2026. Walang ibinigay na halaga ng gastos.",
+      "src_hash": "b5c073c08c47"
+    },
+    "wa.services.on.1": {
+      "text": "Iminumungkahi ng Federal One Nation ang isang Royal Commission sa pamamahala ng mga pamahalaang Australian sa COVID-19 at tutol sila sa mga mandatong pagpapabakuna laban sa COVID-19. Nais din nilang \"suriin muli\" ang $3bn na halaga ng mga gamot na inaprubahan para sa pharmaceutical benefits scheme noong pandemya.",
+      "src_hash": "f17144feaf79"
+    },
+    "wa.services.on.2": {
+      "text": "Nangako ang Federal One Nation na aalisin ang Australia sa World Health Organization at buwagin ang Therapeutic Goods Administration, at ililipat ang mga \"mahahalagang tungkulin\" nito sa departamento ng kalusugan. Iminungkahi rin nilang lagyan ng photo ID ang mga Medicare card.",
+      "src_hash": "a79d216d40ee"
+    },
+    "wa.services.grn.1": {
+      "text": "Walang nakitang patakaran ng WA Greens sa kalusugan ng estado, edukasyon, o hustisya sa mga sanggunian na binasa.",
+      "src_hash": "6fbef2c28417"
+    },
+    "wa.other.lab.1": {
+      "text": "Ang WA Workforce Strategy 2026–2030 ay limang taong plano ng Pamahalaan ng Estado para sa paghubog ng manggagawa sa mga prayoridad na industriya, kabilang ang pabahay, imprastraktura, malinis na enerhiya, depensa, at pangangalaga. Nagtatakda ito ng limang prayoridad na ipatutupad sa pamamagitan ng 40 nakatutok na aksyon.",
+      "src_hash": "320122eeac1a"
+    },
+    "wa.other.lab.2": {
+      "text": "Ang Construction Visa Subsidy Program ay nagbibigay ng grant na hanggang $10,000 para sa mga gastos sa skilled migration, tulad ng bayad sa ahente, bayad sa visa, at relocation. Available na ngayon ang Defence industry stream sa ilalim ng State Nominated Migration Program, sa pamamagitan lamang ng Subclass 190 visa pathway.",
+      "src_hash": "9b4c778db33b"
+    },
+    "wa.other.lib.1": {
+      "text": "Sinasabi ng federal Coalition, na kinabibilangan ng Liberals, na babawasan nito ang net overseas migration sa 100,000 kada taon sa unang dalawang taon, at pagkatapos ay humigit-kumulang 160,000 sa ikaapat na taon. Sinasabi rin nitong babawasan nito ang bilang ng temporary visa holders ng humigit-kumulang 650,000 sa loob ng apat na taon. Walang ibinigay na patakaran ng WA state Liberal sa migrasyon ang mga sanggunian.",
+      "src_hash": "522bd7cf3a67"
+    },
+    "wa.other.lib.2": {
+      "text": "Sinasabi ng federal Coalition na aalisin nito ang Temporary Graduate Visas at lilimitahan ang karamihan ng secondary applicants para sa student visas. Tinataya nitong ang pakete ay magkakaroon ng epekto sa badyet na humigit-kumulang $260 milyon sa loob ng apat na taon, at sinasabi nitong nakipagtulungan ito sa Parliamentary Budget Office.",
+      "src_hash": "7ef879ef8c1b"
+    },
+    "wa.other.on.1": {
+      "text": "Sinabi ni Pauline Hanson na walang kasunduan na nabuo sa WA Liberals tungkol sa mga preference para sa darating na state by-election sa Secret Harbour. Sinabi rin niya na \"tiyak\" na gusto niyang makatrabaho ang WA Opposition Leader na si Basil Zempilas, na nagsabing bukas siya sa pakikipagtrabaho sa One Nation.",
+      "src_hash": "84b97a419d02"
+    },
+    "wa.other.on.2": {
+      "text": "Ayon sa federal na plano ng One Nation sa imigrasyon, babawasan nito ng 750,000 ang mga may hawak ng pansamantalang visa at mga lumampas sa visa sa loob ng tatlong taon, kaya magiging negatibo ang net overseas migration sa panahong iyon. Pagkatapos nito, magkakaroon ng net overseas migration ceiling na 130,000 kada taon.",
+      "src_hash": "e1dd05111d02"
+    },
+    "wa.other.on.3": {
+      "text": "Iminumungkahi rin ng federal na One Nation na bawasan ang taunang bilang ng tinatanggap na refugee mula 20,000 puwesto patungong 2,000, at alisin ang parent visas. Sinabi ni Hanson na mababawasan nito ng $100 bilyon ang gastos sa migrasyon sa loob ng dekada, batay sa pagsusuri ng One Nation sa datos ng Treasury na hindi pa namodelo ng Parliamentary Budget Office.",
+      "src_hash": "691235121db5"
+    },
+    "wa.other.grn.1": {
+      "text": "Walang patakaran ng WA Greens sa ibang estado na natagpuan sa mga sinuring sanggunian.",
+      "src_hash": "8aced7fa9a69"
+    },
+    "wa.polls.1": {
+      "text": "DemosAU (iniulat noong 27 Agosto 2026, 658 respondente): Labor 33%, One Nation 21% (tumaas ng 3), Liberal 21% (bumaba ng 2), Greens 12%, Nationals 4%. Dalawang-partidong kagustuhan, batay sa naunang daloy ng preperensiya: Labor 54, Coalition 46. Mas gustong premier: Cook 46, Zempilas 32.",
+      "src_hash": "daa63b774140"
+    },
+    "wa.polls.2": {
+      "text": "Mga upuan sa 59-puwestong Legislative Assembly, batay sa mga pahina ng halalan at by-election: Labor 45, Liberal 6, Nationals 6, One Nation 1, independiyente 1, Greens 0. Nanalo ang Labor ng 46 na upuan noong Marso 2025; nagbitiw si Paul Papalia at nanalo ang One Nation sa kanyang puwesto sa Secret Harbour noong 29 Agosto 2026; umalis si Jonathan Huston sa Liberals noong Hunyo 2026.",
+      "src_hash": "42ccb124b6a0"
+    }
+  }
+}

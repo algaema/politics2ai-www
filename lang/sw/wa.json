@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Uchaguzi wa Australia Magharibi 2029: Ulinganisho wa Sera za Vyama",
+      "src_hash": "ce31a4680159"
+    },
+    "sub": {
+      "text": "Labor, Liberal, One Nation, Greens. Kile ambacho kila chama kimefanya au kupendekeza tangu uchaguzi wa Machi 2025. Kila hoja ina chanzo chenye nambari; “haijapatikana” maana yake ni kwamba vyanzo vilivyosomwa havikueleza jambo hilo. Imesasishwa mwisho tarehe 15 Desemba 2026.",
+      "src_hash": "f0e31f8c4629"
+    },
+    "notice": {
+      "text": "Labor imekuwa ikiongoza Australia Magharibi tangu uchaguzi wa Machi 2025. Maingizo yake ni maamuzi ya serikali na hatua za Bajeti; maingizo ya vyama vingine ni mapendekezo na yanaweza kubadilika kabla ya uchaguzi ujao. Nationals WA (viti 6) na wagombea huru hawajumuishwi. Tovuti ya One Nation ya WA ilikataa ufikiaji wa kiotomatiki, na Liberal na Greens walikuwa na sera chache zinazosomeka, kwa hiyo safu hizo ni nyembamba.",
+      "src_hash": "3659cc975bf0"
+    },
+    "termLine": {
+      "text": "Muda wa bunge: 8 Machi 2025 hadi 10 Machi 2029 (imedhaniwa). Asilimia {p} ya muda imepita.",
+      "src_hash": "81314ca49430"
+    },
+    "polled": {
+      "text": "Siku ya kupiga kura imefika au imepita. Angalia Tume ya Uchaguzi ya Australia Magharibi kwa matokeo.",
+      "src_hash": "c7cc50564e74"
+    },
+    "noteB": {
+      "text": "Takwimu za bajeti ni madai ya Serikali yenyewe kutoka taarifa zake kwa vyombo vya habari. Kauli kuhusu gharama au athari zinaonyeshwa kama madai ya chama husika. Idadi ya viti imetokana na ukurasa wa uchaguzi na ukurasa wa uchaguzi mdogo, na haikuthibitishwa dhidi ya orodha ya wabunge ya Bunge. Kura moja tu ya maoni ya jimbo baada ya uchaguzi, ya DemosAU, ndiyo iliyopatikana.",
+      "src_hash": "6c409bb897eb"
+    },
+    "pn_lab": {
+      "text": "Chama cha Leba cha Australia Magharibi",
+      "src_hash": "d5207a9832be"
+    },
+    "pn_lib": {
+      "text": "WA Liberal Party",
+      "src_hash": "99c14538b9b9"
+    },
+    "pn_grn": {
+      "text": "WA Greens",
+      "src_hash": "af853be3b690"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (WA)",
+      "src_hash": "f4362e0b55e3"
+    },
+    "pd_lab": {
+      "text": "Serikalini. Waziri Mkuu Roger Cook",
+      "src_hash": "e8be199ef3f5"
+    },
+    "pd_lib": {
+      "text": "Upinzani. Kiongozi Basil Zempilas",
+      "src_hash": "713d9839e682"
+    },
+    "pd_grn": {
+      "text": "Hakuna kiti katika Bunge la Sheria la Jimbo",
+      "src_hash": "4a43efeb8b97"
+    },
+    "pd_on": {
+      "text": "Kiti 1 katika Bunge la Sheria la Jimbo, kilichoshinda katika uchaguzi mdogo wa Secret Harbour tarehe 29 Agosti 2026",
+      "src_hash": "1c125200b4be"
+    },
+    "ctx": {
+      "text": "Uchaguzi wa mwisho wa Australia Magharibi ulifanyika tarehe 8 Machi 2025{1}. Australia Magharibi ina mihula ya miaka minne isiyobadilika, na uchaguzi hufanyika Jumamosi ya pili ya Machi, kwa hiyo uchaguzi unaofuata unatarajiwa tarehe 10 Machi 2029{2}. Tarehe hiyo ni dhana, si tangazo rasmi; thibitisha kwenye tovuti ya Tume ya Uchaguzi ya Australia Magharibi.",
+      "src_hash": "53c9bf568fe1"
+    },
+    "cdLabel": {
+      "text": "Hesabu ya kurudi nyuma hadi siku ya kupiga kura, Jumamosi 10 Machi 2029 (saa 8:00 asubuhi AWST, tarehe inayodhaniwa)",
+      "src_hash": "b959be53a1a2"
+    }
+  },
+  "bullets": {
+    "wa.energy.lab.1": {
+      "text": "Bajeti ya 2026-27 (7 Mei 2026) inajumuisha dola bilioni 2.6 kwa miradi ya maji na nishati, ikiwemo Kalgoorlie Vanadium Battery, miradi ya majaribio ya chuma cha kijani na chuma, na Made in WA Energy Affordability Investment Program.",
+      "src_hash": "0b3334ad4ab9"
+    },
+    "wa.energy.lab.2": {
+      "text": "Bajeti inajumuisha dola milioni 647 kwa Westport, ikiwa na dola milioni 529 kwa maboresho ya Anketell Road, na dola milioni 973 kwa mtandao wa Western Power ili kupanua uwezo wake Kusini.",
+      "src_hash": "d00c1a616d5e"
+    },
+    "wa.energy.lab.3": {
+      "text": "Dola milioni 51 kwa kupunguza mzigo wa bili za nishati: Energy Assistance Payment, Dependent Child Rebate, Air Conditioning Allowance na Energy Ahead.",
+      "src_hash": "c17b6fe1f3b0"
+    },
+    "wa.energy.lib.1": {
+      "text": "Msemaji wa nishati wa WA Liberal, Steve Thomas, anasema sera ya chama inaruhusu kuongeza muda wa maisha wa mitambo ya kuzalisha umeme kwa makaa ya mawe iliyopo, \"inapohitajika na inapowezekana\", hadi nishati mbadala inayoungwa mkono na uzalishaji wa gesi na hifadhi ya nishati itakapoweza kukidhi mahitaji ya jimbo.",
+      "src_hash": "af103aa49ca5"
+    },
+    "wa.energy.lib.2": {
+      "text": "Thomas anasema serikali ya Labor ya jimbo imekubali baadhi ya sehemu za sera ya nishati ya Liberal ya uchaguzi wa 2025. Anataja maandalizi yake ya kuongeza megawati 300 za uzalishaji wa umeme kwa gesi, na hatua yake ya kuachana na mpango wa kufunga vituo vya umeme vya makaa ya mawe vinavyomilikiwa na serikali ifikapo Septemba 2029.",
+      "src_hash": "094437eabad2"
+    },
+    "wa.energy.lib.3": {
+      "text": "Thomas anasema serikali iko nyuma kwa miaka mitano hadi kumi katika mpango wake wenyewe wa nishati mbadala, na kwamba kuchelewesha Mpango wa Mfumo Mzima (Whole of System Plan) kutaifanya iwe nyuma zaidi. Anasema Liberal wamejitolea kwa mpito wa nishati safi kwa gharama ambayo watumiaji wanaweza kumudu.",
+      "src_hash": "b8646f3fb864"
+    },
+    "wa.energy.on.1": {
+      "text": "Chama cha shirikisho cha One Nation kinasema Australia inapaswa kujiondoa kwenye Mkataba wa Paris na kukomesha lengo la net zero. Kiongozi Pauline Hanson pia amesema angefuta idara ya shirikisho ya mabadiliko ya tabianchi.",
+      "src_hash": "2ab8b38208bd"
+    },
+    "wa.energy.on.2": {
+      "text": "Sera ya gesi ya shirikisho ya One Nation inasema chama kingehimiza \"uzalishaji zaidi wa gesi na mafuta\" na kuanzisha mfuko wa kitaifa wa utajiri. Hanson ameita mpango unaopendekezwa wa serikali ya shirikisho wa kuhifadhi asilimia 20 ya gesi \"kinyume cha katiba\" na ameashiria uwezekano wa changamoto katika Mahakama Kuu (High Court).",
+      "src_hash": "c78e2e537263"
+    },
+    "wa.energy.on.3": {
+      "text": "Chama cha One Nation cha shirikisho kinapendekeza nishati ya nyuklia na umeme wa maji pamoja na makaa ya mawe. Hanson anasema mitambo ya nyuklia inaweza kujengwa kwa takriban dola bilioni 6.5 kila mmoja katika maeneo ya vituo vya umeme vya makaa ya mawe vilivyopo, kwa kutumia laini zao za usambazaji.",
+      "src_hash": "986668c0aa73"
+    },
+    "wa.energy.grn.1": {
+      "text": "Tahariri ya Greens ya Juni 2026 inasema kwamba LNG si nishati halisi ya mpito, ikitoa mfano wa data ya uzalishaji wa hewa chafu katika mzunguko mzima wa maisha yake.",
+      "src_hash": "3c059a08b5b4"
+    },
+    "wa.housing.lab.1": {
+      "text": "Bajeti ya 2026-27 inaongeza dola bilioni 4.7 kwa ajili ya makazi, na kufanya uwekezaji mpya wa makazi tangu 2021 kufikia dola bilioni 10.8.",
+      "src_hash": "e852ce144ac2"
+    },
+    "wa.housing.lab.2": {
+      "text": "Makazi ya kijamii na ya bei nafuu yanapata dola bilioni 1.5 zaidi, na dola milioni 375 zinafadhili nyumba 500 za umiliki wa pamoja wa hisa. Kifurushi cha kodi cha dola milioni 297, ikiwemo msamaha wa ushuru wa stempu, kinatarajiwa kusaidia takriban wanunuzi 6,000 wa nyumba ya kwanza kwa mwaka.",
+      "src_hash": "3f3e5eb31e69"
+    },
+    "wa.housing.lib.1": {
+      "text": "Muungano wa Coalition wa shirikisho unapendekeza Mfuko wa Miundombinu ya Makazi wa dola bilioni 5 ili kufungua hadi nyumba 400,000, huku angalau dola bilioni 1.5 zikitengwa kwa ajili ya maeneo ya mikoani, vijijini na ya mbali ya Australia. Pia unapendekeza kuweka kikomo cha uhamiaji kulingana na idadi ya nyumba zinazokamilika, na kuhifadhi mpango wa amana wa asilimia 5 kwa raia wa Australia pekee.",
+      "src_hash": "a7bada8c18f2"
+    },
+    "wa.housing.on.1": {
+      "text": "Vyanzo havitoi sera yoyote ya makazi ya One Nation inayohusu WA pekee. Jukwaa la shirikisho la One Nation lingewapa wamiliki wa kigeni wa nyumba nchini Australia miaka miwili ya kuuza mali yao au kuifanya serikali iichukue kwa kuinyang'anya.",
+      "src_hash": "678274212e19"
+    },
+    "wa.housing.on.2": {
+      "text": "Barnaby Joyce alisema kwanza kwamba wakazi wa kudumu ambao si raia nao wangelazimika kuuza. Baadaye alisema sera hiyo haihusu wakazi wa kudumu, na Hanson alithibitisha kwamba hatua hizo hazitawaathiri.",
+      "src_hash": "9de01fa71a7b"
+    },
+    "wa.housing.grn.1": {
+      "text": "Kabla ya uchaguzi (Februari 2025) Greens walipendekeza kikomo cha kudumu cha ongezeko la kodi ya pango kwa CPI pamoja na asilimia 10, kwa kuiga ACT, na kuzuia kupanda kwa kodi ya pango kwa miaka miwili.",
+      "src_hash": "f6fb6f509672"
+    },
+    "wa.transport.lab.1": {
+      "text": "Bajeti ya 2026-27 inajumuisha dola milioni 33.7 kufanya usafiri wa umma bila malipo siku za Jumapili kuwa wa kudumu, dola milioni 36.4 kwa usafiri wa umma bila malipo kwa wanafunzi wa shule, na dola milioni 6 kwa Mpango wa Kikomo cha Nauli ya Ndege wa Kanda.",
+      "src_hash": "df4cdeb33d20"
+    },
+    "wa.transport.lab.2": {
+      "text": "Pia inajumuisha Malipo ya Msaada wa Mafuta ya dola 100 yanayogharimu dola milioni 198, na punguzo la ushuru wa bidhaa za mafuta la senti 32 kwa lita kwa miezi mitatu linalogharimu dola milioni 33.1.",
+      "src_hash": "6d247b85c462"
+    },
+    "wa.transport.lib.1": {
+      "text": "Chama cha Liberal cha WA kinasema Serikali ya Liberal inayoongozwa na Basil Zempilas ingejenga Kituo cha Karnup kwenye Laini ya Mandurah. Ingetenga dola milioni 90, na ujenzi ungeanza mwaka 2029.",
+      "src_hash": "12e7e0784450"
+    },
+    "wa.transport.lib.2": {
+      "text": "Wanachama wa Liberal wanasema takwimu ya dola milioni 90 inatokana na taarifa za umma na miradi linganishi, ikiwemo Kituo cha Lakelands, ambacho kilikamilishwa mwaka 2023 kwa takriban dola milioni 72. Wanasema gharama ya mwisho ingeboreshwa kupitia usanifu wa kina, ununuzi na uendelezaji wa mradi.",
+      "src_hash": "d58844f86236"
+    },
+    "wa.transport.on.1": {
+      "text": "Kiongozi wa shirikisho wa One Nation, Pauline Hanson, aliunga mkono kukamilisha Inland Rail na kisha kuipanua hadi Gladstone. Pia aliunga mkono kufufua mpango wa Bradfield wa kuelekeza maji ya mvua ya msimu wa mvua ya Queensland Kaskazini hadi Murray-Darling Basin. Vyanzo havitoi sera yoyote ya usafiri ya One Nation mahsusi kwa WA.",
+      "src_hash": "1fbb3c9eca16"
+    },
+    "wa.transport.grn.1": {
+      "text": "Hakuna sera ya usafiri ya WA Greens iliyopatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "813078ec7cb3"
+    },
+    "wa.budget.lab.1": {
+      "text": "Bajeti ya Serikali ya WA ya 2026-27 inakadiria ziada ya uendeshaji ya $3.5 bilioni mwaka 2025-26 na $2.4 bilioni mwaka 2026-27, pamoja na ziada zaidi katika kila mwaka wa baadaye. Pia inajumuisha mpango wa miundombinu wa $44.3 bilioni kwa miaka minne.",
+      "src_hash": "36c8dbbd672a"
+    },
+    "wa.budget.lab.2": {
+      "text": "Mipango mipya muhimu ni pamoja na $9.1 bilioni kwa afya na afya ya akili, $4.7 bilioni kwa upatikanaji na uwezo wa kumudu nyumba, zaidi ya $1 bilioni kwa msaada wa gharama za maisha, na $1.9 bilioni za ziada kwa elimu na mafunzo. Hatua za gharama za maisha ni pamoja na Malipo ya Mara Moja ya Msaada wa Mafuta ya $100 kwa Waaustralia wote Magharibi wenye leseni halali ya udereva.",
+      "src_hash": "0804fcf1b13a"
+    },
+    "wa.budget.lib.1": {
+      "text": "WA Liberals wanasema Serikali ya Liberal National ingepandisha kiwango cha kodi ya mishahara kisichotozwa kodi kutoka dola milioni 1 hadi dola milioni 1.5, hatua ambayo wanasema ingefuta kodi ya mishahara kwa biashara 3,500 na kutoa unafuu kwa waajiri wapatao 14,500. Wanasema biashara yenye mishahara ya dola milioni 2 ingeona kiwango chake halisi cha kodi kikishuka kutoka asilimia 3.17 hadi asilimia 1.72.",
+      "src_hash": "2fa795bf6ecb"
+    },
+    "wa.budget.lib.2": {
+      "text": "WA Liberals wanakadiria kwamba mageuzi ya kodi ya mishahara yangegharimu dola milioni 300 kwa mwaka. Wanasema kiasi hicho ni dola milioni 85 pungufu ya kodi ya ziada ya mishahara iliyokusanywa kutoka biashara za WA katika mwaka wa fedha uliopita.",
+      "src_hash": "fdcc8326205f"
+    },
+    "wa.budget.lib.3": {
+      "text": "WA Liberals wanasema makusanyo ya kila mwaka ya kodi ya mishahara yaliongezeka kutoka dola bilioni 3.3 mwaka 2017-18 hadi dola bilioni 6.2 mwaka wa fedha uliopita, na kwamba kiwango hicho hakijabadilishwa tangu 2020.",
+      "src_hash": "70086d753f57"
+    },
+    "wa.budget.on.1": {
+      "text": "Hanson alisema One Nation ya shirikisho ingei \"futa Idara ya Mabadiliko ya Tabianchi, na hivyo kuokoa dola bilioni 30 katika mchakato huo.\" Pia alisema chama hicho kingeanzisha sera ya gesi ambapo serikali ingeweza kuchukua hisa katika miradi ya ndani na kutumia faida itakayopatikana kulipa madeni.",
+      "src_hash": "2b0879c66ea4"
+    },
+    "wa.budget.on.2": {
+      "text": "Uchambuzi mmoja unasema sera za gharama ya maisha za serikali ya shirikisho za One Nation zinaweza kugharimu bajeti zaidi ya dola bilioni 90. Sera hizo ni pamoja na kupunguza kwa nusu ushuru wa mafuta kwa miaka mitatu, kuondoa GST kwenye bima, na ugawaji wa mapato; uchambuzi unasema wachumi wanahoji kama kupunguzwa kwa matumizi kunapendekezwa kungeweza kuzifidia.",
+      "src_hash": "6c07c845fbc4"
+    },
+    "wa.budget.grn.1": {
+      "text": "Wabunge wa Greens walisema hawakufurahishwa na Bajeti ya WA, bila kutolewa maelezo yoyote (tahariri ya tarehe 2 Julai 2026).",
+      "src_hash": "8a7e010e2172"
+    },
+    "wa.services.lab.1": {
+      "text": "Afya: Bajeti ya 2026-27 inajumuisha dola bilioni 9.1 kwa afya na afya ya akili, ikiwemo dola bilioni 6.5 kwa huduma za mstari wa mbele za hospitali, na dola bilioni 1.5 kwa miundombinu ya afya na Mfuko wa Kujenga Hospitali. Vitanda takriban 900 vya ziada vinatarajiwa kuanza kutumika.",
+      "src_hash": "51497fed2bcb"
+    },
+    "wa.services.lab.2": {
+      "text": "Elimu: dola bilioni 1.9 za ziada kwa elimu na mafunzo, dola milioni 124 za kuendeleza TAFE ya ada ndogo na isiyo na ada mwaka 2027, na dola milioni 90 kwa Malipo ya Tatu ya Msaada wa Wanafunzi wa WA ya dola 150 kwa kila mwanafunzi wa msingi au chekechea, na dola 250 kwa kila mwanafunzi wa sekondari.",
+      "src_hash": "e07d18fb1b8f"
+    },
+    "wa.services.lib.1": {
+      "text": "Zempilas aliahidi hospitali mpya huko Yanchep mnamo Juni 2026. Hakuna gharama iliyotajwa.",
+      "src_hash": "b5c073c08c47"
+    },
+    "wa.services.on.1": {
+      "text": "One Nation ya shirikisho inapendekeza Tume ya Kifalme kuchunguza usimamizi wa COVID-19 na serikali za Australia, na inapinga lazima ya chanjo ya COVID-19. Pia inataka \"kupitia upya\" dola bilioni 3 za dawa zilizoidhinishwa kwa mpango wa manufaa ya dawa wakati wa janga.",
+      "src_hash": "f17144feaf79"
+    },
+    "wa.services.on.2": {
+      "text": "One Nation ya shirikisho imeahidi kuiondoa Australia kutoka Shirika la Afya Duniani na kufuta Mamlaka ya Bidhaa za Tiba, ikihamisha \"kazi zake muhimu\" kwenda wizara ya afya. Pia imependekeza kuongeza picha ya kitambulisho kwenye kadi za Medicare.",
+      "src_hash": "a79d216d40ee"
+    },
+    "wa.services.grn.1": {
+      "text": "Hakuna sera ya Greens ya WA kuhusu afya, elimu au haki ya jimbo ilipatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "6fbef2c28417"
+    },
+    "wa.other.lab.1": {
+      "text": "Mkakati wa Nguvukazi wa WA 2026–2030 ni mpango wa miaka mitano wa Serikali ya Jimbo wa kujenga nguvukazi kwa ajili ya sekta zenye kipaumbele, zikiwemo makazi, miundombinu, nishati safi, ulinzi na huduma za malezi. Unaweka vipaumbele vitano, vitakavyotekelezwa kupitia vitendo 40 vilivyolengwa.",
+      "src_hash": "320122eeac1a"
+    },
+    "wa.other.lab.2": {
+      "text": "Mpango wa Ruzuku ya Visa kwa Wafanyakazi wa Ujenzi unatoa ruzuku ya hadi dola 10,000 kugharamia uhamiaji wa wataalamu, kama ada za mawakala, ada za visa na gharama za kuhamia. Sasa kuna njia ya sekta ya ulinzi chini ya Mpango wa Uhamiaji wa Walioteuliwa na Jimbo, kupitia njia ya visa ya Subclass 190 pekee.",
+      "src_hash": "9b4c778db33b"
+    },
+    "wa.other.lib.1": {
+      "text": "Muungano wa shirikisho wa Coalition, unaojumuisha Liberals, unasema ungepunguza uhamiaji halisi wa kuingia nchini hadi watu 100,000 kwa mwaka kwa miaka miwili ya kwanza, kisha takriban 160,000 katika mwaka wa nne. Pia unasema ungepunguza idadi ya wenye visa vya muda kwa takriban 650,000 katika miaka minne. Vyanzo havitoi sera ya uhamiaji ya Liberal ya Jimbo la WA.",
+      "src_hash": "522bd7cf3a67"
+    },
+    "wa.other.lib.2": {
+      "text": "Muungano wa shirikisho wa Coalition unasema ungefuta Visa vya Wahitimu wa Muda na kuzuia wengi wa waombaji wa pili wa visa vya wanafunzi. Unakadiria kwamba mpango huu ungekuwa na athari ya bajeti ya takriban dola milioni 260 katika miaka minne, na unasema ulishirikiana na Ofisi ya Bajeti ya Bunge.",
+      "src_hash": "7ef879ef8c1b"
+    },
+    "wa.other.on.1": {
+      "text": "Pauline Hanson alisema hakuna makubaliano yaliyofikiwa na Liberals wa WA kuhusu kura za upendeleo kwa uchaguzi mdogo ujao wa jimbo la Secret Harbour. Pia alisema angependa \"hakika\" kufanya kazi na Kiongozi wa Upinzani wa WA Basil Zempilas, ambaye amesema yuko tayari kufanya kazi na One Nation.",
+      "src_hash": "84b97a419d02"
+    },
+    "wa.other.on.2": {
+      "text": "Mpango wa uhamiaji wa One Nation wa ngazi ya shirikisho ungepunguza wamiliki wa viza za muda na wale waliokaa nchini baada ya viza zao kuisha kwa watu 750,000 ndani ya miaka mitatu, na hivyo kufanya uhamiaji halisi wa kutoka nje ya nchi uwe hasi katika kipindi hicho. Baada ya hapo, kikomo cha uhamiaji halisi wa kutoka nje ya nchi cha 130,000 kwa mwaka kingetumika.",
+      "src_hash": "e1dd05111d02"
+    },
+    "wa.other.on.3": {
+      "text": "One Nation ya ngazi ya shirikisho pia inapendekeza kupunguza idadi ya wakimbizi wanaopokelewa kwa mwaka kutoka nafasi 20,000 hadi 2,000 na kufuta viza za wazazi. Hanson anasema hatua hii ingepunguza matumizi ya uhamiaji kwa dola bilioni 100 katika muongo mmoja, kwa kuzingatia uchambuzi wa One Nation wa data ya Hazina ambayo Ofisi ya Bajeti ya Bunge haijaiga.",
+      "src_hash": "691235121db5"
+    },
+    "wa.other.grn.1": {
+      "text": "Hakuna sera nyingine ya jimbo la WA ya Greens iliyopatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "8aced7fa9a69"
+    },
+    "wa.polls.1": {
+      "text": "DemosAU (iliripotiwa 27 Agosti 2026, washiriki 658): Labor 33%, One Nation 21% (juu kwa 3), Liberal 21% (chini kwa 2), Greens 12%, Nationals 4%. Upendeleo wa vyama viwili, kulingana na mtiririko wa awali wa upendeleo: Labor 54, Coalition 46. Waziri Mkuu anayependelewa: Cook 46, Zempilas 32.",
+      "src_hash": "daa63b774140"
+    },
+    "wa.polls.2": {
+      "text": "Viti katika Bunge la Jimbo lenye viti 59, kama vilivyopatikana kutoka kurasa za uchaguzi na uchaguzi mdogo: Labor 45, Liberal 6, Nationals 6, One Nation 1, huru 1, Greens 0. Labor ilishinda viti 46 Machi 2025; Paul Papalia alijiuzulu na One Nation ikashinda kiti chake cha Secret Harbour tarehe 29 Agosti 2026; Jonathan Huston alijiondoa kutoka Liberal mwezi Juni 2026.",
+      "src_hash": "42ccb124b6a0"
+    }
+  }
+}

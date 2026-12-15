@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Wybory w Australii Zachodniej 2029: porównanie programów partii",
+      "src_hash": "ce31a4680159"
+    },
+    "sub": {
+      "text": "Partia Pracy, Liberałowie, One Nation, Zieloni. Co każda partia zrobiła lub zaproponowała od wyborów z marca 2025 roku. Każdy punkt ma numerowane źródło; „nie znaleziono” oznacza, że przeczytane źródła tego nie podawały. Ostatnia aktualizacja: 15 grudnia 2026.",
+      "src_hash": "f0e31f8c4629"
+    },
+    "notice": {
+      "text": "Partia Pracy rządzi Australią Zachodnią od wyborów z marca 2025 roku. Jej wpisy dotyczą decyzji rządowych i środków z budżetu; wpisy pozostałych partii to propozycje, które mogą się zmienić przed kolejnymi wyborami. Nie obejmujemy Nationals WA (6 mandatów) ani niezależnych. Strona internetowa One Nation w Australii Zachodniej odmówiła dostępu zautomatyzowanym narzędziom, a Liberałowie i Zieloni mieli niewiele czytelnych programów, dlatego ich kolumny są skromne.",
+      "src_hash": "3659cc975bf0"
+    },
+    "cdLabel": {
+      "text": "Odliczanie do dnia głosowania, sobota 10 marca 2029 (godz. 8:00 AWST, przyjęta data)",
+      "src_hash": "b959be53a1a2"
+    },
+    "termLine": {
+      "text": "Kadencja: od 8 marca 2025 do 10 marca 2029 (założenie). Upłynęło {p}%.",
+      "src_hash": "81314ca49430"
+    },
+    "polled": {
+      "text": "Dzień wyborów nadszedł lub minął. Wyniki sprawdź w Zachodnioaustralijskiej Komisji Wyborczej (Western Australian Electoral Commission).",
+      "src_hash": "c7cc50564e74"
+    },
+    "noteB": {
+      "text": "Dane budżetowe to deklaracje samego rządu zawarte w jego komunikatach prasowych. Stwierdzenia o kosztach lub skutkach są przedstawiane jako twierdzenia danej partii. Liczba mandatów wynika ze strony o wyborach i strony o wyborach uzupełniających i nie została potwierdzona na podstawie listy posłów parlamentu. Znaleziono tylko jeden sondaż stanowy przeprowadzony po wyborach, autorstwa DemosAU.",
+      "src_hash": "6c409bb897eb"
+    },
+    "pn_lab": {
+      "text": "Partia Pracy Australii Zachodniej (WA Labor)",
+      "src_hash": "d5207a9832be"
+    },
+    "pn_lib": {
+      "text": "WA Liberal Party",
+      "src_hash": "99c14538b9b9"
+    },
+    "pn_grn": {
+      "text": "WA Greens",
+      "src_hash": "af853be3b690"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (WA)",
+      "src_hash": "f4362e0b55e3"
+    },
+    "pd_lab": {
+      "text": "U władzy. Premier Roger Cook",
+      "src_hash": "e8be199ef3f5"
+    },
+    "pd_lib": {
+      "text": "Opozycja. Lider Basil Zempilas",
+      "src_hash": "713d9839e682"
+    },
+    "pd_grn": {
+      "text": "Brak mandatu w Zgromadzeniu Ustawodawczym",
+      "src_hash": "4a43efeb8b97"
+    },
+    "pd_on": {
+      "text": "1 mandat w Zgromadzeniu Ustawodawczym, zdobyty w wyborach uzupełniających w Secret Harbour 29 sierpnia 2026 roku",
+      "src_hash": "1c125200b4be"
+    },
+    "ctx": {
+      "text": "Ostatnie wybory w Australii Zachodniej odbyły się 8 marca 2025 roku{1}. Australia Zachodnia ma stałe czteroletnie kadencje, a wybory odbywają się w drugą sobotę marca, więc kolejne są przewidywane na 10 marca 2029 roku{2}. Ta data jest założeniem, a nie ogłoszeniem; należy ją potwierdzić na stronie Western Australian Electoral Commission.",
+      "src_hash": "53c9bf568fe1"
+    }
+  },
+  "bullets": {
+    "wa.energy.lab.1": {
+      "text": "Budżet na lata 2026–27 (7 maja 2026) obejmuje 2,6 mld dolarów na projekty wodne i energetyczne, w tym Kalgoorlie Vanadium Battery, pilotażowe projekty zielonego żelaza i stali oraz program Made in WA Energy Affordability Investment Program.",
+      "src_hash": "0b3334ad4ab9"
+    },
+    "wa.energy.lab.2": {
+      "text": "Budżet przewiduje 647 mln dolarów na Westport, w tym 529 mln dolarów na modernizację Anketell Road, oraz 973 mln dolarów na rozbudowę sieci Western Power, aby zwiększyć przepustowość na południu.",
+      "src_hash": "d00c1a616d5e"
+    },
+    "wa.energy.lab.3": {
+      "text": "51 mln dolarów na ulgi w rachunkach za energię: Energy Assistance Payment, Dependent Child Rebate, Air Conditioning Allowance oraz Energy Ahead.",
+      "src_hash": "c17b6fe1f3b0"
+    },
+    "wa.energy.lib.1": {
+      "text": "Rzecznik Liberałów z Australii Zachodniej ds. energetyki, Steve Thomas, twierdzi, że polityka partii dopuszcza przedłużenie eksploatacji istniejących elektrowni węglowych, \"tam, gdzie jest to konieczne i możliwe\", do momentu, gdy odnawialne źródła energii wspierane przez generację gazową i magazyny energii będą mogły zaspokoić potrzeby stanu.",
+      "src_hash": "af103aa49ca5"
+    },
+    "wa.energy.lib.2": {
+      "text": "Thomas twierdzi, że rządząca w stanie Partia Pracy przejęła części energetycznej polityki Partii Liberalnej z wyborów 2025 roku. Wskazuje na przygotowania do dodania 300 megawatów mocy z gazu oraz na odejście od zamykania należących do stanu elektrowni węglowych we wrześniu 2029 roku.",
+      "src_hash": "094437eabad2"
+    },
+    "wa.energy.lib.3": {
+      "text": "Thomas twierdzi, że rząd jest o pięć do dziesięciu lat w tyle za własnym planem odnawialnych źródeł energii i że odłożenie Planu Całego Systemu jeszcze bardziej to opóźni. Mówi, że Liberałowie są zobowiązani do czystszej transformacji energetycznej po kosztach, na które mogą sobie pozwolić konsumenci.",
+      "src_hash": "b8646f3fb864"
+    },
+    "wa.energy.on.1": {
+      "text": "Federalna partia One Nation twierdzi, że Australia powinna wycofać się z Porozumienia paryskiego i zakończyć dążenie do zerowej emisji netto. Liderka Pauline Hanson zapowiedziała również likwidację federalnego departamentu ds. zmian klimatu.",
+      "src_hash": "2ab8b38208bd"
+    },
+    "wa.energy.on.2": {
+      "text": "Federalna polityka gazowa One Nation zakłada, że partia będzie \"zachęcać do zwiększenia wydobycia gazu i ropy\" oraz utworzy krajowy fundusz bogactwa. Hanson nazwała proponowany przez federalny rząd system rezerwacji 20 procent gazu \"niekonstytucyjnym\" i zasygnalizowała możliwe odwołanie do Sądu Najwyższego.",
+      "src_hash": "c78e2e537263"
+    },
+    "wa.energy.on.3": {
+      "text": "Federalna partia One Nation proponuje energię jądrową i wodną obok węgla. Hanson twierdzi, że elektrownie jądrowe mogłyby kosztować około 6,5 mld USD każda i być budowane na terenie istniejących elektrowni węglowych, wykorzystując ich linie przesyłowe.",
+      "src_hash": "986668c0aa73"
+    },
+    "wa.energy.grn.1": {
+      "text": "Artykuł redakcyjny Zielonych z czerwca 2026 roku twierdzi, że LNG nie jest prawdziwym paliwem przejściowym, powołując się na dane o emisjach w całym cyklu życia.",
+      "src_hash": "3c059a08b5b4"
+    },
+    "wa.housing.lab.1": {
+      "text": "Budżet na lata 2026-27 przeznacza dodatkowe 4,7 mld USD na mieszkalnictwo, co podnosi nowe inwestycje mieszkaniowe od 2021 roku do 10,8 mld USD.",
+      "src_hash": "e852ce144ac2"
+    },
+    "wa.housing.lab.2": {
+      "text": "Mieszkalnictwo socjalne i przystępne cenowo otrzymuje kolejne 1,5 mld USD, a 375 mln USD finansuje 500 domów w modelu współdzielonego udziału kapitałowego. Pakiet podatkowy o wartości 297 mln USD, obejmujący ulgę w podatku od czynności cywilnoprawnych (stamp duty), ma pomóc około 6000 osobom kupującym pierwsze mieszkanie rocznie.",
+      "src_hash": "3f3e5eb31e69"
+    },
+    "wa.housing.lib.1": {
+      "text": "Federalna koalicja proponuje Fundusz Infrastruktury Mieszkaniowej o wartości 5 mld dolarów, który ma odblokować do 400 000 domów, z czego co najmniej 1,5 mld dolarów zostanie przeznaczone na regiony wiejskie, prowincjonalne i odległe w Australii. Proponuje także ograniczenie migracji do liczby ukończonych mieszkań oraz zarezerwowanie programu depozytowego 5 procent dla obywateli Australii.",
+      "src_hash": "a7bada8c18f2"
+    },
+    "wa.housing.on.1": {
+      "text": "Źródła nie zawierają żadnej polityki mieszkaniowej One Nation specyficznej dla Australii Zachodniej. Federalna platforma One Nation dałaby zagranicznym właścicielom domów w Australii dwa lata na sprzedaż swojej nieruchomości, w przeciwnym razie rząd przejąłby ją w drodze egzekucji.",
+      "src_hash": "678274212e19"
+    },
+    "wa.housing.on.2": {
+      "text": "Barnaby Joyce najpierw stwierdził, że stali rezydenci niebędący obywatelami również musieliby sprzedać swoje nieruchomości. Później powiedział, że polityka nie obejmuje stałych rezydentów, a Hanson potwierdziła, że te środki ich nie dotkną.",
+      "src_hash": "9de01fa71a7b"
+    },
+    "wa.housing.grn.1": {
+      "text": "Przed wyborami (w lutym 2025 r.) Zieloni zaproponowali stały limit podwyżek czynszu na poziomie inflacji CPI plus 10%, wzorowany na rozwiązaniu w ACT, oraz dwuletnie zamrożenie czynszów.",
+      "src_hash": "f6fb6f509672"
+    },
+    "wa.transport.lab.1": {
+      "text": "Budżet na lata 2026–27 obejmuje 33,7 mln dolarów na trwałe wprowadzenie bezpłatnego publicznego transportu w niedziele, 36,4 mln dolarów na bezpłatny publiczny transport dla uczniów szkół oraz 6 mln dolarów na program Regional Airfare Zone Cap Scheme.",
+      "src_hash": "df4cdeb33d20"
+    },
+    "wa.transport.lab.2": {
+      "text": "Obejmuje on także jednorazowe świadczenie paliwowe w wysokości 100 dolarów, kosztujące 198 mln dolarów, oraz trzymiesięczną obniżkę akcyzy na paliwo o 32 centy za litr, kosztującą 33,1 mln dolarów.",
+      "src_hash": "6d247b85c462"
+    },
+    "wa.transport.lib.1": {
+      "text": "Partia Liberalna Australii Zachodniej twierdzi, że rząd liberałów kierowany przez Basila Zempilasa wybudowałby stację Karnup na linii Mandurah. Przeznaczono by na ten cel 90 mln dolarów, a budowa rozpoczęłaby się w 2029 roku.",
+      "src_hash": "12e7e0784450"
+    },
+    "wa.transport.lib.2": {
+      "text": "Liberałowie twierdzą, że kwota 90 mln dolarów opiera się na publicznie dostępnych informacjach i porównywalnych projektach, w tym na stacji Lakelands, która została ukończona w 2023 roku za około 72 mln dolarów. Twierdzą też, że ostateczny koszt zostałby doprecyzowany w trakcie szczegółowego projektowania, zamówień publicznych i przygotowania projektu.",
+      "src_hash": "d58844f86236"
+    },
+    "wa.transport.on.1": {
+      "text": "Federalna liderka One Nation, Pauline Hanson, poparła ukończenie Inland Rail, a następnie przedłużenie jej do Gladstone. Poparła również wskrzeszenie projektu Bradfielda, który miałby kierować wody spływowe z północnego Queensland w porze deszczowej do dorzecza Murray-Darling. Źródła nie podają polityki transportowej One Nation specyficznej dla Australii Zachodniej.",
+      "src_hash": "1fbb3c9eca16"
+    },
+    "wa.transport.grn.1": {
+      "text": "W przeczytanych źródłach nie znaleziono polityki transportowej Zielonych w Australii Zachodniej.",
+      "src_hash": "813078ec7cb3"
+    },
+    "wa.budget.lab.1": {
+      "text": "Budżet rządu Australii Zachodniej na lata 2026-27 przewiduje nadwyżkę operacyjną w wysokości 3,5 mld dolarów w 2025-26 i 2,4 mld dolarów w 2026-27, a także dalsze nadwyżki w każdym kolejnym roku prognozy. Obejmuje również program inwestycji infrastrukturalnych o wartości 44,3 mld dolarów w ciągu czterech lat.",
+      "src_hash": "36c8dbbd672a"
+    },
+    "wa.budget.lab.2": {
+      "text": "Do kluczowych nowych inicjatyw należą: 9,1 mld dolarów na zdrowie i zdrowie psychiczne, 4,7 mld dolarów na podaż mieszkań i dostępność cenową, ponad 1 mld dolarów pomocy w zakresie kosztów utrzymania oraz dodatkowe 1,9 mld dolarów na edukację i szkolenia. Środki na rzecz kosztów utrzymania obejmują jednorazowe świadczenie na paliwo w wysokości 100 dolarów dla wszystkich mieszkańców Australii Zachodniej posiadających ważne prawo jazdy.",
+      "src_hash": "0804fcf1b13a"
+    },
+    "wa.budget.lib.1": {
+      "text": "Liberałowie z Australii Zachodniej twierdzą, że gdyby rząd liberalno-narodowy objął władzę, próg wolny od podatku od wynagrodzeń podniesiono by z 1 mln dolarów do 1,5 mln dolarów. Ich zdaniem podatek od wynagrodzeń zniesiono by wtedy dla 3500 przedsiębiorstw, a ulgę otrzymałoby około 14 500 pracodawców. Twierdzą też, że firma z funduszem płac w wysokości 2 mln dolarów zobaczyłaby spadek efektywnej stawki z 3,17 proc. do 1,72 proc.",
+      "src_hash": "2fa795bf6ecb"
+    },
+    "wa.budget.lib.2": {
+      "text": "Liberałowie z Australii Zachodniej szacują, że reforma podatku od wynagrodzeń kosztowałaby 300 mln dolarów rocznie. Według nich jest to o 85 mln dolarów mniej niż dodatkowy podatek od wynagrodzeń pobrany od firm w Australii Zachodniej w ostatnim roku budżetowym.",
+      "src_hash": "fdcc8326205f"
+    },
+    "wa.budget.lib.3": {
+      "text": "Liberałowie z Australii Zachodniej twierdzą, że roczne wpływy z podatku od wynagrodzeń wzrosły z 3,3 mld dolarów w roku 2017-18 do 6,2 mld dolarów w ostatnim roku budżetowym, a próg nie był zmieniany od 2020 roku.",
+      "src_hash": "70086d753f57"
+    },
+    "wa.budget.on.1": {
+      "text": "Hanson powiedziała, że federalna partia One Nation „zlikwiduje Departament Zmian Klimatu, oszczędzając przy tym 30 mld dolarów”. Dodała także, że partia wprowadzi politykę gazową, na mocy której rząd mógłby objąć udziały w krajowych projektach i przeznaczyć zyski na spłatę długu.",
+      "src_hash": "2b0879c66ea4"
+    },
+    "wa.budget.on.2": {
+      "text": "Jedna z analiz wskazuje, że federalna polityka One Nation dotycząca kosztów życia mogłaby kosztować budżet ponad 90 mld dolarów. Polityka obejmuje halvowanie akcyzy na paliwa na trzy lata, zniesienie GST na ubezpieczenia oraz dzielenie dochodów, a analiza mówi, że ekonomiści kwestionują, czy proponowane cięcia wydatków by to pokryły.",
+      "src_hash": "6c07c845fbc4"
+    },
+    "wa.budget.grn.1": {
+      "text": "Posłowie Zielonych stwierdzili, że są niezadowoleni z budżetu Australii Zachodniej, nie podając szczegółów (artykuł redakcyjny z 2 lipca 2026).",
+      "src_hash": "8a7e010e2172"
+    },
+    "wa.services.lab.1": {
+      "text": "Zdrowie: budżet na lata 2026-27 przewiduje 9,1 mld dolarów na zdrowie i zdrowie psychiczne, w tym 6,5 mld dolarów na usługi szpitalne na pierwszej linii oraz 1,5 mld dolarów na infrastrukturę zdrowotną i Fundusz Budowy Szpitali. Do użytku oddawanych jest około 900 dodatkowych łóżek szpitalnych.",
+      "src_hash": "51497fed2bcb"
+    },
+    "wa.services.lab.2": {
+      "text": "Edukacja: dodatkowe 1,9 mld dolarów na edukację i szkolenia, 124 mln dolarów na kontynuację tanich i bezpłatnych kursów TAFE w 2027 roku oraz 90 mln dolarów na trzecią edycję zasiłku WA Student Assistance Payment w wysokości 150 dolarów na ucznia szkoły podstawowej lub przedszkola i 250 dolarów na ucznia szkoły średniej.",
+      "src_hash": "e07d18fb1b8f"
+    },
+    "wa.services.lib.1": {
+      "text": "Zempilas obiecał w czerwcu 2026 r. nowy szpital w Yanchep. Nie podano kosztów.",
+      "src_hash": "b5c073c08c47"
+    },
+    "wa.services.on.1": {
+      "text": "Federalna partia One Nation proponuje powołanie Royal Commission do zbadania zarządzania COVID-19 przez rządy Australii i sprzeciwia się obowiązkowym szczepieniom przeciw COVID-19. Chce też \"przejrzeć\" leki za 3 mld dolarów, zatwierdzone do programu Pharmaceutical Benefits Scheme w czasie pandemii.",
+      "src_hash": "f17144feaf79"
+    },
+    "wa.services.on.2": {
+      "text": "Federalna partia One Nation obiecuje wycofanie Australii z Światowej Organizacji Zdrowia oraz likwidację Therapeutic Goods Administration, przy przeniesieniu jej \"podstawowych funkcji\" do ministerstwa zdrowia. Proponuje także dodanie zdjęcia do kart Medicare.",
+      "src_hash": "a79d216d40ee"
+    },
+    "wa.services.grn.1": {
+      "text": "W przeczytanych źródłach nie znaleziono polityki stanowej Zielonych w Australii Zachodniej w zakresie zdrowia, edukacji ani wymiaru sprawiedliwości.",
+      "src_hash": "6fbef2c28417"
+    },
+    "wa.other.lab.1": {
+      "text": "Strategia zasobów ludzkich WA na lata 2026–2030 to pięcioletni plan rządu stanowego dotyczący budowania kadr dla priorytetowych gałęzi przemysłu, w tym budownictwa mieszkaniowego, infrastruktury, czystej energii, obronności i opieki. Określa pięć priorytetów, które mają być realizowane poprzez 40 ukierunkowanych działań.",
+      "src_hash": "320122eeac1a"
+    },
+    "wa.other.lab.2": {
+      "text": "Program dopłat do wizy dla budownictwa zapewnia dotacje w wysokości do 10 000 USD na pokrycie kosztów migracji zarobkowej, takich jak opłaty agencji, opłaty za wizę i koszty przeprowadzki. Strumień dla przemysłu obronnego jest obecnie dostępny w ramach Programu Migracji Nominowanych przez Państwo, wyłącznie na ścieżce wizy podklasy 190.",
+      "src_hash": "9b4c778db33b"
+    },
+    "wa.other.lib.1": {
+      "text": "Federalna koalicja, do której należą Liberałowie, zapowiada, że ograniczy netto migrację zagraniczną do 100 000 osób rocznie przez pierwsze dwa lata, a następnie do około 160 000 w czwartym roku. Twierdzi także, że zmniejszy liczbę posiadaczy wiz czasowych o około 650 000 w ciągu czterech lat. Źródła nie podają stanowej polityki migracyjnej Liberałów w Australii Zachodniej.",
+      "src_hash": "522bd7cf3a67"
+    },
+    "wa.other.lib.2": {
+      "text": "Federalna koalicja zapowiada zniesienie Tymczasowych Wiz dla Absolwentów oraz ograniczenie większości wtórnych wniosków o wizy studenckie. Szacuje, że pakiet będzie miał wpływ na budżet w wysokości około 260 milionów USD w ciągu czterech lat, i podaje, że konsultowała go z Parlamentarnym Biurem Budżetowym.",
+      "src_hash": "7ef879ef8c1b"
+    },
+    "wa.other.on.1": {
+      "text": "Pauline Hanson powiedziała, że nie zawarto żadnego porozumienia z Liberałami z Australii Zachodniej w sprawie preferencji przed nadchodzącymi wyborami uzupełniającymi do stanowego parlamentu w Secret Harbour. Powiedziała także, że \"zdecydowanie\" chciałaby współpracować z liderem opozycji w Australii Zachodniej Basilem Zempilasem, który stwierdził, że jest otwarty na współpracę z One Nation.",
+      "src_hash": "84b97a419d02"
+    },
+    "wa.other.on.2": {
+      "text": "Federalny plan imigracyjny One Nation zakłada redukcję o 750 000 osób posiadających wizy czasowe oraz osób, które przekroczyły okres pobytu na wizie, w ciągu trzech lat, co sprawiłoby, że napływ netto migrantów zagranicznych byłby w tym okresie ujemny. Następnie obowiązywałby limit napływu netto migrantów zagranicznych na poziomie 130 000 rocznie.",
+      "src_hash": "e1dd05111d02"
+    },
+    "wa.other.on.3": {
+      "text": "Federalna One Nation proponuje też zmniejszenie rocznego przyjęcia uchodźców z 20 000 miejsc do 2000 oraz zniesienie wiz dla rodziców. Hanson twierdzi, że pozwoliłoby to ograniczyć wydatki na migrację o 100 miliardów dolarów w ciągu dekady, na podstawie analizy Treasury przeprowadzonej przez One Nation, której Parlamentarne Biuro Budżetowe nie modelowało.",
+      "src_hash": "691235121db5"
+    },
+    "wa.other.grn.1": {
+      "text": "W przeczytanych źródłach nie znaleziono innych stanowych propozycji polityki Zielonych w Australii Zachodniej.",
+      "src_hash": "8aced7fa9a69"
+    },
+    "wa.polls.1": {
+      "text": "DemosAU (podane 27 sierpnia 2026 r., 658 respondentów): Partia Pracy 33%, One Nation 21% (wzrost o 3), Partia Liberalna 21% (spadek o 2), Zieloni 12%, Nacjonaliści 4%. Dwupartyjny wskaźnik preferencji, według dotychczasowych przepływów preferencji: Partia Pracy 54, koalicja 46. Preferowany premier: Cook 46, Zempilas 32.",
+      "src_hash": "daa63b774140"
+    },
+    "wa.polls.2": {
+      "text": "Mandaty w 59-osobowym Zgromadzeniu Ustawodawczym, wyliczone na podstawie stron o wyborach i wyborach uzupełniających: Partia Pracy 45, Partia Liberalna 6, Nacjonaliści 6, One Nation 1, niezależny 1, Zieloni 0. Partia Pracy zdobyła 46 mandatów w marcu 2025 r.; Paul Papalia zrezygnował, a One Nation wygrało jego okręg Secret Harbour 29 sierpnia 2026 r.; Jonathan Huston odszedł z Partii Liberalnej w czerwcu 2026 r.",
+      "src_hash": "42ccb124b6a0"
+    }
+  }
+}

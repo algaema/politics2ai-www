@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Verkiezing West-Australië 2029: vergelijking van partijstandpunten",
+      "src_hash": "ce31a4680159"
+    },
+    "sub": {
+      "text": "Labor, Liberal, One Nation, Greens. Wat elke partij sinds de verkiezing van maart 2025 heeft gedaan of voorgesteld. Elk punt heeft een genummerde bron; „niet gevonden” betekent dat de geraadpleegde bronnen het niet vermeldden. Laatst bijgewerkt op 15 dec 2026.",
+      "src_hash": "f0e31f8c4629"
+    },
+    "notice": {
+      "text": "Labor regeert West-Australië sinds de verkiezing van maart 2025. De punten van Labor zijn regeringsbesluiten en begrotingsmaatregelen; de punten van de andere partijen zijn voorstellen en kunnen nog veranderen vóór de volgende verkiezing. De Nationals WA (6 zetels) en onafhankelijken worden niet behandeld. De website van One Nation WA weigerde geautomatiseerde toegang, en de Liberals en Greens hadden weinig leesbaar beleid, dus die kolommen zijn beperkt.",
+      "src_hash": "3659cc975bf0"
+    },
+    "cdLabel": {
+      "text": "Aftellen tot stemdag, zaterdag 10 maart 2029 (8:00 uur AWST, aangenomen datum)",
+      "src_hash": "b959be53a1a2"
+    },
+    "termLine": {
+      "text": "Zittingsperiode: 8 maart 2025 tot 10 maart 2029 (aangenomen). {p}% verstreken.",
+      "src_hash": "81314ca49430"
+    },
+    "polled": {
+      "text": "De verkiezingsdag is aangebroken of voorbij. Raadpleeg de Western Australian Electoral Commission voor de resultaten.",
+      "src_hash": "c7cc50564e74"
+    },
+    "noteB": {
+      "text": "Begrotingscijfers zijn de eigen beweringen van de regering uit haar mediaverklaringen. Uitspraken over kosten of effecten worden weergegeven als de claim van die partij. Het aantal zetels is afgeleid van de verkiezingspagina en de pagina over tussentijdse verkiezingen en is niet bevestigd aan de hand van de ledenlijst van het parlement. Er is slechts één peiling op staatsniveau na de verkiezingen gevonden, van DemosAU.",
+      "src_hash": "6c409bb897eb"
+    },
+    "pn_lab": {
+      "text": "WA Labor",
+      "src_hash": "d5207a9832be"
+    },
+    "pn_lib": {
+      "text": "WA Liberal Party",
+      "src_hash": "99c14538b9b9"
+    },
+    "pn_grn": {
+      "text": "WA Greens",
+      "src_hash": "af853be3b690"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (WA)",
+      "src_hash": "f4362e0b55e3"
+    },
+    "pd_lab": {
+      "text": "In de regering. Premier Roger Cook",
+      "src_hash": "e8be199ef3f5"
+    },
+    "pd_lib": {
+      "text": "Oppositie. Leider Basil Zempilas",
+      "src_hash": "713d9839e682"
+    },
+    "pd_grn": {
+      "text": "Geen zetel in de Legislative Assembly",
+      "src_hash": "4a43efeb8b97"
+    },
+    "pd_on": {
+      "text": "1 zetel in de Legislative Assembly, gewonnen bij de tussentijdse verkiezing van 29 augustus 2026 in Secret Harbour",
+      "src_hash": "1c125200b4be"
+    },
+    "ctx": {
+      "text": "De laatste verkiezing in West-Australië werd gehouden op 8 maart 2025{1}. West-Australië kent vaste zittingsperiodes van vier jaar, met verkiezingen op de tweede zaterdag van maart, dus de volgende wordt naar verwachting gehouden op 10 maart 2029{2}. Die datum is een aanname en niet aangekondigd; controleer haar op de website van de Western Australian Electoral Commission.",
+      "src_hash": "53c9bf568fe1"
+    }
+  },
+  "bullets": {
+    "wa.energy.lab.1": {
+      "text": "De begroting 2026-27 (7 mei 2026) omvat 2,6 miljard dollar voor water- en energieprojecten, waaronder de Kalgoorlie Vanadium Battery, pilotprojecten voor groen ijzer en staal en het Made in WA Energy Affordability Investment Program.",
+      "src_hash": "0b3334ad4ab9"
+    },
+    "wa.energy.lab.2": {
+      "text": "De begroting omvat 647 miljoen dollar voor Westport, waarvan 529 miljoen dollar voor verbeteringen aan Anketell Road, en 973 miljoen dollar voor het netwerk van Western Power om de capaciteit in het zuiden uit te breiden.",
+      "src_hash": "d00c1a616d5e"
+    },
+    "wa.energy.lab.3": {
+      "text": "51 miljoen dollar voor verlichting van energierekeningen: de Energy Assistance Payment, Dependent Child Rebate, Air Conditioning Allowance en Energy Ahead.",
+      "src_hash": "c17b6fe1f3b0"
+    },
+    "wa.energy.lib.1": {
+      "text": "Steve Thomas, woordvoerder energie van de WA Liberals, zegt dat het beleid van de partij het mogelijk maakt de levensduur van bestaande kolencentrales te verlengen, \"waar nodig en waar mogelijk\", totdat hernieuwbare energie, ondersteund door gasgestookte opwekking en opslag, aan de behoeften van de staat kan voldoen.",
+      "src_hash": "af103aa49ca5"
+    },
+    "wa.energy.lib.2": {
+      "text": "Thomas zegt dat de Labor-regering van de deelstaat delen van het energiebeleid van de Liberals uit de verkiezingen van 2025 heeft overgenomen. Hij wijst op de voorbereidingen om 300 megawatt aan gascapaciteit toe te voegen en op de keuze om de sluiting van door de staat bezeten kolencentrales in september 2029 niet door te zetten.",
+      "src_hash": "094437eabad2"
+    },
+    "wa.energy.lib.3": {
+      "text": "Thomas zegt dat de regering vijf tot tien jaar achterloopt op haar eigen plan voor hernieuwbare energie en dat het uitstellen van het Whole of System Plan de achterstand nog groter zal maken. Hij zegt dat de Liberals zich inzetten voor een schonere energietransitie tegen kosten die consumenten kunnen betalen.",
+      "src_hash": "b8646f3fb864"
+    },
+    "wa.energy.on.1": {
+      "text": "De federale partij One Nation zegt dat Australië zich moet terugtrekken uit de Overeenkomst van Parijs en een einde moet maken aan netto nul. Partijleider Pauline Hanson heeft ook gezegd dat zij het federale departement voor klimaatverandering zou afschaffen.",
+      "src_hash": "2ab8b38208bd"
+    },
+    "wa.energy.on.2": {
+      "text": "Het federale gasbeleid van One Nation zegt dat de partij \"meer gas- en olieproductie zou stimuleren\" en een nationaal welvaartsfonds zou opzetten. Hanson heeft het voorgestelde federale systeem van 20 procent gasreservering \"ongrondwettelijk\" genoemd en heeft een mogelijke procedure bij het High Court aangekondigd.",
+      "src_hash": "c78e2e537263"
+    },
+    "wa.energy.on.3": {
+      "text": "De federale partij One Nation stelt kernenergie en waterkracht voor naast steenkool. Hanson zegt dat kerncentrales elk voor ongeveer $6,5 miljard gebouwd zouden kunnen worden op bestaande locaties van steenkoolcentrales, met gebruik van hun transmissielijnen.",
+      "src_hash": "986668c0aa73"
+    },
+    "wa.energy.grn.1": {
+      "text": "Het redactioneel van de Greens uit juni 2026 stelt dat LNG geen echte overgangsbrandstof is en verwijst daarbij naar gegevens over de emissies over de volledige levenscyclus.",
+      "src_hash": "3c059a08b5b4"
+    },
+    "wa.housing.lab.1": {
+      "text": "De begroting 2026-27 voegt $4,7 miljard toe voor huisvesting, waardoor de nieuwe investeringen in woningbouw sinds 2021 oplopen tot $10,8 miljard.",
+      "src_hash": "e852ce144ac2"
+    },
+    "wa.housing.lab.2": {
+      "text": "Sociale en betaalbare huisvesting krijgt daarnaast nog $1,5 miljard, en $375 miljoen financiert 500 woningen met gedeeld eigendom. Naar verwachting helpt een belastingpakket van $297 miljoen, inclusief overdrachtsbelastingverlichting, ongeveer 6.000 eerstekoopers per jaar.",
+      "src_hash": "3f3e5eb31e69"
+    },
+    "wa.housing.lib.1": {
+      "text": "De federale Coalitie stelt een Housing Infrastructure Fund van 5 miljard dollar voor om tot 400.000 woningen mogelijk te maken, waarvan ten minste 1,5 miljard dollar wordt gereserveerd voor regionaal, landelijk en afgelegen Australië. Ook stelt zij voor de migratie te beperken tot het aantal opgeleverde woningen en de 5 procent-aanbetalingsregeling te reserveren voor Australische burgers.",
+      "src_hash": "a7bada8c18f2"
+    },
+    "wa.housing.on.1": {
+      "text": "De bronnen bevatten geen WA-specifiek woonbeleid van One Nation. Het federale platform van One Nation zou buitenlandse eigenaren van woningen in Australië twee jaar de tijd geven om hun eigendom te verkopen, anders wordt het door de overheid in beslag genomen.",
+      "src_hash": "678274212e19"
+    },
+    "wa.housing.on.2": {
+      "text": "Barnaby Joyce zei eerst dat permanente bewoners die geen burger zijn eveneens zouden moeten verkopen. Later zei hij dat het beleid niet geldt voor permanente bewoners, en Hanson bevestigde dat de maatregelen hen niet zouden raken.",
+      "src_hash": "9de01fa71a7b"
+    },
+    "wa.housing.grn.1": {
+      "text": "Vóór de verkiezingen (februari 2025) stelden de Groenen een permanente begrenzing van huurverhogingen voor op inflatie (CPI) plus 10%, naar het voorbeeld van het ACT, en een huurbevriezing van twee jaar.",
+      "src_hash": "f6fb6f509672"
+    },
+    "wa.transport.lab.1": {
+      "text": "De begroting 2026-27 omvat 33,7 miljoen dollar om het gratis openbaar vervoer op zondag permanent te maken, 36,4 miljoen dollar voor gratis openbaar vervoer voor scholieren en 6 miljoen dollar voor de Regional Airfare Zone Cap Scheme.",
+      "src_hash": "df4cdeb33d20"
+    },
+    "wa.transport.lab.2": {
+      "text": "Ook omvat de begroting een brandstofsteunbetaling van 100 dollar die 198 miljoen dollar kost, en een verlaging van de brandstofaccijns met 32 cent per liter gedurende drie maanden, die 33,1 miljoen dollar kost.",
+      "src_hash": "6d247b85c462"
+    },
+    "wa.transport.lib.1": {
+      "text": "De WA Liberal Party stelt dat een door Basil Zempilas geleide liberale regering Karnup Station aan de Mandurah Line zou bouwen. Hiervoor zou 90 miljoen dollar worden uitgetrokken, met de bouw die in 2029 zou beginnen.",
+      "src_hash": "12e7e0784450"
+    },
+    "wa.transport.lib.2": {
+      "text": "De liberalen zeggen dat het bedrag van 90 miljoen dollar is gebaseerd op openbare informatie en vergelijkbare projecten, waaronder Lakelands Station, dat in 2023 werd voltooid voor ongeveer 72 miljoen dollar. Zij stellen dat de uiteindelijke kosten zouden worden verfijnd via gedetailleerd ontwerp, aanbestedingen en projectontwikkeling.",
+      "src_hash": "d58844f86236"
+    },
+    "wa.transport.on.1": {
+      "text": "De federale leider van One Nation, Pauline Hanson, steunde het voltooien van de Inland Rail en daarna de verlenging tot Gladstone. Ze steunde ook het nieuw leven inblazen van het Bradfield-plan om het regenseizoenafvoerwater van Noord-Queensland naar het Murray-Darling-bekken om te leiden. De bronnen geven geen Westelijk Australisch transportbeleid van One Nation.",
+      "src_hash": "1fbb3c9eca16"
+    },
+    "wa.transport.grn.1": {
+      "text": "In de bronnen die zijn gelezen, is geen transportbeleid van de Groenen in West-Australië gevonden.",
+      "src_hash": "813078ec7cb3"
+    },
+    "wa.budget.lab.1": {
+      "text": "De begroting 2026-27 van de regering van West-Australië voorziet in een operationeel overschot van 3,5 miljard dollar in 2025-26 en 2,4 miljard dollar in 2026-27, met verdere overschotten in elk van de daaropvolgende jaren. Ze omvat ook een infrastructuurprogramma van 44,3 miljard dollar over vier jaar.",
+      "src_hash": "36c8dbbd672a"
+    },
+    "wa.budget.lab.2": {
+      "text": "Belangrijke nieuwe initiatieven zijn 9,1 miljard dollar voor gezondheid en geestelijke gezondheidszorg, 4,7 miljard dollar voor woningaanbod en betaalbaarheid, meer dan 1 miljard dollar aan verlichting van de kosten van levensonderhoud, en een extra 1,9 miljard dollar voor onderwijs en opleiding. De maatregelen voor de kosten van levensonderhoud omvatten een eenmalige Fuel Support Payment van 100 dollar voor alle inwoners van West-Australië met een geldig rijbewijs.",
+      "src_hash": "0804fcf1b13a"
+    },
+    "wa.budget.lib.1": {
+      "text": "De WA Liberals zeggen dat een Liberale Nationale Regering de vrijstellingsdrempel voor payroll tax zou verhogen van $1 miljoen naar $1,5 miljoen, waardoor payroll tax voor 3.500 bedrijven zou worden afgeschaft en ongeveer 14.500 werkgevers verlichting zouden krijgen. Ze zeggen dat een bedrijf met een loonsom van $2 miljoen een effectief tarief zou zien dalen van 3,17 procent naar 1,72 procent.",
+      "src_hash": "2fa795bf6ecb"
+    },
+    "wa.budget.lib.2": {
+      "text": "De WA Liberals schatten dat de hervorming van de payroll tax $300 miljoen per jaar zou kosten. Ze zeggen dat dit $85 miljoen minder is dan de extra payroll tax die in het afgelopen boekjaar van bedrijven in WA is geïnd.",
+      "src_hash": "fdcc8326205f"
+    },
+    "wa.budget.lib.3": {
+      "text": "De WA Liberals zeggen dat de jaarlijkse opbrengst van de payroll tax is gestegen van $3,3 miljard in 2017-18 naar $6,2 miljard in het afgelopen boekjaar, en dat de drempel sinds 2020 niet is veranderd.",
+      "src_hash": "70086d753f57"
+    },
+    "wa.budget.on.1": {
+      "text": "Hanson zei dat het federale One Nation \"het Departement voor Klimaatverandering zou schrappen, waarmee in het proces $30 miljard zou worden bespaard.\" Ze zei ook dat de partij een gasbeleid zou invoeren waarbij de overheid een belang zou kunnen nemen in binnenlandse projecten en de opbrengsten zou gebruiken om de schuld af te lossen.",
+      "src_hash": "2b0879c66ea4"
+    },
+    "wa.budget.on.2": {
+      "text": "Eén analyse stelt dat het federale kostenleefbaarheidsbeleid van One Nation de begroting meer dan 90 miljard dollar zou kunnen kosten. Het beleid omvat het drie jaar lang halveren van de accijns op brandstof, het schrappen van de GST op verzekeringen en inkomenssplitsing; volgens de analyse betwijfelen economen of de voorgestelde bezuinigingen op de uitgaven die kosten zouden kunnen dekken.",
+      "src_hash": "6c07c845fbc4"
+    },
+    "wa.budget.grn.1": {
+      "text": "Parlementsleden van de Greens zeiden ontevreden te zijn over de begroting van West-Australië, zonder dat er details werden gegeven (redactioneel artikel van 2 juli 2026).",
+      "src_hash": "8a7e010e2172"
+    },
+    "wa.services.lab.1": {
+      "text": "Gezondheid: de begroting 2026-27 omvat 9,1 miljard dollar voor gezondheid en geestelijke gezondheidszorg, waaronder 6,5 miljard dollar voor zorg in de eerstelijnsziekenhuizen, en 1,5 miljard dollar voor gezondheidsinfrastructuur en het Building Hospitals Fund. Ongeveer 900 extra ziekenhuisbedden worden in gebruik genomen.",
+      "src_hash": "51497fed2bcb"
+    },
+    "wa.services.lab.2": {
+      "text": "Onderwijs: een extra 1,9 miljard dollar voor onderwijs en opleiding, 124 miljoen dollar om in 2027 laagdrempelig en gratis TAFE voort te zetten, en 90 miljoen dollar voor een derde WA Student Assistance Payment van 150 dollar per leerling in het basisonderwijs of de kleuterschool en 250 dollar per leerling in het voortgezet onderwijs.",
+      "src_hash": "e07d18fb1b8f"
+    },
+    "wa.services.lib.1": {
+      "text": "Zempilas beloofde in juni 2026 een nieuw ziekenhuis in Yanchep. Er werd geen kostenraming genoemd.",
+      "src_hash": "b5c073c08c47"
+    },
+    "wa.services.on.1": {
+      "text": "Federal One Nation stelt een Royal Commission voor naar het beheer van COVID-19 door Australische overheden en is tegen verplichte COVID-19-vaccinaties. Ook wil de partij 3 miljard dollar aan geneesmiddelen die tijdens de pandemie werden goedgekeurd voor de Pharmaceutical Benefits Scheme \"herzien\".",
+      "src_hash": "f17144feaf79"
+    },
+    "wa.services.on.2": {
+      "text": "Federal One Nation heeft beloofd Australië terug te trekken uit de Wereldgezondheidsorganisatie en het Therapeutic Goods Administration af te schaffen, waarbij de \"essentiële functies\" naar het ministerie van Volksgezondheid worden overgeheveld. De partij heeft ook voorgesteld fotolegitimatie aan Medicare-kaarten toe te voegen.",
+      "src_hash": "a79d216d40ee"
+    },
+    "wa.services.grn.1": {
+      "text": "In de geraadpleegde bronnen is geen beleid van de WA Greens op het gebied van staatsgezondheidszorg, onderwijs of justitie gevonden.",
+      "src_hash": "6fbef2c28417"
+    },
+    "wa.other.lab.1": {
+      "text": "De WA-arbeidsmarktstrategie 2026–2030 is het vijfjarige plan van de staatsregering om personeel op te leiden voor prioritaire sectoren, waaronder woningbouw, infrastructuur, schone energie, defensie en zorg. Er zijn vijf prioriteiten, die worden uitgevoerd via 40 gerichte acties.",
+      "src_hash": "320122eeac1a"
+    },
+    "wa.other.lab.2": {
+      "text": "Het Construction Visa Subsidy Program verstrekt subsidies van maximaal $10.000 voor kosten van buitenlandse arbeidsmigratie, zoals agentschapskosten, visumkosten en verhuiskosten. Een defensie-industriestroom is nu beschikbaar onder het State Nominated Migration Program, uitsluitend via de visumroute Subclass 190.",
+      "src_hash": "9b4c778db33b"
+    },
+    "wa.other.lib.1": {
+      "text": "De federale Coalitie, waartoe de Liberals behoren, zegt de netto-migratie terug te brengen naar 100.000 per jaar in de eerste twee jaar en daarna naar ongeveer 160.000 in het vierde jaar. Ook zegt zij het aantal tijdelijke visumhouders over vier jaar met ongeveer 650.000 te willen verminderen. De bronnen geven geen migratiebeleid van de Liberals van de deelstaat WA.",
+      "src_hash": "522bd7cf3a67"
+    },
+    "wa.other.lib.2": {
+      "text": "De federale Coalitie zegt de Temporary Graduate Visas af te schaffen en de meeste vervolgaanvragers voor studentenvisa te beperken. Zij schat dat het pakket over vier jaar een begrotingseffect van ongeveer $260 miljoen heeft, en zegt samen te hebben gewerkt met het Parliamentary Budget Office.",
+      "src_hash": "7ef879ef8c1b"
+    },
+    "wa.other.on.1": {
+      "text": "Pauline Hanson zei dat er geen akkoord is bereikt met de WA Liberals over voorkeurstemmen voor de komende tussentijdse verkiezing in Secret Harbour. Ze zei ook dat ze \"zeker\" met WA-oppositieleider Basil Zempilas wil samenwerken, die heeft gezegd open te staan voor samenwerking met One Nation.",
+      "src_hash": "84b97a419d02"
+    },
+    "wa.other.on.2": {
+      "text": "Het federale immigratieplan van One Nation zou over drie jaar 750.000 houders van tijdelijke visa en visumoverschrijders laten vertrekken, waardoor de netto migratie over die periode negatief wordt. Daarna zou een plafond voor netto migratie van 130.000 per jaar gelden.",
+      "src_hash": "e1dd05111d02"
+    },
+    "wa.other.on.3": {
+      "text": "Het federale One Nation wil ook het jaarlijkse aantal vluchtelingen terugbrengen van 20.000 plaatsen naar 2.000 en de ouderenvisa afschaffen. Hanson zegt dat dit de migratie-uitgaven over het decennium met $100 miljard zou verlagen, gebaseerd op een analyse van One Nation van Treasury-gegevens die het Parliamentary Budget Office niet heeft doorgerekend.",
+      "src_hash": "691235121db5"
+    },
+    "wa.other.grn.1": {
+      "text": "In de gelezen bronnen is geen ander deelstaatbeleid van de WA Greens gevonden.",
+      "src_hash": "8aced7fa9a69"
+    },
+    "wa.polls.1": {
+      "text": "DemosAU (gemeld op 27 augustus 2026, 658 respondenten): Labor 33%, One Nation 21% (stijging van 3), Liberal 21% (daling van 2), Greens 12%, Nationals 4%. Tweepartijenvoorkeur, op basis van eerdere voorkeurstromen: Labor 54, Coalitie 46. Voorkeur als premier: Cook 46, Zempilas 32.",
+      "src_hash": "daa63b774140"
+    },
+    "wa.polls.2": {
+      "text": "Zetels in de Legislative Assembly van 59 zetels, afgeleid van de pagina's over de verkiezing en de tussentijdse verkiezingen: Labor 45, Liberal 6, Nationals 6, One Nation 1, onafhankelijk 1, Greens 0. Labor won in maart 2025 46 zetels; Paul Papalia trad af en One Nation won op 29 augustus 2026 zijn zetel Secret Harbour; Jonathan Huston verliet in juni 2026 de Liberals.",
+      "src_hash": "42ccb124b6a0"
+    }
+  }
+}

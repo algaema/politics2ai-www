@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "2029 Batı Avustralya Eyalet Seçimi: Parti Politikası Karşılaştırması",
+      "src_hash": "ce31a4680159"
+    },
+    "sub": {
+      "text": "İşçi, Liberal, One Nation, Yeşiller. Mart 2025 seçiminden bu yana her partinin yaptığı veya önerdiği işler. Her madde numaralı bir kaynağa dayanır; “bulunamadı” ifadesi, okunan kaynakların bunu belirtmediği anlamına gelir. Son güncelleme: 15 Aralık 2026.",
+      "src_hash": "f0e31f8c4629"
+    },
+    "notice": {
+      "text": "İşçi Partisi, Mart 2025 seçiminden bu yana Batı Avustralya'yı yönetmektedir. Onun maddeleri hükümet kararları ve Bütçe önlemleridir; diğer partilerin maddeleri ise önerilerdir ve bir sonraki seçimden önce değişebilir. Nationals WA (6 sandalye) ve bağımsız adaylar kapsam dışıdır. One Nation'ın WA web sitesi otomatik erişimi reddetti; Liberaller ve Yeşiller'in okunabilir politikası azdı, bu nedenle bu sütunlar ince kalmıştır.",
+      "src_hash": "3659cc975bf0"
+    },
+    "cdLabel": {
+      "text": "Oy verme gününe geri sayım, Cumartesi 10 Mart 2029 (sabah 08:00 AWST, varsayılan tarih)",
+      "src_hash": "b959be53a1a2"
+    },
+    "termLine": {
+      "text": "Dönem: 8 Mart 2025 – 10 Mart 2029 (varsayılan). Sürenin %{p} kadarı geçti.",
+      "src_hash": "81314ca49430"
+    },
+    "polled": {
+      "text": "Seçim günü geldi ya da geçti. Sonuçlar için Batı Avustralya Seçim Komisyonu'nu (Western Australian Electoral Commission) kontrol edin.",
+      "src_hash": "c7cc50564e74"
+    },
+    "noteB": {
+      "text": "Bütçe rakamları, Hükümetin basın açıklamalarındaki kendi iddialarıdır. Maliyet ya da etkilere ilişkin açıklamalar, ilgili partinin iddiası olarak gösterilmektedir. Koltuk sayısı seçim sayfası ve ara seçim sayfasından türetilmiştir; Parlamentonun milletvekili listesiyle doğrulanmamıştır. Seçimden sonra bulunan tek eyalet anketi DemosAU'ya aittir.",
+      "src_hash": "6c409bb897eb"
+    },
+    "pn_lab": {
+      "text": "Batı Avustralya İşçi Partisi (WA Labor)",
+      "src_hash": "d5207a9832be"
+    },
+    "pn_lib": {
+      "text": "WA Liberal Partisi",
+      "src_hash": "99c14538b9b9"
+    },
+    "pn_grn": {
+      "text": "WA Yeşiller Partisi",
+      "src_hash": "af853be3b690"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson'ın Tek Ulus Partisi (WA)",
+      "src_hash": "f4362e0b55e3"
+    },
+    "pd_lab": {
+      "text": "İktidarda. Başbakan Roger Cook",
+      "src_hash": "e8be199ef3f5"
+    },
+    "pd_lib": {
+      "text": "Muhalefet. Lideri Basil Zempilas",
+      "src_hash": "713d9839e682"
+    },
+    "pd_grn": {
+      "text": "Eyalet Yasama Meclisi'nde koltuk yok",
+      "src_hash": "4a43efeb8b97"
+    },
+    "pd_on": {
+      "text": "Eyalet Yasama Meclisi'nde 1 koltuk; 29 Ağustos 2026'da Secret Harbour ara seçiminde kazanıldı",
+      "src_hash": "1c125200b4be"
+    },
+    "ctx": {
+      "text": "Batı Avustralya'nın son eyalet seçimi 8 Mart 2025'te yapıldı{1}. Batı Avustralya'da dört yıllık sabit dönemler uygulanır ve seçimler Mart ayının ikinci Cumartesi günü yapılır; bu nedenle bir sonrakinin 10 Mart 2029'da yapılması beklenmektedir{2}. Bu tarih varsayımdır, resmi olarak açıklanmamıştır; lütfen Western Australian Electoral Commission sitesinden doğrulayın.",
+      "src_hash": "53c9bf568fe1"
+    }
+  },
+  "bullets": {
+    "wa.energy.lab.1": {
+      "text": "2026–27 bütçesi (7 Mayıs 2026), aralarında Kalgoorlie Vanadyum Pili, yeşil demir ve çelik pilot projeleri ile Made in WA Enerji Uygun Fiyat Yatırım Programı'nın da bulunduğu su ve enerji projeleri için 2,6 milyar dolar ayırıyor.",
+      "src_hash": "0b3334ad4ab9"
+    },
+    "wa.energy.lab.2": {
+      "text": "Bütçe, Westport için 647 milyon dolar ayırıyor; bunun 529 milyon doları Anketell Road iyileştirmelerine gidiyor. Ayrıca Western Power'ın güneydeki kapasiteyi artırmaya yönelik şebekesine 973 milyon dolar ayrılıyor.",
+      "src_hash": "d00c1a616d5e"
+    },
+    "wa.energy.lab.3": {
+      "text": "Enerji faturası desteği için 51 milyon dolar: Enerji Yardım Ödemesi, Bağımlı Çocuk İndirimi, Klima Ödeneği ve Energy Ahead.",
+      "src_hash": "c17b6fe1f3b0"
+    },
+    "wa.energy.lib.1": {
+      "text": "WA Liberal Parti enerji sözcüsü Steve Thomas, partinin politikasının, eyaletin ihtiyaçlarını yenilenebilir enerji, gaz santralleriyle desteklenen üretim ve depolama karşılayabilene kadar mevcut kömür santrallerinin ömrünü \"gerektiği yerde ve mümkün olduğunda\" uzatmaya izin verdiğini söylüyor.",
+      "src_hash": "af103aa49ca5"
+    },
+    "wa.energy.lib.2": {
+      "text": "Thomas, eyalet Labor hükümetinin Liberal Partinin 2025 seçim enerji politikasının bazı unsurlarını benimsediğini söylüyor. Bunun kanıtı olarak, 300 megavatlık gaz üretim kapasitesi eklemeye hazırlanmasını ve devlete ait kömür santrallerini Eylül 2029'da kapatmaktan vazgeçmesini gösteriyor.",
+      "src_hash": "094437eabad2"
+    },
+    "wa.energy.lib.3": {
+      "text": "Thomas, hükümetin kendi yenilenebilir enerji planının 5 ila 10 yıl gerisinde kaldığını ve Whole of System Plan'ın ertelenmesinin durumu daha da kötüleştireceğini söylüyor. Liberallerin, tüketicilerin karşılayabileceği bir maliyetle daha temiz bir enerji dönüşümüne bağlı olduklarını belirtiyor.",
+      "src_hash": "b8646f3fb864"
+    },
+    "wa.energy.on.1": {
+      "text": "Federal düzeydeki One Nation Partisi, Avustralya'nın Paris Anlaşması'ndan çekilmesi ve net sıfır hedefinin sona erdirilmesi gerektiğini söylüyor. Lider Pauline Hanson ayrıca federal iklim değişikliği bakanlığını kaldıracağını da dile getirdi.",
+      "src_hash": "2ab8b38208bd"
+    },
+    "wa.energy.on.2": {
+      "text": "Federal One Nation gaz politikasına göre parti, \"daha fazla gaz ve petrol üretimini teşvik etmeyi\" ve ulusal bir servet fonu kurmayı hedefliyor. Hanson, federal hükümetin önerdiği yüzde 20'lik gaz rezervasyon düzenlemesini \"anayasaya aykırı\" olarak nitelendirdi ve olası bir Avustralya Yüksek Mahkemesi itirazına işaret etti.",
+      "src_hash": "c78e2e537263"
+    },
+    "wa.energy.on.3": {
+      "text": "Federal'deki One Nation partisi, kömürün yanı sıra nükleer ve hidroelektrik enerjiyi önermektedir. Hanson, mevcut kömür yakıtlı santral sahalarında, bu santrallerin iletim hatlarını kullanarak nükleer santrallerin her biri yaklaşık 6,5 milyar dolara kurulabileceğini söylüyor.",
+      "src_hash": "986668c0aa73"
+    },
+    "wa.energy.grn.1": {
+      "text": "Greens'in Haziran 2026 tarihli başyazısı, yaşam döngüsü emisyon verilerine atıfta bulunarak LNG'nin gerçek bir geçiş yakıtı olmadığını savunuyor.",
+      "src_hash": "3c059a08b5b4"
+    },
+    "wa.housing.lab.1": {
+      "text": "2026-27 Bütçesi konut için 4,7 milyar dolar ekliyor ve 2021'den bu yana yeni konut yatırımını 10,8 milyar dolara çıkarıyor.",
+      "src_hash": "e852ce144ac2"
+    },
+    "wa.housing.lab.2": {
+      "text": "Sosyal ve uygun fiyatlı konutlara ek olarak 1,5 milyar dolar ayrılıyor; 375 milyon dolar ise 500 ortak mülkiyetli konutu finanse ediyor. Damga vergisi indirimi dahil 297 milyon dolarlık vergi paketinin yılda yaklaşık 6.000 ilk ev alıcısına yardımcı olması bekleniyor.",
+      "src_hash": "3f3e5eb31e69"
+    },
+    "wa.housing.lib.1": {
+      "text": "Federalna Koalicja proponuje Fundusz Infrastruktury Mieszkaniowej o wartości 5 mld dolarów, który ma odblokować do 400 000 domów, przy czym co najmniej 1,5 mld dolarów zostanie przeznaczone na regiony wiejskie, prowincjonalne i odległe w Australii. Proponuje ona także ograniczenie migracji do liczby ukończonych mieszkań oraz zarezerwowanie programu wkładu własnego w wysokości 5 procent dla obywateli Australii.",
+      "src_hash": "a7bada8c18f2"
+    },
+    "wa.housing.on.1": {
+      "text": "Źródła nie podają żadnej polityki mieszkaniowej One Nation specyficznej dla Australii Zachodniej. Federalna platforma One Nation dałaby zagranicznym właścicielom domów w Australii dwa lata na sprzedaż swojej nieruchomości lub jej przejęcie przez rząd.",
+      "src_hash": "678274212e19"
+    },
+    "wa.housing.on.2": {
+      "text": "Barnaby Joyce najpierw stwierdził, że stali rezydenci, którzy nie są obywatelami, również musieliby sprzedać. Później powiedział, że polityka ta nie obejmuje stałych rezydentów, a Hanson potwierdziła, że te środki ich nie dotkną.",
+      "src_hash": "9de01fa71a7b"
+    },
+    "wa.housing.grn.1": {
+      "text": "Przed wyborami (w lutym 2025 r.) Zieloni zaproponowali stały limit wzrostu czynszów na poziomie inflacji CPI plus 10%, wzorowany na rozwiązaniu w ACT, oraz dwuletnie zamrożenie czynszów.",
+      "src_hash": "f6fb6f509672"
+    },
+    "wa.transport.lab.1": {
+      "text": "2026-27 bütçesi, ücretsiz Pazar günü toplu taşımasını kalıcı hale getirmek için 33,7 milyon dolar, okul öğrencileri için ücretsiz toplu taşıma için 36,4 milyon dolar ve Bölgesel Uçak Bileti Bölgesi Tavan Programı için 6 milyon dolar içermektedir.",
+      "src_hash": "df4cdeb33d20"
+    },
+    "wa.transport.lab.2": {
+      "text": "Bütçe ayrıca maliyeti 198 milyon dolar olan 100 dolarlık Yakıt Destek Ödemesi ile maliyeti 33,1 milyon dolar olan, üç ay boyunca litre başına 32 sent yakıt aksiz vergisi indirimini de içermektedir.",
+      "src_hash": "6d247b85c462"
+    },
+    "wa.transport.lib.1": {
+      "text": "Batı Avustralya Liberal Partisi, Basil Zempilas liderliğindeki bir Liberal Hükümetin Mandurah Hattı üzerinde Karnup İstasyonu'nu inşa edeceğini söylüyor. Bunun için 90 milyon dolar ayrılacak ve inşaat 2029'da başlayacaktır.",
+      "src_hash": "12e7e0784450"
+    },
+    "wa.transport.lib.2": {
+      "text": "Liberaller, 90 milyon dolarlık rakamın kamuya açık bilgilere ve 2023 yılında yaklaşık 72 milyon dolara tamamlanan Lakelands İstasyonu da dahil olmak üzere karşılaştırılabilir projelere dayandığını söylüyor. Nihai maliyetin ayrıntılı tasarım, ihale ve proje geliştirme süreçleriyle netleştirileceğini belirtiyorlar.",
+      "src_hash": "d58844f86236"
+    },
+    "wa.transport.on.1": {
+      "text": "Federal One Nation lideri Pauline Hanson, Inland Rail'in tamamlanmasını ve ardından Gladstone'a kadar uzatılmasını destekledi. Ayrıca, Kuzey Queensland'in yağışlı mevsim akıntı sularını Murray-Darling Havzası'na yönlendirmek için Bradfield planının yeniden canlandırılmasını da destekledi. Kaynaklarda Batı Avustralya'ya özgü bir One Nation ulaşım politikası yer almıyor.",
+      "src_hash": "1fbb3c9eca16"
+    },
+    "wa.transport.grn.1": {
+      "text": "Okunan kaynaklarda Batı Avustralya Yeşiller Partisi'nin bir ulaşım politikasına rastlanmadı.",
+      "src_hash": "813078ec7cb3"
+    },
+    "wa.budget.lab.1": {
+      "text": "Batı Avustralya Hükümeti'nin 2026-27 Bütçesi, 2025-26'da 3,5 milyar dolar ve 2026-27'de 2,4 milyar dolar işletme fazlası öngörüyor; sonraki yıllarda da her yıl fazla verilmesi bekleniyor. Bütçe ayrıca dört yıllık 44,3 milyar dolarlık bir altyapı programı içeriyor.",
+      "src_hash": "36c8dbbd672a"
+    },
+    "wa.budget.lab.2": {
+      "text": "Öne çıkan yeni girişimler arasında sağlık ve ruh sağlığı için 9,1 milyar dolar, konut arzı ve erişilebilirliği için 4,7 milyar dolar, yaşam maliyeti rahatlaması için 1 milyar doların üzerinde bir tutar ve eğitim ile öğretim için ek 1,9 milyar dolar yer alıyor. Yaşam maliyeti önlemleri arasında, geçerli sürücü belgesi bulunan tüm Batı Avustralyalılara yönelik tek seferlik 100 dolarlık Yakıt Destek Ödemesi de bulunuyor.",
+      "src_hash": "0804fcf1b13a"
+    },
+    "wa.budget.lib.1": {
+      "text": "WA Liberal Party jegnler, bir Liberal Ulusal Hükümetin bordro vergisi muafiyet eşiğini 1 milyon dolardan 1,5 milyon dolara çıkaracağını, bunun 3.500 işletmenin bordro vergisini kaldıracağını ve yaklaşık 14.500 işverene rahatlama sağlayacağını söylüyor. Bir işletmenin 2 milyon dolarlık bordrosu olması halinde etkin oranının yüzde 3,17'den yüzde 1,72'ye düşeceğini belirtiyorlar.",
+      "src_hash": "2fa795bf6ecb"
+    },
+    "wa.budget.lib.2": {
+      "text": "WA Liberal Party, bordro vergisi reformunun yıllık 300 milyon dolara mal olacağını tahmin ediyor. Bunun, geçen mali yılda WA işletmelerinden toplanan ek bordro vergisinden 85 milyon dolar daha az olduğunu söylüyorlar.",
+      "src_hash": "fdcc8326205f"
+    },
+    "wa.budget.lib.3": {
+      "text": "WA Liberal Party, yıllık bordro vergisi tahsilatının 2017-18'deki 3,3 milyar dolardan geçen mali yıl 6,2 milyar dolara yükseldiğini ve eşiğin 2020'den bu yana değiştirilmediğini söylüyor.",
+      "src_hash": "70086d753f57"
+    },
+    "wa.budget.on.1": {
+      "text": "Hanson, federal One Nation'ın \"İklim Değişikliği Bakanlığını kapatacağını ve bu süreçte 30 milyar dolar tasarruf sağlayacağını\" söyledi. Ayrıca partinin, hükümetin yerli projelerde pay alabileceği ve getirileri borç ödemede kullanabileceği bir gaz politikası getireceğini de belirtti.",
+      "src_hash": "2b0879c66ea4"
+    },
+    "wa.budget.on.2": {
+      "text": "Bir analize göre One Nation'ın federal yaşam maliyeti politikalarının bütçeye 90 milyar doların üzerinde maliyeti olabilir. Bu politikalar arasında akaryakıt özel tüketim vergisinin üç yıl boyunca yarıya indirilmesi, sigortada GST'nin kaldırılması ve gelir bölüştürme yer alıyor; analize göre ekonomistler önerilen harcama kesintilerinin bu maliyeti karşılayıp karşılamayacağını sorguluyor.",
+      "src_hash": "6c07c845fbc4"
+    },
+    "wa.budget.grn.1": {
+      "text": "Greens milletvekilleri, ayrıntı verilmeden WA Bütçesinden memnun olmadıklarını söyledi (2 Temmuz 2026 tarihli başyazı).",
+      "src_hash": "8a7e010e2172"
+    },
+    "wa.services.lab.1": {
+      "text": "Sağlık: 2026-27 Bütçesi, sağlık ve ruh sağlığı için 9,1 milyar dolar içeriyor; bunun 6,5 milyar doları ön saf hastane hizmetlerine, 1,5 milyar doları ise sağlık altyapısına ve Hastane Inşa Fonu'na ayrılıyor. Yaklaşık 900 ek hastane yatağı hizmete girecek.",
+      "src_hash": "51497fed2bcb"
+    },
+    "wa.services.lab.2": {
+      "text": "Eğitim: eğitim ve öğretim için ek 1,9 milyar dolar; 2027'de düşük ücretli ve ücretsiz TAFE'nin sürdürülmesi için 124 milyon dolar; ilkokul veya anaokulu öğrencisi başına 150 dolar, ortaokul öğrencisi başına 250 dolar olan üçüncü WA Öğrenci Destek Ödemesi için 90 milyon dolar.",
+      "src_hash": "e07d18fb1b8f"
+    },
+    "wa.services.lib.1": {
+      "text": "Zempilas, Haziran 2026'da Yanchep'te yeni bir hastane sözü verdi. Maliyeti belirtilmedi.",
+      "src_hash": "b5c073c08c47"
+    },
+    "wa.services.on.1": {
+      "text": "Federal One Nation, Avustralya hükümetlerinin COVID-19'u yönetimine ilişkin bir Kraliyet Komisyonu kurulmasını öneriyor ve COVID-19 aşısı zorunluluklarına karşı çıkıyor. Ayrıca pandemi sırasında Pharmaceutical Benefits Scheme kapsamında onaylanan 3 milyar dolarlık ilacı \"gözden geçirmek\" istiyor.",
+      "src_hash": "f17144feaf79"
+    },
+    "wa.services.on.2": {
+      "text": "Federal One Nation, Avustralya'yı Dünya Sağlık Örgütü'nden çekilmeye ve Therapeutic Goods Administration'ı kaldırarak \"temel işlevlerini\" sağlık bakanlığına devretmeye söz verdi. Ayrıca Medicare kartlarına fotoğraflı kimlik eklenmesini önerdi.",
+      "src_hash": "a79d216d40ee"
+    },
+    "wa.services.grn.1": {
+      "text": "Okunan kaynaklarda WA Greens'in eyalet sağlık, eğitim veya adalet politikasına dair bir bilgi bulunamadı.",
+      "src_hash": "6fbef2c28417"
+    },
+    "wa.other.lab.1": {
+      "text": "WA Workforce Strategy 2026–2030, Eyalet Hükümeti'nin konut, altyapı, temiz enerji, savunma ve bakım dahil öncelikli sektörler için iş gücü oluşturmaya yönelik beş yıllık planıdır. Strateji, 40 hedefli eylem aracılığıyla hayata geçirilecek beş öncelik belirlemektedir.",
+      "src_hash": "320122eeac1a"
+    },
+    "wa.other.lab.2": {
+      "text": "Construction Visa Subsidy Program, acente ücretleri, vize ücretleri ve yerleşme gibi nitelikli göç maliyetleri için 10.000 dolara kadar hibe sağlamaktadır. Savunma sanayi kolu artık yalnızca Subclass 190 vize yolu üzerinden State Nominated Migration Program kapsamında kullanılabilmektedir.",
+      "src_hash": "9b4c778db33b"
+    },
+    "wa.other.lib.1": {
+      "text": "Liberal Partisi'ni de içeren federal Koalisyon, ilk iki yıl için net denizaşırı göçü yılda 100.000'e, dördüncü yılda ise yaklaşık 160.000'e indireceğini söylemektedir. Ayrıca dört yıl içinde geçici vize sahiplerinin sayısını yaklaşık 650.000 azaltacağını belirtmektedir. Kaynaklarda Batı Avustralya eyaletine ait bir Liberal göç politikası yer almamaktadır.",
+      "src_hash": "522bd7cf3a67"
+    },
+    "wa.other.lib.2": {
+      "text": "Federal Koalisyon, Temporary Graduate Visas'ı kaldırmayı ve öğrenci vizeleri için ikincil başvuru sahiplerinin çoğunu kısıtlamayı vaat etmektedir. Koalisyon, paketin dört yıl içinde yaklaşık 260 milyon dolarlık bütçe etkisi yaratacağını tahmin etmekte ve bu hesaplamada Parlamento Bütçe Ofisi ile çalıştığını belirtmektedir.",
+      "src_hash": "7ef879ef8c1b"
+    },
+    "wa.other.on.1": {
+      "text": "Pauline Hanson sagte, dass mit den WA-Liberalen keine Präferenzvereinbarung für die bevorstehende Nachwahl zum Landesparlament in Secret Harbour getroffen worden sei. Außerdem sagte sie, sie würde \"definitiv\" gern mit dem Oppositionsführer von WA, Basil Zempilas, zusammenarbeiten, der erklärt hat, dass er offen für eine Zusammenarbeit mit One Nation sei.",
+      "src_hash": "84b97a419d02"
+    },
+    "wa.other.on.2": {
+      "text": "Der bundesweite Einwanderungsplan von One Nation würde 750.000 Inhaber temporärer Visa und Personen, die ihr Visum überzogen haben, innerhalb von drei Jahren abbauen, sodass die Netto-Zuwanderung aus Übersee in diesem Zeitraum negativ würde. Danach würde eine Obergrenze für die Netto-Zuwanderung aus Übersee von 130.000 pro Jahr gelten.",
+      "src_hash": "e1dd05111d02"
+    },
+    "wa.other.on.3": {
+      "text": "Die bundesweite Politik von One Nation sieht außerdem vor, die jährliche Aufnahme von Flüchtlingen von 20.000 Plätzen auf 2.000 zu senken und Elternvisa abzuschaffen. Hanson sagt, dies würde die Ausgaben für Migration über das Jahrzehnt um 100 Milliarden Dollar senken; grundlage dafür sei eine Analyse von One Nation zu Daten des Finanzministeriums (Treasury), die das Parlamentarische Haushaltsbüro nicht modelliert hat.",
+      "src_hash": "691235121db5"
+    },
+    "wa.other.grn.1": {
+      "text": "In den gelesenen Quellen wurde keine sonstige Landespolitik der WA-Grünen gefunden.",
+      "src_hash": "8aced7fa9a69"
+    },
+    "wa.polls.1": {
+      "text": "DemosAU (27 Ağustos 2026 tarihinde bildirildi, 658 katılımcı): İşçi Partisi %33, One Nation %21 (3 puan artış), Liberal Parti %21 (2 puan düşüş), Yeşiller %12, Ulusal Parti %4. Önceki tercih akışlarına göre iki partili tercih: İşçi Partisi 54, Koalisyon 46. Tercih edilen eyalet başbakanı: Cook 46, Zempilas 32.",
+      "src_hash": "daa63b774140"
+    },
+    "wa.polls.2": {
+      "text": "59 koltuklu Yasama Meclisi'ndeki koltuklar; seçim ve ara seçim sayfalarından türetildiği üzere: İşçi Partisi 45, Liberal Parti 6, Ulusal Parti 6, One Nation 1, bağımsız 1, Yeşiller 0. İşçi Partisi Mart 2025'te 46 koltuk kazandı; Paul Papalia istifa etti ve One Nation, 29 Ağustos 2026'da onun Secret Harbour koltuğunu kazandı; Jonathan Huston Haziran 2026'da Liberal Parti'den ayrıldı.",
+      "src_hash": "42ccb124b6a0"
+    }
+  }
+}
