@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Élection sud-australienne 2030 : comparaison des politiques des partis",
+      "src_hash": "f22188eba449"
+    },
+    "sub": {
+      "text": "Labor, Liberal, One Nation, Greens. Ce que chaque parti a fait ou proposé depuis l'élection de mars 2026, et ce qu'il avait promis avant. Chaque point est accompagné d'une source numérotée ; « non trouvé » signifie que les sources consultées ne le mentionnent pas. Dernière mise à jour : 15 déc. 2026.",
+      "src_hash": "9b7cddeab951"
+    },
+    "notice": {
+      "text": "Le Labor gouverne l'Australie-Méridionale depuis l'élection du 21 mars 2026. Ses entrées correspondent à des décisions gouvernementales et à des mesures budgétaires ; les entrées des autres partis sont des propositions susceptibles de changer avant la prochaine élection. De nombreuses entrées des partis Liberal, Greens et One Nation sont des promesses électorales, signalées comme formulées avant l'élection, car peu de politiques postélectorales ont pu être trouvées.",
+      "src_hash": "f7f41f6dbb2c"
+    },
+    "cdLabel": {
+      "text": "Compte à rebours avant le jour du scrutin, samedi 16 mars 2030 (8 h 00 ACDT, date supposée)",
+      "src_hash": "0430b40d938f"
+    },
+    "termLine": {
+      "text": "Mandat : du 21 mars 2026 au 16 mars 2030 (hypothèse). {p} % écoulé.",
+      "src_hash": "3c582ac29751"
+    },
+    "polled": {
+      "text": "Le jour du scrutin est arrivé ou passé. Consultez la Commission électorale de l'Australie-Méridionale pour les résultats.",
+      "src_hash": "b01d65d1ca45"
+    },
+    "noteB": {
+      "text": "Les chiffres budgétaires du Parti travailliste proviennent du résumé d'InDaily, car les pages de la Première ministre et du Trésor n'étaient pas lisibles. Les déclarations sur les coûts ou les effets sont présentées comme l'affirmation de ce parti. La page des Verts sur les recettes n'est pas datée. Les trois sondages proviennent du même institut, DemosAU, et présentent le Parti travailliste contre One Nation comme la confrontation à deux selon les préférences exprimées.",
+      "src_hash": "072cfb18cc64"
+    },
+    "pn_lab": {
+      "text": "Parti travailliste d'Australie-Méridionale",
+      "src_hash": "a2c2e999c9c0"
+    },
+    "pn_lib": {
+      "text": "Parti libéral d'Australie-Méridionale",
+      "src_hash": "f396ab7b5a21"
+    },
+    "pn_grn": {
+      "text": "Verts d'Australie-Méridionale",
+      "src_hash": "896e7ae417c1"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (SA)",
+      "src_hash": "cdc2bb67db5e"
+    },
+    "pd_lab": {
+      "text": "Au gouvernement depuis le 21 mars 2026. Premier ministre Peter Malinauskas",
+      "src_hash": "8344be4ab505"
+    },
+    "pd_lib": {
+      "text": "Opposition. Chef : Ashton Hurn ; adjoint : Josh Teague",
+      "src_hash": "578c8d3390a6"
+    },
+    "pd_grn": {
+      "text": "Aucun siège à la Chambre d'assemblée. Robert Simms est présenté comme chef des SA Greens",
+      "src_hash": "cfc24e0e0ab2"
+    },
+    "pd_on": {
+      "text": "4 sièges à la Chambre d'assemblée. Chef au niveau de l'État : Cory Bernardi (Conseil législatif)",
+      "src_hash": "63c7eb578cdc"
+    },
+    "ctx": {
+      "text": "Les dernières élections en Australie-Méridionale ont eu lieu le 21 mars 2026{1}. L'Australie-Méridionale a des mandats fixes de quatre ans, avec des élections le troisième samedi de mars ; la prochaine est donc attendue le 16 mars 2030{2}. Cette date est supposée, non annoncée ; veuillez la vérifier sur le site de la Commission électorale de l'Australie-Méridionale.",
+      "src_hash": "e78f1a3f1636"
+    }
+  },
+  "bullets": {
+    "sa.energy.lab.1": {
+      "text": "Les engagements électoraux du Parti travailliste comprennent le placement de SA Water, des projets hydriques industriels dont le Northern Water Project, et la State Strategic Gas Reserve sous un nouveau SA Gas & Water Trust. Ils incluent également un accord à long terme d'approvisionnement en gaz domestique avec Santos.",
+      "src_hash": "8beb6b1f37d8"
+    },
+    "sa.energy.lib.1": {
+      "text": "Les libéraux de l'Australie-Méridionale promettent 40 millions de dollars pour deux programmes solaires. Le premier est un fonds de 20 millions de dollars destiné aux propriétaires bailleurs, offrant une subvention de 2 000 $ et un prêt sans intérêt de 2 000 $ pour les logements locatifs ; le second consiste en 20 millions de dollars pour les petites entreprises, avec un accès à hauteur de 50 000 $ pour des panneaux solaires en toiture et des batteries.",
+      "src_hash": "bae2ede30fd0"
+    },
+    "sa.energy.lib.2": {
+      "text": "Les libéraux de l'Australie-Méridionale promettent de garantir la construction d'une nouvelle centrale électrique au gaz naturel et d'assurer la poursuite de l'exploitation de la centrale Torrens Island Power Station B. Le chef Ashton Hurn a déclaré qu'un gouvernement libéral « assurerait la production d'électricité au gaz pour l'avenir ».",
+      "src_hash": "2f45eb2b8ac5"
+    },
+    "sa.energy.lib.3": {
+      "text": "Les libéraux de l'Australie-Méridionale promettent également de rétablir le Home Battery Scheme. Ashton Hurn a laissé entendre que le parti renoncera à l'objectif de l'État de 100 % d'énergies renouvelables nettes d'ici 2027, fixé pour la première fois sous le gouvernement libéral de Marshall en 2019.",
+      "src_hash": "d2c6b4000eb2"
+    },
+    "sa.energy.on.1": {
+      "text": "La politique fédérale de One Nation sur le gaz, annoncée par Hanson, offre un allègement fiscal de 30 % pour l'exploration en échange d'une option du Commonwealth pour acquérir une participation de 30 % dans les nouveaux projets. Elle remplacerait la Petroleum Resource Rent Tax pour les nouveaux projets par une redevance forfaitaire sur la production, les projets existants restant soumis au régime actuel.",
+      "src_hash": "534675ba9c4e"
+    },
+    "sa.energy.grn.1": {
+      "text": "Avant les élections (novembre 2025), les Verts ont proposé d'interdire les nouveaux raccordements au gaz des logements et de légiférer pour la neutralité carbone d'ici 2035, dans le cadre d'un plan climat, énergie et environnement de 382 millions de dollars chiffré sur quatre ans.",
+      "src_hash": "e8dc02be0c14"
+    },
+    "sa.housing.lab.1": {
+      "text": "Le Parti travailliste affirme qu'il créerait un fonds destiné à acheter jusqu'à 500 millions de dollars de terrains pour le logement, géré par Renewal SA. Les terrains feraient l'objet d'un plan d'aménagement d'ensemble, puis seraient vendus au secteur privé à condition que celui-ci y construise, le produit des ventes étant réinvesti dans le fonds. Le Parti travailliste affirme aussi qu'il garantirait jusqu'à 500 millions de dollars de construction d'appartements.",
+      "src_hash": "a2eaeed2af64"
+    },
+    "sa.housing.lab.2": {
+      "text": "Le Parti travailliste propose de supprimer les droits de mutation pour les personnes âgées de 60 ans ou plus qui vendent leur logement actuel et achètent un logement neuf ou sur plan d'une valeur maximale de 2 millions de dollars, plus petit que leur logement actuel. Le Parti travailliste affirme que cela permettrait d'économiser environ 103 000 dollars sur un logement de 2 millions de dollars, et coûterait 70 millions de dollars sur les prévisions budgétaires à venir.",
+      "src_hash": "cb9bb6eb289b"
+    },
+    "sa.housing.lab.3": {
+      "text": "Le Parti travailliste a promis de construire 13 500 nouveaux logements chaque année s'il est réélu. Il propose également un Recueil de modèles de logements, composé de conceptions préapprouvées, grâce auquel les projets conformes de immeubles de faible à moyenne hauteur bénéficieraient d'une « approbation d'urbanisme presque immédiate ».",
+      "src_hash": "617b30fa85e8"
+    },
+    "sa.housing.lib.1": {
+      "text": "Les libéraux de l'Australie-Méridionale affirment qu'ils supprimeraient les droits de timbre pour tous les primo-accédants qui achètent un logement neuf ou existant d'une valeur inférieure à 1 million de dollars.",
+      "src_hash": "936a3ae82387"
+    },
+    "sa.housing.lib.2": {
+      "text": "Les libéraux de l'Australie-Méridionale proposent une réduction ponctuelle de 15 000 dollars des droits de timbre pour les Sud-Australiens de plus de 55 ans qui déménagent dans un logement plus petit d'une valeur inférieure à 1,2 million de dollars. La cheffe du parti, Ashton Hurn, a déclaré que cette mesure coûterait 46 millions de dollars sur quatre ans.",
+      "src_hash": "f9ccd3d78f3b"
+    },
+    "sa.housing.on.1": {
+      "text": "La proposition de One Nation en matière de logement ne prévoit pas d'augmenter le parc de logements sociaux. Le parti affirme qu'il travaillerait avec des organisations privées et communautaires, et ajouterait des incitations pour les métiers afin d'augmenter le nombre de professionnels du bâtiment et ainsi accroître l'offre de logements.",
+      "src_hash": "998596bd1590"
+    },
+    "sa.housing.on.2": {
+      "text": "Dans le cadre de la plateforme fédérale One Nation, les citoyens étrangers résidant à l'étranger et les titulaires de visas temporaires auraient deux ans pour vendre leur bien à un Australien. Pauline Hanson affirme que le parti empêcherait aussi les étudiants internationaux, les résidents non permanents et les non-citoyens australiens d'acheter des biens immobiliers à l'avenir, et que les résidents permanents ne seraient pas concernés.",
+      "src_hash": "e72667b147c9"
+    },
+    "sa.housing.grn.1": {
+      "text": "Le 29 mai 2026, les Verts ont réclamé un gel des loyers de 12 mois et plus de 20 000 nouveaux logements.",
+      "src_hash": "4b96bfd2eaa8"
+    },
+    "sa.housing.grn.2": {
+      "text": "Avant les élections, les Verts ont proposé 20 000 logements publics sur quatre ans.",
+      "src_hash": "6fffff88aa19"
+    },
+    "sa.transport.lab.1": {
+      "text": "Le ministre des Transports et de l'Infrastructure, Joe Szakacs, a déclaré que le programme vise les difficultés auxquelles 68 conseils municipaux sont confrontés pour gérer près de 19 000 kilomètres de routes goudronnées.",
+      "src_hash": "8cf9426e0153"
+    },
+    "sa.transport.lib.1": {
+      "text": "Les libéraux d'Australie-Méridionale proposent un tarif forfaitaire de 50 cents pour l'ensemble des transports publics métropolitains et des services de bus régionaux. Ils affirment que cela coûterait 240 millions de dollars aux contribuables sur quatre ans.",
+      "src_hash": "4c58b361751a"
+    },
+    "sa.transport.lib.2": {
+      "text": "Les libéraux promettent 211 millions de dollars pour un contournement de fret du Grand Adélaïde, comprenant un contournement de la commune de Truro et un doublement du pont de Swanport, ainsi que 1 milliard de dollars sur quatre ans pour l'entretien des routes. Le contournement devrait coûter 1,05 milliard de dollars et dépend du financement de 80 % par le gouvernement fédéral, avec 525 millions de dollars engagés jusqu'à présent.",
+      "src_hash": "f4441890667d"
+    },
+    "sa.transport.on.1": {
+      "text": "Les sources ne donnent aucune politique de transport de One Nation pour l'Australie-Méridionale. La cheffe du parti au niveau fédéral, Pauline Hanson, a appuyé l'achèvement de la liaison ferroviaire Inland Rail puis son prolongement jusqu'à Gladstone, dans sa réponse au budget fédéral de mai.",
+      "src_hash": "51a57f8cda23"
+    },
+    "sa.transport.grn.1": {
+      "text": "Le 29 mai 2026, les Verts ont demandé la gratuité des transports publics.",
+      "src_hash": "94b82492dc07"
+    },
+    "sa.transport.grn.2": {
+      "text": "Avant les élections, les Verts ont proposé des tarifs de 50 cents sur tous les transports publics et 12 milliards de dollars pour 100 km de nouvelles lignes de tramway.",
+      "src_hash": "f0d7791e42b2"
+    },
+    "sa.budget.lab.1": {
+      "text": "Budget 2026-27 (4 juin 2026) : excédent de fonctionnement prévu à 189 millions de dollars cette année, puis 285 millions, 348 millions et 327 millions. La dette nette devrait atteindre 53,6 milliards de dollars d'ici 2030.",
+      "src_hash": "15dc9a7c8a62"
+    },
+    "sa.budget.lib.1": {
+      "text": "Le 16 juin 2026, Hurn a déclaré que 27 des 28 ministères avaient dépassé leurs budgets, pour un total de 1,3 milliard de dollars. Elle a proposé un projet de loi de 2026 sur la transparence des finances publiques, la suppression de 4 000 emplois administratifs et le relèvement du seuil de la taxe sur la masse salariale de 1,5 million à 2,1 millions de dollars.",
+      "src_hash": "916c1d42c63e"
+    },
+    "sa.budget.on.1": {
+      "text": "Les sources ne donnent aucune politique budgétaire de One Nation Australie-Méridionale. Le parti fédéral affirme qu'il supprimerait la TPS sur les matériaux de construction pour les logements valant jusqu'à 1 million de dollars pendant cinq ans, et qu'il supprimerait la TPS sur les assurances.",
+      "src_hash": "59e7107de378"
+    },
+    "sa.budget.on.2": {
+      "text": "Le parti fédéral affirme qu'il instaurerait le fractionnement du revenu pour les familles ayant des enfants à charge. Hanson estime que cela pourrait laisser certaines familles à revenu unique environ 9 500 $ par an de mieux.",
+      "src_hash": "fdc556550ce4"
+    },
+    "sa.budget.on.3": {
+      "text": "Le parti fédéral affirme qu'il sortirait de l'Accord de Paris et supprimerait le ministère du Changement climatique, ce qui, selon lui, permettrait d'économiser 30 milliards de dollars. Il affirme également qu'une nouvelle politique gazière pourrait donner à l'État une participation dans des projets nationaux, les revenus servant à rembourser la dette publique.",
+      "src_hash": "4977cb8f29fc"
+    },
+    "sa.budget.grn.1": {
+      "text": "Le plan de recettes des Verts est estimé à 13,786 milliards de dollars sur quatre ans, incluant des redevances minières de 20 % (de 3,5 % à 5 %), des redevances pétrolières de 25 % (de 10 %) et une grande taxe sur les banques de 0,1 % par trimestre. La page n'est pas datée et utilise les données du budget 2025-2026.",
+      "src_hash": "580f97f3f14a"
+    },
+    "sa.services.lab.1": {
+      "text": "Les engagements électoraux du Parti travailliste de l'Australie-Méridionale comprennent un programme de prêts sans intérêt de 250 millions de dollars pour les soins aux personnes âgées, afin de soutenir la création de 650 nouveaux lits en établissements pour personnes âgées. Ils prévoient aussi des unités d'évaluation en santé mentale à côté des services d'urgence des hôpitaux Royal Adelaide, Lyell McEwin et Noarlunga, ainsi que des pharmacies ouvertes 24 h/24 et 7 j/7 dans trois zones métropolitaines (13,2 millions de dollars).",
+      "src_hash": "aa802bf474b8"
+    },
+    "sa.services.lab.2": {
+      "text": "Les engagements de Labor en matière d'éducation comprennent 148 millions de dollars pour abolir les frais de scolarité dans les écoles publiques, 45,5 millions de dollars pour donner à chaque enfant du primaire scolarisé dans le public l'accès à l'Outside of School Hours Care, et 210 millions de dollars pour moderniser les salles de classe et les bâtiments sur quatre ans.",
+      "src_hash": "e484ff43a228"
+    },
+    "sa.services.lib.1": {
+      "text": "Les SA Liberals proposent un hôpital de 350 millions de dollars dans la vallée de la Barossa et de conserver le site du Women's and Children's Hospital comme pôle de santé. Ils proposent également d'exonérer les médecins généralistes de la taxe sur la masse salariale.",
+      "src_hash": "7a7724a7128b"
+    },
+    "sa.services.lib.2": {
+      "text": "Les libéraux proposent 162 millions de dollars pour la formation des infirmiers et des sages-femmes, ainsi que des primes pour rester au sein de SA Health, y revenir ou s'installer en Australie-Méridionale. Ils proposent aussi 37 millions de dollars pour porter de 44 à 110 dollars le tarif d'hébergement du Patient Assistance Transport Scheme.",
+      "src_hash": "1655a9d9f42b"
+    },
+    "sa.services.lib.3": {
+      "text": "Les libéraux proposent 240 millions de dollars pour ramener à 50 cents les tarifs réguliers d'Adelaide Metro, et 120 millions de dollars pour l'entretien courant et les infrastructures de base des écoles publiques. Ils proposent également un Breaking the Cycle Fund de 40 millions de dollars pour le soutien et la réadaptation des jeunes à haut risque.",
+      "src_hash": "c6fd0c7c22d8"
+    },
+    "sa.services.on.1": {
+      "text": "Le parti fédéral One Nation a promis de retirer l'Australie de l'Organisation mondiale de la santé et de supprimer la Therapeutic Goods Administration, en transférant ses « fonctions essentielles » au ministère de la Santé. Il propose également d'ajouter une pièce d'identité avec photo aux cartes Medicare.",
+      "src_hash": "bea742b77ca1"
+    },
+    "sa.services.on.2": {
+      "text": "One Nation propose une commission royale d'enquête sur la manière dont les gouvernements australiens ont géré la COVID-19 et s'oppose aux obligations vaccinales contre la COVID-19. Il propose aussi de revenir sur la législation sur l'avortement au niveau des États, notamment en abaissant la limite gestationnelle et en imposant un accompagnement aux femmes qui envisagent un avortement.",
+      "src_hash": "e83025596635"
+    },
+    "sa.services.grn.1": {
+      "text": "Avant les élections, les Verts ont proposé 50 cliniques de santé locales gratuites, une ambulance gratuite pour les titulaires de pensions et de cartes de concession, un financement intégral des écoles publiques d'État d'ici 2029, et la mise en œuvre des recommandations de la Commission royale sur la violence domestique, familiale et sexuelle.",
+      "src_hash": "bf111c7ebb5e"
+    },
+    "sa.other.lab.1": {
+      "text": "Le budget comprend 45,5 millions de dollars sur quatre ans pour la garde périscolaire dans 68 écoles primaires (2 300 places).",
+      "src_hash": "3d8d27193982"
+    },
+    "sa.other.lib.1": {
+      "text": "La Coalition fédérale affirme avoir travaillé avec le Bureau parlementaire du budget et estime que son train de mesures sur la migration aurait un faible impact budgétaire positif, d'environ 260 millions de dollars sur quatre ans.",
+      "src_hash": "135b5f0aac2e"
+    },
+    "sa.other.lib.2": {
+      "text": "Le sénateur libéral d'Australie-Méridionale Andrew McLachlan a critiqué le ton de l'approche du chef fédéral en matière de migration, en affirmant que l'expression « migration de masse » est « inacceptable ». Il a également déclaré que le fait d'exclure les résidents permanents des prestations sociales créerait « deux catégories de membres de la communauté », tout en reconnaissant que les niveaux de migration doivent faire l'objet d'un débat.",
+      "src_hash": "2da8da514f50"
+    },
+    "sa.other.on.1": {
+      "text": "Le parti fédéral One Nation (les sources ne donnent aucune politique propre à l'Australie-Méridionale sur ce point) affirme qu'il réduirait la population de migrants temporaires de plus de 750 000 personnes sur trois ans, principalement des titulaires de visas temporaires et des non-citoyens restant au-delà de la durée de leur visa. Il affirme que le solde migratoire net de la migration internationale serait négatif pendant ces années, suivi d'un plafond de 130 000 par an.",
+      "src_hash": "76c6b0bbe9a3"
+    },
+    "sa.other.on.2": {
+      "text": "Le parti fédéral affirme que les personnes restées au-delà de la durée de leur visa disposeraient de trois mois pour partir, faute de quoi elles feraient l'objet d'une interdiction à vie, et que la migration en provenance de pays faisant l'objet de mises en garde de voyage pour terrorisme ou pour d'autres risques extrêmes pour la sécurité serait suspendue. Il affirme également qu'il réduirait l'aide juridique financée par l'impôt pour les recours contre les refus de visa, tandis que les universités pourraient continuer d'inscrire plus de 100 000 étudiants internationaux par an.",
+      "src_hash": "b48405a8a178"
+    },
+    "sa.other.on.3": {
+      "text": "Le parti fédéral affirme qu'il réduirait le programme pour les réfugiés de 20 000 places par an à 2 000 et supprimerait le programme de visa parental permanent, les parents migrants étant plutôt parrainés par leur famille ou venant en visite avec des visas temporaires. Hanson affirme que cela permettrait d'économiser plus de 140 milliards de dollars sur le budget en 10 ans.",
+      "src_hash": "0329fa594c65"
+    },
+    "sa.other.grn.1": {
+      "text": "Les Verts proposent une taxe de 65 % sur les machines à sous, avec un rachat progressif des licences, ainsi que l'annulation du réaménagement du club de golf de North Adelaide, d'un montant de 50 millions de dollars. La page n'est pas datée.",
+      "src_hash": "b755c4f047f5"
+    },
+    "sa.polls.1": {
+      "text": "DemosAU (du 3 au 24 novembre 2026, 975 électeurs) : Labor 33 %, One Nation 25 %, Liberal 20 %, Verts 12 %. Vote préférentiel à deux, Labor contre One Nation : 55 à 45, contre 58 à 42 auparavant. Premier ministre préféré : Malinauskas 43, Bernardi 20, Hurn 19.",
+      "src_hash": "2eb23f2bb4d5"
+    },
+    "sa.polls.2": {
+      "text": "DemosAU (du 5 au 26 août 2026, 1 012 électeurs) : Labor 37 %, One Nation 25 %, Liberal 17 %, Verts 13 %. Vote préférentiel à deux, Labor contre One Nation : 58 à 42.",
+      "src_hash": "42cf8b4ffbf6"
+    },
+    "sa.polls.3": {
+      "text": "DemosAU pour InDaily (du 29 mai au 15 juin 2026, 931 électeurs) : Labor 35 %, One Nation 26 %, Liberal 18 %, Greens 13 %. Intentions de vote à deux partis, Labor contre One Nation : 56 à 44.",
+      "src_hash": "f78cde28193b"
+    },
+    "sa.polls.4": {
+      "text": "Sièges sur les 47 de la House of Assembly : Labor 34, Liberal 5, One Nation 4, indépendants 4, Greens 0. One Nation a remporté ses premiers sièges à la chambre basse lors des élections du 21 mars 2026, et son chef d'État, Cory Bernardi, siège au Legislative Council.",
+      "src_hash": "db27f3fa32b7"
+    }
+  }
+}

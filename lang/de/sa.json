@@ -1,0 +1,246 @@
+{
+  "strings": {
+    "title": {
+      "text": "Landtagswahl in Südaustralien 2030: Vergleich der Parteiprogramme",
+      "src_hash": "f22188eba449"
+    },
+    "sub": {
+      "text": "Labor, Liberale, One Nation, Grüne. Was jede Partei seit der Wahl vom März 2026 getan oder vorgeschlagen hat und was sie vorher versprochen hat. Jeder Punkt trägt eine nummerierte Quelle; „nicht gefunden“ bedeutet, dass die gelesenen Quellen dies nicht angeben. Zuletzt aktualisiert am 15. Dezember 2026.",
+      "src_hash": "9b7cddeab951"
+    },
+    "notice": {
+      "text": "Labor regiert Südaustralien seit der Wahl vom 21. März 2026. Seine Einträge sind Regierungsentscheidungen und Haushaltsmaßnahmen; die Einträge der anderen Parteien sind Vorschläge und können sich vor der nächsten Wahl ändern. Viele Einträge der Liberalen, der Grünen und von One Nation sind Wahlversprechen von vor der Wahl, entsprechend gekennzeichnet, da kaum nachwahlliche Politik gefunden werden konnte.",
+      "src_hash": "f7f41f6dbb2c"
+    },
+    "cdLabel": {
+      "text": "Countdown bis zum Wahltag, Samstag, 16. März 2030 (8:00 Uhr ACDT, angenommenes Datum)",
+      "src_hash": "0430b40d938f"
+    },
+    "termLine": {
+      "text": "Legislaturperiode: 21. März 2026 bis 16. März 2030 (angenommen). {p} % verstrichen.",
+      "src_hash": "3c582ac29751"
+    },
+    "polled": {
+      "text": "Der Wahltag ist gekommen oder vorbei. Ergebnisse finden Sie bei der Wahlkommission von South Australia (Electoral Commission of South Australia).",
+      "src_hash": "b01d65d1ca45"
+    },
+    "noteB": {
+      "text": "Die Haushaltszahlen der Labor-Partei stammen aus der Zusammenfassung von InDaily, da die Seiten der Premierministerin bzw. des Premierministers und des Finanzressorts (Treasury) nicht lesbar waren. Aussagen über Kosten oder Auswirkungen werden als Behauptung der jeweiligen Partei dargestellt. Die Einnahmenseite der Grünen ist undatiert. Alle drei Umfragen stammen vom selben Institut, DemosAU, und zeigen Labor gegen One Nation als Zweikampf nach Zweitstimmen (two-party-preferred).",
+      "src_hash": "072cfb18cc64"
+    },
+    "pn_lab": {
+      "text": "SA-Labor",
+      "src_hash": "a2c2e999c9c0"
+    },
+    "pn_lib": {
+      "text": "SA Liberal Party",
+      "src_hash": "f396ab7b5a21"
+    },
+    "pn_grn": {
+      "text": "SA Greens",
+      "src_hash": "896e7ae417c1"
+    },
+    "pn_on": {
+      "text": "Pauline Hansons One Nation (SA)",
+      "src_hash": "cdc2bb67db5e"
+    },
+    "pd_lab": {
+      "text": "Seit dem 21. März 2026 an der Regierung. Premierminister Peter Malinauskas",
+      "src_hash": "8344be4ab505"
+    },
+    "pd_lib": {
+      "text": "Opposition. Vorsitzende: Ashton Hurn; stellvertretender Vorsitzender: Josh Teague",
+      "src_hash": "578c8d3390a6"
+    },
+    "pd_grn": {
+      "text": "Kein Sitz im House of Assembly. Robert Simms wird als Vorsitzender der SA Greens beschrieben",
+      "src_hash": "cfc24e0e0ab2"
+    },
+    "pd_on": {
+      "text": "4 Sitze im House of Assembly. Landesvorsitzender: Cory Bernardi (Legislative Council)",
+      "src_hash": "63c7eb578cdc"
+    },
+    "ctx": {
+      "text": "Die letzte Wahl in South Australia fand am 21. März 2026{1} statt. South Australia hat feste Amtszeiten von vier Jahren, mit Wahlen am dritten Samstag im März; die nächste wird daher für den 16. März 2030 erwartet{2}. Dieser Termin ist eine Annahme und nicht angekündigt; bitte auf der Website der Electoral Commission of South Australia überprüfen.",
+      "src_hash": "e78f1a3f1636"
+    }
+  },
+  "bullets": {
+    "sa.energy.lab.1": {
+      "text": "Zu den Wahlversprechen der Labor-Partei gehört, SA Water, industrielle Wasserprojekte einschließlich des Northern Water Project sowie die State Strategic Gas Reserve unter einem neuen SA Gas & Water Trust zusammenzuführen. Außerdem gehört dazu eine langfristige inländische Gasliefervereinbarung mit Santos.",
+      "src_hash": "8beb6b1f37d8"
+    },
+    "sa.energy.lib.1": {
+      "text": "Die SA Liberals versprechen 40 Millionen Dollar für zwei Solarprogramme. Das eine ist ein Fonds über 20 Millionen Dollar für Vermieter, die einen Zuschuss von 2.000 Dollar plus ein zinsloses Darlehen von 2.000 Dollar für Mietobjekte anbieten; das andere sind 20 Millionen Dollar für Kleinunternehmen mit Zugang zu bis zu 50.000 Dollar für Dachsolaranlagen und Batterien.",
+      "src_hash": "bae2ede30fd0"
+    },
+    "sa.energy.lib.2": {
+      "text": "Die SA Liberals versprechen, ein neues Erdgaskraftwerk zu garantieren und den dauerhaften Betrieb des Torrens Island Power Station B sicherzustellen. Parteichefin Ashton Hurn hat erklärt, eine liberale Regierung werde \"die Gasstromerzeugung für die Zukunft sichern\".",
+      "src_hash": "2f45eb2b8ac5"
+    },
+    "sa.energy.lib.3": {
+      "text": "Die SA Liberals versprechen außerdem, das Home Battery Scheme wieder einzuführen. Ashton Hurn hat angedeutet, die Partei werde das Ziel des Bundesstaats, bis 2027 100 Prozent erneuerbare Nettoenergie zu erreichen, aufgeben; dieses Ziel wurde erstmals unter der Marshall-Regierung der Liberalen im Jahr 2019 festgelegt.",
+      "src_hash": "d2c6b4000eb2"
+    },
+    "sa.energy.on.1": {
+      "text": "Die von Hanson angekündigte föderale Gaspolitik der One Nation bietet eine Steuererleichterung von 30 Prozent für Erkundung im Gegenzug für eine Kaufoption des Commonwealth auf eine 30-prozentige Beteiligung an neuen Projekten. Die Petroleum Resource Rent Tax würde bei neuen Projekten durch eine einheitliche Förderabgabe (Royalty) auf die Produktion ersetzt, während bestehende Projekte bei der aktuellen Regelung bleiben.",
+      "src_hash": "534675ba9c4e"
+    },
+    "sa.energy.grn.1": {
+      "text": "Vor der Wahl (November 2025) schlugen die Grünen vor, neue Gasanschlüsse für Wohnungen zu verbieten und Netto-Null bis 2035 gesetzlich festzuschreiben, im Rahmen eines Klima-, Energie- und Umweltplans über 382 Millionen US-Dollar, der über vier Jahre veranschlagt ist.",
+      "src_hash": "e8dc02be0c14"
+    },
+    "sa.housing.lab.1": {
+      "text": "Labor erklärt, es würde einen Fonds schaffen, der bis zu 500 Millionen US-Dollar für den Kauf von Land für Wohnungsbau bereitstellt und von Renewal SA verwaltet wird. Das Land würde master-geplant und an den privaten Sektor verkauft, unter der Bedingung, dass dieser darauf baut; die Verkaufserlöse würden in den Fonds reinvestiert. Labor erklärt außerdem, es würde den Bau von Apartments bis zu einer Höhe von 500 Millionen US-Dollar absichern.",
+      "src_hash": "a2eaeed2af64"
+    },
+    "sa.housing.lab.2": {
+      "text": "Labor schlägt vor, die Grunderwerbsteuer für Personen ab 60 Jahren abzuschaffen, die ihr bestehendes Zuhause verkaufen und eine neue oder noch nicht fertiggestellte Wohnung im Wert von bis zu 2 Millionen US-Dollar kaufen, die kleiner ist als ihr bisheriges Zuhause. Labor erklärt, dies würde bei einem Haus im Wert von 2 Millionen US-Dollar etwa 103.000 US-Dollar sparen und über den Finanzplanungszeitraum 70 Millionen US-Dollar kosten.",
+      "src_hash": "cb9bb6eb289b"
+    },
+    "sa.housing.lab.3": {
+      "text": "Labor hat versprochen, bei Wiederwahl jedes Jahr 13.500 neue Wohnungen zu bauen. Außerdem schlägt sie ein „Housing Pattern Book“ mit vorab genehmigten Entwürfen vor, wobei konforme Bebauungen mit niedriger bis mittlerer Höhe eine „nahezu sofortige Baugenehmigung“ erhalten sollen.",
+      "src_hash": "617b30fa85e8"
+    },
+    "sa.housing.lib.1": {
+      "text": "Die SA Liberals sagen, sie würden die Grunderwerbsteuer für alle Erstkäufer abschaffen, die ein neues oder bestehendes Eigenheim unter 1 Million $ erwerben.",
+      "src_hash": "936a3ae82387"
+    },
+    "sa.housing.lib.2": {
+      "text": "Die SA Liberals schlagen eine einmalige Grunderwerbsteuer-Vergünstigung von 15.000 $ für Südaustralier über 55 vor, die in ein kleineres Haus mit einem Wert von unter 1,2 Millionen $ ziehen. Parteichefin Ashton Hurn sagte, dies würde über vier Jahre 46 Millionen $ kosten.",
+      "src_hash": "f9ccd3d78f3b"
+    },
+    "sa.housing.on.1": {
+      "text": "Der Wohnungsbauvorschlag von One Nation sieht keine Erhöhung des öffentlichen Wohnungsbestands vor. Die Partei sagt, sie würde mit privaten und gemeinnützigen Organisationen zusammenarbeiten und Anreize für Handwerksberufe einführen, um die Zahl der Fachkräfte zu erhöhen und so das Wohnungsangebot zu steigern.",
+      "src_hash": "998596bd1590"
+    },
+    "sa.housing.on.2": {
+      "text": "Laut der föderalen Plattform One Nation hätten ausländische Staatsbürger mit Wohnsitz im Ausland und Inhaber befristeter Visa zwei Jahre Zeit, ihr Eigentum an einen Australier zu verkaufen. Pauline Hanson sagt, die Partei würde außerdem internationalen Studierenden, nicht dauerhaft Aufenthaltsberechtigten und Nicht-Staatsbürgern den Kauf künftigen Eigentums untersagen, und dauerhaft Aufenthaltsberechtigte wären davon nicht betroffen.",
+      "src_hash": "e72667b147c9"
+    },
+    "sa.housing.grn.2": {
+      "text": "Vor der Wahl schlugen die Grünen 20.000 öffentliche Wohnungen über vier Jahre vor.",
+      "src_hash": "6fffff88aa19"
+    },
+    "sa.transport.lab.1": {
+      "text": "Verkehrs- und Infrastrukturminister Joe Szakacs sagte, das Programm richte sich an die Herausforderungen, mit denen 68 Gemeinden bei der Verwaltung von knapp 19.000 Kilometern befestigter Straßen konfrontiert sind.",
+      "src_hash": "8cf9426e0153"
+    },
+    "sa.transport.lib.1": {
+      "text": "Die SA Liberals schlagen einen einheitlichen Fahrpreis von 50 Cent für alle öffentlichen Verkehrsmittel im Großraum und für regionale Busdienste vor. Sie sagen, dies würde die Steuerzahler über vier Jahre 240 Millionen US-Dollar kosten.",
+      "src_hash": "4c58b361751a"
+    },
+    "sa.transport.lib.2": {
+      "text": "Die Liberals versprechen 211 Millionen US-Dollar für einen Greater Adelaide Freight Bypass, darunter eine Umgehungsstraße für die Gemeinde Truro und eine Verdopplung der Swanport Bridge, sowie 1 Milliarde US-Dollar über vier Jahre für die Straßeninstandhaltung. Die Umgehungsstraße soll 1,05 Milliarden US-Dollar kosten und hängt davon ab, dass die Bundesregierung 80 Prozent übernimmt; bisher sind 525 Millionen US-Dollar zugesagt.",
+      "src_hash": "f4441890667d"
+    },
+    "sa.transport.on.1": {
+      "text": "Die Quellen enthalten keine Verkehrspolitik der One Nation in Südaustralien. Die Bundesparteivorsitzende Pauline Hanson unterstützte in ihrer Antwort auf den Bundeshaushalt vom Mai den Abschluss der Inland Rail und anschließend deren Verlängerung bis Gladstone.",
+      "src_hash": "51a57f8cda23"
+    },
+    "sa.transport.grn.1": {
+      "text": "Am 29. Mai 2026 forderten die Grünen kostenlosen öffentlichen Nahverkehr.",
+      "src_hash": "94b82492dc07"
+    },
+    "sa.transport.grn.2": {
+      "text": "Vor der Wahl schlugen die Grünen Fahrpreise von 50 Cent in allen öffentlichen Verkehrsmitteln und 12 Milliarden Dollar für 100 km neue Straßenbahnlinien vor.",
+      "src_hash": "f0d7791e42b2"
+    },
+    "sa.budget.lab.1": {
+      "text": "Haushalt 2026/27 (4. Juni 2026): Für dieses Jahr wird ein operativer Überschuss von 189 Millionen Dollar prognostiziert, danach 285 Millionen, 348 Millionen und 327 Millionen Dollar. Die Nettoverschuldung soll bis 2030 auf 53,6 Milliarden Dollar steigen.",
+      "src_hash": "15dc9a7c8a62"
+    },
+    "sa.budget.lib.1": {
+      "text": "Am 16. Juni 2026 erklärte Hurn, dass 27 von 28 Ministerien ihre Ausgaben überschritten haben, insgesamt um 1,3 Milliarden Dollar. Sie schlug ein Gesetz zur Transparenz der öffentlichen Finanzen 2026 (Public Finance Transparency Bill 2026) vor, die Streichung von 4.000 Stellen in der Verwaltung und die Anhebung der Lohnsummensteuer-Freigrenze von 1,5 Millionen auf 2,1 Millionen Dollar.",
+      "src_hash": "916c1d42c63e"
+    },
+    "sa.budget.on.1": {
+      "text": "Die Quellen enthalten keine Haushaltspolitik der One Nation South Australia. Die Bundespartei erklärt, sie würde die GST auf Baumaterialien für Wohnungen im Wert von bis zu 1 Million Dollar für fünf Jahre abschaffen und die GST auf Versicherungen streichen.",
+      "src_hash": "59e7107de378"
+    },
+    "sa.budget.on.2": {
+      "text": "Die föderale Partei sagt, sie würde für Familien mit unterhaltsberechtigten Kindern ein Einkommenssplitting einführen. Hanson schätzt, dass einige Alleinverdiener-Familien dadurch möglicherweise etwa 9.500 $ pro Jahr besser gestellt wären.",
+      "src_hash": "fdc556550ce4"
+    },
+    "sa.budget.on.3": {
+      "text": "Die föderale Partei sagt, sie würde das Pariser Abkommen verlassen und das Ministerium für Klimawandel abschaffen, was nach ihren Angaben 30 Mrd. $ einsparen würde. Außerdem sagt sie, eine neue Gaspolitik könnte dem Staat eine Beteiligung an inländischen Projekten verschaffen, wobei die Erträge zur Tilgung der Staatsschulden verwendet würden.",
+      "src_hash": "4977cb8f29fc"
+    },
+    "sa.budget.grn.1": {
+      "text": "Der Einnahmenplan der Grünen veranschlagt über vier Jahre 13,786 Mrd. $, darunter Mineralabgaben von 20 % (von 3,5 % auf 5 %), Erdölabgaben von 25 % (von 10 %) und eine große Bankenabgabe von 0,1 % pro Quartal. Die Seite ist undatiert und verwendet Haushaltsdaten für 2025–26.",
+      "src_hash": "580f97f3f14a"
+    },
+    "sa.services.lab.2": {
+      "text": "Zu den Bildungsvorhaben der Labor-Partei gehören 148 Millionen US-Dollar zur Abschaffung der Schulgebühren an öffentlichen Schulen, 45,5 Millionen US-Dollar, damit jedes Kind an einer öffentlichen Grundschule Zugang zur Betreuung außerhalb der Schulzeiten (Outside of School Hours Care) erhält, sowie 210 Millionen US-Dollar für die Modernisierung von Klassenzimmern und Gebäuden über vier Jahre.",
+      "src_hash": "e484ff43a228"
+    },
+    "sa.services.lib.1": {
+      "text": "Die SA Liberals schlagen ein Krankenhaus im Wert von 350 Millionen US-Dollar im Barossa Valley vor und wollen das Gelände des Women's and Children's Hospital als Gesundheitszentrum (Health Precinct) erhalten. Außerdem schlagen sie vor, Allgemeinmediziner (GPs) von der Lohnsummensteuer zu befreien.",
+      "src_hash": "7a7724a7128b"
+    },
+    "sa.services.lib.2": {
+      "text": "Die Liberalen schlagen 162 Millionen US-Dollar für die Ausbildung von Pflegekräften und Hebammen sowie für Zahlungen vor, damit Beschäftigte bei SA Health bleiben oder zurückkehren oder nach South Australia umziehen. Außerdem schlagen sie 37 Millionen US-Dollar vor, um den Unterbringungssatz des Patient Assistance Transport Scheme von 44 auf 110 US-Dollar anzuheben.",
+      "src_hash": "1655a9d9f42b"
+    },
+    "sa.services.lib.3": {
+      "text": "Die Liberalen schlagen 240 Millionen US-Dollar vor, um die regulären Fahrpreise von Adelaide Metro auf 50 Cent zu senken, sowie 120 Millionen US-Dollar für die grundlegende Instandhaltung und Infrastruktur an staatlichen Schulen. Außerdem schlagen sie einen Breaking the Cycle Fund über 40 Millionen US-Dollar für Unterstützung und Rehabilitation von Jugendlichen mit hohem Risiko vor.",
+      "src_hash": "c6fd0c7c22d8"
+    },
+    "sa.services.on.1": {
+      "text": "Die bundesweite One Nation hat versprochen, Australien aus der Weltgesundheitsorganisation zurückzuziehen und die Therapeutic Goods Administration abzuschaffen, wobei deren \"wesentliche Funktionen\" in das Gesundheitsministerium überführt werden sollen. Außerdem wurde vorgeschlagen, Medicare-Karten um ein Lichtbildausweis-Element zu ergänzen.",
+      "src_hash": "bea742b77ca1"
+    },
+    "sa.services.on.2": {
+      "text": "One Nation schlägt eine Royal Commission zur Frage vor, wie die australischen Regierungen mit COVID-19 umgegangen sind, und lehnt COVID-19-Impfpflichten ab. Zudem schlägt die Partei vor, das Abtreibungsrecht auf Landesebene zurückzunehmen, unter anderem mit einer niedrigeren Schwangerschaftsgrenze und einer Beratungspflicht für Frauen, die eine Abtreibung erwägen.",
+      "src_hash": "e83025596635"
+    },
+    "sa.services.grn.1": {
+      "text": "Vor der Wahl hat die Grüne Partei 50 kostenlose lokale Gesundheitskliniken, kostenlose Krankenwagenfahrten für Rentner- und Vergünstigungsberechtigte, eine vollständige Finanzierung staatlicher Schulen bis 2029 sowie die Umsetzung der Empfehlungen der Royal Commission zu häuslicher, familiärer und sexueller Gewalt vorgeschlagen.",
+      "src_hash": "bf111c7ebb5e"
+    },
+    "sa.other.lab.1": {
+      "text": "Der Haushalt sieht 45,5 Millionen US-Dollar über vier Jahre für Out of School Hours Care an 68 Grundschulen (2.300 Plätze) vor.",
+      "src_hash": "3d8d27193982"
+    },
+    "sa.other.lib.1": {
+      "text": "Die föderale Koalition erklärt, sie habe mit dem Parlamentarischen Haushaltsbüro zusammengearbeitet, und schätzt, dass ihr Migrationspaket über vier Jahre einen geringen positiven Haushaltseffekt von etwa 260 Millionen US-Dollar hätte.",
+      "src_hash": "135b5f0aac2e"
+    },
+    "sa.other.lib.2": {
+      "text": "Der südaustralische Liberale Senator Andrew McLachlan kritisierte den Ton des föderalen Parteivorsitzenden in der Migrationsfrage und sagte, der Begriff \"mass migration\" sei \"nicht akzeptabel\". Außerdem sagte er, dass der Ausschluss dauerhafter Einwohner von Sozialleistungen \"zwei Arten von Mitgliedern in der Gemeinschaft\" schaffen würde, während er zugleich einräumte, dass die Migrationszahlen besprochen werden müssen.",
+      "src_hash": "2da8da514f50"
+    },
+    "sa.other.on.1": {
+      "text": "Die föderale One Nation (die Quellen enthalten dazu keine südaustralienspezifische Politik) erklärt, sie würde die Zahl der temporären Migranten über drei Jahre um mehr als 750.000 senken, vor allem temporäre Visainhaber und Nicht-Staatsbürger mit überzogenem Visum. Die Nettozuwanderung aus Übersee wäre in diesen Jahren nach ihren Angaben negativ, gefolgt von einer Obergrenze von 130.000 pro Jahr.",
+      "src_hash": "76c6b0bbe9a3"
+    },
+    "sa.other.on.2": {
+      "text": "Die föderale Partei erklärt, Personen mit überzogenem Visum erhielten drei Monate Zeit zur Ausreise oder müssten mit einem lebenslangen Einreiseverbot rechnen, und die Zuwanderung aus Ländern mit Reisewarnungen wegen Terrorismus oder anderer extremer Sicherheitsrisiken würde ausgesetzt. Außerdem erklärt sie, sie würde die steuerfinanzierte Rechtshilfe für Visumsberufungen kürzen, während Universitäten weiterhin jährlich mehr als 100.000 internationale Studierende einschreiben könnten.",
+      "src_hash": "b48405a8a178"
+    },
+    "sa.other.on.3": {
+      "text": "Die Bundespartei erklärt, sie würde das Flüchtlingsprogramm von 20.000 Plätzen pro Jahr auf 2.000 kürzen und das dauerhafte Elternvisum abschaffen; migrantische Eltern würden stattdessen von Familien gesponsert oder mit befristeten Besuchervisa einreisen. Hanson behauptet, dadurch würde der Haushalt über 10 Jahre mehr als 140 Mrd. US-Dollar einsparen.",
+      "src_hash": "0329fa594c65"
+    },
+    "sa.other.grn.1": {
+      "text": "Die Grünen schlagen eine Steuer von 65 % auf Glücksspielautomaten mit einem auslaufenden Rückkauf der Lizenzen vor sowie die Streichung der Modernisierung des Golfclubs North Adelaide im Umfang von 50 Mio. US-Dollar. Die Seite ist undatiert.",
+      "src_hash": "b755c4f047f5"
+    },
+    "sa.polls.1": {
+      "text": "DemosAU (3. bis 24. November 2026, 975 Wähler): Labor 33 %, One Nation 25 %, Liberale 20 %, Grüne 12 %. Zweikandidatenwahl, Labor gegen One Nation: 55 zu 45, zuvor 58 zu 42. Bevorzugter Premier: Malinauskas 43, Bernardi 20, Hurn 19.",
+      "src_hash": "2eb23f2bb4d5"
+    },
+    "sa.polls.2": {
+      "text": "DemosAU (5. bis 26. August 2026, 1.012 Wähler): Labor 37 %, One Nation 25 %, Liberale 17 %, Grüne 13 %. Zweikandidatenwahl, Labor gegen One Nation: 58 zu 42.",
+      "src_hash": "42cf8b4ffbf6"
+    },
+    "sa.polls.3": {
+      "text": "DemosAU für InDaily (29. Mai bis 15. Juni 2026, 931 Wähler): Labor 35 %, One Nation 26 %, Liberal 18 %, Grüne 13 %. Zweikampf-Präferenz, Labor gegen One Nation: 56 zu 44.",
+      "src_hash": "f78cde28193b"
+    },
+    "sa.polls.4": {
+      "text": "Sitze im 47-köpfigen House of Assembly: Labor 34, Liberal 5, One Nation 4, Unabhängige 4, Grüne 0. One Nation gewann bei der Wahl vom 21. März 2026 erstmals Sitze im Unterhaus, und ihr Landesvorsitzender Cory Bernardi sitzt im Legislative Council.",
+      "src_hash": "db27f3fa32b7"
+    }
+  }
+}

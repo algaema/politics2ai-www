@@ -1,0 +1,250 @@
+{
+  "strings": {
+    "title": {
+      "text": "Wybory w Australii Południowej 2030: porównanie programów partii",
+      "src_hash": "f22188eba449"
+    },
+    "sub": {
+      "text": "Partia Pracy, Liberałowie, One Nation, Zieloni. Co każda partia zrobiła lub zaproponowała od wyborów w marcu 2026 r. i co obiecała przed nimi. Każdy punkt ma numerowane źródło; „nie znaleziono” oznacza, że przeczytane źródła tego nie podawały. Ostatnia aktualizacja: 15 grudnia 2026 r.",
+      "src_hash": "9b7cddeab951"
+    },
+    "notice": {
+      "text": "Partia Pracy rządzi Australią Południową od wyborów 21 marca 2026 r. Jej wpisy dotyczą decyzji rządowych i środków budżetowych; wpisy pozostałych partii to propozycje, które mogą ulec zmianie przed następnymi wyborami. Wiele wpisów Liberałów, Zielonych i One Nation to obietnice przedwyborcze, oznaczone jako wygłoszone przed wyborami, ponieważ nie udało się znaleźć wielu programów powyborczych.",
+      "src_hash": "f7f41f6dbb2c"
+    },
+    "cdLabel": {
+      "text": "Odliczanie do dnia wyborów, sobota 16 marca 2030 r. (godz. 8:00 ACDT, przyjęta data)",
+      "src_hash": "0430b40d938f"
+    },
+    "termLine": {
+      "text": "Kadencja: 21 marca 2026 do 16 marca 2030 (przyjęte założenie). Upłynęło {p}%.",
+      "src_hash": "3c582ac29751"
+    },
+    "polled": {
+      "text": "Dzień wyborów nadszedł lub minął. Wyniki sprawdź na stronie Electoral Commission of South Australia.",
+      "src_hash": "b01d65d1ca45"
+    },
+    "noteB": {
+      "text": "Dane budżetowe Partii Pracy pochodzą z podsumowania InDaily, ponieważ strony premiera i Treasury nie były dostępne do odczytu. Twierdzenia dotyczące kosztów lub skutków są przedstawiane jako stanowisko danej partii. Strona Zielonych dotyczące dochodów nie ma daty. Wszystkie trzy sondaże pochodzą od jednego ośrodka, DemosAU, i pokazują Partię Pracy wobec One Nation jako pojedynek w ujęciu dwupartyjnym (two-party-preferred).",
+      "src_hash": "072cfb18cc64"
+    },
+    "pn_lab": {
+      "text": "SA Labor",
+      "src_hash": "a2c2e999c9c0"
+    },
+    "pn_lib": {
+      "text": "SA Liberal Party",
+      "src_hash": "f396ab7b5a21"
+    },
+    "pn_grn": {
+      "text": "SA Greens",
+      "src_hash": "896e7ae417c1"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (SA)",
+      "src_hash": "cdc2bb67db5e"
+    },
+    "pd_lab": {
+      "text": "U władzy od 21 marca 2026 r. Premier Peter Malinauskas",
+      "src_hash": "8344be4ab505"
+    },
+    "pd_lib": {
+      "text": "Opozycja. Lider: Ashton Hurn; zastępca: Josh Teague",
+      "src_hash": "578c8d3390a6"
+    },
+    "pd_grn": {
+      "text": "Brak miejsca w House of Assembly. Robert Simms jest określany jako lider Zielonych SA",
+      "src_hash": "cfc24e0e0ab2"
+    },
+    "pd_on": {
+      "text": "4 miejsca w House of Assembly. Lider stanowy: Cory Bernardi (Legislative Council)",
+      "src_hash": "63c7eb578cdc"
+    },
+    "ctx": {
+      "text": "Ostatnie wybory w Australii Południowej odbyły się 21 marca 2026{1}. Australia Południowa ma stałe czteroletnie kadencje, a wybory odbywają się w trzecią sobotę marca, więc kolejne są przewidywane na 16 marca 2030{2}. Ta data jest założeniem, a nie ogłoszeniem; należy ją potwierdzić na stronie Electoral Commission of South Australia.",
+      "src_hash": "e78f1a3f1636"
+    }
+  },
+  "bullets": {
+    "sa.energy.lab.1": {
+      "text": "Zobowiązania wyborcze Partii Pracy obejmują przejęcie Ujęcia wody SA Water, projektów przemysłowego zaopatrzenia w wodę, w tym Projektu Wody Północnej, oraz Państwowych Strategicznych Rezerw Gazu pod nowy fundusz SA Gas & Water Trust. Obejmują także długoterminową umowę na dostawy gazu krajowego z firmą Santos.",
+      "src_hash": "8beb6b1f37d8"
+    },
+    "sa.energy.lib.1": {
+      "text": "Liberałowie z Australii Południowej obiecują 40 milionów dolarów na dwa programy solarne. Jeden to fundusz o wartości 20 milionów dolarów dla właścicieli nieruchomości, oferujący dotację w wysokości 2000 dolarów oraz bezodsetkową pożyczkę w wysokości 2000 dolarów na nieruchomości wynajmowane; drugi to 20 milionów dolarów dla małych firm, z dostępem do kwoty do 50 000 dolarów na instalacje solarne na dachach i baterie.",
+      "src_hash": "bae2ede30fd0"
+    },
+    "sa.energy.lib.2": {
+      "text": "Liberałowie z Australii Południowej obiecują zagwarantować budowę nowej elektrowni gazowej oraz zapewnić dalszą eksploatację elektrowni Torrens Island Power Station B. Lider Ashton Hurn powiedziała, że rząd liberalny \"zapewni produkcję energii z gazu na przyszłość\".",
+      "src_hash": "2f45eb2b8ac5"
+    },
+    "sa.energy.lib.3": {
+      "text": "Liberałowie z Australii Południowej obiecują także przywrócenie Programu Domowych Baterii. Ashton Hurn zasugerowała, że partia porzuci cel stanu, jakim jest 100 procent netto odnawialnych źródeł energii do 2027 roku, który po raz pierwszy wyznaczono za rządu liberalnego Marshalla w 2019 roku.",
+      "src_hash": "d2c6b4000eb2"
+    },
+    "sa.energy.on.1": {
+      "text": "Federalna polityka gazowa partii One Nation, ogłoszona przez Hanson, przewiduje 30-proc. ulgę podatkową na poszukiwania w zamian za opcję zakupu przez rząd federalny (Commonwealth) 30-proc. udziałów w nowych projektach. Zastąpiłaby ona podatek od renty zasobów naftowych (Petroleum Resource Rent Tax) w przypadku nowych projektów stałą opłatą od wydobycia, przy czym istniejące projekty pozostałyby przy obecnym systemie.",
+      "src_hash": "534675ba9c4e"
+    },
+    "sa.energy.grn.1": {
+      "text": "Przed wyborami (listopad 2025) Zieloni zaproponowali zakaz nowych przyłączy gazowych do domów oraz ustawowe osiągnięcie zeroemisyjności netto do 2035 r. w ramach planu klimatycznego, energetycznego i środowiskowego o wartości 382 mln dolarów, wycenionego na cztery lata.",
+      "src_hash": "e8dc02be0c14"
+    },
+    "sa.housing.lab.1": {
+      "text": "Partia Pracy (Labor) zapowiada utworzenie funduszu na zakup do 500 mln dolarów gruntów pod budownictwo mieszkaniowe, zarządzanego przez Renewal SA. Grunty byłyby objęte planem zagospodarowania i sprzedawane sektorowi prywatnemu pod warunkiem wybudowania na nich zabudowy, a dochody ze sprzedaży zostałyby reinwestowane w fundusz. Partia Pracy deklaruje też gwarancję finansowania do 500 mln dolarów na budowę mieszkań w blokach.",
+      "src_hash": "a2eaeed2af64"
+    },
+    "sa.housing.lab.2": {
+      "text": "Partia Pracy proponuje zniesienie podatku od czynności cywilnoprawnych (stamp duty) dla osób w wieku 60 lat i starszych, które sprzedają dotychczasowy dom i kupują nowy lub lokal sprzedawany przed ukończeniem budowy (off-the-plan) o wartości do 2 mln dolarów, mniejszy od obecnego. Partia Pracy twierdzi, że oszczędność wyniosłaby około 103 000 dolarów przy domu wartym 2 mln dolarów, a koszt w prognozach budżetowych na kolejne lata (forward estimates) wyniósłby 70 mln dolarów.",
+      "src_hash": "cb9bb6eb289b"
+    },
+    "sa.housing.lab.3": {
+      "text": "Partia Pracy obiecała, że w razie reelekcji będzie budować rocznie 13 500 nowych domów. Proponuje również Housing Pattern Book, czyli katalog wcześniej zatwierdzonych projektów, dzięki któremu zgodne z przepisami zabudowy niskie i średnie budynki wielorodzinne mogą uzyskać „niemal natychmiastowe zatwierdzenie planu zagospodarowania”.",
+      "src_hash": "617b30fa85e8"
+    },
+    "sa.housing.lib.1": {
+      "text": "Liberałowie z Australii Południowej twierdzą, że znieśliby podatek stemplowy dla wszystkich kupujących pierwszy dom, którzy nabywają nowy lub używany dom za mniej niż 1 mln dolarów.",
+      "src_hash": "936a3ae82387"
+    },
+    "sa.housing.lib.2": {
+      "text": "Liberałowie z Australii Południowej proponują jednorazową ulgę w podatku stemplowym w wysokości 15 000 dolarów dla mieszkańców Australii Południowej powyżej 55. roku życia, którzy przeprowadzają się do mniejszego domu wycenianego na mniej niż 1,2 mln dolarów. Liderka partii Ashton Hurn powiedziała, że koszt tego rozwiązania wyniesie 46 mln dolarów w ciągu czterech lat.",
+      "src_hash": "f9ccd3d78f3b"
+    },
+    "sa.housing.on.1": {
+      "text": "Propozycja mieszkaniowa partii One Nation nie zakłada zwiększenia zasobów mieszkań publicznych. Partia twierdzi, że współpracowałaby z organizacjami prywatnymi i społecznymi, a także wprowadziłaby zachęty dla rzemieślników, aby zwiększyć liczbę pracowników budowlanych i tym samym podnieść podaż mieszkań.",
+      "src_hash": "998596bd1590"
+    },
+    "sa.housing.on.2": {
+      "text": "W ramach federalnej platformy One Nation obcokrajowcy zamieszkali za granicą oraz posiadacze wiz czasowych mieliby dwa lata na sprzedaż swojej nieruchomości Australijczykowi. Pauline Hanson twierdzi, że partia zakazałaby też studentom zagranicznym, rezydentom niestałym i nieobywatelom Australii kupowania nieruchomości w przyszłości, a stali rezydenci nie zostaliby tym objęci.",
+      "src_hash": "e72667b147c9"
+    },
+    "sa.housing.grn.1": {
+      "text": "29 maja 2026 roku Zieloni wezwali do 12-miesięcznego zamrożenia czynszów oraz budowy ponad 20 000 nowych domów.",
+      "src_hash": "4b96bfd2eaa8"
+    },
+    "sa.housing.grn.2": {
+      "text": "Przed wyborami Zieloni zaproponowali 20 000 publicznych domów w ciągu czterech lat.",
+      "src_hash": "6fffff88aa19"
+    },
+    "sa.transport.lab.1": {
+      "text": "Minister transportu i infrastruktury Joe Szakacs powiedział, że program ma na celu rozwiązanie problemów, z którymi 68 rad lokalnych zmaga się przy zarządzaniu prawie 19 000 kilometrów dróg utwardzonych.",
+      "src_hash": "8cf9426e0153"
+    },
+    "sa.transport.lib.1": {
+      "text": "Liberałowie z Australii Południowej proponują jednolitą opłatę za przejazd w wysokości 50 centów we wszystkich miejskich środkach publicznego transportu i regionalnych usługach autobusowych. Według nich kosztowałoby to podatników 240 milionów dolarów w ciągu czterech lat.",
+      "src_hash": "4c58b361751a"
+    },
+    "sa.transport.lib.2": {
+      "text": "Liberałowie obiecują 211 milionów dolarów na Greater Adelaide Freight Bypass, obejmującą obwodnicę miejscowości Truro i zdwojenie mostu Swanport, oraz 1 miliard dolarów w ciągu czterech lat na utrzymanie dróg. Obwodnica ma kosztować 1,05 miliarda dolarów i zależy od tego, czy rząd federalny pokryje 80 procent kosztów; dotychczas zabezpieczono 525 milionów dolarów.",
+      "src_hash": "f4441890667d"
+    },
+    "sa.transport.on.1": {
+      "text": "Źródła nie podają polityki transportowej South Australian One Nation. Lider federalnej partii Pauline Hanson poparła dokończenie budowy Inland Rail, a następnie przedłużenie linii do Gladstone, w swojej odpowiedzi na majowy budżet federalny.",
+      "src_hash": "51a57f8cda23"
+    },
+    "sa.transport.grn.1": {
+      "text": "29 maja 2026 roku Zieloni postulowali bezpłatny publiczny transport.",
+      "src_hash": "94b82492dc07"
+    },
+    "sa.transport.grn.2": {
+      "text": "Przed wyborami Zieloni zaproponowali bilety po 50 centów na całym publicznym transporcie oraz 12 miliardów dolarów na 100 km nowych linii tramwajowych.",
+      "src_hash": "f0d7791e42b2"
+    },
+    "sa.budget.lab.1": {
+      "text": "Budżet na lata 2026-27 (4 czerwca 2026): prognozowana nadwyżka operacyjna w tym roku wynosi 189 milionów dolarów, a następnie 285 milionów, 348 milionów i 327 milionów dolarów. Zadłużenie netto ma według prognoz wzrosnąć do 53,6 miliarda dolarów do 2030 roku.",
+      "src_hash": "15dc9a7c8a62"
+    },
+    "sa.budget.lib.1": {
+      "text": "16 czerwca 2026 Hurn powiedziała, że 27 z 28 resortów przekroczyło wydatki, łącznie o 1,3 miliarda dolarów. Zaproponowała ustawę Public Finance Transparency Bill 2026, likwidację 4000 etatów w administracji wewnętrznej oraz podniesienie progu podatku od wynagrodzeń z 1,5 miliona do 2,1 miliona dolarów.",
+      "src_hash": "916c1d42c63e"
+    },
+    "sa.budget.on.1": {
+      "text": "Źródła nie podają budżetowej polityki One Nation Australia Południowa. Partia na poziomie federalnym twierdzi, że zniosłaby podatek GST na materiały budowlane przy budowie domów o wartości do 1 miliona dolarów na okres pięciu lat, oraz zniosłaby GST na ubezpieczenia.",
+      "src_hash": "59e7107de378"
+    },
+    "sa.budget.on.2": {
+      "text": "Federalna partia twierdzi, że wprowadziłaby podział dochodów dla rodzin z dziećmi na utrzymaniu. Hanson szacuje, że może to sprawić, iż niektóre rodziny z jednym dochodem będą miały około 9500 dolarów rocznie więcej.",
+      "src_hash": "fdc556550ce4"
+    },
+    "sa.budget.on.3": {
+      "text": "Federalna partia twierdzi, że wycofałaby się z Porozumienia paryskiego i zlikwidowała Departament ds. Zmian Klimatu, co według niej pozwoliłoby zaoszczędzić 30 miliardów dolarów. Partia twierdzi też, że nowa polityka gazowa mogłaby dać rządowi udział w krajowych projektach, a zyski byłyby przeznaczone na spłatę długu publicznego.",
+      "src_hash": "4977cb8f29fc"
+    },
+    "sa.budget.grn.1": {
+      "text": "Plan dochodów Zielonych szacuje wpływy na 13,786 miliarda dolarów w ciągu czterech lat, w tym tantiemy od surowców mineralnych na poziomie 20% (z 3,5% do 5%), tantiemy od ropy naftowej na poziomie 25% (z 10%) oraz duży podatek bankowy w wysokości 0,1% kwartalnie. Strona nie jest datowana i wykorzystuje dane budżetowe na lata 2025–26.",
+      "src_hash": "580f97f3f14a"
+    },
+    "sa.services.lab.2": {
+      "text": "Zobowiązania Partii Pracy w dziedzinie edukacji obejmują 148 mln dolarów na zniesienie opłat w publicznych szkołach, 45,5 mln dolarów na zapewnienie każdemu dziecku z publicznej szkoły podstawowej dostępu do opieki pozalekcyjnej (Outside of School Hours Care) oraz 210 mln dolarów na modernizację sal lekcyjnych i budynków w ciągu czterech lat.",
+      "src_hash": "e484ff43a228"
+    },
+    "sa.services.lib.1": {
+      "text": "Liberałowie z Australii Południowej proponują szpital wart 350 mln dolarów w Dolinie Barossa oraz utrzymanie terenu Women's and Children's Hospital jako zespołu placówek medycznych (health precinct). Proponują także zwolnienie lekarzy rodzinnych (GP) z podatku od wynagrodzeń (payroll tax).",
+      "src_hash": "7a7724a7128b"
+    },
+    "sa.services.lib.2": {
+      "text": "Liberałowie proponują 162 mln dolarów na szkolenie pielęgniarek i położnych oraz na wypłaty zachęcające do pozostania w SA Health lub powrotu do niego, a także do przeprowadzki do Australii Południowej. Proponują też 37 mln dolarów na podniesienie stawki zakwaterowania w ramach programu Patient Assistance Transport Scheme z 44 do 110 dolarów.",
+      "src_hash": "1655a9d9f42b"
+    },
+    "sa.services.lib.3": {
+      "text": "Liberałowie proponują 240 mln dolarów na obniżenie zwykłych opłat za przejazdy Adelaide Metro do 50 centów oraz 120 mln dolarów na podstawowe prace konserwacyjne i infrastrukturę w państwowych szkołach. Proponują również fundusz Breaking the Cycle Fund o wartości 40 mln dolarów na wsparcie i rehabilitację młodzieży wysokiego ryzyka.",
+      "src_hash": "c6fd0c7c22d8"
+    },
+    "sa.services.on.1": {
+      "text": "Federalna partia One Nation obiecała wycofać Australię z Światowej Organizacji Zdrowia oraz zlikwidować Therapeutic Goods Administration, przenosząc jej \"podstawowe funkcje\" do ministerstwa zdrowia. Zaproponowała także dodanie zdjęcia do kart Medicare.",
+      "src_hash": "bea742b77ca1"
+    },
+    "sa.services.on.2": {
+      "text": "One Nation proponuje królewską komisję śledczą do zbadania, jak rządy Australii zarządzały pandemią COVID-19, i sprzeciwia się obowiązkowym szczepieniom przeciw COVID-19. Proponuje również ograniczenie przepisów dotyczących aborcji na poziomie stanowym, w tym niższy limit wieku ciążowego oraz doradztwo dla kobiet rozważających aborcję.",
+      "src_hash": "e83025596635"
+    },
+    "sa.services.grn.1": {
+      "text": "Przed wyborami Zieloni zaproponowali 50 bezpłatnych lokalnych klinik zdrowia, bezpłatny transport karetką dla emerytów i posiadaczy zniżek, pełne finansowanie szkół publicznych do 2029 roku oraz wdrożenie zaleceń królewskiej komisji dotyczących przemocy domowej, rodzinnej i seksualnej.",
+      "src_hash": "bf111c7ebb5e"
+    },
+    "sa.other.lab.1": {
+      "text": "Budżet przewiduje 45,5 miliona dolarów przez cztery lata na Out of School Hours Care w 68 szkołach podstawowych (2300 miejsc).",
+      "src_hash": "3d8d27193982"
+    },
+    "sa.other.lib.1": {
+      "text": "Federalna koalicja twierdzi, że współpracowała z Parlamentarnym Biurem Budżetowym, i szacuje, że jej pakiet dotyczący migracji miałby niewielki pozytywny wpływ na budżet, rzędu 260 milionów dolarów w ciągu czterech lat.",
+      "src_hash": "135b5f0aac2e"
+    },
+    "sa.other.lib.2": {
+      "text": "Senator Liberałów z Australii Południowej Andrew McLachlan skrytykował ton podejścia federalnego lidera do migracji, mówiąc, że określenie \"masowa migracja\" jest \"nie do przyjęcia\". Stwierdził także, że pozbawienie stałych rezydentów świadczeń socjalnych stworzyłoby \"dwa rodzaje członków społeczności\", jednocześnie zgadzając się, że poziom migracji wymaga dyskusji.",
+      "src_hash": "2da8da514f50"
+    },
+    "sa.other.on.1": {
+      "text": "Federalna partia One Nation (źródła nie podają żadnej polityki specyficznej dla Australii Południowej w tej sprawie) twierdzi, że zmniejszyłaby populację migrantów czasowych o ponad 750 000 w ciągu trzech lat, głównie posiadaczy wiz czasowych i obcokrajowców przebywających w kraju po wygaśnięciu wizy. Partia twierdzi, że w tym okresie saldo migracji netto byłoby ujemne, a następnie obowiązywałby limit 130 000 rocznie.",
+      "src_hash": "76c6b0bbe9a3"
+    },
+    "sa.other.on.2": {
+      "text": "Partia federalna twierdzi, że osoby przebywające nielegalnie po wygaśnięciu wizy otrzymałyby trzy miesiące na wyjazd, w przeciwnym razie groziłby im dożywotni zakaz, a migracja z krajów objętych ostrzeżeniami podróżnymi z powodu terroryzmu lub innych skrajnych zagrożeń bezpieczeństwa zostałaby wstrzymana. Partia twierdzi też, że ograniczyłaby finansowaną z podatków pomoc prawną w odwołaniach od decyzji wizowych, a uniwersytety nadal mogłyby przyjmować ponad 100 000 studentów zagranicznych rocznie.",
+      "src_hash": "b48405a8a178"
+    },
+    "sa.other.on.3": {
+      "text": "Federalna partia twierdzi, że ograniczy program dla uchodźców z 20 000 miejsc rocznie do 2000 i zlikwiduje stały program wiz dla rodziców imigrantów; rodzice imigrantów mieliby zamiast tego być sponsorowani przez rodziny lub przyjeżdżać na wizy czasowe. Hanson twierdzi, że pozwoliłoby to zaoszczędzić budżetowi ponad 140 mld dolarów w ciągu 10 lat.",
+      "src_hash": "0329fa594c65"
+    },
+    "sa.other.grn.1": {
+      "text": "Zieloni proponują 65-procentowy podatek od automatów do gier z wykupem licencji i stopniowym wygaszaniem, a także anulowanie przebudowy klubu golfowego North Adelaide Golf Club za 50 milionów dolarów. Strona nie jest datowana.",
+      "src_hash": "b755c4f047f5"
+    },
+    "sa.polls.1": {
+      "text": "DemosAU (3–24 listopada 2026, 975 wyborców): Partia Pracy 33%, One Nation 25%, Liberałowie 20%, Zieloni 12%. Dwupartyjne preferencje, Partia Pracy przeciw One Nation: 55 do 45, wcześniej 58 do 42. Preferowany premier: Malinauskas 43, Bernardi 20, Hurn 19.",
+      "src_hash": "2eb23f2bb4d5"
+    },
+    "sa.polls.2": {
+      "text": "DemosAU (5–26 sierpnia 2026, 1012 wyborców): Partia Pracy 37%, One Nation 25%, Liberałowie 17%, Zieloni 13%. Dwupartyjne preferencje, Partia Pracy przeciw One Nation: 58 do 42.",
+      "src_hash": "42cf8b4ffbf6"
+    },
+    "sa.polls.3": {
+      "text": "DemosAU dla InDaily (od 29 maja do 15 czerwca 2026 r., 931 wyborców): Partia Pracy 35%, One Nation 26%, Liberałowie 18%, Zieloni 13%. Dwupartyjne preferencje, Partia Pracy wobec One Nation: 56 do 44.",
+      "src_hash": "f78cde28193b"
+    },
+    "sa.polls.4": {
+      "text": "Mandaty w 47-osobowej Izbie Assembly: Partia Pracy 34, Liberałowie 5, One Nation 4, niezależni 4, Zieloni 0. One Nation zdobyło swoje pierwsze mandaty w niższej izbie w wyborach z 21 marca 2026 r., a jej lider stanowy, Cory Bernardi, zasiada w Radzie Legislacyjnej.",
+      "src_hash": "db27f3fa32b7"
+    }
+  }
+}

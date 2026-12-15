@@ -3,23 +3,49 @@
   "jurisdiction": "au",
   "election": "sa",
   "election_date": "2030-03-16",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-15",
   "provider": "claude",
   "model": "claude-sonnet-5-5",
   "party_sources": {
     "lab": [
-      "sa.budget"
+      "sa.budget",
+      "sa.56229138",
+      "sa.25d68547",
+      "sa.b63f8a9e",
+      "sa.a9eea924",
+      "sa.6e534e41",
+      "sa.65bba7be"
     ],
     "lib": [
       "sa.reply",
-      "sa.promises"
+      "sa.promises",
+      "sa.f97ffd7a",
+      "sa.56229138",
+      "sa.6bf66a27",
+      "sa.bb79e61f",
+      "sa.ca3f806f",
+      "sa.0f5f49f8",
+      "sa.8b3ea0ea",
+      "sa.c18153d8",
+      "sa.ae24738f"
     ],
     "grn": [
       "sa.grnRent",
       "sa.grnRevenue"
     ],
     "on": [
-      "sa.onGas"
+      "sa.onGas",
+      "sa.86070c9a",
+      "sa.49f25352",
+      "sa.2d0c843b",
+      "sa.4a42c571",
+      "sa.bfe3c3c7",
+      "sa.060680a8",
+      "sa.79afce0d",
+      "sa.68c99789",
+      "sa.cb6788d9",
+      "sa.ed73d0bc",
+      "sa.359045f8"
     ]
   },
   "date_sources": [
@@ -38,51 +64,71 @@
       "id": "sa.energy.lab.1",
       "topic": "energy",
       "party": "lab",
-      "text": "Budget 2026-27 (4 June 2026): $15 million over two years for community batteries for about 10,500 low-income households, $2.7 million in 2027-28 for 16 community batteries, and $4.9 million over four years to reduce safety risks at the Leigh Creek Coalfield site.",
-      "claim_type": "fact",
+      "text": "Labor's election commitments include bringing SA Water, industrial water projects including the Northern Water Project, and the State Strategic Gas Reserve under a new SA Gas & Water Trust. They also include a long-term domestic gas supply agreement with Santos.",
+      "claim_type": "party_claim",
       "source_ids": [
-        "sa.budget"
+        "sa.56229138",
+        "sa.25d68547"
       ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-05"
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-03-05"
     },
     {
       "id": "sa.energy.lib.1",
       "topic": "energy",
       "party": "lib",
-      "text": "No South Australian Liberal energy policy was read in the sources used.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": null
+      "text": "The SA Liberals promise $40 million for two solar programs. One is a $20 million fund for landlords offering a $2,000 grant plus a $2,000 interest-free loan for rental properties; the other is $20 million for small businesses, with access to up to $50,000 for rooftop solar and batteries.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.f97ffd7a",
+        "sa.56229138"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-03-05"
+    },
+    {
+      "id": "sa.energy.lib.2",
+      "topic": "energy",
+      "party": "lib",
+      "text": "The SA Liberals promise to guarantee a new natural gas power station and to ensure the ongoing operation of Torrens Island Power Station B. Leader Ashton Hurn has said a Liberal government would \"secure gas power generation for the future\".",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.56229138",
+        "sa.f97ffd7a"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-03-05"
+    },
+    {
+      "id": "sa.energy.lib.3",
+      "topic": "energy",
+      "party": "lib",
+      "text": "The SA Liberals also promise to reinstate the Home Battery Scheme. Ashton Hurn has suggested the party will abandon the state's target of 100 per cent net renewables by 2027, which was first set under the Marshall Liberal government in 2019.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.56229138",
+        "sa.f97ffd7a"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-03-05"
     },
     {
       "id": "sa.energy.on.1",
       "topic": "energy",
       "party": "on",
-      "text": "On 21 May 2026 Pauline Hanson said One Nation would take an early 30 per cent stake in gas exploration projects, cut gas red tape and abolish net-zero policies.",
+      "text": "The federal One Nation gas policy, announced by Hanson, offers a 30 per cent tax break for exploration in exchange for a Commonwealth option to buy a 30 per cent stake in new projects. It would replace the Petroleum Resource Rent Tax on new projects with a flat royalty on production, with existing projects staying under the current scheme.",
       "claim_type": "party_claim",
       "source_ids": [
-        "sa.onGas"
+        "sa.86070c9a",
+        "sa.49f25352"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
       "dated": "2026-05-21"
-    },
-    {
-      "id": "sa.energy.on.2",
-      "topic": "energy",
-      "party": "on",
-      "text": "Before the election, One Nation backed coal, including a new black coal plant at Port Augusta, and nuclear power.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "sa.otr"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "before",
-      "dated": "2026-03-18"
     },
     {
       "id": "sa.energy.grn.1",
@@ -101,67 +147,94 @@
       "id": "sa.housing.lab.1",
       "topic": "housing",
       "party": "lab",
-      "text": "Budget 2026-27: a $2.5 billion housing package including $500 million to buy land and fast-track development and $500 million for city apartments, and $140 million to renovate 300 vacant public homes and create 200 supported accommodation places.",
-      "claim_type": "fact",
+      "text": "Labor says it would create a fund to buy up to $500 million of land for housing, run by Renewal SA. The land would be master-planned and sold to the private sector on condition they build, with sale proceeds reinvested in the fund. Labor also says it would underwrite up to $500 million of apartment construction.",
+      "claim_type": "party_claim",
       "source_ids": [
-        "sa.budget"
+        "sa.b63f8a9e"
       ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-05"
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-02-22"
     },
     {
       "id": "sa.housing.lab.2",
       "topic": "housing",
       "party": "lab",
-      "text": "The Budget also has $50 million to fast-track 400 homes at Playford Alive by the end of 2027, a $7 million portable rental bonds scheme and a $29.5 million Housing Skills Package for 1,000 tradie pathways.",
-      "claim_type": "fact",
+      "text": "Labor proposes to abolish stamp duty for people aged 60 or over who sell their existing home and buy a new or off-the-plan dwelling worth up to $2 million that is smaller than their current one. Labor says this would save about $103,000 on a $2 million home and cost $70 million over the forward estimates.",
+      "claim_type": "party_claim",
       "source_ids": [
-        "sa.budget"
+        "sa.b63f8a9e"
       ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-05"
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-02-22"
+    },
+    {
+      "id": "sa.housing.lab.3",
+      "topic": "housing",
+      "party": "lab",
+      "text": "Labor has promised to build 13,500 new homes each year if re-elected. It also proposes a Housing Pattern Book of pre-approved designs, with compliant low to mid-rise developments getting \"near-instant planning approval\".",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.a9eea924",
+        "sa.6e534e41"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-03-05"
     },
     {
       "id": "sa.housing.lib.1",
       "topic": "housing",
       "party": "lib",
-      "text": "On 16 June 2026 Opposition Leader Ashton Hurn promised stamp duty concessions for first home buyers buying existing homes.",
+      "text": "The SA Liberals say they would abolish stamp duty for all first-home buyers purchasing a new or established home under $1 million.",
       "claim_type": "party_claim",
       "source_ids": [
-        "sa.reply"
+        "sa.6bf66a27",
+        "sa.bb79e61f"
       ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-16"
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-02-08"
     },
     {
       "id": "sa.housing.lib.2",
       "topic": "housing",
       "party": "lib",
-      "text": "Before the election the Liberals proposed scrapping stamp duty for first home buyers on existing homes up to $1 million, and a downsizer concession for people over 55.",
+      "text": "The SA Liberals propose a one-off $15,000 stamp duty concession for South Australians over 55 who move into a smaller home valued under $1.2 million. Leader Ashton Hurn said it would cost $46 million over four years.",
       "claim_type": "party_claim",
       "source_ids": [
-        "sa.promises"
+        "sa.6bf66a27"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
-      "dated": "2026-03-18"
+      "dated": "2026-02-08"
     },
     {
       "id": "sa.housing.on.1",
       "topic": "housing",
       "party": "on",
-      "text": "Before the election, One Nation proposed lower immigration and a permanent ban on foreign ownership of homes, with no dollar figures.",
+      "text": "One Nation's housing proposal does not include increasing public housing stock. The party says it would work with private and community organisations, and would add trade incentives to increase the number of tradespeople and so raise housing supply.",
       "claim_type": "party_claim",
       "source_ids": [
-        "sa.promises",
-        "sa.otr"
+        "sa.2d0c843b"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
       "dated": "2026-03-18"
+    },
+    {
+      "id": "sa.housing.on.2",
+      "topic": "housing",
+      "party": "on",
+      "text": "Under the federal One Nation platform, foreign citizens residing overseas and temporary visa holders would have two years to sell their property to an Australian. Pauline Hanson says the party would also stop international students, non-permanent residents and non-Australian citizens from buying future property, and that permanent residents would not be affected.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.4a42c571"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-06-05"
     },
     {
       "id": "sa.housing.grn.1",
@@ -193,49 +266,54 @@
       "id": "sa.transport.lab.1",
       "topic": "transport",
       "party": "lab",
-      "text": "Budget 2026-27: $80 million over five years for the Adelaide and Hawthorn Road intersection and $90 million over five years for the South Eastern Freeway. The annual metroCARD fare increase is paused until at least 1 October 2026, after which a single metro ticket would rise from $4.55 to $4.75.",
-      "claim_type": "fact",
+      "text": "Transport and Infrastructure Minister Joe Szakacs said the program targets the challenges 68 councils face in managing nearly 19,000 kilometres of sealed roads.",
+      "claim_type": "party_claim",
       "source_ids": [
-        "sa.budget"
+        "sa.65bba7be"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-05"
-    },
-    {
-      "id": "sa.transport.lab.2",
-      "topic": "transport",
-      "party": "lab",
-      "text": "The Budget also funds a metroCARD zone extension to Murray Bridge ($1.9 million in 2026-27) and a battery-powered train trial on the Belair line ($3.5 million).",
-      "claim_type": "fact",
-      "source_ids": [
-        "sa.budget"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-05"
+      "dated": "2026-11-04"
     },
     {
       "id": "sa.transport.lib.1",
       "topic": "transport",
       "party": "lib",
-      "text": "No South Australian Liberal transport policy was read in the sources used.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": null
+      "text": "The SA Liberals propose a flat 50-cent fare for all metropolitan public transport and regional bus services. They say it would cost taxpayers $240 million over four years.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.ca3f806f"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2025-09-21"
+    },
+    {
+      "id": "sa.transport.lib.2",
+      "topic": "transport",
+      "party": "lib",
+      "text": "The Liberals promise $211 million for a Greater Adelaide Freight Bypass, including a Truro township bypass and a Swanport Bridge duplication, and $1 billion over four years for road maintenance. The bypass is expected to cost $1.05 billion and depends on the federal government paying 80 per cent, with $525 million committed so far.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.0f5f49f8",
+        "sa.56229138"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-03-05"
     },
     {
       "id": "sa.transport.on.1",
       "topic": "transport",
       "party": "on",
-      "text": "No One Nation South Australia transport policy was found in the sources read.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
+      "text": "The sources give no South Australian One Nation transport policy. The federal party's leader Pauline Hanson backed completing Inland Rail and then extending it to Gladstone, in her response to the federal May budget.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.bfe3c3c7"
+      ],
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": null
+      "dated": "2026-07-20"
     },
     {
       "id": "sa.transport.grn.1",
@@ -293,14 +371,40 @@
       "id": "sa.budget.on.1",
       "topic": "budget",
       "party": "on",
-      "text": "On 5 June 2026 One Nation MLC Cory Bernardi said he was pushing legislation for a $54 billion debt cap, just above the $53.6 billion forecast for 2030.",
+      "text": "The sources give no One Nation South Australia budget policy. The federal party says it would remove GST on building materials for homes worth up to $1 million for five years, and remove GST from insurance.",
       "claim_type": "party_claim",
       "source_ids": [
-        "sa.fallout"
+        "sa.060680a8"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-05"
+      "dated": "2026-05-15"
+    },
+    {
+      "id": "sa.budget.on.2",
+      "topic": "budget",
+      "party": "on",
+      "text": "The federal party says it would introduce income splitting for families with dependent children. Hanson estimates this could leave some single-income families about $9,500 a year better off.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.060680a8"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-05-15"
+    },
+    {
+      "id": "sa.budget.on.3",
+      "topic": "budget",
+      "party": "on",
+      "text": "The federal party says it would exit the Paris Agreement and abolish the Climate Change Department, which it says would save $30 billion. It also says a new gas policy could give government a stake in domestic projects, with the returns used to pay down government debt.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.060680a8"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-05-15"
     },
     {
       "id": "sa.budget.grn.1",
@@ -319,67 +423,95 @@
       "id": "sa.services.lab.1",
       "topic": "services",
       "party": "lab",
-      "text": "Health, Budget 2026-27: $1.7 billion over the forward estimates for hospitals, $28 million for a mental health unit at Royal Adelaide Hospital, a $2,000 IVF rebate per cycle (up to two cycles, $18.5 million over four years) and a $22 million emergency department at Clare.",
-      "claim_type": "fact",
+      "text": "SA Labor's election commitments include a $250 million no-interest aged care loan scheme to support 650 new aged care beds. They also include mental health assessment units next to the Royal Adelaide, Lyell McEwin and Noarlunga hospital emergency departments, and 24/7 pharmacies in three metropolitan areas ($13.2 million).",
+      "claim_type": "party_claim",
       "source_ids": [
-        "sa.budget"
+        "sa.56229138"
       ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-05"
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-03-05"
     },
     {
       "id": "sa.services.lab.2",
       "topic": "services",
       "party": "lab",
-      "text": "Education, Budget 2026-27: $174 million for free public school from 2027 and $624.5 million over five years to bring forward three-year-old preschool, with over 7,500 three-year-olds expected to start in 2027.",
-      "claim_type": "fact",
+      "text": "Labor's education commitments include $148 million to abolish public school fees, $45.5 million to give every public primary school child access to Outside of School Hours Care, and $210 million to upgrade classrooms and buildings over four years.",
+      "claim_type": "party_claim",
       "source_ids": [
-        "sa.budget"
+        "sa.56229138"
       ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-05"
-    },
-    {
-      "id": "sa.services.lab.3",
-      "topic": "services",
-      "party": "lab",
-      "text": "Justice, Budget 2026-27: $5 million a year for 59 temporary beds at Mount Gambier Prison, and $5.3 million to upgrade air conditioning at Port Augusta Prison.",
-      "claim_type": "fact",
-      "source_ids": [
-        "sa.budget"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-05"
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-03-05"
     },
     {
       "id": "sa.services.lib.1",
       "topic": "services",
       "party": "lib",
-      "text": "Before the election the Liberals proposed a $350 million Barossa hospital, 250 beds through five Transition Care Centres, a $40 million Breaking the Cycle Fund for high-risk youth and a $10,000 apprentice bonus.",
+      "text": "The SA Liberals propose a $350 million hospital in the Barossa Valley and keeping the Women's and Children's Hospital site as a health precinct. They also propose exempting GPs from payroll tax.",
       "claim_type": "party_claim",
       "source_ids": [
-        "sa.promises",
-        "sa.otr"
+        "sa.56229138",
+        "sa.8b3ea0ea"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
-      "dated": "2026-03-18"
+      "dated": "2026-03-05"
+    },
+    {
+      "id": "sa.services.lib.2",
+      "topic": "services",
+      "party": "lib",
+      "text": "The Liberals propose $162 million for nurse and midwife training and for payments to stay with or rejoin SA Health or to relocate to SA. They also propose $37 million to lift the Patient Assistance Transport Scheme accommodation rate from $44 to $110.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.56229138"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-03-05"
+    },
+    {
+      "id": "sa.services.lib.3",
+      "topic": "services",
+      "party": "lib",
+      "text": "The Liberals propose $240 million to reduce regular Adelaide Metro fares to 50 cents, and $120 million for basic maintenance and infrastructure at government schools. They also propose a $40 million Breaking the Cycle Fund for support and rehabilitation of high-risk youth.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.56229138"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-03-05"
     },
     {
       "id": "sa.services.on.1",
       "topic": "services",
       "party": "on",
-      "text": "Before the election, One Nation proposed removing non-core school subjects, stripping \"ideological\" content, stricter discipline and expulsion rules, and more mental health, aged care and disability beds, with no figures.",
+      "text": "The federal One Nation has promised to withdraw Australia from the World Health Organization and to scrap the Therapeutic Goods Administration, moving its \"essential functions\" into the health department. It has also proposed adding photo ID to Medicare cards.",
       "claim_type": "party_claim",
       "source_ids": [
-        "sa.otr"
+        "sa.79afce0d"
       ],
-      "retrieved_at": "2026-12-09",
-      "phase": "before",
-      "dated": "2026-03-18"
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-06-16"
+    },
+    {
+      "id": "sa.services.on.2",
+      "topic": "services",
+      "party": "on",
+      "text": "One Nation proposes a royal commission into how Australian governments managed COVID-19 and opposes COVID-19 vaccine mandates. It also proposes to roll back abortion law at state level, including a lower gestational limit and counselling for women considering an abortion.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.68c99789",
+        "sa.cb6788d9",
+        "sa.79afce0d"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-06-16"
     },
     {
       "id": "sa.services.grn.1",
@@ -411,25 +543,66 @@
       "id": "sa.other.lib.1",
       "topic": "other",
       "party": "lib",
-      "text": "Hurn's 16 June 2026 reply also proposed a six-point fuel security framework and exempting employers who train apprentices from payroll tax.",
+      "text": "The federal Coalition says it worked with the Parliamentary Budget Office and estimates its migration package would have a small positive budget impact of around $260 million over four years.",
       "claim_type": "party_claim",
       "source_ids": [
-        "sa.reply"
+        "sa.c18153d8"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-16"
+      "dated": "2026-10-06"
+    },
+    {
+      "id": "sa.other.lib.2",
+      "topic": "other",
+      "party": "lib",
+      "text": "South Australian Liberal senator Andrew McLachlan criticised the tone of the federal leader's migration approach, saying the term \"mass migration\" is \"not acceptable\". He also said that barring permanent residents from welfare would create \"two types of members in the community\", while agreeing that migration levels need discussion.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.ae24738f"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-05-19"
     },
     {
       "id": "sa.other.on.1",
       "topic": "other",
       "party": "on",
-      "text": "No other One Nation South Australia policy was found in the sources read.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
+      "text": "Federal One Nation (the sources give no SA-specific policy on this) says it would cut the temporary migrant population by more than 750,000 over three years, mainly temporary visa holders and non-citizens overstaying their visas. It says net overseas migration would be net-negative over those years, followed by a ceiling of 130,000 per year.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.ed73d0bc"
+      ],
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": null
+      "dated": "2026-09-13"
+    },
+    {
+      "id": "sa.other.on.2",
+      "topic": "other",
+      "party": "on",
+      "text": "The federal party says visa overstayers would get three months to leave or face a lifetime ban, and migration from countries with travel warnings for terrorism or other extreme security risks would be paused. It also says it would cut tax-funded legal aid for visa appeals, while universities could still enrol more than 100,000 international students a year.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.ed73d0bc"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-09-13"
+    },
+    {
+      "id": "sa.other.on.3",
+      "topic": "other",
+      "party": "on",
+      "text": "The federal party says it would cut the refugee program from 20,000 places a year to 2,000 and scrap the permanent parent visa program, with migrant parents instead sponsored by families or visiting on temporary visas. Hanson claims this would save the budget more than $140bn over 10 years.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "sa.359045f8"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-11-18"
     },
     {
       "id": "sa.other.grn.1",

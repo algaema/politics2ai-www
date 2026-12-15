@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Pilihan Raya South Australia 2030: Perbandingan Dasar Parti",
+      "src_hash": "f22188eba449"
+    },
+    "sub": {
+      "text": "Labor, Liberal, One Nation, Greens. Apa yang setiap parti telah lakukan atau cadangkan sejak pilihan raya Mac 2026, dan apa yang dijanjikannya sebelum itu. Setiap perkara disertakan dengan sumber bernombor; “tidak dijumpai” bermakna sumber yang dibaca tidak menyatakannya. Kemas kini terakhir 15 Dis 2026.",
+      "src_hash": "9b7cddeab951"
+    },
+    "notice": {
+      "text": "Labor telah mentadbir South Australia sejak pilihan raya 21 Mac 2026. Catatan Labor ialah keputusan kerajaan dan langkah Bajet; catatan parti-parti lain ialah cadangan dan mungkin berubah sebelum pilihan raya seterusnya. Banyak catatan Liberal, Greens dan One Nation ialah janji sebelum pilihan raya, ditanda sebagai dinyatakan sebelum pilihan raya, kerana dasar selepas pilihan raya yang dijumpai adalah sedikit.",
+      "src_hash": "f7f41f6dbb2c"
+    },
+    "cdLabel": {
+      "text": "Kiraan detik ke hari mengundi, Sabtu, 16 Mac 2030 (8:00 pagi ACDT, tarikh andaian)",
+      "src_hash": "0430b40d938f"
+    },
+    "termLine": {
+      "text": "Penggal: 21 Mac 2026 hingga 16 Mac 2030 (dianggap). {p}% telah berlalu.",
+      "src_hash": "3c582ac29751"
+    },
+    "polled": {
+      "text": "Hari mengundi telah tiba atau telah berlalu. Semak Suruhanjaya Pilihan Raya Australia Selatan untuk keputusan.",
+      "src_hash": "b01d65d1ca45"
+    },
+    "noteB": {
+      "text": "Angka Belanjawan Labor diambil daripada ringkasan InDaily, kerana halaman Premier dan Perbendaharaan tidak boleh dibaca. Kenyataan tentang kos atau kesan dipaparkan sebagai dakwaan parti tersebut. Halaman hasil Greens tidak bertarikh. Ketiga-tiga tinjauan pendapat adalah daripada satu syarikat tinjauan, DemosAU, dan menunjukkan Labor berbanding One Nation sebagai pertandingan keutamaan dua pihak.",
+      "src_hash": "072cfb18cc64"
+    },
+    "pn_lab": {
+      "text": "SA Labor",
+      "src_hash": "a2c2e999c9c0"
+    },
+    "pn_lib": {
+      "text": "SA Liberal Party",
+      "src_hash": "f396ab7b5a21"
+    },
+    "pn_grn": {
+      "text": "SA Greens",
+      "src_hash": "896e7ae417c1"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (SA)",
+      "src_hash": "cdc2bb67db5e"
+    },
+    "pd_lab": {
+      "text": "Dalam kerajaan sejak 21 Mac 2026. Premier Peter Malinauskas",
+      "src_hash": "8344be4ab505"
+    },
+    "pd_lib": {
+      "text": "Pembangkang. Ketua Ashton Hurn; timbalan Josh Teague",
+      "src_hash": "578c8d3390a6"
+    },
+    "pd_grn": {
+      "text": "Tiada kerusi dalam House of Assembly. Robert Simms digambarkan sebagai ketua SA Greens",
+      "src_hash": "cfc24e0e0ab2"
+    },
+    "pd_on": {
+      "text": "4 kerusi House of Assembly. Ketua negeri Cory Bernardi (Legislative Council)",
+      "src_hash": "63c7eb578cdc"
+    },
+    "ctx": {
+      "text": "Pilihan raya Australia Selatan yang terakhir diadakan pada 21 Mac 2026{1}. Australia Selatan mempunyai penggal tetap empat tahun, dengan pilihan raya pada Sabtu ketiga bulan Mac, jadi yang seterusnya dijangka pada 16 Mac 2030{2}. Tarikh itu dianggap, bukan diumumkan; sahkan di laman web Electoral Commission of South Australia.",
+      "src_hash": "e78f1a3f1636"
+    }
+  },
+  "bullets": {
+    "sa.energy.lab.1": {
+      "text": "Komitmen pilihan raya Labor termasuk membawa SA Water, projek air industri termasuk Projek Air Utara, dan Rizab Gas Strategik Negeri di bawah satu SA Gas & Water Trust baharu. Ia juga termasuk perjanjian bekalan gas domestik jangka panjang dengan Santos.",
+      "src_hash": "8beb6b1f37d8"
+    },
+    "sa.energy.lib.1": {
+      "text": "Parti SA Liberal berjanji $40 juta untuk dua program solar. Satu ialah dana $20 juta untuk pemilik hartanah yang menawarkan geran $2,000 serta pinjaman bebas faedah $2,000 untuk hartanah sewaan; satu lagi ialah $20 juta untuk perniagaan kecil, dengan akses sehingga $50,000 untuk solar atas bumbung dan bateri.",
+      "src_hash": "bae2ede30fd0"
+    },
+    "sa.energy.lib.2": {
+      "text": "Parti SA Liberal berjanji untuk menjamin stesen janakuasa gas asli yang baharu dan memastikan operasi berterusan Torrens Island Power Station B. Pemimpin Ashton Hurn berkata kerajaan Liberal akan \"menjamin penjanaan kuasa gas untuk masa depan\".",
+      "src_hash": "2f45eb2b8ac5"
+    },
+    "sa.energy.lib.3": {
+      "text": "Parti SA Liberal juga berjanji untuk mengembalikan Skim Bateri Rumah. Ashton Hurn mencadangkan parti itu akan meninggalkan sasaran negeri untuk 100 peratus tenaga boleh diperbaharui bersih menjelang 2027, yang pertama kali ditetapkan di bawah kerajaan Liberal Marshall pada 2019.",
+      "src_hash": "d2c6b4000eb2"
+    },
+    "sa.energy.on.1": {
+      "text": "Dasar gas One Nation persekutuan, yang diumumkan oleh Hanson, menawarkan potongan cukai 30 peratus untuk penerokaan sebagai pertukaran bagi pilihan Komanwel untuk membeli kepentingan 30 peratus dalam projek baharu. Dasar ini akan menggantikan Cukai Pendapatan Sewa Sumber Petroleum ke atas projek baharu dengan royalti tetap atas pengeluaran, manakala projek sedia ada kekal di bawah skim semasa.",
+      "src_hash": "534675ba9c4e"
+    },
+    "sa.energy.grn.1": {
+      "text": "Sebelum pilihan raya (November 2025), Greens mencadangkan larangan sambungan gas baharu ke rumah dan perundangan untuk sifar bersih menjelang 2035, dalam pelan iklim, tenaga dan alam sekitar bernilai $382 juta yang dianggarkan kosnya merentasi empat tahun.",
+      "src_hash": "e8dc02be0c14"
+    },
+    "sa.housing.lab.1": {
+      "text": "Labor berkata ia akan mewujudkan dana untuk membeli tanah sehingga $500 juta bagi perumahan, dikendalikan oleh Renewal SA. Tanah itu akan dirancang secara induk dan dijual kepada sektor swasta dengan syarat mereka membina, dengan hasil jualan dilaburkan semula ke dalam dana tersebut. Labor juga berkata ia akan menjamin pembinaan apartmen sehingga $500 juta.",
+      "src_hash": "a2eaeed2af64"
+    },
+    "sa.housing.lab.2": {
+      "text": "Labor mencadangkan untuk memansuhkan duti setem bagi orang berusia 60 tahun ke atas yang menjual rumah sedia ada mereka dan membeli kediaman baharu atau \"off-the-plan\" bernilai sehingga $2 juta yang lebih kecil daripada rumah semasa mereka. Labor berkata ini akan menjimatkan kira-kira $103,000 bagi rumah bernilai $2 juta dan menelan kos $70 juta sepanjang anggaran ke hadapan.",
+      "src_hash": "cb9bb6eb289b"
+    },
+    "sa.housing.lab.3": {
+      "text": "Parti Buruh telah berjanji untuk membina 13,500 rumah baharu setiap tahun jika dipilih semula. Parti itu juga mencadangkan Buku Corak Perumahan yang mengandungi reka bentuk yang telah diluluskan terlebih dahulu, dengan pembangunan berketinggian rendah hingga sederhana yang mematuhi syarat akan menerima \"kelulusan perancangan hampir serta-merta\".",
+      "src_hash": "617b30fa85e8"
+    },
+    "sa.housing.lib.1": {
+      "text": "Liberal SA berkata mereka akan menghapuskan duti setem bagi semua pembeli rumah pertama yang membeli rumah baharu atau sedia ada di bawah $1 juta.",
+      "src_hash": "936a3ae82387"
+    },
+    "sa.housing.lib.2": {
+      "text": "Liberal SA mencadangkan konsesi duti setem sekali sahaja sebanyak $15,000 bagi rakyat Australia Selatan berusia 55 tahun ke atas yang berpindah ke rumah yang lebih kecil bernilai di bawah $1.2 juta. Pemimpin Ashton Hurn berkata ia akan menelan kos $46 juta dalam tempoh empat tahun.",
+      "src_hash": "f9ccd3d78f3b"
+    },
+    "sa.housing.on.1": {
+      "text": "Cadangan perumahan One Nation tidak termasuk peningkatan stok perumahan awam. Parti itu berkata ia akan bekerjasama dengan organisasi swasta dan komuniti, serta akan menambah insentif perdagangan untuk meningkatkan bilangan tukang mahir dan seterusnya meningkatkan bekalan perumahan.",
+      "src_hash": "998596bd1590"
+    },
+    "sa.housing.on.2": {
+      "text": "Di bawah platform persekutuan One Nation, warganegara asing yang tinggal di luar negara dan pemegang visa sementara akan diberi masa dua tahun untuk menjual hartanah mereka kepada warga Australia. Pauline Hanson berkata parti itu juga akan menghalang pelajar antarabangsa, penduduk bukan tetap dan bukan warganegara Australia daripada membeli hartanah pada masa hadapan, dan penduduk tetap tidak akan terjejas.",
+      "src_hash": "e72667b147c9"
+    },
+    "sa.housing.grn.1": {
+      "text": "Pada 29 Mei 2026, Parti Hijau menyeru pembekuan sewa selama 12 bulan dan lebih 20,000 rumah baharu.",
+      "src_hash": "4b96bfd2eaa8"
+    },
+    "sa.housing.grn.2": {
+      "text": "Sebelum pilihan raya, Parti Hijau mencadangkan 20,000 rumah awam dalam tempoh empat tahun.",
+      "src_hash": "6fffff88aa19"
+    },
+    "sa.transport.lab.1": {
+      "text": "Menteri Pengangkutan dan Infrastruktur Joe Szakacs berkata program itu menyasarkan cabaran yang dihadapi 68 majlis dalam menguruskan hampir 19,000 kilometer jalan berturap.",
+      "src_hash": "8cf9426e0153"
+    },
+    "sa.transport.lib.1": {
+      "text": "Parti Liberal SA mencadangkan tambang tetap 50 sen untuk semua perkhidmatan pengangkutan awam metropolitan dan perkhidmatan bas wilayah. Mereka berkata cadangan itu akan menelan kos $240 juta kepada pembayar cukai selama empat tahun.",
+      "src_hash": "4c58b361751a"
+    },
+    "sa.transport.lib.2": {
+      "text": "Parti Liberal berjanji $211 juta untuk Greater Adelaide Freight Bypass, termasuk lebuh pintas bandar Truro dan penggandaan Jambatan Swanport, serta $1 bilion selama empat tahun untuk penyelenggaraan jalan. Lebuh pintas itu dijangka menelan kos $1.05 bilion dan bergantung pada kerajaan persekutuan membayar 80 peratus, dengan $525 juta telah diperuntukkan setakat ini.",
+      "src_hash": "f4441890667d"
+    },
+    "sa.transport.on.1": {
+      "text": "Sumber-sumber tidak memberikan dasar pengangkutan One Nation Australia Selatan. Pemimpin parti persekutuan, Pauline Hanson, menyokong penyiapan Inland Rail dan kemudian memanjangkannya ke Gladstone, dalam responsnya terhadap belanjawan persekutuan Mei.",
+      "src_hash": "51a57f8cda23"
+    },
+    "sa.transport.grn.1": {
+      "text": "Pada 29 Mei 2026, Parti Hijau meminta pengangkutan awam percuma.",
+      "src_hash": "94b82492dc07"
+    },
+    "sa.transport.grn.2": {
+      "text": "Sebelum pilihan raya, Parti Hijau mencadangkan tambang 50 sen bagi semua pengangkutan awam dan $12 bilion untuk 100 km laluan trem baharu.",
+      "src_hash": "f0d7791e42b2"
+    },
+    "sa.budget.lab.1": {
+      "text": "Belanjawan 2026-27 (4 Jun 2026): lebihan operasi diramalkan $189 juta tahun ini, kemudian $285 juta, $348 juta dan $327 juta. Hutang bersih dijangka mencecah $53.6 bilion menjelang 2030.",
+      "src_hash": "15dc9a7c8a62"
+    },
+    "sa.budget.lib.1": {
+      "text": "Pada 16 Jun 2026 Hurn berkata 27 daripada 28 jabatan melebihbelanja, sejumlah $1.3 bilion. Beliau mencadangkan Public Finance Transparency Bill 2026, memotong 4,000 jawatan bahagian belakang, dan menaikkan ambang cukai gaji daripada $1.5 juta kepada $2.1 juta.",
+      "src_hash": "916c1d42c63e"
+    },
+    "sa.budget.on.1": {
+      "text": "Sumber tidak memberikan dasar belanjawan One Nation South Australia. Parti persekutuan berkata ia akan menghapuskan GST ke atas bahan binaan bagi rumah bernilai sehingga $1 juta selama lima tahun, dan menghapuskan GST daripada insurans.",
+      "src_hash": "59e7107de378"
+    },
+    "sa.budget.on.2": {
+      "text": "Parti persekutuan berkata ia akan memperkenalkan pembahagian pendapatan untuk keluarga yang mempunyai anak tanggungan. Hanson menganggarkan langkah ini boleh menjadikan sesetengah keluarga berpendapatan tunggal lebih untung kira-kira $9,500 setahun.",
+      "src_hash": "fdc556550ce4"
+    },
+    "sa.budget.on.3": {
+      "text": "Parti persekutuan berkata ia akan keluar daripada Perjanjian Paris dan memansuhkan Jabatan Perubahan Iklim, yang menurutnya akan menjimatkan $30 bilion. Ia juga berkata dasar gas baharu boleh memberikan kerajaan saham dalam projek domestik, dengan pulangan digunakan untuk mengurangkan hutang kerajaan.",
+      "src_hash": "4977cb8f29fc"
+    },
+    "sa.budget.grn.1": {
+      "text": "Pelan hasil Greens menganggarkan $13.786 bilion dalam tempoh empat tahun, termasuk royalti mineral pada kadar 20% (daripada 3.5% kepada 5%), royalti petroleum pada kadar 25% (daripada 10%) dan levi bank besar sebanyak 0.1% setiap suku tahun. Halaman ini tidak bertarikh dan menggunakan data Bajet 2025-26.",
+      "src_hash": "580f97f3f14a"
+    },
+    "sa.services.lab.1": {
+      "text": "Komitmen pilihan raya SA Labor termasuk skim pinjaman penjagaan warga emas tanpa faedah bernilai $250 juta untuk menyokong 650 katil penjagaan warga emas baharu. Ia juga termasuk unit penilaian kesihatan mental di sebelah jabatan kecemasan hospital Royal Adelaide, Lyell McEwin dan Noarlunga, serta farmasi beroperasi 24/7 di tiga kawasan metropolitan ($13.2 juta).",
+      "src_hash": "aa802bf474b8"
+    },
+    "sa.services.lab.2": {
+      "text": "Komitmen pendidikan Parti Buruh termasuk $148 juta untuk menghapuskan yuran sekolah awam, $45.5 juta untuk memberi setiap kanak-kanak sekolah rendah awam akses kepada Outside of School Hours Care, dan $210 juta untuk menaik taraf bilik darjah dan bangunan sepanjang empat tahun.",
+      "src_hash": "e484ff43a228"
+    },
+    "sa.services.lib.1": {
+      "text": "Parti Liberal SA mencadangkan sebuah hospital bernilai $350 juta di Lembah Barossa dan mengekalkan tapak Women's and Children's Hospital sebagai kawasan kesihatan. Mereka juga mencadangkan pengecualian GP daripada cukai gaji.",
+      "src_hash": "7a7724a7128b"
+    },
+    "sa.services.lib.2": {
+      "text": "Parti Liberal mencadangkan $162 juta untuk latihan jururawat dan bidan serta bayaran untuk kekal bersama atau menyertai semula SA Health, atau berpindah ke SA. Mereka juga mencadangkan $37 juta untuk menaikkan kadar penginapan Patient Assistance Transport Scheme daripada $44 kepada $110.",
+      "src_hash": "1655a9d9f42b"
+    },
+    "sa.services.lib.3": {
+      "text": "Parti Liberal mencadangkan $240 juta untuk mengurangkan tambang biasa Adelaide Metro kepada 50 sen, dan $120 juta untuk penyelenggaraan asas dan infrastruktur di sekolah kerajaan. Mereka juga mencadangkan Dana Breaking the Cycle bernilai $40 juta untuk sokongan dan pemulihan belia berisiko tinggi.",
+      "src_hash": "c6fd0c7c22d8"
+    },
+    "sa.services.on.1": {
+      "text": "Parti One Nation persekutuan telah berjanji untuk menarik Australia keluar daripada Pertubuhan Kesihatan Sedunia dan memansuhkan Therapeutic Goods Administration, dengan memindahkan \"fungsi penting\"nya ke jabatan kesihatan. Parti itu juga mencadangkan penambahan ID bergambar pada kad Medicare.",
+      "src_hash": "bea742b77ca1"
+    },
+    "sa.services.on.2": {
+      "text": "One Nation mencadangkan suruhanjaya siasatan diraja mengenai cara kerajaan Australia menguruskan COVID-19 dan menentang mandat vaksin COVID-19. Parti itu juga mencadangkan pemansuhan undang-undang pengguguran di peringkat negeri, termasuk had tempoh kehamilan yang lebih rendah dan kaunseling bagi wanita yang mempertimbangkan pengguguran.",
+      "src_hash": "e83025596635"
+    },
+    "sa.services.grn.1": {
+      "text": "Sebelum pilihan raya, Greens mencadangkan 50 klinik kesihatan tempatan percuma, ambulans percuma bagi pemegang pencen dan konsesi, pembiayaan penuh sekolah negeri menjelang 2029, serta pelaksanaan cadangan Suruhanjaya Siasatan Diraja mengenai keganasan domestik, keluarga dan seksual.",
+      "src_hash": "bf111c7ebb5e"
+    },
+    "sa.other.lab.1": {
+      "text": "Bajet itu merangkumi $45.5 juta selama empat tahun untuk Penjagaan Luar Waktu Sekolah (Out of School Hours Care) di 68 sekolah rendah (2,300 tempat).",
+      "src_hash": "3d8d27193982"
+    },
+    "sa.other.lib.1": {
+      "text": "Gabungan Persekutuan berkata ia bekerjasama dengan Pejabat Bajet Parlimen dan menganggarkan pakej migresennya akan memberi kesan bajet positif yang kecil, sekitar $260 juta dalam tempoh empat tahun.",
+      "src_hash": "135b5f0aac2e"
+    },
+    "sa.other.lib.2": {
+      "text": "Senator Liberal Australia Selatan, Andrew McLachlan, mengkritik nada pendekatan migresen pemimpin persekutuan, dengan berkata istilah \"migrasi besar-besaran\" adalah \"tidak boleh diterima\". Beliau juga berkata bahawa menghalang penduduk tetap daripada kebajikan akan mewujudkan \"dua jenis ahli dalam masyarakat\", sambil bersetuju bahawa tahap migrasi perlu dibincangkan.",
+      "src_hash": "2da8da514f50"
+    },
+    "sa.other.on.1": {
+      "text": "One Nation persekutuan (sumber tidak memberikan dasar khusus SA mengenainya) berkata ia akan mengurangkan populasi migran sementara sebanyak lebih 750,000 dalam tempoh tiga tahun, terutamanya pemegang visa sementara dan bukan warganegara yang melebihi tempoh visa mereka. Ia berkata migrasi bersih luar negara akan menjadi bersih negatif dalam tahun-tahun tersebut, diikuti had 130,000 setahun.",
+      "src_hash": "76c6b0bbe9a3"
+    },
+    "sa.other.on.2": {
+      "text": "Parti persekutuan itu berkata individu yang melebihi tempoh visa akan diberi tiga bulan untuk meninggalkan negara atau menghadapi larangan seumur hidup, dan migrasi dari negara yang mempunyai amaran perjalanan kerana keganasan atau risiko keselamatan melampau yang lain akan dihentikan sementara. Ia juga berkata akan memotong bantuan undang-undang yang dibiayai cukai untuk rayuan visa, manakala universiti masih boleh mendaftarkan lebih 100,000 pelajar antarabangsa setahun.",
+      "src_hash": "b48405a8a178"
+    },
+    "sa.other.on.3": {
+      "text": "Parti persekutuan itu berkata ia akan mengurangkan program pelarian daripada 20,000 tempat setahun kepada 2,000 dan menghapuskan program visa ibu bapa tetap, dengan ibu bapa migran sebaliknya ditaja oleh keluarga atau datang melawat dengan visa sementara. Hanson mendakwa ini akan menjimatkan bajet lebih daripada $140 bilion dalam tempoh 10 tahun.",
+      "src_hash": "0329fa594c65"
+    },
+    "sa.other.grn.1": {
+      "text": "Parti Hijau mencadangkan cukai 65% ke atas mesin permainan dengan fasa penamatan melalui pembelian balik lesen, serta membatalkan pembangunan semula Kelab Golf North Adelaide bernilai $50 juta. Halaman ini tidak bertarikh.",
+      "src_hash": "b755c4f047f5"
+    },
+    "sa.polls.1": {
+      "text": "DemosAU (3 hingga 24 November 2026, 975 pengundi): Buruh 33%, One Nation 25%, Liberal 20%, Hijau 12%. Keutamaan dua pihak, Buruh berbanding One Nation: 55 hingga 45, daripada 58 hingga 42. Premier pilihan: Malinauskas 43, Bernardi 20, Hurn 19.",
+      "src_hash": "2eb23f2bb4d5"
+    },
+    "sa.polls.2": {
+      "text": "DemosAU (5 hingga 26 Ogos 2026, 1,012 pengundi): Buruh 37%, One Nation 25%, Liberal 17%, Hijau 13%. Keutamaan dua pihak, Buruh berbanding One Nation: 58 hingga 42.",
+      "src_hash": "42cf8b4ffbf6"
+    },
+    "sa.polls.3": {
+      "text": "DemosAU untuk InDaily (29 Mei hingga 15 Jun 2026, 931 pengundi): Labor 35%, One Nation 26%, Liberal 18%, Greens 13%. Pilihan dwipartai, Labor berbanding One Nation: 56 berbanding 44.",
+      "src_hash": "f78cde28193b"
+    },
+    "sa.polls.4": {
+      "text": "Kerusi dalam House of Assembly yang mempunyai 47 kerusi: Labor 34, Liberal 5, One Nation 4, calon bebas 4, Greens 0. One Nation memenangi kerusi dewan rendah yang pertama pada pilihan raya 21 Mac 2026, dan ketua negerinya, Cory Bernardi, menganggotai Legislative Council.",
+      "src_hash": "db27f3fa32b7"
+    }
+  }
+}

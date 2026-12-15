@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Verkiezing Zuid-Australië 2030: vergelijking van partijstandpunten",
+      "src_hash": "f22188eba449"
+    },
+    "sub": {
+      "text": "Labor, Liberal, One Nation, Greens. Wat elke partij sinds de verkiezing van maart 2026 heeft gedaan of voorgesteld, en wat zij daarvoor beloofde. Elk punt heeft een genummerde bron; “niet gevonden” betekent dat de geraadpleegde bronnen dit niet vermeldden. Laatst bijgewerkt 15 dec 2026.",
+      "src_hash": "9b7cddeab951"
+    },
+    "notice": {
+      "text": "Labor regeert Zuid-Australië sinds de verkiezing van 21 maart 2026. De vermeldingen over Labor zijn regeringsbesluiten en begrotingsmaatregelen; de vermeldingen over de andere partijen zijn voorstellen en kunnen vóór de volgende verkiezing nog veranderen. Veel vermeldingen over Liberal, Greens en One Nation zijn verkiezingsbeloften van vóór de verkiezing, zoals aangegeven, omdat er weinig beleid na de verkiezing te vinden was.",
+      "src_hash": "f7f41f6dbb2c"
+    },
+    "cdLabel": {
+      "text": "Aftellen tot de stemdag, zaterdag 16 maart 2030 (8:00 uur ACDT, aangenomen datum)",
+      "src_hash": "0430b40d938f"
+    },
+    "termLine": {
+      "text": "Zittingsperiode: 21 maart 2026 tot 16 maart 2030 (aangenomen). {p}% verstreken.",
+      "src_hash": "3c582ac29751"
+    },
+    "polled": {
+      "text": "De verkiezingsdag is aangebroken of voorbij. Raadpleeg de Electoral Commission of South Australia voor de resultaten.",
+      "src_hash": "b01d65d1ca45"
+    },
+    "noteB": {
+      "text": "De begrotingscijfers van Labor komen uit de samenvatting van InDaily, omdat de pagina's van de premier en van Treasury niet leesbaar waren. Uitspraken over kosten of effecten worden weergegeven als de claim van die partij. De inkomstenpagina van de Greens is niet gedateerd. Alle drie de peilingen komen van één peilingbureau, DemosAU, en tonen Labor tegen One Nation als het tweepartijen-voorkeurduel.",
+      "src_hash": "072cfb18cc64"
+    },
+    "pn_lab": {
+      "text": "SA Labor",
+      "src_hash": "a2c2e999c9c0"
+    },
+    "pn_lib": {
+      "text": "SA Liberal Party",
+      "src_hash": "f396ab7b5a21"
+    },
+    "pn_grn": {
+      "text": "SA Greens",
+      "src_hash": "896e7ae417c1"
+    },
+    "pn_on": {
+      "text": "Pauline Hansons One Nation (SA)",
+      "src_hash": "cdc2bb67db5e"
+    },
+    "pd_lab": {
+      "text": "In regering sinds 21 maart 2026. Premier Peter Malinauskas",
+      "src_hash": "8344be4ab505"
+    },
+    "pd_lib": {
+      "text": "Oppositie. Leider Ashton Hurn; plaatsvervangend leider Josh Teague",
+      "src_hash": "578c8d3390a6"
+    },
+    "pd_grn": {
+      "text": "Geen zetel in de House of Assembly. Robert Simms wordt omschreven als leider van de SA Greens",
+      "src_hash": "cfc24e0e0ab2"
+    },
+    "pd_on": {
+      "text": "4 zetels in de House of Assembly. Staatsleider Cory Bernardi (Legislative Council)",
+      "src_hash": "63c7eb578cdc"
+    },
+    "ctx": {
+      "text": "De laatste Zuid-Australische verkiezing vond plaats op 21 maart 2026{1}. Zuid-Australië kent vaste termijnen van vier jaar, met verkiezingen op de derde zaterdag van maart. De volgende staat daarom naar verwachting gepland op 16 maart 2030{2}. Die datum is een aanname en niet aangekondigd; controleer haar op de website van de Electoral Commission of South Australia.",
+      "src_hash": "e78f1a3f1636"
+    }
+  },
+  "bullets": {
+    "sa.energy.lab.1": {
+      "text": "De verkiezingsbeloften van Labor omvatten het onderbrengen van SA Water, industriële waterprojecten, waaronder het Northern Water Project, en de State Strategic Gas Reserve onder een nieuw SA Gas & Water Trust. Ze omvatten ook een langetermijnovereenkomst met Santos voor de levering van binnenlands gas.",
+      "src_hash": "8beb6b1f37d8"
+    },
+    "sa.energy.lib.1": {
+      "text": "De SA Liberals beloven 40 miljoen dollar voor twee zonne-energieprogramma's. Het ene is een fonds van 20 miljoen dollar voor verhuurders die een subsidie van 2.000 dollar plus een renteloze lening van 2.000 dollar aanbieden voor huurwoningen; het andere is 20 miljoen dollar voor kleine bedrijven, met toegang tot maximaal 50.000 dollar voor zonnepanelen op het dak en batterijen.",
+      "src_hash": "bae2ede30fd0"
+    },
+    "sa.energy.lib.2": {
+      "text": "De SA Liberals beloven een nieuwe gascentrale te garanderen en de voortdurende werking van Torrens Island Power Station B te waarborgen. Partijleider Ashton Hurn heeft gezegd dat een liberale regering \"gasopwekking voor de toekomst veiligstelt\".",
+      "src_hash": "2f45eb2b8ac5"
+    },
+    "sa.energy.lib.3": {
+      "text": "De SA Liberals beloven ook de Home Battery Scheme opnieuw in te voeren. Ashton Hurn heeft gesuggereerd dat de partij het doel van de staat van 100 procent hernieuwbare netto-energie tegen 2027 zal laten vallen; dat doel werd voor het eerst vastgesteld onder de liberale regering van Marshall in 2019.",
+      "src_hash": "d2c6b4000eb2"
+    },
+    "sa.energy.on.1": {
+      "text": "Het federale gasbeleid van One Nation, aangekondigd door Hanson, biedt een belastingvoordeel van 30 procent voor exploratie in ruil voor een optie van het Gemenebest om een belang van 30 procent in nieuwe projecten te kopen. Het zou de Petroleum Resource Rent Tax voor nieuwe projecten vervangen door een vaste royalty op de productie, terwijl bestaande projecten onder de huidige regeling blijven.",
+      "src_hash": "534675ba9c4e"
+    },
+    "sa.energy.grn.1": {
+      "text": "Voorafgaand aan de verkiezingen (november 2025) stelden de Greens voor om nieuwe gasaansluitingen voor woningen te verbieden en netto nul tegen 2035 wettelijk vast te leggen, in een klimaat-, energie- en milieuplan van 382 miljoen dollar, becijferd over vier jaar.",
+      "src_hash": "e8dc02be0c14"
+    },
+    "sa.housing.lab.1": {
+      "text": "Labor zegt een fonds op te zetten om grond voor woningbouw te kopen, tot een bedrag van maximaal 500 miljoen dollar, beheerd door Renewal SA. De grond zou volgens een masterplan worden ingericht en aan de private sector worden verkocht op voorwaarde dat zij bouwen, waarbij de opbrengst van de verkoop in het fonds wordt herinvesteerd. Labor zegt ook dat het tot 500 miljoen dollar aan appartementenbouw zou garanderen.",
+      "src_hash": "a2eaeed2af64"
+    },
+    "sa.housing.lab.2": {
+      "text": "Labor stelt voor de overdrachtsbelasting af te schaffen voor mensen van 60 jaar of ouder die hun bestaande woning verkopen en een nieuwe of op plan verkochte woning kopen ter waarde van maximaal 2 miljoen dollar die kleiner is dan hun huidige woning. Labor zegt dat dit bij een woning van 2 miljoen dollar ongeveer 103.000 dollar zou besparen en 70 miljoen dollar zou kosten over de vooruitzichten van de begroting.",
+      "src_hash": "cb9bb6eb289b"
+    },
+    "sa.housing.lab.3": {
+      "text": "Labor heeft beloofd om, bij herverkiezing, elk jaar 13.500 nieuwe woningen te bouwen. Ook stelt de partij een Housing Pattern Book voor met vooraf goedgekeurde ontwerpen, waarbij conforme ontwikkelingen van laag tot middelhoog ‚Äûbijna onmiddellijke bouwvergunning‚Äù krijgen.",
+      "src_hash": "617b30fa85e8"
+    },
+    "sa.housing.lib.1": {
+      "text": "De SA Liberals zeggen dat zij de overdrachtsbelasting zouden afschaffen voor alle kopers van een eerste woning die een nieuwe of bestaande woning kopen onder de 1 miljoen dollar.",
+      "src_hash": "936a3ae82387"
+    },
+    "sa.housing.lib.2": {
+      "text": "De SA Liberals stellen een eenmalige overdrachtsbelastingkorting van 15.000 dollar voor voor Zuid-Australiërs boven de 55 jaar die verhuizen naar een kleinere woning met een waarde onder de 1,2 miljoen dollar. Partijleider Ashton Hurn zei dat dit over vier jaar 46 miljoen dollar zou kosten.",
+      "src_hash": "f9ccd3d78f3b"
+    },
+    "sa.housing.on.1": {
+      "text": "Het woningvoorstel van One Nation omvat geen uitbreiding van de sociale huurvoorraad. De partij zegt dat zij zou samenwerken met private en gemeenschapsorganisaties, en zou vakbelonen toevoegen om het aantal vakmensen te verhogen en zo het woningaanbod te vergroten.",
+      "src_hash": "998596bd1590"
+    },
+    "sa.housing.on.2": {
+      "text": "Volgens het federale platform van One Nation zouden buitenlandse burgers die in het buitenland wonen en houders van tijdelijke visa twee jaar de tijd krijgen om hun eigendom aan een Australiër te verkopen. Pauline Hanson zegt dat de partij ook internationale studenten, niet-permanente bewoners en niet-Australische burgers zou verhinderen toekomstig vastgoed te kopen, en dat permanente bewoners hier niet door getroffen zouden worden.",
+      "src_hash": "e72667b147c9"
+    },
+    "sa.housing.grn.1": {
+      "text": "Op 29 mei 2026 riepen de Groenen op tot een huurbevriezing van 12 maanden en meer dan 20.000 nieuwe woningen.",
+      "src_hash": "4b96bfd2eaa8"
+    },
+    "sa.housing.grn.2": {
+      "text": "Vóór de verkiezingen stelden de Groenen 20.000 publieke woningen voor over vier jaar.",
+      "src_hash": "6fffff88aa19"
+    },
+    "sa.transport.lab.1": {
+      "text": "Minister van Transport en Infrastructuur Joe Szakacs zei dat het programma zich richt op de uitdagingen waarmee 68 gemeenten te maken hebben bij het beheer van bijna 19.000 kilometer verharde wegen.",
+      "src_hash": "8cf9426e0153"
+    },
+    "sa.transport.lib.1": {
+      "text": "De Liberals in Zuid-Australië stellen een vast tarief van 50 cent voor alle openbaar vervoer in de grootstedelijke regio en regionale busdiensten voor. Volgens hen zou dit belastingbetalers 240 miljoen dollar kosten over vier jaar.",
+      "src_hash": "4c58b361751a"
+    },
+    "sa.transport.lib.2": {
+      "text": "De Liberals beloven 211 miljoen dollar voor een Greater Adelaide Freight Bypass, waaronder een omleiding van de gemeente Truro en een verdubbeling van de Swanport Bridge, en 1 miljard dollar over vier jaar voor wegonderhoud. De omleiding wordt naar verwachting 1,05 miljard dollar kosten en is afhankelijk van de federale overheid, die 80 procent zou betalen. Tot nu toe is 525 miljoen dollar vastgelegd.",
+      "src_hash": "f4441890667d"
+    },
+    "sa.transport.on.1": {
+      "text": "De bronnen bevatten geen transportbeleid van One Nation voor Zuid-Australië. De federale partijleider Pauline Hanson steunde in haar reactie op de federale begroting van mei de voltooiing van de Inland Rail en de verlenging daarvan naar Gladstone.",
+      "src_hash": "51a57f8cda23"
+    },
+    "sa.transport.grn.1": {
+      "text": "Op 29 mei 2026 vroegen de Greens om gratis openbaar vervoer.",
+      "src_hash": "94b82492dc07"
+    },
+    "sa.transport.grn.2": {
+      "text": "Vóór de verkiezingen stelden de Groenen voor om op al het openbaar vervoer tarieven van 50 cent in te voeren en 12 miljard dollar uit te trekken voor 100 km nieuwe tramlijnen.",
+      "src_hash": "f0d7791e42b2"
+    },
+    "sa.budget.lab.1": {
+      "text": "Begroting 2026-27 (4 juni 2026): een voor dit jaar geraamd exploitatieoverschot van 189 miljoen dollar, daarna 285 miljoen, 348 miljoen en 327 miljoen dollar. De netto schuld zou tegen 2030 naar verwachting oplopen tot 53,6 miljard dollar.",
+      "src_hash": "15dc9a7c8a62"
+    },
+    "sa.budget.lib.1": {
+      "text": "Op 16 juni 2026 zei Hurn dat 27 van de 28 departementen meer hadden uitgegeven dan begroot, in totaal 1,3 miljard dollar. Zij stelde een Public Finance Transparency Bill 2026 voor, het schrappen van 4.000 back-office banen, en het verhogen van de drempel voor de loonbelasting van 1,5 miljoen naar 2,1 miljoen dollar.",
+      "src_hash": "916c1d42c63e"
+    },
+    "sa.budget.on.1": {
+      "text": "De bronnen bevatten geen begrotingsbeleid van One Nation South Australia. De federale partij zegt dat zij de btw op bouwmaterialen voor woningen van maximaal 1 miljoen dollar gedurende vijf jaar zou afschaffen, en de btw op verzekeringen zou afschaffen.",
+      "src_hash": "59e7107de378"
+    },
+    "sa.budget.on.2": {
+      "text": "De federale partij zegt dat zij splitsing van het inkomen voor gezinnen met kinderen ten laste zou invoeren. Hanson schat dat sommige eenverdieners-gezinnen hierdoor ongeveer $9.500 per jaar beter af kunnen zijn.",
+      "src_hash": "fdc556550ce4"
+    },
+    "sa.budget.on.3": {
+      "text": "De federale partij zegt dat zij uit het Akkoord van Parijs zou stappen en het departement Klimaatverandering zou afschaffen, wat volgens haar $30 miljard zou besparen. Ook zegt zij dat een nieuw gasbeleid de overheid een belang in binnenlandse projecten zou kunnen geven, waarbij de opbrengsten gebruikt worden om de overheidsschuld af te lossen.",
+      "src_hash": "4977cb8f29fc"
+    },
+    "sa.budget.grn.1": {
+      "text": "Het inkomstenplan van de Groenen raamt $13,786 miljard over vier jaar, inclusief mijnbouwroyalty's van 20% (van 3,5% naar 5%), aardoliroyalty's van 25% (van 10%) en een forse bankenheffing van 0,1% per kwartaal. De pagina is niet gedateerd en gebruikt begrotingsgegevens van 2025-26.",
+      "src_hash": "580f97f3f14a"
+    },
+    "sa.services.lab.1": {
+      "text": "De verkiezingsbeloften van SA Labor omvatten een renteloze leningregeling voor ouderenzorg van $250 miljoen om 650 nieuwe plaatsen in de ouderenzorg te ondersteunen. Daarnaast zijn er ook mentale gezondheidsbeoordelingseenheden naast de spoedeisende hulp van het Royal Adelaide, het Lyell McEwin en het Noarlunga ziekenhuis, en 24/7-apotheken in drie grootstedelijke gebieden ($13,2 miljoen).",
+      "src_hash": "aa802bf474b8"
+    },
+    "sa.services.lab.2": {
+      "text": "Het onderwijsbeleid van Labor omvat 148 miljoen dollar om schoolgeld op openbare scholen af te schaffen, 45,5 miljoen dollar om elk kind op een openbare basisschool toegang te geven tot Outside of School Hours Care, en 210 miljoen dollar om klaslokalen en gebouwen over vier jaar te verbeteren.",
+      "src_hash": "e484ff43a228"
+    },
+    "sa.services.lib.1": {
+      "text": "De SA Liberals stellen een ziekenhuis van 350 miljoen dollar in de Barossa Valley voor, en willen het terrein van het Women's and Children's Hospital behouden als gezondheidscampus. Ze stellen ook voor om huisartsen vrij te stellen van loonbelasting.",
+      "src_hash": "7a7724a7128b"
+    },
+    "sa.services.lib.2": {
+      "text": "De Liberals stellen 162 miljoen dollar voor voor opleiding van verpleegkundigen en vroedvrouwen, en voor betalingen om bij SA Health te blijven of terug te keren, of om naar South Australia te verhuizen. Ze stellen ook 37 miljoen dollar voor om het verblijfstarief van de Patient Assistance Transport Scheme te verhogen van 44 naar 110 dollar.",
+      "src_hash": "1655a9d9f42b"
+    },
+    "sa.services.lib.3": {
+      "text": "De Liberals stellen 240 miljoen dollar voor om de reguliere tarieven van Adelaide Metro te verlagen naar 50 cent, en 120 miljoen dollar voor basisonderhoud en infrastructuur op overheidsscholen. Ze stellen ook een Breaking the Cycle Fund van 40 miljoen dollar voor, voor ondersteuning en revalidatie van jongeren met een hoog risico.",
+      "src_hash": "c6fd0c7c22d8"
+    },
+    "sa.services.on.1": {
+      "text": "De federale One Nation heeft beloofd Australië terug te trekken uit de Wereldgezondheidsorganisatie en het Therapeutic Goods Administration af te schaffen, waarbij de \"essentiële functies\" naar het ministerie van Volksgezondheid worden overgebracht. Ook heeft de partij voorgesteld om fotolegitimatie aan Medicare-kaarten toe te voegen.",
+      "src_hash": "bea742b77ca1"
+    },
+    "sa.services.on.2": {
+      "text": "One Nation stelt een koninklijke commissie voor over de manier waarop Australische overheden COVID-19 hebben beheerd, en is tegen verplichte COVID-19-vaccinaties. De partij stelt ook voor de abortuswetgeving op staatsniveau terug te draaien, onder meer met een lagere zwangerschapsgrens en counseling voor vrouwen die overwegen een abortus te laten uitvoeren.",
+      "src_hash": "e83025596635"
+    },
+    "sa.services.grn.1": {
+      "text": "Vóór de verkiezingen stelde de Greens 50 gratis lokale gezondheidsklinieken voor, gratis ambulancevervoer voor gepensioneerden en houders van een tegemoetkomingskaart, volledige financiering van openbare scholen tegen 2029, en de uitvoering van de aanbevelingen van de Royal Commission over huiselijk, familie- en seksueel geweld.",
+      "src_hash": "bf111c7ebb5e"
+    },
+    "sa.other.lab.1": {
+      "text": "De begroting omvat 45,5 miljoen dollar over vier jaar voor buitenschoolse opvang op 68 basisscholen (2.300 plaatsen).",
+      "src_hash": "3d8d27193982"
+    },
+    "sa.other.lib.1": {
+      "text": "De federale Coalitie zegt dat zij met het Parlementair Budgetbureau heeft samengewerkt en schat dat haar migratiepakket over vier jaar een kleine positieve begrotingsimpact heeft van ongeveer 260 miljoen dollar.",
+      "src_hash": "135b5f0aac2e"
+    },
+    "sa.other.lib.2": {
+      "text": "De Zuid-Australische Liberale senator Andrew McLachlan bekritiseerde de toon van de migratieaanpak van de federale leider en zei dat de term \"mass migration\" \"niet acceptabel\" is. Hij zei ook dat het uitsluiten van permanente inwoners van uitkeringen \"twee soorten leden van de gemeenschap\" zou creëren, terwijl hij erkende dat de migratieniveaus besproken moeten worden.",
+      "src_hash": "2da8da514f50"
+    },
+    "sa.other.on.1": {
+      "text": "De federale One Nation (de bronnen geven geen beleid specifiek voor Zuid-Australië hierover) zegt dat zij de populatie tijdelijke migranten met meer dan 750.000 zou terugbrengen over drie jaar, voornamelijk tijdelijke visumhouders en niet-burgers die hun visum overschrijden. Zij zegt dat de netto migratie vanuit het buitenland in die jaren netto negatief zou zijn, gevolgd door een plafond van 130.000 per jaar.",
+      "src_hash": "76c6b0bbe9a3"
+    },
+    "sa.other.on.2": {
+      "text": "De federale partij zegt dat visumoverschrijders drie maanden zouden krijgen om te vertrekken, anders volgt een levenslang verbod, en dat migratie uit landen met reisadviezen voor terrorisme of andere extreme veiligheidsrisico's zou worden stopgezet. Zij zegt ook dat zij de uit belastinggeld gefinancierde juridische bijstand voor visumberoepen zou verminderen, terwijl universiteiten nog steeds meer dan 100.000 internationale studenten per jaar zouden kunnen inschrijven.",
+      "src_hash": "b48405a8a178"
+    },
+    "sa.other.on.3": {
+      "text": "Die föderale Partei sagt, sie würde das Flüchtlingsprogramm von 20.000 Plätzen pro Jahr auf 2.000 kürzen und das dauerhafte Visum für Elternteile abschaffen; migrantische Eltern würden stattdessen von Familien gesponsert oder kämen mit befristeten Besuchsvisa. Hanson behauptet, dadurch ließen sich dem Haushalt über 10 Jahre mehr als 140 Mrd. $ einsparen.",
+      "src_hash": "0329fa594c65"
+    },
+    "sa.other.grn.1": {
+      "text": "Die Grünen schlagen eine Steuer von 65 % auf Glücksspielautomaten mit einem auslaufenden Rückkauf der Lizenzen vor sowie die Streichung der Modernisierung des North Adelaide Golf Club im Wert von 50 Mio. $. Die Seite ist undatiert.",
+      "src_hash": "b755c4f047f5"
+    },
+    "sa.polls.1": {
+      "text": "DemosAU (3. bis 24. November 2026, 975 Wähler): Labor 33 %, One Nation 25 %, Liberale 20 %, Grüne 12 %. Zweikandidatenpräferenz, Labor gegen One Nation: 55 zu 45, zuvor 58 zu 42. Präferierter Premier: Malinauskas 43, Bernardi 20, Hurn 19.",
+      "src_hash": "2eb23f2bb4d5"
+    },
+    "sa.polls.2": {
+      "text": "DemosAU (5. bis 26. August 2026, 1.012 Wähler): Labor 37 %, One Nation 25 %, Liberale 17 %, Grüne 13 %. Zweikandidatenpräferenz, Labor gegen One Nation: 58 zu 42.",
+      "src_hash": "42cf8b4ffbf6"
+    },
+    "sa.polls.3": {
+      "text": "DemosAU voor InDaily (29 mei tot 15 juni 2026, 931 kiezers): Labor 35%, One Nation 26%, Liberal 18%, Greens 13%. Tweepartijenvoorkeur, Labor tegen One Nation: 56 tegen 44.",
+      "src_hash": "f78cde28193b"
+    },
+    "sa.polls.4": {
+      "text": "Zetels in het 47-zetelige House of Assembly: Labor 34, Liberal 5, One Nation 4, onafhankelijken 4, Greens 0. One Nation won bij de verkiezingen van 21 maart 2026 zijn eerste zetels in de Tweede Kamer van de deelstaat, en de deelstaatleider, Cory Bernardi, zit in de Legislative Council.",
+      "src_hash": "db27f3fa32b7"
+    }
+  }
+}

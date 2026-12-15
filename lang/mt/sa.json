@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Elezzjoni tal-Awstralja t'Isfel 2030: Tqabbil tal-Politika tal-Partiti",
+      "src_hash": "f22188eba449"
+    },
+    "sub": {
+      "text": "Laburisti, Liberali, One Nation, Greens. Dak li kull partit għamel jew ipproponi mill-elezzjoni ta' Marzu 2026 'l hawn, u dak li wiegħed qabel. Kull punt għandu sors innumerat; “ma nstabx” ifisser li s-sorsi mqrija ma semmewx dan. L-aħħar aġġornament: 15 ta' Diċembru 2026.",
+      "src_hash": "9b7cddeab951"
+    },
+    "notice": {
+      "text": "Il-Partit Laburista ilu jmexxi l-Awstralja t'Isfel mill-elezzjoni tal-21 ta' Marzu 2026. Id-dħul tiegħu huma deċiżjonijiet tal-gvern u miżuri tal-Baġit; id-dħul tal-partiti l-oħra huma proposti u jista' jinbidel qabel l-elezzjoni li jmiss. Ħafna mid-dħul tal-Liberali, tal-Greens u ta' One Nation huma wegħdiet ta' qabel l-elezzjoni, immarkati bħala mqallba qabel l-elezzjoni, għaliex ftit politika ta' wara l-elezzjoni setgħet tinstab.",
+      "src_hash": "f7f41f6dbb2c"
+    },
+    "cdLabel": {
+      "text": "Għadd lura għall-jum tal-votazzjoni, is-Sibt 16 ta' Marzu 2030 (8:00 a.m. ACDT, data assunta)",
+      "src_hash": "0430b40d938f"
+    },
+    "termLine": {
+      "text": "Terminu: 21 ta' Marzu 2026 sa 16 ta' Marzu 2030 (ipotizzat). {p}% minnu għadda.",
+      "src_hash": "3c582ac29751"
+    },
+    "polled": {
+      "text": "Il-jum tal-votazzjoni wasal jew għadda. Ara l-Kummissjoni Elettorali ta' South Australia għar-riżultati.",
+      "src_hash": "b01d65d1ca45"
+    },
+    "noteB": {
+      "text": "Iċ-ċifri tal-Baġit tal-Labor ġejjin mis-sommarju ta' InDaily, għaliex il-paġni tal-Prim Ministru u tat-Teżor ma kinux leġġibbli. Dikjarazzjonijiet dwar l-ispejjeż jew l-effetti jintweriet bħala pretensjoni ta' dak il-partit. Il-paġna tad-dħul tal-Greens m'għandhiex data. It-tliet stħarriġiet kollha huma minn stharrieġ wieħed, DemosAU, u juru lil Labor kontra One Nation bħala l-kompetizzjoni bi tnejn fuq il-preferenzi tal-votanti.",
+      "src_hash": "072cfb18cc64"
+    },
+    "pn_lab": {
+      "text": "SA Labor",
+      "src_hash": "a2c2e999c9c0"
+    },
+    "pn_lib": {
+      "text": "Il-Partit Liberali tal-SA",
+      "src_hash": "f396ab7b5a21"
+    },
+    "pn_grn": {
+      "text": "Il-Ħodor tal-SA",
+      "src_hash": "896e7ae417c1"
+    },
+    "pn_on": {
+      "text": "One Nation ta' Pauline Hanson (SA)",
+      "src_hash": "cdc2bb67db5e"
+    },
+    "pd_lab": {
+      "text": "Fil-gvern mit-21 ta' Marzu 2026. Prim Ministru Peter Malinauskas",
+      "src_hash": "8344be4ab505"
+    },
+    "pd_lib": {
+      "text": "Opożizzjoni. Mexxej: Ashton Hurn; viċi-mexxej: Josh Teague",
+      "src_hash": "578c8d3390a6"
+    },
+    "pd_grn": {
+      "text": "Ebda siġġu fil-House of Assembly. Robert Simms huwa deskritt bħala mexxej tal-SA Greens",
+      "src_hash": "cfc24e0e0ab2"
+    },
+    "pd_on": {
+      "text": "4 siġġijiet fil-House of Assembly. Mexxej statali: Cory Bernardi (fil-Legislative Council)",
+      "src_hash": "63c7eb578cdc"
+    },
+    "ctx": {
+      "text": "L-aħħar elezzjoni tal-Awstralja t'Isfel saret fil-21 ta' Marzu 2026{1}. L-Awstralja t'Isfel għandha termini fissi ta' erba' snin, bl-elezzjonijiet fit-tielet Sibt ta' Marzu, u għalhekk l-elezzjoni li jmiss hija mistennija fis-16 ta' Marzu 2030{2}. Dik id-data hija assunta, mhux imħabbra; ikkonfermaha fuq is-sit tal-Electoral Commission of South Australia.",
+      "src_hash": "e78f1a3f1636"
+    }
+  },
+  "bullets": {
+    "sa.energy.lab.1": {
+      "text": "L-impenji elettorali tal-Labor jinkludu li s-SA Water, proġetti tal-ilma industrijali inklużi l-Northern Water Project, u l-State Strategic Gas Reserve jitqiegħdu taħt SA Gas & Water Trust ġdid. Jinkludu wkoll ftehim fit-tul għall-provvista domestika tal-gass ma' Santos.",
+      "src_hash": "8beb6b1f37d8"
+    },
+    "sa.energy.lib.1": {
+      "text": "Il-Liberali ta' SA iwiegħdu $40 miljun għal żewġ programmi tal-enerġija solari. Wieħed huwa fond ta' $20 miljun għal sidien li joffru għotja ta' $2,000 flimkien ma' self mingħajr imgħax ta' $2,000 għal proprjetajiet ta' kiri; l-ieħor huwa $20 miljun għal negozji żgħar, b'aċċess għal sa $50,000 għal solar fuq is-saqaf u batteriji.",
+      "src_hash": "bae2ede30fd0"
+    },
+    "sa.energy.lib.2": {
+      "text": "Il-Liberali ta' SA iwiegħdu li jiggarantixxu stazzjon ġdid tal-enerġija li taħdem bil-gass naturali u li jiżguraw it-tħaddim kontinwu ta' Torrens Island Power Station B. Il-mexxej Ashton Hurn qal li gvern Liberali \"jiżgura l-ġenerazzjoni tal-enerġija bil-gass għall-futur\".",
+      "src_hash": "2f45eb2b8ac5"
+    },
+    "sa.energy.lib.3": {
+      "text": "Il-Liberali ta' SA iwiegħdu wkoll li jerġa' jdaħħal l-Home Battery Scheme. Ashton Hurn issuġġeriet li l-partit se jabbanduna l-mira tal-istat ta' 100 fil-mija enerġija rinnovabbli netta sal-2027, li ġiet stabbilita l-ewwel darba taħt il-gvern Liberali ta' Marshall fl-2019.",
+      "src_hash": "d2c6b4000eb2"
+    },
+    "sa.energy.on.1": {
+      "text": "Il-politika federali dwar il-gass ta' One Nation, imħabbra minn Hanson, toffri tnaqqis ta' 30 fil-mija fit-taxxa għall-esplorazzjoni, b'Opzjoni tal-Commonwealth biex tixtri stedina ta' 30 fil-mija f'proġetti ġodda. Il-pjan jissostitwixxi t-Taxxa fuq ir-Rent tar-Riżorsi tal-Petroleum għall-proġetti ġodda b'royalty fissa fuq il-produzzjoni, filwaqt li l-proġetti eżistenti jibqgħu taħt is-skema attwali.",
+      "src_hash": "534675ba9c4e"
+    },
+    "sa.energy.grn.1": {
+      "text": "Qabel l-elezzjoni (Novembru 2025), il-Green ippropongew li jiġu pprojbiti konnessjonijiet ġodda tal-gass għad-djar u li net zero jiġi stabbilit b'liġi għall-2035, f'pjan dwar il-klima, l-enerġija u l-ambjent ta' $382 miljun, sostnut finanzjarjament matul erba' snin.",
+      "src_hash": "e8dc02be0c14"
+    },
+    "sa.housing.lab.1": {
+      "text": "Labour jgħid li joħloq fond biex jixtri sa $500 miljun art għad-djar, immexxi minn Renewal SA. L-art tkun ippjanata fuq livell ta' master plan u tinbiegħ lis-settur privat bil-kundizzjoni li jibnu, u l-introjtu mill-bejgħ jerġa' jiġi investit fil-fond. Labour jgħid ukoll li jiggarantixxi sa $500 miljun għall-kostruzzjoni ta' appartamenti.",
+      "src_hash": "a2eaeed2af64"
+    },
+    "sa.housing.lab.2": {
+      "text": "Labour jipproponi li jitneħħa l-stamp duty għal persuni ta' 60 sena jew aktar li jbiegħu d-dar eżistenti tagħhom u jixtru dar ġdida jew dar off-the-plan li tiswa sa $2 miljun u li hija iżgħar minn dik attwali tagħhom. Labour jgħid li dan jiffranka madwar $103,000 fuq dar ta' $2 miljun u jiswa $70 miljun matul l-istimi futuri.",
+      "src_hash": "cb9bb6eb289b"
+    },
+    "sa.housing.lab.3": {
+      "text": "Il-Labour wiegħed li jibni 13,500 dar ġdida kull sena jekk jerġa' jiġi elett. Jipproponi wkoll Ktieb tal-Mudelli tad-Djar, b'disinji approvati minn qabel, u żviluppi b'għoli baxx sa medju li jikkonformaw mal-liġi jirċievu \"approvazzjoni tal-ippjanar kważi istantanja\".",
+      "src_hash": "617b30fa85e8"
+    },
+    "sa.housing.lib.1": {
+      "text": "Il-Liberali ta' SA jgħidu li jħassru t-taxxa tal-bolli għal kull min jixtri l-ewwel dar, kemm jekk dar ġdida kif ukoll jekk dar eżistenti, b'valur taħt $1 miljun.",
+      "src_hash": "936a3ae82387"
+    },
+    "sa.housing.lib.2": {
+      "text": "Il-Liberali ta' SA jipproponu konċessjoni waħda ta' taxxa tal-bolli ta' $15,000 għal Awstraljani tan-Nofsinhar ta' aktar minn 55 sena li jimmudaw f'dar iżgħar b'valur taħt $1.2 miljun. Il-mexxej Ashton Hurn qal li dan iwassal għal spiża ta' $46 miljun fuq erba' snin.",
+      "src_hash": "f9ccd3d78f3b"
+    },
+    "sa.housing.on.1": {
+      "text": "Il-proposta dwar id-djar ta' One Nation ma tinkludix iż-żieda fl-istokk tad-djar pubbliċi. Il-partit jgħid li jaħdem ma' organizzazzjonijiet privati u komunitarji, u li jżid inċentivi għall-kummerċ biex jiżdied l-għadd ta' ħaddiema tal-kummerċ u b'hekk tiżdied il-provvista tad-djar.",
+      "src_hash": "998596bd1590"
+    },
+    "sa.housing.on.2": {
+      "text": "Taħt il-pjattaforma federali ta' One Nation, ċittadini barranin li jgħixu barra mill-pajjiż u detenturi ta' viża temporanja jkollhom sentejn biex ibigħu l-proprjetà tagħhom lil Awstraljan. Pauline Hanson tgħid li l-partit ukoll iwaqqaf lill-istudenti internazzjonali, lir-residenti mhux permanenti u lil ċittadini mhux Awstraljani milli jixtru proprjetà futura, u li r-residenti permanenti ma jiġux affettwati.",
+      "src_hash": "e72667b147c9"
+    },
+    "sa.housing.grn.1": {
+      "text": "Fid-29 ta' Mejju 2026 il-Greens talbu iffriżar tal-kera għal 12-il xahar u aktar minn 20,000 dar ġdida.",
+      "src_hash": "4b96bfd2eaa8"
+    },
+    "sa.housing.grn.2": {
+      "text": "Qabel l-elezzjoni, il-Greens ippropongew 20,000 dar pubblika fuq perjodu ta' erba' snin.",
+      "src_hash": "6fffff88aa19"
+    },
+    "sa.transport.lab.1": {
+      "text": "Il-Ministru għat-Trasport u l-Infrastruttura Joe Szakacs qal li l-programm jimmira l-isfidi li 68 kunsill qed iħabbtu wiċċhom magħhom fil-ġestjoni ta' kważi 19,000 kilometru ta' toroq b'wiċċ sod.",
+      "src_hash": "8cf9426e0153"
+    },
+    "sa.transport.lib.1": {
+      "text": "Il-Liberali ta' South Australia jipproponu tariffa fissa ta' 50 ċenteżmu għall-passaġġ fuq it-trasport pubbliku metropolitan kollu u fuq is-servizzi tal-karozzi tal-linja reġjonali. Huma jgħidu li dan jiswa $240 miljun lill-kontribwenti fuq erba' snin.",
+      "src_hash": "4c58b361751a"
+    },
+    "sa.transport.lib.2": {
+      "text": "Il-Liberali jwegħdu $211 miljun għal Greater Adelaide Freight Bypass, inkluż bypass għall-belt ta' Truro u duplikazzjoni tal-Pont ta' Swanport, u $1 biljun fuq erba' snin għall-manutenzjoni tat-toroq. Il-bypass mistenni jiswa $1.05 biljun u jiddependi fuq il-gvern federali li jħallas 80 fil-mija, b'$525 miljun impenjati s'issa.",
+      "src_hash": "f4441890667d"
+    },
+    "sa.transport.on.1": {
+      "text": "Is-sorsi ma jagħtu l-ebda politika ta' trasport ta' One Nation għal South Australia. Il-mexxejja tal-partit federali, Pauline Hanson, appoġġjat it-tlestija tal-Inland Rail u mbagħad l-estensjoni tiegħu sa Gladstone, fit-tweġiba tagħha għall-baġit federali ta' Mejju.",
+      "src_hash": "51a57f8cda23"
+    },
+    "sa.transport.grn.1": {
+      "text": "Fid-29 ta' Mejju 2026, il-Greens talbu trasport pubbliku bla ħlas.",
+      "src_hash": "94b82492dc07"
+    },
+    "sa.transport.grn.2": {
+      "text": "Qabel l-elezzjoni, il-Greens ippropona tariffi ta' 50 ċenteżmu fuq it-trasport pubbliku kollu u $12 biljun għal 100 km ta' linji ġodda tat-tram.",
+      "src_hash": "f0d7791e42b2"
+    },
+    "sa.budget.lab.1": {
+      "text": "Baġit 2026-27 (4 ta' Ġunju 2026): surplus operattiv previst għal $189 miljun din is-sena, imbagħad $285 miljun, $348 miljun u $327 miljun. Id-dejn nett previst li jilħaq $53.6 biljun sal-2030.",
+      "src_hash": "15dc9a7c8a62"
+    },
+    "sa.budget.lib.1": {
+      "text": "Fis-16 ta' Ġunju 2026 Hurn qalet li 27 minn 28 dipartiment spiċċaw bi spiża akbar mill-baġit, b'kollox $1.3 biljun. Ippropponiet Public Finance Transparency Bill 2026, it-tnaqqis ta' 4,000 impjieg fl-uffiċċju ta' wara, u t-tlugħ tal-limitu tat-taxxa fuq il-pagi minn $1.5 miljun għal $2.1 miljun.",
+      "src_hash": "916c1d42c63e"
+    },
+    "sa.budget.on.1": {
+      "text": "Is-sorsi ma jagħtu l-ebda politika ta' baġit għal One Nation South Australia. Il-partit federali jgħid li jneħħi l-GST fuq materjali tal-bini għal djar sa $1 miljun għal ħames snin, u jneħħi l-GST mill-assigurazzjoni.",
+      "src_hash": "59e7107de378"
+    },
+    "sa.budget.on.2": {
+      "text": "Il-partit federali qal li jintroduċi splitting tad-dħul għall-familji b'tfal dipendenti. Hanson jistma li dan jista' jagħmel lil xi familji b'dħul wieħed aħjar bi kważi $9,500 fis-sena.",
+      "src_hash": "fdc556550ce4"
+    },
+    "sa.budget.on.3": {
+      "text": "Il-partit federali qal li joħroġ mill-Ftehim ta' Pariġi u jneħħi d-Dipartiment tat-Bidla fil-Klima, li jgħid li jiffranka $30 biljun. Qal ukoll li politika ġdida dwar il-gass tista' tagħti lill-gvern sehem fi proġetti domestiċi, bil-profitti jintużaw biex jitnaqqas id-dejn tal-gvern.",
+      "src_hash": "4977cb8f29fc"
+    },
+    "sa.budget.grn.1": {
+      "text": "Il-pjan tad-dħul tal-Greens jistma $13.786 biljun fuq erba' snin, inklużi royalties tal-minerali f'20% (minn 3.5% għal 5%), royalties taż-żejt f'25% (minn 10%) u taxxa kbira fuq il-banek ta' 0.1% kull kwart. Il-paġna m'għandhiex data u tuża d-data tal-Baġit 2025-26.",
+      "src_hash": "580f97f3f14a"
+    },
+    "sa.services.lab.1": {
+      "text": "L-impenji elettorali tal-Labour ta' SA jinkludu skema ta' self mingħajr imgħax ta' $250 miljun għall-kura tal-anzjani biex jappoġġja 650 sodda ġodda għall-kura tal-anzjani. Jinkludu wkoll unitajiet ta' evalwazzjoni tas-saħħa mentali ħdejn id-dipartimenti ta' emerġenza tal-isptarijiet Royal Adelaide, Lyell McEwin u Noarlunga, u farmaċiji miftuħa 24/7 f'tliet żoni metropolitani ($13.2 miljun).",
+      "src_hash": "aa802bf474b8"
+    },
+    "sa.services.lab.2": {
+      "text": "L-impenji tal-Partit Laburista fl-edukazzjoni jinkludu $148 miljun biex jitneħħew il-ħlasijiet tal-iskola pubblika, $45.5 miljun biex kull tifel jew tifla fl-iskola primarja pubblika jkollhom aċċess għal Outside of School Hours Care, u $210 miljun biex jittejbu l-classrooms u l-bini matul erba' snin.",
+      "src_hash": "e484ff43a228"
+    },
+    "sa.services.lib.1": {
+      "text": "Il-Liberali ta' SA jipproponu sptar ta' $350 miljun fil-Barossa Valley u li s-sit tal-Women's and Children's Hospital jibqa' bħala precint tas-saħħa. Jipproponu wkoll li l-GPs jiġu eżentati mit-taxxa fuq il-pagi.",
+      "src_hash": "7a7724a7128b"
+    },
+    "sa.services.lib.2": {
+      "text": "Il-Liberali jipproponu $162 miljun għat-taħriġ ta' infermiera u qwiebel, u għal ħlasijiet biex jibqgħu ma' SA Health jew jerġgħu jingħaqdu miegħu, jew biex jirrilokaw f'SA. Jipproponu wkoll $37 miljun biex jogħlew ir-rata tal-akkomodazzjoni tal-Patient Assistance Transport Scheme minn $44 għal $110.",
+      "src_hash": "1655a9d9f42b"
+    },
+    "sa.services.lib.3": {
+      "text": "Il-Liberali jipproponu $240 miljun biex ir-ratal-ħlas regolari tal-Adelaide Metro jitnaqqas għal 50 cents, u $120 miljun għal manutenzjoni bażika u infrastruttura fl-iskejjel governattivi. Jipproponu wkoll Fond ta' $40 miljun imsejjaħ Breaking the Cycle Fund għall-appoġġ u r-riabilitazzjoni taż-żgħażagħ f'riskju għoli.",
+      "src_hash": "c6fd0c7c22d8"
+    },
+    "sa.services.on.1": {
+      "text": "Il-partit One Nation, fil-livell federali, wiegħed li se jirtira lill-Awstralja mill-Organizzazzjoni Dinjija tas-Saħħa u li se jħassar l-Amministrazzjoni tal-Oġġetti Terapewtiċi, filwaqt li jgħaddi \"il-funzjonijiet essenzjali\" tagħha lill-dipartiment tas-saħħa. Huwa ppropona wkoll li jiżdied ID bi stampa fuq il-karti tal-Medicare.",
+      "src_hash": "bea742b77ca1"
+    },
+    "sa.services.on.2": {
+      "text": "One Nation jipproponi royal commission dwar kif il-gvernijiet Awstraljani ġestew il-COVID-19 u jopponi l-obbligi tal-vaċċin kontra l-COVID-19. Jipproponi wkoll li jirtira l-liġi dwar l-abort fil-livell statali, inkluż limitu gestazzjonali aktar baxx u konsulenza għan-nisa li qed jikkunsidraw l-abort.",
+      "src_hash": "e83025596635"
+    },
+    "sa.services.grn.1": {
+      "text": "Qabel l-elezzjoni, il-Greens ipproponew 50 klinika tas-saħħa lokali b'xejn, ambulanza b'xejn għal detenturi ta' pensjoni u ta' konċessjonijiet, iffinanzjar sħiħ tal-iskejjel statali sal-2029, u implimentazzjoni tar-rakkomandazzjonijiet tal-Royal Commission dwar il-vjolenza domestika, familjari u sesswali.",
+      "src_hash": "bf111c7ebb5e"
+    },
+    "sa.other.lab.1": {
+      "text": "Il-Baġit jinkludi $45.5 miljun fuq erba' snin għal Out of School Hours Care f'68 skola primarja (2,300 post).",
+      "src_hash": "3d8d27193982"
+    },
+    "sa.other.lib.1": {
+      "text": "Il-Koalizzjoni federali tgħid li ħadmet mal-Uffiċċju Parlamentari tal-Baġit u tistma li l-pakkett tagħha dwar l-immigrazzjoni jkollu impatt baġitarju pożittiv żgħir ta' madwar $260 million matul erba' snin.",
+      "src_hash": "135b5f0aac2e"
+    },
+    "sa.other.lib.2": {
+      "text": "Is-senatur Liberali tal-Awstralja tan-Nofsinhar, Andrew McLachlan, ikkritika t-ton tal-approċċ tal-mexxej federali dwar l-immigrazzjoni, u qal li t-terminu \"mass migration\" huwa \"mhux aċċettabbli\". Qal ukoll li li jiġu mċaħħda r-residenti permanenti mill-welfare joħloq \"żewġ tipi ta' membri fil-komunità\", filwaqt li qabel li l-livelli tal-immigrazzjoni għandhom bżonn diskussjoni.",
+      "src_hash": "2da8da514f50"
+    },
+    "sa.other.on.1": {
+      "text": "One Nation federali (is-sorsi ma jagħtu l-ebda politika speċifika għall-Awstralja tan-Nofsinhar dwar dan) tgħid li tnaqqas il-popolazzjoni ta' migranti temporanji b'aktar minn 750,000 matul tliet snin, primarjament detenturi ta' viża temporanja u persuni mhux ċittadini li jibqgħu wara li tiskadi l-viża tagħhom. Tgħid li l-migrazzjoni netta minn barra l-pajjiż tkun negattiva netta matul dawk is-snin, segwita minn limitu ta' 130,000 kull sena.",
+      "src_hash": "76c6b0bbe9a3"
+    },
+    "sa.other.on.2": {
+      "text": "Il-partit federali jgħid li dawk li jibqgħu wara li tiskadi l-viża tagħhom ikollhom tliet xhur biex jitilqu jew jiffaċċjaw projbizzjoni għal ħajja, u l-migrazzjoni minn pajjiżi b'twissijiet ta' vjaġġ għat-terroriżmu jew riskji oħra estremi tas-sigurtà tiġi sospiża. Qal ukoll li jnaqqas l-għajnuna legali mħallsa mit-taxxa għall-appelli tal-viża, filwaqt li l-universitajiet xorta jkunu jistgħu jirreġistraw aktar minn 100,000 student internazzjonali kull sena.",
+      "src_hash": "b48405a8a178"
+    },
+    "sa.other.on.3": {
+      "text": "Il-partit federali jgħid li jkun inaqqas il-programm tar-refuġjati minn 20,000 post fis-sena għal 2,000 u jneħħi l-programm tal-viża permanenti għall-ġenituri, filwaqt li l-ġenituri migranti jkunu sponsorjati minn familji jew jiġu bi viżi temporanji. Hanson tallega li dan jiffranka lill-baġit aktar minn $140bn fuq 10 snin.",
+      "src_hash": "0329fa594c65"
+    },
+    "sa.other.grn.1": {
+      "text": "Il-Greens jipproponu taxxa ta' 65% fuq il-magni tal-logħob b'eliminazzjoni gradwali tax-xiri tal-liċenzji, u jikkanċellaw l-iżvilupp mill-ġdid ta' $50 miljun tal-Klabb tal-Golf ta' North Adelaide. Il-paġna ma fihiex data.",
+      "src_hash": "b755c4f047f5"
+    },
+    "sa.polls.1": {
+      "text": "DemosAU (3 sa 24 ta' Novembru 2026, 975 votant): Labor 33%, One Nation 25%, Liberal 20%, Greens 12%. Preferenza bejn tnejn, Labor kontra One Nation: 55 għal 45, minn 58 għal 42. Prim ministru preferut: Malinauskas 43, Bernardi 20, Hurn 19.",
+      "src_hash": "2eb23f2bb4d5"
+    },
+    "sa.polls.2": {
+      "text": "DemosAU (5 sa 26 ta' Awwissu 2026, 1,012 votant): Labor 37%, One Nation 25%, Liberal 17%, Greens 13%. Preferenza bejn tnejn, Labor kontra One Nation: 58 għal 42.",
+      "src_hash": "42cf8b4ffbf6"
+    },
+    "sa.polls.3": {
+      "text": "DemosAU għal InDaily (mill-29 ta' Mejju sat-15 ta' Ġunju 2026, 931 votant): Labor 35%, One Nation 26%, Liberal 18%, Greens 13%. Preferenza f'żewġ partiti, Labor kontra One Nation: 56 għal 44.",
+      "src_hash": "f78cde28193b"
+    },
+    "sa.polls.4": {
+      "text": "Siġġijiet fil-House of Assembly ta' 47 siġġu: Labor 34, Liberal 5, One Nation 4, indipendenti 4, Greens 0. One Nation rebħet l-ewwel siġġijiet tal-kamra baxxa fl-elezzjoni tal-21 ta' Marzu 2026, u l-mexxej tagħha fl-istat, Cory Bernardi, joqgħod fil-Legislative Council.",
+      "src_hash": "db27f3fa32b7"
+    }
+  }
+}

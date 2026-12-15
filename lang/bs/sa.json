@@ -1,0 +1,246 @@
+{
+  "strings": {
+    "title": {
+      "text": "Izbori u Južnoj Australiji 2030: poređenje politika stranaka",
+      "src_hash": "f22188eba449"
+    },
+    "sub": {
+      "text": "Laburisti, Liberali, One Nation, Zeleni. Šta je svaka stranka uradila ili predložila od izbora u martu 2026. i šta je obećala prije toga. Svaka tačka ima numerirani izvor; „nije pronađeno“ znači da pročitani izvori to nisu navodili. Posljednje ažuriranje: 15. decembar 2026.",
+      "src_hash": "9b7cddeab951"
+    },
+    "notice": {
+      "text": "Laburisti vladaju Južnom Australijom od izbora 21. marta 2026. Njihovi unosi su vladine odluke i mjere budžeta; unosi ostalih stranaka su prijedlozi i mogu se promijeniti prije sljedećih izbora. Mnogi unosi Liberala, Zelenih i One Nation-a su predizborna obećanja, označena kao izrečena prije izbora, jer je pronađeno malo postizborne politike.",
+      "src_hash": "f7f41f6dbb2c"
+    },
+    "cdLabel": {
+      "text": "Odbrojavanje do dana glasanja, subota 16. mart 2030. (8:00 ACDT, pretpostavljeni datum)",
+      "src_hash": "0430b40d938f"
+    },
+    "termLine": {
+      "text": "Mandat: 21. mart 2026. do 16. mart 2030. (pretpostavljeno). Proteklo {p}%.",
+      "src_hash": "3c582ac29751"
+    },
+    "polled": {
+      "text": "Dan izbora je nastupio ili je prošao. Rezultate provjerite na stranici Izborne komisije Južne Australije.",
+      "src_hash": "b01d65d1ca45"
+    },
+    "noteB": {
+      "text": "Budžetske brojke Laburista preuzete su iz sažetka lista InDaily, jer stranice premijera i Trezora nisu bile čitljive. Tvrdnje o troškovima ili efektima prikazane su kao tvrdnje te stranke. Stranica Zelenih o prihodima nije datirana. Sve tri ankete potiču od jedne agencije, DemosAU, i pokazuju Laburiste protiv One Nation kao dvostranu takmičarsku utrku prema preferencijama.",
+      "src_hash": "072cfb18cc64"
+    },
+    "pn_lab": {
+      "text": "SA Labor",
+      "src_hash": "a2c2e999c9c0"
+    },
+    "pn_lib": {
+      "text": "Liberalna stranka SA",
+      "src_hash": "f396ab7b5a21"
+    },
+    "pn_grn": {
+      "text": "Zeleni SA",
+      "src_hash": "896e7ae417c1"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (SA)",
+      "src_hash": "cdc2bb67db5e"
+    },
+    "pd_lab": {
+      "text": "Na vlasti od 21. marta 2026. Premijer Peter Malinauskas",
+      "src_hash": "8344be4ab505"
+    },
+    "pd_lib": {
+      "text": "Opozicija. Lider Ashton Hurn; zamjenik Josh Teague",
+      "src_hash": "578c8d3390a6"
+    },
+    "pd_grn": {
+      "text": "Nema mjesta u Zastupničkom domu. Robert Simms se navodi kao lider SA Greens",
+      "src_hash": "cfc24e0e0ab2"
+    },
+    "pd_on": {
+      "text": "4 mjesta u Zastupničkom domu. Državni lider Cory Bernardi (Zakonodavni savjet)",
+      "src_hash": "63c7eb578cdc"
+    },
+    "ctx": {
+      "text": "Posljednji izbori u Južnoj Australiji održani su 21. marta 2026.{1} Južna Australija ima fiksne četverogodišnje mandate, a izbori se održavaju treće subote u martu, pa se sljedeći očekuje 16. marta 2030.{2} Taj datum je pretpostavljen, a ne objavljen; potvrdite ga na stranici Izborne komisije Južne Australije.",
+      "src_hash": "e78f1a3f1636"
+    }
+  },
+  "bullets": {
+    "sa.energy.lab.1": {
+      "text": "Laburističke izborne obaveze uključuju stavljanje SA Watera, industrijskih vodnih projekata, uključujući Northern Water Project, i Državne strateške rezerve plina pod novi SA Gas & Water Trust. Također uključuju dugoročni sporazum o domaćoj opskrbi plinom sa Santosom.",
+      "src_hash": "8beb6b1f37d8"
+    },
+    "sa.energy.lib.1": {
+      "text": "SA liberalci obećavaju 40 miliona dolara za dva solarna programa. Jedan je fond od 20 miliona dolara za vlasnike nekretnina koji nude bespovratnu potporu od 2.000 dolara i beskamatni zajam od 2.000 dolara za iznajmljene nekretnine; drugi je 20 miliona dolara za mala preduzeća, uz pristup do 50.000 dolara za solarne panele na krovu i baterije.",
+      "src_hash": "bae2ede30fd0"
+    },
+    "sa.energy.lib.2": {
+      "text": "SA liberalci obećavaju garantovati izgradnju nove elektrane na prirodni plin i osigurati kontinuirani rad Torrens Island Power Station B. Lider Ashton Hurn rekao je da bi liberalna vlada \"osigurala proizvodnju električne energije iz plina za budućnost\".",
+      "src_hash": "2f45eb2b8ac5"
+    },
+    "sa.energy.lib.3": {
+      "text": "SA liberalci također obećavaju ponovno uspostaviti Shemu za kućne baterije. Ashton Hurn je sugerirao da će stranka napustiti cilj države od 100 posto obnovljivih izvora do 2027. godine, koji je prvi put postavila liberalna vlada Marshalla 2019. godine.",
+      "src_hash": "d2c6b4000eb2"
+    },
+    "sa.energy.on.1": {
+      "text": "Federalna politika stranke One Nation za gas, koju je najavila Hanson, nudi poreznu olakšicu od 30 posto za istraživanje u zamjenu za opciju Commonwealtha da kupi udio od 30 posto u novim projektima. Zamijenila bi Porez na rentu za naftne resurse (Petroleum Resource Rent Tax) za nove projekte jedinstvenom royalty naknadom na proizvodnju, dok bi postojeći projekti ostali pod trenutnom shemom.",
+      "src_hash": "534675ba9c4e"
+    },
+    "sa.energy.grn.1": {
+      "text": "Prije izbora (novembar 2025), Zeleni su predložili zabranu novih priključaka plina u domaćinstva i zakonsko utvrđivanje neto nule do 2035, u okviru plana za klimu, energiju i okoliš vrijednog 382 miliona dolara, procijenjenog za četiri godine.",
+      "src_hash": "e8dc02be0c14"
+    },
+    "sa.housing.lab.1": {
+      "text": "Laburisti kažu da bi osnovali fond za kupovinu zemljišta za stanogradnju vrijednog do 500 miliona dolara, kojim bi upravljala Renewal SA. Zemljište bi bilo planski uređeno i prodavano privatnom sektoru uz uslov da na njemu gradi, a prihodi od prodaje bi se reinvestirali u fond. Laburisti također kažu da bi osigurali finansiranje izgradnje stanova u zgradama do 500 miliona dolara.",
+      "src_hash": "a2eaeed2af64"
+    },
+    "sa.housing.lab.2": {
+      "text": "Laburisti predlažu ukidanje poreza na prenos nekretnina (stamp duty) za osobe starije od 60 godina koje prodaju postojeći dom i kupuju novi ili stan u izgradnji vrijednosti do 2 miliona dolara, koji je manji od njihovog sadašnjeg. Laburisti kažu da bi to uštedjelo oko 103.000 dolara na domu vrijednom 2 miliona dolara, a koštalo bi 70 miliona dolara u okviru projekcija za naredne godine (forward estimates).",
+      "src_hash": "cb9bb6eb289b"
+    },
+    "sa.housing.lab.3": {
+      "text": "Laburisti su obećali da će, ako budu ponovo izabrani, graditi 13.500 novih stambenih jedinica godišnje. Predlažu i Housing Pattern Book, katalog unaprijed odobrenih projekata, pri čemu bi usklađeni stambeni objekti niske do srednje visine dobili „gotovo trenutno odobrenje planiranja“.",
+      "src_hash": "617b30fa85e8"
+    },
+    "sa.housing.lib.1": {
+      "text": "Liberali Južne Australije kažu da bi ukinuli gerbovnu taksu za sve kupce prve nekretnine koji kupuju novi ili postojeći dom vrijedan manje od 1 milion dolara.",
+      "src_hash": "936a3ae82387"
+    },
+    "sa.housing.lib.2": {
+      "text": "Liberali Južne Australije predlažu jednokratnu olakšicu na gerbovnu taksu od 15.000 dolara za stanovnike Južne Australije starije od 55 godina koji se presele u manji dom vrijedan manje od 1,2 miliona dolara. Lider Ashton Hurn je rekao da bi to koštalo 46 miliona dolara tokom četiri godine.",
+      "src_hash": "f9ccd3d78f3b"
+    },
+    "sa.housing.on.1": {
+      "text": "Prijedlog One Nation stranke o stanovanju ne uključuje povećanje fonda javnih stanova. Stranka kaže da bi sarađivala s privatnim i zajedničkim organizacijama te da bi uvela podsticaje za zanatlije kako bi se povećao broj radnika u građevinarstvu i tako povećala ponuda stanova.",
+      "src_hash": "998596bd1590"
+    },
+    "sa.housing.on.2": {
+      "text": "Prema federalnoj platformi One Nation, strani državljani koji borave u inostranstvu i nosioci privremenih viza imali bi dvije godine da prodaju svoju imovinu Australijancu. Pauline Hanson kaže da bi stranka također zabranila međunarodnim studentima, nerezidentima i nedržavljanima Australije da kupuju buduću imovinu, te da stalni rezidenti ne bi bili pogođeni.",
+      "src_hash": "e72667b147c9"
+    },
+    "sa.housing.grn.1": {
+      "text": "Dana 29. maja 2026. Zeleni su pozvali na zamrzavanje najamnina na 12 mjeseci i na više od 20.000 novih domova.",
+      "src_hash": "4b96bfd2eaa8"
+    },
+    "sa.housing.grn.2": {
+      "text": "Prije izbora Zeleni su predložili 20.000 javnih domova u periodu od četiri godine.",
+      "src_hash": "6fffff88aa19"
+    },
+    "sa.transport.lab.1": {
+      "text": "Ministar za transport i infrastrukturu Joe Szakacs rekao je da program cilja na izazove s kojima se 68 općina suočava u upravljanju skoro 19.000 kilometara asfaltiranih puteva.",
+      "src_hash": "8cf9426e0153"
+    },
+    "sa.transport.lib.1": {
+      "text": "Liberali Južne Australije predlažu jedinstvenu tarifu od 50 centi za sav javni gradski prijevoz i regionalne autobusne usluge. Kažu da bi to koštalo poreske obveznike 240 miliona dolara tokom četiri godine.",
+      "src_hash": "4c58b361751a"
+    },
+    "sa.transport.lib.2": {
+      "text": "Liberali obećavaju 211 miliona dolara za Greater Adelaide Freight Bypass, uključujući obilaznicu naselja Truro i udvostručenje mosta Swanport, te 1 milijardu dolara tokom četiri godine za održavanje cesta. Očekuje se da će obilaznica koštati 1,05 milijardi dolara i zavisi od toga da savezna vlada plati 80 posto, pri čemu je do sada obezbijeđeno 525 miliona dolara.",
+      "src_hash": "f4441890667d"
+    },
+    "sa.transport.grn.1": {
+      "text": "Dana 29. maja 2026. Zeleni su zatražili besplatan javni prijevoz.",
+      "src_hash": "94b82492dc07"
+    },
+    "sa.transport.grn.2": {
+      "text": "Prije izbora Zeleni su predložili cijene karata od 50 centi za sav javni prijevoz i 12 milijardi dolara za 100 km novih tramvajskih linija.",
+      "src_hash": "f0d7791e42b2"
+    },
+    "sa.budget.lab.1": {
+      "text": "Budžet 2026–27 (4. juna 2026): prognozirani operativni suficit iznosi 189 miliona dolara ove godine, zatim 285 miliona, 348 miliona i 327 miliona dolara. Neto dug se projicira na 53,6 milijardi dolara do 2030.",
+      "src_hash": "15dc9a7c8a62"
+    },
+    "sa.budget.lib.1": {
+      "text": "Hurn je 16. juna 2026. rekla da je 27 od 28 resora premašilo budžet, ukupno za 1,3 milijarde dolara. Predložila je Public Finance Transparency Bill 2026, ukidanje 4.000 radnih mjesta u pozadinskim službama i podizanje praga za porez na platni spisak sa 1,5 miliona na 2,1 milion dolara.",
+      "src_hash": "916c1d42c63e"
+    },
+    "sa.budget.on.1": {
+      "text": "Izvori ne navode budžetsku politiku stranke One Nation Južna Australija. Savezna stranka kaže da bi ukinula GST na građevinski materijal za kuće vrijedne do 1 milion dolara na pet godina i ukinula GST na osiguranje.",
+      "src_hash": "59e7107de378"
+    },
+    "sa.budget.on.2": {
+      "text": "Federalna stranka kaže da bi uvela podjelu dohotka za porodice s djecom na izdržavanju. Hanson procjenjuje da bi to neke porodice s jednim primanjem mogla učiniti boljim za oko 9.500 dolara godišnje.",
+      "src_hash": "fdc556550ce4"
+    },
+    "sa.budget.on.3": {
+      "text": "Federalna stranka kaže da bi izašla iz Pariškog sporazuma i ukinula Odjel za klimatske promjene, što bi, prema njenim riječima, uštedjelo 30 milijardi dolara. Također kaže da bi nova politika za gas mogla dati vladi udio u domaćim projektima, a prihodi bi se koristili za otplatu državnog duga.",
+      "src_hash": "4977cb8f29fc"
+    },
+    "sa.budget.grn.1": {
+      "text": "Prijedlog prihoda Zelenih procjenjuje 13,786 milijardi dolara u četiri godine, uključujući naknade za minerale (royalties) od 20% (sa 3,5% na 5%), naknade za naftu od 25% (sa 10%) i veliku bankarsku taksu od 0,1% kvartalno. Stranica nije datirana i koristi podatke budžeta za 2025–26.",
+      "src_hash": "580f97f3f14a"
+    },
+    "sa.services.lab.2": {
+      "text": "Obrazovne obaveze Laburista uključuju 148 miliona dolara za ukidanje školarina u javnim školama, 45,5 miliona dolara da svako dijete u javnoj osnovnoj školi ima pristup brigu izvan školskog vremena (Outside of School Hours Care), te 210 miliona dolara za nadogradnju učionica i zgrada tokom četiri godine.",
+      "src_hash": "e484ff43a228"
+    },
+    "sa.services.lib.1": {
+      "text": "Liberali Južne Australije predlažu bolnicu vrijednu 350 miliona dolara u dolini Barosa i zadržavanje lokacije Bolnice za žene i djecu kao zdravstvenog kompleksa. Također predlažu oslobađanje opštih ljekara od poreza na platni spisak.",
+      "src_hash": "7a7724a7128b"
+    },
+    "sa.services.lib.2": {
+      "text": "Liberali predlažu 162 miliona dolara za obuku medicinskih sestara i babica te za isplate onima koji ostanu u SA Healthu ili se vrate u njega, odnosno presele u Južnu Australiju. Također predlažu 37 miliona dolara za povećanje smještajne naknade Programa prijevoza pacijenata (Patient Assistance Transport Scheme) sa 44 na 110 dolara.",
+      "src_hash": "1655a9d9f42b"
+    },
+    "sa.services.lib.3": {
+      "text": "Liberali predlažu 240 miliona dolara za smanjenje redovnih cijena karata Adelaide Metroa na 50 centi, te 120 miliona dolara za osnovno održavanje i infrastrukturu u državnim školama. Također predlažu Fond Prekini ciklus vrijedan 40 miliona dolara za podršku i rehabilitaciju mladih visokog rizika.",
+      "src_hash": "c6fd0c7c22d8"
+    },
+    "sa.services.on.1": {
+      "text": "Savezna stranka One Nation obećala je da će Australiju povući iz Svjetske zdravstvene organizacije i ukinuti Upravu za terapeutska dobra (Therapeutic Goods Administration), a njene „osnovne funkcije” prenijeti u ministarstvo zdravlja. Također je predložila dodavanje fotografije na kartice Medicare.",
+      "src_hash": "bea742b77ca1"
+    },
+    "sa.services.on.2": {
+      "text": "One Nation predlaže kraljevsku komisiju o tome kako su australske vlade upravljale pandemijom COVID-19 i protivi se obaveznim vakcinacijama protiv COVID-19. Također predlaže vraćanje zakona o pobačaju na nivou država unazad, uključujući nižu gestacijsku granicu i savjetovanje za žene koje razmatraju pobačaj.",
+      "src_hash": "e83025596635"
+    },
+    "sa.services.grn.1": {
+      "text": "Prije izbora Zeleni su predložili 50 besplatnih lokalnih zdravstvenih klinika, besplatnu hitnu pomoć za korisnike penzija i povlaštenih naknada, potpuno finansiranje državnih škola do 2029. godine i provođenje preporuka Kraljevske komisije o nasilju u domaćinstvu, porodici i seksualnom nasilju.",
+      "src_hash": "bf111c7ebb5e"
+    },
+    "sa.other.lab.1": {
+      "text": "Budžet uključuje 45,5 miliona dolara tokom četiri godine za Out of School Hours Care (briga van školskih sati) u 68 osnovnih škola (2.300 mjesta).",
+      "src_hash": "3d8d27193982"
+    },
+    "sa.other.lib.1": {
+      "text": "Savezna koalicija kaže da je radila sa Parlamentarnom budžetskom kancelarijom i procjenjuje da bi njen migracijski paket imao mali pozitivan budžetski efekat od oko 260 miliona dolara tokom četiri godine.",
+      "src_hash": "135b5f0aac2e"
+    },
+    "sa.other.lib.2": {
+      "text": "Senator Liberalne stranke iz Južne Australije Andrew McLachlan kritikovao je ton migracijskog pristupa saveznog lidera, rekavši da izraz \"masovna migracija\" \"nije prihvatljiv\". Rekao je i da bi zabrana socijalne pomoći stalnim rezidentima stvorila \"dvije vrste članova zajednice\", ali se složio da o nivoima migracije treba razgovarati.",
+      "src_hash": "2da8da514f50"
+    },
+    "sa.other.on.1": {
+      "text": "Savezna stranka One Nation (izvori ne navode nikakvu politiku specifičnu za Južnu Australiju o ovome) kaže da bi smanjila populaciju privremenih migranata za više od 750.000 tokom tri godine, uglavnom nosilaca privremenih viza i necitizena koji prekoračuju svoje vize. Kaže da bi neto useljavanje iz inostranstva tokom tih godina bilo neto negativno, nakon čega bi uslijedio plafon od 130.000 godišnje.",
+      "src_hash": "76c6b0bbe9a3"
+    },
+    "sa.other.on.2": {
+      "text": "Savezna stranka kaže da bi osobe koje prekorače vizu dobile tri mjeseca da napuste zemlju ili bi dobile doživotnu zabranu, te da bi migracija iz zemalja s upozorenjima o putovanju zbog terorizma ili drugih ekstremnih sigurnosnih rizika bila obustavljena. Također kaže da bi smanjila besplatnu pravnu pomoć iz javnih sredstava za žalbe na vize, dok bi univerziteti i dalje mogli upisivati više od 100.000 međunarodnih studenata godišnje.",
+      "src_hash": "b48405a8a178"
+    },
+    "sa.other.on.3": {
+      "text": "Federalna stranka kaže da bi smanjila program za izbjeglice sa 20.000 mjesta godišnje na 2.000 i ukinula program trajnih viza za roditelje, pri čemu bi migrantske roditelje umjesto toga sponzorisale porodice ili bi dolazili na privremenim vizama. Hanson tvrdi da bi to uštedjelo budžetu više od 140 milijardi dolara u roku od 10 godina.",
+      "src_hash": "0329fa594c65"
+    },
+    "sa.other.grn.1": {
+      "text": "Greens predlažu porez od 65% na aparate za igre na sreću uz postepeno ukidanje otkupa licenci, te otkazivanje rekonstrukcije golf kluba North Adelaide vrijedne 50 miliona dolara. Stranica nije datirana.",
+      "src_hash": "b755c4f047f5"
+    },
+    "sa.polls.1": {
+      "text": "DemosAU (3. do 24. novembra 2026, 975 birača): Labor 33%, One Nation 25%, Liberal 20%, Greens 12%. Dvostranačka preferencija, Labor protiv One Nation: 55 prema 45, odnosno 58 prema 42. Preferirani premijer: Malinauskas 43, Bernardi 20, Hurn 19.",
+      "src_hash": "2eb23f2bb4d5"
+    },
+    "sa.polls.2": {
+      "text": "DemosAU (5. do 26. avgusta 2026, 1.012 birača): Labor 37%, One Nation 25%, Liberal 17%, Greens 13%. Dvostranačka preferencija, Labor protiv One Nation: 58 prema 42.",
+      "src_hash": "42cf8b4ffbf6"
+    },
+    "sa.polls.3": {
+      "text": "DemosAU za InDaily (od 29. maja do 15. juna 2026, 931 birač): Labor 35%, One Nation 26%, Liberal 18%, Greens 13%. Dvostranačko preferencijalno glasanje, Labor protiv One Nation: 56 prema 44.",
+      "src_hash": "f78cde28193b"
+    },
+    "sa.polls.4": {
+      "text": "Mjesta u House of Assembly od 47 mjesta: Labor 34, Liberal 5, One Nation 4, nezavisni 4, Greens 0. One Nation je osvojila svoja prva mjesta u donjem domu na izborima 21. marta 2026, a njen državni lider, Cory Bernardi, sjedi u Zakonodavnom vijeću.",
+      "src_hash": "db27f3fa32b7"
+    }
+  }
+}

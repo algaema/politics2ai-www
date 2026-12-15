@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Halalan sa Timog Australia 2030: Paghahambing ng Patakaran ng mga Partido",
+      "src_hash": "f22188eba449"
+    },
+    "sub": {
+      "text": "Labor, Liberal, One Nation, Greens. Ano ang ginawa o iminungkahi ng bawat partido mula nang halalan noong Marso 2026, at ano ang ipinangako nito bago iyon. Bawat punto ay may numerong pinagmulan; ang “hindi natagpuan” ay nangangahulugang hindi binanggit ng mga pinagmulang nabasa ang bagay na iyon. Huling na-update noong 15 Dis 2026.",
+      "src_hash": "9b7cddeab951"
+    },
+    "notice": {
+      "text": "Pinamunuan ng Labor ang Timog Australia mula nang halalan noong 21 Marso 2026. Ang mga entry nito ay mga desisyon ng pamahalaan at mga hakbang sa Badyet; ang mga entry ng ibang partido ay mga panukala at maaaring magbago bago ang susunod na halalan. Maraming entry ng Liberal, Greens at One Nation ay mga pangakong ginawa bago ang halalan, na minarkahang sinabi bago ang halalan, dahil kaunti lamang ang patakarang pagkatapos ng halalan ang natagpuan.",
+      "src_hash": "f7f41f6dbb2c"
+    },
+    "cdLabel": {
+      "text": "Bilang pababa hanggang araw ng botohan, Sabado 16 Marso 2030 (8:00 n.u. ACDT, ipinapalagay na petsa)",
+      "src_hash": "0430b40d938f"
+    },
+    "termLine": {
+      "text": "Termino: 21 Marso 2026 hanggang 16 Marso 2030 (ipinapalagay). {p}% ang lumipas.",
+      "src_hash": "3c582ac29751"
+    },
+    "polled": {
+      "text": "Dumating na o lumipas na ang araw ng halalan. Tingnan ang Electoral Commission of South Australia para sa mga resulta.",
+      "src_hash": "b01d65d1ca45"
+    },
+    "noteB": {
+      "text": "Ang mga figure ng Budget ng Labor ay mula sa buod ng InDaily, dahil hindi nabasa ang mga pahina ng Premier at Treasury. Ang mga pahayag tungkol sa gastos o epekto ay ipinapakita bilang pahayag ng partidong iyon. Walang petsa ang pahina ng Greens tungkol sa kita. Ang tatlong poll ay mula sa iisang pollster, ang DemosAU, at ipinapakitang ang Labor laban sa One Nation ang labanan ayon sa dalawang-partidong paborableng boto.",
+      "src_hash": "072cfb18cc64"
+    },
+    "pn_lab": {
+      "text": "SA Labor",
+      "src_hash": "a2c2e999c9c0"
+    },
+    "pn_lib": {
+      "text": "SA Liberal Party",
+      "src_hash": "f396ab7b5a21"
+    },
+    "pn_grn": {
+      "text": "SA Greens",
+      "src_hash": "896e7ae417c1"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (SA)",
+      "src_hash": "cdc2bb67db5e"
+    },
+    "pd_lab": {
+      "text": "Nasa pamahalaan mula 21 Marso 2026. Premyer Peter Malinauskas",
+      "src_hash": "8344be4ab505"
+    },
+    "pd_lib": {
+      "text": "Oposisyon. Lider si Ashton Hurn; pangalawang lider si Josh Teague",
+      "src_hash": "578c8d3390a6"
+    },
+    "pd_grn": {
+      "text": "Walang upuan sa House of Assembly. Si Robert Simms ay inilalarawan bilang lider ng SA Greens",
+      "src_hash": "cfc24e0e0ab2"
+    },
+    "pd_on": {
+      "text": "4 na upuan sa House of Assembly. Lider ng estado si Cory Bernardi (Legislative Council)",
+      "src_hash": "63c7eb578cdc"
+    },
+    "ctx": {
+      "text": "Ang huling halalan sa South Australia ay ginanap noong 21 Marso 2026{1}. May nakapirmihang apat na taong termino ang South Australia, na may halalan tuwing ikatlong Sabado ng Marso, kaya inaasahang ang susunod ay sa 16 Marso 2030{2}. Ang petsang ito ay ipinapalagay lamang, hindi inihayag; pakikumpirma ito sa website ng Electoral Commission of South Australia.",
+      "src_hash": "e78f1a3f1636"
+    }
+  },
+  "bullets": {
+    "sa.energy.lab.1": {
+      "text": "Kabilang sa mga pangako ng Labor sa halalan ang paglalagay ng SA Water, mga proyekto sa industriyal na tubig kabilang ang Northern Water Project, at ang State Strategic Gas Reserve sa ilalim ng bagong SA Gas & Water Trust. Kasama rin dito ang pangmatagalang kasunduan sa suplay ng domestikong gas kasama ang Santos.",
+      "src_hash": "8beb6b1f37d8"
+    },
+    "sa.energy.lib.1": {
+      "text": "Nangako ang SA Liberals ng $40 milyon para sa dalawang programa sa solar. Ang isa ay isang pondong $20 milyon para sa mga may-ari ng ari-arian na nagpapaupa, na nag-aalok ng $2,000 na grant at $2,000 na walang-interes na pautang para sa mga inuupahang ari-arian; ang isa pa ay $20 milyon para sa maliliit na negosyo, na may access hanggang $50,000 para sa rooftop solar at baterya.",
+      "src_hash": "bae2ede30fd0"
+    },
+    "sa.energy.lib.2": {
+      "text": "Nangako ang SA Liberals na garantiyahan ang bagong planta ng kuryente gamit ang natural gas at tiyakin ang patuloy na operasyon ng Torrens Island Power Station B. Sinabi ng lider na si Ashton Hurn na nais ng Liberal na pamahalaan na \"siguruhin ang produksyon ng kuryenteng gas para sa hinaharap\".",
+      "src_hash": "2f45eb2b8ac5"
+    },
+    "sa.energy.lib.3": {
+      "text": "Nangako rin ang SA Liberals na ibalik ang Home Battery Scheme. Iminungkahi ni Ashton Hurn na iwawaksi ng partido ang target ng estado na 100 porsiyentong net renewables pagsapit ng 2027, na unang itinakda sa ilalim ng Marshall Liberal government noong 2019.",
+      "src_hash": "d2c6b4000eb2"
+    },
+    "sa.energy.on.1": {
+      "text": "Ang federal na patakaran ng One Nation sa gas, na inanunsyo ni Hanson, ay nag-aalok ng 30 porsiyentong bawas-buwis para sa eksplorasyon kapalit ng opsyon ng Commonwealth na bilhin ang 30 porsiyentong bahagi sa mga bagong proyekto. Papalitan nito ang Petroleum Resource Rent Tax sa mga bagong proyekto ng isang patag na royalty sa produksyon, habang mananatili sa kasalukuyang sistema ang mga umiiral nang proyekto.",
+      "src_hash": "534675ba9c4e"
+    },
+    "sa.energy.grn.1": {
+      "text": "Bago ang halalan (Nobyembre 2025), iminungkahi ng Greens ang pagbabawal sa mga bagong koneksyon ng gas sa mga tahanan at ang pagsasabatas ng net zero pagsapit ng 2035, sa ilalim ng planong may $382 milyon para sa klima, enerhiya at kapaligiran na tinayahan sa loob ng apat na taon.",
+      "src_hash": "e8dc02be0c14"
+    },
+    "sa.housing.lab.1": {
+      "text": "Sinabi ng Labor na lilikha ito ng pondo para bilhin ang hanggang $500 milyon na halaga ng lupa para sa pabahay, na pamamahalaan ng Renewal SA. Ang lupa ay huhubugin ayon sa master plan at ibebenta sa pribadong sektor sa kondisyong magtatayo sila, at ang kikitain sa bentahan ay muling ilalagak sa pondo. Sinabi rin ng Labor na sasaluhin nito ang hanggang $500 milyon na gastos sa pagtatayo ng mga apartment.",
+      "src_hash": "a2eaeed2af64"
+    },
+    "sa.housing.lab.2": {
+      "text": "Iminumungkahi ng Labor na alisin ang stamp duty para sa mga taong may edad 60 pataas na magbebenta ng kasalukuyan nilang tahanan at bibili ng bago o off-the-plan na yunit na nagkakahalaga ng hanggang $2 milyon at mas maliit kaysa sa kasalukuyan nilang tirahan. Sinabi ng Labor na makatitipid ito ng humigit-kumulang $103,000 sa tahanang $2 milyon at magkakahalaga ng $70 milyon sa loob ng forward estimates.",
+      "src_hash": "cb9bb6eb289b"
+    },
+    "sa.housing.lab.3": {
+      "text": "Nangako ang Labor na magtatayo ng 13,500 bagong bahay bawat taon kung muling mahahalal. Iminumungkahi rin nila ang isang Housing Pattern Book ng mga paunang-aprubadong disenyo, kung saan ang mga pagpapaunlad na mababa hanggang katamtamang taas na sumusunod sa mga patakaran ay makakakuha ng \"halos agarang pag-apruba sa pagpaplano\".",
+      "src_hash": "617b30fa85e8"
+    },
+    "sa.housing.lib.1": {
+      "text": "Sinasabi ng SA Liberals na aalisin nila ang stamp duty para sa lahat ng unang beses na bibili ng bahay, bago man o luma, na nagkakahalaga ng mas mababa sa $1 milyon.",
+      "src_hash": "936a3ae82387"
+    },
+    "sa.housing.lib.2": {
+      "text": "Iminumungkahi ng SA Liberals ang isahang $15,000 na bawas sa stamp duty para sa mga South Australian na higit sa 55 taong gulang na lilipat sa mas maliit na bahay na may halagang mas mababa sa $1.2 milyon. Sinabi ng lider na si Ashton Hurn na aabot ito sa $46 milyon sa loob ng apat na taon.",
+      "src_hash": "f9ccd3d78f3b"
+    },
+    "sa.housing.on.1": {
+      "text": "Hindi kasama sa panukalang pabahay ng One Nation ang pagdaragdag ng pampublikong pabahay. Sinasabi ng partido na makikipagtulungan ito sa mga pribadong organisasyon at mga organisasyong pangkomunidad, at magdaragdag ng mga insentibo sa mga trade upang dumami ang bilang ng mga manggagawang may kasanayan at sa gayon ay mapataas ang suplay ng pabahay.",
+      "src_hash": "998596bd1590"
+    },
+    "sa.housing.on.2": {
+      "text": "Sa ilalim ng pederal na plataporma ng One Nation, ang mga dayuhang mamamayang naninirahan sa ibang bansa at ang mga may pansamantalang visa ay bibigyan ng dalawang taon upang ibenta ang kanilang ari-arian sa isang Australyano. Sinabi ni Pauline Hanson na ihihinto rin ng partido ang pagbili ng mga ari-arian sa hinaharap ng mga international student, ng mga hindi permanenteng residente, at ng mga hindi mamamayang Australyano, at na hindi maaapektuhan ang mga permanenteng residente.",
+      "src_hash": "e72667b147c9"
+    },
+    "sa.housing.grn.1": {
+      "text": "Noong 29 Mayo 2026, nanawagan ang Greens ng 12-buwang pagyelo ng upa at mahigit 20,000 bagong tahanan.",
+      "src_hash": "4b96bfd2eaa8"
+    },
+    "sa.housing.grn.2": {
+      "text": "Bago ang halalan, iminungkahi ng Greens ang 20,000 pampublikong tahanan sa loob ng apat na taon.",
+      "src_hash": "6fffff88aa19"
+    },
+    "sa.transport.lab.1": {
+      "text": "Sinabi ng Ministro ng Transportasyon at Imprastruktura na si Joe Szakacs na tinututukan ng programa ang mga hamong kinakaharap ng 68 konseho sa pamamahala ng halos 19,000 kilometrong sementadong kalsada.",
+      "src_hash": "8cf9426e0153"
+    },
+    "sa.transport.lib.1": {
+      "text": "Iminumungkahi ng SA Liberals ang nakapirming pamasahe na 50 sentimo para sa lahat ng pampublikong transportasyon sa metropolitan at mga serbisyo ng bus sa mga rehiyon. Sinasabi nila na magkakahalaga ito sa mga nagbabayad ng buwis ng $240 milyon sa loob ng apat na taon.",
+      "src_hash": "4c58b361751a"
+    },
+    "sa.transport.lib.2": {
+      "text": "Nangangako ang Liberals ng $211 milyon para sa Greater Adelaide Freight Bypass, kabilang ang bypass sa bayan ng Truro at ang pagdodoble ng Swanport Bridge, at $1 bilyon sa loob ng apat na taon para sa pagpapanatili ng mga kalsada. Inaasahang magkakahalaga ang bypass ng $1.05 bilyon at nakasalalay ito sa pagbabayad ng federal government ng 80 porsyento, na may $525 milyon na nakalaan hanggang ngayon.",
+      "src_hash": "f4441890667d"
+    },
+    "sa.transport.on.1": {
+      "text": "Walang ibinigay na patakaran ng One Nation sa South Australia tungkol sa transportasyon ang mga sanggunian. Sinuportahan ng lider ng federal na partido na si Pauline Hanson ang pagkumpleto ng Inland Rail at pagkatapos ay pagpapalawig nito hanggang Gladstone, sa kanyang tugon sa federal na badyet noong Mayo.",
+      "src_hash": "51a57f8cda23"
+    },
+    "sa.transport.grn.1": {
+      "text": "Noong 29 Mayo 2026, humiling ang Greens ng libreng pampublikong transportasyon.",
+      "src_hash": "94b82492dc07"
+    },
+    "sa.transport.grn.2": {
+      "text": "Bago ang eleksyon, iminungkahi ng Greens ang pamasahe na 50 sentimo sa lahat ng pampublikong transportasyon at $12 bilyon para sa 100 km ng bagong linya ng tram.",
+      "src_hash": "f0d7791e42b2"
+    },
+    "sa.budget.lab.1": {
+      "text": "Badyet 2026-27 (4 Hunyo 2026): inaasahang labis sa operasyon na $189 milyon ngayong taon, sumunod ay $285 milyon, $348 milyon, at $327 milyon. Inaasahang aabot sa $53.6 bilyon ang netong utang pagsapit ng 2030.",
+      "src_hash": "15dc9a7c8a62"
+    },
+    "sa.budget.lib.1": {
+      "text": "Noong 16 Hunyo 2026, sinabi ni Hurn na 27 sa 28 departamento ang lumampas sa badyet, na may kabuuang $1.3 bilyon. Iminungkahi niya ang Public Finance Transparency Bill 2026, ang pagbawas ng 4,000 trabaho sa likod-bahay (back-office), at ang pagtaas ng threshold ng payroll tax mula $1.5 milyon tungo sa $2.1 milyon.",
+      "src_hash": "916c1d42c63e"
+    },
+    "sa.budget.on.1": {
+      "text": "Walang patakaran sa badyet ng One Nation South Australia na makikita sa mga sanggunian. Ayon sa pambansang partido, aalisin nila ang GST sa mga materyales sa pagtatayo ng bahay na may halagang hanggang $1 milyon sa loob ng limang taon, at aalisin din ang GST sa insurance.",
+      "src_hash": "59e7107de378"
+    },
+    "sa.budget.on.2": {
+      "text": "Sinabi ng federal na partido na magpapakilala ito ng income splitting para sa mga pamilyang may umaasang anak. Tinatantya ni Hanson na maaaring makatipid ng humigit-kumulang $9,500 kada taon ang ilang pamilyang iisa ang pinagkukunan ng kita.",
+      "src_hash": "fdc556550ce4"
+    },
+    "sa.budget.on.3": {
+      "text": "Sinabi ng federal na partido na aalis ito sa Paris Agreement at ipapawalang-bisa ang Climate Change Department, na sinasabi nilang makatitipid ng $30 bilyon. Sinabi rin nilang maaaring bigyan ng bagong patakaran sa gas ang pamahalaan ng bahagi sa mga domestikong proyekto, at gagamitin ang mga kita para bayaran ang utang ng pamahalaan.",
+      "src_hash": "4977cb8f29fc"
+    },
+    "sa.budget.grn.1": {
+      "text": "Tinatantya ng revenue plan ng Greens ang $13.786 bilyon sa loob ng apat na taon, kabilang ang mineral royalties na 20% (mula 3.5% hanggang 5%), petroleum royalties na 25% (mula 10%) at malaking bank levy na 0.1% kada quarter. Walang petsa ang pahina at gumagamit ito ng datos ng Budget para sa 2025-26.",
+      "src_hash": "580f97f3f14a"
+    },
+    "sa.services.lab.1": {
+      "text": "Kabilang sa mga pangako sa halalan ng SA Labor ang $250 milyong no-interest aged care loan scheme para suportahan ang 650 bagong kama para sa aged care. Kasama rin dito ang mental health assessment units sa tabi ng emergency departments ng Royal Adelaide, Lyell McEwin at Noarlunga hospital, at 24/7 na parmasya sa tatlong metropolitan na lugar ($13.2 milyon).",
+      "src_hash": "aa802bf474b8"
+    },
+    "sa.services.lab.2": {
+      "text": "Kabilang sa mga pangako ng Labor sa edukasyon ang $148 milyon para tanggalin ang bayad sa pampublikong paaralan, $45.5 milyon para bigyan ang bawat batang nasa pampublikong primaryang paaralan ng access sa Outside of School Hours Care, at $210 milyon para i-upgrade ang mga silid-aralan at gusali sa loob ng apat na taon.",
+      "src_hash": "e484ff43a228"
+    },
+    "sa.services.lib.1": {
+      "text": "Iminumungkahi ng SA Liberals ang isang ospital na nagkakahalaga ng $350 milyon sa Barossa Valley at pananatili ng lugar ng Women's and Children's Hospital bilang health precinct. Iminumungkahi rin nila na ibukod ang mga GP sa buwis sa sahod.",
+      "src_hash": "7a7724a7128b"
+    },
+    "sa.services.lib.2": {
+      "text": "Iminumungkahi ng Liberals ang $162 milyon para sa pagsasanay ng mga nars at midwife at para sa mga bayad upang manatili o bumalik sa SA Health, o lumipat sa SA. Iminumungkahi rin nila ang $37 milyon para itaas ang accommodation rate ng Patient Assistance Transport Scheme mula $44 patungong $110.",
+      "src_hash": "1655a9d9f42b"
+    },
+    "sa.services.lib.3": {
+      "text": "Iminumungkahi ng Liberals ang $240 milyon para bawasan ang regular na pamasahe sa Adelaide Metro sa 50 cents, at $120 milyon para sa pangunahing maintenance at imprastraktura sa mga pampublikong paaralan. Iminumungkahi rin nila ang $40 milyong Breaking the Cycle Fund para sa suporta at rehabilitasyon ng mga kabataang nasa mataas na panganib.",
+      "src_hash": "c6fd0c7c22d8"
+    },
+    "sa.services.on.1": {
+      "text": "Ipinangako ng federal na One Nation na aalisin ang Australia sa World Health Organization at buwagin ang Therapeutic Goods Administration, at ililipat ang \"mahahalagang tungkulin\" nito sa departamento ng kalusugan. Iminungkahi rin nitong lagyan ng photo ID ang mga Medicare card.",
+      "src_hash": "bea742b77ca1"
+    },
+    "sa.services.on.2": {
+      "text": "Iminumungkahi ng One Nation ang isang royal commission tungkol sa kung paano pinamahalaan ng mga pamahalaan ng Australia ang COVID-19, at tinututulan nito ang mga mandato sa bakuna laban sa COVID-19. Iminumungkahi rin nitong bawiin ang batas sa aborsyon sa antas ng estado, kabilang ang mas mababang limitasyon sa gestational age at pagpapayo para sa mga babaeng nag-iisip magpa-aborsyon.",
+      "src_hash": "e83025596635"
+    },
+    "sa.services.grn.1": {
+      "text": "Bago ang halalan, iminungkahi ng Greens ang 50 libreng lokal na health clinic, libreng ambulansya para sa mga may pension at concession, buong pondo para sa mga pampublikong paaralan ng estado pagsapit ng 2029, at pagpapatupad ng mga rekomendasyon ng Royal Commission tungkol sa karahasan sa tahanan, sa pamilya at sekswal.",
+      "src_hash": "bf111c7ebb5e"
+    },
+    "sa.other.lab.1": {
+      "text": "Kasama sa Budget ang $45.5 milyon sa loob ng apat na taon para sa Out of School Hours Care sa 68 primary school (2,300 puwesto).",
+      "src_hash": "3d8d27193982"
+    },
+    "sa.other.lib.1": {
+      "text": "Sinasabi ng federal na Koalisyon na nakipagtulungan ito sa Parliamentary Budget Office at tinatayang magkakaroon ng maliit na positibong epekto sa badyet ang kanilang migration package na humigit-kumulang $260 milyon sa loob ng apat na taon.",
+      "src_hash": "135b5f0aac2e"
+    },
+    "sa.other.lib.2": {
+      "text": "Pinuna ni South Australian Liberal senator Andrew McLachlan ang tono ng pamamaraan ng federal leader sa migrasyon, at sinabing \"hindi katanggap-tanggap\" ang terminong \"mass migration\". Sinabi rin niyang ang pagbabawal sa mga permanenteng residente na makatanggap ng welfare ay lilikha ng \"dalawang uri ng miyembro sa komunidad\", habang sumasang-ayon siyang kailangang pag-usapan ang antas ng migrasyon.",
+      "src_hash": "2da8da514f50"
+    },
+    "sa.other.on.1": {
+      "text": "Sinasabi ng federal One Nation (walang partikular na patakaran sa SA ang mga sanggunian tungkol dito) na babawasan nito ang populasyon ng pansamantalang migrante ng higit sa 750,000 sa loob ng tatlong taon, pangunahin ang mga may pansamantalang visa at mga hindi mamamayan na lumampas sa kanilang visa. Sinasabi nitong magiging negatibo ang net overseas migration sa loob ng mga taóng iyon, at susundan ito ng limitasyong 130,000 kada taon.",
+      "src_hash": "76c6b0bbe9a3"
+    },
+    "sa.other.on.2": {
+      "text": "Sinasabi ng federal party na bibigyan ng tatlong buwan ang mga lumampas sa visa para umalis, o haharap sila sa habambuhay na pagbabawal, at ihihinto ang migrasyon mula sa mga bansang may travel warning dahil sa terorismo o iba pang matinding panganib sa seguridad. Sinasabi rin nitong babawasan ang legal aid na pinondohan ng buwis para sa mga apela sa visa, habang maaari pa ring magpatala ang mga unibersidad ng mahigit 100,000 internasyonal na estudyante kada taon.",
+      "src_hash": "b48405a8a178"
+    },
+    "sa.other.on.3": {
+      "text": "Sinabi ng federal na partido na babawasan nito ang programa para sa mga refugee mula 20,000 na puwesto kada taon tungo sa 2,000 at tatanggalin ang permanent parent visa program. Sa halip, ang mga migranteng magulang ay ispnsoran ng kanilang mga pamilya o papasok nang bisita gamit ang pansamantalang visa. Sinasabi ni Hanson na makakatipid ito sa badyet nang higit sa $140 bilyon sa loob ng 10 taon.",
+      "src_hash": "0329fa594c65"
+    },
+    "sa.other.grn.1": {
+      "text": "Iminumungkahi ng Greens ang 65% na buwis sa mga gaming machine na may unti-unting pag-alis sa pagbili ng lisensya, at ang pagkansela sa $50 milyon na muling pagpapaunlad ng North Adelaide Golf Club. Walang petsa ang pahina.",
+      "src_hash": "b755c4f047f5"
+    },
+    "sa.polls.1": {
+      "text": "DemosAU (3 hanggang 24 Nobyembre 2026, 975 botante): Labor 33%, One Nation 25%, Liberal 20%, Greens 12%. Dalawang-partidong kagustuhan, Labor laban sa One Nation: 55 laban sa 45, mula sa 58 laban sa 42. Gusto ng mga botante bilang premier: Malinauskas 43, Bernardi 20, Hurn 19.",
+      "src_hash": "2eb23f2bb4d5"
+    },
+    "sa.polls.2": {
+      "text": "DemosAU (5 hanggang 26 Agosto 2026, 1,012 botante): Labor 37%, One Nation 25%, Liberal 17%, Greens 13%. Dalawang-partidong kagustuhan, Labor laban sa One Nation: 58 laban sa 42.",
+      "src_hash": "42cf8b4ffbf6"
+    },
+    "sa.polls.3": {
+      "text": "DemosAU para sa InDaily (29 Mayo hanggang 15 Hunyo 2026, 931 botante): Labor 35%, One Nation 26%, Liberal 18%, Greens 13%. Dalawang-partidong kagustuhan (two-party preferred), Labor laban sa One Nation: 56 hanggang 44.",
+      "src_hash": "f78cde28193b"
+    },
+    "sa.polls.4": {
+      "text": "Mga puwesto sa 47-puwestong House of Assembly: Labor 34, Liberal 5, One Nation 4, mga independent 4, Greens 0. Nakakuha ang One Nation ng kanilang unang mga puwesto sa mababang kapulungan noong halalan noong 21 Marso 2026, at ang kanilang lider sa estado na si Cory Bernardi ay nakaupo sa Legislative Council.",
+      "src_hash": "db27f3fa32b7"
+    }
+  }
+}

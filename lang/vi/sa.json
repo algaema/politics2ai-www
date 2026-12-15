@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Bầu cử Nam Úc 2030: So sánh chính sách các đảng",
+      "src_hash": "f22188eba449"
+    },
+    "sub": {
+      "text": "Lao động, Tự do, One Nation, Xanh. Những gì mỗi đảng đã làm hoặc đề xuất kể từ cuộc bầu cử tháng 3 năm 2026, và những gì họ đã hứa trước đó. Mỗi nội dung đều có nguồn được đánh số; “không tìm thấy” nghĩa là các nguồn đã đọc không nêu nội dung đó. Cập nhật lần cuối ngày 15 tháng 12 năm 2026.",
+      "src_hash": "9b7cddeab951"
+    },
+    "notice": {
+      "text": "Đảng Lao động đã cầm quyền Nam Úc kể từ cuộc bầu cử ngày 21 tháng 3 năm 2026. Các mục của đảng này là quyết định của chính phủ và các biện pháp trong Ngân sách; các mục của các đảng khác là đề xuất và có thể thay đổi trước cuộc bầu cử tiếp theo. Nhiều mục của Tự do, Xanh và One Nation là lời hứa trước bầu cử, được đánh dấu là đã nói trước bầu cử, vì ít chính sách sau bầu cử được tìm thấy.",
+      "src_hash": "f7f41f6dbb2c"
+    },
+    "cdLabel": {
+      "text": "Đếm ngược đến ngày bỏ phiếu, thứ Bảy ngày 16 tháng 3 năm 2030 (8:00 sáng ACDT, ngày giả định)",
+      "src_hash": "0430b40d938f"
+    },
+    "termLine": {
+      "text": "Nhiệm kỳ: từ ngày 21 tháng 3 năm 2026 đến ngày 16 tháng 3 năm 2030 (giả định). Đã trôi qua {p}%.",
+      "src_hash": "3c582ac29751"
+    },
+    "polled": {
+      "text": "Ngày bầu cử đã đến hoặc đã qua. Hãy xem kết quả tại Ủy ban Bầu cử Nam Úc.",
+      "src_hash": "b01d65d1ca45"
+    },
+    "noteB": {
+      "text": "Các số liệu ngân sách của Lao động được lấy từ bản tóm tắt của InDaily, vì các trang của Thủ hiến và Kho bạc không đọc được. Các tuyên bố về chi phí hoặc tác động được trình bày như lập luận của đảng đó. Trang doanh thu của Đảng Xanh không ghi ngày tháng. Cả ba cuộc thăm dò đều do cùng một đơn vị thăm dò, DemosAU, thực hiện và cho thấy cuộc đua hai bên theo phiếu ưu tiên giữa Lao động và One Nation.",
+      "src_hash": "072cfb18cc64"
+    },
+    "pn_lab": {
+      "text": "Lao động Nam Úc",
+      "src_hash": "a2c2e999c9c0"
+    },
+    "pn_lib": {
+      "text": "Đảng Tự do Nam Úc",
+      "src_hash": "f396ab7b5a21"
+    },
+    "pn_grn": {
+      "text": "Đảng Xanh Nam Úc",
+      "src_hash": "896e7ae417c1"
+    },
+    "pn_on": {
+      "text": "One Nation của Pauline Hanson (SA)",
+      "src_hash": "cdc2bb67db5e"
+    },
+    "pd_lab": {
+      "text": "Cầm quyền từ ngày 21 tháng 3 năm 2026. Thủ hiến Peter Malinauskas",
+      "src_hash": "8344be4ab505"
+    },
+    "pd_lib": {
+      "text": "Phe đối lập. Lãnh đạo Ashton Hurn; phó lãnh đạo Josh Teague",
+      "src_hash": "578c8d3390a6"
+    },
+    "pd_grn": {
+      "text": "Không có ghế tại House of Assembly. Robert Simms được mô tả là lãnh đạo Đảng Xanh SA",
+      "src_hash": "cfc24e0e0ab2"
+    },
+    "pd_on": {
+      "text": "4 ghế tại House of Assembly. Lãnh đạo bang Cory Bernardi (Legislative Council)",
+      "src_hash": "63c7eb578cdc"
+    },
+    "ctx": {
+      "text": "Cuộc bầu cử bang Nam Úc gần nhất được tổ chức vào ngày 21 tháng 3 năm 2026{1}. Nam Úc có nhiệm kỳ cố định bốn năm, với các cuộc bầu cử diễn ra vào thứ Bảy thứ ba của tháng 3, vì vậy cuộc bầu cử tiếp theo dự kiến vào ngày 16 tháng 3 năm 2030{2}. Ngày này là giả định, chưa được công bố; hãy xác nhận trên trang web của Electoral Commission of South Australia.",
+      "src_hash": "e78f1a3f1636"
+    }
+  },
+  "bullets": {
+    "sa.energy.lab.1": {
+      "text": "Các cam kết bầu cử của Công đảng bao gồm đưa SA Water, các dự án nước công nghiệp (trong đó có Dự án Nước miền Bắc), và Kho dự trữ khí đốt chiến lược của bang vào một Quỹ tín thác Khí đốt & Nước SA mới. Các cam kết này cũng bao gồm một thỏa thuận cung cấp khí đốt trong nước dài hạn với Santos.",
+      "src_hash": "8beb6b1f37d8"
+    },
+    "sa.energy.lib.1": {
+      "text": "Đảng Tự do bang SA hứa 40 triệu đô la cho hai chương trình điện mặt trời. Một là quỹ 20 triệu đô la dành cho chủ nhà cho thuê, với khoản trợ cấp 2.000 đô la cộng khoản vay không lãi 2.000 đô la cho các bất động sản cho thuê; chương trình còn lại là 20 triệu đô la dành cho doanh nghiệp nhỏ, với mức hỗ trợ lên tới 50.000 đô la cho điện mặt trời mái nhà và pin lưu trữ.",
+      "src_hash": "bae2ede30fd0"
+    },
+    "sa.energy.lib.2": {
+      "text": "Đảng Tự do bang SA hứa bảo đảm xây dựng một nhà máy điện khí tự nhiên mới và duy trì hoạt động liên tục của Nhà máy điện Torrens Island B. Lãnh đạo Ashton Hurn đã nói một chính phủ Tự do sẽ \"đảm bảo phát điện bằng khí đốt cho tương lai\".",
+      "src_hash": "2f45eb2b8ac5"
+    },
+    "sa.energy.lib.3": {
+      "text": "Đảng Tự do bang SA cũng hứa khôi phục Chương trình Pin Gia đình. Ashton Hurn gợi ý đảng sẽ từ bỏ mục tiêu 100% năng lượng tái tạo ròng của bang vào năm 2027, mục tiêu này lần đầu được đặt ra dưới chính phủ Tự do của Marshall vào năm 2019.",
+      "src_hash": "d2c6b4000eb2"
+    },
+    "sa.energy.on.1": {
+      "text": "Chính sách khí đốt liên bang One Nation do bà Hanson công bố sẽ dành ưu đãi thuế 30% cho hoạt động thăm dò, đổi lại Khối thịnh vượng chung có quyền chọn mua 30% cổ phần trong các dự án mới. Chính sách này sẽ thay thế Thuế Lợi nhuận Tài nguyên Dầu khí đối với các dự án mới bằng một khoản tiền bản quyền cố định tính trên sản lượng khai thác, trong khi các dự án hiện có vẫn theo cơ chế hiện hành.",
+      "src_hash": "534675ba9c4e"
+    },
+    "sa.energy.grn.1": {
+      "text": "Trước cuộc bầu cử (tháng 11 năm 2025), Đảng Xanh đề xuất cấm kết nối khí đốt mới vào nhà dân và đưa mục tiêu phát thải ròng bằng 0 vào luật vào năm 2035, trong một kế hoạch về khí hậu, năng lượng và môi trường trị giá 382 triệu USD, được dự toán chi phí trong bốn năm.",
+      "src_hash": "e8dc02be0c14"
+    },
+    "sa.housing.lab.1": {
+      "text": "Đảng Lao động cho biết sẽ thành lập một quỹ để mua tới 500 triệu USD đất phục vụ nhà ở, do Renewal SA quản lý. Đất sẽ được quy hoạch tổng thể và bán cho khu vực tư nhân với điều kiện họ phải xây dựng, còn tiền thu được từ việc bán sẽ được tái đầu tư vào quỹ. Đảng Lao động cũng cho biết sẽ bảo lãnh tới 500 triệu USD cho việc xây dựng căn hộ chung cư.",
+      "src_hash": "a2eaeed2af64"
+    },
+    "sa.housing.lab.2": {
+      "text": "Đảng Lao động đề xuất bãi bỏ thuế trước bạ (stamp duty) đối với người từ 60 tuổi trở lên bán nhà hiện có và mua một căn nhà mới hoặc nhà đặt mua theo tiến độ xây dựng (off-the-plan) có giá tối đa 2 triệu USD, nhỏ hơn căn nhà hiện tại của họ. Đảng Lao động cho biết điều này sẽ giúp tiết kiệm khoảng 103.000 USD đối với căn nhà 2 triệu USD và tốn 70 triệu USD trong thời gian dự toán dài hạn (forward estimates).",
+      "src_hash": "cb9bb6eb289b"
+    },
+    "sa.housing.lab.3": {
+      "text": "Đảng Lao động hứa xây 13.500 căn nhà mới mỗi năm nếu tái đắc cử. Đảng cũng đề xuất một Sổ mẫu thiết kế nhà ở với các thiết kế đã được phê duyệt trước, theo đó các dự án chung cư thấp đến tầm trung đáp ứng quy định sẽ được \"phê duyệt quy hoạch gần như tức thì\".",
+      "src_hash": "617b30fa85e8"
+    },
+    "sa.housing.lib.1": {
+      "text": "Đảng Tự do Nam Úc cho biết họ sẽ bãi bỏ thuế trước bạ đối với tất cả người mua nhà đầu tiên khi mua nhà mới hoặc nhà đã qua sử dụng có giá dưới 1 triệu đô la.",
+      "src_hash": "936a3ae82387"
+    },
+    "sa.housing.lib.2": {
+      "text": "Đảng Tự do Nam Úc đề xuất giảm một lần 15.000 đô la thuế trước bạ cho người Nam Úc trên 55 tuổi chuyển đến nhà nhỏ hơn có giá trị dưới 1,2 triệu đô la. Lãnh đạo Ashton Hurn cho biết chính sách này sẽ tốn 46 triệu đô la trong bốn năm.",
+      "src_hash": "f9ccd3d78f3b"
+    },
+    "sa.housing.on.1": {
+      "text": "Đề xuất nhà ở của One Nation không bao gồm việc tăng quỹ nhà ở công. Đảng cho biết sẽ hợp tác với các tổ chức tư nhân và cộng đồng, đồng thời bổ sung các ưu đãi đào tạo nghề nhằm tăng số lượng thợ lành nghề, qua đó nâng nguồn cung nhà ở.",
+      "src_hash": "998596bd1590"
+    },
+    "sa.housing.on.2": {
+      "text": "Theo nền tảng One Nation liên bang, công dân nước ngoài đang cư trú ở nước ngoài và những người có thị thực tạm thời sẽ có hai năm để bán tài sản của họ cho người Úc. Pauline Hanson cho biết đảng cũng sẽ ngăn du học sinh, cư dân không thường trú và công dân không phải Úc mua bất động sản trong tương lai, và người thường trú nhân sẽ không bị ảnh hưởng.",
+      "src_hash": "e72667b147c9"
+    },
+    "sa.housing.grn.1": {
+      "text": "Ngày 29 tháng 5 năm 2026, Đảng Xanh kêu gọi đóng băng tiền thuê nhà trong 12 tháng và xây thêm hơn 20.000 căn nhà mới.",
+      "src_hash": "4b96bfd2eaa8"
+    },
+    "sa.housing.grn.2": {
+      "text": "Trước cuộc bầu cử, Đảng Xanh đề xuất xây 20.000 căn nhà công trong bốn năm.",
+      "src_hash": "6fffff88aa19"
+    },
+    "sa.transport.lab.1": {
+      "text": "Bộ trưởng Giao thông và Hạ tầng Joe Szakacs cho biết chương trình nhắm vào những thách thức mà 68 hội đồng địa phương đang gặp phải trong việc quản lý gần 19.000 km đường nhựa.",
+      "src_hash": "8cf9426e0153"
+    },
+    "sa.transport.lib.1": {
+      "text": "Đảng Tự do Nam Úc đề xuất mức giá vé cố định 50 xu cho tất cả dịch vụ giao thông công cộng đô thị và dịch vụ xe buýt khu vực. Đảng cho rằng chính sách này sẽ khiến người đóng thuế tốn 240 triệu đô la trong bốn năm.",
+      "src_hash": "4c58b361751a"
+    },
+    "sa.transport.lib.2": {
+      "text": "Đảng Tự do cam kết 211 triệu đô la cho Đường vòng Hàng hóa Greater Adelaide, bao gồm đường vòng thị trấn Truro và việc mở rộng cầu Swanport, cùng 1 tỷ đô la trong bốn năm để bảo trì đường bộ. Dự án đường vòng dự kiến tốn 1,05 tỷ đô la và phụ thuộc vào việc chính phủ liên bang chi trả 80%, hiện mới có 525 triệu đô la được cam kết.",
+      "src_hash": "f4441890667d"
+    },
+    "sa.transport.on.1": {
+      "text": "Các nguồn tin không đưa ra chính sách giao thông nào của One Nation tại Nam Úc. Lãnh đạo đảng liên bang Pauline Hanson ủng hộ việc hoàn thành Tuyến đường sắt Nội địa (Inland Rail) rồi mở rộng tuyến đến Gladstone, trong phản hồi của bà đối với ngân sách liên bang tháng Năm.",
+      "src_hash": "51a57f8cda23"
+    },
+    "sa.transport.grn.1": {
+      "text": "Vào ngày 29 tháng 5 năm 2026, Đảng Xanh đã yêu cầu giao thông công cộng miễn phí.",
+      "src_hash": "94b82492dc07"
+    },
+    "sa.transport.grn.2": {
+      "text": "Trước cuộc bầu cử, Đảng Xanh đã đề xuất giá vé 50 xu cho toàn bộ phương tiện giao thông công cộng và 12 tỷ đô la cho 100 km tuyến xe điện mới.",
+      "src_hash": "f0d7791e42b2"
+    },
+    "sa.budget.lab.1": {
+      "text": "Ngân sách 2026-27 (4 tháng 6 năm 2026): thặng dư hoạt động được dự báo đạt 189 triệu đô la trong năm nay, sau đó là 285 triệu, 348 triệu và 327 triệu đô la. Nợ ròng dự kiến lên tới 53,6 tỷ đô la vào năm 2030.",
+      "src_hash": "15dc9a7c8a62"
+    },
+    "sa.budget.lib.1": {
+      "text": "Ngày 16 tháng 6 năm 2026, bà Hurn cho biết 27 trong số 28 cơ quan đã chi vượt mức, tổng cộng vượt 1,3 tỷ đô la. Bà đề xuất Dự luật Minh bạch Tài chính Công 2026, cắt 4.000 việc làm hành chính hậu cần, và nâng ngưỡng thuế tiền lương từ 1,5 triệu lên 2,1 triệu đô la.",
+      "src_hash": "916c1d42c63e"
+    },
+    "sa.budget.on.1": {
+      "text": "Các nguồn tin không đưa ra chính sách ngân sách của One Nation Nam Úc. Đảng liên bang cho biết sẽ bãi bỏ thuế GST đối với vật liệu xây dựng nhà ở có giá trị tối đa 1 triệu đô la trong năm năm, và bãi bỏ thuế GST đối với bảo hiểm.",
+      "src_hash": "59e7107de378"
+    },
+    "sa.budget.on.2": {
+      "text": "Đảng liên bang cho biết sẽ đưa ra chính sách chia thu nhập cho các gia đình có con phụ thuộc. Bà Hanson ước tính điều này có thể giúp một số gia đình chỉ có một nguồn thu nhập tốt hơn khoảng 9.500 đô la mỗi năm.",
+      "src_hash": "fdc556550ce4"
+    },
+    "sa.budget.on.3": {
+      "text": "Đảng liên bang cho biết sẽ rút khỏi Thỏa thuận Paris và bãi bỏ Bộ Biến đổi khí hậu, điều mà đảng này nói sẽ tiết kiệm 30 tỷ đô la. Đảng này cũng cho biết một chính sách khí đốt mới có thể giúp chính phủ nắm cổ phần trong các dự án trong nước, với lợi nhuận được dùng để trả bớt nợ chính phủ.",
+      "src_hash": "4977cb8f29fc"
+    },
+    "sa.budget.grn.1": {
+      "text": "Kế hoạch doanh thu của Đảng Xanh ước tính đạt 13,786 tỷ đô la trong bốn năm, bao gồm tiền bản quyền khoáng sản 20% (từ 3,5% lên 5%), tiền bản quyền dầu mỏ 25% (từ 10%) và thuế ngân hàng lớn 0,1% mỗi quý. Trang này không ghi ngày và sử dụng dữ liệu Ngân sách 2025-26.",
+      "src_hash": "580f97f3f14a"
+    },
+    "sa.services.lab.1": {
+      "text": "Các cam kết bầu cử của Đảng Lao động Nam Úc bao gồm chương trình cho vay không lãi suất 250 triệu đô la dành cho chăm sóc người cao tuổi nhằm hỗ trợ 650 giường chăm sóc người cao tuổi mới. Chương trình cũng bao gồm các đơn vị đánh giá sức khỏe tâm thần đặt cạnh khoa cấp cứu của các bệnh viện Royal Adelaide, Lyell McEwin và Noarlunga, cùng nhà thuốc hoạt động 24/7 ở ba khu vực đô thị (13,2 triệu đô la).",
+      "src_hash": "aa802bf474b8"
+    },
+    "sa.services.lab.2": {
+      "text": "Các cam kết giáo dục của Lao động gồm 148 triệu đô la để xóa bỏ học phí trường công lập, 45,5 triệu đô la để mọi học sinh tiểu học công lập được tiếp cận Dịch vụ Chăm sóc Ngoài Giờ Học, và 210 triệu đô la để nâng cấp lớp học và tòa nhà trong bốn năm.",
+      "src_hash": "e484ff43a228"
+    },
+    "sa.services.lib.1": {
+      "text": "Đảng Tự do Nam Úc đề xuất một bệnh viện trị giá 350 triệu đô la ở Thung lũng Barossa và giữ khu đất Bệnh viện Phụ nữ và Trẻ em làm khu y tế chuyên biệt. Đảng cũng đề xuất miễn thuế quỹ lương cho các bác sĩ đa khoa (GP).",
+      "src_hash": "7a7724a7128b"
+    },
+    "sa.services.lib.2": {
+      "text": "Đảng Tự do đề xuất 162 triệu đô la để đào tạo y tá và hộ sinh, và các khoản chi trả để giữ chân hoặc quay lại làm việc với SA Health hoặc chuyển đến Nam Úc. Đảng cũng đề xuất 37 triệu đô la để nâng mức hỗ trợ chỗ ở của Chương trình Hỗ trợ Vận chuyển Bệnh nhân (Patient Assistance Transport Scheme) từ 44 đô la lên 110 đô la.",
+      "src_hash": "1655a9d9f42b"
+    },
+    "sa.services.lib.3": {
+      "text": "Đảng Tự do đề xuất 240 triệu đô la để giảm giá vé thông thường của Adelaide Metro xuống còn 50 xu, và 120 triệu đô la cho việc bảo trì cơ bản và hạ tầng tại các trường công lập. Đảng cũng đề xuất Quỹ Phá vỡ Vòng luẩn quẩn trị giá 40 triệu đô la để hỗ trợ và phục hồi cho thanh thiếu niên có nguy cơ cao.",
+      "src_hash": "c6fd0c7c22d8"
+    },
+    "sa.services.on.1": {
+      "text": "Đảng One Nation liên bang đã hứa rút Australia khỏi Tổ chức Y tế Thế giới và bãi bỏ Cơ quan Hàng hóa Điều trị (Therapeutic Goods Administration), chuyển các \"chức năng thiết yếu\" của cơ quan này sang Bộ Y tế. Đảng cũng đề xuất thêm ảnh nhận dạng vào thẻ Medicare.",
+      "src_hash": "bea742b77ca1"
+    },
+    "sa.services.on.2": {
+      "text": "One Nation đề xuất một ủy ban điều tra hoàng gia về cách chính quyền các bang và liên bang Australia xử lý đại dịch COVID-19, và phản đối việc bắt buộc tiêm vắc-xin COVID-19. Đảng cũng đề xuất đảo ngược luật phá thai ở cấp bang, bao gồm giảm giới hạn tuổi thai và yêu cầu phụ nữ đang cân nhắc phá thai phải được tư vấn.",
+      "src_hash": "e83025596635"
+    },
+    "sa.services.grn.1": {
+      "text": "Trước cuộc bầu cử, Đảng Xanh đã đề xuất 50 phòng khám y tế địa phương miễn phí, xe cứu thương miễn phí cho người hưởng lương hưu và trợ cấp, tài trợ đầy đủ cho các trường công lập bang vào năm 2029, và thực hiện các khuyến nghị của Ủy ban Điều tra Hoàng gia về bạo lực gia đình, bạo lực trong gia đình và bạo lực tình dục.",
+      "src_hash": "bf111c7ebb5e"
+    },
+    "sa.other.lab.1": {
+      "text": "Ngân sách bao gồm 45,5 triệu đô la trong bốn năm cho dịch vụ chăm sóc ngoài giờ học (Out of School Hours Care) tại 68 trường tiểu học (2.300 chỗ).",
+      "src_hash": "3d8d27193982"
+    },
+    "sa.other.lib.1": {
+      "text": "Liên đoàn Tự do Quốc gia liên bang cho biết họ đã làm việc cùng Văn phòng Ngân sách Quốc hội và ước tính gói chính sách nhập cư của họ sẽ có tác động ngân sách tích cực nhỏ, khoảng 260 triệu đô la trong bốn năm.",
+      "src_hash": "135b5f0aac2e"
+    },
+    "sa.other.lib.2": {
+      "text": "Thượng nghị sĩ Andrew McLachlan của Đảng Tự do Nam Úc chỉ trích giọng điệu trong cách tiếp cận nhập cư của lãnh đạo liên bang, nói rằng thuật ngữ \"nhập cư ồ ạt\" là \"không thể chấp nhận được\". Ông cũng nói việc cấm cư dân thường trú nhận phúc lợi sẽ tạo ra \"hai loại thành viên trong cộng đồng\", đồng thời đồng ý rằng mức nhập cư cần được thảo luận.",
+      "src_hash": "2da8da514f50"
+    },
+    "sa.other.on.1": {
+      "text": "Đảng One Nation liên bang (các nguồn tin không đưa ra chính sách riêng nào cho Nam Úc về vấn đề này) cho biết họ sẽ cắt giảm dân số di cư tạm thời hơn 750.000 người trong ba năm, chủ yếu là người có thị thực tạm thời và người không phải công dân ở lại quá hạn thị thực. Đảng này nói rằng di cư ròng từ nước ngoài sẽ là âm trong những năm đó, sau đó là trần 130.000 người mỗi năm.",
+      "src_hash": "76c6b0bbe9a3"
+    },
+    "sa.other.on.2": {
+      "text": "Đảng liên bang cho biết những người ở lại quá hạn thị thực sẽ có ba tháng để rời đi, nếu không sẽ bị cấm vĩnh viễn, và việc nhập cư từ các quốc gia có cảnh báo du lịch về khủng bố hoặc các rủi ro an ninh cực đoan khác sẽ bị tạm dừng. Đảng cũng cho biết sẽ cắt giảm trợ giúp pháp lý được tài trợ bằng thuế cho các kháng nghị thị thực, trong khi các trường đại học vẫn có thể tuyển sinh hơn 100.000 sinh viên quốc tế mỗi năm.",
+      "src_hash": "b48405a8a178"
+    },
+    "sa.other.on.3": {
+      "text": "Đảng liên bang cho biết sẽ cắt chương trình tị nạn từ 20.000 suất mỗi năm xuống còn 2.000 và bãi bỏ chương trình thị thực thường trú dành cho cha mẹ. Thay vào đó, cha mẹ nhập cư sẽ được gia đình bảo lãnh hoặc nhập cảnh theo thị thực tạm thời. Hanson tuyên bố điều này sẽ tiết kiệm cho ngân sách hơn 140 tỷ đô la trong 10 năm.",
+      "src_hash": "0329fa594c65"
+    },
+    "sa.other.grn.1": {
+      "text": "Đảng Xanh đề xuất đánh thuế 65% đối với máy đánh bạc, kèm theo giai đoạn mua lại giấy phép để loại bỏ dần, và hủy bỏ khoản tái phát triển Câu lạc bộ Golf North Adelaide trị giá 50 triệu đô la. Trang này không ghi ngày.",
+      "src_hash": "b755c4f047f5"
+    },
+    "sa.polls.1": {
+      "text": "DemosAU (3 đến 24 tháng 11 năm 2026, 975 cử tri): Labor 33%, One Nation 25%, Liberal 20%, Greens 12%. Ưu tiên hai đảng, Labor so với One Nation: 55 so với 45, từ 58 so với 42. Thủ hiến được ưa chuộng hơn: Malinauskas 43, Bernardi 20, Hurn 19.",
+      "src_hash": "2eb23f2bb4d5"
+    },
+    "sa.polls.2": {
+      "text": "DemosAU (5 đến 26 tháng 8 năm 2026, 1.012 cử tri): Labor 37%, One Nation 25%, Liberal 17%, Greens 13%. Ưu tiên hai đảng, Labor so với One Nation: 58 so với 42.",
+      "src_hash": "42cf8b4ffbf6"
+    },
+    "sa.polls.3": {
+      "text": "DemosAU cho InDaily (29 tháng 5 đến 15 tháng 6 năm 2026, 931 cử tri): Lao động 35%, One Nation 26%, Tự do 18%, Xanh 13%. Ưu tiên hai đảng, Lao động so với One Nation: 56 trên 44.",
+      "src_hash": "f78cde28193b"
+    },
+    "sa.polls.4": {
+      "text": "Số ghế trong Hạ viện Nam Úc gồm 47 ghế: Lao động 34, Tự do 5, One Nation 4, độc lập 4, Xanh 0. One Nation giành được ghế đầu tiên tại hạ viện trong cuộc bầu cử ngày 21 tháng 3 năm 2026, và lãnh đạo bang của đảng này, Cory Bernardi, có ghế tại Hội đồng Lập pháp.",
+      "src_hash": "db27f3fa32b7"
+    }
+  }
+}

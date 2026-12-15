@@ -1,0 +1,250 @@
+{
+  "strings": {
+    "title": {
+      "text": "Eleição Sul-Australiana de 2030: Comparação das Políticas dos Partidos",
+      "src_hash": "f22188eba449"
+    },
+    "sub": {
+      "text": "Trabalhista, Liberal, One Nation, Verdes. O que cada partido fez ou propôs desde a eleição de março de 2026 e o que prometeu antes dela. Cada ponto traz uma fonte numerada; “não encontrado” significa que as fontes consultadas não o mencionam. Última atualização: 15 dez 2026.",
+      "src_hash": "9b7cddeab951"
+    },
+    "notice": {
+      "text": "O Partido Trabalhista governa a Austrália do Sul desde a eleição de 21 de março de 2026. Suas entradas são decisões do governo e medidas orçamentárias; as entradas dos demais partidos são propostas e podem mudar antes da próxima eleição. Muitas entradas dos Liberais, dos Verdes e do One Nation são promessas anteriores à eleição, marcadas como feitas antes da eleição, pois foi encontrada pouca política pós-eleitoral.",
+      "src_hash": "f7f41f6dbb2c"
+    },
+    "pn_lib": {
+      "text": "SA Liberal Party",
+      "src_hash": "f396ab7b5a21"
+    },
+    "pn_grn": {
+      "text": "SA Greens",
+      "src_hash": "896e7ae417c1"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (SA)",
+      "src_hash": "cdc2bb67db5e"
+    },
+    "pd_lab": {
+      "text": "No governo desde 21 de março de 2026. Premier Peter Malinauskas",
+      "src_hash": "8344be4ab505"
+    },
+    "pd_lib": {
+      "text": "Oposição. Líder Ashton Hurn; vice-líder Josh Teague",
+      "src_hash": "578c8d3390a6"
+    },
+    "pd_grn": {
+      "text": "Sem cadeira na Câmara da Assembleia. Robert Simms é apresentado como líder do Partido Verde de Dakota do Sul...",
+      "src_hash": "cfc24e0e0ab2"
+    },
+    "pd_on": {
+      "text": "4 cadeiras na Câmara da Assembleia. Líder estadual Cory Bernardi (Conselho Legislativo)",
+      "src_hash": "63c7eb578cdc"
+    },
+    "ctx": {
+      "text": "A última eleição do estado australiano da Austrália do Sul foi realizada em 21 de março de 2026{1}. A Austrália do Sul tem mandatos fixos de quatro anos, com eleições no terceiro sábado de março; assim, a próxima está prevista para 16 de março de 2030{2}. Essa data é presumida, não anunciada; confirme-a no site da Comissão Eleitoral da Austrália do Sul.",
+      "src_hash": "e78f1a3f1636"
+    },
+    "termLine": {
+      "text": "Mandato: de 21 de março de 2026 a 16 de março de 2030 (presumido). {p}% decorridos.",
+      "src_hash": "3c582ac29751"
+    },
+    "polled": {
+      "text": "O dia da eleição chegou ou já passou. Consulte a Comissão Eleitoral de Dakota do Sul...",
+      "src_hash": "b01d65d1ca45"
+    },
+    "noteB": {
+      "text": "Os números orçamentários do Partido Trabalhista provêm do resumo do InDaily, pois as páginas do Premiê e do Tesouro não estavam legíveis. Afirmações sobre custos ou efeitos são apresentadas como alegação do respectivo partido. A página de receitas do Partido Verde não tem data. As três pesquisas são do mesmo instituto, DemosAU, e mostram o Partido Trabalhista contra o One Nation como disputa em duas vias preferenciais.",
+      "src_hash": "072cfb18cc64"
+    },
+    "pn_lab": {
+      "text": "SA Labor",
+      "src_hash": "a2c2e999c9c0"
+    }
+  },
+  "bullets": {
+    "sa.energy.lab.1": {
+      "text": "Os compromissos eleitorais do Partido Trabalhista incluem colocar a SA Water, projetos de água industrial, incluindo o Northern Water Project, e a State Strategic Gas Reserve sob um novo fundo, o SA Gas & Water Trust. Também incluem um acordo de fornecimento de gás doméstico de longo prazo com a Santos.",
+      "src_hash": "8beb6b1f37d8"
+    },
+    "sa.energy.lib.1": {
+      "text": "Os Liberais da SA prometem $40 milhões para dois programas de energia solar. Um é um fundo de $20 milhões para senhorios que oferecem um subsídio de $2.000 mais um empréstimo sem juros de $2.000 para imóveis de aluguel; o outro são $20 milhões para pequenas empresas, com acesso a até $50.000 para painéis solares no telhado e baterias.",
+      "src_hash": "bae2ede30fd0"
+    },
+    "sa.energy.lib.2": {
+      "text": "Os Liberais da SA prometem garantir uma nova usina termelétrica a gás natural e assegurar a operação contínua da Torrens Island Power Station B. A líder Ashton Hurn disse que um governo liberal vai \"garantir a geração de energia a gás para o futuro\".",
+      "src_hash": "2f45eb2b8ac5"
+    },
+    "sa.energy.lib.3": {
+      "text": "Os Liberais da SA também prometem restabelecer o Home Battery Scheme. Ashton Hurn sugeriu que o partido vai abandonar a meta do estado de 100 por cento de energias renováveis líquidas até 2027, meta definida pela primeira vez durante o governo liberal de Marshall, em 2019.",
+      "src_hash": "d2c6b4000eb2"
+    },
+    "sa.energy.on.1": {
+      "text": "A política federal de gás da One Nation, anunciada por Hanson, oferece um incentivo fiscal de 30 por cento para a exploração em troca de uma opção da Commonwealth de comprar uma participação de 30 por cento em novos projetos. Substituiria o Petroleum Resource Rent Tax nos novos projetos por uma royalty fixa sobre a produção, mantendo os projetos existentes no regime atual.",
+      "src_hash": "534675ba9c4e"
+    },
+    "sa.energy.grn.1": {
+      "text": "Antes das eleições (novembro de 2025), os Verdes propuseram proibir novas ligações de gás para residências e legislar a neutralidade carbónica até 2035, num plano de clima, energia e ambiente de 382 milhões de dólares, orçado para quatro anos.",
+      "src_hash": "e8dc02be0c14"
+    },
+    "sa.housing.lab.1": {
+      "text": "O Partido Trabalhista afirma que criaria um fundo para comprar até 500 milhões de dólares em terrenos para habitação, gerido pela Renewal SA. Os terrenos seriam objeto de um planeamento-mestre e vendidos ao setor privado com a condição de construírem, sendo as receitas das vendas reinvestidas no fundo. O partido afirma também que garantiria até 500 milhões de dólares de construção de apartamentos.",
+      "src_hash": "a2eaeed2af64"
+    },
+    "sa.housing.lab.2": {
+      "text": "O Partido Trabalhista propõe abolir o imposto de selo (stamp duty) para pessoas com 60 anos ou mais que vendam a sua casa atual e comprem uma habitação nova ou na planta, de valor até 2 milhões de dólares e de dimensão inferior à atual. O partido afirma que isto pouparia cerca de 103 000 dólares numa casa de 2 milhões de dólares e custaria 70 milhões de dólares nas estimativas previsionais (forward estimates).",
+      "src_hash": "cb9bb6eb289b"
+    },
+    "sa.housing.lab.3": {
+      "text": "O Partido Trabalhista prometeu construir 13.500 novas casas por ano se for reeleito. Propõe também um Livro de Padrões de Habitação com projetos pré-aprovados, em que os empreendimentos de baixa a média altura que cumpram as regras receberiam uma \"aprovação urbanística quase imediata\".",
+      "src_hash": "617b30fa85e8"
+    },
+    "sa.housing.lib.1": {
+      "text": "Os Liberais do Sul da Austrália afirmam que aboliriam o imposto de selo (stamp duty) para todos os compradores da primeira casa que adquiram uma residência nova ou já existente por menos de 1 milhão de dólares.",
+      "src_hash": "936a3ae82387"
+    },
+    "sa.housing.lib.2": {
+      "text": "Os Liberais do Sul da Austrália propõem uma isenção pontual de 15.000 dólares no imposto de selo para sul-australianos com mais de 55 anos que se mudem para uma casa menor avaliada em menos de 1,2 milhão de dólares. A líder Ashton Hurn disse que a medida custaria 46 milhões de dólares ao longo de quatro anos.",
+      "src_hash": "f9ccd3d78f3b"
+    },
+    "sa.housing.on.1": {
+      "text": "A proposta de habitação do One Nation não inclui o aumento do parque de habitação pública. O partido afirma que trabalharia com organizações privadas e comunitárias e acrescentaria incentivos para profissionais de ofícios, a fim de aumentar o número de trabalhadores qualificados e, assim, elevar a oferta de habitação.",
+      "src_hash": "998596bd1590"
+    },
+    "sa.housing.on.2": {
+      "text": "Pela plataforma federal One Nation, cidadãos estrangeiros que residem no exterior e titulares de vistos temporários teriam dois anos para vender a sua propriedade a um australiano. Pauline Hanson afirma que o partido também impediria estudantes internacionais, residentes não permanentes e cidadãos não australianos de comprar imóveis no futuro, e que os residentes permanentes não seriam afetados.",
+      "src_hash": "e72667b147c9"
+    },
+    "sa.housing.grn.1": {
+      "text": "Em 29 de maio de 2026, os Verdes pediram um congelamento de aluguéis por 12 meses e mais de 20.000 novas moradias.",
+      "src_hash": "4b96bfd2eaa8"
+    },
+    "sa.housing.grn.2": {
+      "text": "Antes das eleições, os Verdes propuseram 20.000 moradias públicas ao longo de quatro anos.",
+      "src_hash": "6fffff88aa19"
+    },
+    "sa.transport.lab.1": {
+      "text": "O ministro dos Transportes e da Infraestrutura, Joe Szakacs, disse que o programa visa aos desafios enfrentados por 68 conselhos municipais na gestão de quase 19.000 quilômetros de estradas pavimentadas.",
+      "src_hash": "8cf9426e0153"
+    },
+    "sa.transport.lib.1": {
+      "text": "Os Liberais da Austrália Meridional propõem uma tarifa fixa de 50 centavos para todos os serviços de transporte público metropolitano e de ônibus regionais. Afirmam que isso custaria aos contribuintes 240 milhões de dólares ao longo de quatro anos.",
+      "src_hash": "4c58b361751a"
+    },
+    "sa.transport.lib.2": {
+      "text": "Os Liberais prometem 211 milhões de dólares para um Desvio de Frete da Grande Adelaide, incluindo um desvio para o município de Truro e a duplicação da Ponte Swanport, e 1 bilhão de dólares ao longo de quatro anos para a manutenção de estradas. Prevê-se que o desvio custe 1,05 bilhão de dólares e depende de o governo federal pagar 80 por cento, com 525 milhões de dólares já comprometidos até agora.",
+      "src_hash": "f4441890667d"
+    },
+    "sa.transport.on.1": {
+      "text": "As fontes não apresentam uma política de transporte do One Nation da Austrália Meridional. A líder do partido em nível federal, Pauline Hanson, defendeu a conclusão da Inland Rail e depois sua extensão até Gladstone, em sua resposta ao orçamento federal de maio.",
+      "src_hash": "51a57f8cda23"
+    },
+    "sa.transport.grn.1": {
+      "text": "Em 29 de maio de 2026, os Verdes pediram transporte público gratuito.",
+      "src_hash": "94b82492dc07"
+    },
+    "sa.transport.grn.2": {
+      "text": "Antes da eleição, os Verdes propuseram tarifas de 50 centavos em todo o transporte público e 12 mil milhões de dólares para 100 km de novas linhas de elétrico.",
+      "src_hash": "f0d7791e42b2"
+    },
+    "sa.budget.lab.1": {
+      "text": "Orçamento 2026-27 (4 de junho de 2026): superávit operacional previsto em 189 milhões de dólares este ano, depois 285 milhões, 348 milhões e 327 milhões. A dívida líquida deverá atingir 53,6 mil milhões de dólares até 2030.",
+      "src_hash": "15dc9a7c8a62"
+    },
+    "sa.budget.lib.1": {
+      "text": "A 16 de junho de 2026, Hurn disse que 27 dos 28 departamentos gastaram acima do orçamento, num total de 1,3 mil milhões de dólares. Propôs um Projeto de Lei de Transparência das Finanças Públicas de 2026, o corte de 4.000 empregos administrativos e a elevação do limiar do imposto sobre a folha salarial de 1,5 milhões para 2,1 milhões de dólares.",
+      "src_hash": "916c1d42c63e"
+    },
+    "sa.budget.on.1": {
+      "text": "As fontes não apresentam qualquer política orçamental do One Nation South Australia. O partido federal afirma que removeria o GST sobre materiais de construção para habitações avaliadas em até 1 milhão de dólares, durante cinco anos, e removeria o GST sobre seguros.",
+      "src_hash": "59e7107de378"
+    },
+    "sa.budget.on.2": {
+      "text": "O partido federal afirma que introduziria a divisão da renda para famílias com filhos dependentes. Hanson estima que isso poderia deixar algumas famílias com uma só renda cerca de US$ 9.500 por ano mais bem-sucedidas financeiramente.",
+      "src_hash": "fdc556550ce4"
+    },
+    "sa.budget.on.3": {
+      "text": "O partido federal afirma que sairia do Acordo de Paris e extinguiria o Departamento de Mudança Climática, o que, segundo ele, economizaria US$ 30 bilhões. Também afirma que uma nova política de gás poderia dar ao governo uma participação em projetos nacionais, com os retornos usados para reduzir a dívida pública.",
+      "src_hash": "4977cb8f29fc"
+    },
+    "sa.budget.grn.1": {
+      "text": "O plano de receitas dos Verdes estima US$ 13,786 bilhões ao longo de quatro anos, incluindo royalties minerais de 20% (de 3,5% para 5%), royalties de petróleo de 25% (de 10%) e uma grande taxa sobre bancos de 0,1% por trimestre. A página não tem data e usa dados do Orçamento 2025-26.",
+      "src_hash": "580f97f3f14a"
+    },
+    "sa.services.lab.1": {
+      "text": "Os compromissos eleitorais do SA Labor incluem um programa de empréstimos sem juros para cuidados a idosos, de US$ 250 milhões, para apoiar 650 novas camas em lares de idosos. Incluem também unidades de avaliação de saúde mental junto aos serviços de urgência dos hospitais Royal Adelaide, Lyell McEwin e Noarlunga, e farmácias abertas 24 horas por dia, 7 dias por semana, em três áreas metropolitanas (US$ 13,2 milhões).",
+      "src_hash": "aa802bf474b8"
+    },
+    "sa.services.lab.2": {
+      "text": "Os compromissos de educação do Partido Trabalhista incluem 148 milhões de dólares para abolir as taxas escolares nas escolas públicas, 45,5 milhões de dólares para garantir a todas as crianças do ensino primário público acesso ao Outside of School Hours Care (serviço de cuidados fora do horário escolar) e 210 milhões de dólares para modernizar salas de aula e edifícios ao longo de quatro anos.",
+      "src_hash": "e484ff43a228"
+    },
+    "sa.services.lib.1": {
+      "text": "Os Liberais da Austrália do Sul propõem um hospital de 350 milhões de dólares no Vale Barossa e a manutenção do local do Women's and Children's Hospital como um polo de saúde. Propõem também isentar os clínicos gerais (GPs) do imposto sobre a folha de pagamento.",
+      "src_hash": "7a7724a7128b"
+    },
+    "sa.services.lib.2": {
+      "text": "Os Liberais propõem 162 milhões de dólares para a formação de enfermeiros e parteiras e para pagamentos que incentivem a permanência ou o regresso ao SA Health ou a transferência para a Austrália do Sul. Propõem também 37 milhões de dólares para aumentar a tarifa de alojamento do Patient Assistance Transport Scheme de 44 para 110 dólares.",
+      "src_hash": "1655a9d9f42b"
+    },
+    "sa.services.lib.3": {
+      "text": "Os Liberais propõem 240 milhões de dólares para reduzir as tarifas regulares do Adelaide Metro para 50 cêntimos e 120 milhões de dólares para manutenção básica e infraestrutura nas escolas públicas estaduais. Propõem também um Breaking the Cycle Fund de 40 milhões de dólares para apoio e reabilitação de jovens de alto risco.",
+      "src_hash": "c6fd0c7c22d8"
+    },
+    "sa.services.on.1": {
+      "text": "O One Nation federal prometeu retirar a Austrália da Organização Mundial da Saúde e extinguir a Administração de Produtos Terapêuticos, transferindo as suas \"funções essenciais\" para o ministério da saúde. Também propôs acrescentar identificação com fotografia aos cartões Medicare.",
+      "src_hash": "bea742b77ca1"
+    },
+    "sa.services.on.2": {
+      "text": "O One Nation propõe uma comissão real de inquérito sobre a forma como os governos australianos geriram a COVID-19 e opõe-se às obrigatoriedades de vacinação contra a COVID-19. Propõe ainda reverter a legislação sobre o aborto a nível estadual, incluindo um limite gestacional inferior e aconselhamento para mulheres que considerem fazer um aborto.",
+      "src_hash": "e83025596635"
+    },
+    "sa.services.grn.1": {
+      "text": "Antes das eleições, os Verdes propuseram 50 clínicas de saúde locais gratuitas, ambulância gratuita para titulares de pensões e de benefícios sociais, financiamento total das escolas estaduais até 2029 e a implementação das recomendações da Comissão Real sobre violência doméstica, familiar e sexual.",
+      "src_hash": "bf111c7ebb5e"
+    },
+    "sa.other.lab.1": {
+      "text": "O Orçamento inclui 45,5 milhões de dólares ao longo de quatro anos para o Cuidado Fora do Horário Escolar em 68 escolas primárias (2.300 vagas).",
+      "src_hash": "3d8d27193982"
+    },
+    "sa.other.lib.1": {
+      "text": "A Coligação federal afirma que trabalhou com o Gabinete do Orçamento Parlamentar e estima que o seu pacote de migração teria um pequeno impacto orçamental positivo de cerca de 260 milhões de dólares ao longo de quatro anos.",
+      "src_hash": "135b5f0aac2e"
+    },
+    "sa.other.lib.2": {
+      "text": "O senador liberal sul-australiano Andrew McLachlan criticou o tom da abordagem do líder federal em relação à migração, dizendo que o termo \"migração em massa\" é \"inaceitável\". Afirmou também que impedir os residentes permanentes de receber prestações sociais criaria \"dois tipos de membros na comunidade\", ao mesmo tempo que concordou que os níveis de migração devem ser discutidos.",
+      "src_hash": "2da8da514f50"
+    },
+    "sa.other.on.1": {
+      "text": "O One Nation federal (as fontes não apresentam nenhuma política específica para a Austrália do Sul sobre este tema) afirma que reduziria a população de migrantes temporários em mais de 750.000 pessoas ao longo de três anos, sobretudo titulares de vistos temporários e não cidadãos que permanecem além do prazo do visto. Diz que a migração líquida de longa duração seria negativa durante esses anos, seguida de um limite de 130.000 por ano.",
+      "src_hash": "76c6b0bbe9a3"
+    },
+    "sa.other.on.2": {
+      "text": "O partido federal afirma que os que permanecem além do prazo do visto teriam três meses para sair ou enfrentariam uma proibição vitalícia, e que a migração proveniente de países com alertas de viagem por terrorismo ou outros riscos extremos de segurança seria suspensa. Afirma ainda que cortaria o apoio jurídico financiado pelos impostos para recursos de vistos, enquanto as universidades poderiam continuar a matricular mais de 100.000 estudantes internacionais por ano.",
+      "src_hash": "b48405a8a178"
+    },
+    "sa.other.on.3": {
+      "text": "O partido federal afirma que cortaria o programa de refugiados de 20.000 vagas por ano para 2.000 e extinguiria o programa de visto permanente para pais, com os pais migrantes passando a ser patrocinados por famílias ou a visitar com vistos temporários. Hanson afirma que isso economizaria para o orçamento mais de US$ 140 bilhões em 10 anos.",
+      "src_hash": "0329fa594c65"
+    },
+    "sa.other.grn.1": {
+      "text": "Os Verdes propõem um imposto de 65% sobre máquinas de jogos com eliminação gradual por recompra de licenças, e o cancelamento da reforma do North Adelaide Golf Club, de US$ 50 milhões. A página não tem data.",
+      "src_hash": "b755c4f047f5"
+    },
+    "sa.polls.1": {
+      "text": "DemosAU (3 a 24 de novembro de 2026, 975 eleitores): Trabalhista 33%, One Nation 25%, Liberal 20%, Verdes 12%. Preferência em duas vias, Trabalhista contra One Nation: 55 a 45, antes 58 a 42. Preferência para premiê: Malinauskas 43, Bernardi 20, Hurn 19.",
+      "src_hash": "2eb23f2bb4d5"
+    },
+    "sa.polls.2": {
+      "text": "DemosAU (5 a 26 de agosto de 2026, 1.012 eleitores): Trabalhista 37%, One Nation 25%, Liberal 17%, Verdes 13%. Preferência em duas vias, Trabalhista contra One Nation: 58 a 42.",
+      "src_hash": "42cf8b4ffbf6"
+    },
+    "sa.polls.3": {
+      "text": "DemosAU para o InDaily (29 de maio a 15 de junho de 2026, 931 eleitores): Trabalhista 35%, One Nation 26%, Liberal 18%, Verdes 13%. Preferência bipartidária, Trabalhista contra One Nation: 56 a 44.",
+      "src_hash": "f78cde28193b"
+    },
+    "sa.polls.4": {
+      "text": "Cadeiras na Câmara de Assembleia de 47 lugares: Trabalhista 34, Liberal 5, One Nation 4, independentes 4, Verdes 0. O One Nation conquistou as suas primeiras cadeiras na câmara baixa nas eleições de 21 de março de 2026, e o seu líder estadual, Cory Bernardi, ocupa um lugar no Conselho Legislativo.",
+      "src_hash": "db27f3fa32b7"
+    }
+  }
+}
