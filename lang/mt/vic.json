@@ -66,17 +66,9 @@
     }
   },
   "bullets": {
-    "vic.energy.lib.1": {
-      "text": "Il-Koalizzjoni tgħid li tkanċella l-linja tat-trażmissjoni VNI West u tħassar is-setgħat ta' akkwist obbligatorju u l-multi għall-bdgiet li jirrifjutaw aċċess għall-art. Tgħid ukoll li tippermetti proġetti ġodda konvenzjonali tal-gas u terġa' tiftaħ Victoria għall-esplorazzjoni tal-gas.",
-      "src_hash": "653d0a05c23f"
-    },
     "vic.energy.lib.2": {
       "text": "Il-Koalizzjoni tipproponi Rekwiżit tas-Sigurtà tal-Enerġija, bl-industrija tiffcharacteriżża f'irkant biex tipprovdi kapaċità firm. Hija tiddeskrivi dan bħala \"aġnostiku teknoloġikament\" iżda tgħid li l-ġenerazzjoni bil-gas hija mistennija tipprovdi l-biċċa l-kbira tal-kapaċità firming.",
       "src_hash": "002792ebe380"
-    },
-    "vic.energy.lib.3": {
-      "text": "Il-Koalizzjoni tgħid li tħassar ir-rekwiżiti biex certi apparat tal-gas jiġi sostitwit b'elettriku, u tappoġġja parks solari urbani għal bjut kummerċjali u industrijali. Hija vvotat favur il-leġiżlazzjoni għal net zero sal-2045 u 95% elettriku rinnovabbli sal-2035.",
-      "src_hash": "1a79c5d9b532"
     },
     "vic.energy.grn.1": {
       "text": "Il-Greens ta' Victoria jgħidu li jinvestu $2 biljun addizzjonali fil-Kummissjoni Statali tal-Elettriku għal bini kbir ta' rinnovabbli pubbliċi, u jistabbilixxu bejjiegħ pubbliku tal-enerġija taħt is-SEC. Jgħidu wkoll li jiżguraw li l-erba' unitajiet ta' Yallourn jagħlqu kif ippjanat fl-2028, jipprojbixxu l-ħfir taż-żejt u l-gas fl-oċeani ta' Victoria, u jdoppjaw ir-royalties fuq kumpaniji tal-faħam u tal-gas.",
@@ -85,10 +77,6 @@
     "vic.energy.grn.2": {
       "text": "Il-Greens jipproponu vawċer tal-Greens Power li jilħaq sa $3,000 għal kerrejja u sa $1,500 għal min jgħix f'daru proprja, li jista' jintuża fuq pannelli solari, batteriji, insulazzjoni u apparat elettriku effiċjenti. Il-politika tagħhom dwar l-enerġija fl-istat titlob ukoll self appoġġjat mill-gvern għal titjib effiċjenti tad-djar, pannelli solari u batteriji, bil-ħlas ta' dan is-self imdewwem sa ma tinbiegħ id-dar.",
       "src_hash": "6863f30641e1"
-    },
-    "vic.energy.lab.1": {
-      "text": "Il-miri leġiżlati ta' Victoria huma emissjonijiet nett żero sal-2045 u tnaqqis ta' 75-80% fl-emissjonijiet sal-2035. L-istat għandu wkoll miri leġiżlati għall-elettriku mir-rinnovabbli ta' 65% sal-2030 u 95% sal-2035.",
-      "src_hash": "e7862041750e"
     },
     "vic.energy.lab.2": {
       "text": "Il-gvern Labor iffirma ftehim ma' Iberdrola biex jibni VNI West, linja ta' trażmissjoni ta' 240 kilometru b'kost ta' $7.6 biljun, u Labor għadu impenjat għaliha. Il-Premier Ben Carroll beda reviżjoni tal-ispiża tal-Western Renewables Link.",

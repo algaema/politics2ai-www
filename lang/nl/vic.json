@@ -66,17 +66,9 @@
     }
   },
   "bullets": {
-    "vic.energy.lib.1": {
-      "text": "De Coalition zegt dat ze de transmissielijn VNI West zou schrappen en de bevoegdheden tot gedwongen onteigening en de boetes voor boeren die toegang tot hun grond weigeren, zou intrekken. Ze zegt ook dat ze nieuwe conventionele gasprojecten zou toestaan en Victoria opnieuw open zou stellen voor gasexploratie.",
-      "src_hash": "653d0a05c23f"
-    },
     "vic.energy.lib.2": {
       "text": "De Coalition stelt een Energy Security Requirement voor, waarbij de industrie in een veiling biedt om vast vermogen te leveren. Ze omschrijft dit als \"technologisch neutraal\", maar zegt dat van gasgestookte opwekking wordt verwacht dat ze het grootste deel van het vaste vermogen levert.",
       "src_hash": "002792ebe380"
-    },
-    "vic.energy.lib.3": {
-      "text": "De Coalition zegt dat ze de verplichtingen om bepaalde gastoestellen door elektrische te vervangen, zou intrekken, en zegt dat ze zonneparken in stedelijke gebieden voor commerciële en industriële daken zou steunen. Ze heeft voor de wetgeving voor netto nul tegen 2045 en 95% hernieuwbare elektriciteit tegen 2035 gestemd.",
-      "src_hash": "1a79c5d9b532"
     },
     "vic.energy.grn.1": {
       "text": "De Victoriaanse Greens zeggen dat ze extra 2 miljard dollar zouden investeren in de State Electricity Commission voor een grootschalige uitbouw van publiek eigendom van hernieuwbare energie, en binnen de SEC een publieke energieleverancier zouden opzetten. Ze zouden ook ervoor zorgen dat de vier eenheden van Yallourn zoals gepland in 2028 sluiten, het boren naar olie en gas in de oceanen van Victoria verbieden, en de royalty's op kolen- en gasbedrijven verdubbelen.",
@@ -85,10 +77,6 @@
     "vic.energy.grn.2": {
       "text": "De Greens stellen een Greens Power-voucher voor van maximaal $3.000 voor huurders en maximaal $1.500 voor eigenaar-bewoners, te gebruiken voor zonnepanelen, batterijen, isolatie en efficiënte elektrische apparaten. Hun energiebeleid op staatsniveau pleit ook voor door de overheid gesteunde leningen voor energiebesparende verbeteringen van huishoudens, zonnepanelen en batterijen, waarbij de terugbetaling wordt uitgesteld tot de woning wordt verkocht.",
       "src_hash": "6863f30641e1"
-    },
-    "vic.energy.lab.1": {
-      "text": "De wettelijke doelstellingen van Victoria zijn netto-nulemissies in 2045 en een emissiereductie van 75-80% in 2035. De deelstaat heeft ook wettelijke doelstellingen voor hernieuwbare elektriciteit van 65% in 2030 en 95% in 2035.",
-      "src_hash": "e7862041750e"
     },
     "vic.energy.lab.2": {
       "text": "De Labor-regering heeft een overeenkomst getekend met Iberdrola om VNI West te bouwen, een transmissielijn van 240 kilometer en $7,6 miljard, en Labor blijft zich daaraan committeren. Premier Ben Carroll is begonnen met een kostenherziening van de Western Renewables Link.",

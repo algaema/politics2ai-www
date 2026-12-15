@@ -66,17 +66,9 @@
     }
   },
   "bullets": {
-    "vic.energy.lib.1": {
-      "text": "Koalicija tvrdi da bi otkazala prijenosni dalekovod VNI West i ukinula ovlasti za prisilno otkupljivanje zemljišta te kazne za poljoprivrednike koji odbiju pristup svojoj zemlji. Također tvrdi da bi dopustila nove konvencionalne projekte plina i ponovno otvorila Viktoriju za istraživanje plina.",
-      "src_hash": "653d0a05c23f"
-    },
     "vic.energy.lib.2": {
       "text": "Koalicija predlaže zahtjev za energetskom sigurnošću, pri čemu industrija sudjeluje na aukciji za nuđenje pouzdanog kapaciteta. Opisuje to kao \"tehnološki neutralno\", ali kaže da se očekuje da će proizvodnja iz plinskih elektrana pružiti većinu tog pouzdanog kapaciteta.",
       "src_hash": "002792ebe380"
-    },
-    "vic.energy.lib.3": {
-      "text": "Koalicija tvrdi da bi ukinula zahtjeve za zamjenu određenih plinskih uređaja električnima te da bi podržala urbane solarne parkove za komercijalne i industrijske krovove. Glasala je za zakon o neto nultoj emisiji do 2045. i 95 % obnovljive električne energije do 2035.",
-      "src_hash": "1a79c5d9b532"
     },
     "vic.energy.grn.1": {
       "text": "Viktorijanski Zeleni tvrde da bi uložili dodatnih 2 milijarde dolara u Državnu komisiju za električnu energiju (State Electricity Commission) radi velike izgradnje obnovljivih izvora u javnom vlasništvu te osnovali javnog opskrbljivača električnom energijom unutar SEC-a. Također bi osigurali da se četiri bloka Yallourna zatvore prema planu 2028., zabranili bušenje za naftu i plin u oceanima Viktorije te udvostručili naknade (royalties) za tvrtke koje proizvode ugljen i plin.",
@@ -85,10 +77,6 @@
     "vic.energy.grn.2": {
       "text": "Zeleni predlažu bon Greens Power vrijedan do 3.000 $ za stanare i do 1.500 $ za vlasnike koji sami žive u svojoj nekretnini, a može se koristiti za solarne panele, baterije, izolaciju i energetski učinkovite električne uređaje. Njihova državna energetska politika također predviđa zajmove uz državno jamstvo za poboljšanja energetske učinkovitosti kućanstava, solarne panele i baterije, pri čemu se otplata odgađa do prodaje nekretnine.",
       "src_hash": "6863f30641e1"
-    },
-    "vic.energy.lab.1": {
-      "text": "Zakonom propisani ciljevi Viktorije su neto nulta emisija do 2045. i smanjenje emisija za 75–80 % do 2035. Država također ima zakonom propisane ciljeve za obnovljivu električnu energiju: 65 % do 2030. i 95 % do 2035.",
-      "src_hash": "e7862041750e"
     },
     "vic.energy.lab.2": {
       "text": "Laburistička vlada potpisala je sporazum s tvrtkom Iberdrola o izgradnji VNI West, 240 kilometara duge prijenosne linije vrijedne 7,6 milijardi $, a laburisti ostaju predani tom projektu. Premijer Ben Carroll pokrenuo je reviziju troškova za Western Renewables Link.",

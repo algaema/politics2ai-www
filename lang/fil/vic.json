@@ -66,17 +66,9 @@
     }
   },
   "bullets": {
-    "vic.energy.lib.1": {
-      "text": "Sinabi ng Coalition na kakanselahin nito ang linya ng transmisyon na VNI West at babawiin ang mga kapangyarihan sa sapilitang pagkuha ng lupa at ang mga multa para sa mga magsasaka na tumatangging payagan ang access sa kanilang lupa. Sinabi rin nitong papayagan nito ang mga bagong konbensyonal na proyektong gas at muling bubuksan ang Victoria sa paggalugad ng gas.",
-      "src_hash": "653d0a05c23f"
-    },
     "vic.energy.lib.2": {
       "text": "Nagmungkahi ang Coalition ng Energy Security Requirement, kung saan ang industriya ay magbi-bid sa isang subasta upang magbigay ng firm capacity. Inilarawan ito ng Coalition bilang \"walang kinikilingang teknolohiya\" ngunit sinabi nitong inaasahang ang kuryenteng mula sa gas ang magbibigay ng karamihan sa firming capacity.",
       "src_hash": "002792ebe380"
-    },
-    "vic.energy.lib.3": {
-      "text": "Sinabi ng Coalition na babawiin nito ang mga kahilingang palitan ang ilang gas na kagamitan ng mga de-kuryenteng kagamitan, at susuportahan nito ang mga solar park sa lungsod para sa mga bubong ng komersyal at industriyal na gusali. Bumoto ito pabor sa batas para sa net zero pagsapit ng 2045 at 95% na renewable na kuryente pagsapit ng 2035.",
-      "src_hash": "1a79c5d9b532"
     },
     "vic.energy.grn.1": {
       "text": "Sinabi ng Victorian Greens na maglalaan sila ng karagdagang $2 bilyon sa State Electricity Commission para sa malawakang pagtatayo ng mga renewable na pag-aari ng pamahalaan, at magtatatag sila ng isang pampublikong tagapagbigay ng kuryente sa loob ng SEC. Titiyakin din nilang magsasara ang apat na yunit ng Yallourn gaya ng nakaplano sa 2028, ipagbabawal ang pagbabarena ng langis at gas sa mga karagatan ng Victoria, at dodoblehin ang royalties ng mga kumpanya ng karbon at gas.",
@@ -85,10 +77,6 @@
     "vic.energy.grn.2": {
       "text": "Iminumungkahi ng Greens ang isang Greens Power voucher na nagkakahalaga ng hanggang $3,000 para sa mga nagpapaupa at hanggang $1,500 para sa mga may-ari na sila mismo ang nakatira sa bahay. Magagamit ito sa solar, baterya, insulation at mahusay na de-kuryenteng kagamitan. Nananawagan din ang kanilang patakaran sa enerhiya ng estado para sa mga pautang na suportado ng pamahalaan para sa mga pag-upgrade ng kahusayan ng bahay, solar panel at baterya, kung saan ipagpapaliban ang pagbabayad hanggang maibenta ang bahay.",
       "src_hash": "6863f30641e1"
-    },
-    "vic.energy.lab.1": {
-      "text": "Ang mga batas na target ng Victoria ay net zero emissions pagdating ng 2045 at 75-80% na pagbawas ng emisyon pagdating ng 2035. Mayroon din ang estado na batas na target sa renewable na kuryente na 65% pagdating ng 2030 at 95% pagdating ng 2035.",
-      "src_hash": "e7862041750e"
     },
     "vic.energy.lab.2": {
       "text": "Pumirma ang gobyernong Labor ng kasunduan sa Iberdrola para itayo ang VNI West, isang 240-kilometrong linya ng transmisyon na nagkakahalaga ng $7.6 bilyon, at nananatiling nakatuon dito ang Labor. Sinimulan ni Premier Ben Carroll ang pagrepaso sa gastos ng Western Renewables Link.",

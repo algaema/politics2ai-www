@@ -9,7 +9,6 @@
   "party_sources": {
     "lab": [
       "vic.carroll",
-      "vic.a7a58cb5",
       "vic.b6e57636",
       "vic.f527268d",
       "vic.dc15444a",
@@ -18,7 +17,6 @@
     ],
     "lib": [
       "vic.dec4",
-      "vic.a7a58cb5",
       "vic.b6e57636",
       "vic.072f7ff8",
       "vic.caab709a",
@@ -56,40 +54,12 @@
   },
   "bullets": [
     {
-      "id": "vic.energy.lib.1",
-      "topic": "energy",
-      "party": "lib",
-      "text": "The Coalition says it would cancel the VNI West transmission line and repeal the compulsory acquisition powers and fines for farmers who refuse land access. It also says it would allow new conventional gas projects and reopen Victoria to gas exploration.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.a7a58cb5",
-        "vic.b6e57636"
-      ],
-      "retrieved_at": "2026-12-15",
-      "phase": "before",
-      "dated": "2026-11-25"
-    },
-    {
       "id": "vic.energy.lib.2",
       "topic": "energy",
       "party": "lib",
       "text": "The Coalition proposes an Energy Security Requirement, with industry bidding in an auction to supply firm capacity. It describes this as \"technologically agnostic\" but says gas-fired generation is expected to provide most of the firming capacity.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.b6e57636"
-      ],
-      "retrieved_at": "2026-12-15",
-      "phase": "before",
-      "dated": "2026-11-25"
-    },
-    {
-      "id": "vic.energy.lib.3",
-      "topic": "energy",
-      "party": "lib",
-      "text": "The Coalition says it would repeal the requirements to replace certain gas appliances with electric ones, and support urban solar parks for commercial and industrial rooftops. It voted in favour of the legislation for net zero by 2045 and 95% renewable electricity by 2035.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.a7a58cb5",
         "vic.b6e57636"
       ],
       "retrieved_at": "2026-12-15",
@@ -118,20 +88,6 @@
       "source_ids": [
         "vic.b6e57636",
         "vic.e2e2cc8a"
-      ],
-      "retrieved_at": "2026-12-15",
-      "phase": "before",
-      "dated": "2026-11-25"
-    },
-    {
-      "id": "vic.energy.lab.1",
-      "topic": "energy",
-      "party": "lab",
-      "text": "Victoria's legislated targets are net zero emissions by 2045 and 75-80% emissions cuts by 2035. The state also has legislated renewable electricity targets of 65% by 2030 and 95% by 2035.",
-      "claim_type": "fact",
-      "source_ids": [
-        "vic.a7a58cb5",
-        "vic.b6e57636"
       ],
       "retrieved_at": "2026-12-15",
       "phase": "before",
