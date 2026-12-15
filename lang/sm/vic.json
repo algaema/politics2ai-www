@@ -1,0 +1,330 @@
+{
+  "strings": {
+    "title": {
+      "text": "Palota a Victoria 2030: Faatusatusaga o Faiga Faafuaseʻi a Vaega",
+      "src_hash": "0e6ea7d55b3d"
+    },
+    "sub": {
+      "text": "Liberal-National Coalition, Greens, Labor, One Nation. O le mea na faasoa atu e vaega taʻitasi i le palota o Novema 2026, ma le mea ua suia talu ai. O faamatalaga taʻitasi o loo i ai se numera o le faamaoniga. Na faafouina ia 15 Tesema 2026.",
+      "src_hash": "5b32fa0bfe79"
+    },
+    "notice": {
+      "text": "Na leiloa e Labor le pule i le palota o 28 Novema 2026, o lea e le faatinoina ai ana folafolaga o le kamupeni pe afai e le faavaega fou poʻo le palemene e talia ia. E faapena foi i le Greens ma One Nation. O folafolaga o le kamupeni a le Coalition foi e mafai ona suia ona o loo i ai nei i le pule. O faamatalaga taʻitasi o loo faailoa mai pe na fai muamua pe talu ai le palota, ma le aso o lona faamaoniga sili ona fou.",
+      "src_hash": "52d5f3a060be"
+    },
+    "cdLabel": {
+      "text": "Faitau aso i le palota a le isi taimi: Aso Sataiti 30 Novema 2030, 8:00 i le taeao AEDT (aso ua manatu ai)",
+      "src_hash": "a2257b14c40e"
+    },
+    "termLine": {
+      "text": "Tau: 28 Novema 2026 i le 30 Novema 2030 (o le manatu). {p}% ua uma.",
+      "src_hash": "721ed73982ea"
+    },
+    "polled": {
+      "text": "Ua oo mai pe ua mavae le aso o palota. Va'ai i le Victorian Electoral Commission mo taunuuga.",
+      "src_hash": "c41be3db99d2"
+    },
+    "noteB": {
+      "text": "Na faia e le Coalition le malo ina ua mavae le palota a Novema 2026, o lea o nisi o mea ua faia e pule ma o isi o fuafuaga. “Campaign” o lo'o faailoa ai se mea na folafola e se pati a'o le'i o lea palota; e ono suia e pati nei tulaga a'o le'i oo i le 2030. O upu e uiga i tagata tetee o lo'o faailoa ai o le manatu a lea pati. E leai ni faiga o malaga i Victoria na maua i faamatalaga na sua'ia; o le malaga i totonu o le atunuu o se mataupu o le malo tele.",
+      "src_hash": "18b9ab736c8f"
+    },
+    "pn_lab": {
+      "text": "Victorian Labor",
+      "src_hash": "78bff48e9290"
+    },
+    "pn_lib": {
+      "text": "Liberal-National Coalition",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Greens o Victoria",
+      "src_hash": "82f5c7df7cff"
+    },
+    "pn_on": {
+      "text": "One Nation (Victoria)",
+      "src_hash": "aa417f50d62d"
+    },
+    "pd_lab": {
+      "text": "Na leiloa le pulega ia Novema 2026. Na leiloa e le taitai Ben Carroll lona nofoa; e leai se sui na maua seia oo i le aso 8 Tesema",
+      "src_hash": "a683a9ae0cb0"
+    },
+    "pd_lib": {
+      "text": "I le malo. Palemia Jess Wilson (Liberal) ma Sui Palemia Danny O’Brien (Nationals)",
+      "src_hash": "3ed67bdd8959"
+    },
+    "pd_grn": {
+      "text": "Autu faitio lautele. Taitai Ellen Sandell",
+      "src_hash": "21d1fbf0d23d"
+    },
+    "pd_on": {
+      "text": "Taitai Colleen Harkin, filifilia pe a uma le palota",
+      "src_hash": "408f560ce3aa"
+    },
+    "ctx": {
+      "text": "O le palota mulimuli a Victoria na faia i le 28 Novema 2026{1}, ma o le faitauina o palota e le'i uma ia Tesema 8{2}. E iai tau masani a Victoria, o lea e faamoemoeina o le palota sosoo i le aso Aso Toonai mulimuli o Novema 2030. O lenei aso ua faauigaina, e le o faalauiloaina; faamautinoaina i le upega a le Victorian Electoral Commission.",
+      "src_hash": "29b7403be94d"
+    }
+  },
+  "bullets": {
+    "vic.energy.lib.1": {
+      "text": "E fai mai le Coalition e faaumatia e ia le laina o uila VNI West ma faaumatia foi le mana o le faia o fanua e fai ma tulafono ma tupe faasalaga mo tagata faifaatoaga e musu ai i le tuʻuina atu o fanua. E fai mai foi e faatagaina e ia ni galuega fou o kasa masani ma toe tatalo Victoria mo le suʻesuʻeina o kasa.",
+      "src_hash": "653d0a05c23f"
+    },
+    "vic.energy.lib.2": {
+      "text": "E fao mai le Coalition se Manaoga mo le Saogalemu o Malosiʻi Uila, ma kamupani e tauva i se faatauga e maua ai le malosi faamautu. E faamatalaina e ia o se mea \"e le faalagolago i le faatekonolosi\" ae fai mai e manatu e tele lava le malosi faamautu e maua mai i gaosiga uila e faaaogaina ai kasa.",
+      "src_hash": "002792ebe380"
+    },
+    "vic.energy.lib.3": {
+      "text": "E fai mai le Coalition latou te faaumatia manaoga e suia ai nisi masini kasa i masini uila, ma lagolagoina malae solar o taulaga mo tuatusi faapisinisi ma faletaliga. Na palota o ia e fiafia i tulafono mo le net zero innoa le 2045 ma le 95% uila toe faafouina innoa le 2035.",
+      "src_hash": "1a79c5d9b532"
+    },
+    "vic.energy.grn.1": {
+      "text": "E fai mai le Vitoria Greens latou te tuʻuina atu le $2 piliona faaopoopo i le State Electricity Commission mo se fausiaga tele o malosi toe faafouina e pule ai le malo, ma faatu se faletaulaga uila lautele i totonu o le SEC. E latou te faamautinoaina foi e tapunia iunite e fa o Yallourn i le 2028 e pei ona fuafuaina, faasāina le keina o suau'u ma kasa i sami o Victoria, ma faalua le totogi a kamupani koale ma kasa.",
+      "src_hash": "254f3bdf32af"
+    },
+    "vic.energy.grn.2": {
+      "text": "Ua fuafua e le Greens se faamaoniga o le Greens Power e oo i le $3,000 mo tagata e nofoia fale ma e oo i le $1,500 mo tagata e nofo i a latou lava fale, e mafai ona faaaogaina mo solar, pa'aumu eletise, faaelegaina ma mea eletise e lelei le faaaogaina. O lana tulafono malosi mo le malosi o le setete e manaʻo foi i nama a le malo e faalagolago i ai mo faaleleiga o le lelei o fale, solar ma pa'aumu eletise, ma o le toe totogiina e tuʻu i tua seia faatauina le fale.",
+      "src_hash": "6863f30641e1"
+    },
+    "vic.energy.lab.1": {
+      "text": "O sini tulafono a Vikitoria o le leai o se faasalaga o le ea i le 2045 ma le faaitiitia o faasalaga o le ea e 75-80% i le 2035. O le setete e iai foi sini tulafono mo eletise faafouina: 65% i le 2030 ma 95% i le 2035.",
+      "src_hash": "e7862041750e"
+    },
+    "vic.energy.lab.2": {
+      "text": "Na faia e le malo a le Labor se feagaiga ma Iberdrola e fausia ai le VNI West, o se laina faafefe eletise e 240 kilomita, e $7.6 piliona, ma o le Labor o loo tumau pea i ai. Ua amata e le Palemia Ben Carroll se iloiloga o tau o le Western Renewables Link.",
+      "src_hash": "7e429c5c93fe"
+    },
+    "vic.energy.lab.3": {
+      "text": "O sini a Vikitoria mo malosi gau i le sami o le 2 GW i le 2032, 4 GW i le 2035 ma 9 GW i le 2040, ma o le faatauga muamua mo le 2 GW o loo tapunia tuʻuga ia Aukuso 2027. O fale fou o le a faia e faaaogaina eletise naʻo le eletise mai Ianuari 2027, ma o loo faasaina e le malo fale fou mai le fesootaiga o le kesi.",
+      "src_hash": "535f08ff90ab"
+    },
+    "vic.energy.on.1": {
+      "text": "Ua fai mai One Nation e le faatagaina e tapunia le nofoaga eletise o Loy Yang A i le 2035 e pei ona fuafuaina, ma e tumau ai le faagaoioiina o eletise malala i Victoria. Na fai mai lana taitai a le setete, Warren Pickering, e leai se talanoaga a le pati ma le sui o le nofoaga e uiga i lenei mea po o le tau o lenei mea i le setete.",
+      "src_hash": "15790680304d"
+    },
+    "vic.energy.on.2": {
+      "text": "Ua folafola e One Nation e faaumatia uma sini ma subsidies o le net-zero, faamuta le faasaina a Victoria i le 1983 i le eletise nukelea, ma faamuta VNI West, le Western Renewables Link ma isi galuega feso'ota'i eletise tetele. E faaumatia foi e ia nofoaga eletise faafouina ma le itu gataifale mo le matagi i le sami.",
+      "src_hash": "8fa73e0faf0a"
+    },
+    "vic.energy.on.3": {
+      "text": "Ua fai mai One Nation e faamuta le faasaina o le kasa i fale ma lagolagoina le aveina o kasa mai le sami mo pisinisi. E faasaina foi e ia fale faamaumau data fou ma teuga bateri i fanua faifaamoemoe, ma manaʻomia le faalauiloaina o le nuu ma fuafuaga o pulega vai mo i latou e latalata i fale.",
+      "src_hash": "d89fafa136ca"
+    },
+    "vic.housing.lib.1": {
+      "text": "E manaʻo le Coalition e toe faafoʻi atiʻi le tapulaʻa o fanua e leai ai se tatau, i le $300,000. O ana fuafuaga mo fale e aofia ai le atinaʻeina vave o nofoaga tupu i tua i nisi itu, faateleina le matafaioi a faigaluega a nuu i le fuafuaina, ma le faamaeaina o tulaga tuai o Precinct Structure Plans.",
+      "src_hash": "9f8182c1a1ad"
+    },
+    "vic.housing.grn.1": {
+      "text": "Ana fai i le faamoemoe o le campaign: $4bn e fausia ai fale lautele e 88,000 ma faafoʻi lelei fale o loʻo iai, ma taofia le faaumatia o faletele lautele.",
+      "src_hash": "fdc4b8637925"
+    },
+    "vic.housing.grn.2": {
+      "text": "Le taofia o totogi o fale, ona sosoo ai ni tapulaʻa ina ia le sili atu le siʻitia o totogi o fale nai lo totogi o galuega.",
+      "src_hash": "ab718bb46994"
+    },
+    "vic.housing.grn.3": {
+      "text": "Faaumatia le stamp duty mo fale i lalo o $1.1m ma faaitiitia i lalo o $1.6m.",
+      "src_hash": "51d7464ef9ed"
+    },
+    "vic.housing.lab.1": {
+      "text": "Ua fai mai le Labor o le a latou toe faafoʻi le tulaga lautele o le tulaga totogi o fanua i le $300,000, e liliu ai le suiga o le 2023 na faaitiitia ai i le $50,000. O le tulaga totogi o le a siʻitia i le $25,000 i le tausaga taʻitasi o le 2027/28, 2028/29 ma le 2029/30, ona faaauau siʻitia lea seia oo i le $300,000 i le 2033/34, ma le tau e fai mai le Labor e $230 miliona i le lima tausaga.",
+      "src_hash": "3f2faddc096d"
+    },
+    "vic.housing.lab.2": {
+      "text": "Ua fai mai le Labor e fausia e le 25,600 fale fou ma le Commonwealth ma faatumauina mo tagata e muamua ona faatau fale mo se taimi ina ua uma ona faia. E faasolo i luga atu o le 20 nofoaga, ma e faamoemoe o le vaega muamua e oo mai i le 2027. E faamatalaina e le Labor o se faatupega e $499 miliona.",
+      "src_hash": "5a799ee8ec49"
+    },
+    "vic.housing.lab.3": {
+      "text": "O le polokalame a le Labor mo nofoaga faapisinisi e faamoemoe e faia ai se avanoa mo le silia ma le 300,000 fale latalata i ala felauaiga, galuega ma auaunaga. E faamatalaina foi e le Labor le Big Housing Build, e aumai ai le silia ma le 16,000 fale lautele ma fale e taliaina e tagata matitiva, ma le silia ma le 12,000 ua uma poo loo faia.",
+      "src_hash": "65fed19a92b9"
+    },
+    "vic.housing.on.1": {
+      "text": "Ua fuafua e One Nation Victoria e iloilo tautua uma a le malo, tupe tutotonu ma totogi e faaopoopo ai le tau o se fale fou, ma faaitiitia ai na o nei e manatu e le o manaomia. E fuafua foi e toe faafoi ai faaopoopoga o le tupe fanua a le Labor i luga o fale faatau ma tagata e ona fale laiti, ma faaumatia le 10% o le tupe stamp duty i luga o inisiua fale, mea o le fale, ma taavale.",
+      "src_hash": "f319bfd5290f"
+    },
+    "vic.transport.lib.1": {
+      "text": "Ua fai mai le Coalition e faatupeina le $5 biliona i se vaitaimi e fa tausaga mo le toefaaleleia o alafau, ma e faamoemoe e faaumatia le miliona potu. E faatuina foi e Better Roads Victoria o se vaega tutoatasi i totonu o le Department of Transport and Planning.",
+      "src_hash": "ca7d7aa228fe"
+    },
+    "vic.transport.lib.2": {
+      "text": "Ua fai mai le Coalition e 25 pasene o tupe o le atinae o fale ma auala o le setete o le a tuufaatasia i Victoria i le itu tuaoi under lana Fair Share Guarantee. Ua fai mai le Taitai o le Nationals o Danny O'Brien e laʻititi ifo i le 12 pasene o tupe o atinae o fale ma auala o le itu tuaoi i le taimi nei.",
+      "src_hash": "26c9857695c0"
+    },
+    "vic.transport.lib.3": {
+      "text": "Ua folafola e le Coalition se tapulaa o tupe tolls e tutusa ma le tapulaa e fai mai ai le Labor na ia faataatiaina i le $30 i le vaiaso mo auala laiti. O le faiga a le Labor e fuafuaina i le $191 miliona.",
+      "src_hash": "66806cd8f31f"
+    },
+    "vic.transport.grn.1": {
+      "text": "Folafolaga o le faigaluega: felauaiga lautele e aunoa ma totogi e tumau ai, ma taavale uila ma tafaʻilagi e faʻasolo ai i le 10 minute i le faʻasologa mai le 7am i le 10pm i le tele o le faiga.",
+      "src_hash": "f7b971e8a4cb"
+    },
+    "vic.transport.grn.2": {
+      "text": "Lagolago le tupe ua lua le tunelu o le Melbourne Metro ma le faʻaaogaina o le uila i le laina o Melton.",
+      "src_hash": "45af8fc118b9"
+    },
+    "vic.transport.grn.3": {
+      "text": "Toe faafoʻi VicRoads i lalo o le pulega a le malo, ma tuu tupe ua faasaveina i le toe faaleleia o auala.",
+      "src_hash": "33a578f8b1f0"
+    },
+    "vic.transport.lab.1": {
+      "text": "Tulaga o le faamoemoe o le pati: fausia le Suburban Rail Loop, ma tupe ua faasaveina e faatumauina ai le tau faatatauina i le $32.3 piliona.",
+      "src_hash": "f940556e34cc"
+    },
+    "vic.transport.lab.2": {
+      "text": "$673.6 miliona mo nofoaafi e 25 isi, ma $400 miliona mo pasi i sisifo o Melbourne.",
+      "src_hash": "77c880ced5f1"
+    },
+    "vic.transport.lab.3": {
+      "text": "$352 miliona e faadoubleina ai le numera o pupuu o auala ua toe faaleleia i le tausaga nei i le 500,000.",
+      "src_hash": "aa3d907a13af"
+    },
+    "vic.transport.on.1": {
+      "text": "Folafolaga o le faoa'iga: faamāgaloina le Suburban Rail Loop ma toe faafefeina tupe, e aofia ai i le laina o Melton ma le Airport Rail Link.",
+      "src_hash": "b154084e7b30"
+    },
+    "vic.transport.on.2": {
+      "text": "Tatala le tulaga ma tupe o auala tetele uma o itumalo, ma se faitoto'a fa'asalalau mo mea gaogao o le auala.",
+      "src_hash": "7b7473b9df71"
+    },
+    "vic.transport.on.3": {
+      "text": "Faamautu tupe faaauauina mo auala o itumalo.",
+      "src_hash": "ec227b07bba7"
+    },
+    "vic.budget.lib.1": {
+      "text": "E fuafua le Coalition ni $5 piliona mo le teuina o auala i le faitausaga o fa tausaga ma $1.1 piliona mo le faaleleiina o auala. E fautua foi e siitia le tapulaa o totogi tautua i le $1.2 miliona i le 2028–29, ma e fai mai e le faia ni totogi fou a le malo po o faaopoopoga i totogi o loo iai.",
+      "src_hash": "4bf9b48c95cc"
+    },
+    "vic.budget.grn.1": {
+      "text": "$18bn \"Fair Share Plan\": taksi lelei o tupe i luga o faletupe tetele, kamupani o taaloga, ma mea e maua mai i fanua e fai ai ni tupe i le tele o mea ua mauoa tele; ma taksi lelei o tupe e totogi mai e kamupani o malala ma kasa.",
+      "src_hash": "e110830b5d62"
+    },
+    "vic.budget.grn.2": {
+      "text": "Tetee i le faamautinoaga o le paipa o vai ua faaigoaina o le tuuina atu i tagata taitoatasi (privatisation). Taofia le tuuina atu i tagata taitoatasi o se faamoemoega autu i le tulaga o le tetee.",
+      "src_hash": "be0474caf2e1"
+    },
+    "vic.budget.lab.1": {
+      "text": "Faatinoga o tupe o le faaaogaina: e leai ni taksi fou, ma aitalafu e $195bn ia Iuni 2030-31.",
+      "src_hash": "b20630b54782"
+    },
+    "vic.budget.lab.2": {
+      "text": "Ua fetalai e le tuuina atu i tagata taitoatasi se vaega o Melbourne Water.",
+      "src_hash": "cbad29429be1"
+    },
+    "vic.budget.on.1": {
+      "text": "Ua fai mai lona taitai hou e le talia e One Nation le faatauina atu o le faiga o paipa o vai palaoa.",
+      "src_hash": "128995486aa9"
+    },
+    "vic.budget.on.2": {
+      "text": "Folafolaga o le faigaluega: faamutaina polokalame tutoʻatasi o le eseese ma le pulega o le siosiomaga po o le sosaiete e aunoa ma se \"mafuaaga manaʻomia\", ma faaaogaina tupe o le faaitiitia mo le tausiga i luma.",
+      "src_hash": "4e840484a0ba"
+    },
+    "vic.services.lib.1": {
+      "text": "Ua folafola e le Coalition le $1.27 piliona e faaitiitia ai le lisi o tagata e faatali mo taotoga filifilia, ma 25,000 taotoga faaopoopo i le tausaga, ma $99 miliona mo potu malolo mo tagata maʻi i falemaʻi. Ua fai mai o taotoga ia e faia i le faapaupauga ma falemaʻi tumaoti mo tagata maʻi lautele e aunoa ma se totogi mai i tagata maʻi.",
+      "src_hash": "051e7eed5e2e"
+    },
+    "vic.services.lib.2": {
+      "text": "Ua folafola e le Coalition tupe mo falemaʻi i itumalo: $850 miliona mo le Falemaʻi o West Gippsland i Drouin East, $350 miliona mo le Falemaʻi o Wonthaggi, $180 miliona mo le Falemaʻi Lautele Base o Mildura, $100 miliona mo Albury Wodonga Health ma $45 miliona mo le Falemaʻi Base o Hamilton.",
+      "src_hash": "99b9f38cd6c1"
+    },
+    "vic.services.lib.3": {
+      "text": "Ua fai mai le Coalition o le a latou fa'aulu le toatele o leo ofisa 3,000 ma toe tatalo le silia ma le 40 o nofoaga leo ofisa. E faapea foi, o le a latou tapunia le potu fa'aafeafe ua fa'atautaia e foma'i i North Richmond, ma e mafai ona si'itia le au faigaluega i totonu o se falemai.",
+      "src_hash": "ac5dd6eb2404"
+    },
+    "vic.services.grn.1": {
+      "text": "Ua fai mai le Greens o le a latou tuuina atu le $3 piliona e fausia ai fale ma'i nifo e 20 ua pule ai le malo ma faia ina ia leai se totogi mo tausiga o nifo mo tagata uma o Victoria. Latou te fai foi o le a latou faia ina ia 5 i le selau o le tupe o le soifua maloloina o loo i ai nei e fa'atupu ai puipuiga ma fa'alauteleina soifua maloloina, ma le isi 3 i le selau mo auaunaga soifua maloloina a le nuu.",
+      "src_hash": "35b01ad02462"
+    },
+    "vic.services.grn.2": {
+      "text": "Ua fai mai le Greens o le a latou faaaogaina lona aafiaga i le palemene o le a sau lava e tauivi mo $15 miliona mo le lautele o avanoa i auaunaga o le aveesea o le fanau, ma $10 miliona mo le faateleina o polokalame o le fanau i le fale e lagolagoina e le malo. O la latou polokalame e manao foi i tausiga o le aveesea o le fanau ma o le puipuiga o le fanau e leai se totogi ma e aofia ai tagata uma o Victoria.",
+      "src_hash": "671facf840ca"
+    },
+    "vic.services.lab.1": {
+      "text": "Leo ofisa: o folafolaga o le faalauteleina o leo ofisa e 1,500, se a'oga lona lua mo leo ofisa, ma se vaega $170m mo solitulafono faavaomalo.",
+      "src_hash": "f02d705ad39c"
+    },
+    "vic.services.lab.2": {
+      "text": "Soifua maloloina: falemai lautele e leai se totogi mo faletusa niniva. Na lipoti le ABC e $230m mo faletusa e 10; na faailoa atu e Labor i le Crikey i le 27 Novema e tatala ai le 20, e ono i totonu o itumalo.",
+      "src_hash": "68c9798d33a4"
+    },
+    "vic.services.lab.3": {
+      "text": "Aoga: $59.4m mo ofu aoga e leai se totogi ma taeao mo aiga e i lalo o le faigata tau tupe.",
+      "src_hash": "6f5cc818e469"
+    },
+    "vic.services.on.1": {
+      "text": "Ua folafola e One Nation e faaitiitia le pulega o falemaʻi ma faaopoopo tupe i le faaopoopoina o foma'i ma tausi maʻi, faatasi ai ma faamautinoaga o auaunaga itiiti ma potu faafuaseʻi e 24/7 i vaega i tua o le taulaga. E faaopoopo foi ona latou fautua le tuʻuina atu o tagata maʻi mai le falemaʻi e taʻitaʻia e tausi maʻi, ma le tuʻuina atu o vailaʻau e taʻitaʻia e tausi maʻi.",
+      "src_hash": "b25aa0b071bf"
+    },
+    "vic.services.on.2": {
+      "text": "E fautua e One Nation le suia o le polokalama aoga a Victoria ma \"se faasologa manino, faasologa ma tele le malamalama\" ma le faatinoina o se faiga o pepa tupe aoga e mafai ai i aiga ona filifili i le va o aoga. E fai foi e faaopoopo ai aoga faapitoa mo galuega fatu, ma faafaigofie ai le faatuina o aoga tuto'atasi, faapitoa ma isi aoga faʻapitoa.",
+      "src_hash": "c0e0d24abcf6"
+    },
+    "vic.services.on.3": {
+      "text": "Ua fai mai le One Nation e toe iloilo e le malo o Victoria ana vaega lautele ma ofisa, ma faia ai aso faaiuga mo i latou. E faaumatia e ia le Suburban Rail Loop ma liliu tupe i fausaga e pei o le laina o le Airport Rail ma le eletise o le laina o Melton.",
+      "src_hash": "61c6c967016b"
+    },
+    "vic.other.lib.1": {
+      "text": "E faatau atu e le Coalition le Melbourne Wholesale Fruit and Vegetable Market i Epping ma faamutaina le Melbourne Market Authority. Ua fai mai o lenei gaioiga o le a maua ai $578 miliona.",
+      "src_hash": "887dd4dadb0c"
+    },
+    "vic.other.lib.2": {
+      "text": "Ua folafola e le Coalition e faatutusa tulafono o pisinisi i le setete atoa ma faafouina palani mo pisinisi e faia mai i fale. E faia foi e ia le Service Victoria ma avanoa tutotonu mo faamaoniga uma o pisinisi, e aofia ai palani, laisene ma resitala.",
+      "src_hash": "0f89f3b98bba"
+    },
+    "vic.other.lib.3": {
+      "text": "Ua faalauiloa foi e le Coalition palisi e faatau vaega o suavai o Melbourne ma faaitiitia le kinder e leai se totogi.",
+      "src_hash": "42d11e450782"
+    },
+    "vic.other.grn.1": {
+      "text": "Ua fai mai e le Greens latou te taumafai e tuʻuina atu se tupe tautala i le tupe o le tagata e sili atu nai lo le $5 miliona i fale nofoaga. Ua latou fai mai foi o se totogi o le 0.1 i le selau i aso uma e tolu masina, i luga o panika e lima tetele, e maua ai le sili atu nai lo le $3 piliona i le tausaga.",
+      "src_hash": "586a9e424b8b"
+    },
+    "vic.other.grn.2": {
+      "text": "Ua fuafua e le Greens le faʻateleina o tupe totogi o taʻaloga faʻatau: pokies i le 75 i le selau, taʻaloga faʻatau i luga o le initaneti i le 25 i le selau, ma le faʻaluaina o totogi i taʻaloga o laʻei i fale faʻatau.",
+      "src_hash": "572b48ff96a8"
+    },
+    "vic.other.grn.3": {
+      "text": "Ua faʻatau e le Greens le faʻalauteleina o se faiga faʻaitiitia le faʻalavelave o vaiʻai. Ua folafola e faʻaleaogaina le cannabis, faʻalauteleina suʻesuʻega o pilo i le saogalemu, ma faʻalauteleina le avanoa i potu pigi togafitiga faʻavae i lalo o le vaʻavaʻai fomaʻi.",
+      "src_hash": "17f85b32694b"
+    },
+    "vic.other.lab.1": {
+      "text": "Ua fai mai le Labor e fausia e latou le 5,000 galuega i gaosiga oloa, e ala i se faʻamaumauga o le $350 miliona mo gaosiga maualuga, meaʻai ma fibre, soifua maloloina ma suʻesuʻega fomaʻi, ma le leoleo o le malo. O le faʻamaumauga o le a vaevaeina i le va o tupe faʻatupuga mo pisinisi ma faʻatuatuaga faʻatasi a le malo ma le tagata lautele/tagata taʻitoʻatasi, ma o le Labor e faʻaopoopo foi le $80 miliona i le Victorian Racing Industry Fund.",
+      "src_hash": "612fa830fdae"
+    },
+    "vic.other.lab.2": {
+      "text": "Ua folafola e Labor e faatagaina ai pubs uma e faatau seia oo i le 3am ma faavave ona faagaioia talosaga mo laisene faatau ava malosi. E ua fai mai foi o le a ia toe iloiloina le Food Act 1984 e faaleaogaina ai le faasaina o maile i totonu o pubs.",
+      "src_hash": "ce57d5a9bc6b"
+    },
+    "vic.other.on.1": {
+      "text": "Ua fai mai One Nation o le a faaumatia le Suburban Rail Loop e faaavanoa ai tupe mo isi galuega. E ua fai mai foi o le a faaitiitia le pulega faavae a le malo ma faafaufau i se faiga o iloiloga faamuta mo ofisa a le malo, lea na fai mai ai le pati e $35 piliona o tupe faagaioi i tausaga uma.",
+      "src_hash": "ea1291bbc13c"
+    },
+    "vic.other.on.2": {
+      "text": "Ua fuafua e One Nation e faalautele le tapulaa o totogi a galuega (payroll tax) ina ia sili ai ona tuuese ai pisinisi laiti. E ua fuafua foi e aveese le stamp duty mo ituaiga pisinisi fou mo le 12 masina, faaumatia le 10 pasene stamp duty i inisiua o fale, oloa i totonu ma taavale, ma se folafolaga mo aiga e $136 miliona e aofia ai le $150 o vauchi mo taaloga mo tamaiti aoga ta'itasi.",
+      "src_hash": "ac5415caed78"
+    },
+    "vic.other.on.3": {
+      "text": "Ua fai mai One Nation o le a faaumatia sini net-zero ma subsidies, ma faatapulaaina galuega malosi o malosi faavaomalo ma feso'ota'iga i fanua faifaatoaga ma laueleele e lelei ai le siosiomaga. Na fai mai le taitai Warren Pickering ia Aukuso e le faatagaina e One Nation ona tapunia Loy Yang A i le 2035 e pei ona fuafuaina, ma na faamaonia e ia e leai se tau na fuafuaina mo lenei manatu.",
+      "src_hash": "cfde2fc00f91"
+    },
+    "vic.polls.1": {
+      "text": "Na manumalo le Coalition i le palota a le 28 Novema 2026. Faamatalaga a ABC i le 8 Tesema (89.9% o palota ua faitaina, e lei faamaonia): Coalition 69 o nofoa 88 o le lalo o le paremene, Greens 8, Labor 3, One Nation 1, ma 7 e lei mautinoa.",
+      "src_hash": "1f87abb467e9"
+    },
+    "vic.polls.2": {
+      "text": "Na faia le tauaofiaga o Jess Wilson o le palemia i le 30 Novema, ma lana kapeneta i le 4 Tesema.",
+      "src_hash": "baa632f75fe4"
+    },
+    "vic.polls.3": {
+      "text": "O le Greens o le faigaluega tetee aloaia, o le taimi muamua lea ua taitaia ai e le pati se faigaluega faapena i Ausetalia.",
+      "src_hash": "cbcee3eea02e"
+    },
+    "vic.polls.4": {
+      "text": "Na faaumatia e le taitai o Labor, Ben Carroll, lona nofoa. E leai se lipoti o se taitai fou o Labor na maua i le 8 Tesema. O loo toe iloilo e le pati lona faaumatiaga.",
+      "src_hash": "952803a29944"
+    },
+    "vic.polls.5": {
+      "text": "Maota Maualuga, ina ua 10 o nofoa e 40 e lei faamautinoaina i le 2 Tesema: Coalition 12, One Nation 7, Greens 6, Labor 5.",
+      "src_hash": "b8d9ea9c8d87"
+    }
+  }
+}

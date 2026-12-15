@@ -1,0 +1,330 @@
+{
+  "strings": {
+    "title": {
+      "text": "Halalan sa Victoria 2030: Paghahambing ng mga Patakaran ng Partido",
+      "src_hash": "0e6ea7d55b3d"
+    },
+    "sub": {
+      "text": "Liberal-National Coalition, Greens, Labor, One Nation. Ano ang iniharap ng bawat partido sa halalan noong Nobyembre 2026, at ano ang nagbago mula noon. Bawat punto ay may numerong sanggunian. Huling na-update noong 15 Dis 2026.",
+      "src_hash": "5b32fa0bfe79"
+    },
+    "notice": {
+      "text": "Natalo ang Labor sa pamahalaan sa halalan noong 28 Nobyembre 2026, kaya hindi matutuloy ang mga pangako nito sa kampanya maliban kung ipagtibay ito ng bagong pamahalaan o parlamento. Ganoon din ang naaangkop sa Greens at One Nation. Maaari ring magbago ang mga pangako ng Coalition sa kampanya ngayong nasa pamahalaan na ito. Ang bawat punto ay minarkahan kung sinabi bago o pagkatapos ng halalan, kasama ang petsa ng pinakabagong sanggunian nito.",
+      "src_hash": "52d5f3a060be"
+    },
+    "cdLabel": {
+      "text": "Bilang paatras hanggang sa susunod na halalan: Sabado, 30 Nobyembre 2030, 8:00 n.u. AEDT (ipinapalagay na petsa)",
+      "src_hash": "a2257b14c40e"
+    },
+    "termLine": {
+      "text": "Termino: 28 Nobyembre 2026 hanggang 30 Nobyembre 2030 (ipinapalagay). {p}% na ang lumipas.",
+      "src_hash": "721ed73982ea"
+    },
+    "polled": {
+      "text": "Dumating na o lumipas na ang araw ng botohan. Tingnan ang Victorian Electoral Commission para sa mga resulta.",
+      "src_hash": "c41be3db99d2"
+    },
+    "noteB": {
+      "text": "Bumuo ng gobyerno ang Coalition matapos ang halalan noong Nobyembre 2026, kaya ang ilan sa mga entry nito ay mga desisyon at ang iba ay mga plano. Ang “Campaign” ay nagmamarka ng kung ano ang ipinangako ng isang partido bago ang halalang iyon; maaaring baguhin ng mga partido ang mga posisyong ito bago ang 2030. Ang mga pahayag tungkol sa mga kalaban ay ipinapakita bilang pag-aangkin ng partidong iyon. Walang nakitang patakaran sa imigrasyon ng Victoria sa mga sanggunian na binasa; pangunahing usapin ng pederal ang imigrasyon.",
+      "src_hash": "18b9ab736c8f"
+    },
+    "pn_lab": {
+      "text": "Victorian Labor",
+      "src_hash": "78bff48e9290"
+    },
+    "pn_lib": {
+      "text": "Liberal-National Coalition",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Victorian Greens",
+      "src_hash": "82f5c7df7cff"
+    },
+    "pn_on": {
+      "text": "One Nation (Victoria)",
+      "src_hash": "aa417f50d62d"
+    },
+    "pd_lab": {
+      "text": "Natalo sa pamahalaan noong Nobyembre 2026. Natalo ang lider na si Ben Carroll sa kanyang puwesto; walang nahanap na kapalit hanggang 8 Disyembre.",
+      "src_hash": "a683a9ae0cb0"
+    },
+    "pd_lib": {
+      "text": "Nasa pamahalaan. Premier Jess Wilson (Liberal) at Pangalawang Premier Danny O’Brien (Nationals)",
+      "src_hash": "3ed67bdd8959"
+    },
+    "pd_grn": {
+      "text": "Opisyal na oposisyon. Pinuno si Ellen Sandell",
+      "src_hash": "21d1fbf0d23d"
+    },
+    "pd_on": {
+      "text": "Pinuno si Colleen Harkin, na itinalaga pagkatapos ng halalan",
+      "src_hash": "408f560ce3aa"
+    },
+    "ctx": {
+      "text": "Ang huling halalan sa Victoria ay ginanap noong 28 Nobyembre 2026{1}, at hindi pa natatapos ang pagbibilang noong 8 Disyembre{2}. May nakapirming termino ang Victoria, kaya inaasahang gaganapin ang susunod na halalan sa huling Sabado ng Nobyembre 2030. Ipinapalagay lamang ang petsang iyon at hindi pa ito inihahayag; kumpirmahin ito sa website ng Victorian Electoral Commission.",
+      "src_hash": "29b7403be94d"
+    }
+  },
+  "bullets": {
+    "vic.energy.lib.1": {
+      "text": "Sinabi ng Coalition na kakanselahin nito ang linya ng transmisyon na VNI West at babawiin ang mga kapangyarihan sa sapilitang pagkuha ng lupa at ang mga multa para sa mga magsasaka na tumatangging payagan ang access sa kanilang lupa. Sinabi rin nitong papayagan nito ang mga bagong konbensyonal na proyektong gas at muling bubuksan ang Victoria sa paggalugad ng gas.",
+      "src_hash": "653d0a05c23f"
+    },
+    "vic.energy.lib.2": {
+      "text": "Nagmungkahi ang Coalition ng Energy Security Requirement, kung saan ang industriya ay magbi-bid sa isang subasta upang magbigay ng firm capacity. Inilarawan ito ng Coalition bilang \"walang kinikilingang teknolohiya\" ngunit sinabi nitong inaasahang ang kuryenteng mula sa gas ang magbibigay ng karamihan sa firming capacity.",
+      "src_hash": "002792ebe380"
+    },
+    "vic.energy.lib.3": {
+      "text": "Sinabi ng Coalition na babawiin nito ang mga kahilingang palitan ang ilang gas na kagamitan ng mga de-kuryenteng kagamitan, at susuportahan nito ang mga solar park sa lungsod para sa mga bubong ng komersyal at industriyal na gusali. Bumoto ito pabor sa batas para sa net zero pagsapit ng 2045 at 95% na renewable na kuryente pagsapit ng 2035.",
+      "src_hash": "1a79c5d9b532"
+    },
+    "vic.energy.grn.1": {
+      "text": "Sinabi ng Victorian Greens na maglalaan sila ng karagdagang $2 bilyon sa State Electricity Commission para sa malawakang pagtatayo ng mga renewable na pag-aari ng pamahalaan, at magtatatag sila ng isang pampublikong tagapagbigay ng kuryente sa loob ng SEC. Titiyakin din nilang magsasara ang apat na yunit ng Yallourn gaya ng nakaplano sa 2028, ipagbabawal ang pagbabarena ng langis at gas sa mga karagatan ng Victoria, at dodoblehin ang royalties ng mga kumpanya ng karbon at gas.",
+      "src_hash": "254f3bdf32af"
+    },
+    "vic.energy.grn.2": {
+      "text": "Iminumungkahi ng Greens ang isang Greens Power voucher na nagkakahalaga ng hanggang $3,000 para sa mga nagpapaupa at hanggang $1,500 para sa mga may-ari na sila mismo ang nakatira sa bahay. Magagamit ito sa solar, baterya, insulation at mahusay na de-kuryenteng kagamitan. Nananawagan din ang kanilang patakaran sa enerhiya ng estado para sa mga pautang na suportado ng pamahalaan para sa mga pag-upgrade ng kahusayan ng bahay, solar panel at baterya, kung saan ipagpapaliban ang pagbabayad hanggang maibenta ang bahay.",
+      "src_hash": "6863f30641e1"
+    },
+    "vic.energy.lab.1": {
+      "text": "Ang mga batas na target ng Victoria ay net zero emissions pagdating ng 2045 at 75-80% na pagbawas ng emisyon pagdating ng 2035. Mayroon din ang estado na batas na target sa renewable na kuryente na 65% pagdating ng 2030 at 95% pagdating ng 2035.",
+      "src_hash": "e7862041750e"
+    },
+    "vic.energy.lab.2": {
+      "text": "Pumirma ang gobyernong Labor ng kasunduan sa Iberdrola para itayo ang VNI West, isang 240-kilometrong linya ng transmisyon na nagkakahalaga ng $7.6 bilyon, at nananatiling nakatuon dito ang Labor. Sinimulan ni Premier Ben Carroll ang pagrepaso sa gastos ng Western Renewables Link.",
+      "src_hash": "7e429c5c93fe"
+    },
+    "vic.energy.lab.3": {
+      "text": "Ang mga target ng Victoria para sa offshore wind ay hindi bababa sa 2 GW pagdating ng 2032, 4 GW pagdating ng 2035 at 9 GW pagdating ng 2040. Magsasara ang pagsumite ng bid para sa unang 2 GW na auction sa Agosto 2027. Ang mga bagong bahay ay itatayong all-electric simula Enero 2027, at ipinagbabawal ng pamahalaan ang pagkonekta ng mga bagong bahay sa gas network.",
+      "src_hash": "535f08ff90ab"
+    },
+    "vic.energy.on.1": {
+      "text": "Sinabi ng One Nation na hindi nito papayagang magsara ang Loy Yang A power station sa 2035 gaya ng nakaplano, at ipagpapatuloy nito ang coal-fired na kuryente sa Victoria. Sinabi ng state leader nitong si Warren Pickering na hindi pa nakikipag-usap ang partido sa may-ari ng planta tungkol dito o sa gastos nito sa estado.",
+      "src_hash": "15790680304d"
+    },
+    "vic.energy.on.2": {
+      "text": "Nangako ang One Nation na tatanggalin ang lahat ng net-zero target at subsidyo, babawiin ang pagbabawal ng Victoria noong 1983 sa nuclear energy, at kakanselahin ang VNI West, ang Western Renewables Link, at iba pang malakihang transmission project. Tatanggalin din nito ang mga renewable energy zone at ang coastal zone para sa offshore wind.",
+      "src_hash": "8fa73e0faf0a"
+    },
+    "vic.energy.on.3": {
+      "text": "Sinabi ng One Nation na babaliktarin nito ang pagbabawal sa gas sa mga bahay at susuportahan ang komersyal na offshore gas extraction. Ipagbabawal din nito ang mga bagong data centre at battery storage sa agricultural land, at kakailanganin ang konsultasyon sa komunidad at water management plan para sa mga malapit sa tahanan.",
+      "src_hash": "d89fafa136ca"
+    },
+    "vic.housing.lib.1": {
+      "text": "Nais ng Coalition na unti-unting ibalik ang general land-tax-free threshold sa $300,000. Kabilang sa mga panukala nito sa pabahay at pagpaplano ang mas mabilis na pagpapaunlad sa ilang piling outer growth area, mas malaking papel ng mga lokal na konseho sa pagpaplano, at pag-aalis ng backlog ng Precinct Structure Plans.",
+      "src_hash": "9f8182c1a1ad"
+    },
+    "vic.housing.grn.1": {
+      "text": "Mga pangako sa kampanya: $4 bilyon para magtayo ng 88,000 pampublikong bahay at pagandahin ang mga umiiral na, at pigilan ang demolisyon ng mga pampublikong tore ng pabahay.",
+      "src_hash": "fdc4b8637925"
+    },
+    "vic.housing.grn.2": {
+      "text": "Pagyeyelo ng upa, at pagkatapos ay mga limitasyon upang hindi kailanman tumaas ang upa nang mas mabilis kaysa sa sahod.",
+      "src_hash": "ab718bb46994"
+    },
+    "vic.housing.grn.3": {
+      "text": "Alisin ang stamp duty sa mga bahay na nagkakahalaga ng wala pang $1.1 milyon, at bawasan ito para sa mga nagkakahalaga ng wala pang $1.6 milyon.",
+      "src_hash": "51d7464ef9ed"
+    },
+    "vic.housing.lab.1": {
+      "text": "Sinasabi ng Labor na ibabalik nito ang pangkalahatang threshold ng buwis sa lupa sa $300,000, binabaligtad ang pagbabago noong 2023 na nagpababa nito sa $50,000. Tataas ang threshold ng $25,000 sa bawat isa sa 2027/28, 2028/29 at 2029/30, at tuloy-tuloy na tataas hanggang umabot sa $300,000 sa 2033/34, sa halagang tinatayang $230 milyon ng Labor sa loob ng limang taon.",
+      "src_hash": "3f2faddc096d"
+    },
+    "vic.housing.lab.2": {
+      "text": "Sinabi ng Labor na magtatayo ito ng 25,600 bagong bahay kasama ang Commonwealth at ilalaan ang mga ito para sa mga unang beses bibili ng bahay sa loob ng isang panahon matapos makumpleto. Ito ay nasa higit 20 lokasyon, at inaasahang darating ang unang batch sa 2027. Inilalarawan ito ng Labor bilang puhunang $499 milyon.",
+      "src_hash": "5a799ee8ec49"
+    },
+    "vic.housing.lab.3": {
+      "text": "Layunin ng programa ng Labor para sa mga activity centre na lumikha ng kapasidad para sa higit 300,000 bahay malapit sa transportasyon, trabaho at serbisyo. Binabanggit din ng Labor ang Big Housing Build, na naghatid ng higit 16,000 panlipunan at abot-kayang bahay, na may higit 12,000 na tapos na o kasalukuyang ginagawa.",
+      "src_hash": "65fed19a92b9"
+    },
+    "vic.housing.on.1": {
+      "text": "Balak ng One Nation Victoria na suriin ang bawat bayarin, buwis at singil ng pamahalaan na nagdaragdag sa gastos ng bagong bahay, at bawasan ang mga itinuturing nitong hindi na makatwiran. Balak din nitong bawiin ang mga pagtaas ng Labor sa land tax sa mga inuupahang ari-arian at maliliit na may-ari ng ari-arian, at alisin ang 10% stamp duty sa insurance ng bahay, gamit at sasakyan.",
+      "src_hash": "f319bfd5290f"
+    },
+    "vic.transport.lib.1": {
+      "text": "Sinabi ng Coalition na mamumuhunan ito ng $5 bilyon sa loob ng apat na taon para sa pagpapanatili ng kalsada, at layunin nitong alisin ang isang milyong lubak. Magtatatag din ito ng Better Roads Victoria bilang hiwalay na dibisyon sa loob ng Department of Transport and Planning.",
+      "src_hash": "ca7d7aa228fe"
+    },
+    "vic.transport.lib.2": {
+      "text": "Sinabi ng Coalition na 25 porsyento ng gastos sa imprastraktura ng estado ay mapupunta sa rehiyonal na Victoria sa ilalim ng kanilang Fair Share Guarantee. Sinabi ni Nationals Leader Danny O'Brien na kasalukuyang mas mababa sa 12 porsyento ng gastos sa imprastraktura ang natatanggap ng mga rehiyon.",
+      "src_hash": "26c9857695c0"
+    },
+    "vic.transport.lib.3": {
+      "text": "Nangako ang Coalition ng toll cap na sinasabi ng Labor na kanilang ginaya sa pamamagitan ng $30 na lingguhang cap para sa mas maliliit na sasakyan. Ang bersyon ng Labor ay tinatayang nagkakahalaga ng $191 milyon.",
+      "src_hash": "66806cd8f31f"
+    },
+    "vic.transport.grn.1": {
+      "text": "Mga pangako sa kampanya: permanenteng libreng pampublikong transportasyon, na may tram at tren na dumarating kada 10 minuto man lang mula 7am hanggang 10pm sa karamihan ng network.",
+      "src_hash": "f7b971e8a4cb"
+    },
+    "vic.transport.grn.2": {
+      "text": "Sumusuporta sa ikalawang Melbourne Metro tunnel at sa pagkuryente ng Melton line.",
+      "src_hash": "45af8fc118b9"
+    },
+    "vic.transport.grn.3": {
+      "text": "Ibalik ang VicRoads sa kamay ng pamahalaan at ilaan ang matitipid sa pagkukumpuni ng mga kalsada.",
+      "src_hash": "33a578f8b1f0"
+    },
+    "vic.transport.lab.1": {
+      "text": "Posisyon ng kampanya: itayo ang Suburban Rail Loop, gamit ang matitipid upang maibaba ang tinatayang gastos nito sa $32.3bn.",
+      "src_hash": "f940556e34cc"
+    },
+    "vic.transport.lab.2": {
+      "text": "$673.6m para sa 25 pang tren at $400m para sa mga bus sa kanlurang bahagi ng Melbourne.",
+      "src_hash": "77c880ced5f1"
+    },
+    "vic.transport.lab.3": {
+      "text": "$352m para doblehin sa 500,000 ang bilang ng mga lubak na aayusin ngayong taon.",
+      "src_hash": "aa3d907a13af"
+    },
+    "vic.transport.on.1": {
+      "text": "Pangako sa kampanya: kanselahin ang Suburban Rail Loop at ilipat ang pondo nito, kabilang ang para sa linya ng Melton at sa Airport Rail Link.",
+      "src_hash": "b154084e7b30"
+    },
+    "vic.transport.on.2": {
+      "text": "Ilathala ang kondisyon at pondo ng bawat pangunahing kalsada sa rehiyon, na may pampublikong portal para sa mga lubak.",
+      "src_hash": "7b7473b9df71"
+    },
+    "vic.transport.on.3": {
+      "text": "Tiyakin ang tuloy-tuloy na pondo para sa mga kalsada sa rehiyon.",
+      "src_hash": "ec227b07bba7"
+    },
+    "vic.budget.lib.1": {
+      "text": "Plano ng Coalition ang $5 bilyon para sa pagpapanatili ng mga kalsada sa loob ng apat na taon at $1.1 bilyon para sa pagpapahusay ng mga kalsada. Iminumungkahi rin nitong itaas ang payroll tax-free threshold sa $1.2 milyon pagsapit ng 2028–29, at sinasabi nitong hindi ito magpapatupad ng anumang bagong buwis ng estado o pagtaas sa mga umiiral na buwis.",
+      "src_hash": "4bf9b48c95cc"
+    },
+    "vic.budget.grn.1": {
+      "text": "$18bn na \"Fair Share Plan\": mas mataas na buwis para sa malalaking bangko, kumpanya ng sugal, at mga ultra-mayamang namumuhunan sa ari-arian, at mas mataas na royalty para sa mga kumpanya ng karbon at gas.",
+      "src_hash": "e110830b5d62"
+    },
+    "vic.budget.grn.2": {
+      "text": "Tutol sa sewerage lease, na tinatawag nitong privatisation. Ang pagpigil sa privatisation ay isang sinasabing prayoridad sa oposisyon.",
+      "src_hash": "be0474caf2e1"
+    },
+    "vic.budget.lab.1": {
+      "text": "Mga pagtatantya ng kampanya: walang bagong buwis, at utang na $195bn pagsapit ng 2030-31.",
+      "src_hash": "b20630b54782"
+    },
+    "vic.budget.lab.2": {
+      "text": "Sinabing hindi nito ipiprivatize ang anumang bahagi ng Melbourne Water.",
+      "src_hash": "cbad29429be1"
+    },
+    "vic.budget.on.1": {
+      "text": "Sinabi ng bago nitong lider na hindi tatanggapin ng One Nation ang pagsasapribado ng sistema ng alkantarilya.",
+      "src_hash": "128995486aa9"
+    },
+    "vic.budget.on.2": {
+      "text": "Pangako sa kampanya: tapusin ang hiwalay na programa sa pagkakaiba-iba at sa environmental o social governance na walang \"kinakailangang layunin\", at gamitin ang natipid sa pangangalagang pangunahin.",
+      "src_hash": "4e840484a0ba"
+    },
+    "vic.services.lib.1": {
+      "text": "Nangako ang Coalition ng $1.27 bilyon para bawasan ang listahan ng naghihintay sa elective surgery, na may dagdagang 25,000 na prosedyur kada taon, at $99 milyon para sa mga patient transit lounge sa mga ospital. Sinabi nito na isasagawa ang mga operasyon sa pakikipagtulungan sa mga pribadong ospital para sa mga pasyenteng pampubliko nang walang bayad ang mga pasyente.",
+      "src_hash": "051e7eed5e2e"
+    },
+    "vic.services.lib.2": {
+      "text": "Nangako ang Coalition ng pondo para sa mga rehiyonal na ospital: $850 milyon para sa West Gippsland Hospital sa Drouin East, $350 milyon para sa Wonthaggi Hospital, $180 milyon para sa Mildura Base Public Hospital, $100 milyon para sa Albury Wodonga Health at $45 milyon para sa Hamilton Base Hospital.",
+      "src_hash": "99b9f38cd6c1"
+    },
+    "vic.services.lib.3": {
+      "text": "Sinabi ng Coalition na mag-rerecruit ito ng 3,000 pang pulis at muling bubuksan ang mahigit 40 istasyon ng pulisya. Isasara rin nito ang medically supervised injecting room sa North Richmond at posibleng ilipat ang serbisyo sa loob ng isang pasilidad pangkalusugan.",
+      "src_hash": "ac5dd6eb2404"
+    },
+    "vic.services.grn.1": {
+      "text": "Sinabi ng Greens na mamumuhunan sila ng $3 bilyon para magbukas ng 20 dental clinic na pag-aari ng pamahalaan at gawing libre ang pangangalaga sa ngipin para sa lahat ng taga-Victoria. Sinabi rin nilang magtatakda sila ng 5 porsyento ng kasalukuyang badyet sa kalusugan para sa prebensyon at pagsusulong ng kalusugan, at karagdagang 3 porsyento para sa mga serbisyong pangkalusugan sa komunidad.",
+      "src_hash": "35b01ad02462"
+    },
+    "vic.services.grn.2": {
+      "text": "Sinabi ng Greens na gagamitin nila ang kanilang impluwensya sa susunod na parlamento para ipaglaban ang $15 milyon para sa mas malawak na access sa serbisyo ng aborsyon at $10 milyon para sa mas maraming programang pinopondohan ng publiko para sa homebirth. Nananawagan din ang kanilang plataporma ng libre at komprehensibong pangangalaga sa aborsyon at kontrasepsyon para sa lahat ng taga-Victoria.",
+      "src_hash": "671facf840ca"
+    },
+    "vic.services.lab.1": {
+      "text": "Pulis: mga pangakong kampanya ng 1,500 pang pulis, pangalawang akademya ng pulisya, at $170m na yunit laban sa organisadong krimen.",
+      "src_hash": "f02d705ad39c"
+    },
+    "vic.services.lab.2": {
+      "text": "Kalusugan: libreng pampublikong klinika para sa ngipin. Iniulat ng ABC na $230m ang nakalaan para sa 10 klinika; sinabi ng Labor sa Crikey noong 27 Nobyembre na magbubukas ito ng 20 klinika, at anim dito ay nasa mga rehiyon.",
+      "src_hash": "68c9798d33a4"
+    },
+    "vic.services.lab.3": {
+      "text": "Edukasyon: $59.4m para sa libreng uniporme at almusal para sa mga pamilyang nasa ilalim ng pinansyal na hirap.",
+      "src_hash": "6f5cc818e469"
+    },
+    "vic.services.on.1": {
+      "text": "Nangako ang One Nation na babawasan ang administrasyon ng ospital at mamumuhunan sa mas maraming doktor at nars, na may mga garantiya sa pinakamababang serbisyo at 24/7 na emergency department sa mga rehiyon. Iminumungkahi rin nito ang pagpapalabas ng pasyente at pagrereseta ng gamot na pinangungunahan ng nars.",
+      "src_hash": "b25aa0b071bf"
+    },
+    "vic.services.on.2": {
+      "text": "Iminumungkahi ng One Nation na palitan ang kasalukuyang kurikulum ng Victoria ng \"malinaw, may pagkakasunod-sunod, at mayaman sa kaalamang syllabus\" at magpakilala ng sistema ng school voucher upang makapamili ang mga pamilya sa pagitan ng mga paaralan. Sinasabi rin nito na palalawakin nito ang mga nakalaang trade school at gagawing mas madali ang pagtatatag ng independent, specialist, at alternatibong paaralan.",
+      "src_hash": "c0e0d24abcf6"
+    },
+    "vic.services.on.3": {
+      "text": "Sinabi ng One Nation na repasuhin nito ang mga pampublikong entidad at ahensya ng estado at maglalagay ng petsa ng pagtatapos para sa mga ito. Ibabasura nito ang Suburban Rail Loop at ililipat ang pondo sa mga imprastraktura gaya ng linya ng Airport Rail at ang elektripikasyon ng linya ng Melton.",
+      "src_hash": "61c6c967016b"
+    },
+    "vic.other.lib.1": {
+      "text": "Balak ng Koalisyon na isapribado ang Melbourne Wholesale Fruit and Vegetable Market sa Epping at tapusin ang operasyon ng Melbourne Market Authority. Sinabi nitong magdadala ang hakbang na ito ng $578 milyon.",
+      "src_hash": "887dd4dadb0c"
+    },
+    "vic.other.lib.2": {
+      "text": "Nangako ang Koalisyon na pag-isahin ang mga lokal na batas sa negosyo sa buong estado at gawing moderno ang mga patakaran sa pagpaplano para sa mga negosyong pinapatakbo mula sa tahanan. Gagawin din nitong iisang plataporma ang Service Victoria para sa lahat ng pag-apruba sa negosyo, kabilang ang pagpaplano, paglilisensya at pagpaparehistro.",
+      "src_hash": "0f89f3b98bba"
+    },
+    "vic.other.lib.3": {
+      "text": "Inanunsyo rin ng Koalisyon ang mga patakarang bahagyang isapribado ang sewerage ng Melbourne at bawasan ang libreng kinder.",
+      "src_hash": "42d11e450782"
+    },
+    "vic.other.grn.1": {
+      "text": "Sinabi ng Greens na susubukan nilang ipasa ang buwis sa sobrang yaman para sa mga mamumuhunang may higit sa $5 milyon na halaga ng residential na ari-arian. Sinabi rin nila na ang quarterly na levy na 0.1 porsyento sa limang malalaking bangko ay makakalikom ng higit sa $3 bilyon bawat taon.",
+      "src_hash": "586a9e424b8b"
+    },
+    "vic.other.grn.2": {
+      "text": "Iminumungkahi ng Greens na itaas ang buwis sa sugal: ang pokies ay gagawing 75 porsyento, ang online na sugal ay 25 porsyento, at dodoblehin ang buwis sa mga table game ng casino.",
+      "src_hash": "572b48ff96a8"
+    },
+    "vic.other.grn.3": {
+      "text": "Ipinangangampanya ng Greens ang plataporma ng drug harm reduction. Nangangako itong gawing legal ang cannabis, palawakin ang legal na pill testing, at palawakin ang access sa mga medically supervised injecting room.",
+      "src_hash": "17f85b32694b"
+    },
+    "vic.other.lab.1": {
+      "text": "Sinabi ng Labor na lilikha ito ng 5,000 trabaho sa manufacturing sa pamamagitan ng $350 milyong pakete para sa advanced manufacturing, pagkain at fibre, kalusugan at medikal na pananaliksik, at depensa. Hahatiin ang pakete sa mga industry grant at sa co-investment ng pampubliko at pribadong sektor, at mamumuhunan din ang Labor ng $80 milyon sa Victorian Racing Industry Fund.",
+      "src_hash": "612fa830fdae"
+    },
+    "vic.other.lab.2": {
+      "text": "Nangako ang Labor na papayagang magbukas ang lahat ng pub hanggang 3 am at mas pabilisin ang pagproseso ng mga aplikasyon ng lisensya sa alak. Sinabi rin nitong babaguhin nila ang Food Act 1984 upang alisin ang pagbabawal sa mga aso sa loob ng mga pub.",
+      "src_hash": "ce57d5a9bc6b"
+    },
+    "vic.other.on.1": {
+      "text": "Sinabi ng One Nation na ibabasura nito ang Suburban Rail Loop upang magamit ang pondo para sa ibang proyekto. Sinabi rin nitong babawasan nila ang burukrasya ng gobyerno at magpapakilala ng sistema ng sunset review para sa mga ahensya ng gobyerno, na ayon sa partido ay may taunang gastos sa operasyon na $35 billion.",
+      "src_hash": "ea1291bbc13c"
+    },
+    "vic.other.on.2": {
+      "text": "Iminumungkahi ng One Nation na itaas ang threshold ng payroll tax upang mas maraming maliliit na negosyo ang exempted. Iminumungkahi rin nitong alisin ang stamp duty sa mga bagong business entity sa loob ng 12 buwan, tanggalin ang 10 porsyentong stamp duty sa insurance ng bahay, gamit sa bahay, at sasakyan, at isang pangakong $136 million para sa mga pamilya, na kasama ang $150 na sport vouchers bawat batang nasa edad ng pag-aaral.",
+      "src_hash": "ac5415caed78"
+    },
+    "vic.other.on.3": {
+      "text": "Sinabi ng One Nation na ibabasura nito ang net-zero targets at mga subsidy, at paghihigpitan ang malalaking proyekto ng renewable energy at transmission sa lupaing pang-agrikultura at sensitibo sa kapaligiran. Sinabi ng lider na si Warren Pickering noong Agosto na hindi papayagan ng One Nation na magsara ang Loy Yang A sa 2035 gaya ng plano, at kinumpirma niyang hindi pa ito nakukwentahan ng gastos.",
+      "src_hash": "cfde2fc00f91"
+    },
+    "vic.polls.1": {
+      "text": "Nanalo ang Koalisyon sa halalan noong 28 Nobyembre 2026. Ayon sa bilang ng ABC noong 8 Disyembre (89.9% na ang nabilang, hindi pa pinal): Koalisyon 69 sa 88 puwesto sa mababang kapulungan, Greens 8, Labor 3, One Nation 1, at 7 ang hindi pa tiyak.",
+      "src_hash": "1f87abb467e9"
+    },
+    "vic.polls.2": {
+      "text": "Nanumpa bilang premyer si Jess Wilson noong 30 Nobyembre, at ang kanyang gabinete noong 4 Disyembre.",
+      "src_hash": "baa632f75fe4"
+    },
+    "vic.polls.3": {
+      "text": "Ang Greens ang opisyal na oposisyon, ang unang pagkakataon na pinamunuan ng partido ang ganitong posisyon sa Australia.",
+      "src_hash": "cbcee3eea02e"
+    },
+    "vic.polls.4": {
+      "text": "Si Ben Carroll, lider ng Labor, ay natalo sa kanyang puwesto. Walang natagpuang ulat tungkol sa bagong lider ng Labor hanggang 8 Disyembre. Sinusuri ng partido ang kanilang pagkatalo.",
+      "src_hash": "952803a29944"
+    },
+    "vic.polls.5": {
+      "text": "Mataas na kapulungan, na may 10 sa 40 upuan na hindi pa napagpapasyahan noong 2 Disyembre: Coalition 12, One Nation 7, Greens 6, Labor 5.",
+      "src_hash": "b8d9ea9c8d87"
+    }
+  }
+}

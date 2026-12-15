@@ -1,0 +1,326 @@
+{
+  "strings": {
+    "title": {
+      "text": "Elezione del Victoria 2030: confronto tra le politiche dei partiti",
+      "src_hash": "0e6ea7d55b3d"
+    },
+    "sub": {
+      "text": "Coalizione Liberal-Nazionale, Verdi, Laburisti, One Nation. Cosa ha proposto ciascun partito alle elezioni di novembre 2026 e cosa è cambiato da allora. Ogni punto riporta una fonte numerata. Ultimo aggiornamento: 15 dicembre 2026.",
+      "src_hash": "5b32fa0bfe79"
+    },
+    "notice": {
+      "text": "I Laburisti hanno perso il governo alle elezioni del 28 novembre 2026, quindi le loro promesse elettorali non saranno attuate, a meno che il nuovo governo o il nuovo parlamento non le adottino. Lo stesso vale per i Verdi e per One Nation. Le promesse elettorali della Coalizione potrebbero anche cambiare ora che è al governo. Ogni punto è contrassegnato come dichiarato prima o dopo le elezioni, con la data della sua fonte più recente.",
+      "src_hash": "52d5f3a060be"
+    },
+    "cdLabel": {
+      "text": "Conto alla rovescia per le prossime elezioni: sabato 30 novembre 2030, ore 8:00 AEDT (data presunta)",
+      "src_hash": "a2257b14c40e"
+    },
+    "termLine": {
+      "text": "Mandato: dal 28 novembre 2026 al 30 novembre 2030 (ipotizzato). Trascorso il {p}%.",
+      "src_hash": "721ed73982ea"
+    },
+    "polled": {
+      "text": "Il giorno delle elezioni è arrivato o è già passato. Consulta la Victorian Electoral Commission per i risultati.",
+      "src_hash": "c41be3db99d2"
+    },
+    "noteB": {
+      "text": "La Coalizione ha formato il governo dopo le elezioni di novembre 2026, quindi alcune voci sono decisioni e le altre sono piani. «Campagna» indica ciò che un partito ha promesso prima di quelle elezioni; i partiti potrebbero modificare queste posizioni prima del 2030. Le dichiarazioni sugli avversari sono riportate come affermazioni di quel partito. Nelle fonti consultate non sono state trovate politiche sull'immigrazione del Victoria; l'immigrazione è principalmente una materia federale.",
+      "src_hash": "18b9ab736c8f"
+    },
+    "pn_lab": {
+      "text": "Laburisti del Victoria",
+      "src_hash": "78bff48e9290"
+    },
+    "pn_lib": {
+      "text": "Coalizione Liberal-Nazionale",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Verdi del Victoria",
+      "src_hash": "82f5c7df7cff"
+    },
+    "pn_on": {
+      "text": "One Nation (Victoria)",
+      "src_hash": "aa417f50d62d"
+    },
+    "pd_lab": {
+      "text": "Ha perso il governo nel novembre 2026. Il leader Ben Carroll ha perso il suo seggio; nessun successore individuato all'8 dicembre",
+      "src_hash": "a683a9ae0cb0"
+    },
+    "pd_lib": {
+      "text": "Al governo. Premier Jess Wilson (Liberal) e vice premier Danny O’Brien (Nationals)",
+      "src_hash": "3ed67bdd8959"
+    },
+    "pd_grn": {
+      "text": "Opposizione ufficiale. Leader Ellen Sandell",
+      "src_hash": "21d1fbf0d23d"
+    },
+    "pd_on": {
+      "text": "Leader Colleen Harkin, nominata dopo le elezioni",
+      "src_hash": "408f560ce3aa"
+    },
+    "ctx": {
+      "text": "L'ultima elezione vittoriana si è tenuta il 28 novembre 2026{1}, e lo scrutinio non era ancora concluso l'8 dicembre{2}. Il Victoria ha mandati a durata fissa, quindi la prossima elezione è prevista per l'ultimo sabato di novembre 2030. Tale data è presunta, non annunciata; verificala sul sito della Victorian Electoral Commission.",
+      "src_hash": "29b7403be94d"
+    }
+  },
+  "bullets": {
+    "vic.energy.lib.1": {
+      "text": "La Coalizione afferma che annullerebbe la linea di trasmissione VNI West e abrogherebbe i poteri di espropriazione obbligatoria e le sanzioni per gli agricoltori che rifiutano l'accesso ai terreni. Afferma inoltre che consentirebbe nuovi progetti convenzionali per il gas e riaprirebbe il Victoria all'esplorazione del gas.",
+      "src_hash": "653d0a05c23f"
+    },
+    "vic.energy.lib.2": {
+      "text": "La Coalizione propone un Requisito di Sicurezza Energetica, con le aziende che fanno offerte in un'asta per fornire capacità firm. La Coalizione descrive questo approccio come \"tecnologicamente neutrale\", ma afferma che ci si aspetta che la generazione a gas fornisca la maggior parte della capacità di firming.",
+      "src_hash": "002792ebe380"
+    },
+    "vic.energy.lib.3": {
+      "text": "La Coalizione afferma che abrogherebbe gli obblighi di sostituzione di alcuni apparecchi a gas con apparecchi elettrici e sosterrebbe i parchi solari urbani per tetti commerciali e industriali. Ha votato a favore della legislazione per la neutralità carbonica entro il 2045 e il 95% di elettricità rinnovabile entro il 2035.",
+      "src_hash": "1a79c5d9b532"
+    },
+    "vic.energy.grn.1": {
+      "text": "I Verdi del Victoria affermano che investirebbero 2 miliardi di dollari aggiuntivi nella State Electricity Commission per una vasta realizzazione di energie rinnovabili di proprietà pubblica, e istituirebbero un fornitore pubblico di energia all'interno della SEC. Garantirebbero inoltre che le quattro unità di Yallourn chiudano come previsto nel 2028, vieterebbero le trivellazioni petrolifere e del gas negli oceani del Victoria e raddoppierebbero le royalty sulle società del carbone e del gas.",
+      "src_hash": "254f3bdf32af"
+    },
+    "vic.energy.grn.2": {
+      "text": "I Verdi propongono un buono Greens Power del valore fino a 3.000 $ per gli inquilini e fino a 1.500 $ per i proprietari che vi abitano, utilizzabile per pannelli solari, batterie, isolamento ed elettrodomestici elettrici efficienti. La loro politica energetica statale prevede anche prestiti sostenuti dal governo per interventi di efficienza domestica, pannelli solari e batterie, con rimborso differito fino alla vendita dell'abitazione.",
+      "src_hash": "6863f30641e1"
+    },
+    "vic.energy.lab.1": {
+      "text": "Gli obiettivi stabiliti per legge dal Victoria sono emissioni nette zero entro il 2045 e riduzioni delle emissioni del 75-80% entro il 2035. Lo Stato ha inoltre obiettivi legislativi per l'elettricità rinnovabile pari al 65% entro il 2030 e al 95% entro il 2035.",
+      "src_hash": "e7862041750e"
+    },
+    "vic.energy.lab.2": {
+      "text": "Il governo laburista ha firmato con Iberdrola un accordo per costruire VNI West, una linea di trasmissione di 240 chilometri del costo di 7,6 miliardi di $, e il Labor resta impegnato su di essa. La premier Ben Carroll ha avviato una revisione dei costi del Western Renewables Link.",
+      "src_hash": "7e429c5c93fe"
+    },
+    "vic.energy.lab.3": {
+      "text": "Gli obiettivi del Victoria per l'eolico offshore sono di almeno 2 GW entro il 2032, 4 GW entro il 2035 e 9 GW entro il 2040, e la prima gara da 2 GW prevede la chiusura delle offerte nell'agosto 2027. Le nuove abitazioni saranno costruite interamente elettriche a partire da gennaio 2027, e il governo vieta il collegamento alla rete del gas per le nuove case.",
+      "src_hash": "535f08ff90ab"
+    },
+    "vic.energy.on.1": {
+      "text": "One Nation afferma che non permetterebbe la chiusura della centrale di Loy Yang A nel 2035, come previsto, e che manterrebbe in funzione le centrali a carbone nel Victoria. Il suo leader statale Warren Pickering ha dichiarato che il partito non ha parlato con il proprietario dell'impianto né del suo costo per lo Stato.",
+      "src_hash": "15790680304d"
+    },
+    "vic.energy.on.2": {
+      "text": "One Nation si è impegnata ad abolire tutti gli obiettivi e i sussidi per le emissioni nette zero, ad abrogare il divieto del 1983 sull'energia nucleare nel Victoria e a cancellare VNI West, il Western Renewables Link e altri progetti di trasmissione su larga scala. Abolirebbe anche le zone per le energie rinnovabili e una zona costiera per l'eolico offshore.",
+      "src_hash": "8fa73e0faf0a"
+    },
+    "vic.energy.on.3": {
+      "text": "One Nation afferma che invertirebbe il divieto del gas nelle abitazioni e sosterrebbe l'estrazione commerciale di gas offshore. Vieterebbe inoltre i nuovi data center e gli accumuli a batteria sui terreni agricoli e richiederebbe consultazioni con la comunità e piani di gestione idrica per quelli situati vicino alle abitazioni.",
+      "src_hash": "d89fafa136ca"
+    },
+    "vic.housing.lib.1": {
+      "text": "La Coalizione intende ripristinare progressivamente la soglia esente dall'imposta fondiaria generale a 300.000 dollari. Le sue proposte di pianificazione abitativa prevedono uno sviluppo più rapido in alcune aree di crescita periferiche, un ruolo più ampio per i consigli comunali e lo smaltimento dell'arretrato dei Precinct Structure Plans.",
+      "src_hash": "9f8182c1a1ad"
+    },
+    "vic.housing.grn.1": {
+      "text": "Impegni elettorali: 4 miliardi di dollari per costruire 88.000 case pubbliche e ristrutturare quelle esistenti, e bloccare la demolizione delle torri di edilizia pubblica.",
+      "src_hash": "fdc4b8637925"
+    },
+    "vic.housing.grn.2": {
+      "text": "Un blocco degli affitti, seguito da tetti che impediscano agli affitti di crescere più rapidamente dei salari.",
+      "src_hash": "ab718bb46994"
+    },
+    "vic.housing.grn.3": {
+      "text": "Abolire l'imposta di bollo sulle case fino a 1,1 milioni di dollari e applicarvi uno sconto fino a 1,6 milioni di dollari.",
+      "src_hash": "51d7464ef9ed"
+    },
+    "vic.housing.lab.1": {
+      "text": "Il Partito Laburista afferma che ripristinerà la soglia generale dell'imposta sul valore dei terreni a 300.000 dollari, invertendo la modifica del 2023 che l'aveva abbassata a 50.000 dollari. La soglia aumenterebbe di 25.000 dollari in ciascuno dei periodi 2027/28, 2028/29 e 2029/30, per poi continuare a crescere fino a raggiungere 300.000 dollari nel 2033/34, con un costo che il Partito Laburista stima in 230 milioni di dollari in cinque anni.",
+      "src_hash": "3f2faddc096d"
+    },
+    "vic.housing.lab.2": {
+      "text": "Il Partito Laburista afferma che costruirà 25.600 nuove abitazioni insieme al Commonwealth e le riserverà agli acquirenti della prima casa per un periodo dopo il completamento. Saranno distribuite in oltre 20 località, con il primo lotto previsto per il 2027, e il Partito Laburista le descrive come un investimento da 499 milioni di dollari.",
+      "src_hash": "5a799ee8ec49"
+    },
+    "vic.housing.lab.3": {
+      "text": "Il programma dei centri di attività del Partito Laburista mira a creare una capacità per oltre 300.000 abitazioni vicino ai trasporti, all'occupazione e ai servizi. Il Partito Laburista richiama inoltre il Big Housing Build, che ha già fornito oltre 16.000 abitazioni sociali e a prezzi accessibili, con più di 12.000 completate o in corso di realizzazione.",
+      "src_hash": "65fed19a92b9"
+    },
+    "vic.housing.on.1": {
+      "text": "One Nation Victoria propone di riesaminare ogni tassa, imposta e tariffa governativa che aumenta il costo di una nuova abitazione e di eliminare quelle che ritiene non più giustificate. Propone inoltre di annullare gli aumenti dell'imposta fondiaria sugli immobili in affitto e sui piccoli proprietari voluti dal Partito Laburista e di abolire l'imposta di bollo del 10% sull'assicurazione della casa, del contenuto e dell'auto.",
+      "src_hash": "f319bfd5290f"
+    },
+    "vic.transport.lib.1": {
+      "text": "La Coalizione afferma che investirebbe 5 miliardi di dollari in quattro anni nella manutenzione stradale e punta a eliminare un milione di buche. Istituirebbe inoltre Better Roads Victoria come divisione autonoma all'interno del Dipartimento dei Trasporti e della Pianificazione.",
+      "src_hash": "ca7d7aa228fe"
+    },
+    "vic.transport.lib.2": {
+      "text": "La Coalizione afferma che il 25 per cento della spesa statale per le infrastrutture andrebbe alle zone regionali del Victoria nell'ambito della sua Fair Share Guarantee. Il leader dei Nationals Danny O'Brien sostiene che attualmente le regioni ricevono meno del 12 per cento della spesa per le infrastrutture.",
+      "src_hash": "26c9857695c0"
+    },
+    "vic.transport.lib.3": {
+      "text": "La Coalizione ha promesso un tetto ai pedaggi che il Labor afferma di aver replicato con un limite di 30 dollari settimanali per i veicoli più piccoli. La versione del Labor ha un costo stimato di 191 milioni di dollari.",
+      "src_hash": "66806cd8f31f"
+    },
+    "vic.transport.grn.2": {
+      "text": "Sostiene un secondo tunnel della Melbourne Metro ed Elettrificazione della linea Melton.",
+      "src_hash": "45af8fc118b9"
+    },
+    "vic.transport.grn.3": {
+      "text": "Riportare VicRoads in mano pubblica e destinare i risparmi alla riparazione delle strade.",
+      "src_hash": "33a578f8b1f0"
+    },
+    "vic.transport.lab.1": {
+      "text": "Posizione della campagna: costruire la Suburban Rail Loop, con risparmi per portare il suo costo stimato a 32,3 miliardi di dollari.",
+      "src_hash": "f940556e34cc"
+    },
+    "vic.transport.lab.2": {
+      "text": "673,6 milioni di dollari per 25 treni in più e 400 milioni di dollari per gli autobus nella zona ovest di Melbourne.",
+      "src_hash": "77c880ced5f1"
+    },
+    "vic.transport.lab.3": {
+      "text": "352 milioni di dollari per raddoppiare il numero di buche riparate quest'anno, portandolo a 500.000.",
+      "src_hash": "aa3d907a13af"
+    },
+    "vic.transport.on.1": {
+      "text": "Impegno elettorale: cancellare la Suburban Rail Loop e reindirizzare i fondi, anche verso la linea Melton e l'Airport Rail Link.",
+      "src_hash": "b154084e7b30"
+    },
+    "vic.transport.on.2": {
+      "text": "Pubblicare lo stato e il finanziamento di ogni grande strada regionale, con un portale pubblico per le buche.",
+      "src_hash": "7b7473b9df71"
+    },
+    "vic.transport.on.3": {
+      "text": "Garantire un finanziamento continuo per le strade regionali.",
+      "src_hash": "ec227b07bba7"
+    },
+    "vic.budget.lib.1": {
+      "text": "La Coalizione prevede 5 miliardi di dollari per la manutenzione stradale in quattro anni e 1,1 miliardi di dollari per i miglioramenti stradali. Propone inoltre di innalzare la soglia esente dall'imposta sulle buste paga a 1,2 milioni di dollari entro il 2028–29 e afferma che non introdurrebbe nuove imposte statali né aumenti di quelle esistenti.",
+      "src_hash": "4bf9b48c95cc"
+    },
+    "vic.budget.grn.1": {
+      "text": "Piano \"Fair Share\" da 18 miliardi di dollari: tasse più alte sulle grandi banche, sulle società di scommesse e sugli investitori immobiliari ultra-ricchi, e royalties più alte per le compagnie del carbone e del gas.",
+      "src_hash": "e110830b5d62"
+    },
+    "vic.budget.grn.2": {
+      "text": "Si oppone alla concessione della rete fognaria, che definisce privatizzazione. Bloccare la privatizzazione è una priorità dichiarata all'opposizione.",
+      "src_hash": "be0474caf2e1"
+    },
+    "vic.budget.lab.1": {
+      "text": "Stime di costo della campagna elettorale: nessuna nuova tassa e debito di 195 miliardi di dollari entro il 2030-31.",
+      "src_hash": "b20630b54782"
+    },
+    "vic.budget.lab.2": {
+      "text": "Ha dichiarato che non avrebbe privatizzato alcuna parte di Melbourne Water.",
+      "src_hash": "cbad29429be1"
+    },
+    "vic.budget.on.1": {
+      "text": "Il suo nuovo leader afferma che One Nation non accetterà la privatizzazione del sistema fognario.",
+      "src_hash": "128995486aa9"
+    },
+    "vic.budget.on.2": {
+      "text": "Impegno elettorale: porre fine ai programmi autonomi di diversità e di governance ambientale o sociale (ESG) privi di uno \"scopo necessario\", e destinare i risparmi all'assistenza di prima linea.",
+      "src_hash": "4e840484a0ba"
+    },
+    "vic.services.lib.1": {
+      "text": "La Coalizione ha promesso 1,27 miliardi di dollari per ridurre la lista d'attesa per gli interventi chirurgici programmati, con 25.000 procedure in più all'anno, e 99 milioni di dollari per le sale d'attesa per il trasporto dei pazienti negli ospedali. Afferma che gli interventi sarebbero eseguiti in collaborazione con ospedali privati per i pazienti del sistema pubblico, senza alcun costo per i pazienti.",
+      "src_hash": "051e7eed5e2e"
+    },
+    "vic.services.lib.2": {
+      "text": "La Coalizione ha promesso finanziamenti per gli ospedali regionali: 850 milioni di dollari per un ospedale della West Gippsland a Drouin East, 350 milioni di dollari per l'ospedale di Wonthaggi, 180 milioni di dollari per il Mildura Base Public Hospital, 100 milioni di dollari per Albury Wodonga Health e 45 milioni di dollari per l'Hamilton Base Hospital.",
+      "src_hash": "99b9f38cd6c1"
+    },
+    "vic.services.lib.3": {
+      "text": "La Coalizione afferma che assumerebbe 3.000 agenti di polizia in più e riaprirebbe più di 40 stazioni di polizia. Chiuderebbe anche la stanza per l'iniezione sotto supervisione medica a North Richmond, con la possibilità di trasferire il servizio all'interno di una struttura sanitaria.",
+      "src_hash": "ac5dd6eb2404"
+    },
+    "vic.services.grn.1": {
+      "text": "I Verdi affermano che investirebbero 3 miliardi di dollari per aprire 20 cliniche odontoiatriche di proprietà pubblica e rendere gratuita l'assistenza dentistica per tutti i cittadini del Victoria. Dicono inoltre che imporrebbero di destinare il 5 per cento del bilancio sanitario attuale alla prevenzione e alla promozione della salute, e un ulteriore 3 per cento ai servizi sanitari comunitari.",
+      "src_hash": "35b01ad02462"
+    },
+    "vic.services.grn.2": {
+      "text": "I Verdi affermano che userebbero la loro influenza nel prossimo parlamento per ottenere 15 milioni di dollari per un maggiore accesso ai servizi di aborto e 10 milioni di dollari per programmi di parto in casa finanziati con fondi pubblici. Il loro programma chiede inoltre assistenza gratuita e completa in materia di aborto e contraccezione per tutti i cittadini del Victoria.",
+      "src_hash": "671facf840ca"
+    },
+    "vic.services.lab.1": {
+      "text": "Polizia: impegni in campagna elettorale per 1.500 agenti in più, una seconda accademia di polizia e un'unità contro la criminalità organizzata da 170 milioni di dollari.",
+      "src_hash": "f02d705ad39c"
+    },
+    "vic.services.lab.2": {
+      "text": "Sanità: cliniche dentistiche pubbliche gratuite. L'ABC ha riportato 230 milioni di dollari per 10 cliniche; il Labor ha comunicato a Crikey il 27 novembre che ne aprirà 20, sei delle quali nelle zone regionali.",
+      "src_hash": "68c9798d33a4"
+    },
+    "vic.services.lab.3": {
+      "text": "Istruzione: 59,4 milioni di dollari per uniformi scolastiche gratuite e colazioni per le famiglie in difficoltà economiche.",
+      "src_hash": "6f5cc818e469"
+    },
+    "vic.services.on.1": {
+      "text": "One Nation ha promesso di ridurre l'amministrazione ospedaliera e di investire in più medici e infermieri, con garanzie sui servizi minimi e sui pronto soccorso attivi 24 ore su 24, 7 giorni su 7, nelle zone regionali. Propone inoltre dimissioni e prescrizioni gestite da infermieri.",
+      "src_hash": "b25aa0b071bf"
+    },
+    "vic.services.on.2": {
+      "text": "One Nation propone di sostituire il curricolo scolastico victoriano attuale con \"un programma didattico chiaro, sequenziale e ricco di conoscenze\" e di introdurre un sistema di buoni scuola (school vouchers) che consenta alle famiglie di scegliere tra le scuole. Afferma inoltre che amplierebbe le scuole tecniche dedicate e renderebbe più semplice l'apertura di scuole indipendenti, specialistiche e alternative.",
+      "src_hash": "c0e0d24abcf6"
+    },
+    "vic.services.on.3": {
+      "text": "One Nation afferma che rivedrebbe gli enti e le agenzie pubbliche statali e introdurrebbe date di scadenza per essi. Abolirebbe la Suburban Rail Loop e dirotterebbe i fondi verso infrastrutture come la linea Airport Rail e l'elettrificazione della linea Melton.",
+      "src_hash": "61c6c967016b"
+    },
+    "vic.other.lib.1": {
+      "text": "La Coalition privatizzerebbe il Melbourne Wholesale Fruit and Vegetable Market di Epping e liquiderebbe la Melbourne Market Authority. Afferma che la mossa frutterà 578 milioni di dollari.",
+      "src_hash": "887dd4dadb0c"
+    },
+    "vic.other.lib.2": {
+      "text": "La Coalition si è impegnata a uniformare le norme locali sulle attività commerciali in tutto lo Stato e a modernizzare le regole urbanistiche per le attività gestite da casa. Trasformerebbe inoltre Service Victoria in un'unica piattaforma per tutte le autorizzazioni alle attività commerciali, comprese pianificazione, licenze e registrazioni.",
+      "src_hash": "0f89f3b98bba"
+    },
+    "vic.other.lib.3": {
+      "text": "La Coalition ha inoltre annunciato politiche per privatizzare in parte il sistema fognario di Melbourne e per ridurre la scuola materna gratuita (kinder).",
+      "src_hash": "42d11e450782"
+    },
+    "vic.other.grn.1": {
+      "text": "I Verdi affermano che cercherebbero di introdurre un'imposta sui patrimoni ultra-ricchi per gli investitori proprietari di immobili residenziali per un valore superiore a 5 milioni di dollari. Affermano inoltre che un prelievo trimestrale dello 0,1 per cento sulle cinque grandi banche genererebbe più di 3 miliardi di dollari all'anno.",
+      "src_hash": "586a9e424b8b"
+    },
+    "vic.other.grn.2": {
+      "text": "I Verdi propongono di aumentare le tasse sul gioco d'azzardo: le slot machine (pokies) al 75 per cento, il gioco d'azzardo online al 25 per cento e il raddoppio delle tasse sui giochi da tavolo dei casinò.",
+      "src_hash": "572b48ff96a8"
+    },
+    "vic.other.grn.3": {
+      "text": "I Verdi fanno campagna su una piattaforma di riduzione del danno legata alle droghe. Promette di legalizzare la cannabis, ampliare i test legali sulle pillole (pill testing) e ampliare l'accesso alle sale per l'iniezione sotto supervisione medica.",
+      "src_hash": "17f85b32694b"
+    },
+    "vic.other.lab.1": {
+      "text": "Il Partito Laburista afferma che creerebbe 5.000 posti di lavoro nel settore manifatturiero attraverso un pacchetto da 350 milioni di dollari per la manifattura avanzata, l'alimentare e le fibre, la sanità e la ricerca medica e la difesa. Il pacchetto sarebbe suddiviso tra sovvenzioni all'industria e co-investimenti pubblico-privati, e il Partito Laburista investirebbe inoltre 80 milioni di dollari nel Victorian Racing Industry Fund.",
+      "src_hash": "612fa830fdae"
+    },
+    "vic.other.lab.2": {
+      "text": "Il Partito Laburista si è impegnato a consentire a tutti i pub di restare aperti fino alle 3 del mattino e ad accelerare l'esame delle domande di licenza per la vendita di alcolici. Afferma inoltre che modificherebbe il Food Act 1984 per revocare il divieto di far entrare i cani nei pub.",
+      "src_hash": "ce57d5a9bc6b"
+    },
+    "vic.other.on.1": {
+      "text": "One Nation afferma che abbandonerebbe la Suburban Rail Loop per liberare fondi destinati ad altri progetti. Sostiene inoltre che taglierebbe la burocrazia governativa e introdurrebbe un sistema di revisione con clausola di scadenza (sunset review) per gli enti pubblici, che il partito ha dichiarato pesare per 35 miliardi di dollari di spesa operativa annua.",
+      "src_hash": "ea1291bbc13c"
+    },
+    "vic.other.on.2": {
+      "text": "One Nation propone di alzare la soglia dell'imposta sulle buste paga, in modo che più piccole imprese ne siano esentate. Propone inoltre di eliminare per 12 mesi l'imposta di bollo sulle nuove entità commerciali, di abolire l'imposta di bollo del 10 per cento su assicurazioni per la casa, il contenuto e l'auto, e un impegno da 136 milioni di dollari per le famiglie che comprende buoni sport da 150 dollari per ogni figlio in età scolare.",
+      "src_hash": "ac5415caed78"
+    },
+    "vic.other.on.3": {
+      "text": "One Nation afferma che eliminerebbe gli obiettivi e i sussidi per le emissioni zero netto e limiterebbe i grandi progetti di energia rinnovabile e di trasmissione su terreni agricoli e ambientalmente sensibili. Il leader Warren Pickering ha dichiarato ad agosto che One Nation non permetterebbe la chiusura di Loy Yang A nel 2035 come previsto, e ha confermato che l'idea non era stata quantificata in termini di costi.",
+      "src_hash": "cfde2fc00f91"
+    },
+    "vic.polls.1": {
+      "text": "La Coalizione ha vinto le elezioni del 28 novembre 2026. Conteggio ABC dell'8 dicembre (89,9% dei voti scrutinati, non definitivo): Coalizione 69 seggi su 88 della Camera bassa, Verdi 8, Laburisti 3, One Nation 1, con 7 in dubbio.",
+      "src_hash": "1f87abb467e9"
+    },
+    "vic.polls.2": {
+      "text": "Jess Wilson ha giurato come premier il 30 novembre e il suo governo il 4 dicembre.",
+      "src_hash": "baa632f75fe4"
+    },
+    "vic.polls.3": {
+      "text": "I Verdi sono il principale partito d'opposizione ufficiale, la prima volta che il partito guida un'opposizione in Australia.",
+      "src_hash": "cbcee3eea02e"
+    },
+    "vic.polls.4": {
+      "text": "Il leader laburista Ben Carroll ha perso il proprio seggio. Al 8 dicembre non è stata trovata alcuna notizia di un nuovo leader laburista. Il partito sta esaminando la propria sconfitta.",
+      "src_hash": "952803a29944"
+    },
+    "vic.polls.5": {
+      "text": "Camera alta, con 10 dei 40 seggi ancora indecisi al 2 dicembre: Coalizione 12, One Nation 7, Verdi 6, Labor 5.",
+      "src_hash": "b8d9ea9c8d87"
+    }
+  }
+}

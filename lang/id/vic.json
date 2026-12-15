@@ -1,0 +1,322 @@
+{
+  "strings": {
+    "title": {
+      "text": "Pemilihan Victoria 2030: Perbandingan Kebijakan Partai",
+      "src_hash": "0e6ea7d55b3d"
+    },
+    "sub": {
+      "text": "Koalisi Liberal-National, Greens, Labor, One Nation. Apa yang dibawa setiap partai ke pemilihan November 2026, dan apa yang telah berubah sejak itu. Setiap poin disertai sumber bernomor. Terakhir diperbarui 15 Des 2026.",
+      "src_hash": "5b32fa0bfe79"
+    },
+    "notice": {
+      "text": "Labor kehilangan pemerintahan pada pemilihan 28 November 2026, sehingga janji kampanyenya tidak akan dijalankan kecuali pemerintah atau parlemen yang baru mengadopsinya. Hal yang sama berlaku untuk Greens dan One Nation. Janji kampanye Koalisi juga mungkin berubah sekarang setelah Koalisi berada dalam pemerintahan. Setiap poin ditandai sebagai disampaikan sebelum atau sesudah pemilihan, dengan tanggal sumber terbarunya.",
+      "src_hash": "52d5f3a060be"
+    },
+    "cdLabel": {
+      "text": "Hitung mundur menuju pemilihan berikutnya: Sabtu, 30 November 2030, pukul 08.00 AEDT (tanggal yang diasumsikan)",
+      "src_hash": "a2257b14c40e"
+    },
+    "termLine": {
+      "text": "Masa jabatan: 28 November 2026 hingga 30 November 2030 (diasumsikan). {p}% telah berlalu.",
+      "src_hash": "721ed73982ea"
+    },
+    "polled": {
+      "text": "Hari pemungutan suara telah tiba atau telah berlalu. Periksa Victorian Electoral Commission untuk hasilnya.",
+      "src_hash": "c41be3db99d2"
+    },
+    "noteB": {
+      "text": "Koalisi membentuk pemerintahan setelah pemilu November 2026, sehingga sebagian entrinya merupakan keputusan dan sisanya merupakan rencana. “Kampanye” menandai apa yang dijanjikan partai sebelum pemilu tersebut; partai dapat mengubah posisi ini sebelum 2030. Pernyataan tentang lawan politik ditampilkan sebagai klaim partai tersebut. Tidak ditemukan kebijakan imigrasi Victoria dalam sumber yang dibaca; imigrasi terutama merupakan urusan federal.",
+      "src_hash": "18b9ab736c8f"
+    },
+    "pn_lab": {
+      "text": "Partai Buruh Victoria",
+      "src_hash": "78bff48e9290"
+    },
+    "pn_lib": {
+      "text": "Koalisi Liberal-Nasional",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Victorian Greens",
+      "src_hash": "82f5c7df7cff"
+    },
+    "pn_on": {
+      "text": "One Nation (Victoria)",
+      "src_hash": "aa417f50d62d"
+    },
+    "pd_lab": {
+      "text": "Kehilangan pemerintahan pada November 2026. Pemimpin Ben Carroll kehilangan kursinya; belum ada pengganti yang ditemukan per 8 Desember",
+      "src_hash": "a683a9ae0cb0"
+    },
+    "pd_lib": {
+      "text": "Dalam pemerintahan. Premier Jess Wilson (Liberal) dan Wakil Premier Danny O’Brien (Nationals)",
+      "src_hash": "3ed67bdd8959"
+    },
+    "pd_grn": {
+      "text": "Oposisi resmi. Pemimpin Ellen Sandell",
+      "src_hash": "21d1fbf0d23d"
+    },
+    "pd_on": {
+      "text": "Pemimpin Colleen Harkin, ditunjuk setelah pemilu",
+      "src_hash": "408f560ce3aa"
+    },
+    "ctx": {
+      "text": "Pemilu Victoria terakhir digelar pada 28 November 2026{1}, dan penghitungan suara belum selesai pada 8 Desember{2}. Victoria memiliki masa jabatan tetap, sehingga pemilu berikutnya diperkirakan jatuh pada Sabtu terakhir bulan November 2030. Tanggal itu merupakan asumsi, belum diumumkan; silakan konfirmasi di situs Victorian Electoral Commission.",
+      "src_hash": "29b7403be94d"
+    }
+  },
+  "bullets": {
+    "vic.energy.lib.1": {
+      "text": "Koalisi mengatakan akan membatalkan jalur transmisi VNI West dan mencabut kewenangan pengambilalihan paksa serta denda bagi petani yang menolak memberikan akses lahan. Koalisi juga mengatakan akan mengizinkan proyek gas konvensional baru dan membuka kembali Victoria untuk eksplorasi gas.",
+      "src_hash": "653d0a05c23f"
+    },
+    "vic.energy.lib.2": {
+      "text": "Koalisi mengusulkan Persyaratan Keamanan Energi, dengan industri menawar dalam lelang untuk memasok kapasitas firm. Koalisi menggambarkannya sebagai \"netral secara teknologi\", tetapi mengatakan pembangkit berbahan bakar gas diperkirakan akan menyediakan sebagian besar kapasitas firming.",
+      "src_hash": "002792ebe380"
+    },
+    "vic.energy.lib.3": {
+      "text": "Koalisi mengatakan akan mencabut persyaratan untuk mengganti peralatan gas tertentu dengan peralatan listrik, serta mendukung taman surya perkotaan untuk atap komersial dan industri. Koalisi memberikan suara mendukung undang-undang untuk nol emisi bersih pada 2045 dan 95% listrik terbarukan pada 2035.",
+      "src_hash": "1a79c5d9b532"
+    },
+    "vic.energy.grn.1": {
+      "text": "Partai Hijau Victoria mengatakan akan menginvestasikan tambahan $2 miliar ke State Electricity Commission untuk membangun energi terbarukan milik publik dalam skala besar, serta mendirikan pengecer listrik publik di bawah SEC. Mereka juga akan memastikan empat unit Yallourn ditutup sesuai rencana pada 2028, melarang pengeboran minyak dan gas di perairan Victoria, dan menggandakan royalti bagi perusahaan batu bara dan gas.",
+      "src_hash": "254f3bdf32af"
+    },
+    "vic.energy.grn.2": {
+      "text": "Partai Greens mengusulkan voucher Greens Power senilai hingga $3.000 untuk penyewa dan hingga $1.500 untuk pemilik yang menghuni rumahnya sendiri, yang dapat digunakan untuk panel surya, baterai, insulasi, dan peralatan listrik hemat energi. Kebijakan energi negara bagian mereka juga menyerukan pinjaman yang didukung pemerintah untuk peningkatan efisiensi rumah tangga, panel surya, dan baterai, dengan pembayaran ditangguhkan hingga rumah tersebut dijual.",
+      "src_hash": "6863f30641e1"
+    },
+    "vic.energy.lab.1": {
+      "text": "Target yang diatur undang-undang di Victoria adalah emisi nol bersih pada 2045 dan pengurangan emisi sebesar 75-80% pada 2035. Negara bagian ini juga memiliki target listrik terbarukan yang diatur undang-undang, yaitu 65% pada 2030 dan 95% pada 2035.",
+      "src_hash": "e7862041750e"
+    },
+    "vic.energy.lab.2": {
+      "text": "Pemerintah Buruh menandatangani kesepakatan dengan Iberdrola untuk membangun VNI West, jalur transmisi sepanjang 240 kilometer senilai $7,6 miliar, dan Buruh tetap berkomitmen pada proyek ini. Premier Ben Carroll telah memulai peninjauan biaya atas Western Renewables Link.",
+      "src_hash": "7e429c5c93fe"
+    },
+    "vic.energy.lab.3": {
+      "text": "Target tenaga angin lepas pantai Victoria adalah minimal 2 GW pada 2032, 4 GW pada 2035, dan 9 GW pada 2040, dan lelang pertama 2 GW memiliki batas penawaran pada Agustus 2027. Rumah baru akan dibangun sepenuhnya listrik mulai Januari 2027, dan pemerintah melarang rumah baru tersambung ke jaringan gas.",
+      "src_hash": "535f08ff90ab"
+    },
+    "vic.energy.on.1": {
+      "text": "One Nation mengatakan tidak akan membiarkan pembangkit listrik Loy Yang A ditutup pada 2035 sesuai rencana, dan akan mempertahankan pembangkit listrik tenaga batu bara tetap beroperasi di Victoria. Pemimpin negara bagiannya, Warren Pickering, mengatakan partai itu belum berbicara dengan pemilik pembangkit tersebut mengenai hal ini maupun biayanya bagi negara bagian.",
+      "src_hash": "15790680304d"
+    },
+    "vic.energy.on.2": {
+      "text": "One Nation berjanji akan menghapus semua target nol emisi bersih dan subsidi, mencabut larangan energi nuklir Victoria tahun 1983, serta membatalkan VNI West, Western Renewables Link, dan proyek transmisi berskala besar lainnya. Partai itu juga akan menghapus zona energi terbarukan dan zona pesisir untuk angin lepas pantai.",
+      "src_hash": "8fa73e0faf0a"
+    },
+    "vic.energy.on.3": {
+      "text": "One Nation mengatakan akan membalikkan larangan penggunaan gas di rumah tangga dan mendukung ekstraksi gas lepas pantai untuk tujuan komersial. Partai itu juga akan melarang pusat data baru dan penyimpanan baterai di lahan pertanian, serta mewajibkan konsultasi masyarakat dan rencana pengelolaan air untuk fasilitas yang berdekatan dengan permukiman.",
+      "src_hash": "d89fafa136ca"
+    },
+    "vic.housing.lib.1": {
+      "text": "Koalisi ingin secara bertahap mengembalikan ambang batas bebas pajak tanah umum menjadi $300.000. Usulan perencanaan perumahannya mencakup pembangunan yang lebih cepat di kawasan pertumbuhan pinggiran tertentu, peran perencanaan yang lebih besar bagi pemerintah daerah, dan penyelesaian tumpukan Precinct Structure Plans.",
+      "src_hash": "9f8182c1a1ad"
+    },
+    "vic.housing.grn.1": {
+      "text": "Janji kampanye: $4 miliar untuk membangun 88.000 rumah publik dan meningkatkan kualitas rumah yang sudah ada, serta menghentikan pembongkaran menara perumahan publik.",
+      "src_hash": "fdc4b8637925"
+    },
+    "vic.housing.grn.2": {
+      "text": "Pembekuan sewa, kemudian batas kenaikan sehingga sewa tidak pernah naik lebih cepat daripada upah.",
+      "src_hash": "ab718bb46994"
+    },
+    "vic.housing.grn.3": {
+      "text": "Menghapus stamp duty untuk rumah di bawah $1,1 juta dan memberikan potongan untuk rumah di bawah $1,6 juta.",
+      "src_hash": "51d7464ef9ed"
+    },
+    "vic.housing.lab.1": {
+      "text": "Labor menyatakan akan mengembalikan ambang pajak tanah umum menjadi $300.000, membatalkan perubahan tahun 2023 yang menurunkannya menjadi $50.000. Ambang tersebut akan naik $25.000 pada masing-masing tahun 2027/28, 2028/29 dan 2029/30, lalu terus naik hingga mencapai $300.000 pada tahun 2033/34, dengan biaya yang menurut Labor sebesar $230 juta selama lima tahun.",
+      "src_hash": "3f2faddc096d"
+    },
+    "vic.housing.lab.2": {
+      "text": "Partai Buruh mengatakan akan membangun 25.600 rumah baru bersama Persemakmuran dan memesannya untuk pembeli rumah pertama selama jangka waktu tertentu setelah selesai. Rumah-rumah tersebut akan tersebar di lebih dari 20 lokasi, dengan kelompok pertama diperkirakan tersedia pada 2027, dan Partai Buruh menggambarkannya sebagai investasi sebesar $499 juta.",
+      "src_hash": "5a799ee8ec49"
+    },
+    "vic.housing.lab.3": {
+      "text": "Program pusat kegiatan (activity-centre) Partai Buruh dimaksudkan untuk menciptakan kapasitas bagi lebih dari 300.000 rumah di dekat transportasi, lapangan kerja, dan layanan. Partai Buruh juga menunjuk Big Housing Build yang telah menghasilkan lebih dari 16.000 rumah sosial dan terjangkau, dengan lebih dari 12.000 sudah selesai atau sedang dibangun.",
+      "src_hash": "65fed19a92b9"
+    },
+    "vic.housing.on.1": {
+      "text": "One Nation Victoria mengusulkan untuk meninjau setiap biaya, pajak, dan pungutan pemerintah yang menambah biaya sebuah rumah baru, serta memangkas yang menurut mereka tidak lagi dapat dibenarkan. Partai ini juga mengusulkan untuk menarik kembali kenaikan pajak tanah Partai Buruh atas properti sewaan dan pemilik properti kecil, serta menghapus bea meterai (stamp duty) 10% atas asuransi rumah, isi rumah, dan mobil.",
+      "src_hash": "f319bfd5290f"
+    },
+    "vic.transport.lib.1": {
+      "text": "Koalisi mengatakan akan berinvestasi $5 miliar selama empat tahun dalam pemeliharaan jalan dan bertujuan menghilangkan satu juta lubang jalan. Koalisi juga akan membentuk Better Roads Victoria sebagai divisi tersendiri di dalam Departemen Transportasi dan Perencanaan.",
+      "src_hash": "ca7d7aa228fe"
+    },
+    "vic.transport.lib.2": {
+      "text": "Koalisi mengatakan 25 persen belanja infrastruktur negara bagian akan dialokasikan ke wilayah pedesaan Victoria di bawah Jaminan Pembagian yang Adil (Fair Share Guarantee)-nya. Pemimpin Nationals Danny O'Brien mengatakan wilayah pedesaan saat ini menerima kurang dari 12 persen belanja infrastruktur.",
+      "src_hash": "26c9857695c0"
+    },
+    "vic.transport.lib.3": {
+      "text": "Koalisi telah berjanji membatasi tarif tol, yang menurut Partai Buruh ditiru mereka dengan batas $30 per minggu untuk kendaraan kecil. Versi Partai Buruh diperkirakan menelan biaya $191 juta.",
+      "src_hash": "66806cd8f31f"
+    },
+    "vic.transport.grn.2": {
+      "text": "Mendukung terowongan Melbourne Metro kedua dan elektrifikasi jalur Melton.",
+      "src_hash": "45af8fc118b9"
+    },
+    "vic.transport.grn.3": {
+      "text": "Kembalikan VicRoads ke tangan pemerintah dan alihkan penghematannya untuk perbaikan jalan.",
+      "src_hash": "33a578f8b1f0"
+    },
+    "vic.transport.lab.1": {
+      "text": "Posisi kampanye: membangun Suburban Rail Loop, dengan penghematan untuk menekan perkiraan biayanya menjadi $32,3 miliar.",
+      "src_hash": "f940556e34cc"
+    },
+    "vic.transport.lab.2": {
+      "text": "$673,6 juta untuk 25 kereta tambahan dan $400 juta untuk bus di wilayah barat Melbourne.",
+      "src_hash": "77c880ced5f1"
+    },
+    "vic.transport.lab.3": {
+      "text": "$352 juta untuk menggandakan jumlah lubang jalan yang diperbaiki tahun ini menjadi 500.000.",
+      "src_hash": "aa3d907a13af"
+    },
+    "vic.transport.on.1": {
+      "text": "Janji kampanye: membatalkan Suburban Rail Loop dan mengalihkan dananya, termasuk ke jalur Melton dan Airport Rail Link.",
+      "src_hash": "b154084e7b30"
+    },
+    "vic.transport.on.2": {
+      "text": "Mempublikasikan kondisi dan pendanaan setiap jalan regional utama, dengan portal publik untuk melaporkan lubang jalan.",
+      "src_hash": "7b7473b9df71"
+    },
+    "vic.transport.on.3": {
+      "text": "Mengunci pendanaan berkelanjutan untuk jalan regional.",
+      "src_hash": "ec227b07bba7"
+    },
+    "vic.budget.lib.1": {
+      "text": "Koalisi berencana mengalokasikan $5 miliar untuk pemeliharaan jalan selama empat tahun dan $1,1 miliar untuk peningkatan jalan. Koalisi juga mengusulkan menaikkan ambang batas bebas pajak penggajian menjadi $1,2 juta pada 2028–29, dan menyatakan tidak akan memperkenalkan pajak negara bagian baru maupun menaikkan pajak yang sudah ada.",
+      "src_hash": "4bf9b48c95cc"
+    },
+    "vic.budget.grn.1": {
+      "text": "Rencana \"Fair Share\" senilai $18 miliar: pajak yang lebih tinggi untuk bank besar, perusahaan perjudian, dan investor properti super kaya, serta royalti yang lebih tinggi untuk perusahaan batu bara dan gas.",
+      "src_hash": "e110830b5d62"
+    },
+    "vic.budget.grn.2": {
+      "text": "Menentang sewa saluran pembuangan limbah, yang disebutnya sebagai privatisasi. Menghentikan privatisasi merupakan prioritas yang dinyatakan saat berada di oposisi.",
+      "src_hash": "be0474caf2e1"
+    },
+    "vic.budget.lab.1": {
+      "text": "Perhitungan biaya kampanye: tidak ada pajak baru, dan utang sebesar $195 miliar pada 2030-31.",
+      "src_hash": "b20630b54782"
+    },
+    "vic.budget.lab.2": {
+      "text": "Menyatakan tidak akan memprivatisasi bagian mana pun dari Melbourne Water.",
+      "src_hash": "cbad29429be1"
+    },
+    "vic.budget.on.1": {
+      "text": "Pemimpin barunya menyatakan One Nation tidak akan menerima privatisasi sistem pembuangan air limbah.",
+      "src_hash": "128995486aa9"
+    },
+    "vic.budget.on.2": {
+      "text": "Janji kampanye: hentikan program keberagaman dan tata kelola lingkungan atau sosial (ESG) yang berdiri sendiri tanpa \"tujuan yang diperlukan\", dan belanjakan penghematannya untuk perawatan garis depan.",
+      "src_hash": "4e840484a0ba"
+    },
+    "vic.services.lib.1": {
+      "text": "Koalisi telah berjanji mengalokasikan $1,27 miliar untuk memangkas daftar tunggu operasi elektif, dengan tambahan 25.000 prosedur per tahun, dan $99 juta untuk ruang transit pasien di rumah sakit. Koalisi menyatakan operasi tersebut akan dilakukan bekerja sama dengan rumah sakit swasta untuk pasien publik tanpa biaya bagi pasien.",
+      "src_hash": "051e7eed5e2e"
+    },
+    "vic.services.lib.2": {
+      "text": "Koalisi telah berjanji mendanai rumah sakit regional: $850 juta untuk West Gippsland Hospital di Drouin East, $350 juta untuk Wonthaggi Hospital, $180 juta untuk Mildura Base Public Hospital, $100 juta untuk Albury Wodonga Health dan $45 juta untuk Hamilton Base Hospital.",
+      "src_hash": "99b9f38cd6c1"
+    },
+    "vic.services.lib.3": {
+      "text": "Koalisi mengatakan akan merekrut 3.000 petugas polisi tambahan dan membuka kembali lebih dari 40 kantor polisi. Koalisi juga akan menutup ruang suntik yang diawasi secara medis di North Richmond, dan layanan tersebut berpotensi dipindahkan ke dalam fasilitas kesehatan.",
+      "src_hash": "ac5dd6eb2404"
+    },
+    "vic.services.grn.1": {
+      "text": "Partai Hijau mengatakan akan menginvestasikan $3 miliar untuk membuka 20 klinik gigi milik publik dan menjadikan perawatan gigi gratis bagi seluruh warga Victoria. Mereka juga mengatakan akan mewajibkan 5 persen dari anggaran kesehatan saat ini untuk pencegahan dan promosi kesehatan, serta tambahan 3 persen untuk layanan kesehatan komunitas.",
+      "src_hash": "35b01ad02462"
+    },
+    "vic.services.grn.2": {
+      "text": "Partai Hijau mengatakan akan menggunakan pengaruhnya di parlemen berikutnya untuk memperjuangkan $15 juta guna meningkatkan akses ke layanan aborsi dan $10 juta untuk lebih banyak program persalinan di rumah yang didanai publik. Platform mereka juga menyerukan perawatan aborsi dan kontrasepsi yang gratis dan komprehensif bagi seluruh warga Victoria.",
+      "src_hash": "671facf840ca"
+    },
+    "vic.services.lab.1": {
+      "text": "Kepolisian: janji kampanye berupa 1.500 petugas tambahan, akademi kepolisian kedua, dan unit kejahatan terorganisir senilai $170 juta.",
+      "src_hash": "f02d705ad39c"
+    },
+    "vic.services.lab.2": {
+      "text": "Kesehatan: klinik gigi publik gratis. ABC melaporkan $230 juta untuk 10 klinik; Labor mengatakan kepada Crikey pada 27 November bahwa mereka akan membuka 20 klinik, enam di antaranya di daerah.",
+      "src_hash": "68c9798d33a4"
+    },
+    "vic.services.lab.3": {
+      "text": "Pendidikan: $59,4 juta untuk seragam sekolah gratis dan sarapan bagi keluarga yang mengalami tekanan finansial.",
+      "src_hash": "6f5cc818e469"
+    },
+    "vic.services.on.2": {
+      "text": "One Nation mengusulkan penggantian kurikulum Victoria saat ini dengan \"silabus yang jelas, berurutan, dan kaya pengetahuan\" serta penerapan sistem voucher sekolah agar keluarga dapat memilih di antara sekolah-sekolah. Partai ini juga menyatakan akan memperluas sekolah kejuruan khusus dan mempermudah pendirian sekolah independen, sekolah spesialis, dan sekolah alternatif.",
+      "src_hash": "c0e0d24abcf6"
+    },
+    "vic.services.on.3": {
+      "text": "One Nation menyatakan akan meninjau lembaga dan badan publik negara bagian serta memberlakukan tanggal kedaluwarsa untuk lembaga-lembaga tersebut. Partai ini akan membatalkan Suburban Rail Loop dan mengalihkan dananya ke infrastruktur seperti jalur Airport Rail dan elektrifikasi jalur Melton.",
+      "src_hash": "61c6c967016b"
+    },
+    "vic.other.lib.1": {
+      "text": "Koalisi akan memprivatisasi Melbourne Wholesale Fruit and Vegetable Market di Epping dan membubarkan Melbourne Market Authority. Koalisi menyatakan langkah ini akan menghasilkan $578 juta.",
+      "src_hash": "887dd4dadb0c"
+    },
+    "vic.other.lib.2": {
+      "text": "Koalisi berjanji menyeragamkan aturan bisnis lokal di seluruh negara bagian dan memodernisasi aturan perencanaan bagi bisnis yang dijalankan dari rumah. Koalisi juga akan menjadikan Service Victoria sebagai platform tunggal untuk semua persetujuan bisnis, termasuk perencanaan, perizinan, dan pendaftaran.",
+      "src_hash": "0f89f3b98bba"
+    },
+    "vic.other.lib.3": {
+      "text": "Koalisi juga mengumumkan kebijakan untuk memprivatisasi sebagian sistem pembuangan limbah (sewerage) Melbourne dan memangkas layanan kinder gratis.",
+      "src_hash": "42d11e450782"
+    },
+    "vic.other.grn.1": {
+      "text": "Partai Hijau mengatakan mereka akan berupaya memperkenalkan pajak kekayaan ultra-kaya bagi investor yang memiliki properti hunian senilai lebih dari $5 juta. Mereka juga mengatakan bahwa pungutan triwulanan sebesar 0,1 persen terhadap lima bank besar akan menghasilkan lebih dari $3 miliar per tahun.",
+      "src_hash": "586a9e424b8b"
+    },
+    "vic.other.grn.2": {
+      "text": "Partai Hijau mengusulkan kenaikan pajak perjudian: mesin slot (pokies) menjadi 75 persen, perjudian daring menjadi 25 persen, serta penggandaan pajak untuk permainan meja kasino.",
+      "src_hash": "572b48ff96a8"
+    },
+    "vic.other.grn.3": {
+      "text": "Partai Hijau berkampanye dengan platform pengurangan dampak buruk narkoba. Platform ini menjanjikan legalisasi ganja, perluasan pengujian pil secara legal, dan perluasan akses ke ruang suntik yang diawasi secara medis.",
+      "src_hash": "17f85b32694b"
+    },
+    "vic.other.lab.1": {
+      "text": "Partai Buruh mengatakan akan menciptakan 5.000 lapangan kerja manufaktur melalui paket senilai $350 juta untuk manufaktur canggih, pangan dan serat, kesehatan dan riset medis, serta pertahanan. Paket tersebut akan dibagi antara hibah industri dan ko-investasi publik/swasta, dan Partai Buruh juga akan berinvestasi sebesar $80 juta di Victorian Racing Industry Fund.",
+      "src_hash": "612fa830fdae"
+    },
+    "vic.other.lab.2": {
+      "text": "Partai Buruh berjanji membolehkan semua pub buka hingga pukul 3 pagi dan mempercepat proses permohonan izin minuman beralkohol. Partai itu juga menyatakan akan mengubah Food Act 1984 untuk mencabut larangan membawa anjing masuk ke dalam pub.",
+      "src_hash": "ce57d5a9bc6b"
+    },
+    "vic.other.on.1": {
+      "text": "One Nation menyatakan akan menghapus Suburban Rail Loop untuk membebaskan dana bagi proyek-proyek lain. Partai itu juga menyatakan akan memangkas birokrasi pemerintah dan menerapkan sistem peninjauan sunset untuk badan-badan pemerintah, yang menurut partai tersebut menyerap belanja operasional tahunan sebesar $35 miliar.",
+      "src_hash": "ea1291bbc13c"
+    },
+    "vic.other.on.2": {
+      "text": "One Nation mengusulkan menaikkan ambang batas pajak penggajian agar lebih banyak usaha kecil dibebaskan. Partai itu juga mengusulkan penghapusan bea materai untuk badan usaha baru selama 12 bulan, penghapusan bea materai 10 persen atas asuransi rumah, isi rumah, dan mobil, serta janji untuk keluarga senilai $136 juta yang mencakup voucher olahraga sebesar $150 untuk setiap anak usia sekolah.",
+      "src_hash": "ac5415caed78"
+    },
+    "vic.other.on.3": {
+      "text": "One Nation menyatakan akan menghapus target nol emisi bersih dan subsidi, serta membatasi proyek energi terbarukan skala besar dan proyek transmisi di lahan pertanian dan lahan yang sensitif secara lingkungan. Pemimpin Warren Pickering mengatakan pada bulan Agustus bahwa One Nation tidak akan membiarkan Loy Yang A ditutup pada 2035 sebagaimana direncanakan, dan ia mengonfirmasi bahwa gagasan tersebut belum dihitung biayanya.",
+      "src_hash": "cfde2fc00f91"
+    },
+    "vic.polls.1": {
+      "text": "Koalisi memenangkan pemilihan 28 November 2026. Hitungan ABC pada 8 Desember (89,9% suara telah dihitung, belum final): Koalisi 69 dari 88 kursi DPR, Greens 8, Labor 3, One Nation 1, dengan 7 kursi masih belum pasti.",
+      "src_hash": "1f87abb467e9"
+    },
+    "vic.polls.2": {
+      "text": "Jess Wilson dilantik sebagai premier pada 30 November dan kabinetnya dilantik pada 4 Desember.",
+      "src_hash": "baa632f75fe4"
+    },
+    "vic.polls.3": {
+      "text": "Greens menjadi oposisi resmi, untuk pertama kalinya partai tersebut memimpin oposisi di Australia.",
+      "src_hash": "cbcee3eea02e"
+    },
+    "vic.polls.4": {
+      "text": "Pemimpin Labor Ben Carroll kehilangan kursinya. Tidak ditemukan laporan mengenai pemimpin Labor yang baru per 8 Desember. Partai sedang mengevaluasi kekalahannya.",
+      "src_hash": "952803a29944"
+    },
+    "vic.polls.5": {
+      "text": "Majelis tinggi, dengan 10 dari 40 kursi belum diputuskan pada 2 Desember: Koalisi 12, One Nation 7, Greens 6, Labor 5.",
+      "src_hash": "b8d9ea9c8d87"
+    }
+  }
+}

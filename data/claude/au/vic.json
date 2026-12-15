@@ -3,21 +3,44 @@
   "jurisdiction": "au",
   "election": "vic",
   "election_date": "2030-11-30",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-15",
   "provider": "claude",
-  "model": "claude-opus-5-5",
+  "model": "claude-sonnet-5-5",
   "party_sources": {
     "lab": [
-      "vic.carroll"
+      "vic.carroll",
+      "vic.a7a58cb5",
+      "vic.b6e57636",
+      "vic.f527268d",
+      "vic.dc15444a",
+      "vic.072f7ff8",
+      "vic.f9a9317c"
     ],
     "lib": [
-      "vic.dec4"
+      "vic.dec4",
+      "vic.a7a58cb5",
+      "vic.b6e57636",
+      "vic.072f7ff8",
+      "vic.caab709a",
+      "vic.f9a9317c",
+      "vic.b891915e",
+      "vic.44dc2da9",
+      "vic.61cabc4b"
     ],
     "grn": [
-      "vic.sandell"
+      "vic.sandell",
+      "vic.b6e57636",
+      "vic.e2e2cc8a",
+      "vic.f9a9317c"
     ],
     "on": [
-      "vic.nov30"
+      "vic.nov30",
+      "vic.98ccebf8",
+      "vic.f9a9317c",
+      "vic.f527268d",
+      "vic.d2a34ead",
+      "vic.a20a669e",
+      "vic.86f3a566"
     ]
   },
   "date_sources": [
@@ -33,241 +56,165 @@
   },
   "bullets": [
     {
-      "id": "vic.energy.lab.1",
-      "topic": "energy",
-      "party": "lab",
-      "text": "Campaign position: net zero emissions by 2045, and new transmission lines for renewable power, with an independent cost review of the Western Renewables Link.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track"
-      ],
-      "retrieved_at": "2026-12-08",
-      "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
-      "id": "vic.energy.lab.2",
-      "topic": "energy",
-      "party": "lab",
-      "text": "Campaign pledge: a mineral royalties fund raising $500m over four years for regional Victoria.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track"
-      ],
-      "retrieved_at": "2026-12-08",
-      "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
       "id": "vic.energy.lib.1",
       "topic": "energy",
       "party": "lib",
-      "text": "In government: the Deputy Premier says the VNI West transmission line will be scrapped. The Western Renewables Link is to be reviewed.",
+      "text": "The Coalition says it would cancel the VNI West transmission line and repeal the compulsory acquisition powers and fines for farmers who refuse land access. It also says it would allow new conventional gas projects and reopen Victoria to gas exploration.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.dec4",
-        "vic.dec3"
+        "vic.a7a58cb5",
+        "vic.b6e57636"
       ],
-      "retrieved_at": "2026-12-08",
-      "phase": "since",
-      "dated": "2026-12-04"
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-25"
     },
     {
       "id": "vic.energy.lib.2",
       "topic": "energy",
       "party": "lib",
-      "text": "Campaign pledges: repeal the ban on gas in homes, allow new gas projects and restore a 2km buffer around wind turbines.",
+      "text": "The Coalition proposes an Energy Security Requirement, with industry bidding in an auction to supply firm capacity. It describes this as \"technologically agnostic\" but says gas-fired generation is expected to provide most of the firming capacity.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track",
-        "vic.crikeyQA",
-        "vic.sbsWilson",
-        "vic.libGas",
-        "vic.natPol"
+        "vic.b6e57636"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
-      "dated": "2026-11-27"
+      "dated": "2026-11-25"
     },
     {
       "id": "vic.energy.lib.3",
       "topic": "energy",
       "party": "lib",
-      "text": "Before the election, Wilson said there were \"no plans\" to change the net zero by 2045 law. The new ministry has no climate action portfolio.",
-      "claim_type": "fact",
+      "text": "The Coalition says it would repeal the requirements to replace certain gas appliances with electric ones, and support urban solar parks for commercial and industrial rooftops. It voted in favour of the legislation for net zero by 2045 and 95% renewable electricity by 2035.",
+      "claim_type": "party_claim",
       "source_ids": [
-        "vic.track",
-        "vic.dec3"
+        "vic.a7a58cb5",
+        "vic.b6e57636"
       ],
-      "retrieved_at": "2026-12-08",
-      "phase": "since",
-      "dated": "2026-12-03"
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-25"
     },
     {
       "id": "vic.energy.grn.1",
       "topic": "energy",
       "party": "grn",
-      "text": "Opposes scrapping VNI West and says it would raise power bills (party claim).",
+      "text": "The Victorian Greens say they would invest an extra $2 billion in the State Electricity Commission for a large build of publicly-owned renewables, and set up a public energy retailer within the SEC. They would also ensure Yallourn's four units close as planned in 2028, ban oil and gas drilling in Victoria's oceans, and double royalties on coal and gas companies.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.dec4"
+        "vic.b6e57636"
       ],
-      "retrieved_at": "2026-12-08",
-      "phase": "since",
-      "dated": "2026-12-04"
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-25"
     },
     {
       "id": "vic.energy.grn.2",
       "topic": "energy",
       "party": "grn",
-      "text": "Campaign pledges: $2bn for the State Electricity Commission to put public solar on schools, public housing and government buildings, and no new fossil fuel projects.",
+      "text": "The Greens propose a Greens Power voucher worth up to $3,000 for renters and up to $1,500 for owner-occupiers, usable on solar, batteries, insulation and efficient electric appliances. Their state energy policy also calls for government-backed loans for household efficiency upgrades, solar panels and batteries, with repayment deferred until the home is sold.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track",
-        "vic.grnPlat",
-        "vic.grnClimate"
+        "vic.b6e57636",
+        "vic.e2e2cc8a"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
-      "dated": "2026-11-27"
+      "dated": "2026-11-25"
     },
     {
-      "id": "vic.energy.grn.3",
+      "id": "vic.energy.lab.1",
       "topic": "energy",
-      "party": "grn",
-      "text": "Campaign pledge: a moratorium on AI data centres.",
-      "claim_type": "party_claim",
+      "party": "lab",
+      "text": "Victoria's legislated targets are net zero emissions by 2045 and 75-80% emissions cuts by 2035. The state also has legislated renewable electricity targets of 65% by 2030 and 95% by 2035.",
+      "claim_type": "fact",
       "source_ids": [
-        "vic.track",
-        "vic.crikeyQA",
-        "vic.grnPlat"
+        "vic.a7a58cb5",
+        "vic.b6e57636"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
-      "dated": "2026-11-27"
+      "dated": "2026-11-25"
+    },
+    {
+      "id": "vic.energy.lab.2",
+      "topic": "energy",
+      "party": "lab",
+      "text": "The Labor government signed a deal with Iberdrola to build VNI West, a 240-kilometre, $7.6 billion transmission line, and Labor remains committed to it. Premier Ben Carroll has begun a cost review of the Western Renewables Link.",
+      "claim_type": "fact",
+      "source_ids": [
+        "vic.b6e57636"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-25"
+    },
+    {
+      "id": "vic.energy.lab.3",
+      "topic": "energy",
+      "party": "lab",
+      "text": "Victoria's offshore wind targets are at least 2 GW by 2032, 4 GW by 2035 and 9 GW by 2040, and the first 2 GW auction has bids closing in August 2027. New homes will be built all-electric from January 2027, and the government is banning new homes from connecting to the gas network.",
+      "claim_type": "fact",
+      "source_ids": [
+        "vic.b6e57636"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-25"
     },
     {
       "id": "vic.energy.on.1",
       "topic": "energy",
       "party": "on",
-      "text": "Campaign pledges: scrap net zero targets and subsidies, and repeal the state ban on nuclear energy.",
+      "text": "One Nation says it would not allow Loy Yang A power station to close in 2035 as planned, and would keep coal-fired power running in Victoria. Its state leader Warren Pickering said the party had not spoken to the plant's owner about this or its cost to the state.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track",
-        "vic.crikeyON"
+        "vic.98ccebf8"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
-      "dated": "2026-11-27"
+      "dated": "2026-08-31"
     },
     {
       "id": "vic.energy.on.2",
       "topic": "energy",
       "party": "on",
-      "text": "Cancel VNI West, the Western Renewables Link and other large transmission projects, and reverse the ban on gas in homes.",
+      "text": "One Nation has pledged to scrap all net-zero targets and subsidies, repeal Victoria's 1983 ban on nuclear energy, and cancel VNI West, the Western Renewables Link and other large-scale transmission projects. It would also scrap renewable energy zones and a coastal zone for offshore wind.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.f9a9317c",
+        "vic.98ccebf8"
       ],
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
-      "dated": "2026-11-27"
+      "dated": "2026-11-03"
     },
     {
       "id": "vic.energy.on.3",
       "topic": "energy",
       "party": "on",
-      "text": "Ban new data centres and battery storage on agricultural land.",
+      "text": "One Nation says it would reverse the ban on gas in homes and support commercial offshore gas extraction. It would also ban new data centres and battery storage on agricultural land, and require community consultation and water management plans for those near homes.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.f9a9317c"
       ],
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
-      "id": "vic.housing.lab.1",
-      "topic": "housing",
-      "party": "lab",
-      "text": "Campaign pledge: 25,600 new homes reserved for first home buyers at market prices.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track",
-        "vic.crikeyQA"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
-      "id": "vic.housing.lab.2",
-      "topic": "housing",
-      "party": "lab",
-      "text": "Activity Centres with taller buildings, planned to add more than 300,000 homes by 2051.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track"
-      ],
-      "retrieved_at": "2026-12-08",
-      "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
-      "id": "vic.housing.lab.3",
-      "topic": "housing",
-      "party": "lab",
-      "text": "Campaign pledge: restore the land tax threshold to $300,000, phased in over six years.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track",
-        "vic.crikeyQA"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "before",
-      "dated": "2026-11-27"
+      "dated": "2026-11-03"
     },
     {
       "id": "vic.housing.lib.1",
       "topic": "housing",
       "party": "lib",
-      "text": "Campaign pledges: scrap the Activity Centres and expand the Capital City Zone to Fishermans Bend, North Melbourne, Fitzroy and Collingwood.",
+      "text": "The Coalition wants to progressively restore the general land-tax-free threshold to $300,000. Its housing planning proposals include faster development in certain outer growth areas, a bigger planning role for local councils, and clearing a backlog of Precinct Structure Plans.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track",
-        "vic.crikeyQA"
+        "vic.072f7ff8"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
-      "id": "vic.housing.lib.2",
-      "topic": "housing",
-      "party": "lib",
-      "text": "Campaign pledge: lift the land tax threshold from $50,000 back to $300,000 (its 2023 level) over five years.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track",
-        "vic.crikeyQA",
-        "vic.natPol"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
-      "id": "vic.housing.lib.3",
-      "topic": "housing",
-      "party": "lib",
-      "text": "In October, its housing spokesperson said it would pause the demolition of public housing towers. No timeline found.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.dec1"
-      ],
-      "retrieved_at": "2026-12-08",
-      "phase": "before",
-      "dated": "2026-12-01"
+      "dated": "2026-08-26"
     },
     {
       "id": "vic.housing.grn.1",
@@ -314,123 +261,97 @@
       "dated": "2026-11-27"
     },
     {
+      "id": "vic.housing.lab.1",
+      "topic": "housing",
+      "party": "lab",
+      "text": "Labor says it will restore the general land tax threshold to $300,000, reversing the 2023 change that lowered it to $50,000. The threshold would rise by $25,000 in each of 2027/28, 2028/29 and 2029/30, then keep rising until it reaches $300,000 in 2033/34, at a cost Labor puts at $230 million over five years.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.f527268d"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-25"
+    },
+    {
+      "id": "vic.housing.lab.2",
+      "topic": "housing",
+      "party": "lab",
+      "text": "Labor says it will build 25,600 new homes with the Commonwealth and reserve them for first-home buyers for a period after completion. They would be across more than 20 locations, with the first lot expected in 2027, and Labor describes it as a $499 million investment.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.f527268d",
+        "vic.dc15444a"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-25"
+    },
+    {
+      "id": "vic.housing.lab.3",
+      "topic": "housing",
+      "party": "lab",
+      "text": "Labor's activity-centre program is intended to create capacity for more than 300,000 homes near transport, employment and services. Labor also points to the Big Housing Build delivering more than 16,000 social and affordable homes, with over 12,000 complete or underway.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.072f7ff8"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-08-26"
+    },
+    {
       "id": "vic.housing.on.1",
       "topic": "housing",
       "party": "on",
-      "text": "Campaign pledges: review every government fee, tax and charge on new homes, and raise the foreign purchaser duty.",
+      "text": "One Nation Victoria proposes to review every government fee, tax and charge that adds to the cost of a new home and cut those it considers no longer justified. It also proposes to wind back Labor's land tax increases on rental properties and small property owners, and to abolish the 10% stamp duty on home, contents and car insurance.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.f527268d",
+        "vic.f9a9317c"
       ],
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
-      "id": "vic.housing.on.2",
-      "topic": "housing",
-      "party": "on",
-      "text": "Incentives for private and community groups to build low-cost housing, and use of under-used government land.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track"
-      ],
-      "retrieved_at": "2026-12-08",
-      "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
-      "id": "vic.housing.on.3",
-      "topic": "housing",
-      "party": "on",
-      "text": "Require community consultation before high-rise development in established suburbs.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track"
-      ],
-      "retrieved_at": "2026-12-08",
-      "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
-      "id": "vic.transport.lab.1",
-      "topic": "transport",
-      "party": "lab",
-      "text": "Campaign position: build the Suburban Rail Loop, with savings to bring its estimated cost to $32.3bn.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track"
-      ],
-      "retrieved_at": "2026-12-08",
-      "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
-      "id": "vic.transport.lab.2",
-      "topic": "transport",
-      "party": "lab",
-      "text": "$673.6m for 25 more trains and $400m for buses in Melbourne's west.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track"
-      ],
-      "retrieved_at": "2026-12-08",
-      "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
-      "id": "vic.transport.lab.3",
-      "topic": "transport",
-      "party": "lab",
-      "text": "$352m to double the number of potholes fixed this year to 500,000.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track"
-      ],
-      "retrieved_at": "2026-12-08",
-      "phase": "before",
-      "dated": "2026-11-27"
+      "dated": "2026-11-25"
     },
     {
       "id": "vic.transport.lib.1",
       "topic": "transport",
       "party": "lib",
-      "text": "In government: launched a review of the Suburban Rail Loop on 6 December, led by Sir Rod Eddington and due by the end of February 2027. Contracted works continue; no new contracts will be signed.",
-      "claim_type": "fact",
+      "text": "The Coalition says it would invest $5 billion over four years in road maintenance and aims to eliminate one million potholes. It would also set up Better Roads Victoria as a standalone division within the Department of Transport and Planning.",
+      "claim_type": "party_claim",
       "source_ids": [
-        "vic.srl"
+        "vic.caab709a"
       ],
-      "retrieved_at": "2026-12-08",
-      "phase": "since",
-      "dated": "2026-12-06"
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-07-12"
     },
     {
       "id": "vic.transport.lib.2",
       "topic": "transport",
       "party": "lib",
-      "text": "Campaign pledges: $5bn for road repairs, including one million potholes, and $1.7bn for 25 trains on the Melton and Wyndham Vale lines.",
+      "text": "The Coalition says 25 per cent of the state's infrastructure spending would go to regional Victoria under its Fair Share Guarantee. Nationals Leader Danny O'Brien says regions currently receive less than 12 per cent of infrastructure spending.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track",
-        "vic.crikeyQA",
-        "vic.natPol"
+        "vic.caab709a"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
-      "dated": "2026-11-27"
+      "dated": "2026-07-12"
     },
     {
       "id": "vic.transport.lib.3",
       "topic": "transport",
       "party": "lib",
-      "text": "Two days before the election, said it would scrap or delay some level crossing removals.",
+      "text": "The Coalition has pledged a toll cap that Labor says it mirrored with a $30 weekly cap for smaller vehicles. Labor's version is costed at $191 million.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.nov26"
+        "vic.f9a9317c"
       ],
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
-      "dated": "2026-11-26"
+      "dated": "2026-11-03"
     },
     {
       "id": "vic.transport.grn.1",
@@ -477,6 +398,45 @@
       "dated": "2026-11-27"
     },
     {
+      "id": "vic.transport.lab.1",
+      "topic": "transport",
+      "party": "lab",
+      "text": "Campaign position: build the Suburban Rail Loop, with savings to bring its estimated cost to $32.3bn.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.track"
+      ],
+      "retrieved_at": "2026-12-08",
+      "phase": "before",
+      "dated": "2026-11-27"
+    },
+    {
+      "id": "vic.transport.lab.2",
+      "topic": "transport",
+      "party": "lab",
+      "text": "$673.6m for 25 more trains and $400m for buses in Melbourne's west.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.track"
+      ],
+      "retrieved_at": "2026-12-08",
+      "phase": "before",
+      "dated": "2026-11-27"
+    },
+    {
+      "id": "vic.transport.lab.3",
+      "topic": "transport",
+      "party": "lab",
+      "text": "$352m to double the number of potholes fixed this year to 500,000.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.track"
+      ],
+      "retrieved_at": "2026-12-08",
+      "phase": "before",
+      "dated": "2026-11-27"
+    },
+    {
       "id": "vic.transport.on.1",
       "topic": "transport",
       "party": "on",
@@ -517,74 +477,18 @@
       "dated": "2026-11-27"
     },
     {
-      "id": "vic.budget.lab.1",
-      "topic": "budget",
-      "party": "lab",
-      "text": "Campaign costings: no new taxes, and debt of $195bn by 2030-31.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.nov26"
-      ],
-      "retrieved_at": "2026-12-08",
-      "phase": "before",
-      "dated": "2026-11-26"
-    },
-    {
-      "id": "vic.budget.lab.2",
-      "topic": "budget",
-      "party": "lab",
-      "text": "Said it would not privatise any part of Melbourne Water.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.nov26"
-      ],
-      "retrieved_at": "2026-12-08",
-      "phase": "before",
-      "dated": "2026-11-26"
-    },
-    {
       "id": "vic.budget.lib.1",
       "topic": "budget",
       "party": "lib",
-      "text": "Plans to abolish the emergency services levy, at a cost of $1.29bn over four years. A minister named it as a priority on 8 December.",
+      "text": "The Coalition plans $5 billion for road maintenance over four years and $1.1 billion for road upgrades. It also proposes lifting the payroll tax-free threshold to $1.2 million by 2028–29 and says it would introduce no new state taxes or increases to existing ones.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.nov26",
-        "vic.aap8",
-        "vic.crikeyQA",
-        "vic.natPol"
+        "vic.b891915e",
+        "vic.44dc2da9"
       ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-12-08"
-    },
-    {
-      "id": "vic.budget.lib.2",
-      "topic": "budget",
-      "party": "lib",
-      "text": "Campaign costings: a 90-year private lease of Melbourne's sewerage facilities, worth $9.2bn, and debt of $176bn by 2030-31.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.nov26",
-        "vic.sbsWilson"
-      ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
-      "dated": "2026-11-26"
-    },
-    {
-      "id": "vic.budget.lib.3",
-      "topic": "budget",
-      "party": "lib",
-      "text": "Plans a hiring freeze on back-office public service roles (2.5 years, according to the Nationals).",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.change",
-        "vic.natPol"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "before",
-      "dated": "2026-11-29"
+      "dated": "2026-11-27"
     },
     {
       "id": "vic.budget.grn.1",
@@ -615,6 +519,32 @@
       "dated": "2026-12-03"
     },
     {
+      "id": "vic.budget.lab.1",
+      "topic": "budget",
+      "party": "lab",
+      "text": "Campaign costings: no new taxes, and debt of $195bn by 2030-31.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.nov26"
+      ],
+      "retrieved_at": "2026-12-08",
+      "phase": "before",
+      "dated": "2026-11-26"
+    },
+    {
+      "id": "vic.budget.lab.2",
+      "topic": "budget",
+      "party": "lab",
+      "text": "Said it would not privatise any part of Melbourne Water.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.nov26"
+      ],
+      "retrieved_at": "2026-12-08",
+      "phase": "before",
+      "dated": "2026-11-26"
+    },
+    {
       "id": "vic.budget.on.1",
       "topic": "budget",
       "party": "on",
@@ -639,6 +569,73 @@
       "retrieved_at": "2026-12-08",
       "phase": "before",
       "dated": "2026-11-27"
+    },
+    {
+      "id": "vic.services.lib.1",
+      "topic": "services",
+      "party": "lib",
+      "text": "The Coalition has pledged $1.27 billion to cut the elective surgery waitlist, with an extra 25,000 procedures a year, and $99 million for patient transit lounges in hospitals. It says the surgeries would be done in partnership with private hospitals for public patients at no cost to patients.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.f9a9317c",
+        "vic.61cabc4b"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-27"
+    },
+    {
+      "id": "vic.services.lib.2",
+      "topic": "services",
+      "party": "lib",
+      "text": "The Coalition has promised regional hospital funding: $850 million for a West Gippsland Hospital in Drouin East, $350 million for Wonthaggi Hospital, $180 million for Mildura Base Public Hospital, $100 million for Albury Wodonga Health and $45 million for Hamilton Base Hospital.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.f9a9317c"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-03"
+    },
+    {
+      "id": "vic.services.lib.3",
+      "topic": "services",
+      "party": "lib",
+      "text": "The Coalition says it would recruit 3,000 more police officers and reopen more than 40 police stations. It would also close the medically supervised injecting room in North Richmond, potentially relocating the service to within a health facility.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.f9a9317c",
+        "vic.61cabc4b"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-27"
+    },
+    {
+      "id": "vic.services.grn.1",
+      "topic": "services",
+      "party": "grn",
+      "text": "The Greens say they would invest $3 billion to open 20 publicly owned dental clinics and make dental care free for all Victorians. They also say they would mandate 5 per cent of the current health budget for prevention and health promotion, and a further 3 per cent for community health services.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.f9a9317c"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-03"
+    },
+    {
+      "id": "vic.services.grn.2",
+      "topic": "services",
+      "party": "grn",
+      "text": "The Greens say they would use their influence in the next parliament to fight for $15 million for greater access to abortion services and $10 million for more publicly funded homebirth programs. Their platform also calls for free and comprehensive abortion and contraceptive care for all Victorians.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.f9a9317c"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-03"
     },
     {
       "id": "vic.services.lab.1",
@@ -681,200 +678,188 @@
       "dated": "2026-11-27"
     },
     {
-      "id": "vic.services.lib.1",
-      "topic": "services",
-      "party": "lib",
-      "text": "Police: parliament is recalled for 21 December to pass bail and sentencing laws. Also plans 3,000 more officers and a one-strike bail rule.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.dec3",
-        "vic.min",
-        "vic.natPol"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-12-03"
-    },
-    {
-      "id": "vic.services.lib.2",
-      "topic": "services",
-      "party": "lib",
-      "text": "Health: $1.27bn for an extra 25,000 elective surgeries a year.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track"
-      ],
-      "retrieved_at": "2026-12-08",
-      "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
-      "id": "vic.services.lib.3",
-      "topic": "services",
-      "party": "lib",
-      "text": "Education: three new select-entry schools and $222m for 10 technical schools. Would drop Labor's expansion of free kindergarten for four-year-olds.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track",
-        "vic.nov26",
-        "vic.crikeyQA"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
-      "id": "vic.services.grn.1",
-      "topic": "services",
-      "party": "grn",
-      "text": "Police: opposes the government's planned sentencing laws.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.aap3"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-12-03"
-    },
-    {
-      "id": "vic.services.grn.4",
-      "topic": "services",
-      "party": "grn",
-      "text": "Police: campaign pledges of a $1bn Office of Community Safety and Crime Prevention, and repeal of the 2025 bail changes.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track",
-        "vic.crikeyQA"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
-      "id": "vic.services.grn.2",
-      "topic": "services",
-      "party": "grn",
-      "text": "Health: $3bn over ten years for public dental care, starting with 20 free public dental clinics, and free dental care for all Victorians.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track",
-        "vic.grnDental",
-        "vic.grnPlat"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
-      "id": "vic.services.grn.3",
-      "topic": "services",
-      "party": "grn",
-      "text": "Education: make public schools completely free by ending requests for voluntary contributions.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track"
-      ],
-      "retrieved_at": "2026-12-08",
-      "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
       "id": "vic.services.on.1",
       "topic": "services",
       "party": "on",
-      "text": "Police: a 24/7 bail court, a presumption against bail for repeat offenders, and adult sentencing for children who commit serious violent offences.",
+      "text": "One Nation has pledged to cut hospital administration and invest in more doctors and nurses, with guarantees on minimum services and 24/7 emergency departments in regional areas. It also proposes nurse-led discharging and prescribing.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track",
-        "vic.onPol"
+        "vic.f9a9317c"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
-      "dated": "2026-11-27"
+      "dated": "2026-11-03"
     },
     {
       "id": "vic.services.on.2",
       "topic": "services",
       "party": "on",
-      "text": "Health: less hospital administration, more doctors and nurses, and 24/7 emergency departments in regional areas.",
+      "text": "One Nation proposes replacing the current Victorian curriculum with \"a clear, sequenced, knowledge-rich syllabus\" and introducing a school vouchers system so families can choose between schools. It also says it would expand dedicated trade schools and make it easier to set up independent, specialist and alternative schools.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track",
-        "vic.onPol"
+        "vic.f9a9317c"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
-      "dated": "2026-11-27"
+      "dated": "2026-11-03"
     },
     {
       "id": "vic.services.on.3",
       "topic": "services",
       "party": "on",
-      "text": "Education: a new curriculum focused on core subjects, and school vouchers.",
+      "text": "One Nation says it would review the state's public entities and agencies and introduce expiry dates for them. It would scrap the Suburban Rail Loop and divert the funds to infrastructure such as the Airport Rail line and electrification of the Melton line.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.track"
+        "vic.d2a34ead"
       ],
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-15",
       "phase": "before",
-      "dated": "2026-11-27"
-    },
-    {
-      "id": "vic.other.lab.1",
-      "topic": "other",
-      "party": "lab",
-      "text": "Treaty: campaigned to keep Victoria's Treaty with First Peoples, with nearly $170m over four years for First Peoples' initiatives.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "vic.track"
-      ],
-      "retrieved_at": "2026-12-08",
-      "phase": "before",
-      "dated": "2026-11-27"
+      "dated": "2026-10-03"
     },
     {
       "id": "vic.other.lib.1",
       "topic": "other",
       "party": "lib",
-      "text": "Treaty: plans to introduce laws to repeal it within 100 days, and is setting up a department called First Nations Victoria.",
+      "text": "The Coalition would privatise the Melbourne Wholesale Fruit and Vegetable Market at Epping and wind up the Melbourne Market Authority. It says the move will raise $578 million.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.treaty",
-        "vic.sbsDept",
-        "vic.sbsGrn"
+        "vic.f9a9317c"
       ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-12-04"
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-03"
+    },
+    {
+      "id": "vic.other.lib.2",
+      "topic": "other",
+      "party": "lib",
+      "text": "The Coalition has pledged to standardise local business laws across the state and modernise planning rules for businesses run out of homes. It would also turn Service Victoria into a single platform for all business approvals, including planning, licensing and registration.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.f9a9317c"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-03"
+    },
+    {
+      "id": "vic.other.lib.3",
+      "topic": "other",
+      "party": "lib",
+      "text": "The Coalition also announced policies to partly privatise Melbourne's sewerage and to cut back on free kinder.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.f9a9317c"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-03"
     },
     {
       "id": "vic.other.grn.1",
       "topic": "other",
       "party": "grn",
-      "text": "Treaty: says defending it is a priority in opposition.",
+      "text": "The Greens say they would try to introduce an ultra-wealth tax for investors owning over $5 million worth of residential properties. They also say a quarterly levy of 0.1 per cent on the big five banks would raise more than $3 billion a year.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.aap3",
-        "vic.sbsGrn",
-        "vic.sbsDept"
+        "vic.f9a9317c"
       ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-12-04"
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-03"
+    },
+    {
+      "id": "vic.other.grn.2",
+      "topic": "other",
+      "party": "grn",
+      "text": "The Greens propose raising gambling taxes: pokies to 75 per cent, online gambling to 25 per cent, and doubling taxes on casino table games.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.f9a9317c"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-03"
+    },
+    {
+      "id": "vic.other.grn.3",
+      "topic": "other",
+      "party": "grn",
+      "text": "The Greens are campaigning on a drug harm-reduction platform. It promises to legalise cannabis, expand legal pill testing and expand access to medically supervised injecting rooms.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.f9a9317c"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-03"
+    },
+    {
+      "id": "vic.other.lab.1",
+      "topic": "other",
+      "party": "lab",
+      "text": "Labor says it would create 5,000 manufacturing jobs through a $350 million package for advanced manufacturing, food and fibre, health and medical research, and defence. The package would be split between industry grants and public/private co-investment, and Labor would also invest $80 million in the Victorian Racing Industry Fund.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.f9a9317c"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-03"
+    },
+    {
+      "id": "vic.other.lab.2",
+      "topic": "other",
+      "party": "lab",
+      "text": "Labor has pledged to let all pubs trade until 3am and to speed up liquor licence applications. It also says it would amend the Food Act 1984 to lift the ban on dogs inside pubs.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.f9a9317c"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-03"
     },
     {
       "id": "vic.other.on.1",
       "topic": "other",
       "party": "on",
-      "text": "Treaty: wants it repealed, including changes to education and multicultural laws.",
+      "text": "One Nation says it would scrap the Suburban Rail Loop to free up funds for other projects. It also says it would cut government bureaucracy and introduce a sunset review system for government bodies, which the party said accounted for $35 billion in annual operating expenditure.",
       "claim_type": "party_claim",
       "source_ids": [
-        "vic.nov30",
-        "vic.sbsDept"
+        "vic.f9a9317c"
       ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-12-01"
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-03"
+    },
+    {
+      "id": "vic.other.on.2",
+      "topic": "other",
+      "party": "on",
+      "text": "One Nation proposes to lift the payroll tax threshold so more small businesses are exempt. It also proposes removing stamp duty on new business entities for 12 months, abolishing the 10 per cent stamp duty on home, contents and car insurance, and a $136 million families pledge that includes $150 in sport vouchers per school-age child.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.a20a669e",
+        "vic.f9a9317c"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-17"
+    },
+    {
+      "id": "vic.other.on.3",
+      "topic": "other",
+      "party": "on",
+      "text": "One Nation says it would scrap net-zero targets and subsidies, and restrict large-scale renewable energy and transmission projects on agricultural and environmentally sensitive land. Leader Warren Pickering said in August that One Nation would not allow Loy Yang A to close in 2035 as planned, and he confirmed the idea had not been costed.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "vic.a20a669e",
+        "vic.86f3a566"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2026-11-17"
     },
     {
       "id": "vic.polls.1",

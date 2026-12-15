@@ -1,0 +1,326 @@
+{
+  "strings": {
+    "title": {
+      "text": "Izbori u Viktoriji 2030: poređenje politika stranaka",
+      "src_hash": "0e6ea7d55b3d"
+    },
+    "sub": {
+      "text": "Liberalno-nacionalna koalicija, Greens, Labor, One Nation. Šta je svaka stranka iznijela na izbore u novembru 2026. i šta se promijenilo od tada. Svaka tačka ima numerisan izvor. Posljednje ažuriranje: 15. decembar 2026.",
+      "src_hash": "5b32fa0bfe79"
+    },
+    "notice": {
+      "text": "Labor je izgubio vlast na izborima 28. novembra 2026, pa njegova predizborna obećanja neće biti ostvarena, osim ako ih nova vlada ili parlament ne usvoje. Isto važi i za Greens i One Nation. Predizborna obećanja Koalicije također se mogu promijeniti, sada kada je ona u vlasti. Svaka tačka je označena kao izrečena prije ili poslije izbora, uz datum najnovijeg izvora.",
+      "src_hash": "52d5f3a060be"
+    },
+    "cdLabel": {
+      "text": "Odbrojavanje do sljedećih izbora: subota, 30. novembar 2030, 8:00 AEDT (pretpostavljeni datum)",
+      "src_hash": "a2257b14c40e"
+    },
+    "termLine": {
+      "text": "Mandat: od 28. novembra 2026. do 30. novembra 2030. (pretpostavka). Proteklo {p}%.",
+      "src_hash": "721ed73982ea"
+    },
+    "polled": {
+      "text": "Dan izbora je nastupio ili je prošao. Rezultate provjerite na sajtu Victorian Electoral Commission.",
+      "src_hash": "c41be3db99d2"
+    },
+    "noteB": {
+      "text": "Koalicija je formirala vladu nakon izbora u novembru 2026, pa su neki njeni navodi odluke, a ostali planovi. „Kampanja“ označava ono što je stranka obećala prije tih izbora; stranke mogu promijeniti ove stavove prije 2030. Tvrdnje o protivnicima prikazane su kao tvrdnja te stranke. U pročitanim izvorima nisu pronađene viktorijanske politike o imigraciji; imigracija je uglavnom savezna nadležnost.",
+      "src_hash": "18b9ab736c8f"
+    },
+    "pn_lab": {
+      "text": "Victorian Labor",
+      "src_hash": "78bff48e9290"
+    },
+    "pn_lib": {
+      "text": "Liberalno-nacionalna koalicija",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Zeleni Viktorije",
+      "src_hash": "82f5c7df7cff"
+    },
+    "pn_on": {
+      "text": "One Nation (Viktorija)",
+      "src_hash": "aa417f50d62d"
+    },
+    "pd_lab": {
+      "text": "Izgubila je vlast u novembru 2026. Lider Ben Carroll izgubio je svoje mjesto; do 8. decembra nije pronađen nasljednik.",
+      "src_hash": "a683a9ae0cb0"
+    },
+    "pd_lib": {
+      "text": "Na vlasti. Premijerka Jess Wilson (Liberal) i zamjenik premijera Danny O’Brien (Nationals)",
+      "src_hash": "3ed67bdd8959"
+    },
+    "pd_grn": {
+      "text": "Zvanična opozicija. Lidrka Ellen Sandell",
+      "src_hash": "21d1fbf0d23d"
+    },
+    "pd_on": {
+      "text": "Lidrka Colleen Harkin, imenovana nakon izbora",
+      "src_hash": "408f560ce3aa"
+    },
+    "ctx": {
+      "text": "Posljednji viktorijanski izbori održani su 28. novembra 2026.{1}, a brojanje nije bilo završeno 8. decembra.{2} Victoria ima fiksne mandate, pa se sljedeći izbori očekuju posljednje subote u novembru 2030. Taj datum je pretpostavljen, a ne objavljen; potvrdite ga na stranici Victorian Electoral Commission.",
+      "src_hash": "29b7403be94d"
+    }
+  },
+  "bullets": {
+    "vic.energy.lib.1": {
+      "text": "Koalicija kaže da bi otkazala izgradnju dalekovoda VNI West i ukinula ovlasti za prinudno otuđenje zemljišta i kazne za farmere koji odbiju pristup svojoj zemlji. Također kaže da bi dozvolila nove konvencionalne projekte plina i ponovo otvorila Viktoriju za istraživanje plina.",
+      "src_hash": "653d0a05c23f"
+    },
+    "vic.energy.lib.2": {
+      "text": "Koalicija predlaže zahtjev za energetsku sigurnost, uz to da industrija učestvuje na aukciji za isporuku stalnog kapaciteta. Ovo opisuje kao \"tehnološki neutralno\", ali kaže da se očekuje da će proizvodnja iz elektrana na plin obezbijediti većinu tog kapaciteta.",
+      "src_hash": "002792ebe380"
+    },
+    "vic.energy.lib.3": {
+      "text": "Koalicija kaže da bi ukinula zahtjeve za zamjenu određenih plinskih aparata električnim i da bi podržala urbane solarne parkove na komercijalnim i industrijskim krovovima. Glasala je za zakon o nultoj neto emisiji do 2045. i 95% obnovljive električne energije do 2035.",
+      "src_hash": "1a79c5d9b532"
+    },
+    "vic.energy.grn.1": {
+      "text": "Zeleni Viktorije kažu da bi uložili dodatne 2 milijarde $ u State Electricity Commission za veliku izgradnju javno u vlasništvu obnovljivih izvora energije i osnovali javnog snabdjevača energijom unutar SEC-a. Također bi osigurali da se četiri jedinice Yallourna zatvore kako je planirano 2028. godine, zabranili bušenje nafte i plina u okeanima Viktorije i udvostručili naknade na ugalj i plin za kompanije koje se bave tim djelatnostima.",
+      "src_hash": "254f3bdf32af"
+    },
+    "vic.energy.grn.2": {
+      "text": "Zeleni predlažu vaučer Greens Power vrijedan do 3.000 $ za stanare i do 1.500 $ za vlasnike koji sami žive u kući, a može se koristiti za solarne panele, baterije, izolaciju i efikasne električne uređaje. Njihova državna energetska politika također predviđa vladom podržane kredite za unapređenje energetske efikasnosti domaćinstava, solarne panele i baterije, pri čemu se otplata odgađa dok se kuća ne proda.",
+      "src_hash": "6863f30641e1"
+    },
+    "vic.energy.lab.1": {
+      "text": "Zakonom propisani ciljevi Victorije su neto nulte emisije do 2045. i smanjenje emisija za 75–80 % do 2035. Država također ima zakonom propisane ciljeve za obnovljivu električnu energiju: 65 % do 2030. i 95 % do 2035.",
+      "src_hash": "e7862041750e"
+    },
+    "vic.energy.lab.2": {
+      "text": "Laburistička vlada potpisala je sporazum s kompanijom Iberdrola o izgradnji VNI West, dalekovoda dužine 240 kilometara vrijednog 7,6 milijardi $, i Laburisti ostaju posvećeni tom projektu. Premijer Ben Carroll pokrenuo je pregled troškova projekta Western Renewables Link.",
+      "src_hash": "7e429c5c93fe"
+    },
+    "vic.energy.lab.3": {
+      "text": "Ciljevi Victorije za offshore vjetroelektrane su najmanje 2 GW do 2032, 4 GW do 2035. i 9 GW do 2040, a rok za podnošenje ponuda na prvu aukciju od 2 GW je avgust 2027. Nove kuće će se od januara 2027. graditi potpuno na električnu energiju, a vlada zabranjuje priključivanje novih kuća na mrežu plina.",
+      "src_hash": "535f08ff90ab"
+    },
+    "vic.energy.on.1": {
+      "text": "One Nation kaže da ne bi dozvolila da se elektrana Loy Yang A zatvori 2035. godine kako je planirano i da bi održala rad termoelektrana na ugalj u Viktoriji. Njezin državni lider Warren Pickering rekao je da stranka nije razgovarala s vlasnikom postrojenja ni o tome ni o njegovom trošku za državu.",
+      "src_hash": "15790680304d"
+    },
+    "vic.energy.on.2": {
+      "text": "One Nation se obavezala da će ukinuti sve ciljeve nulte neto emisije i subvencije, poništiti zabranu nuklearne energije u Viktoriji iz 1983. godine i otkazati VNI West, Western Renewables Link i druge velike projekte prijenosne mreže. Također bi ukinula zone obnovljive energije i obalnu zonu za vjetroelektrane na moru.",
+      "src_hash": "8fa73e0faf0a"
+    },
+    "vic.energy.on.3": {
+      "text": "One Nation kaže da bi ukinula zabranu upotrebe plina u domaćinstvima i podržala komercijalnu eksploataciju plina na moru. Također bi zabranila nove podatkovne centre i skladištenje baterija na poljoprivrednom zemljištu te zahtijevala konsultacije sa zajednicom i planove upravljanja vodama za one koji su u blizini domova.",
+      "src_hash": "d89fafa136ca"
+    },
+    "vic.housing.lib.1": {
+      "text": "Koalicija želi postepeno vratiti opšti prag oslobođenja od poreza na zemljište na 300.000 dolara. Njeni prijedlozi planiranja stanovanja uključuju brži razvoj u određenim perifernim zonama rasta, veću planersku ulogu lokalnih vijeća i rješavanje zaostatka planova strukture okruga (Precinct Structure Plans).",
+      "src_hash": "9f8182c1a1ad"
+    },
+    "vic.housing.grn.1": {
+      "text": "Predizborno obećanje: 4 milijarde dolara za izgradnju 88.000 javnih stanova i unapređenje postojećih, te zabrana rušenja javnih stambenih tornjeva.",
+      "src_hash": "fdc4b8637925"
+    },
+    "vic.housing.grn.2": {
+      "text": "Zamrzavanje najamnina, a zatim ograničenja tako da najamnine nikada ne rastu brže od plata.",
+      "src_hash": "ab718bb46994"
+    },
+    "vic.housing.grn.3": {
+      "text": "Ukidanje gerbovne takse na stanove vrijedne do 1,1 miliona dolara i njeno umanjenje za stanove vrijedne do 1,6 miliona dolara.",
+      "src_hash": "51d7464ef9ed"
+    },
+    "vic.housing.lab.1": {
+      "text": "Labor kaže da će vratiti opći prag poreza na zemljište na 300.000 dolara, čime bi poništio promjenu iz 2023. godine kojom je on spušten na 50.000 dolara. Prag bi se povećao za 25.000 dolara u svakoj od godina 2027/28, 2028/29 i 2029/30, a zatim bi nastavio da raste dok ne dostigne 300.000 dolara u 2033/34. Labor procjenjuje trošak na 230 miliona dolara tokom pet godina.",
+      "src_hash": "3f2faddc096d"
+    },
+    "vic.housing.lab.2": {
+      "text": "Laburisti kažu da će s Commonwealthom izgraditi 25.600 novih domova i da će ih nakon završetka rezervisati za kupce prvog doma na određeni period. Gradnja bi se odvijala na više od 20 lokacija, a prva serija se očekuje 2027. godine. Laburisti to opisuju kao investiciju vrijednu 499 miliona dolara.",
+      "src_hash": "5a799ee8ec49"
+    },
+    "vic.housing.lab.3": {
+      "text": "Program centara aktivnosti laburista namijenjen je stvaranju kapaciteta za više od 300.000 domova u blizini saobraćaja, radnih mjesta i usluga. Laburisti također ističu da će program Big Housing Build isporučiti više od 16.000 socijalnih i pristupačnih domova, od kojih je preko 12.000 završeno ili je u toku izgradnje.",
+      "src_hash": "65fed19a92b9"
+    },
+    "vic.housing.on.1": {
+      "text": "One Nation Victoria predlaže da se preispitaju sve vladine naknade, porezi i takse koji povećavaju troškove novog doma, te da se ukinu one koje smatraju više neopravdanima. Također predlažu da se ukinu povećanja poreza na zemljište koja su laburisti uveli za iznajmljene nekretnine i vlasnike manjih nekretnina, te da se ukine porez na promet (stamp duty) od 10% na osiguranje doma, sadržaja i automobila.",
+      "src_hash": "f319bfd5290f"
+    },
+    "vic.transport.lib.1": {
+      "text": "Koalicija kaže da bi u periodu od četiri godine uložila 5 milijardi dolara u održavanje puteva i da želi ukloniti milion rupa na cestama. Također bi osnovali Better Roads Victoria kao samostalnu jedinicu unutar Ministarstva saobraćaja i planiranja.",
+      "src_hash": "ca7d7aa228fe"
+    },
+    "vic.transport.lib.2": {
+      "text": "Koalicija kaže da bi 25 posto izdataka za infrastrukturu u okviru njihove garancije „Fair Share“ išlo u regionalnu Viktoriju. Lider Nacionalaca Danny O'Brien kaže da regije trenutno dobijaju manje od 12 posto izdataka za infrastrukturu.",
+      "src_hash": "26c9857695c0"
+    },
+    "vic.transport.lib.3": {
+      "text": "Koalicija je obećala ograničenje naplate putarina, za koje Laburisti kažu da su ga kopirali uz sedmično ograničenje od 30 dolara za manja vozila. Laburistička verzija procijenjena je na 191 milion dolara.",
+      "src_hash": "66806cd8f31f"
+    },
+    "vic.transport.grn.2": {
+      "text": "Podržavaju drugi tunel Melbourne Metro i elektrifikaciju linije Melton.",
+      "src_hash": "45af8fc118b9"
+    },
+    "vic.transport.grn.3": {
+      "text": "Vratiti VicRoads u državne ruke i uštede uložiti u popravku cesta.",
+      "src_hash": "33a578f8b1f0"
+    },
+    "vic.transport.lab.1": {
+      "text": "Predizborna pozicija: izgraditi Suburban Rail Loop, uz uštede kojima bi procijenjeni trošak dostigao 32,3 milijarde dolara.",
+      "src_hash": "f940556e34cc"
+    },
+    "vic.transport.lab.2": {
+      "text": "673,6 miliona dolara za 25 dodatnih vozova i 400 miliona dolara za autobuse u zapadnom dijelu Melbournea.",
+      "src_hash": "77c880ced5f1"
+    },
+    "vic.transport.lab.3": {
+      "text": "352 miliona dolara za udvostručenje broja popravljenih rupa na cestama ove godine, na 500.000.",
+      "src_hash": "aa3d907a13af"
+    },
+    "vic.transport.on.1": {
+      "text": "Predizborno obećanje: otkazati Suburban Rail Loop i preusmjeriti sredstva, uključujući na liniju Melton i Airport Rail Link.",
+      "src_hash": "b154084e7b30"
+    },
+    "vic.transport.on.2": {
+      "text": "Objaviti stanje i finansiranje svakog glavnog regionalnog puta, uz javni portal za prijavu rupa na putevima.",
+      "src_hash": "7b7473b9df71"
+    },
+    "vic.transport.on.3": {
+      "text": "Osigurati stalno finansiranje regionalnih puteva.",
+      "src_hash": "ec227b07bba7"
+    },
+    "vic.budget.lib.1": {
+      "text": "Koalicija planira 5 milijardi dolara za održavanje puteva tokom četiri godine i 1,1 milijardu dolara za unapređenje puteva. Također predlaže podizanje praga bez poreza na platni spisak na 1,2 miliona dolara do 2028–29. Navodi da ne bi uvodila nove državne poreze niti povećavala postojeće.",
+      "src_hash": "4bf9b48c95cc"
+    },
+    "vic.budget.grn.1": {
+      "text": "Plan \"Fair Share\" vrijednosti 18 milijardi dolara: veći porezi na velike banke, kockarske kompanije i investitore u nekretnine među ultra-bogatima, te veće naknade (royalties) za kompanije koje eksploatišu ugalj i plin.",
+      "src_hash": "e110830b5d62"
+    },
+    "vic.budget.grn.2": {
+      "text": "Protivi se zakupu kanalizacijske mreže, koji naziva privatizacijom. Sprječavanje privatizacije je navedeni prioritet u opoziciji.",
+      "src_hash": "be0474caf2e1"
+    },
+    "vic.budget.lab.1": {
+      "text": "Predizborni proračunski izračuni: bez novih poreza i dug od 195 milijardi dolara do 2030-31. godine.",
+      "src_hash": "b20630b54782"
+    },
+    "vic.budget.lab.2": {
+      "text": "Izjavio je da neće privatizovati nijedan dio Melbourne Watera.",
+      "src_hash": "cbad29429be1"
+    },
+    "vic.budget.on.1": {
+      "text": "Njezin novi lider kaže da One Nation neće prihvatiti privatizaciju kanalizacionog sistema.",
+      "src_hash": "128995486aa9"
+    },
+    "vic.budget.on.2": {
+      "text": "Predizborno obećanje: okončati samostalne programe raznolikosti i programe ekološkog ili socijalnog upravljanja (ESG) bez \"nužne svrhe\", a uštede usmjeriti u njegu na prvoj liniji.",
+      "src_hash": "4e840484a0ba"
+    },
+    "vic.services.lib.1": {
+      "text": "Koalicija je obećala 1,27 milijardi dolara za smanjenje liste čekanja na elektivne operacije, uz dodatnih 25.000 zahvata godišnje, i 99 miliona dolara za čekaonice za prijevoz pacijenata u bolnicama. Navodi da bi se operacije obavljale u partnerstvu s privatnim bolnicama za javne pacijente, bez troška za pacijente.",
+      "src_hash": "051e7eed5e2e"
+    },
+    "vic.services.lib.2": {
+      "text": "Koalicija je obećala regionalno finansiranje bolnica: 850 miliona dolara za Bolnicu West Gippsland u Drouin Eastu, 350 miliona dolara za Bolnicu Wonthaggi, 180 miliona dolara za Mildura Base Public Hospital, 100 miliona dolara za Albury Wodonga Health i 45 miliona dolara za Hamilton Base Hospital.",
+      "src_hash": "99b9f38cd6c1"
+    },
+    "vic.services.lib.3": {
+      "text": "Koalicija kaže da bi zapošljavala 3.000 dodatnih policajaca i ponovo otvorila više od 40 policijskih stanica. Također bi zatvorila medicinski nadziranu prostoriju za injekcije u North Richmondu, uz mogućnost da se usluga premjesti u zdravstvenu ustanovu.",
+      "src_hash": "ac5dd6eb2404"
+    },
+    "vic.services.grn.1": {
+      "text": "Zeleni kažu da bi uložili 3 milijarde dolara kako bi otvorili 20 javnih stomatoloških klinika i učinili stomatološku njegu besplatnom za sve Viktorijance. Također kažu da bi propisali 5 posto tekućeg zdravstvenog budžeta za prevenciju i promociju zdravlja, te dodatnih 3 posto za usluge zdravstvene zaštite u zajednici.",
+      "src_hash": "35b01ad02462"
+    },
+    "vic.services.grn.2": {
+      "text": "Zeleni kažu da bi koristili svoj uticaj u sljedećem parlamentu kako bi se borili za 15 miliona dolara za veću dostupnost usluga abortusa i 10 miliona dolara za više javno finansiranih programa kućnih porođaja. Njihova platforma također zahtijeva besplatnu i sveobuhvatnu njegu u vezi s abortusom i kontracepcijom za sve Viktorijance.",
+      "src_hash": "671facf840ca"
+    },
+    "vic.services.lab.1": {
+      "text": "Policija: predizborna obećanja o 1.500 dodatnih policajaca, drugoj policijskoj akademiji i jedinici za borbu protiv organiziranog kriminala vrijednoj 170 miliona dolara.",
+      "src_hash": "f02d705ad39c"
+    },
+    "vic.services.lab.2": {
+      "text": "Zdravstvo: besplatne javne stomatološke klinike. ABC je izvijestio o 230 miliona dolara za 10 klinika; Labor je 27. novembra za Crikey rekao da će otvoriti 20, od kojih šest u regijama.",
+      "src_hash": "68c9798d33a4"
+    },
+    "vic.services.lab.3": {
+      "text": "Obrazovanje: 59,4 miliona dolara za besplatne uniforme i doručke za porodice u finansijskim teškoćama.",
+      "src_hash": "6f5cc818e469"
+    },
+    "vic.services.on.1": {
+      "text": "Pokret One Nation obećao je smanjiti hospitalnu administraciju i uložiti u više doktora i medicinskih sestara, uz garancije minimalnih usluga i hitnih odjela otvorenih 24/7 u regionalnim područjima. Također predlaže otpust pacijenata i propisivanje lijekova koje vode medicinske sestre.",
+      "src_hash": "b25aa0b071bf"
+    },
+    "vic.services.on.2": {
+      "text": "One Nation predlaže zamjenu trenutnog viktorijanskog nastavnog plana i programa sa \"jasnim, sekvencijalnim, na znanju zasnovanim silabusom\" i uvođenje sistema školskih vaučera kako bi porodice mogle birati između škola. Također navodi da bi proširio namjenske strukovne škole i olakšao osnivanje nezavisnih, specijalizovanih i alternativnih škola.",
+      "src_hash": "c0e0d24abcf6"
+    },
+    "vic.services.on.3": {
+      "text": "One Nation kaže da bi preispitao državne javne entitete i agencije i uveo rokove važenja za njih. Ukinuo bi Suburban Rail Loop i preusmjerio sredstva u infrastrukturu, poput linije Airport Rail i elektrifikacije linije Melton.",
+      "src_hash": "61c6c967016b"
+    },
+    "vic.other.lib.1": {
+      "text": "Koalicija bi privatizovala Melbourne Wholesale Fruit and Vegetable Market u Epping-u i ukinula Melbourne Market Authority. Tvrdi da će taj potez donijeti 578 miliona dolara.",
+      "src_hash": "887dd4dadb0c"
+    },
+    "vic.other.lib.2": {
+      "text": "Koalicija se obavezala da će standardizovati lokalne poslovne propise širom države i modernizovati planske propise za poslovanje koje se obavlja iz domova. Također bi Service Victoria pretvorila u jedinstvenu platformu za sva poslovna odobrenja, uključujući planiranje, licenciranje i registraciju.",
+      "src_hash": "0f89f3b98bba"
+    },
+    "vic.other.lib.3": {
+      "text": "Koalicija je također najavila politike djelimične privatizacije kanalizacije u Melbourneu i smanjenja besplatnog predškolskog obrazovanja (kindera).",
+      "src_hash": "42d11e450782"
+    },
+    "vic.other.grn.1": {
+      "text": "Zeleni kažu da bi pokušali uvesti porez na ekstremno bogatstvo za investitore koji posjeduju stambene nekretnine vrijedne više od 5 miliona dolara. Također kažu da bi kvartalni namet od 0,1 posto na pet velikih banaka prikupio više od 3 milijarde dolara godišnje.",
+      "src_hash": "586a9e424b8b"
+    },
+    "vic.other.grn.2": {
+      "text": "Zeleni predlažu povećanje poreza na kockanje: na automate na 75 posto, na online kockanje na 25 posto, te udvostručenje poreza na stolne igre u kasinima.",
+      "src_hash": "572b48ff96a8"
+    },
+    "vic.other.grn.3": {
+      "text": "Zeleni vode kampanju na platformi smanjenja štete od droga. Obećavaju legalizaciju kanabisa, proširenje legalnog testiranja pilula i proširenje pristupa medicinski nadziranim prostorijama za injektiranje.",
+      "src_hash": "17f85b32694b"
+    },
+    "vic.other.lab.1": {
+      "text": "Laburisti kažu da bi kroz paket vrijedan 350 miliona dolara za napredno proizvodnju, hranu i vlakna, zdravstvo i medicinska istraživanja te odbranu stvorili 5.000 radnih mjesta u proizvodnji. Paket bi se podijelio između grantova industriji i zajedničkih ulaganja javnog i privatnog sektora, a laburisti bi također uložili 80 miliona dolara u Victorian Racing Industry Fund.",
+      "src_hash": "612fa830fdae"
+    },
+    "vic.other.lab.2": {
+      "text": "Laburisti su obećali da će svim kafanama dozvoliti rad do 3 ujutro i ubrzati postupak za izdavanje dozvola za alkohol. Također navode da bi izmijenili Zakon o hrani iz 1984. kako bi ukinuli zabranu da psi budu unutar kafana.",
+      "src_hash": "ce57d5a9bc6b"
+    },
+    "vic.other.on.1": {
+      "text": "Stranka One Nation navodi da bi ukinula projekat Suburban Rail Loop kako bi oslobodila sredstva za druge projekte. Također navodi da bi smanjila birokratiju u vladi i uvela sistem „sunset” pregleda za vladina tijela, za koja je stranka rekla da čine 35 milijardi dolara godišnjih operativnih troškova.",
+      "src_hash": "ea1291bbc13c"
+    },
+    "vic.other.on.2": {
+      "text": "Stranka One Nation predlaže podizanje praga poreza na platni spisak kako bi više malih preduzeća bilo oslobođeno. Također predlaže ukidanje poreza na promet nekretnina za nove poslovne subjekte na 12 mjeseci, ukidanje 10 posto poreza na promet nekretnina na osiguranje kuće, sadržaja i automobila, te obećanje za porodice vrijedno 136 miliona dolara, koje uključuje 150 dolara sportskih vaučera po djetetu školskog uzrasta.",
+      "src_hash": "ac5415caed78"
+    },
+    "vic.other.on.3": {
+      "text": "Stranka One Nation navodi da bi ukinula ciljeve nulte neto emisije i subvencije, te ograničila velike projekte obnovljive energije i prijenosne mreže na poljoprivrednom zemljištu i područjima osjetljivim na okoliš. Lider Warren Pickering rekao je u augustu da One Nation ne bi dozvolila da se Loy Yang A zatvori 2035. kako je planirano, te je potvrdio da ta ideja nije bila procijenjena po troškovima.",
+      "src_hash": "cfde2fc00f91"
+    },
+    "vic.polls.1": {
+      "text": "Koalicija je pobijedila na izborima 28. novembra 2026. Brojanje ABC-ja 8. decembra (prebrojano 89,9%, nije konačno): Koalicija 69 od 88 mjesta u Donjem domu, Zeleni 8, Laburisti 3, One Nation 1, a 7 je u dvojbi.",
+      "src_hash": "1f87abb467e9"
+    },
+    "vic.polls.2": {
+      "text": "Jess Wilson je položila zakletvu za premijerku 30. novembra, a njen kabinet 4. decembra.",
+      "src_hash": "baa632f75fe4"
+    },
+    "vic.polls.3": {
+      "text": "Zeleni su zvanična opozicija, što je prvi put da ta stranka predvodi opoziciju u Australiji.",
+      "src_hash": "cbcee3eea02e"
+    },
+    "vic.polls.4": {
+      "text": "Lider Laburista Ben Carroll izgubio je svoje mjesto. Do 8. decembra nije pronađen nijedan izvještaj o novom lideru Laburista. Stranka analizira svoj poraz.",
+      "src_hash": "952803a29944"
+    },
+    "vic.polls.5": {
+      "text": "Gornji dom, s 10 od 40 mjesta koja još nisu raspodijeljena na dan 2. decembra: Koalicija 12, One Nation 7, Greens 6, Labor 5.",
+      "src_hash": "b8d9ea9c8d87"
+    }
+  }
+}
