@@ -1,0 +1,218 @@
+{
+  "strings": {
+    "title": {
+      "text": "ACT-verkiezingen 2028: vergelijking van partijbeleid",
+      "src_hash": "cca53f02030f"
+    },
+    "sub": {
+      "text": "Labor, Liberal, Greens, One Nation. Wat elke partij sinds de verkiezingen van oktober 2024 heeft gedaan of voorgesteld. Elk punt heeft een genummerde bron; „niet gevonden” betekent dat de gelezen bronnen dit niet vermeldden. Laatst bijgewerkt op 15 december 2026.",
+      "src_hash": "09ce2ab9739e"
+    },
+    "notice": {
+      "text": "Labor regeert de ACT sinds de verkiezingen van 19 oktober 2024. De vermeldingen daarbij betreffen regeringsbesluiten en begrotingsmaatregelen; de vermeldingen van de andere partijen zijn voorstellen en kunnen nog veranderen vóór de volgende verkiezingen. Vier onafhankelijke kandidaten worden niet behandeld. One Nation heeft geen zetel, programma of registratie in de ACT, dus die kolom is leeg, en de Liberals hebben nog geen volledig beleidspakket gepubliceerd.",
+      "src_hash": "120580d5c259"
+    },
+    "cdLabel": {
+      "text": "Aftellen tot de verkiezingsdag, zaterdag 21 oktober 2028 (8.00 uur AEDT)",
+      "src_hash": "558a3885fbfa"
+    },
+    "termLine": {
+      "text": "Zittingsperiode: 19 oktober 2024 tot 21 oktober 2028. {p}% verstreken.",
+      "src_hash": "ed0610407c7f"
+    },
+    "polled": {
+      "text": "De verkiezingsdag is aangebroken of voorbij. Raadpleeg Elections ACT voor de resultaten.",
+      "src_hash": "ca8d9e4767f7"
+    },
+    "noteB": {
+      "text": "De Budget-gegevens van Labor komen uit de Treasury's Budget at a Glance, waarin geen datum staat; de begroting werd op 10 juni 2026 gepresenteerd. Uitspraken over kosten of effecten worden weergegeven als de claim van die partij. De enige ACT-peiling die is gevonden, is de eerste van DemosAU, uit juli 2026.",
+      "src_hash": "eb36795205c8"
+    },
+    "pn_lab": {
+      "text": "ACT Labor",
+      "src_hash": "2e2902a2980f"
+    },
+    "pn_lib": {
+      "text": "Canberra Liberals",
+      "src_hash": "0db56122978b"
+    },
+    "pn_grn": {
+      "text": "ACT Greens",
+      "src_hash": "dd98c8617982"
+    },
+    "pn_on": {
+      "text": "One Nation (ACT)",
+      "src_hash": "e44592024b80"
+    },
+    "pd_lab": {
+      "text": "In de regering. Hoofdminister Andrew Barr",
+      "src_hash": "c582fe197635"
+    },
+    "pd_lib": {
+      "text": "Oppositie. Leider Mark Parton; plaatsvervangend leider Deborah Morris",
+      "src_hash": "21e924afa19f"
+    },
+    "pd_grn": {
+      "text": "Leider Jo Clay (sinds 30 juni 2026); plaatsvervangend leider Andrew Braddock",
+      "src_hash": "654c5f0bdc28"
+    },
+    "pd_on": {
+      "text": "Geen zetel, platform of registratie in de ACT",
+      "src_hash": "debe97a0c496"
+    },
+    "ctx": {
+      "text": "De laatste verkiezing in de ACT vond plaats op 19 oktober 2024{1}. Elections ACT meldt dat de zittingsperiode van de huidige leden eindigt op 21 oktober 2028{2}.",
+      "src_hash": "6c4d668dadfe"
+    }
+  },
+  "bullets": {
+    "act.energy.lab.1": {
+      "text": "In de begroting 2026-27 (10 juni 2026) wordt de leningslimiet van de Sustainable Household Scheme voor alle producten verhoogd naar $20.000 voor nieuwe deelnemers vanaf 1 juli 2026, en worden elektrische bakfietsen toegevoegd. De regering zet de Renters' Home Energy Program en de Home Energy Support Program voort, financiert de vervanging van gasketels door elektrische omkeerbare warmtepompen in scholen, en financiert een Electric Vehicle TAFE Centre of Excellence met een Clean Energy Fund.",
+      "src_hash": "f2f6bf3e2461"
+    },
+    "act.energy.lab.2": {
+      "text": "In de begroting wordt de toezegging van de regering aan klimaatneutraliteit in 2045 herhaald.",
+      "src_hash": "5c40cc3a42c5"
+    },
+    "act.energy.lib.1": {
+      "text": "Canberra Liberals-leider Mark Parton bekritiseert de plannen van de ACT-regering voor de uitfasering van gas. Volgens hem is er niet ingegaan op de kosten van elektrificatie voor huishoudens, bedrijven en appartementencomplexen. Hij zegt dat de minister geen garantie heeft gegeven over de vergoeding van die kosten aan huishoudens en bedrijven.",
+      "src_hash": "ffeb5e6ac39d"
+    },
+    "act.energy.lib.2": {
+      "text": "Parton stelt dat het rapport van de regering over toekomstige regelgeving voor apparaten zegt dat een tweede consultatiefase \"in de komende jaren\" plaatsvindt, zonder tijdpad. Hij zegt dat de Liberals de kosten en gevolgen van de overgang van gas blijven controleren.",
+      "src_hash": "6e4c0c26ce46"
+    },
+    "act.energy.grn.1": {
+      "text": "Bij zijn aftreden als partijleider in april 2026 wees Shane Rattenbury op de uitfasering van gas, 100% hernieuwbare elektriciteit en de toenemende invoering van elektrische voertuigen als de verwezenlijkingen van de Greens in de regering.",
+      "src_hash": "1285735cb666"
+    },
+    "act.energy.on.1": {
+      "text": "One Nation heeft geen ACT-beleid, geen kandidaten en geen registratie, en geen ACT-zetel.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.housing.lab.1": {
+      "text": "De begroting 2026-27 investeert 770 miljoen dollar in nieuwe en uitgebreide woningbouwinitiatieven, waaronder meer dan 360 miljoen dollar voor 450 extra sociale huurwoningen, op weg naar 13.200 sociale huurwoningen in 2030 en 30.000 extra woningen die tegen 2030 mogelijk worden gemaakt. Eerstekoopers en in aanmerking komende gepensioneerden betalen geen overdrachtsbelasting meer.",
+      "src_hash": "2a79c53ddb4b"
+    },
+    "act.housing.lab.2": {
+      "text": "De begroting halveert de Lease Variation Charge voor in aanmerking komende ontwikkelingen in het segment van de 'missing middle', financiert het patroonboek \"Canberra House\" (1 miljoen dollar) en voorziet in meer dan 180 miljoen dollar voor reparaties aan sociale huurwoningen, waaronder het terug in eigen beheer nemen van werkzaamheden.",
+      "src_hash": "6a7c1b9193be"
+    },
+    "act.housing.lib.1": {
+      "text": "De Canberra Liberals stellen dat het rapport van de ACT Ombudsman \"Falling through the gaps\" tekortkomingen bevestigt in het beheer van reparaties aan sociale huurwoningen door de Labour-regering. Partijleider Mark Parton zegt dat huurders maanden, soms jaren, hebben gewacht op basisonderhoud.",
+      "src_hash": "38db78a08f87"
+    },
+    "act.housing.lib.2": {
+      "text": "De Canberra Liberals dringen erop aan dat de regering alle aanbevelingen van de Ombudsman onmiddellijk uitvoert en de achterstand in onderhoud wegwerkt. Schaduwminister voor Sociale Huisvesting en Dakloosheid Chiaka Barry zegt dat de Residential Tenancies Act even goed geldt voor particuliere verhuurders als voor de ACT-regering.",
+      "src_hash": "6680dd25c4f6"
+    },
+    "act.housing.grn.1": {
+      "text": "De Greens zeggen dat de eis van de ACT-regering van 5% sociale huur bij Thoroughbred Park lager is dan het doel van 10% dat zij voorstelden, al noemen zij het een stap in de goede richting. Zij wijzen op meer dan 3.600 huishoudens op de wachtlijst voor sociale huur.",
+      "src_hash": "564af1f229d5"
+    },
+    "act.housing.on.1": {
+      "text": "One Nation heeft geen beleid, kandidaten of registratie in de ACT en geen zetel in de ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.transport.lab.1": {
+      "text": "Op 23 januari 2026 meldde de regering dat het eerste spoor voor fase 2A van de lichtrail (City naar Commonwealth Park) is gelegd, met de exploitatie volgens planning in 2028. De begroting financiert de voortzetting van de aanleg van de verlenging van City naar Woden, verlaagt het maandelijkse tariefplafond voor studenten in het hoger onderwijs en stelt 25 miljoen dollar beschikbaar voor de spoorverbinding Canberra-Sydney.",
+      "src_hash": "02c8c56d54d6"
+    },
+    "act.transport.lib.1": {
+      "text": "De Canberra Liberals stellen voor om in plaats van lichtrail fase 2B speciale busbanen aan te leggen van City naar Woden, die eind 2027 klaar moeten zijn. Ze zeggen dat ze het ondertekende contract voor fase 2A van Alinga Street naar Commonwealth Park toch zouden nakomen.",
+      "src_hash": "5c89e163a37c"
+    },
+    "act.transport.lib.2": {
+      "text": "De Canberra Liberals zeggen dat fase 2B meer dan 5 miljard dollar kan kosten. De ACT-regering heeft geen kostenraming voor het project vrijgegeven en stelt dat die niet kan worden bevestigd zolang planning, contractonderhandelingen en goedkeuringen lopende zijn.",
+      "src_hash": "d22d50ed1440"
+    },
+    "act.transport.lib.3": {
+      "text": "De Canberra Liberals zeggen dat er de komende tien jaar 500 nieuwe bussen nodig zullen zijn en dat elektrische bussen lokaal kunnen worden samengesteld. Partijleider Elizabeth Lee omschrijft het beleid als een pakket van 450 miljoen dollar dat afhangt van andere factoren, en zegt dat het door het kostenproces van de ACT-thesaurie zou gaan.",
+      "src_hash": "943f24389458"
+    },
+    "act.transport.grn.1": {
+      "text": "In hun reactie op de begroting (12 juni 2026) zeggen de Greens dat de volgende fase van de lightrail naar 2029-30 is doorgeschoven, dat Woden pas ver in het volgende decennium wordt bereikt en dat er geen planning is voor fase 3 naar Belconnen. Ze willen gratis openbaar vervoer voor houders van een concessiekaart en voor studenten.",
+      "src_hash": "0a357b2b8770"
+    },
+    "act.transport.on.1": {
+      "text": "One Nation heeft geen beleid, kandidaten of registratie in het ACT en geen zetel in het ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.budget.lab.1": {
+      "text": "De begroting 2026-27 (10 juni 2026, penningmeester Chris Steel) raamt een tekort van $323,4 miljoen in 2026-27, dat verbetert naar een overschot van $244,2 miljoen in 2028-29. Ze past het infrastructuurprogramma aan voor duurzaamheid, creëert een Herstructureringsfonds en beperkt externe contractanten.",
+      "src_hash": "cdaf7d59dcd7"
+    },
+    "act.budget.lib.1": {
+      "text": "De Canberra Liberals zeggen dat ze een Handvest voor Begrotingsverantwoordelijkheid zouden invoeren. Daarin zouden regeringen verplicht worden om schulden, rentelasten, niet-gedekte verplichtingen, infrastructurele verplichtingen en financiële risico's op lange termijn volledig openbaar te maken.",
+      "src_hash": "c8e9351ca7c8"
+    },
+    "act.budget.lib.2": {
+      "text": "De Canberra Liberals hebben zich er ook toe verbonden om voor het openbaar vervoersnetwerk van de ACT bus- en lichtrailritten voor 50 cent aan te bieden. De heer Parton zegt dat de partij verdere beleidsvoorstellen zal presenteren over de kosten van levensonderhoud, het kleinbedrijf en financiële discipline.",
+      "src_hash": "5d6004042b48"
+    },
+    "act.budget.grn.1": {
+      "text": "De ACT Greens zeggen dat zij punten hebben binnengehaald in de ACT-begroting 2026-27, waaronder de terugkeer van het huurtoelagefonds, elektrische bakfietsen in de Sustainable Household Scheme en een hogere leencapaciteit voor de Sustainable Household Scheme van maximaal $20k. Ook zeggen zij dat zij stabielere financiering voor de gemeenschapssector hebben veiliggesteld.",
+      "src_hash": "5ac1a7ec5421"
+    },
+    "act.budget.grn.2": {
+      "text": "De Greens steunen belastinghervorming en noemen een kortetermijnheffing op logies die volgens hen in 2027/8 meer dan $6m zal opbrengen, en een \"Big Corporations tax\". Zij zeggen dat Labor de gezondheidsheffing van vorig jaar heeft geschrapt.",
+      "src_hash": "933d444c62ca"
+    },
+    "act.budget.grn.3": {
+      "text": "De Greens zeggen zich zorgen te maken over de langetermijnfinanciering van de federale gezondheidszorg, waaronder voor Thriving Kids, en dat het plan van Labor een daling van de sociale huurwoningen ten opzichte van de bevolking vastlegt. Ook zeggen zij dat Labor het openbaarvervoernetwerk dat Canberrans nodig hebben niet levert.",
+      "src_hash": "9ea40b581c87"
+    },
+    "act.budget.on.1": {
+      "text": "One Nation heeft geen beleid, kandidaten of registratie voor de ACT, en geen zetel in de ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.services.lab.1": {
+      "text": "Gezondheidszorg: nieuwe initiatieven ter waarde van meer dan $910 miljoen over vier jaar, waaronder $1,3 miljard over zeven jaar voor het nieuwe Northside Hospital (ongeveer $1,5 miljard over een decennium), met de hoofdbouw naar verwachting in 2027-28 en meer dan 200 nieuwe klinische bedden.",
+      "src_hash": "7f0644b0c84a"
+    },
+    "act.services.lab.2": {
+      "text": "Onderwijs: $253 miljoen over vier jaar, waaronder meer dan $46 miljoen voor fase 2 van de Whitlam School en een tweede college in Gungahlin, en gratis voorschoolse opvang voor vierjarigen op openbare scholen in 2026 en 2027. Initiatieven voor justitie, politie en noodhulpdiensten bedragen in totaal $198,3 miljoen over vier jaar, waaronder $18,9 miljoen voor 24 nieuwe functies bij het Openbaar Ministerie (Director of Public Prosecutions).",
+      "src_hash": "d15ecb31d8c0"
+    },
+    "act.services.lib.1": {
+      "text": "De Canberra Liberals stellen een proefproject 'Safer Summer' voor, waarbij de politie extra bevoegdheden krijgt om personen te fouilleren in Civic, Braddon en andere uitgaansgebieden. Ook willen zij het bezit en gebruik van methamfetamine weer strafbaar maken, meer behandel- en revalidatiediensten, speciale teams voor het verwijderen van graffiti, en anti-contactverbodwetten gericht op outlaw motorcycle gangs.",
+      "src_hash": "dcb389c36b8f"
+    },
+    "act.services.lib.2": {
+      "text": "Wat de gezondheidszorg betreft zeggen de Canberra Liberals dat ze inloopcentra zullen openen in Zuid-Tuggeranong, West-Belconnen, Noord-Gungahlin en de Binnenzuid, waarvan ze schatten dat die jaarlijks ongeveer 200.000 extra huisartsafspraken zouden opleveren. Ook beloven ze 70.000 electieve operaties in de volgende zittingsperiode, een nieuw ziekenhuis in het noorden van de stad en een Koninklijke Commissie naar het gezondheidszorgsysteem van het ACT.",
+      "src_hash": "524e2cef8999"
+    },
+    "act.services.grn.1": {
+      "text": "De Greens willen dat de belastingvoordelen voor particuliere scholen worden herzien en omgeleid naar openbare scholen, en zijn verheugd over de afschaffing van de gezondheidsheffing.",
+      "src_hash": "1dea3caf9aaa"
+    },
+    "act.services.on.1": {
+      "text": "One Nation heeft geen beleid, kandidaten of registratie in het ACT en geen zetel in het ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.other.lab.1": {
+      "text": "De begroting schaft overdrachtsbelasting af voor eerstekoopers van een woning, stelt 37,5 miljoen dollar beschikbaar voor de uitbreiding van het Belconnen Basketball Stadium en financiert een verhoging van 25 procent voor kunstorganisaties.",
+      "src_hash": "187538bf04c7"
+    },
+    "act.other.lib.1": {
+      "text": "De Canberra Liberals verkeren in onrust nadat twee MLA's in 2026 de partij hebben verlaten. Parton belooft de partij te \"verenigen\" en zegt dat er vóór de verkiezingen van 2028 een volledig beleidspakket komt.",
+      "src_hash": "a7166df6a6e2"
+    },
+    "act.other.grn.1": {
+      "text": "Op 16 september 2026 beëindigden de Greens hun akkoord met Labor, sloten ze een nieuw akkoord vóór de verkiezingen uit en zeiden ze dat ze niet overwegen een regering met de Liberals te vormen.",
+      "src_hash": "cb80a31aecd1"
+    },
+    "act.other.on.1": {
+      "text": "One Nation heeft geen beleid, kandidaten of registratie in de ACT, en geen zetel in de ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.polls.1": {
+      "text": "DemosAU (2 tot 16 juli 2026, 979 kiezers): Labor 32% (34,1% bij de verkiezingen van 2024), Liberal 21% (33,5%), Greens 11% (12,2%), One Nation 14%, een algemene onafhankelijke 19%. Voorkeur voor leider, positief/neutraal/negatief: Barr 33/29/38, Parton 26/48/28.",
+      "src_hash": "a1b666355f7c"
+    },
+    "act.polls.2": {
+      "text": "Zetels in de Wetgevende Vergadering van 25 zetels: Labor 10, Liberal 7, Greens 4, onafhankelijken 4. Twee Liberals, Leanne Castley (3 juni 2026) en Peter Cain (28 november 2026), hebben de partij verlaten om buiten haar te zetelen, en Thomas Emerson verliet in februari 2025 de groep Independents for Canberra. Rebecca Vassarotti verving Shane Rattenbury namens de Greens op 4 juni 2026.",
+      "src_hash": "2c9b84cfeaa9"
+    }
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "strings": {
+    "termLine": {
+      "text": "Termino: 19 Oktubre 2024 hanggang 21 Oktubre 2028. {p}% na ang lumipas.",
+      "src_hash": "ed0610407c7f"
+    },
+    "polled": {
+      "text": "Dumating o lumipas na ang araw ng botohan. Tingnan ang Elections ACT para sa mga resulta.",
+      "src_hash": "ca8d9e4767f7"
+    },
+    "noteB": {
+      "text": "Ang mga entry ng Labor tungkol sa Budget ay galing sa Budget at a Glance ng Treasury, na walang petsa; ang Budget ay inihain noong 10 Hunyo 2026. Ang mga pahayag tungkol sa gastos o epekto ay ipinapakita bilang pahayag ng partidong iyon. Ang tanging poll ng ACT na natagpuan ay ang unang poll ng DemosAU, mula Hulyo 2026.",
+      "src_hash": "eb36795205c8"
+    },
+    "pn_lab": {
+      "text": "ACT Labor",
+      "src_hash": "2e2902a2980f"
+    },
+    "pn_lib": {
+      "text": "Canberra Liberals",
+      "src_hash": "0db56122978b"
+    },
+    "pn_grn": {
+      "text": "ACT Greens",
+      "src_hash": "dd98c8617982"
+    },
+    "pn_on": {
+      "text": "One Nation (ACT)",
+      "src_hash": "e44592024b80"
+    },
+    "pd_lab": {
+      "text": "Nasa pamahalaan. Punong Ministro Andrew Barr",
+      "src_hash": "c582fe197635"
+    },
+    "pd_lib": {
+      "text": "Oposisyon. Lider si Mark Parton; kinatawang lider si Deborah Morris",
+      "src_hash": "21e924afa19f"
+    },
+    "pd_grn": {
+      "text": "Lider si Jo Clay (mula 30 Hunyo 2026); kinatawang lider si Andrew Braddock",
+      "src_hash": "654c5f0bdc28"
+    },
+    "pd_on": {
+      "text": "Walang puwesto, plataporma o rehistrasyon sa ACT",
+      "src_hash": "debe97a0c496"
+    },
+    "ctx": {
+      "text": "Ang huling halalan sa ACT ay ginanap noong 19 Oktubre 2024{1}. Sinasabi ng Elections ACT na magtatapos ang termino ng kasalukuyang mga miyembro sa 21 Oktubre 2028{2}.",
+      "src_hash": "6c4d668dadfe"
+    },
+    "title": {
+      "text": "Halalan sa ACT 2028: Paghahambing ng mga Patakaran ng Partido",
+      "src_hash": "cca53f02030f"
+    },
+    "sub": {
+      "text": "Labor, Liberal, Greens, One Nation. Ang ginawa o iminungkahi ng bawat partido mula nang halalan noong Oktubre 2024. Bawat punto ay may numerong pinagmulan; ang “not found” ay nangangahulugang hindi binanggit ng mga pinagmulang nabasa ang bagay na iyon. Huling na-update noong 15 Dis 2026.",
+      "src_hash": "09ce2ab9739e"
+    },
+    "notice": {
+      "text": "Pinamumunuan ng Labor ang ACT mula nang halalan noong 19 Oktubre 2024. Ang mga entry nito ay mga desisyon ng pamahalaan at mga hakbang sa Badyet; ang mga entry ng iba pang partido ay mga panukala at maaaring magbago bago ang susunod na halalan. Hindi sakop ang apat na independent. Walang upuan, plataporma, o rehistrasyon ang One Nation sa ACT kaya walang laman ang kolum nito, at hindi pa naglalabas ng buong hanay ng patakaran ang Liberal.",
+      "src_hash": "120580d5c259"
+    },
+    "cdLabel": {
+      "text": "Bilang paatras hanggang araw ng botohan, Sabado 21 Oktubre 2028 (8:00 am AEDT)",
+      "src_hash": "558a3885fbfa"
+    }
+  },
+  "bullets": {
+    "act.energy.lab.1": {
+      "text": "Ang Badyet para sa 2026-27 (10 Hunyo 2026) ay nagtataas sa $20,000 ng limitasyon sa pautang ng Sustainable Household Scheme para sa lahat ng produkto, para sa mga bagong kalahok simula 1 Hulyo 2026, at nagdaragdag ng mga electric cargo bike. Ipinagpapatuloy nito ang Renters' Home Energy Program at ang Home Energy Support Program, pinopondohan ang pagpapalit ng mga gas furnace ng mga electric reverse-cycle appliance sa mga paaralan, at pinopondohan ang isang Electric Vehicle TAFE Centre of Excellence sa pamamagitan ng Clean Energy Fund.",
+      "src_hash": "f2f6bf3e2461"
+    },
+    "act.energy.lab.2": {
+      "text": "Muling pinagtibay ng Badyet ang pangako ng Pamahalaan sa net zero pagsapit ng 2045.",
+      "src_hash": "5c40cc3a42c5"
+    },
+    "act.energy.lib.1": {
+      "text": "Pinuna ni Mark Parton, lider ng Canberra Liberals, ang pagpaplano ng ACT Government para sa unti-unting pag-alis ng gas. Sinabi niyang hindi ito tumugon sa gastos ng electrification para sa mga sambahayan, negosyo, at apartment complex. Sinabi rin niyang walang katiyakan mula sa Ministro na babayaran ng pamahalaan ang mga sambahayan at negosyo para sa mga gastos na iyon.",
+      "src_hash": "ffeb5e6ac39d"
+    },
+    "act.energy.lib.2": {
+      "text": "Sinabi ni Parton na ayon sa ulat ng pamahalaan tungkol sa mga hinaharap na regulasyon sa appliance, magaganap ang ikalawang yugto ng konsultasyon \"sa mga susunod na taon\", at walang ibinigay na takdang panahon. Sinabi niyang patuloy na susuriin ng mga Liberal ang mga gastos at epekto ng paglipat mula sa gas.",
+      "src_hash": "6e4c0c26ce46"
+    },
+    "act.energy.grn.1": {
+      "text": "Nang magbitiw bilang lider noong Abril 2026, binanggit ni Shane Rattenbury ang pag-aalis ng gas, 100% na renewable na kuryente, at paglaganap ng mga electric vehicle bilang mga natamo ng Greens habang nasa pamahalaan.",
+      "src_hash": "1285735cb666"
+    },
+    "act.energy.on.1": {
+      "text": "Walang patakaran, kandidato, o rehistrasyon ang One Nation sa ACT, at wala silang upuan dito.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.housing.lab.1": {
+      "text": "Naglalaan ang Budget ng 2026-27 ng $770 milyon para sa bago at pinalawak na mga inisyatibo sa pabahay, kabilang ang higit sa $360 milyon para sa 450 pang pampublikong pabahay, upang maabot ang 13,200 pampublikong bahay pagsapit ng 2030 at 30,000 pang bahay na mapapagana pagsapit ng 2030. Hindi na nagbabayad ng stamp duty ang mga unang bibili ng bahay at mga kwalipikadong pensiyonado.",
+      "src_hash": "2a79c53ddb4b"
+    },
+    "act.housing.lab.2": {
+      "text": "Ibinababa ng Budget sa kalahati ang Lease Variation Charge para sa mga kwalipikadong proyektong missing-middle, pinopondohan ang \"Canberra House\" Pattern Book ($1 milyon), at naglalaan ng higit sa $180 milyon para sa pagkukumpuni ng pampublikong pabahay, kabilang ang insourcing.",
+      "src_hash": "6a7c1b9193be"
+    },
+    "act.housing.lib.1": {
+      "text": "Sinabi ng Canberra Liberals na ang ulat ng ACT Ombudsman na \"Falling through the gaps\" ay nagpapatunay ng mga pagkabigo sa pamamahala ng Labor Government sa pagkukumpuni ng pampublikong pabahay. Sinabi ng lider na si Mark Parton na naghintay ang mga nangungupahan ng ilang buwan, at minsan ay ilang taon, para sa pangunahing pagpapanatili.",
+      "src_hash": "38db78a08f87"
+    },
+    "act.housing.lib.2": {
+      "text": "Hinihimok ng Canberra Liberals ang Pamahalaan na agad ipatupad ang lahat ng rekomendasyon ng Ombudsman at alisin ang atrasadong pagpapanatili. Sinabi ni Shadow Minister for Social Housing and Homelessness na si Chiaka Barry na pantay na nalalapat ang Residential Tenancies Act sa mga pribadong may-ari ng inuupahan at sa Pamahalaan ng ACT.",
+      "src_hash": "6680dd25c4f6"
+    },
+    "act.housing.grn.1": {
+      "text": "Sinabi ng Greens na ang kinakailangan ng Pamahalaan ng ACT na 5% na pampublikong pabahay sa Thoroughbred Park ay mas mababa sa 10% na target na iminungkahi nila, bagaman tinawag nila itong hakbang sa tamang direksyon. Binanggit nila ang mahigit 3,600 sambahayan sa listahan ng naghihintay para sa pampublikong pabahay.",
+      "src_hash": "564af1f229d5"
+    },
+    "act.housing.on.1": {
+      "text": "Walang patakaran, kandidato, o rehistrasyon ang One Nation sa ACT, at wala itong upuan sa ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.transport.lab.1": {
+      "text": "Noong 23 Enero 2026, sinabi ng Pamahalaan na nailatag na ang unang riles para sa Light Rail Stage 2A (City to Commonwealth Park), at nakatakda ang operasyon nito sa 2028 ayon sa iskedyul. Pinopondohan ng Budget ang tuloy-tuloy na pagpapatupad ng extension ng City to Woden, binabawasan ang buwanang fare cap para sa mga mag-aaral sa tertiary level, at naglalaan ng $25 milyon para sa riles ng Canberra-Sydney.",
+      "src_hash": "02c8c56d54d6"
+    },
+    "act.transport.lib.1": {
+      "text": "Iminumungkahi ng Canberra Liberals ang nakalaang bus lanes mula City hanggang Woden, na matatapos sa huling bahagi ng 2027, bilang kapalit ng light rail Stage 2B. Sinasabi nilang igagalang pa rin nila ang pirmadong kontrata para sa Stage 2A mula Alinga Street hanggang Commonwealth Park.",
+      "src_hash": "5c89e163a37c"
+    },
+    "act.transport.lib.2": {
+      "text": "Sinasabi ng Canberra Liberals na maaaring lumampas sa $5 bilyon ang gastos ng Stage 2B. Hindi pa naglalabas ang ACT Government ng gastos para sa proyekto, at sinabing hindi ito maikukumpirma habang nagpapatuloy ang pagpaplano, negosasyon sa kontrata, at mga pag-apruba.",
+      "src_hash": "d22d50ed1440"
+    },
+    "act.transport.lib.3": {
+      "text": "Sinasabi ng Canberra Liberals na kakailanganin ang 500 bagong bus sa susunod na sampung taon, at maaaring buuin nang lokal ang mga electric bus. Inilalarawan ng Pinuno na si Elizabeth Lee ang patakaran bilang pakete na nagkakahalaga ng $450 milyon na nakadepende sa iba pang salik, at sinabing dadaan ito sa proseso ng costing ng ACT Treasury.",
+      "src_hash": "943f24389458"
+    },
+    "act.transport.grn.1": {
+      "text": "Sa kanilang tugon sa Budget (12 Hunyo 2026), sinabi ng Greens na ang susunod na yugto ng light rail ay itinulak sa 2029-30, hindi pa maaabot ang Woden hanggang sa lampas na ng susunod na dekada, at walang pagpaplano para sa Stage 3 patungong Belconnen. Nais nila ng libreng pampublikong transportasyon para sa mga may concession card at mga estudyante.",
+      "src_hash": "0a357b2b8770"
+    },
+    "act.transport.on.1": {
+      "text": "Walang patakaran, kandidato o rehistrasyon ang One Nation sa ACT, at wala itong upuan sa ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.budget.lab.1": {
+      "text": "Tinatayang magkakaroon ng $323.4 milyong kakulangan ang Budget ng 2026-27 (10 Hunyo 2026, Treasurer Chris Steel) sa 2026-27, na gaganda tungo sa $244.2 milyong surplus pagsapit ng 2028-29. Isinasaayos nito ang programa sa imprastraktura para sa sustainability, lumilikha ng Restructure Fund, at nililimitahan ang mga panlabas na kontratista.",
+      "src_hash": "cdaf7d59dcd7"
+    },
+    "act.budget.lib.1": {
+      "text": "Sinabi ng Canberra Liberals na magpapakilala sila ng Charter of Budget Responsibility. Hihilingin nito sa mga pamahalaan na ganap na ibunyag ang utang, mga gastos sa interes, mga pangakong walang pondo, mga pananagutan sa imprastraktura, at mga pangmatagalang panganib sa pananalapi.",
+      "src_hash": "c8e9351ca7c8"
+    },
+    "act.budget.lib.2": {
+      "text": "Nangako rin ang Canberra Liberals ng pamasahe na 50 sentimo sa bus at light rail sa buong sistema ng pampublikong transportasyon ng ACT. Sinabi ni Mr Parton na maglalabas pa ang partido ng mga patakaran tungkol sa gastos ng pamumuhay, maliliit na negosyo, at disiplina sa pananalapi.",
+      "src_hash": "5d6004042b48"
+    },
+    "act.budget.grn.1": {
+      "text": "Sinasabi ng ACT Greens na nakuha nila ang ilang item sa 2026-27 ACT Budget, kabilang ang pagbabalik ng rent relief fund, electric cargo bikes sa Sustainable Household Scheme, at mas mataas na borrowing cap ng Sustainable Household Scheme na hanggang $20k. Sinasabi rin nilang nakakuha sila ng mas matatag na pondo para sa community sector.",
+      "src_hash": "5ac1a7ec5421"
+    },
+    "act.budget.grn.2": {
+      "text": "Sinusuportahan ng Greens ang reporma sa buwis, at binanggit ang short-term accommodation levy na sinasabi nilang magbibigay ng higit sa $6m sa 2027/8, at ang \"Big Corporations tax\". Sinasabi nilang inalis ng Labor ang health levy noong nakaraang taon.",
+      "src_hash": "933d444c62ca"
+    },
+    "act.budget.grn.3": {
+      "text": "Sinasabi ng Greens na nababahala sila sa pangmatagalang pondo ng federal para sa kalusugan, kabilang ang para sa Thriving Kids, at na ang plano ng Labor ay nagpapatibay ng pagbaba ng pampublikong pabahay kumpara sa populasyon. Sinasabi rin nilang hindi naihahatid ng Labor ang sistema ng pampublikong transportasyon na kailangan ng mga Canberran.",
+      "src_hash": "9ea40b581c87"
+    },
+    "act.budget.on.1": {
+      "text": "Walang patakaran, kandidato o rehistrasyon ang One Nation sa ACT, at walang puwesto sa ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.services.lab.1": {
+      "text": "Kalusugan: mga bagong inisyatiba na nagkakahalaga ng higit sa $910 milyon sa loob ng apat na taon, kabilang ang $1.3 bilyon sa loob ng pitong taon para sa bagong Northside Hospital (humigit-kumulang $1.5 bilyon sa loob ng isang dekada), na inaasahang magsisimula ang pangunahing konstruksiyon sa 2027-28, at higit sa 200 bagong kama para sa mga pasyenteng naka-confine.",
+      "src_hash": "7f0644b0c84a"
+    },
+    "act.services.lab.2": {
+      "text": "Edukasyon: $253 milyon sa loob ng apat na taon, kabilang ang higit sa $46 milyon para sa Stage 2 ng Whitlam School at ikalawang kolehiyo sa Gungahlin, at libreng preschool para sa apat na taong gulang sa mga pampublikong paaralan hanggang 2026 at 2027. Ang mga inisyatiba sa hustisya, pulisya at serbisyong pang-emerhensiya ay may kabuuang $198.3 milyon sa loob ng apat na taon, kabilang ang $18.9 milyon para sa 24 na bagong posisyon sa Director of Public Prosecutions.",
+      "src_hash": "d15ecb31d8c0"
+    },
+    "act.services.lib.1": {
+      "text": "Iminumungkahi ng Canberra Liberals ang isang pilot na Safer Summer na magbibigay sa pulisya ng dagdag na kapangyarihang magsagawa ng wanding sa Civic, Braddon at iba pang lugar ng libangan. Iminumungkahi rin nilang muling gawing krimen ang pagmamay-ari at paggamit ng methamphetamine, mas maraming serbisyo ng paggamot at rehabilitasyon, nakalaang koponan para sa pagtanggal ng graffiti, at mga batas laban sa consorting na tumututok sa mga outlaw motorcycle gang.",
+      "src_hash": "dcb389c36b8f"
+    },
+    "act.services.lib.2": {
+      "text": "Sa kalusugan, sinasabi ng Canberra Liberals na magbibigay sila ng walk-in centre sa South Tuggeranong, West Belconnen, North Gungahlin, at Inner South, na tinatayang magdaragdag ng humigit-kumulang 200,000 appointment sa GP kada taon. Nangako rin sila ng 70,000 elective surgery sa susunod na termino, isang bagong northside hospital, at isang Royal Commission sa sistema ng kalusugan ng ACT.",
+      "src_hash": "524e2cef8999"
+    },
+    "act.services.grn.1": {
+      "text": "Nais ng Greens na suriin ang tax concession ng mga pribadong paaralan at ilipat ito sa mga pampublikong paaralan, at ikinatuwa nila ang pagtanggal ng health levy.",
+      "src_hash": "1dea3caf9aaa"
+    },
+    "act.services.on.1": {
+      "text": "Walang polisiya, kandidato, o rehistro ang One Nation sa ACT, at wala silang upuan sa ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.other.lab.1": {
+      "text": "Inaalis ng Badyet ang stamp duty para sa mga unang beses na bibili ng bahay, naglalaan ng $37.5 milyon para sa pagpapalawak ng Belconnen Basketball Stadium, at pinopondohan ang 25 porsyentong pagtaas para sa mga arts organization.",
+      "src_hash": "187538bf04c7"
+    },
+    "act.other.lib.1": {
+      "text": "Magulo ang Canberra Liberals matapos umalis sa partido ang dalawang MLA noong 2026. Nangako si Parton na \"pagbubuklurin ang partido\" at sinabi niyang darating ang buong hanay ng mga patakaran bago ang halalan sa 2028.",
+      "src_hash": "a7166df6a6e2"
+    },
+    "act.other.grn.1": {
+      "text": "Noong 16 Setyembre 2026, winakasan ng Greens ang kanilang kasunduan sa Labor, tinanggihan ang bagong kasunduan bago ang halalan, at sinabing hindi nila isinasaalang-alang ang pagbuo ng gobyerno kasama ang Liberals.",
+      "src_hash": "cb80a31aecd1"
+    },
+    "act.other.on.1": {
+      "text": "Walang patakaran, kandidato, o rehistro ang One Nation sa ACT, at wala silang puwesto sa ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.polls.1": {
+      "text": "DemosAU (2 hanggang 16 Hulyo 2026, 979 botante): Labor 32% (34.1% sa halalan noong 2024), Liberal 21% (33.5%), Greens 11% (12.2%), One Nation 14%, pangkalahatang independiyente 19%. Mga rating ng ginustong lider, positibo/neutral/negatibo: Barr 33/29/38, Parton 26/48/28.",
+      "src_hash": "a1b666355f7c"
+    },
+    "act.polls.2": {
+      "text": "Mga upuan sa 25-seat na Legislative Assembly: Labor 10, Liberal 7, Greens 4, independent 4. Dalawang Liberal, sina Leanne Castley (3 Hunyo 2026) at Peter Cain (28 Nobyembre 2026), ang umalis sa partido para umupo sa labas nito, at umalis si Thomas Emerson sa Independents for Canberra group noong Pebrero 2025. Pumalit si Rebecca Vassarotti kay Shane Rattenbury para sa Greens noong 4 Hunyo 2026.",
+      "src_hash": "2c9b84cfeaa9"
+    }
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "strings": {
+    "title": {
+      "text": "Palota ACT 2028: Fa'atusatusaga o Faiga a Vaega Faipalota",
+      "src_hash": "cca53f02030f"
+    },
+    "sub": {
+      "text": "Labor, Liberal, Greens, One Nation. O mea na faia po ua fa'atulaga e vaega ta'itasi talu ai le palota o Oketopa 2024. O fa'amatalaga uma e iai se punaoa numera; “e lei maua” o lona uiga e le o ta'uina i punaoa na faitauina. Fa'afouina mulimuli: 15 Tesema 2026.",
+      "src_hash": "09ce2ab9739e"
+    },
+    "notice": {
+      "text": "Labor o lo'o pule i le ACT talu ai le palota o 19 Oketopa 2024. O fa'amatalaga a Labor o ni fuafuaga a le malo ma fua tupe o le Pajeta; o fa'amatalaga a isi vaega o ni fuafuaga e ono suia a'o le'i o'o i le palota e sosoo ai. E le aofia tagata tutoatasi e fa. E leai se nofoa, faiga po o le resitala a One Nation i le ACT, o lea e gaʻe lona koluma, ma o le Liberal ua le'i lomia le faiga atoatoa o latou fuafuaga.",
+      "src_hash": "120580d5c259"
+    },
+    "cdLabel": {
+      "text": "Faitau aso i le aso o palota, Saturday 21 Oketopa 2028 (8:00 am AEDT)",
+      "src_hash": "558a3885fbfa"
+    },
+    "termLine": {
+      "text": "Nofoaga: 19 Oketopa 2024 i le 21 Oketopa 2028. {p}% ua pau.",
+      "src_hash": "ed0610407c7f"
+    },
+    "polled": {
+      "text": "Ua oo mai pe ua mavae le aso palota. Siaki Elections ACT mo taunuuga.",
+      "src_hash": "ca8d9e4767f7"
+    },
+    "noteB": {
+      "text": "O faamatalaga a Labor mo le Budget e sau mai le Budget at a Glance a le Treasury, lea e leai ai se aso; na tuuina atu le Budget i le 10 Iuni 2026. O finauga e uiga i tau poo aafiaga ua faaalia o le finauga a lea faapaati. Na maua naua le palota muamua a DemosAU mo ACT, mai Iulai 2026.",
+      "src_hash": "eb36795205c8"
+    },
+    "pn_lab": {
+      "text": "ACT Labor",
+      "src_hash": "2e2902a2980f"
+    },
+    "pn_lib": {
+      "text": "Canberra Liberals",
+      "src_hash": "0db56122978b"
+    },
+    "pn_grn": {
+      "text": "ACT Greens",
+      "src_hash": "dd98c8617982"
+    },
+    "pn_on": {
+      "text": "One Nation (ACT)",
+      "src_hash": "e44592024b80"
+    },
+    "pd_lab": {
+      "text": "I le pule. Chief Minister Andrew Barr",
+      "src_hash": "c582fe197635"
+    },
+    "pd_lib": {
+      "text": "Tetee. Taitai Mark Parton; sui taitai Deborah Morris",
+      "src_hash": "21e924afa19f"
+    },
+    "pd_grn": {
+      "text": "Taitai Jo Clay (talu mai 30 Iuni 2026); sui taitai Andrew Braddock",
+      "src_hash": "654c5f0bdc28"
+    },
+    "pd_on": {
+      "text": "Leai se nofoa, polokalame po o se resitala i le ACT",
+      "src_hash": "debe97a0c496"
+    },
+    "ctx": {
+      "text": "O le palota mulimuli a le ACT na faia i le 19 Oketopa 2024{1}. Elections ACT o loo fai mai o le tau o sui o loo i ai nei e iu ai i le 21 Oketopa 2028{2}.",
+      "src_hash": "6c4d668dadfe"
+    }
+  },
+  "bullets": {
+    "act.energy.lab.1": {
+      "text": "E ō i le Tala Faaiuga 2026-27 (10 Iuni 2026) le faatapulaaina o le tuatusi nama a le Sustainable Household Scheme i le $20,000 mo oloa uma mo sui auai fou mai le 1 Iulai 2026, ma faaopoopo ai pasikala uta eletise. E faaauau le Renters' Home Energy Program ma le Home Energy Support Program, e tautuaina le suia o fale vevela gasi i masini eletise reverse-cycle i aoga, ma e tautuaina le Electric Vehicle TAFE Centre of Excellence ma se Clean Energy Fund.",
+      "src_hash": "f2f6bf3e2461"
+    },
+    "act.energy.lab.2": {
+      "text": "E toe faamaonia e le Malo lona tiutetauave i le net zero i le 2045.",
+      "src_hash": "5c40cc3a42c5"
+    },
+    "act.energy.lib.1": {
+      "text": "Na faitioina e le taitai o le Canberra Liberals, Mark Parton, le fuafuaga a le Malo o le ACT mo le faaitiitia o gasi, ma fai mai e leai se mea na faia e faatatau i le tau o le suia i eletise mo aiga, pisinisi ma fale faaofiofi. Fai mai na leai se faamaoniga a le Minisita e totogiina ai aiga ma pisinisi mo na tau.",
+      "src_hash": "ffeb5e6ac39d"
+    },
+    "act.energy.lib.2": {
+      "text": "Fai mai Parton o le lipoti a le malo e uiga i tulafono mo masini i le lumana'i e faapea o le vaega lona lua o faatalanoaga o le a tupu \"i tausaga o le lumana'i\", ae leai se taimi na tuuina mai. Fai mai o le a faaauau ona mataituina e le Liberals tau ma aafiaga o le liliuina mai gasi.",
+      "src_hash": "6e4c0c26ce46"
+    },
+    "act.energy.grn.1": {
+      "text": "I le tuʻuina atu o le taitaiga ia Aperila 2026, na taua ai e Shane Rattenbury le faaitiitia o le kasa, le eletise e 100% mai punavai toe faafouina ma le faaaogaina o taavale eletise o ni manumalo a le Greens i le pulega.",
+      "src_hash": "1285735cb666"
+    },
+    "act.energy.on.1": {
+      "text": "E leai ni faiga, ni tagata tauva, po o se lesitala a One Nation i ACT, ma e leai foi se nofoa i ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.housing.lab.1": {
+      "text": "O le Tusi Tau Tupe 2026-27 e tuʻuina atu ai $770 miliona mo faiga fou ma faalautauina o fale nonofo, e aofia ai le silia ma $360 miliona mo fale nonofo lautele e 450 ni fale faaopoopo, e oʻo i fale nonofo lautele e 13,200 ia 2030 ma isi fale e 30,000 e mafai ona faia ia 2030. E le toe totogi e le tagata faatau fale muamua ma tagata totoe aveina penisione le totogi o le stamp duty.",
+      "src_hash": "2a79c53ddb4b"
+    },
+    "act.housing.lab.2": {
+      "text": "O le Tusi Tau Tupe e faaitiitia le afa o le Lease Variation Charge mo atinaʻega o le missing-middle e agavaa ai, e faamalosia ai le Pattern Book \"Canberra House\" ($1 miliona), ma e tuʻuina atu le silia ma $180 miliona mo faaleleiga o fale nonofo lautele, e aofia ai le faaaogaina o tagata a le malo e faagaoioi ai.",
+      "src_hash": "6a7c1b9193be"
+    },
+    "act.housing.lib.1": {
+      "text": "Ua fai mai le Canberra Liberals e faamaonia e le lipoti a le ACT Ombudsman \"Falling through the gaps\" le faafoliga i le pulea e le Malo Leipa o le Leipa o faletele a le aiga lautele. Ua fai mai le taitai o Mark Parton e ono mafua i tagata o faletele le faatali mo masina, ma i nisi taimi mo tausaga, mo faiga faigofie o le toeaina.",
+      "src_hash": "38db78a08f87"
+    },
+    "act.housing.lib.2": {
+      "text": "Ua valaaulia e le Canberra Liberals le Malo ina ia faashia vave uma faamatalaga a le Ombudsman ma faaitiitia le tuai o faiga toeaina. Ua fai mai le Shadow Minister for Social Housing and Homelessness Chiaka Barry o le Residential Tenancies Act e faatatau tutusa i le ACT Government ma i tagata nofosa faletele tumau.",
+      "src_hash": "6680dd25c4f6"
+    },
+    "act.housing.grn.1": {
+      "text": "Ua fai mai le Greens o le manaoga a le ACT Government o le 5% faletele a le aiga lautele i le Thoroughbred Park e laitiiti nai lo le sini 10% na latou tuuina atu, peita i le taimi lava e latou taua ai o se laasaga i le itu saa. Latou te taua foi le silia ma le 3,600 aiga o loo faatali i le lisi o faletele a le aiga lautele.",
+      "src_hash": "564af1f229d5"
+    },
+    "act.housing.on.1": {
+      "text": "E leai ni faiga, ni tagata tauva, po o se resitala a One Nation i le ACT, ma e leai foi ni nofoa i le ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.transport.lab.1": {
+      "text": "Ia Ianuari 23, 2026, na fai mai le Malo o le ala muamua mo le Light Rail Stage 2A (City to Commonwealth Park) ua uma ona tuu, ma o galuega e agai i le 2028 e tusa ai ma le taimi ua fuafua. O le Tupe e tuʻu ai tupe e faaauau ai le fausiaina o le faaopoopoga City to Woden, faaitiitia ai le tau tapulaa masina mo tamaiti a'oga maualuga, ma tuʻu ai le $25 miliona mo le alavai a Canberra-Sydney.",
+      "src_hash": "02c8c56d54d6"
+    },
+    "act.transport.lib.1": {
+      "text": "O le Canberra Liberals o loo latou fuafua ala pasi faapitoa mai City i Woden, e faamaeaina ia i le faaiuga o le 2027, nai lo le Stage 2B o le light rail. Latou te fai mai o le a latou faamaoni pea i le konekarate ua sainia mo le Stage 2A mai Alinga Street i Commonwealth Park.",
+      "src_hash": "5c89e163a37c"
+    },
+    "act.transport.lib.2": {
+      "text": "O le Canberra Liberals o loo latou fai mai e mafai ona sili atu le tau o le Stage 2B i le $5 piliona. O le Malo o le ACT e lei tuʻuina mai se tau mo le galuega, ma fai mai e le mafai ona faamaonia i le taimi o loo faagasologa ai le fuafuaga, feutagaiga konekarate, ma faatagaga.",
+      "src_hash": "d22d50ed1440"
+    },
+    "act.transport.lib.3": {
+      "text": "O le Canberra Liberals o loo latou fai mai e manaomia ni pasi fou e 500 i le sefulu tausaga o loo sosoo mai, ma o pasi eletise e mafai ona fausia i totonu o le atunuu. Taitaiʻ Elizabeth Lee o loo faamatala le faafuaseʻiga o se faapotopotoga $450 miliona e faalagolago i isi mea, ma fai mai o le a pasi atu i le faagasologa o suʻesuʻega tau a ACT Treasury.",
+      "src_hash": "943f24389458"
+    },
+    "act.transport.grn.1": {
+      "text": "I lana tali a le Budget (12 Iuni 2026), na fai mai ai le Greens o le vaega sosoʻo o le light rail ua sosoʻo i le 2029-30, o le a le oo i Woden seʻi oo lava i le vaitau lona lua o le isi vaitau, ma e leai se fuafuaga mo le Stage 3 i Belconnen. E manaʻo i latou e leai se totogi mo le faʻaaogaina o transport lautele mo tagata e iai pepa concession ma tamaiti aʻoga.",
+      "src_hash": "0a357b2b8770"
+    },
+    "act.transport.on.1": {
+      "text": "E leai ni tulafono, ni sui tauva, ma ni lesitala a One Nation i ACT, ma e leai foi se nofoa i ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.budget.lab.1": {
+      "text": "O le Budget 2026-27 (10 Iuni 2026, Treasurer Chris Steel) e fuafua ai se faʻaletonu tupe e $323.4 miliona i le 2026-27, ae faaleleia i se faʻalauteleina o tupe e $244.2 miliona i le 2028-29. E faʻaleleia ai le polokalama o infrastructure mo le faʻadeleina, faia se Restructure Fund, ma faʻatapulaʻaina tagata faigaluega fafo.",
+      "src_hash": "cdaf7d59dcd7"
+    },
+    "act.budget.lib.1": {
+      "text": "Na fai mai le Canberra Liberals latou te faia se Charter of Budget Responsibility. E manaʻomia ai e malo ona faʻaalia atoatoa le aitalafu, tau o tupe e totogi mo ai, tiute e leai ni tupe mo ai, tiute o infrastructure, ma tulaga faigata o tupe i le umi.",
+      "src_hash": "c8e9351ca7c8"
+    },
+    "act.budget.lib.2": {
+      "text": "Ua faamaoti foi e le Canberra Liberals le 50-cent mo pasese o uila pasi ma le light rail i le faiga o femalagaiga lautele a ACT. Ua fai mai Mr Parton e faasaoina e le pati ni faiga faavaivaiga i luga o le tau o le olaga, pisinisi laiti ma le faamautinoaga o tupe.",
+      "src_hash": "5d6004042b48"
+    },
+    "act.budget.grn.1": {
+      "text": "Ua fai mai le ACT Greens ua latou maua ni mea i le ACT Budget 2026-27, e aofia ai le toe faafoiina o le tupe fesoasoani mo totogi o fale, uila pasi mo taavale kāgo i le Sustainable Household Scheme, ma le faatele o le tuʻuga o tupe nasi i le Sustainable Household Scheme e oʻo i le $20k. Ua latou fai mai foi na maua e latou tupe e sili ona tumau mo le vaega o le sosaiete.",
+      "src_hash": "5ac1a7ec5421"
+    },
+    "act.budget.grn.2": {
+      "text": "Ua lagolagoina e le Greens le suiga o tupe, e aofia ai se tupe o le nofoaga puʻupuʻu e fai mai e maua ai le silisili ifo i le $6m i le 2027/8, ma le \"Big Corporations tax\". Ua fai mai latou ua faamuta e Labor le totogi o soifua maloloina o le tausaga ua mavae.",
+      "src_hash": "933d444c62ca"
+    },
+    "act.budget.grn.3": {
+      "text": "Ua fai mai le Greens ua latou popole i tupe federal mo soifua maloloina, e aofia ai mo le Thriving Kids, ma o le fuafuaga a Labor e faamautu ai le faaitiitia o fale nofoaga lautele pe a faatusatusa i le faitau aofaʻi o tagata. Ua latou fai mai foi e le o tuʻuina atu e Labor le faiga o femalagaiga lautele e manaʻomia e tagata o Canberra.",
+      "src_hash": "9ea40b581c87"
+    },
+    "act.budget.on.1": {
+      "text": "Ua leai ni faiga faavae, ni sui tauvaga po o ni enrolment a One Nation i le ACT, ma leai foi se nofoa i le ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.services.lab.1": {
+      "text": "Soifua maloloina: faafouga fou e tusa ma le $910 miliona i le faa-tausaga e fa, e aofia ai le $1.3 piliona i le faa-tausaga e fitu mo le Falemai fou o Northside (e tusa ma le $1.5 piliona i le sefulu tausaga), with main construction expected to start in 2027-28 and more than 200 new inpatient beds.",
+      "src_hash": "7f0644b0c84a"
+    },
+    "act.services.lab.2": {
+      "text": "Aoga: $253 miliona i le faa-tausaga e fa, e aofia ai le sili atu i le $46 miliona mo le Vaega 2 o le Aoga o Whitlam ma le aoga lona lua i Gungahlin, ma le preschool e leai ni totogi mo tamaiti e fa tausaga i aoga a le malo seia oo i le 2026 ma le 2027. Faafouga o faamasinoga, leoleo ma auaunaga faafuase e tutupu ai le $198.3 miliona i le faa-tausaga e fa, e aofia ai le $18.9 miliona mo tofiga fou e 24 mo le Director of Public Prosecutions.",
+      "src_hash": "d15ecb31d8c0"
+    },
+    "act.services.lib.1": {
+      "text": "Ua fautua e le Canberra Liberals se polokalame suega o le Safer Summer e foafoaina ai ni mana faaopoopo mo leoleo e siaki ai tagata i Civic, Braddon ma isi nofoaga faafiafiaga. E fautuaina foi le toe faia o se solitulafono mo le maua ma le faaaogaina o methamphetamine, auaunaga sili atu o togafitiga ma toe foiina, vaega faapitoa mo le aveesea o graffiti, ma tulafono faasaga i le feiloaiga a tagata o vaega outlaw motorcycle gangs.",
+      "src_hash": "dcb389c36b8f"
+    },
+    "act.services.lib.2": {
+      "text": "I le soifua maloloina, o lo'o fai mai le Canberra Liberals latou te tuu ni nofoaga e le faamalo ai i South Tuggeranong, West Belconnen, North Gungahlin ma le Inner South, lea latou te fuafua e tusa ma le 200,000 faiga fou o GP i le tausaga. Latou te folafola foi le 70,000 faiga tipi filifilia i le vaitau o le osofaiga, se falesa fou i le itu i matu, ma se Komisi Tupu mo le faiga soifua maloloina a le ACT.",
+      "src_hash": "524e2cef8999"
+    },
+    "act.services.grn.1": {
+      "text": "E manaʻo le Greens e toe iloiloina aitalafu tupe faʻafuaseʻi mo aoga tumau ma e tuʻuina atu i aoga lautele, ma na latou faafetai i le faaumatiaina o le tupe soifua maloloina.",
+      "src_hash": "1dea3caf9aaa"
+    },
+    "act.services.on.1": {
+      "text": "E leai ni faiga a One Nation i le ACT, leai foi ni sui tauva po o le resitala, ma leai foi ni nofoa palemene i le ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.other.lab.1": {
+      "text": "O le Pajeti e faaumatia ai le tupe faaliliu fale mo tagata e faatau muamua fale, e tuʻuina atu le $37.5 miliona mo le faalautelei o le Belconnen Basketball Stadium, ma e faatupuina ai le 25 pasene mo faalapotopotoga o faatufugaga.",
+      "src_hash": "187538bf04c7"
+    },
+    "act.other.lib.1": {
+      "text": "Ua i ai le faalavelave i le Liberal a Canberra talu ai ua tuua e tagata faigaigoa e toalua le pati i le 2026. Na folafola e Parton e \"faatasi ai le pati\" ma fai mai e alu mai le tele o faiga faavae i le faatoaga o le palota o le 2028.",
+      "src_hash": "a7166df6a6e2"
+    },
+    "act.other.grn.1": {
+      "text": "I le aso 16 Setema 2026, na faaiu ai e le Greens lana feagaiga ma le Labor, na latou faatulafonoina e le mafai ona faia se isi feagaiga a o leʻi faia le palota, ma fai mai latou te le o mafaufau e faia se malo faatasi ma le Liberal.",
+      "src_hash": "cb80a31aecd1"
+    },
+    "act.other.on.1": {
+      "text": "E leai ni faiga faavae, ni tagata tauva, ni faamaumauga, ma leai hoʻi se nofoa i le ACT mo le One Nation.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.polls.1": {
+      "text": "DemosAU (2 i le 16 Iulai 2026, 979 tagata palota): Labor 32% (34.1% i le palota o le 2024), Liberal 21% (33.5%), Greens 11% (12.2%), One Nation 14%, ma se tagata tutoʻatasi 19%. Fuafuaga o sui taʻitaʻi, lelei/le faavaeina/le leaga: Barr 33/29/38, Parton 26/48/28.",
+      "src_hash": "a1b666355f7c"
+    },
+    "act.polls.2": {
+      "text": "Nofoaga i le Fale Faitulafono e 25 nofoaga: Labor 10, Liberal 7, Greens 4, tagata tutoʻatasi 4. E toalua Liberal, Leanne Castley (3 Iuni 2026) ma Peter Cain (28 Novema 2026), ua tuua le pati ina ia nofo i fafo ai o ia. Ua tuua foi e Thomas Emerson le Independents mo le vaega Independents for Canberra i Feperuari 2025. Na suitulaga Rebecca Vassarotti ia Shane Rattenbury mo le Greens i le aso 4 Iuni 2026.",
+      "src_hash": "2c9b84cfeaa9"
+    }
+  }
+}

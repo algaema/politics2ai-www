@@ -1,0 +1,218 @@
+{
+  "strings": {
+    "title": {
+      "text": "ACT Election 2028: Perbandingan Kebijakan Partai",
+      "src_hash": "cca53f02030f"
+    },
+    "sub": {
+      "text": "Labor, Liberal, Greens, One Nation. Apa yang telah dilakukan atau diusulkan masing-masing partai sejak pemilu 19 Oktober 2024. Setiap poin memiliki sumber bernomor; “not found” berarti sumber yang dibaca tidak menyatakannya. Terakhir diperbarui 15 Des 2026.",
+      "src_hash": "09ce2ab9739e"
+    },
+    "notice": {
+      "text": "Labor telah memerintah ACT sejak pemilu 19 Oktober 2024. Entri Labor merupakan keputusan pemerintah dan langkah-langkah Anggaran; entri partai lain merupakan usulan dan dapat berubah sebelum pemilu berikutnya. Empat calon independen tidak tercakup. One Nation tidak memiliki kursi, platform, atau pendaftaran di ACT, sehingga kolomnya kosong, dan Liberal belum menerbitkan paket kebijakan lengkap.",
+      "src_hash": "120580d5c259"
+    },
+    "cdLabel": {
+      "text": "Hitung mundur menuju hari pemungutan suara, Sabtu, 21 Oktober 2028 (pukul 08.00 AEDT)",
+      "src_hash": "558a3885fbfa"
+    },
+    "termLine": {
+      "text": "Masa jabatan: 19 Oktober 2024 hingga 21 Oktober 2028. {p}% telah berlalu.",
+      "src_hash": "ed0610407c7f"
+    },
+    "polled": {
+      "text": "Hari pemungutan suara telah tiba atau telah berlalu. Periksa Elections ACT untuk hasilnya.",
+      "src_hash": "ca8d9e4767f7"
+    },
+    "noteB": {
+      "text": "Entri anggaran Labor berasal dari dokumen Budget at a Glance milik Treasury, yang tidak mencantumkan tanggal; Anggaran tersebut disampaikan pada 10 Juni 2026. Pernyataan tentang biaya atau dampak ditampilkan sebagai klaim partai tersebut. Satu-satunya jajak pendapat ACT yang ditemukan adalah jajak pendapat pertama DemosAU, dari Juli 2026.",
+      "src_hash": "eb36795205c8"
+    },
+    "pn_lab": {
+      "text": "ACT Labor",
+      "src_hash": "2e2902a2980f"
+    },
+    "pn_lib": {
+      "text": "Canberra Liberals",
+      "src_hash": "0db56122978b"
+    },
+    "pn_grn": {
+      "text": "ACT Greens",
+      "src_hash": "dd98c8617982"
+    },
+    "pn_on": {
+      "text": "One Nation (ACT)",
+      "src_hash": "e44592024b80"
+    },
+    "pd_lab": {
+      "text": "Sedang berkuasa. Kepala Menteri Andrew Barr",
+      "src_hash": "c582fe197635"
+    },
+    "pd_lib": {
+      "text": "Oposisi. Pemimpin Mark Parton; wakil Deborah Morris",
+      "src_hash": "21e924afa19f"
+    },
+    "pd_grn": {
+      "text": "Pemimpin Jo Clay (sejak 30 Juni 2026); wakil Andrew Braddock",
+      "src_hash": "654c5f0bdc28"
+    },
+    "pd_on": {
+      "text": "Tidak ada kursi, platform, atau pendaftaran di ACT",
+      "src_hash": "debe97a0c496"
+    },
+    "ctx": {
+      "text": "Pemilihan ACT terakhir diselenggarakan pada 19 Oktober 2024{1}. Elections ACT menyatakan masa jabatan anggota saat ini berakhir pada 21 Oktober 2028{2}.",
+      "src_hash": "6c4d668dadfe"
+    }
+  },
+  "bullets": {
+    "act.energy.lab.1": {
+      "text": "Anggaran 2026-27 (10 Juni 2026) menaikkan batas pinjaman Sustainable Household Scheme menjadi $20.000 untuk semua produk bagi peserta baru mulai 1 Juli 2026, dan menambahkan sepeda kargo listrik. Anggaran ini melanjutkan Renters' Home Energy Program dan Home Energy Support Program, mendanai penggantian tungku gas dengan peralatan listrik reverse-cycle di sekolah-sekolah, serta mendanai Electric Vehicle TAFE Centre of Excellence dengan Clean Energy Fund.",
+      "src_hash": "f2f6bf3e2461"
+    },
+    "act.energy.lab.2": {
+      "text": "Anggaran tersebut menegaskan kembali komitmen Pemerintah untuk mencapai net zero pada 2045.",
+      "src_hash": "5c40cc3a42c5"
+    },
+    "act.energy.lib.1": {
+      "text": "Pemimpin Canberra Liberals, Mark Parton, mengkritik perencanaan penghapusan gas Pemerintah ACT, dengan mengatakan bahwa perencanaan itu belum membahas biaya elektrifikasi bagi rumah tangga, bisnis, dan kompleks apartemen. Ia mengatakan Menteri tidak memberikan jaminan mengenai penggantian biaya tersebut kepada rumah tangga dan bisnis.",
+      "src_hash": "ffeb5e6ac39d"
+    },
+    "act.energy.lib.2": {
+      "text": "Parton mengatakan laporan pemerintah mengenai peraturan peralatan rumah tangga di masa depan menyebutkan bahwa tahap konsultasi kedua akan berlangsung \"dalam beberapa tahun mendatang\", tanpa jadwal yang diberikan. Ia mengatakan Partai Liberal akan terus mengawasi biaya dan dampak transisi dari gas.",
+      "src_hash": "6e4c0c26ce46"
+    },
+    "act.energy.grn.1": {
+      "text": "Saat mengundurkan diri sebagai pemimpin pada April 2026, Shane Rattenbury menunjuk penghapusan bertahap gas, listrik 100% terbarukan, dan adopsi kendaraan listrik sebagai capaian Greens selama berada dalam pemerintahan.",
+      "src_hash": "1285735cb666"
+    },
+    "act.energy.on.1": {
+      "text": "One Nation tidak memiliki kebijakan, kandidat, atau pendaftaran di ACT, dan tidak memiliki kursi di ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.housing.lab.1": {
+      "text": "Anggaran 2026-27 menginvestasikan $770 juta untuk inisiatif perumahan baru dan yang diperluas, termasuk lebih dari $360 juta untuk 450 unit perumahan umum tambahan, menuju 13.200 rumah perumahan umum pada 2030 dan 30.000 rumah tambahan yang dimungkinkan pada 2030. Pembeli rumah pertama dan pensiunan yang memenuhi syarat tidak lagi membayar bea balik nama.",
+      "src_hash": "2a79c53ddb4b"
+    },
+    "act.housing.lab.2": {
+      "text": "Anggaran ini memangkas separuh Lease Variation Charge untuk pembangunan missing-middle yang memenuhi syarat, mendanai \"Canberra House\" Pattern Book ($1 juta), dan menyediakan lebih dari $180 juta untuk perbaikan perumahan umum, termasuk insourcing.",
+      "src_hash": "6a7c1b9193be"
+    },
+    "act.housing.lib.1": {
+      "text": "Partai Liberal Canberra menyatakan bahwa laporan Ombudsman ACT \"Falling through the gaps\" memastikan adanya kegagalan dalam pengelolaan perbaikan perumahan publik oleh Pemerintah Partai Buruh. Pemimpin Mark Parton menyatakan bahwa para penyewa telah menunggu berbulan-bulan, bahkan terkadang bertahun-tahun, untuk perawatan dasar.",
+      "src_hash": "38db78a08f87"
+    },
+    "act.housing.lib.2": {
+      "text": "Partai Liberal Canberra mendesak Pemerintah untuk segera melaksanakan seluruh rekomendasi Ombudsman dan menuntaskan tumpukan pekerjaan perawatan. Menteri Bayangan untuk Perumahan Sosial dan Tunawisma Chiaka Barry menyatakan bahwa Undang-Undang Perjanjian Sewa Tempat Tinggal berlaku sama bagi pemilik properti swasta maupun Pemerintah ACT.",
+      "src_hash": "6680dd25c4f6"
+    },
+    "act.housing.grn.1": {
+      "text": "Partai Hijau menyatakan bahwa persyaratan Pemerintah ACT sebesar 5% perumahan publik di Thoroughbred Park berada di bawah target 10% yang mereka usulkan, meskipun mereka menyebutnya sebagai langkah ke arah yang benar. Mereka mengutip lebih dari 3.600 rumah tangga dalam daftar tunggu perumahan publik.",
+      "src_hash": "564af1f229d5"
+    },
+    "act.housing.on.1": {
+      "text": "One Nation tidak memiliki kebijakan, kandidat, maupun pendaftaran di ACT, dan tidak memiliki kursi di ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.transport.lab.1": {
+      "text": "Pada 23 Januari 2026 Pemerintah menyatakan bahwa jalur pertama untuk Light Rail Tahap 2A (City ke Commonwealth Park) telah dipasang, dengan operasi dijadwalkan sesuai rencana pada 2028. Anggaran ini mendanai kelanjutan pembangunan perpanjangan City ke Woden, memangkas batas tarif bulanan untuk mahasiswa perguruan tinggi, dan mengalokasikan $25 juta untuk rel Canberra-Sydney.",
+      "src_hash": "02c8c56d54d6"
+    },
+    "act.transport.lib.1": {
+      "text": "Partai Liberal Canberra mengusulkan jalur bus khusus dari City ke Woden, yang akan diselesaikan pada akhir 2027, sebagai pengganti light rail Tahap 2B. Mereka menyatakan tetap akan menghormati kontrak yang telah ditandatangani untuk Tahap 2A dari Alinga Street ke Commonwealth Park.",
+      "src_hash": "5c89e163a37c"
+    },
+    "act.transport.lib.2": {
+      "text": "Partai Liberal Canberra menyatakan bahwa Tahap 2B dapat menelan biaya lebih dari $5 miliar. Pemerintah ACT belum mengumumkan biaya proyek tersebut, dengan alasan bahwa biaya itu belum dapat dipastikan selama perencanaan, negosiasi kontrak, dan persetujuan masih berlangsung.",
+      "src_hash": "d22d50ed1440"
+    },
+    "act.transport.lib.3": {
+      "text": "Partai Liberal Canberra menyatakan bahwa 500 bus baru akan dibutuhkan selama dekade berikutnya, dan bus listrik dapat dirakit di dalam negeri. Pemimpin Elizabeth Lee menggambarkan kebijakan ini sebagai paket senilai $450 juta yang bergantung pada faktor lain, dan menyatakan bahwa kebijakan ini akan melalui proses penghitungan biaya oleh ACT Treasury.",
+      "src_hash": "943f24389458"
+    },
+    "act.transport.grn.1": {
+      "text": "Dalam jawaban Anggaran mereka (12 Juni 2026), Partai Hijau mengatakan tahap berikutnya dari kereta ringan ditunda hingga 2029-30, Woden baru akan tercapai jauh di dekade berikutnya, dan tidak ada perencanaan untuk Tahap 3 ke Belconnen. Mereka menginginkan transportasi umum gratis bagi pemegang kartu konsesi dan pelajar.",
+      "src_hash": "0a357b2b8770"
+    },
+    "act.transport.on.1": {
+      "text": "One Nation tidak memiliki kebijakan, kandidat, atau pendaftaran di ACT, dan tidak memiliki kursi di ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.budget.lab.1": {
+      "text": "Anggaran 2026-27 (10 Juni 2026, Bendahara Chris Steel) memperkirakan defisit sebesar $323,4 juta pada 2026-27, yang membaik menjadi surplus sebesar $244,2 juta pada 2028-29. Anggaran ini menyesuaikan program infrastruktur untuk keberlanjutan, membentuk Dana Restrukturisasi, dan membatasi kontraktor eksternal.",
+      "src_hash": "cdaf7d59dcd7"
+    },
+    "act.budget.lib.1": {
+      "text": "Partai Liberal Canberra mengatakan mereka akan memperkenalkan Piagam Tanggung Jawab Anggaran. Piagam tersebut akan mewajibkan pemerintah mengungkapkan sepenuhnya utang, biaya bunga, komitmen tanpa pendanaan, kewajiban infrastruktur, dan risiko fiskal jangka panjang.",
+      "src_hash": "c8e9351ca7c8"
+    },
+    "act.budget.lib.2": {
+      "text": "Partai Liberal Canberra juga telah berkomitmen pada tarif bus dan kereta ringan sebesar 50 sen di seluruh jaringan transportasi umum ACT. Tuan Parton mengatakan partai tersebut akan merilis kebijakan lebih lanjut mengenai biaya hidup, usaha kecil, dan disiplin keuangan.",
+      "src_hash": "5d6004042b48"
+    },
+    "act.budget.grn.1": {
+      "text": "Partai Hijau ACT mengatakan mereka berhasil mengamankan sejumlah poin dalam APBD ACT 2026-27, termasuk kembalinya dana bantuan sewa, sepeda kargo listrik dalam Skema Rumah Tangga Berkelanjutan, dan batas pinjaman Skema Rumah Tangga Berkelanjutan yang lebih tinggi, hingga $20 ribu. Mereka juga mengatakan telah mengamankan pendanaan yang lebih stabil untuk sektor komunitas.",
+      "src_hash": "5ac1a7ec5421"
+    },
+    "act.budget.grn.2": {
+      "text": "Partai Hijau mendukung reformasi pajak, dengan menyebut pungutan akomodasi jangka pendek yang menurut mereka akan menghasilkan lebih dari $6 juta pada 2027/8, serta \"pajak Korporasi Besar\". Mereka mengatakan Partai Buruh telah membatalkan pungutan kesehatan tahun lalu.",
+      "src_hash": "933d444c62ca"
+    },
+    "act.budget.grn.3": {
+      "text": "Partai Hijau mengatakan mereka khawatir tentang pendanaan kesehatan federal jangka panjang, termasuk untuk Thriving Kids, dan bahwa rencana Partai Buruh mengunci penurunan perumahan publik relatif terhadap jumlah penduduk. Mereka juga mengatakan Partai Buruh tidak menghadirkan jaringan transportasi umum yang dibutuhkan warga Canberra.",
+      "src_hash": "9ea40b581c87"
+    },
+    "act.budget.on.1": {
+      "text": "One Nation tidak memiliki kebijakan, kandidat, atau pendaftaran ACT, dan tidak memiliki kursi ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.services.lab.1": {
+      "text": "Kesehatan: inisiatif baru senilai lebih dari $910 juta selama empat tahun, termasuk $1,3 miliar selama tujuh tahun untuk Rumah Sakit Northside yang baru (sekitar $1,5 miliar selama satu dekade), dengan pembangunan utama diharapkan dimulai pada 2027-28 dan lebih dari 200 tempat tidur rawat inap baru.",
+      "src_hash": "7f0644b0c84a"
+    },
+    "act.services.lab.2": {
+      "text": "Pendidikan: $253 juta selama empat tahun, termasuk lebih dari $46 juta untuk Tahap 2 Whitlam School dan kampus kedua di Gungahlin, serta prasekolah gratis untuk anak empat tahun di sekolah negeri hingga 2026 dan 2027. Inisiatif peradilan, kepolisian, dan layanan darurat berjumlah total $198,3 juta selama empat tahun, termasuk $18,9 juta untuk 24 posisi baru Direktur Penuntutan Umum.",
+      "src_hash": "d15ecb31d8c0"
+    },
+    "act.services.lib.1": {
+      "text": "Partai Liberal Canberra mengusulkan proyek percontohan Safer Summer yang memberi polisi kewenangan tambahan untuk penggeledahan (wanding) di Civic, Braddon, dan kawasan hiburan lainnya. Mereka juga mengusulkan pengkriminalisasian kembali kepemilikan dan penggunaan metamfetamin, layanan pengobatan dan rehabilitasi yang lebih banyak, tim khusus penghapusan grafiti, dan undang-undang anti-persekongkolan (consorting) yang menargetkan geng motor outlaw.",
+      "src_hash": "dcb389c36b8f"
+    },
+    "act.services.lib.2": {
+      "text": "Dalam bidang kesehatan, Partai Liberal Canberra menyatakan akan menyediakan pusat layanan tanpa janji temu di South Tuggeranong, West Belconnen, North Gungahlin, dan Inner South, yang menurut perkiraan mereka dapat memberikan sekitar 200.000 janji temu dokter umum tambahan per tahun. Mereka juga berkomitmen untuk 70.000 operasi elektif dalam periode berikutnya, sebuah rumah sakit baru di northside, serta Komisi Kerajaan (Royal Commission) untuk sistem kesehatan ACT.",
+      "src_hash": "524e2cef8999"
+    },
+    "act.services.grn.1": {
+      "text": "Partai Hijau ingin keringanan pajak untuk sekolah swasta ditinjau dan dialihkan ke sekolah negeri, serta menyambut baik penghapusan pungutan kesehatan.",
+      "src_hash": "1dea3caf9aaa"
+    },
+    "act.services.on.1": {
+      "text": "One Nation tidak memiliki kebijakan, kandidat, ataupun pendaftaran di ACT, dan tidak memiliki kursi di ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.other.lab.1": {
+      "text": "Anggaran ini menghapus bea materai (stamp duty) bagi pembeli rumah pertama, menyediakan $37,5 juta untuk perluasan Belconnen Basketball Stadium, dan mendanai kenaikan 25 persen bagi organisasi seni.",
+      "src_hash": "187538bf04c7"
+    },
+    "act.other.lib.1": {
+      "text": "Partai Liberal Canberra sedang bergejolak setelah dua anggota MLA keluar dari partai pada 2026. Parton berjanji untuk \"menyatukan partai\" dan mengatakan paket kebijakan lengkap akan disampaikan sebelum pemilu 2028.",
+      "src_hash": "a7166df6a6e2"
+    },
+    "act.other.grn.1": {
+      "text": "Pada 16 September 2026, Partai Hijau mengakhiri kesepakatannya dengan Partai Buruh, menolak kesepakatan baru sebelum pemilu, dan menyatakan tidak sedang mempertimbangkan pembentukan pemerintahan bersama Partai Liberal.",
+      "src_hash": "cb80a31aecd1"
+    },
+    "act.other.on.1": {
+      "text": "One Nation tidak memiliki kebijakan, kandidat, atau pendaftaran di ACT, serta tidak memiliki kursi di ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.polls.1": {
+      "text": "DemosAU (2 hingga 16 Juli 2026, 979 pemilih): Partai Buruh 32% (34,1% pada pemilu 2024), Partai Liberal 21% (33,5%), Partai Hijau 11% (12,2%), One Nation 14%, independen generik 19%. Peringkat pemimpin pilihan, positif/netral/negatif: Barr 33/29/38, Parton 26/48/28.",
+      "src_hash": "a1b666355f7c"
+    },
+    "act.polls.2": {
+      "text": "Kursi di Majelis Legislatif yang beranggotakan 25 kursi: Partai Buruh 10, Partai Liberal 7, Partai Hijau 4, dan independen 4. Dua politisi Liberal, Leanne Castley (3 Juni 2026) dan Peter Cain (28 November 2026), telah keluar dari partai dan duduk di luar partai, sedangkan Thomas Emerson keluar dari kelompok Independents for Canberra pada Februari 2025. Rebecca Vassarotti menggantikan Shane Rattenbury untuk Partai Hijau pada 4 Juni 2026.",
+      "src_hash": "2c9b84cfeaa9"
+    }
+  }
+}

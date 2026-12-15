@@ -1,0 +1,218 @@
+{
+  "strings": {
+    "title": {
+      "text": "Bầu cử ACT 2028: So sánh chính sách của các đảng",
+      "src_hash": "cca53f02030f"
+    },
+    "sub": {
+      "text": "Công Đảng, Đảng Tự do, Đảng Xanh, One Nation. Những gì mỗi đảng đã thực hiện hoặc đề xuất kể từ cuộc bầu cử tháng 10 năm 2024. Mỗi điểm đều có nguồn được đánh số; “không tìm thấy” nghĩa là các nguồn đã đọc không nêu nội dung đó. Cập nhật lần cuối ngày 15 tháng 12 năm 2026.",
+      "src_hash": "09ce2ab9739e"
+    },
+    "notice": {
+      "text": "Công Đảng đã cầm quyền ACT kể từ cuộc bầu cử ngày 19 tháng 10 năm 2024. Các mục của Công Đảng là quyết định của chính phủ và các biện pháp trong Ngân sách; các mục của các đảng khác là đề xuất và có thể thay đổi trước cuộc bầu cử tiếp theo. Bốn đại biểu độc lập không được đề cập. One Nation không có ghế, cương lĩnh hay đăng ký tại ACT, nên cột của đảng này để trống, và Đảng Tự do chưa công bố đầy đủ bộ chính sách.",
+      "src_hash": "120580d5c259"
+    },
+    "cdLabel": {
+      "text": "Thời gian đếm ngược đến ngày bỏ phiếu, Thứ Bảy 21 tháng 10 năm 2028 (8:00 sáng AEDT)",
+      "src_hash": "558a3885fbfa"
+    },
+    "termLine": {
+      "text": "Nhiệm kỳ: từ ngày 19 tháng 10 năm 2024 đến ngày 21 tháng 10 năm 2028. Đã trôi qua {p}%.",
+      "src_hash": "ed0610407c7f"
+    },
+    "polled": {
+      "text": "Ngày bầu cử đã đến hoặc đã qua. Hãy kiểm tra kết quả tại Elections ACT.",
+      "src_hash": "ca8d9e4767f7"
+    },
+    "noteB": {
+      "text": "Các mục về ngân sách của Labor lấy từ tài liệu Budget at a Glance của Treasury, tài liệu này không ghi ngày tháng; ngân sách được công bố ngày 10 tháng 6 năm 2026. Các tuyên bố về chi phí hoặc tác động được hiển thị như là tuyên bố của đảng đó. Cuộc thăm dò ý kiến ACT duy nhất được tìm thấy là cuộc đầu tiên của DemosAU, từ tháng 7 năm 2026.",
+      "src_hash": "eb36795205c8"
+    },
+    "pn_lab": {
+      "text": "ACT Labor",
+      "src_hash": "2e2902a2980f"
+    },
+    "pn_lib": {
+      "text": "Canberra Liberals",
+      "src_hash": "0db56122978b"
+    },
+    "pn_grn": {
+      "text": "ACT Greens",
+      "src_hash": "dd98c8617982"
+    },
+    "pn_on": {
+      "text": "One Nation (ACT)",
+      "src_hash": "e44592024b80"
+    },
+    "pd_lab": {
+      "text": "Đang cầm quyền. Thủ hiến Andrew Barr",
+      "src_hash": "c582fe197635"
+    },
+    "pd_lib": {
+      "text": "Phe đối lập. Lãnh đạo Mark Parton; phó lãnh đạo Deborah Morris",
+      "src_hash": "21e924afa19f"
+    },
+    "pd_grn": {
+      "text": "Lãnh đạo Jo Clay (từ ngày 30 tháng 6 năm 2026); phó lãnh đạo Andrew Braddock",
+      "src_hash": "654c5f0bdc28"
+    },
+    "pd_on": {
+      "text": "Không có ghế, cương lĩnh hay đăng ký tại ACT",
+      "src_hash": "debe97a0c496"
+    },
+    "ctx": {
+      "text": "Cuộc bầu cử ACT gần nhất được tổ chức vào ngày 19 tháng 10 năm 2024{1}. Elections ACT cho biết nhiệm kỳ của các thành viên hiện tại kết thúc vào ngày 21 tháng 10 năm 2028{2}.",
+      "src_hash": "6c4d668dadfe"
+    }
+  },
+  "bullets": {
+    "act.energy.lab.1": {
+      "text": "Ngân sách 2026-27 (ngày 10 tháng 6 năm 2026) nâng mức vay tối đa của Chương trình Hộ gia đình bền vững lên 20.000 đô la Mỹ đối với tất cả sản phẩm cho người tham gia mới từ ngày 1 tháng 7 năm 2026, đồng thời bổ sung xe đạp chở hàng điện. Ngân sách tiếp tục Chương trình Năng lượng gia đình cho người thuê nhà và Chương trình Hỗ trợ năng lượng gia đình, tài trợ việc thay thế lò sưởi khí đốt bằng thiết bị bơm nhiệt đảo chiều chạy điện tại các trường học, và tài trợ một Trung tâm Xuất sắc về xe điện thuộc TAFE cùng với Quỹ Năng lượng sạch.",
+      "src_hash": "f2f6bf3e2461"
+    },
+    "act.energy.lab.2": {
+      "text": "Ngân sách tái khẳng định cam kết của Chính phủ về mục tiêu phát thải ròng bằng 0 vào năm 2045.",
+      "src_hash": "5c40cc3a42c5"
+    },
+    "act.energy.lib.1": {
+      "text": "Lãnh đạo Đảng Tự do Canberra Mark Parton chỉ trích kế hoạch loại bỏ khí đốt của Chính phủ ACT, cho rằng kế hoạch chưa giải quyết chi phí chuyển sang điện khí hóa đối với hộ gia đình, doanh nghiệp và các khu chung cư. Ông nói Bộ trưởng không đưa ra cam kết nào về việc bồi hoàn cho hộ gia đình và doanh nghiệp các chi phí đó.",
+      "src_hash": "ffeb5e6ac39d"
+    },
+    "act.energy.lib.2": {
+      "text": "Parton cho biết báo cáo của chính phủ về các quy định thiết bị gia dụng trong tương lai nói rằng giai đoạn tham vấn thứ hai sẽ diễn ra \"trong những năm tới\", nhưng không nêu lộ trình cụ thể. Ông nói Đảng Tự do sẽ tiếp tục giám sát chi phí và tác động của quá trình chuyển đổi khỏi khí đốt.",
+      "src_hash": "6e4c0c26ce46"
+    },
+    "act.energy.grn.1": {
+      "text": "Khi từ chức lãnh đạo vào tháng 4 năm 2026, Shane Rattenbury nêu việc loại bỏ khí đốt, điện 100% tái tạo và việc áp dụng xe điện là những thành tựu của Đảng Xanh khi tham gia chính quyền.",
+      "src_hash": "1285735cb666"
+    },
+    "act.energy.on.1": {
+      "text": "One Nation không có chính sách, ứng cử viên hay đăng ký nào tại ACT, và không có ghế nào ở ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.housing.lab.1": {
+      "text": "Ngân sách 2026-27 đầu tư 770 triệu đô la vào các sáng kiến nhà ở mới và mở rộng, bao gồm hơn 360 triệu đô la cho 450 căn nhà ở công cộng bổ sung, hướng tới 13.200 căn nhà ở công cộng vào năm 2030 và 30.000 căn nhà bổ sung được tạo điều kiện đến năm 2030. Người mua nhà lần đầu và người hưu trí đủ điều kiện không còn phải đóng thuế trước bạ.",
+      "src_hash": "2a79c53ddb4b"
+    },
+    "act.housing.lab.2": {
+      "text": "Ngân sách giảm một nửa Khoản phí điều chỉnh quy hoạch cho các dự án phát triển \"missing-middle\" đủ điều kiện, tài trợ cho sổ mẫu thiết kế \"Canberra House\" (1 triệu đô la), và dành hơn 180 triệu đô la để sửa chữa nhà ở công cộng, bao gồm việc tự thực hiện bằng nhân lực của chính phủ.",
+      "src_hash": "6a7c1b9193be"
+    },
+    "act.housing.lib.1": {
+      "text": "Đảng Tự do Canberra cho rằng báo cáo \"Falling through the gaps\" của Thanh tra ACT xác nhận những thất bại trong cách Chính phủ Lao động quản lý việc sửa chữa nhà ở công cộng. Lãnh đạo Mark Parton nói người thuê nhà đã phải chờ hàng tháng, có khi hàng năm, để được sửa chữa bảo trì cơ bản.",
+      "src_hash": "38db78a08f87"
+    },
+    "act.housing.lib.2": {
+      "text": "Đảng Tự do Canberra kêu gọi Chính phủ ngay lập tức thực hiện tất cả khuyến nghị của Thanh tra và xóa bỏ tình trạng tồn đọng công việc bảo trì. Bộ trưởng bóng tối phụ trách Nhà ở xã hội và Tình trạng vô gia cư Chiaka Barry nói Đạo luật Thuê nhà ở (Residential Tenancies Act) áp dụng như nhau cho chủ nhà tư nhân và Chính phủ ACT.",
+      "src_hash": "6680dd25c4f6"
+    },
+    "act.housing.grn.1": {
+      "text": "Đảng Xanh nói yêu cầu của Chính phủ ACT về tỷ lệ 5% nhà ở công cộng tại Thoroughbred Park thấp hơn mục tiêu 10% mà họ đề xuất, dù họ gọi đây là một bước đi đúng hướng. Họ dẫn chứng có hơn 3.600 hộ gia đình trong danh sách chờ nhà ở công cộng.",
+      "src_hash": "564af1f229d5"
+    },
+    "act.housing.on.1": {
+      "text": "One Nation không có chính sách, ứng viên hay đăng ký tại ACT, và không có ghế nào tại ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.transport.lab.1": {
+      "text": "Vào ngày 23 tháng 1 năm 2026, Chính phủ cho biết đường ray đầu tiên của Giai đoạn 2A Tuyến Xe điện Nhẹ (từ Trung tâm thành phố đến Công viên Commonwealth) đã được lắp đặt, với việc vận hành đúng tiến độ vào năm 2028. Ngân sách tài trợ cho việc tiếp tục triển khai phần mở rộng từ Thành phố đến Woden, cắt giảm mức trần vé tháng dành cho sinh viên đại học, và dành 25 triệu đô la cho tuyến đường sắt Canberra–Sydney.",
+      "src_hash": "02c8c56d54d6"
+    },
+    "act.transport.lib.1": {
+      "text": "Đảng Tự do Canberra đề xuất làm làn xe buýt chuyên dụng từ Thành phố đến Woden, hoàn thành vào cuối năm 2027, thay vì Giai đoạn 2B của tuyến xe điện nhẹ. Đảng này cho biết vẫn sẽ tôn trọng hợp đồng đã ký cho Giai đoạn 2A từ phố Alinga đến Công viên Commonwealth.",
+      "src_hash": "5c89e163a37c"
+    },
+    "act.transport.lib.2": {
+      "text": "Đảng Tự do Canberra cho biết Giai đoạn 2B có thể tốn hơn 5 tỷ đô la. Chính phủ ACT chưa công bố chi phí cho dự án, và cho rằng không thể xác nhận con số này trong khi việc lập kế hoạch, đàm phán hợp đồng và phê duyệt vẫn đang diễn ra.",
+      "src_hash": "d22d50ed1440"
+    },
+    "act.transport.lib.3": {
+      "text": "Đảng Tự do Canberra cho biết sẽ cần 500 xe buýt mới trong thập kỷ tới, và xe buýt điện có thể được lắp ráp tại địa phương. Lãnh đạo Elizabeth Lee mô tả chính sách này là gói trị giá 450 triệu đô la phụ thuộc vào các yếu tố khác, và cho biết chính sách sẽ được đưa qua quy trình thẩm định chi phí của Kho bạc ACT.",
+      "src_hash": "943f24389458"
+    },
+    "act.transport.grn.1": {
+      "text": "Trong phản hồi về Ngân sách (12/6/2026), Đảng Xanh cho biết giai đoạn tiếp theo của tàu điện nhẹ bị lùi đến 2029-30, tuyến đến Woden sẽ không đạt tới cho đến tận sâu trong thập niên tới, và không có kế hoạch nào cho Giai đoạn 3 đến Belconnen. Đảng này muốn miễn phí giao thông công cộng cho người giữ thẻ ưu đãi và sinh viên.",
+      "src_hash": "0a357b2b8770"
+    },
+    "act.transport.on.1": {
+      "text": "One Nation không có chính sách, ứng viên hay đăng ký nào tại ACT, và không có ghế nào tại ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.budget.lab.1": {
+      "text": "Ngân sách 2026-27 (10/6/2026, Bộ trưởng Ngân khố Chris Steel) ước tính thâm hụt 323,4 triệu đô la trong 2026-27, cải thiện thành thặng dư 244,2 triệu đô la vào 2028-29. Ngân sách điều chỉnh chương trình hạ tầng theo tiêu chí bền vững, lập Quỹ Tái cơ cấu và hạn chế việc sử dụng nhà thầu bên ngoài.",
+      "src_hash": "cdaf7d59dcd7"
+    },
+    "act.budget.lib.1": {
+      "text": "Đảng Tự do Canberra cho biết họ sẽ đưa ra Hiến chương Trách nhiệm Ngân sách. Hiến chương này sẽ yêu cầu chính phủ công khai đầy đủ nợ, chi phí lãi vay, các cam kết chưa có nguồn tài trợ, các khoản nợ hạ tầng và rủi ro tài khóa dài hạn.",
+      "src_hash": "c8e9351ca7c8"
+    },
+    "act.budget.lib.2": {
+      "text": "Đảng Tự do Canberra cũng cam kết vé xe buýt và xe điện nhẹ 50 xu trên toàn mạng lưới giao thông công cộng ACT. Ông Parton cho biết đảng sẽ công bố thêm các chính sách về chi phí sinh hoạt, doanh nghiệp nhỏ và kỷ luật tài chính.",
+      "src_hash": "5d6004042b48"
+    },
+    "act.budget.grn.1": {
+      "text": "Đảng Xanh ACT cho biết họ đã đạt được một số hạng mục trong Ngân sách ACT 2026-27, bao gồm việc khôi phục quỹ hỗ trợ tiền thuê nhà, xe đạp chở hàng điện trong Chương trình Hộ gia đình Bền vững, và nâng giới hạn vay của Chương trình Hộ gia đình Bền vững lên tới 20 nghìn đô la. Họ cũng cho biết đã đảm bảo nguồn tài trợ ổn định hơn cho khu vực cộng đồng.",
+      "src_hash": "5ac1a7ec5421"
+    },
+    "act.budget.grn.2": {
+      "text": "Đảng Xanh ủng hộ cải cách thuế, nêu rõ khoản thuế đối với lưu trú ngắn hạn mà họ cho rằng sẽ thu được hơn 6 triệu đô la trong năm 2027/8, và \"thuế đối với các tập đoàn lớn\". Họ nói Công Đảng đã hủy bỏ khoản thuế y tế của năm ngoái.",
+      "src_hash": "933d444c62ca"
+    },
+    "act.budget.grn.3": {
+      "text": "Đảng Xanh cho biết họ lo ngại về nguồn tài trợ y tế dài hạn của liên bang, bao gồm cho chương trình Thriving Kids, và cho rằng kế hoạch của Công Đảng cố định mức suy giảm nhà ở công so với dân số. Họ cũng nói Công Đảng chưa xây dựng mạng lưới giao thông công cộng mà người dân Canberra cần.",
+      "src_hash": "9ea40b581c87"
+    },
+    "act.budget.on.1": {
+      "text": "One Nation không có chính sách, ứng cử viên hay đăng ký nào tại ACT, và không có ghế nào tại ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.services.lab.1": {
+      "text": "Y tế: các sáng kiến mới trị giá hơn 910 triệu đô la trong bốn năm, bao gồm 1,3 tỷ đô la trong bảy năm cho Bệnh viện Northside mới (khoảng 1,5 tỷ đô la trong một thập kỷ), với việc thi công chính dự kiến bắt đầu vào năm 2027-28 và hơn 200 giường bệnh nội trú mới.",
+      "src_hash": "7f0644b0c84a"
+    },
+    "act.services.lab.2": {
+      "text": "Giáo dục: 253 triệu đô la trong bốn năm, bao gồm hơn 46 triệu đô la cho Giai đoạn 2 của Trường Whitlam và một trường cao đẳng thứ hai ở Gungahlin, cùng chương trình mẫu giáo bốn tuổi miễn phí tại các trường công lập qua năm 2026 và 2027. Các sáng kiến về tư pháp, cảnh sát và dịch vụ khẩn cấp tổng cộng 198,3 triệu đô la trong bốn năm, bao gồm 18,9 triệu đô la cho 24 vị trí Giám đốc Công tố mới.",
+      "src_hash": "d15ecb31d8c0"
+    },
+    "act.services.lib.1": {
+      "text": "Đảng Canberra Liberals đề xuất thí điểm Safer Summer, cho cảnh sát thêm quyền khám xét bằng máy dò (wanding) tại Civic, Braddon và các khu giải trí khác. Đảng này cũng đề xuất tái hình sự hóa việc tàng trữ và sử dụng methamphetamine, tăng cường dịch vụ điều trị và phục hồi, lập các đội chuyên xóa graffiti, và ban hành luật chống tụ tập (anti-consorting) nhắm vào các băng nhóm mô tô ngoài vòng pháp luật.",
+      "src_hash": "dcb389c36b8f"
+    },
+    "act.services.lib.2": {
+      "text": "Về y tế, Đảng Tự do Canberra cam kết sẽ lập các trung tâm khám không cần hẹn trước ở South Tuggeranong, West Belconnen, North Gungahlin và Inner South; theo ước tính của đảng, các trung tâm này sẽ tạo thêm khoảng 200.000 lượt khám bác sĩ đa khoa mỗi năm. Đảng cũng cam kết thực hiện 70.000 ca phẫu thuật tự chọn trong nhiệm kỳ tới, xây dựng một bệnh viện mới ở khu vực northside và thành lập một Ủy ban Điều tra Hoàng gia đối với hệ thống y tế ACT.",
+      "src_hash": "524e2cef8999"
+    },
+    "act.services.grn.1": {
+      "text": "Đảng Xanh muốn xem xét lại các ưu đãi thuế dành cho trường tư thục và chuyển hướng các khoản ưu đãi này sang trường công lập, đồng thời hoan nghênh việc bãi bỏ khoản thu y tế.",
+      "src_hash": "1dea3caf9aaa"
+    },
+    "act.services.on.1": {
+      "text": "One Nation không có chính sách, ứng cử viên hay đăng ký tại ACT, và không có ghế nào tại ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.other.lab.1": {
+      "text": "Ngân sách bãi bỏ thuế trước bạ (stamp duty) đối với người mua nhà lần đầu, cấp 37,5 triệu đô la cho việc mở rộng Sân vận động Bóng rổ Belconnen, và tài trợ mức tăng 25% cho các tổ chức nghệ thuật.",
+      "src_hash": "187538bf04c7"
+    },
+    "act.other.lib.1": {
+      "text": "Đảng Tự do Canberra đang rơi vào khủng hoảng sau khi hai thành viên Quốc hội lãnh thổ rời đảng vào năm 2026. Parton cam kết \"thống nhất đảng\" và cho biết một bộ chính sách đầy đủ sẽ được công bố trước cuộc bầu cử năm 2028.",
+      "src_hash": "a7166df6a6e2"
+    },
+    "act.other.grn.1": {
+      "text": "Vào ngày 16 tháng 9 năm 2026, Đảng Xanh chấm dứt thỏa thuận với Đảng Lao động, loại trừ khả năng ký thỏa thuận mới trước cuộc bầu cử và cho biết họ không xem xét việc thành lập chính phủ cùng Đảng Tự do.",
+      "src_hash": "cb80a31aecd1"
+    },
+    "act.other.on.1": {
+      "text": "One Nation không có chính sách, ứng viên hay đăng ký nào tại ACT, cũng không có ghế nào tại ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.polls.1": {
+      "text": "DemosAU (từ ngày 2 đến 16 tháng 7 năm 2026, 979 cử tri): Lao động 32% (34,1% tại cuộc bầu cử năm 2024), Tự do 21% (33,5%), Đảng Xanh 11% (12,2%), One Nation 14%, ứng viên độc lập chung 19%. Đánh giá về lãnh đạo được ưa thích, tích cực/trung lập/tiêu cực: Barr 33/29/38, Parton 26/48/28.",
+      "src_hash": "a1b666355f7c"
+    },
+    "act.polls.2": {
+      "text": "Số ghế trong Hội đồng Lập pháp 25 ghế: Lao động 10, Tự do 7, Xanh lá 4, độc lập 4. Hai nghị sĩ Tự do, Leanne Castley (ngày 3 tháng 6 năm 2026) và Peter Cain (ngày 28 tháng 11 năm 2026), đã rời đảng để ngồi ngoài đảng; còn Thomas Emerson đã rời nhóm Độc lập để gia nhập nhóm Độc lập vì Canberra vào tháng 2 năm 2025. Rebecca Vassarotti đã thay Shane Rattenbury cho Đảng Xanh lá vào ngày 4 tháng 6 năm 2026.",
+      "src_hash": "2c9b84cfeaa9"
+    }
+  }
+}

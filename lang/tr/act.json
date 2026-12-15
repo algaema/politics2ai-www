@@ -1,0 +1,218 @@
+{
+  "strings": {
+    "title": {
+      "text": "ACT Seçimi 2028: Parti Politikaları Karşılaştırması",
+      "src_hash": "cca53f02030f"
+    },
+    "sub": {
+      "text": "Labor, Liberal, Greens, One Nation. Her partinin Ekim 2024 seçiminden bu yana yaptığı veya önerdiği işler. Her madde numaralı bir kaynağa dayanır; “bulunamadı”, okunan kaynakların bunu belirtmediği anlamına gelir. Son güncelleme: 15 Ara 2026.",
+      "src_hash": "09ce2ab9739e"
+    },
+    "notice": {
+      "text": "Labor, 19 Ekim 2024 seçiminden bu yana ACT'yi yönetiyor. Labor'ın maddeleri hükümet kararları ve Bütçe önlemleridir; diğer partilerin maddeleri önerilerdir ve bir sonraki seçimden önce değişebilir. Dört bağımsız aday kapsam dışıdır. One Nation'ın ACT'de bir koltuğu, platformu veya kaydı olmadığı için sütunu boştur ve Liberaller henüz tam bir politika paketi yayımlamamıştır.",
+      "src_hash": "120580d5c259"
+    },
+    "cdLabel": {
+      "text": "Seçim gününe geri sayım, Cumartesi 21 Ekim 2028 (08:00 AEDT)",
+      "src_hash": "558a3885fbfa"
+    },
+    "termLine": {
+      "text": "Dönem: 19 Ekim 2024 – 21 Ekim 2028. Sürenin {p}%'i geçti.",
+      "src_hash": "ed0610407c7f"
+    },
+    "polled": {
+      "text": "Seçim günü geldi veya geçti. Sonuçlar için Elections ACT'yi kontrol edin.",
+      "src_hash": "ca8d9e4767f7"
+    },
+    "noteB": {
+      "text": "Labor'ın Bütçe maddeleri, tarih göstermeyen Hazine'nin Budget at a Glance belgesinden alınmıştır; bütçe 10 Haziran 2026'da sunuldu. Maliyet veya etkilere ilişkin ifadeler, ilgili partinin iddiası olarak gösterilmektedir. Bulunan tek ACT anketi, Temmuz 2026'dan DemosAU'nun ilk anketidir.",
+      "src_hash": "eb36795205c8"
+    },
+    "pn_lab": {
+      "text": "ACT Labor",
+      "src_hash": "2e2902a2980f"
+    },
+    "pn_lib": {
+      "text": "Canberra Liberals",
+      "src_hash": "0db56122978b"
+    },
+    "pn_grn": {
+      "text": "ACT Yeşiller Partisi",
+      "src_hash": "dd98c8617982"
+    },
+    "pn_on": {
+      "text": "One Nation (ACT)",
+      "src_hash": "e44592024b80"
+    },
+    "pd_lab": {
+      "text": "İktidarda. Başbakan (Chief Minister) Andrew Barr",
+      "src_hash": "c582fe197635"
+    },
+    "pd_lib": {
+      "text": "Muhalefet. Lider Mark Parton; yardımcısı Deborah Morris",
+      "src_hash": "21e924afa19f"
+    },
+    "pd_grn": {
+      "text": "Lider Jo Clay (30 Haziran 2026'dan beri); yardımcısı Andrew Braddock",
+      "src_hash": "654c5f0bdc28"
+    },
+    "pd_on": {
+      "text": "ACT'de koltuk, platform veya kayıt yok",
+      "src_hash": "debe97a0c496"
+    },
+    "ctx": {
+      "text": "Son ACT seçimi 19 Ekim 2024{1} tarihinde yapıldı. Elections ACT, mevcut üyelerin görev süresinin 21 Ekim 2028{2} tarihinde sona ereceğini belirtiyor.",
+      "src_hash": "6c4d668dadfe"
+    }
+  },
+  "bullets": {
+    "act.energy.lab.1": {
+      "text": "2026-27 bütçesi (10 Haziran 2026), Sürdürülebilir Hanehalkı Programı'nın tüm ürünler için kredi tavanını 1 Temmuz 2026'dan itibaren yeni katılımcılar için 20.000 dolara çıkarıyor ve elektrikli kargo bisikletlerini ekliyor. Kiracıların Ev Enerjisi Programı ile Ev Enerjisi Destek Programı'nı sürdürüyor; okullarda gaz fırınlarının elektrikli tersine çevrilebilir ısıtma cihazlarıyla değiştirilmesini finanse ediyor ve Temiz Enerji Fonu ile bir Elektrikli Araç TAFE Mükemmeliyet Merkezi'ni finanse ediyor.",
+      "src_hash": "f2f6bf3e2461"
+    },
+    "act.energy.lab.2": {
+      "text": "Bütçe, Hükümetin 2045 yılına kadar net sıfır emisyon hedefine olan bağlılığını yeniden teyit ediyor.",
+      "src_hash": "5c40cc3a42c5"
+    },
+    "act.energy.lib.1": {
+      "text": "Canberra Liberalleri lideri Mark Parton, ACT Hükümetinin gazdan çıkış planlamasını eleştirerek, hanehalkları, işletmeler ve apartman kompleksleri için elektrifikasyonun maliyetini ele almadığını söyledi. Parton, Bakanın bu maliyetler için hanehalklarına ve işletmelere geri ödeme konusunda hiçbir güvence vermediğini belirtti.",
+      "src_hash": "ffeb5e6ac39d"
+    },
+    "act.energy.lib.2": {
+      "text": "Parton, hükümetin gelecekteki cihaz düzenlemelerine ilişkin raporunun, danışmanlığın ikinci bir aşamasının \"önümüzdeki yıllarda\" gerçekleşeceğini söylediğini, ancak bunun için bir zaman çizelgesi verilmediğini belirtiyor. Liberallerin gazdan geçiş sürecinin maliyetlerini ve etkilerini incelemeyi sürdüreceğini söylüyor.",
+      "src_hash": "6e4c0c26ce46"
+    },
+    "act.energy.grn.1": {
+      "text": "Shane Rattenbury, Nisan 2026'da liderlikten çekilirken, Yeşillerin hükümetteki başarıları olarak gaz kullanımından çıkışı, yüzde 100 yenilenebilir elektriği ve elektrikli araç benimsenmesini gösterdi.",
+      "src_hash": "1285735cb666"
+    },
+    "act.energy.on.1": {
+      "text": "One Nation'ın ACT'de politikası, adayı ya da kaydı yoktur ve ACT'de bir koltuğu da yoktur.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.housing.lab.1": {
+      "text": "2026-27 Bütçesi, yeni ve genişletilmiş konut girişimlerine 770 milyon dolar yatırıyor; bunlar arasında 450 ek kamu konutu birimi için 360 milyon doların üzerindeki tutar yer alıyor ve bu, 2030'a kadar 13.200 kamu konutu hedefine ve 2030'a kadar sağlanacak 30.000 ek konuta yönelik. İlk kez ev alanlar ile uygun emekliler artık damga vergisi ödemiyor.",
+      "src_hash": "2a79c53ddb4b"
+    },
+    "act.housing.lab.2": {
+      "text": "Bütçe, uygun eksik-orta konut projeleri için Arazi Kullanım Değişikliği Ücretini yarıya indiriyor, \"Canberra House\" Model Kitabı'nı (1 milyon dolar) finanse ediyor ve kamu konutlarının onarımı için, içselleştirme dahil, 180 milyon doların üzerinde kaynak sağlıyor.",
+      "src_hash": "6a7c1b9193be"
+    },
+    "act.housing.lib.1": {
+      "text": "Canberra Liberals, ACT Ombudsman'ın \"Falling through the gaps\" raporunun, İşçi Partisi Hükümetinin kamu konutu onarımlarını yönetmesindeki başarısızlıkları doğruladığını söylüyor. Lider Mark Parton, kiracıların temel bakım onarımları için aylarca, bazen yıllarca beklediğini belirtiyor.",
+      "src_hash": "38db78a08f87"
+    },
+    "act.housing.lib.2": {
+      "text": "Canberra Liberals, Hükümeti tüm Ombudsman önerilerini derhal uygulamaya ve bakım birikimini temizlemeye çağırıyor. Sosyal Konut ve Evsizlik Gölge Bakanı Chiaka Barry, Konut Kiralama Yasasının özel ev sahiplerine ve ACT Hükümetine eşit şekilde uygulandığını söylüyor.",
+      "src_hash": "6680dd25c4f6"
+    },
+    "act.housing.grn.1": {
+      "text": "Yeşiller, ACT Hükümetinin Thoroughbred Park'ta yüzde 5 kamu konutu şartının, önerdikleri yüzde 10 hedefinin altında olduğunu söylüyor; yine de bunu doğru yönde atılmış bir adım olarak nitelendiriyorlar. Kamu konutu bekleme listesinde 3.600'den fazla hane bulunduğunu belirtiyorlar.",
+      "src_hash": "564af1f229d5"
+    },
+    "act.housing.on.1": {
+      "text": "One Nation'ın ACT'de politikası, adayı ya da kaydı yok ve ACT'de koltuğu bulunmuyor.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.transport.lab.1": {
+      "text": "Hükümet, 23 Ocak 2026'da Işık Raylı Sistem Aşama 2A'nın (Şehir Merkezi–Commonwealth Park) ilk rayının döşendiğini ve işletmeye almanın 2028 için planlandığı gibi ilerlediğini açıkladı. Bütçe, Şehir Merkezi–Woden uzantısının kesintisiz sürdürülmesini finanse ediyor, yükseköğrenim öğrencileri için aylık ücret tavanını düşürüyor ve Canberra–Sidney demiryoluna 25 milyon dolar ayırıyor.",
+      "src_hash": "02c8c56d54d6"
+    },
+    "act.transport.lib.1": {
+      "text": "Canberra Liberalleri, Aşama 2B Işık Raylı Sistem yerine Şehir Merkezi'nden Woden'e, 2027 sonuna kadar tamamlanacak özel otobüs şeritleri öneriyor. Alinga Street'ten Commonwealth Park'a uzanan Aşama 2A için imzalanmış sözleşmeye yine de saygı göstereceklerini söylüyorlar.",
+      "src_hash": "5c89e163a37c"
+    },
+    "act.transport.lib.2": {
+      "text": "Canberra Liberalleri, Aşama 2B'nin 5 milyar dolardan fazla maliyetinin olabileceğini söylüyor. ACT Hükümeti proje için bir maliyet açıklamadı; planlama, sözleşme görüşmeleri ve onay süreçleri sürerken bunun doğrulanamayacağını belirtiyor.",
+      "src_hash": "d22d50ed1440"
+    },
+    "act.transport.lib.3": {
+      "text": "Canberra Liberalleri, önümüzdeki on yıl içinde 500 yeni otobüse ihtiyaç duyulacağını ve elektrikli otobüslerin yerel olarak monte edilebileceğini söylüyor. Lider Elizabeth Lee, politikayı diğer faktörlere bağlı olan 450 milyon dolarlık bir paket olarak tanımlıyor ve bunun ACT Hazinesi maliyetlendirme sürecinden geçeceğini belirtiyor.",
+      "src_hash": "943f24389458"
+    },
+    "act.transport.grn.1": {
+      "text": "Greens, 12 Haziran 2026 tarihli Bütçe yanıtlarında hafif raylı sistemin bir sonraki aşamasının 2029-30'a ertelendiğini, Woden'a ancak önümüzdeki on yılın ilerleyen yıllarında ulaşılacağını ve Belconnen'e uzanan 3. Aşama için herhangi bir planlama yapılmadığını söyledi. Partinin, kamu toplu taşımasının engelli kartı ve öğrenci kartı sahiplerine ücretsiz olmasını istediği belirtiliyor.",
+      "src_hash": "0a357b2b8770"
+    },
+    "act.transport.on.1": {
+      "text": "One Nation'ın ACT'de politikası, adayı veya kaydı yok ve ACT'de hiç koltuğu bulunmuyor.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.budget.lab.1": {
+      "text": "2026-27 Bütçesi (10 Haziran 2026, Hazine Bakanı Chris Steel), 2026-27'de 323,4 milyon dolarlık açık öngörüyor; bu açık 2028-29'da 244,2 milyon dolarlık fazlaya dönüşmesi bekleniyor. Bütçe, altyapı programını sürdürülebilirlik açısından yeniden ayarlıyor, bir Yeniden Yapılanma Fonu oluşturuyor ve dış yüklenicileri sınırlandırıyor.",
+      "src_hash": "cdaf7d59dcd7"
+    },
+    "act.budget.lib.1": {
+      "text": "Canberra Liberals, bir Bütçe Sorumluluğu Şartı getireceklerini söylüyor. Bu şart, hükümetlerin borcu, faiz maliyetlerini, finanse edilmemiş taahhütleri, altyapı yükümlülüklerini ve uzun vadeli mali riskleri tam olarak açıklamasını zorunlu kılacak.",
+      "src_hash": "c8e9351ca7c8"
+    },
+    "act.budget.lib.2": {
+      "text": "Canberra Liberals également pris l'engagement de tarifs de bus et de tramway léger à 50 cents sur l'ensemble du réseau de transports publics de l'ACT.",
+      "src_hash": "5d6004042b48"
+    },
+    "act.budget.grn.1": {
+      "text": "ACT Yeşiller, 2026-27 ACT Bütçesi'nde şu kalemleri güvence altına aldıklarını söylüyor: kira yardım fonunun geri getirilmesi, Sürdürülebilir Hane Programı'nda elektrikli kargo bisikletleri ve Sürdürülebilir Hane Programı'nın 20 bin dolara kadar çıkan daha yüksek borçlanma sınırı. Ayrıca topluluk sektörü için daha istikrarlı bir finansman sağladıklarını belirtiyorlar.",
+      "src_hash": "5ac1a7ec5421"
+    },
+    "act.budget.grn.2": {
+      "text": "Yeşiller vergi reformunu destekliyor; kısa süreli konaklama vergisinin 2027/8'de 6 milyon doların üzerinde gelir sağlayacağını ve \"Büyük Şirketler vergisi\"ni öne sürüyorlar. Ayrıca İşçi Partisi'nin geçen yılki sağlık vergisini kaldırdığını söylüyorlar.",
+      "src_hash": "933d444c62ca"
+    },
+    "act.budget.grn.3": {
+      "text": "Yeşiller, Thriving Kids dahil uzun vadeli federal sağlık finansmanı konusunda endişeli olduklarını ve İşçi Partisi'nin planının kamu konutlarının nüfusa oranla azalmasını kilitlediğini söylüyor. Ayrıca İşçi Partisi'nin Canberralıların ihtiyaç duyduğu toplu taşıma ağını sunmadığını belirtiyorlar.",
+      "src_hash": "9ea40b581c87"
+    },
+    "act.budget.on.1": {
+      "text": "Tek Millet'in ACT'de politikası, adayı, kaydı ve ACT'de bir koltuğu yok.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.services.lab.1": {
+      "text": "Sağlık: dört yıl içinde 910 milyon dolardan fazla yeni girişim; bunun içinde yeni Northside Hastanesi için yedi yılda 1,3 milyar dolar (on yılda yaklaşık 1,5 milyar dolar) yer alıyor. Ana inşaatın 2027-28'de başlaması ve 200'den fazla yeni yatak kapasitesi bekleniyor.",
+      "src_hash": "7f0644b0c84a"
+    },
+    "act.services.lab.2": {
+      "text": "Eğitim: dört yılda 253 milyon dolar; bunun içinde Whitlam Okulu'nun 2. Aşaması ve ikinci bir Gungahlin koleji için 46 milyon doları aşan tutar yer alıyor; ayrıca 2026 ve 2027 yıllarında devlet okullarında ücretsiz dört yaş anaokulu. Adalet, polis ve acil durum hizmetlerine yönelik girişimler dört yılda toplam 198,3 milyon dolar; bunun içinde 24 yeni Kamu Savcılığı Direktörlüğü kadrosu için 18,9 milyon dolar yer alıyor.",
+      "src_hash": "d15ecb31d8c0"
+    },
+    "act.services.lib.1": {
+      "text": "Canberra Liberalleri, Civic, Braddon ve diğer eğlence bölgelerinde polise ek arama yetkisi veren bir Güvenli Yaz pilot uygulaması öneriyor. Ayrıca metamfetamin bulundurma ve kullanımının yeniden suç sayılmasını, daha fazla tedavi ve rehabilitasyon hizmeti, graffiti temizliği için özel ekipler ve motorlu suç çetelerini hedef alan suç ortaklığı (consorting) yasalarını öneriyor.",
+      "src_hash": "dcb389c36b8f"
+    },
+    "act.services.lib.2": {
+      "text": "Sağlık alanında Canberra Liberalleri, Güney Tuggeranong, Batı Belconnen, Kuzey Gungahlin ve İç Güney bölgelerinde randevusuz başvuru merkezleri açacaklarını, bunun yıllık yaklaşık 200.000 ek hekim randevusu sağlayacağını tahmin ettiklerini söylüyor. Ayrıca bir sonraki dönemde 70.000 planlı ameliyat, yeni bir kuzey yakası hastanesi ve ACT sağlık sistemi hakkında bir Kraliyet Komisyonu kurulmasını taahhüt ediyorlar.",
+      "src_hash": "524e2cef8999"
+    },
+    "act.services.grn.1": {
+      "text": "Yeşiller, özel okullara tanınan vergi muafiyetlerinin gözden geçirilmesini ve bu kaynakların devlet okullarına yönlendirilmesini istiyor; sağlık vergisinin kaldırılmasını ise memnuniyetle karşıladı.",
+      "src_hash": "1dea3caf9aaa"
+    },
+    "act.services.on.1": {
+      "text": "One Nation'ın ACT'de politikası, adayı, kaydı ve ACT'de bir koltuğu yok.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.other.lab.1": {
+      "text": "Bütçe, ilk kez ev alacak kişiler için damga vergisini kaldırıyor, Belconnen Basketbol Stadyumu'nun genişletilmesi için 37,5 milyon $ ayırıyor ve sanat kuruluşları için yüzde 25 artış finanse ediyor.",
+      "src_hash": "187538bf04c7"
+    },
+    "act.other.lib.1": {
+      "text": "Canberra Liberalleri, 2026'da iki milletvekilinin partiden ayrılmasının ardından çalkantı içinde. Parton, \"partiyi birleştirmeyi\" vaat ediyor ve 2028 seçimlerinden önce tam bir politika paketinin geleceğini söylüyor.",
+      "src_hash": "a7166df6a6e2"
+    },
+    "act.other.grn.1": {
+      "text": "16 Eylül 2026'da Yeşiller, İşçi Partisi ile anlaşmasını sona erdirdi, seçimlerden önce yeni bir anlaşmayı dışladı ve Liberallerle hükümet kurmayı düşünmediklerini açıkladı.",
+      "src_hash": "cb80a31aecd1"
+    },
+    "act.other.on.1": {
+      "text": "One Nation'ın ACT'de politikası, adayı ya da kaydı yok ve ACT'de hiç sandalyesi yok.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.polls.1": {
+      "text": "DemosAU (2–16 Temmuz 2026, 979 seçmen): İşçi Partisi %32 (2024 seçiminde %34,1), Liberal %21 (%33,5), Yeşiller %11 (%12,2), One Nation %14, genel bağımsız %19. Tercih edilen lider puanlaması, olumlu/nötr/olumsuz: Barr 33/29/38, Parton 26/48/28.",
+      "src_hash": "a1b666355f7c"
+    },
+    "act.polls.2": {
+      "text": "25 koltuklu Yasama Meclisi'ndeki sandalye dağılımı: İşçi Partisi 10, Liberal Parti 7, Yeşiller 4, bağımsızlar 4. Liberal Partili iki milletvekili, Leanne Castley (3 Haziran 2026) ve Peter Cain (28 Kasım 2026), partiden ayrılarak partinin dışında oturmaya başladı; Thomas Emerson ise Şubat 2025'te Bağımsızlar'dan Canberra İçin Bağımsızlar grubuna geçti. Rebecca Vassarotti, 4 Haziran 2026'da Yeşiller adına Shane Rattenbury'nin yerini aldı.",
+      "src_hash": "2c9b84cfeaa9"
+    }
+  }
+}

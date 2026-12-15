@@ -1,0 +1,218 @@
+{
+  "strings": {
+    "title": {
+      "text": "Uchaguzi wa ACT 2028: Ulinganisho wa Sera za Vyama",
+      "src_hash": "cca53f02030f"
+    },
+    "sub": {
+      "text": "Labor, Liberal, Greens, One Nation. Kila chama kimefanya au kimependekeza nini tangu uchaguzi wa Oktoba 2024. Kila hoja ina chanzo chenye nambari; “haijapatikana” inamaanisha kwamba vyanzo vilivyosomwa havikutaja jambo hilo. Ilisasishwa mara ya mwisho 15 Des 2026.",
+      "src_hash": "09ce2ab9739e"
+    },
+    "notice": {
+      "text": "Labor imeongoza ACT tangu uchaguzi wa 19 Oktoba 2024. Maingizo yake ni maamuzi ya serikali na hatua za Bajeti; maingizo ya vyama vingine ni mapendekezo na yanaweza kubadilika kabla ya uchaguzi ujao. Wagombea huru wanne hawajajumuishwa. One Nation haina kiti, ilani wala usajili katika ACT, kwa hiyo safu yake ni tupu, na Liberal bado hawajachapisha seti kamili ya sera.",
+      "src_hash": "120580d5c259"
+    },
+    "cdLabel": {
+      "text": "Muda uliobaki hadi siku ya kupiga kura, Jumamosi 21 Oktoba 2028 (8:00 am AEDT)",
+      "src_hash": "558a3885fbfa"
+    },
+    "termLine": {
+      "text": "Muda: 19 Oktoba 2024 hadi 21 Oktoba 2028. {p}% umepita.",
+      "src_hash": "ed0610407c7f"
+    },
+    "polled": {
+      "text": "Siku ya upigaji kura imefika au imepita. Angalia Elections ACT kwa matokeo.",
+      "src_hash": "ca8d9e4767f7"
+    },
+    "noteB": {
+      "text": "Maingizo ya Labor kuhusu Bajeti yametokana na Budget at a Glance ya Hazina, ambayo haionyeshi tarehe; Bajeti ilitolewa tarehe 10 Juni 2026. Kauli kuhusu gharama au athari zinaonyeshwa kama dai la chama hicho. Kura pekee ya maoni ya ACT iliyopatikana ni ya kwanza ya DemosAU, kutoka Julai 2026.",
+      "src_hash": "eb36795205c8"
+    },
+    "pn_lab": {
+      "text": "ACT Labor",
+      "src_hash": "2e2902a2980f"
+    },
+    "pn_lib": {
+      "text": "Canberra Liberals",
+      "src_hash": "0db56122978b"
+    },
+    "pn_grn": {
+      "text": "ACT Greens",
+      "src_hash": "dd98c8617982"
+    },
+    "pn_on": {
+      "text": "One Nation (ACT)",
+      "src_hash": "e44592024b80"
+    },
+    "pd_lab": {
+      "text": "Madarakani. Chief Minister Andrew Barr",
+      "src_hash": "c582fe197635"
+    },
+    "pd_lib": {
+      "text": "Upinzani. Kiongozi Mark Parton; naibu kiongozi Deborah Morris",
+      "src_hash": "21e924afa19f"
+    },
+    "pd_grn": {
+      "text": "Kiongozi Jo Clay (tangu 30 Juni 2026); naibu kiongozi Andrew Braddock",
+      "src_hash": "654c5f0bdc28"
+    },
+    "pd_on": {
+      "text": "Hana kiti, jukwaa wala usajili katika ACT",
+      "src_hash": "debe97a0c496"
+    },
+    "ctx": {
+      "text": "Uchaguzi wa mwisho wa ACT ulifanyika tarehe 19 Oktoba 2024{1}. Elections ACT inasema muda wa wabunge wa sasa unamalizika tarehe 21 Oktoba 2028{2}.",
+      "src_hash": "6c4d668dadfe"
+    }
+  },
+  "bullets": {
+    "act.energy.lab.1": {
+      "text": "Bajeti ya 2026-27 (10 Juni 2026) inaongeza kikomo cha mkopo wa Mpango Endelevu wa Kaya hadi $20,000 kwa bidhaa zote kwa washiriki wapya kuanzia 1 Julai 2026, na inaongeza baiskeli za mizigo zinazotumia umeme. Inaendeleza Mpango wa Nishati ya Nyumbani kwa Wapangaji na Mpango wa Msaada wa Nishati ya Nyumbani, inafadhili ubadilishaji wa majiko ya gesi ya kupasha joto kwa vifaa vya umeme vya reverse-cycle shuleni, na inafadhili Kituo cha Ubora cha TAFE cha Magari ya Umeme pamoja na Mfuko wa Nishati Safi.",
+      "src_hash": "f2f6bf3e2461"
+    },
+    "act.energy.lab.2": {
+      "text": "Bajeti inathibitisha tena dhamira ya Serikali ya kufikia sifuri halisi ifikapo 2045.",
+      "src_hash": "5c40cc3a42c5"
+    },
+    "act.energy.lib.1": {
+      "text": "Kiongozi wa Canberra Liberals, Mark Parton, alikosoa mipango ya Serikali ya ACT ya kuondoa matumizi ya gesi, akisema haijashughulikia gharama ya kubadilisha kwa umeme kwa kaya, biashara na majengo ya fleti. Alisema Waziri hakutoa uhakikisho wowote kuhusu kulipa fidia kwa kaya na biashara kwa gharama hizo.",
+      "src_hash": "ffeb5e6ac39d"
+    },
+    "act.energy.lib.2": {
+      "text": "Parton anasema ripoti ya serikali kuhusu kanuni za vifaa vya baadaye inasema awamu ya pili ya mashauriano itafanyika \"katika miaka ijayo\", bila ratiba iliyotolewa. Anasema Liberals wataendelea kuchunguza gharama na athari za mpito kutoka gesi.",
+      "src_hash": "6e4c0c26ce46"
+    },
+    "act.energy.grn.1": {
+      "text": "Alipojiuzulu uongozi mwezi Aprili 2026, Shane Rattenbury alitaja kuondolewa kwa gesi, umeme wa upya wa asilimia 100 na kupitishwa kwa magari ya umeme kuwa mafanikio ya Greens serikalini.",
+      "src_hash": "1285735cb666"
+    },
+    "act.energy.on.1": {
+      "text": "One Nation haina sera za ACT, wagombea wala usajili katika ACT, wala kiti cha ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.housing.lab.1": {
+      "text": "Bajeti ya 2026-27 inawekeza dola milioni 770 katika mipango mipya na iliyopanuliwa ya makazi, ikiwa ni pamoja na zaidi ya dola milioni 360 kwa nyumba 450 zaidi za makazi ya umma, kuelekea nyumba 13,200 za makazi ya umma kufikia 2030 na nyumba 30,000 zaidi zitakazowezeshwa kufikia 2030. Wanunuzi wa mara ya kwanza wa nyumba na wastaafu wanaostahiki hawalipi tena ushuru wa stempu.",
+      "src_hash": "2a79c53ddb4b"
+    },
+    "act.housing.lab.2": {
+      "text": "Bajeti inapunguza nusu Ada ya Mabadiliko ya Kodi ya Ardhi kwa miradi inayostahiki ya \"missing-middle\", inafadhili Kitabu cha Mifano cha \"Canberra House\" (dola milioni 1), na inatoa zaidi ya dola milioni 180 kwa ukarabati wa makazi ya umma, ikiwa ni pamoja na kuyafanyia kazi ndani ya serikali.",
+      "src_hash": "6a7c1b9193be"
+    },
+    "act.housing.lib.1": {
+      "text": "Chama cha Liberal cha Canberra kinasema ripoti ya Ombudsman wa ACT yenye kichwa \"Falling through the gaps\" inathibitisha kushindwa katika usimamizi wa Serikali ya Labor wa ukarabati wa nyumba za umma. Kiongozi Mark Parton anasema wapangaji wamesubiri miezi, wakati mwingine miaka, kwa matengenezo ya msingi.",
+      "src_hash": "38db78a08f87"
+    },
+    "act.housing.lib.2": {
+      "text": "Chama cha Liberal cha Canberra kinaitaka Serikali itekeleze mara moja mapendekezo yote ya Ombudsman na kumaliza mlundikano wa kazi za matengenezo. Waziri Kivuli wa Nyumba za Kijamii na Ukosefu wa Makazi, Chiaka Barry, anasema Sheria ya Mikataba ya Upangaji wa Makazi inawahusu kwa usawa wenye nyumba binafsi na Serikali ya ACT.",
+      "src_hash": "6680dd25c4f6"
+    },
+    "act.housing.grn.1": {
+      "text": "Chama cha Greens kinasema hitaji la Serikali ya ACT la asilimia 5 ya nyumba za umma katika Thoroughbred Park liko chini ya lengo la asilimia 10 walilopendekeza, ingawa wanaliita hatua katika mwelekeo sahihi. Wanataja kaya zaidi ya 3,600 kwenye orodha ya kusubiri nyumba za umma.",
+      "src_hash": "564af1f229d5"
+    },
+    "act.housing.on.1": {
+      "text": "One Nation haina sera, wagombea wala usajili wowote wa ACT, wala kiti chochote cha ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.transport.lab.1": {
+      "text": "Tarehe 23 Januari 2026 Serikali ilisema kwamba reli ya kwanza ya Awamu ya 2A ya Reli Nyepesi (Jiji hadi Commonwealth Park) imewekwa, na utoaji huduma umepangwa kuanza mwaka 2028 kama ilivyopangwa. Bajeti inafadhili utekelezaji unaoendelea wa upanuzi wa Jiji hadi Woden, inapunguza kiwango cha juu cha nauli ya kila mwezi kwa wanafunzi wa elimu ya juu, na inaweka dola milioni 25 kwa reli ya Canberra-Sydney.",
+      "src_hash": "02c8c56d54d6"
+    },
+    "act.transport.lib.1": {
+      "text": "Canberra Liberals wanapendekeza njia maalum za mabasi kutoka Jiji hadi Woden, zitakazokamilika kufikia mwishoni mwa mwaka 2027, badala ya Awamu ya 2B ya Reli Nyepesi. Wanasema bado wangeheshimu mkataba uliotiwa saini wa Awamu ya 2A kutoka Alinga Street hadi Commonwealth Park.",
+      "src_hash": "5c89e163a37c"
+    },
+    "act.transport.lib.2": {
+      "text": "Canberra Liberals wanasema Awamu ya 2B ya Reli Nyepesi inaweza kugharimu zaidi ya dola bilioni 5. Serikali ya ACT haijatoa gharama ya mradi huo, ikisema haiwezi kuthibitishwa wakati mipango, mazungumzo ya mikataba na vibali vinaendelea.",
+      "src_hash": "d22d50ed1440"
+    },
+    "act.transport.lib.3": {
+      "text": "Canberra Liberals wanasema mabasi mapya 500 yatahitajika katika muongo ujao, na kwamba mabasi ya umeme yangeweza kuunganishwa ndani ya nchi. Kiongozi Elizabeth Lee anaeleza sera hiyo kama kifurushi cha dola milioni 450 kinachotegemea mambo mengine, na anasema ingepitia mchakato wa makadirio ya gharama wa Hazina ya ACT.",
+      "src_hash": "943f24389458"
+    },
+    "act.transport.grn.1": {
+      "text": "Katika jibu lao la Bajeti (12 Juni 2026), Greens walisema hatua inayofuata ya reli nyepesi imesogezwa hadi 2029-30, Woden haitafikiwa hadi kufikia muongo ujao, na hakuna mipango ya Hatua ya 3 hadi Belconnen. Wanataka usafiri wa umma bila malipo kwa wenye kadi za punguzo na wanafunzi.",
+      "src_hash": "0a357b2b8770"
+    },
+    "act.transport.on.1": {
+      "text": "One Nation haina sera, wagombea wala usajili wa ACT, wala kiti cha ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.budget.lab.1": {
+      "text": "Bajeti ya 2026-27 (10 Juni 2026, Mweka Hazina Chris Steel) inakadiria nakisi ya dola milioni 323.4 mwaka 2026-27, ikiboreka hadi ziada ya dola milioni 244.2 kufikia 2028-29. Inarekebisha mpango wa miundombinu kwa ajili ya uendelevu, inaunda Restructure Fund na inaweka kikomo kwa wakandarasi wa nje.",
+      "src_hash": "cdaf7d59dcd7"
+    },
+    "act.budget.lib.1": {
+      "text": "Canberra Liberals wanasema wangeanzisha Charter of Budget Responsibility. Ingezitaka serikali zifichue kikamilifu deni, gharama za riba, ahadi zisizo na fedha, dhima za miundombinu na hatari za kifedha za muda mrefu.",
+      "src_hash": "c8e9351ca7c8"
+    },
+    "act.budget.lib.2": {
+      "text": "Canberra Liberals pia wameahidi nauli ya senti 50 kwa mabasi na reli nyepesi katika mtandao wa usafiri wa umma wa ACT. Bw. Parton anasema chama kitatoa sera zaidi kuhusu gharama za maisha, biashara ndogo na nidhamu ya fedha.",
+      "src_hash": "5d6004042b48"
+    },
+    "act.budget.grn.1": {
+      "text": "ACT Greens wanasema walifanikisha mambo kadhaa katika Bajeti ya ACT ya 2026-27, ikiwa ni pamoja na kurejeshwa kwa mfuko wa msaada wa kodi ya nyumba, baiskeli za mizigo za umeme katika Mpango wa Kaya Endelevu, na kikomo cha juu zaidi cha mkopo wa Mpango wa Kaya Endelevu cha hadi $20k. Pia wanasema walipata ufadhili thabiti zaidi kwa sekta ya jamii.",
+      "src_hash": "5ac1a7ec5421"
+    },
+    "act.budget.grn.2": {
+      "text": "Greens wanaunga mkono mageuzi ya kodi, wakitaja ushuru wa malazi ya muda mfupi ambao wanasema utakusanya zaidi ya $6m mwaka 2027/8, na \"ushuru wa Mashirika Makubwa\". Wanasema Labor imefuta ushuru wa afya wa mwaka jana.",
+      "src_hash": "933d444c62ca"
+    },
+    "act.budget.grn.3": {
+      "text": "Greens wanasema wana wasiwasi kuhusu ufadhili wa afya wa shirikisho wa muda mrefu, ikiwemo kwa Thriving Kids, na kwamba mpango wa Labor unafunga kupungua kwa nyumba za umma kulingana na idadi ya watu. Pia wanasema Labor haitoi mtandao wa usafiri wa umma ambao wakazi wa Canberra wanauhitaji.",
+      "src_hash": "9ea40b581c87"
+    },
+    "act.budget.on.1": {
+      "text": "Chama cha One Nation hakina sera, wagombea wala usajili wa ACT, wala kiti chochote cha ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.services.lab.1": {
+      "text": "Afya: mipango mipya yenye thamani ya zaidi ya dola milioni 910 kwa miaka minne, ikijumuisha dola bilioni 1.3 kwa miaka saba kwa Hospitali mpya ya Northside (takriban dola bilioni 1.5 kwa muongo mmoja), huku ujenzi mkuu ukitarajiwa kuanza mwaka 2027-28 na vitanda vipya zaidi ya 200 vya wagonjwa wanaolazwa.",
+      "src_hash": "7f0644b0c84a"
+    },
+    "act.services.lab.2": {
+      "text": "Elimu: dola milioni 253 kwa miaka minne, ikijumuisha zaidi ya dola milioni 46 kwa Awamu ya 2 ya Shule ya Whitlam na chuo cha pili cha Gungahlin, pamoja na elimu ya awali ya bure kwa watoto wa miaka minne katika shule za umma hadi 2026 na 2027. Mipango ya haki, polisi na huduma za dharura kwa jumla ni dola milioni 198.3 kwa miaka minne, ikijumuisha dola milioni 18.9 kwa nafasi 24 mpya za Mkurugenzi wa Mashtaka ya Umma.",
+      "src_hash": "d15ecb31d8c0"
+    },
+    "act.services.lib.1": {
+      "text": "Chama cha Canberra Liberals kinapendekeza mradi wa majaribio wa Safer Summer unaowapa polisi mamlaka ya ziada ya kuwapekua watu katika Civic, Braddon na maeneo mengine ya burudani. Pia kinapendekeza kurejesha umiliki na matumizi ya methamphetamine kuwa kosa la jinai, huduma zaidi za matibabu na urekebishaji, timu maalum za kuondoa michoro ya ukutani, na sheria za kupiga marufuku kukutana kwa wahalifu zinazolenga magenge ya pikipiki yaliyo nje ya sheria.",
+      "src_hash": "dcb389c36b8f"
+    },
+    "act.services.lib.2": {
+      "text": "Kuhusu afya, Canberra Liberals wanasema watatoa vituo vya kutembelea bila miadi katika South Tuggeranong, West Belconnen, North Gungahlin na Inner South, ambavyo wanakadiria vingetoa takriban miadi 200,000 za ziada ya GP kwa mwaka. Pia wanaahidi upasuaji 70,000 wa hiari katika muhula ujao, hospitali mpya ya upande wa kaskazini, na Tume ya Kifalme kuhusu mfumo wa afya wa ACT.",
+      "src_hash": "524e2cef8999"
+    },
+    "act.services.grn.1": {
+      "text": "Greens wanataka punguzo la kodi kwa shule binafsi lipitiwe upya na kuelekezwa kwa shule za umma, na wamekaribisha kufutwa kwa kodi ya afya.",
+      "src_hash": "1dea3caf9aaa"
+    },
+    "act.services.on.1": {
+      "text": "One Nation hana sera, wagombea wala usajili wa ACT, na hana kiti chochote cha ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.other.lab.1": {
+      "text": "Bajeti inafuta ushuru wa stempu kwa wanunuzi wa nyumba ya kwanza, inatoa dola milioni 37.5 kwa upanuzi wa Belconnen Basketball Stadium, na inafadhili ongezeko la asilimia 25 kwa mashirika ya sanaa.",
+      "src_hash": "187538bf04c7"
+    },
+    "act.other.lib.1": {
+      "text": "Canberra Liberals wako katika msukosuko baada ya wabunge wawili (MLAs) kuondoka chamani mwaka 2026. Parton aliahidi \"kuunganisha chama\" na anasema mkusanyiko kamili wa sera utatolewa kabla ya uchaguzi wa 2028.",
+      "src_hash": "a7166df6a6e2"
+    },
+    "act.other.grn.1": {
+      "text": "Tarehe 16 Septemba 2026, Greens walimaliza makubaliano yao na Labor, wakakataa makubaliano mapya kabla ya uchaguzi, na wakasema hawazingatii kuunda serikali pamoja na Liberals.",
+      "src_hash": "cb80a31aecd1"
+    },
+    "act.other.on.1": {
+      "text": "One Nation haina sera za ACT, wagombea wala usajili wa ACT, na haina kiti chochote cha ACT.",
+      "src_hash": "bcbf52055b93"
+    },
+    "act.polls.1": {
+      "text": "DemosAU (tarehe 2 hadi 16 Julai 2026, wapiga kura 979): Labor 32% (34.1% katika uchaguzi wa 2024), Liberal 21% (33.5%), Greens 11% (12.2%), One Nation 14%, mgombea huru wa kawaida 19%. Ukadiriaji wa kiongozi unaopendelewa, chanya/wa kati/hasi: Barr 33/29/38, Parton 26/48/28.",
+      "src_hash": "a1b666355f7c"
+    },
+    "act.polls.2": {
+      "text": "Viti katika Bunge la Kisheria la viti 25: Labor 10, Liberal 7, Greens 4, wagombea huru 4. Wanachama wawili wa Liberal, Leanne Castley (3 Juni 2026) na Peter Cain (28 Novemba 2026), wameondoka chamani ili kukaa nje ya chama, na Thomas Emerson aliondoka kwenye kundi la Independents for Canberra mnamo Februari 2025. Rebecca Vassarotti alichukua nafasi ya Shane Rattenbury kwa Greens tarehe 4 Juni 2026.",
+      "src_hash": "2c9b84cfeaa9"
+    }
+  }
+}

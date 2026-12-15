@@ -3,7 +3,7 @@
   "jurisdiction": "au",
   "election": "act",
   "election_date": "2028-10-21",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-15",
   "provider": "claude",
   "model": "claude-sonnet-5-5",
   "party_sources": {
@@ -13,11 +13,19 @@
     ],
     "lib": [
       "act.abcReply",
-      "act.regionLibs"
+      "act.regionLibs",
+      "act.3339fb40",
+      "act.0c7e9255",
+      "act.3630edc5",
+      "act.79c50ad7",
+      "act.b2b71a9d",
+      "act.59cbd416"
     ],
     "grn": [
       "act.abcReply",
-      "act.abcClay"
+      "act.abcClay",
+      "act.33fd695c",
+      "act.85b7b60b"
     ],
     "on": [
       "act.regionPoll"
@@ -65,12 +73,27 @@
       "id": "act.energy.lib.1",
       "topic": "energy",
       "party": "lib",
-      "text": "No Canberra Liberal energy policy was found in the sources read.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
+      "text": "Canberra Liberals leader Mark Parton criticised the ACT Government's gas phase-out planning, saying it has not addressed the cost of electrification for households, businesses and apartment complexes. He said the Minister gave no assurance about reimbursing households and businesses for those costs.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.3339fb40"
+      ],
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": null
+      "dated": "2026-12-10"
+    },
+    {
+      "id": "act.energy.lib.2",
+      "topic": "energy",
+      "party": "lib",
+      "text": "Parton says the government's report on future appliance regulations says a second phase of consultation will occur \"in the coming years\", with no timeline given. He says the Liberals will continue to scrutinise the costs and impacts of the gas transition.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.3339fb40"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-12-10"
     },
     {
       "id": "act.energy.grn.1",
@@ -126,26 +149,40 @@
       "id": "act.housing.lib.1",
       "topic": "housing",
       "party": "lib",
-      "text": "No Canberra Liberal post-election housing policy was found in the sources read.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
+      "text": "The Canberra Liberals say the ACT Ombudsman's report \"Falling through the gaps\" confirms failures in the Labor Government's management of public housing repairs. Leader Mark Parton says tenants have waited months, sometimes years, for basic maintenance.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.0c7e9255"
+      ],
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": null
+      "dated": "2026-03-04"
+    },
+    {
+      "id": "act.housing.lib.2",
+      "topic": "housing",
+      "party": "lib",
+      "text": "The Canberra Liberals are calling on the Government to immediately implement all Ombudsman recommendations and clear the maintenance backlog. Shadow Minister for Social Housing and Homelessness Chiaka Barry says the Residential Tenancies Act applies equally to private landlords and the ACT Government.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.0c7e9255"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-03-04"
     },
     {
       "id": "act.housing.grn.1",
       "topic": "housing",
       "party": "grn",
-      "text": "Greens leader Jo Clay named affordable housing and ending rough sleeping among her priorities when elected leader on 30 June 2026, and the Greens welcomed further renter assistance in the Budget reply.",
+      "text": "The Greens say the ACT Government's requirement of 5% public housing at Thoroughbred Park is below the 10% target they proposed, though they call it a step in the right direction. They cite more than 3,600 households on the public housing waiting list.",
       "claim_type": "party_claim",
       "source_ids": [
-        "act.abcClay",
-        "act.abcReply"
+        "act.33fd695c"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-30"
+      "dated": "2026-12-14"
     },
     {
       "id": "act.housing.on.1",
@@ -176,15 +213,40 @@
       "id": "act.transport.lib.1",
       "topic": "transport",
       "party": "lib",
-      "text": "Opposition Leader Mark Parton proposes a flat 50 cent fare on buses and light rail across the network. The party says its public transport policy is not finalised.",
+      "text": "The Canberra Liberals propose dedicated bus lanes from the City to Woden, to be completed by late 2027, instead of light rail Stage 2B. They say they would still honour the signed contract for Stage 2A from Alinga Street to Commonwealth Park.",
       "claim_type": "party_claim",
       "source_ids": [
-        "act.abcReply",
-        "act.regionLibs"
+        "act.3630edc5"
       ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-12"
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2024-04-02"
+    },
+    {
+      "id": "act.transport.lib.2",
+      "topic": "transport",
+      "party": "lib",
+      "text": "The Canberra Liberals say Stage 2B could cost more than $5 billion. The ACT Government has not released a cost for the project, saying it cannot be confirmed while planning, contract negotiations and approvals are underway.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.3630edc5"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2024-04-02"
+    },
+    {
+      "id": "act.transport.lib.3",
+      "topic": "transport",
+      "party": "lib",
+      "text": "The Canberra Liberals say 500 new buses will be needed over the next decade, and that electric buses could be assembled locally. Leader Elizabeth Lee describes the policy as a $450 million package that depends on other factors, and says it would go through the ACT Treasury costings process.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.3630edc5"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2024-04-02"
     },
     {
       "id": "act.transport.grn.1",
@@ -228,29 +290,66 @@
       "id": "act.budget.lib.1",
       "topic": "budget",
       "party": "lib",
-      "text": "Parton called the finances a \"massive red hole\". The party would legislate a Charter of Budget Responsibility and cut discretionary spending such as travel and consultants.",
+      "text": "The Canberra Liberals say they would introduce a Charter of Budget Responsibility. It would require governments to fully disclose debt, interest costs, unfunded commitments, infrastructure liabilities and long-term fiscal risks.",
       "claim_type": "party_claim",
       "source_ids": [
-        "act.abcReply",
-        "act.regionLibs"
+        "act.79c50ad7"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-12"
+      "dated": "2026-06-14"
+    },
+    {
+      "id": "act.budget.lib.2",
+      "topic": "budget",
+      "party": "lib",
+      "text": "The Canberra Liberals have also committed to 50-cent bus and light rail fares across the ACT public transport network. Mr Parton says the party will release further policies on cost of living, small business and financial discipline.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.79c50ad7"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-06-14"
     },
     {
       "id": "act.budget.grn.1",
       "topic": "budget",
       "party": "grn",
-      "text": "The Greens want higher gambling taxes and a review of private school tax concessions (about $50 million in 2024-25), with the money redirected to public schools. They ended their agreement with Labor on 16 September 2026 but said they would support passing the Budget.",
+      "text": "The ACT Greens say they secured items in the 2026-27 ACT Budget, including a return of the rent relief fund, electric cargo bikes in the Sustainable Household Scheme, and a higher Sustainable Household Scheme borrowing cap of up to $20k. They also say they secured more stable funding for the community sector.",
       "claim_type": "party_claim",
       "source_ids": [
-        "act.abcReply",
-        "act.abcSplit"
+        "act.85b7b60b"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-09-16"
+      "dated": "2026-06-11"
+    },
+    {
+      "id": "act.budget.grn.2",
+      "topic": "budget",
+      "party": "grn",
+      "text": "The Greens support tax reform, naming a short-term accommodation levy that they say will raise over $6m in 2027/8 and a \"Big Corporations tax\". They say Labor has scrapped last year's health levy.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.85b7b60b"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-06-11"
+    },
+    {
+      "id": "act.budget.grn.3",
+      "topic": "budget",
+      "party": "grn",
+      "text": "The Greens say they are concerned about long-term federal health funding, including for Thriving Kids, and that Labor's plan locks in a decline in public housing relative to population. They also say Labor is not delivering the public transport network Canberrans need.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.85b7b60b"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-06-11"
     },
     {
       "id": "act.budget.on.1",
@@ -293,15 +392,27 @@
       "id": "act.services.lib.1",
       "topic": "services",
       "party": "lib",
-      "text": "Parton would expand endometriosis and pelvic pain services at Canberra Hospital and introduce a Suicide Prevention Bill by the end of 2026. The party would re-criminalise small-quantity recreational meth possession, pilot a \"Safer Summer\" knife-wanding program in 2028-29 and deploy graffiti-removal teams starting in Civic.",
+      "text": "The Canberra Liberals propose a Safer Summer pilot giving police extra wanding powers in Civic, Braddon and other entertainment precincts. They also propose recriminalising methamphetamine possession and use, more treatment and rehabilitation services, dedicated graffiti removal teams, and anti-consorting laws targeting outlaw motorcycle gangs.",
       "claim_type": "party_claim",
       "source_ids": [
-        "act.regionLibs",
-        "act.abcReply"
+        "act.b2b71a9d"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-12"
+      "dated": "2026-11-25"
+    },
+    {
+      "id": "act.services.lib.2",
+      "topic": "services",
+      "party": "lib",
+      "text": "On health, the Canberra Liberals say they will provide walk-in centres in South Tuggeranong, West Belconnen, North Gungahlin and the Inner South, which they estimate would deliver around 200,000 additional GP appointments a year. They also commit to 70,000 elective surgeries in the next term, a new northside hospital and a Royal Commission into the ACT health system.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "act.59cbd416"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2024-10-09"
     },
     {
       "id": "act.services.grn.1",
