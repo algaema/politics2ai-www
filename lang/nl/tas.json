@@ -1,0 +1,234 @@
+{
+  "strings": {
+    "title": {
+      "text": "Verkiezingen Tasmanië 2029: vergelijking van partijstandpunten",
+      "src_hash": "638ffe0bf9aa"
+    },
+    "sub": {
+      "text": "Liberal, Labor, Greens, One Nation. Wat elke partij sinds de verkiezingen van juli 2025 heeft gedaan of voorgesteld. Elk punt heeft een genummerde bron; “niet gevonden” betekent dat de geraadpleegde bronnen dit niet vermeldden. Laatst bijgewerkt 15 dec 2026.",
+      "src_hash": "b66180181044"
+    },
+    "notice": {
+      "text": "De Liberals regeren Tasmanië sinds de verkiezingen van 19 juli 2025 als minderheidsregering, onder premier Jeremy Rockliff. Hun vermeldingen zijn regeringsbesluiten en begrotingsmaatregelen; de vermeldingen van de andere partijen zijn voorstellen en kunnen nog veranderen vóór de volgende verkiezingen, die eerder kunnen worden uitgeschreven. Onafhankelijken en de Shooters Fishers and Farmers (1 zetel) vallen buiten het overzicht. One Nation heeft geen zetel en had geen Tasmaans programma gepubliceerd, dus die kolom is grotendeels leeg.",
+      "src_hash": "703adb4b79ab"
+    },
+    "cdLabel": {
+      "text": "Aftellen naar een geschatte uiterste stemdag, zaterdag 15 september 2029 (8:00 uur AEST, aangenomen datum). De verkiezingen kunnen eerder worden uitgeschreven.",
+      "src_hash": "b97d4933370d"
+    },
+    "termLine": {
+      "text": "Zittingsperiode: 19 juli 2025 tot ongeveer 15 september 2029 (schatting). {p}% verstreken.",
+      "src_hash": "306f759d3a72"
+    },
+    "polled": {
+      "text": "De geschatte datum is aangebroken of voorbij. Raadpleeg de Tasmanian Electoral Commission voor de resultaten.",
+      "src_hash": "3723c7b62e2e"
+    },
+    "noteB": {
+      "text": "De inzendingen van de Liberals komen uit de Budget Speech 2026-27; de eigen pagina's van de regering weigerden geautomatiseerde toegang. Uitspraken over kosten of effecten worden weergegeven als de claim van die partij. De beleidspagina van de Greens is niet gedateerd. Zetelaantallen komen uit samenvattingen op Wikipedia en zijn niet gecontroleerd aan de hand van de ledenlijst van het parlement.",
+      "src_hash": "12d2844d1b33"
+    },
+    "pn_lab": {
+      "text": "Tasmanian Labor",
+      "src_hash": "f19277952c82"
+    },
+    "pn_lib": {
+      "text": "Tasmanian Liberals",
+      "src_hash": "f2c4b506d272"
+    },
+    "pn_grn": {
+      "text": "Tasmanian Greens",
+      "src_hash": "2b4052b5012d"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (Tasmania)",
+      "src_hash": "5cdbe1ba8c86"
+    },
+    "pd_lab": {
+      "text": "Oppositie. Leider Josh Willie (sinds 20 augustus 2025)",
+      "src_hash": "81e748174e4c"
+    },
+    "pd_lib": {
+      "text": "In minderheidsregering. Premier Jeremy Rockliff",
+      "src_hash": "5af78ecbf9e0"
+    },
+    "pd_grn": {
+      "text": "Leider Rosalie Woodruff; plaatsvervangend leider Vica Bayley",
+      "src_hash": "20789f569ba4"
+    },
+    "pd_on": {
+      "text": "Geen zetels. Geregistreerd om deel te nemen aan Tasmaanse verkiezingen in augustus 2026",
+      "src_hash": "a1309d80d06e"
+    },
+    "ctx": {
+      "text": "De laatste Tasmaanse verkiezing werd gehouden op 19 juli 2025{1}. De House of Assembly blijft vier jaar bestaan na de terugkeer van de writs, die op 5 augustus 2025 plaatsvond, en een verkiezing kan eerder worden uitgeschreven. De aftelddatum van 15 september 2029 is een schatting van ongeveer de laatst mogelijke stemdag, niet een aangekondigde datum{2}.",
+      "src_hash": "f485d384de8a"
+    }
+  },
+  "bullets": {
+    "tas.energy.lib.1": {
+      "text": "Het begrotingsjaar 2026-27 (21 mei 2026) voorziet in ongeveer $1,5 miljard aan eigenvermogensbijdragen aan overheidsbedrijven voor infrastructuur in energie, transport, havens, spoor, irrigatie en gemeenschapsvoorzieningen, en de rede noemt Marinus Link als faciliterende infrastructuur.",
+      "src_hash": "4ddc2d3a46b6"
+    },
+    "tas.energy.lab.1": {
+      "text": "In de geraadpleegde bronnen is geen energiebeleid van de Tasmaanse Labor-partij gevonden.",
+      "src_hash": "44ee1500185a"
+    },
+    "tas.energy.grn.1": {
+      "text": "In de geraadpleegde bronnen is geen energiebeleid van de Tasmaanse Groenen gevonden.",
+      "src_hash": "aef04288832a"
+    },
+    "tas.energy.on.1": {
+      "text": "Er is geen staatsbeleid van One Nation Tasmania gevonden: de partij heeft geen zetel, en haar platform was nog niet gepubliceerd toen het werd geregistreerd (26 augustus 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.housing.lib.1": {
+      "text": "Het campagneprogramma van de Tasmaanse Liberalen uit 2024 noemt \"10.000 sociale en betaalbare woningen voor Tasmaniërs\", een heffing van 5% op kortetermijnverhuur en het afschaffen van overdrachtsbelasting voor kopers van een eerste woning. Ook noemt het een \"Strong Plan for Tasmanian Renters\", verlichting van de grondbelasting en het vergroten van het woningaanbod.",
+      "src_hash": "6e9f7ccb9aae"
+    },
+    "tas.housing.lib.2": {
+      "text": "Een rapport van Homes Tasmania laat zien dat sinds oktober 2020 1.923 sociale woningen zijn gebouwd, en 836 van een doel van 2.000 woningen voor medio 2023 tot medio 2027, met 1.554 in de pijplijn. Het doel van de regering uit 2022 is 10.000 sociale en betaalbare woningen tegen 2032. Een wetsvoorstel voor een garantie op de financiering van modulaire woningen werd aangenomen in het parlement, met steun van Labor, de Greens en onafhankelijke leden.",
+      "src_hash": "b68d4f1e7085"
+    },
+    "tas.housing.lab.1": {
+      "text": "In de antwoordrede bij de State of the State van maart 2026 beloofde oppositieleider Josh Willie een plan om meer woningen te bouwen, zonder doel of kosten te noemen.",
+      "src_hash": "8276bd225557"
+    },
+    "tas.housing.grn.1": {
+      "text": "Woordvoerder wonen van de Greens, Vica Bayley, stelt dat de regering van Rockliff \"jammerlijk faalt\" om genoeg woningen te bouwen en onvoldoende investeert in publieke en sociale huisvesting. Hij koppelt dit aan de focus van de regering op het stadion bij Macquarie Point.",
+      "src_hash": "5e188af7f5c1"
+    },
+    "tas.housing.grn.2": {
+      "text": "De Groenen zeggen dat ze vanaf het begin tegen het overhevelen van sociale huisvesting buiten directe overheidscontrole waren. Ze stellen dat het wetsvoorstel om Homes Tasmania weer onder departementale controle te brengen, de openbare huisvesting en dakloosheidsdiensten weer onder directe overheidsverantwoordelijkheid zou brengen.",
+      "src_hash": "a8afdaf9ae1d"
+    },
+    "tas.housing.grn.3": {
+      "text": "De Groenen pleiten voor meer sociale en betaalbare huisvesting, ondersteund door voldoende financiering. Ze zeggen ook dat ze duidelijkheid willen over hoe de regering de openbare huisvesting zal beheren zodra de wijziging van kracht wordt.",
+      "src_hash": "dbae1c2d88f1"
+    },
+    "tas.housing.on.1": {
+      "text": "Er is geen beleid van One Nation Tasmania op staatsniveau gevonden: de partij heeft geen zetel, en haar platform was nog niet gepubliceerd toen zij werd geregistreerd (26 augustus 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.transport.lib.1": {
+      "text": "Het 2030 Strong Plan van de Tasmaanse Liberalen belooft 20 miljoen dollar voor drie nieuwe veerterminals op de Derwent over vier jaar, te beginnen bij Lindisfarne Bay, daarna Wilkinsons Point en Sandy Bay. De Liberalen beloofden ook de veerprijzen vanaf 1 juni 2024 te halveren, en de bron vermeldt daarnaast nog eens 20 miljoen dollar van de Australische regering.",
+      "src_hash": "a5898f5c63ba"
+    },
+    "tas.transport.lib.2": {
+      "text": "Het openbaar vervoer in heel Tasmanië is gratis tot juli 2027. De deelstaatregering heeft de gratis periode in de deelstaatbegroting verlengd tegen een kostenpost van $24 miljoen, nadat ze in maart drie maanden gratis reizen had aangekondigd als reactie op de hoge brandstofprijzen.",
+      "src_hash": "ceb3cb837daa"
+    },
+    "tas.transport.lib.3": {
+      "text": "Minister van Vervoer Kerry Vincent zegt dat de regering uitzoekt of ze zich permanent gratis openbaar vervoer kan veroorloven. De regering heeft het project voor een nieuw ticketingsysteem, een contract met Cubic ter waarde van $27,7 miljoen, on hold gezet terwijl ze haar opties overweegt.",
+      "src_hash": "c6558752d847"
+    },
+    "tas.transport.lab.1": {
+      "text": "In de reactie op de begroting van 2026 stelde Willie voor TasPorts om te vormen tot een \"speciaal aangewezen transportinfrastructuurentiteit\" die de schepen, ligplaatsen en terminals van TT-Line zou bezitten en de geschatte schuld van $1 miljard zou overnemen. Labor wil ook een financieringsovereenkomst met het Gemenebest voor de dienst over de Bass Strait.",
+      "src_hash": "0d23b59d83e3"
+    },
+    "tas.transport.grn.1": {
+      "text": "In de bestudeerde bronnen is geen transportbeleid van de Tasmaanse Greens gevonden.",
+      "src_hash": "d0a9a9beed0d"
+    },
+    "tas.transport.on.1": {
+      "text": "Er is geen staatsbeleid van One Nation Tasmania gevonden: de partij heeft geen zetel, en haar programma was nog niet gepubliceerd toen zij werd geregistreerd (26 augustus 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.budget.lib.1": {
+      "text": "De begroting 2026-27 (21 mei 2026, minister van Financiën Eric Abetz) bevat geen belastingverhogingen. Zij richt zich op efficiëntiewinsten van ongeveer 216 miljoen dollar in 2026-27, oplopend tot meer dan 440 miljoen dollar aan het einde van de vooruitzichtsramingen, een netto operationeel overschot \"in slechts twee jaar\", en een piek in de netto schuld in 2028-29.",
+      "src_hash": "2f25d1762d24"
+    },
+    "tas.budget.lab.1": {
+      "text": "In de geraadpleegde bronnen is geen doorgerekend alternatief begrotingsvoorstel van de Tasmaanse Labor-partij gevonden.",
+      "src_hash": "276e9e102923"
+    },
+    "tas.budget.grn.1": {
+      "text": "In de geraadpleegde bronnen is geen begrotingsreactie van de Tasmaanse Groenen gevonden.",
+      "src_hash": "8ff3f417be11"
+    },
+    "tas.budget.on.1": {
+      "text": "Geen beleid van One Nation Tasmania voor de staat is gevonden: de partij heeft geen zetel, en haar programma was nog niet gepubliceerd toen zij zich registreerde (26 augustus 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.services.lib.1": {
+      "text": "Het 2030 Strong Plan van de Tasmaanse Liberalen reserveert een extra 188 miljoen dollar over zes jaar voor een School Building Blitz, met grote renovaties van 15 scholen. Ook reserveert het 45 miljoen dollar voor een nieuwe North-West Support School in Devonport en renovatie van de Burnie North-West Support School.",
+      "src_hash": "4d9f19bc2dcc"
+    },
+    "tas.services.lib.2": {
+      "text": "De Liberalen stellen 3 miljoen dollar voor om gestructureerd leesonderwijs, inclusief fonologie, tegen 2026 uit te breiden naar de jaren 3 tot 6 van openbare basisscholen. Ook stellen zij voor 25 extra fulltime-equivalente docenten wiskunde en natuurwetenschappen aan te nemen.",
+      "src_hash": "037dc48616ac"
+    },
+    "tas.services.lib.3": {
+      "text": "In de campagneprogramma's van de Liberalen staan vijf nieuwe klinieken voor GP's met bulk-billing en 250 extra bedden via een nieuw Northern Health Complex in het Launceston General Hospital. Een nieuwsanalyse stelt dat de Liberalen de belofte van Labor voor staatsklinieken voor huisartsen evenaarden, maar in plaats daarvan subsidies zullen geven aan particuliere zorgaanbieders om de dienstverlening uit te breiden.",
+      "src_hash": "5ce610a7ba12"
+    },
+    "tas.services.lab.1": {
+      "text": "Gezondheid: in het antwoord van maart 2026 beloofde Willie \"een plan om het gezondheidsstelsel te versterken\", zonder cijfers. Onderwijs: op 19 februari 2026 stelde Labor vijf dagen kleuteronderwijs per week voor op alle openbare scholen (nu 15 uur per week), wat volgens de partij ongeveer 15 miljoen dollar kost, exclusief kapitaalinvesteringen, plus gegarandeerd voorschoolse opvang voor driejarigen. De minister van Onderwijs zei dat het plan te weinig detail en kostenramingen bevat.",
+      "src_hash": "8f6aec7bbf82"
+    },
+    "tas.services.lab.2": {
+      "text": "Justitie: Labor stelt een limiet voor van vijf vuurwapens voor recreatieve jagers en tien voor primaire producenten en sportschutters (maart 2026).",
+      "src_hash": "6d80f5d222cc"
+    },
+    "tas.services.grn.1": {
+      "text": "De Groenen zeggen dat grote bedrijven \"hun eerlijke deel moeten betalen\" om het gezondheidsstelsel volledig te bemannen en preventieve gezondheidszorg te financieren (zonder datum).",
+      "src_hash": "1445f271c22d"
+    },
+    "tas.services.grn.2": {
+      "text": "Het wetsvoorstel van de Groenen om conversietherapieën te verbieden is op 29 oktober 2026 aangenomen door het House of Assembly en gaat naar de Legislative Council. Labor steunde het met alle 10 stemmen, en de Liberals hadden een gewetensstemming.",
+      "src_hash": "7876d82b2a1a"
+    },
+    "tas.services.on.1": {
+      "text": "De staatsvoorzitter van One Nation in Tasmanië, Lee Hanson, zei dat gezondheid, kosten van levensonderhoud, energie, banen, bosbouw en vuurwapens allemaal aan bod zouden komen in het beleidsprogramma van de partij. Een nieuwe website en beleidsvoorstellen zouden \"in de komende dagen\" worden aangekondigd.",
+      "src_hash": "1ff88597f238"
+    },
+    "tas.services.on.2": {
+      "text": "Het federale One Nation heeft beloofd Australië terug te trekken uit de Wereldgezondheidsorganisatie en de \"essentiële functies\" van de Therapeutic Goods Administration onder te brengen bij het ministerie van Volksgezondheid. De partij heeft ook voorgesteld om fotolegitimatie toe te voegen aan Medicare-kaarten, en op haar website staat dat jaarlijks tot 3 miljard dollar verloren gaat door frauduleuze declaraties en misbruik van Medicare.",
+      "src_hash": "e5c150268645"
+    },
+    "tas.other.lib.1": {
+      "text": "Premier Jeremy Rockliff zegt dat de Tasmaanse Liberale parlementsleden een gewetensstemming krijgen over het wetsvoorstel van de Greens om conversietherapieën te verbieden, na een besluit van de Parlementaire Liberale Partij. Hij zegt het eens te zijn met een verbod \"als algemeen principe\", maar dat er zorgen zijn dat het wetsvoorstel te ver gaat, en hij zal amendementen overwegen.",
+      "src_hash": "cbec42238fff"
+    },
+    "tas.other.lib.2": {
+      "text": "Minister Felix Ellis zegt dat hij tegen het wetsvoorstel van de Greens zal stemmen (\"voting no\"). Minister Gavin Pearce zegt dat hij het wetsvoorstel, zoals het er nu voor staat, niet zal steunen.",
+      "src_hash": "7deeb3d54e40"
+    },
+    "tas.other.lib.3": {
+      "text": "De Tasmaanse regering zal een non-profit wettelijke autoriteit oprichten met een brede opdracht om het verzekeringsecosysteem te toezicht te houden en te ondersteunen, in plaats van een staatseigen verzekeringsmaatschappij. De regering stelt dat dit haar belofte nakomt, omdat de belofte betrekking had op \"eerlijkere, goedkopere verzekeringen\".",
+      "src_hash": "317201f92eeb"
+    },
+    "tas.other.lab.1": {
+      "text": "Op 24 november 2026 kondigde de regering aan dat de kosten van het stadion bij Macquarie Point waren gestegen tot $1,23 miljard (precinct $1,54 miljard), boven de staatsgrens van $875 miljoen. Labor stemde samen met de regering tegen een motie van de Greens om de grens te respecteren, en Willie wil dat de federale regering meer betaalt.",
+      "src_hash": "7ae7282e2133"
+    },
+    "tas.other.grn.1": {
+      "text": "De Tasmaanse Greens willen een wetsvoorstel over conversietherapie indienen. Een concept definieert een conversiepraktijk als gedrag gericht op een persoon, met of zonder diens toestemming, dat beoogt de seksuele geaardheid of genderidentiteit te veranderen, te onderdrukken of uit te roeien.",
+      "src_hash": "64bff77b7059"
+    },
+    "tas.other.grn.2": {
+      "text": "Het concept van het wetsvoorstel zou conversiepraktijken gericht op een kind toevoegen aan de definitie van 'kindermishandeling', met uitzondering van handelingen die op het moment dat ze plaatsvinden rechtmatig zijn. Het zou ook gelden voor gedrag dat deels buiten Tasmanië plaatsvindt wanneer er een 'reële en substantiële band' met de staat bestaat.",
+      "src_hash": "84c58fea2095"
+    },
+    "tas.other.on.1": {
+      "text": "De bronnen bevatten geen Tasmaans staatsbeleid over dit onderwerp. De federale One Nation stelt voor de migratie met 750.000 te verlagen over drie jaar, waarbij de netto overzeese migratie in die periode negatief is. Daarna zou het een plafond voor netto overzeese migratie van 130.000 per jaar invoeren.",
+      "src_hash": "f55e79fd256e"
+    },
+    "tas.other.on.2": {
+      "text": "De federale One Nation stelt voor het aantal plaatsen voor internationale studenten te verlagen van 590.000 naar 350.000 en de visa voor gezinsleden van studenten met een standaardvisum en van geschoolde migranten tot nul terug te brengen. Ook stelt zij een levenslang verbod voor visumoverschrijders voor en een pauze in migratie uit landen die als \"do not travel\" zijn beoordeeld vanwege terrorisme of andere extreme veiligheidsrisico's.",
+      "src_hash": "1e533fd19748"
+    },
+    "tas.polls.1": {
+      "text": "EMRS Omnibus (17 tot 18 augustus 2026, 1.000 kiezers): Liberal 26%, Labor 23%, One Nation 21%, Greens 16%, onafhankelijken 14%. Voorkeur als premier: Rockliff 37, Willie 30.",
+      "src_hash": "565857632588"
+    },
+    "tas.polls.2": {
+      "text": "EMRS (11 tot 13 mei 2026, 1.000 kiezers): Liberal 25%, Labor 24%, One Nation 19%, Greens 14%, onafhankelijken 16%. Het was de eerste keer dat de stemmen voor Liberal en Labor samen onder de 50% kwamen in de EMRS-reeks. Voorkeur als premier: Rockliff 44, Willie 25.",
+      "src_hash": "ba146c988051"
+    },
+    "tas.polls.3": {
+      "text": "Zetels in het Huis van Afgevaardigden van 35 zetels: Liberal 14, Labor 10, onafhankelijken 6, Greens 4, Shooters Fishers and Farmers 1, One Nation 0. Helen Burnet verliet de Greens om als onafhankelijke zitting te nemen op 2 januari 2026.",
+      "src_hash": "6d285a7bbd37"
+    }
+  }
+}

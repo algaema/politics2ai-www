@@ -1,0 +1,234 @@
+{
+  "strings": {
+    "title": {
+      "text": "Uchaguzi wa Tasmania 2029: Ulinganisho wa Sera za Vyama",
+      "src_hash": "638ffe0bf9aa"
+    },
+    "sub": {
+      "text": "Liberal, Labor, Greens, One Nation. Kila chama kimefanya au kupendekeza nini tangu uchaguzi wa Julai 2025. Kila hoja ina chanzo chenye namba; “haijapatikana” inamaanisha kwamba vyanzo vilivyosomwa havikusema hivyo. Imesasishwa mara ya mwisho 15 Desemba 2026.",
+      "src_hash": "b66180181044"
+    },
+    "notice": {
+      "text": "Liberals wameongoza Tasmania wakiwa wachache bungeni tangu uchaguzi wa 19 Julai 2025, chini ya Waziri Mkuu Jeremy Rockliff. Maingizo yao ni maamuzi ya serikali na hatua za Bajeti; maingizo ya vyama vingine ni mapendekezo na yanaweza kubadilika kabla ya uchaguzi ujao, ambao unaweza kuitishwa mapema zaidi. Wagombea huru na Shooters Fishers and Farmers (kiti 1) hawajashughulikiwa. One Nation haina kiti chochote na haikuwa imechapisha ilani ya Tasmania, kwa hiyo safu yake imekosa maudhui mengi.",
+      "src_hash": "703adb4b79ab"
+    },
+    "cdLabel": {
+      "text": "Hesabu ya kurudi nyuma hadi siku ya kupiga kura ya mwisho inayokadiriwa, Jumamosi 15 Septemba 2029 (saa 8:00 asubuhi AEST, tarehe iliyodhaniwa). Uchaguzi unaweza kuitishwa mapema zaidi.",
+      "src_hash": "b97d4933370d"
+    },
+    "termLine": {
+      "text": "Muda: 19 Julai 2025 hadi takriban 15 Septemba 2029 (makadirio). Asilimia {p} ya muda imepita.",
+      "src_hash": "306f759d3a72"
+    },
+    "polled": {
+      "text": "Tarehe ya makadirio imefika au imepita. Angalia Tume ya Uchaguzi ya Tasmania kwa matokeo.",
+      "src_hash": "3723c7b62e2e"
+    },
+    "noteB": {
+      "text": "Maingizo ya Liberals yanatokana na Hotuba ya Bajeti ya 2026-27; kurasa za Serikali zenyewe zilikataa ufikiaji wa kiotomatiki. Kauli kuhusu gharama au athari zinaonyeshwa kama dai la chama husika. Ukurasa wa sera wa Greens hauna tarehe. Idadi ya viti inatokana na muhtasari wa Wikipedia na haikuthibitishwa dhidi ya orodha rasmi ya Bunge.",
+      "src_hash": "12d2844d1b33"
+    },
+    "pn_lab": {
+      "text": "Tasmanian Labor",
+      "src_hash": "f19277952c82"
+    },
+    "pn_lib": {
+      "text": "Waliberali wa Tasmania",
+      "src_hash": "f2c4b506d272"
+    },
+    "pn_grn": {
+      "text": "Greens wa Tasmania",
+      "src_hash": "2b4052b5012d"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (Tasmania)",
+      "src_hash": "5cdbe1ba8c86"
+    },
+    "pd_lab": {
+      "text": "Upinzani. Kiongozi Josh Willie (tangu 20 Agosti 2025)",
+      "src_hash": "81e748174e4c"
+    },
+    "pd_lib": {
+      "text": "Iko katika serikali ya wachache. Waziri Mkuu Jeremy Rockliff",
+      "src_hash": "5af78ecbf9e0"
+    },
+    "pd_grn": {
+      "text": "Kiongozi Rosalie Woodruff; naibu kiongozi Vica Bayley",
+      "src_hash": "20789f569ba4"
+    },
+    "pd_on": {
+      "text": "Haina viti. Imesajiliwa kugombea uchaguzi wa Tasmania mnamo Agosti 2026",
+      "src_hash": "a1309d80d06e"
+    },
+    "ctx": {
+      "text": "Uchaguzi wa mwisho wa Tasmania ulifanyika tarehe 19 Julai 2025{1}. House of Assembly inaendelea kwa miaka minne baada ya kurejeshwa kwa hati za uchaguzi (writs), ambayo ilikuwa tarehe 5 Agosti 2025, na uchaguzi unaweza kuitishwa mapema zaidi. Tarehe ya kuhesabu muda wa 15 Septemba 2029 ni makadirio ya takriban ya siku ya mwisho ya kupiga kura, si tarehe iliyotangazwa{2}.",
+      "src_hash": "f485d384de8a"
+    }
+  },
+  "bullets": {
+    "tas.energy.lib.1": {
+      "text": "Bajeti ya 2026-27 (21 Mei 2026) inatoa takriban dola bilioni 1.5 kama michango ya hisa kwa biashara za serikali kwa miundombinu ya nishati, usafiri, bandari, reli, umwagiliaji na vituo vya jamii, na hotuba hiyo inataja Marinus Link kama miundombinu inayowezesha.",
+      "src_hash": "4ddc2d3a46b6"
+    },
+    "tas.energy.lab.1": {
+      "text": "Hakuna sera ya nishati ya Chama cha Labour cha Tasmania iliyopatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "44ee1500185a"
+    },
+    "tas.energy.grn.1": {
+      "text": "Hakuna sera ya nishati ya Chama cha Greens cha Tasmania iliyopatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "aef04288832a"
+    },
+    "tas.energy.on.1": {
+      "text": "Hakuna sera ya serikali ya jimbo ya One Nation Tasmania iliyopatikana: chama hakina kiti, na jukwaa lake lilikuwa bado halijachapishwa wakati lilipoandikishwa (26 Agosti 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.housing.lib.1": {
+      "text": "Jukwaa la kampeni la Tasmanian Liberals la 2024 linaorodhesha \"Nyumba 10,000 za Kijamii na za Bei Nafuu kwa Watasmania\", ushuru wa 5% wa malazi ya muda mfupi, na kuondolewa kwa stamp duty kwa wanunuzi wa nyumba ya kwanza. Pia linaorodhesha \"Mpango Imara kwa Wapangaji wa Tasmania\", unafuu wa land tax, na kuongeza usambazaji wa nyumba.",
+      "src_hash": "6e9f7ccb9aae"
+    },
+    "tas.housing.lib.2": {
+      "text": "Ripoti ya Homes Tasmania inaonyesha nyumba 1,923 za kijamii zimejengwa tangu Oktoba 2020, na 836 kati ya lengo la nyumba 2,000 kwa kipindi cha katikati ya 2023 hadi katikati ya 2027, huku 1,554 zikiwa katika mchakato. Lengo la serikali la 2022 ni nyumba 10,000 za kijamii na za bei nafuu ifikapo 2032, na mswada wa dhamana ya fedha kwa nyumba zilizotengenezwa kiwandani ulipitishwa bungeni kwa uungwaji mkono wa Labor, Greens na wabunge huru.",
+      "src_hash": "b68d4f1e7085"
+    },
+    "tas.housing.lab.1": {
+      "text": "Katika jibu la State of the State la Machi 2026, Kiongozi wa Upinzani Josh Willie aliahidi mpango wa kujenga nyumba zaidi, bila lengo wala gharama iliyotajwa.",
+      "src_hash": "8276bd225557"
+    },
+    "tas.housing.grn.1": {
+      "text": "Msemaji wa Greens wa masuala ya nyumba Vica Bayley anasema serikali ya Rockliff inafeli \"kwa kiwango cha kusikitisha\" katika kujenga nyumba za kutosha na haiwekezi vya kutosha katika nyumba za umma na za kijamii. Anaunganisha hili na mkazo wa serikali kwenye uwanja wa Macquarie Point.",
+      "src_hash": "5e188af7f5c1"
+    },
+    "tas.housing.grn.2": {
+      "text": "Wagombea wa Greens wanasema walipinga tangu mwanzo hatua ya kuhamisha makazi ya kijamii nje ya udhibiti wa moja kwa moja wa serikali. Wanasema muswada wa kurejesha Homes Tasmania chini ya udhibiti wa idara ungerudisha makazi ya umma na huduma za watu wasio na makazi chini ya uwajibikaji wa moja kwa moja wa serikali.",
+      "src_hash": "a8afdaf9ae1d"
+    },
+    "tas.housing.grn.3": {
+      "text": "Greens wanataka makazi zaidi ya kijamii na ya bei nafuu yanayoungwa mkono na ufadhili wa kutosha. Pia wanasema wanataka uwazi kuhusu jinsi serikali itakavyoendesha makazi ya umma mabadiliko yatakapoanza kutumika.",
+      "src_hash": "dbae1c2d88f1"
+    },
+    "tas.housing.on.1": {
+      "text": "Hakuna sera ya jimbo ya One Nation Tasmania iliyopatikana: chama hakina kiti chochote, na mpango wake haukuwa umechapishwa wakati kiliposajiliwa (26 Agosti 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.transport.lib.1": {
+      "text": "Mpango wa Liberals wa Tasmania wa 2030 unaitwa Strong Plan. Unaahidi dola milioni 20 kwa vituo vitatu vipya vya feri kwenye Derwent kwa muda wa miaka minne, kuanzia Lindisfarne Bay, kisha Wilkinsons Point na Sandy Bay. Liberals pia waliahidi kupunguza nauli za feri kwa nusu kuanzia 1 Juni 2024, na chanzo kinaorodhesha dola milioni 20 zaidi kutoka Serikali ya Australia.",
+      "src_hash": "a5898f5c63ba"
+    },
+    "tas.transport.lib.2": {
+      "text": "Usafiri wa umma kote Tasmania ni bure hadi Julai 2027. Serikali ya jimbo iliongeza kipindi cha bure katika bajeti ya jimbo kwa gharama ya dola milioni 24, baada ya kutangaza mwezi Machi safari za bure kwa miezi mitatu kutokana na kupanda kwa bei ya mafuta.",
+      "src_hash": "ceb3cb837daa"
+    },
+    "tas.transport.lib.3": {
+      "text": "Waziri wa Usafiri Kerry Vincent anasema serikali inapima kama inaweza kumudu kuendelea kufanya usafiri wa umma kuwa bure kwa muda usiojulikana. Serikali imesimamisha mradi mpya wa mfumo wa tiketi, mkataba na Cubic wenye thamani ya dola milioni 27.7, wakati inapima chaguzi zake.",
+      "src_hash": "c6558752d847"
+    },
+    "tas.transport.lab.1": {
+      "text": "Katika jibu la Bajeti ya 2026, Willie alipendekeza kubadilisha TasPorts kuwa \"chombo kilichojitolea kwa miundombinu ya usafiri\" ambacho kingemiliki meli, gati na vituo vya TT-Line na kuchukua deni lake linalokadiriwa kuwa dola bilioni 1. Labor pia inataka makubaliano ya ufadhili ya Jumuiya ya Madola kwa huduma ya Bass Strait.",
+      "src_hash": "0d23b59d83e3"
+    },
+    "tas.transport.grn.1": {
+      "text": "Hakuna sera ya usafiri ya Chama cha Greens cha Tasmania iliyopatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "d0a9a9beed0d"
+    },
+    "tas.transport.on.1": {
+      "text": "Hakuna sera rasmi ya jimbo la Tasmania ya chama cha One Nation iliyopatikana: chama hakina kiti chochote, na jukwaa lake la sera halikuwa limechapishwa wakati kiliposajiliwa (26 Agosti 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.budget.lib.1": {
+      "text": "Bajeti ya 2026-27 (21 Mei 2026, Waziri wa Hazina Eric Abetz) haina ongezeko lolote la kodi. Inalenga kupunguza gharama kwa takriban dola milioni 216 mwaka wa 2026-27, zikiongezeka hadi zaidi ya dola milioni 440 kufikia mwisho wa makadirio ya mbele, ziada ya uendeshaji halisi \"katika miaka miwili tu\", na kilele cha deni halisi mwaka wa 2028-29.",
+      "src_hash": "2f25d1762d24"
+    },
+    "tas.budget.lab.1": {
+      "text": "Hakuna bajeti mbadala yenye makadirio ya gharama ya Chama cha Leba cha Tasmania iliyopatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "276e9e102923"
+    },
+    "tas.budget.grn.1": {
+      "text": "Hakuna majibu ya bajeti ya Chama cha Kijani cha Tasmania yaliyopatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "8ff3f417be11"
+    },
+    "tas.budget.on.1": {
+      "text": "Hakuna sera ya serikali ya jimbo ya One Nation Tasmania iliyopatikana: chama hakina kiti, na jukwaa lake lilikuwa halijachapishwa wakati kiliposajiliwa (26 Agosti 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.services.lib.1": {
+      "text": "Mpango wa 2030 Strong wa Liberals wa Tasmania unaahidi $188 milioni za ziada kwa miaka sita kwa School Building Blitz, pamoja na maboresho makubwa katika shule 15. Pia unaahidi $45 milioni kwa Shule mpya ya Msaada ya North-West huko Devonport na maboresho ya Shule ya Msaada ya North-West ya Burnie.",
+      "src_hash": "4d9f19bc2dcc"
+    },
+    "tas.services.lib.2": {
+      "text": "Liberals wanapendekeza $3 milioni kupanua mafunzo ya kusoma yaliyopangwa, ikiwemo fonetiki, hadi Madarasa ya 3 hadi 6 katika shule za msingi za serikali kufikia 2026. Pia wanapendekeza kuajiri walimu 25 wa ziada wa hisabati na sayansi wa muda wote-sawa.",
+      "src_hash": "037dc48616ac"
+    },
+    "tas.services.lib.3": {
+      "text": "Orodha za sera za kampeni za Liberal zinajumuisha kliniki tano mpya za GP zenye bulk-billing na vitanda 250 vya ziada kupitia Kituo kipya cha Afya cha Kaskazini katika Hospitali Kuu ya Launceston. Uchambuzi wa habari unasema Liberals walilingana na ahadi ya Labor ya kliniki za GP zinazomilikiwa na serikali, lakini badala yake watatoa ruzuku kwa waendeshaji wa afya binafsi ili kupanua huduma.",
+      "src_hash": "5ce610a7ba12"
+    },
+    "tas.services.lab.1": {
+      "text": "Afya: katika jibu la Machi 2026, Willie aliahidi \"mpango wa kuimarisha mfumo wa afya\", bila takwimu zozote. Elimu: tarehe 19 Februari 2026, Labor ilipendekeza chekechea ya siku tano katika shule zote za umma (kwa sasa saa 15 kwa wiki), ambayo inasema inagharimu takriban dola milioni 15 bila kujumuisha kazi za miundombinu, pamoja na elimu ya awali iliyohakikishwa kwa watoto wa miaka mitatu. Waziri wa Elimu alisema mpango huo hauna maelezo ya kina wala makadirio ya gharama.",
+      "src_hash": "8f6aec7bbf82"
+    },
+    "tas.services.lab.2": {
+      "text": "Haki: Labor inapendekeza kikomo cha silaha tano za moto kwa wawindaji wa burudani na kumi kwa wazalishaji wa msingi na wapiga risasi wa michezo (Machi 2026).",
+      "src_hash": "6d80f5d222cc"
+    },
+    "tas.services.grn.1": {
+      "text": "Greens wanasema makampuni makubwa yanapaswa \"kulipa sehemu yao ya haki\" ili kuajiri wafanyakazi wa kutosha katika mfumo wa afya kikamilifu na kufadhili huduma za kinga za afya (tarehe haijatajwa).",
+      "src_hash": "1445f271c22d"
+    },
+    "tas.services.grn.2": {
+      "text": "Mswada wa Greens wa kupiga marufuku mazoea ya ubadilishaji wa jinsia ulipitishwa na Baraza la Wawakilishi tarehe 29 Oktoba 2026 na sasa unaenda Baraza la Kisheria. Labor iliuunga mkono kwa kura zake zote 10, na Liberals walikuwa na kura ya dhamiri.",
+      "src_hash": "7876d82b2a1a"
+    },
+    "tas.services.on.1": {
+      "text": "Rais wa jimbo wa One Nation ya Tasmania, Lee Hanson, amesema afya, gharama ya maisha, nishati, ajira, misitu na silaha za moto zote zitakuwa sehemu ya mpango wa sera wa chama. Tovuti mpya na sera zilipangwa kutangazwa \"katika siku zijazo\".",
+      "src_hash": "1ff88597f238"
+    },
+    "tas.services.on.2": {
+      "text": "One Nation ya shirikisho imeahidi kuiondoa Australia kutoka Shirika la Afya Duniani na kuhamisha \"kazi muhimu\" za Mamlaka ya Bidhaa za Tiba (Therapeutic Goods Administration) kwenda wizara ya afya. Pia imependekeza kuweka kitambulisho chenye picha kwenye kadi za Medicare, na tovuti yake inasema hadi dola bilioni 3 hupotea kila mwaka kutokana na madai ya udanganyifu na matumizi mabaya ya Medicare.",
+      "src_hash": "e5c150268645"
+    },
+    "tas.other.lib.1": {
+      "text": "Waziri Mkuu Jeremy Rockliff anasema wabunge wa Liberal wa Tasmania watakuwa na kura ya dhamiri kuhusu mswada wa Greens wa kupiga marufuku mbinu za kubadilisha mwelekeo, kufuatia uamuzi wa Chama cha Liberal Bungeni. Anasema anakubaliana na marufuku hiyo \"kama kanuni ya jumla\" lakini kuna wasiwasi kwamba mswada unakwenda mbali mno, na atazingatia marekebisho.",
+      "src_hash": "cbec42238fff"
+    },
+    "tas.other.lib.2": {
+      "text": "Waziri Felix Ellis anasema atakuwa \"akipiga kura ya hapana\" dhidi ya mswada wa Greens. Waziri Gavin Pearce anasema kwamba kwa jinsi mswada ulivyo sasa, hataunga mkono.",
+      "src_hash": "7deeb3d54e40"
+    },
+    "tas.other.lib.3": {
+      "text": "Serikali ya Tasmania itaanzisha mamlaka ya kisheria isiyo ya kutengeneza faida, yenye jukumu pana la kusimamia na kuunga mkono mfumo wa bima, badala ya kampuni ya bima inayomilikiwa na serikali. Serikali inasema hatua hii inatimiza ahadi yake, kwa kuwa ahadi ilikuwa ya \"bima ya haki zaidi na ya bei nafuu\".",
+      "src_hash": "317201f92eeb"
+    },
+    "tas.other.lab.1": {
+      "text": "Tarehe 24 Novemba 2026 Serikali ilitangaza kwamba gharama ya uwanja wa Macquarie Point imepanda hadi dola bilioni 1.23 (eneo lote dola bilioni 1.54), kiasi kinachozidi kikomo cha serikali ya jimbo cha dola milioni 875. Labor ilipiga kura pamoja na Serikali dhidi ya hoja ya Greens ya kuheshimu kikomo hicho, na Willie anataka serikali ya shirikisho ilipe zaidi.",
+      "src_hash": "7ae7282e2133"
+    },
+    "tas.other.grn.1": {
+      "text": "Greens ya Tasmania inataka kuwasilisha muswada wa mazoea ya ubadilishaji. Rasimu inafafanua mazoea ya ubadilishaji kuwa tabia inayoelekezwa kwa mtu, iwe kwa ridhaa yake au bila ridhaa yake, inayolenga kubadilisha, kukandamiza au kufuta mwelekeo wa kijinsia au utambulisho wa kijinsia.",
+      "src_hash": "64bff77b7059"
+    },
+    "tas.other.grn.2": {
+      "text": "Rasimu ya muswada ingeongeza mazoea ya ubadilishaji yanayoelekezwa kwa mtoto kwenye ufafanuzi wa 'unyanyasaji wa watoto', ikitenga vitendo ambavyo ni halali vinapofanyika. Pia ingehusu tabia inayotokea kwa sehemu nje ya Tasmania pale penye 'uhusiano wa kweli na wa kutosha' na jimbo hilo.",
+      "src_hash": "84c58fea2095"
+    },
+    "tas.other.on.1": {
+      "text": "Vyanzo havitoi sera yoyote ya jimbo la Tasmania kuhusu mada hii. One Nation ya shirikisho inapendekeza kupunguza uhamiaji kwa watu 750,000 ndani ya miaka mitatu, huku uhamiaji halisi wa ng'ambo ukiwa hasi katika kipindi hicho. Baada ya hapo, ingeweka kikomo cha uhamiaji halisi wa ng'ambo cha 130,000 kwa mwaka.",
+      "src_hash": "f55e79fd256e"
+    },
+    "tas.other.on.2": {
+      "text": "One Nation ya shirikisho inapendekeza kupunguza nafasi za wanafunzi wa kimataifa kutoka 590,000 hadi 350,000, na kupunguza viza za familia za wanafunzi wenye viza za kawaida pamoja na za wahamiaji wenye ujuzi hadi sifuri. Pia inapendekeza marufuku ya maisha yote kwa wanaokaa nchini kupita muda wa viza, na kusitisha uhamiaji kutoka nchi zilizopewa hadhi ya \"usisafiri\" kwa sababu ya ugaidi au hatari nyingine kali za usalama.",
+      "src_hash": "1e533fd19748"
+    },
+    "tas.polls.1": {
+      "text": "EMRS Omnibus (17 hadi 18 Agosti 2026, wapiga kura 1,000): Liberal 26%, Labor 23%, One Nation 21%, Greens 16%, wagombea huru 14%. Waziri mkuu anayependelewa: Rockliff 37, Willie 30.",
+      "src_hash": "565857632588"
+    },
+    "tas.polls.2": {
+      "text": "EMRS (11 hadi 13 Mei 2026, wapiga kura 1,000): Liberal 25%, Labor 24%, One Nation 19%, Greens 14%, wagombea huru 16%. Ilikuwa mara ya kwanza kwa kura za Liberal na Labor kwa pamoja kushuka chini ya 50% katika mfululizo wa EMRS. Waziri mkuu anayependelewa: Rockliff 44, Willie 25.",
+      "src_hash": "ba146c988051"
+    },
+    "tas.polls.3": {
+      "text": "Viti katika House of Assembly yenye viti 35: Liberal 14, Labor 10, wagombea huru 6, Greens 4, Shooters Fishers and Farmers 1, One Nation 0. Helen Burnet aliondoka Greens na kuwa mbunge huru tarehe 2 Januari 2026.",
+      "src_hash": "6d285a7bbd37"
+    }
+  }
+}

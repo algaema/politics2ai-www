@@ -3,22 +3,37 @@
   "jurisdiction": "au",
   "election": "tas",
   "election_date": "2029-09-15",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-15",
   "provider": "claude",
   "model": "claude-sonnet-5-5",
   "party_sources": {
     "lib": [
-      "tas.speech"
+      "tas.speech",
+      "tas.f7106d66",
+      "tas.158f77fd",
+      "tas.493b8fd6",
+      "tas.40b158d3",
+      "tas.5b875f37",
+      "tas.74a9301b",
+      "tas.2886e698"
     ],
     "lab": [
       "tas.ttSots",
       "tas.abcKinder"
     ],
     "grn": [
-      "tas.grnSite"
+      "tas.grnSite",
+      "tas.158f77fd",
+      "tas.38f12a82",
+      "tas.0dc58fb3",
+      "tas.d2051920"
     ],
     "on": [
-      "tas.pulseOn"
+      "tas.pulseOn",
+      "tas.57035b6d",
+      "tas.79afce0d",
+      "tas.ed73d0bc",
+      "tas.c432f12c"
     ]
   },
   "date_sources": [
@@ -34,17 +49,6 @@
   },
   "bullets": [
     {
-      "id": "tas.energy.lab.1",
-      "topic": "energy",
-      "party": "lab",
-      "text": "No Tasmanian Labor energy policy was found in the sources read.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": null
-    },
-    {
       "id": "tas.energy.lib.1",
       "topic": "energy",
       "party": "lib",
@@ -56,6 +60,17 @@
       "retrieved_at": "2026-12-09",
       "phase": "since",
       "dated": "2026-05-21"
+    },
+    {
+      "id": "tas.energy.lab.1",
+      "topic": "energy",
+      "party": "lab",
+      "text": "No Tasmanian Labor energy policy was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "tas.energy.grn.1",
@@ -80,6 +95,32 @@
       "dated": null
     },
     {
+      "id": "tas.housing.lib.1",
+      "topic": "housing",
+      "party": "lib",
+      "text": "The Tasmanian Liberals' 2024 campaign platform lists \"10,000 Social and Affordable Homes for Tasmanians\", a 5% short stay levy, and stamp duty removal for first home buyers. It also lists a \"Strong Plan for Tasmanian Renters\", land tax relief and growing housing supply.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.f7106d66"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2013-07-20"
+    },
+    {
+      "id": "tas.housing.lib.2",
+      "topic": "housing",
+      "party": "lib",
+      "text": "A Homes Tasmania report shows 1,923 social homes built since October 2020, and 836 of a 2,000-home target for mid-2023 to mid-2027, with 1,554 in the pipeline. The government's 2022 target is 10,000 social and affordable homes by 2032, and a modular home finance guarantee bill passed parliament with Labor, Greens and independent support.",
+      "claim_type": "fact",
+      "source_ids": [
+        "tas.158f77fd"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-12-07"
+    },
+    {
       "id": "tas.housing.lab.1",
       "topic": "housing",
       "party": "lab",
@@ -93,43 +134,44 @@
       "dated": null
     },
     {
-      "id": "tas.housing.lib.1",
-      "topic": "housing",
-      "party": "lib",
-      "text": "The 2026-27 Budget puts over $900 million over four years into housing, towards the goal of 10,000 more social and affordable homes by 2032. The First Home Owner Grant rises to $20,000 for 12 months from 1 July 2026, up from the $10,000 it was due to fall to.",
-      "claim_type": "fact",
-      "source_ids": [
-        "tas.speech"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-05-21"
-    },
-    {
-      "id": "tas.housing.lib.2",
-      "topic": "housing",
-      "party": "lib",
-      "text": "On 3 March 2026 the Premier announced that the Department of State Growth will be replaced by Building Tasmania, which takes over Homes Tasmania. The Government says this saves more than a quarter of a billion dollars, and about 250 full-time positions are to be cut.",
-      "claim_type": "fact",
-      "source_ids": [
-        "tas.abcBt"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-03-03"
-    },
-    {
       "id": "tas.housing.grn.1",
       "topic": "housing",
       "party": "grn",
-      "text": "The Greens say they want to control rising rents, strictly limit short-stay accommodation, and build more public and affordable homes (undated policy page).",
+      "text": "Greens housing spokesperson Vica Bayley says the Rockliff government is \"dismally failing\" to build enough homes and is not investing enough in public and social housing. He links this to the government's focus on the Macquarie Point stadium.",
       "claim_type": "party_claim",
       "source_ids": [
-        "tas.grnSite"
+        "tas.158f77fd"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": null
+      "dated": "2026-12-07"
+    },
+    {
+      "id": "tas.housing.grn.2",
+      "topic": "housing",
+      "party": "grn",
+      "text": "The Greens say they opposed moving social housing outside direct government control from the outset. They say the bill to put Homes Tasmania back under departmental control would return public housing and homelessness services to direct government responsibility.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.38f12a82",
+        "tas.0dc58fb3"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-11-21"
+    },
+    {
+      "id": "tas.housing.grn.3",
+      "topic": "housing",
+      "party": "grn",
+      "text": "The Greens call for more social and affordable housing backed by adequate funding. They also say they want clarity on how the government will run public housing once the change takes effect.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.38f12a82"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-11-21"
     },
     {
       "id": "tas.housing.on.1",
@@ -143,26 +185,51 @@
       "dated": null
     },
     {
+      "id": "tas.transport.lib.1",
+      "topic": "transport",
+      "party": "lib",
+      "text": "The Tasmanian Liberals' 2030 Strong Plan promises $20 million for three new Derwent ferry terminals over four years, starting with Lindisfarne Bay, then Wilkinsons Point and Sandy Bay. The Liberals also promised to halve ferry fares from 1 June 2024, and the source lists a further $20 million from the Australian Government.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.493b8fd6"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2024-02-22"
+    },
+    {
+      "id": "tas.transport.lib.2",
+      "topic": "transport",
+      "party": "lib",
+      "text": "Public transport across Tasmania is free until July 2027. The state government extended the free period in the state budget at a cost of $24 million, after announcing three months of free travel in March in response to high fuel prices.",
+      "claim_type": "fact",
+      "source_ids": [
+        "tas.40b158d3"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-11-02"
+    },
+    {
+      "id": "tas.transport.lib.3",
+      "topic": "transport",
+      "party": "lib",
+      "text": "Transport Minister Kerry Vincent says the government is working out whether it can afford to keep public transport free indefinitely. The government has put the new ticketing system project, a contract with Cubic worth $27.7 million, on pause while it considers its options.",
+      "claim_type": "fact",
+      "source_ids": [
+        "tas.40b158d3"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-11-02"
+    },
+    {
       "id": "tas.transport.lab.1",
       "topic": "transport",
       "party": "lab",
       "text": "In the 2026 Budget reply Willie proposed turning TasPorts into a \"dedicated transport infrastructure entity\" that would own TT-Line's ships, berths and terminals and take on its estimated $1 billion debt. Labor also wants a Commonwealth funding agreement for the Bass Strait service.",
       "claim_type": "party_claim",
       "source_ids": [
-        "tas.abcTtline"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-05-26"
-    },
-    {
-      "id": "tas.transport.lib.1",
-      "topic": "transport",
-      "party": "lib",
-      "text": "The 2026-27 Budget includes $506 million in equity for TT-Line over four years, continues free public transport and puts $145 million into the Bass Highway. The speech says almost half of the $3.5 billion general government infrastructure program goes to roads and bridges.",
-      "claim_type": "fact",
-      "source_ids": [
-        "tas.speech",
         "tas.abcTtline"
       ],
       "retrieved_at": "2026-12-09",
@@ -192,17 +259,6 @@
       "dated": null
     },
     {
-      "id": "tas.budget.lab.1",
-      "topic": "budget",
-      "party": "lab",
-      "text": "No Tasmanian Labor costed alternative budget was found in the sources read.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": null
-    },
-    {
       "id": "tas.budget.lib.1",
       "topic": "budget",
       "party": "lib",
@@ -214,6 +270,17 @@
       "retrieved_at": "2026-12-09",
       "phase": "since",
       "dated": "2026-05-21"
+    },
+    {
+      "id": "tas.budget.lab.1",
+      "topic": "budget",
+      "party": "lab",
+      "text": "No Tasmanian Labor costed alternative budget was found in the sources read.",
+      "claim_type": "not_found",
+      "source_ids": [],
+      "retrieved_at": "2026-12-09",
+      "phase": "since",
+      "dated": null
     },
     {
       "id": "tas.budget.grn.1",
@@ -236,6 +303,46 @@
       "retrieved_at": "2026-12-09",
       "phase": "since",
       "dated": null
+    },
+    {
+      "id": "tas.services.lib.1",
+      "topic": "services",
+      "party": "lib",
+      "text": "The Tasmanian Liberals' 2030 Strong Plan commits an additional $188 million over six years for a School Building Blitz, with major upgrades at 15 schools. It also commits $45 million for a new North-West Support School in Devonport and upgrades to the Burnie North-West Support School.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.5b875f37"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2024-03-14"
+    },
+    {
+      "id": "tas.services.lib.2",
+      "topic": "services",
+      "party": "lib",
+      "text": "The Liberals propose $3 million to extend structured literacy, including phonics, to Years 3 to 6 in government primary schools by 2026. They also propose recruiting 25 extra full-time-equivalent maths and science teachers.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.5b875f37"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "before",
+      "dated": "2024-03-14"
+    },
+    {
+      "id": "tas.services.lib.3",
+      "topic": "services",
+      "party": "lib",
+      "text": "Liberal campaign policy listings include five new GP bulk-billing clinics and 250 additional beds through a new Northern Health Complex at the Launceston General Hospital. A news analysis says the Liberals matched Labor's pledge for state-owned GP clinics but will instead give grants to private health operators to expand services.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.f7106d66",
+        "tas.74a9301b"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-05-14"
     },
     {
       "id": "tas.services.lab.1",
@@ -263,32 +370,6 @@
       "retrieved_at": "2026-12-09",
       "phase": "since",
       "dated": null
-    },
-    {
-      "id": "tas.services.lib.1",
-      "topic": "services",
-      "party": "lib",
-      "text": "Health is the largest expenditure in the 2026-27 Budget, at $15 billion over the Budget and forward estimates. It adds more than $165 million for bulk-billing GP clinics, women's health and workforce, $15 million for the Huon Valley Health Precinct and $363 million for the Launceston General Hospital redevelopment.",
-      "claim_type": "fact",
-      "source_ids": [
-        "tas.speech"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-05-21"
-    },
-    {
-      "id": "tas.services.lib.2",
-      "topic": "services",
-      "party": "lib",
-      "text": "The Budget continues free school lunch and breakfast programs, directs over $300 million to frontline policing, patrols and family-violence responses, and over $39 million over four years for legal assistance.",
-      "claim_type": "fact",
-      "source_ids": [
-        "tas.speech"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-05-21"
     },
     {
       "id": "tas.services.grn.1",
@@ -320,12 +401,66 @@
       "id": "tas.services.on.1",
       "topic": "services",
       "party": "on",
-      "text": "No One Nation Tasmania state policy was found: the party holds no seat, and its platform had not been published when it was registered (26 August 2026).",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
+      "text": "Tasmanian One Nation's state president Lee Hanson said health, cost of living, energy, jobs, forestry and firearms would all feature in the party's policy platform. A new website and policies were due to be announced \"in the coming days\".",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.57035b6d"
+      ],
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": null
+      "dated": "2026-08-26"
+    },
+    {
+      "id": "tas.services.on.2",
+      "topic": "services",
+      "party": "on",
+      "text": "The federal One Nation has promised to withdraw Australia from the World Health Organization and to roll the Therapeutic Goods Administration's \"essential functions\" into the health department. It has also proposed adding photo ID to Medicare cards, and its website says up to $3bn is lost annually to fraudulent claims and misuse of Medicare.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.79afce0d"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-06-16"
+    },
+    {
+      "id": "tas.other.lib.1",
+      "topic": "other",
+      "party": "lib",
+      "text": "Premier Jeremy Rockliff says Tasmanian Liberal MPs will have a conscience vote on the Greens' bill to ban conversion practices, following a decision of the Parliamentary Liberal Party. He says he agrees with a ban \"as a general principle\" but that there are concerns the bill goes too far, and he will consider amendments.",
+      "claim_type": "fact",
+      "source_ids": [
+        "tas.2886e698"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-09-25"
+    },
+    {
+      "id": "tas.other.lib.2",
+      "topic": "other",
+      "party": "lib",
+      "text": "Minister Felix Ellis says he will be \"voting no\" on the Greens' bill. Minister Gavin Pearce says that as the bill currently stands he won't support it.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.2886e698"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-09-25"
+    },
+    {
+      "id": "tas.other.lib.3",
+      "topic": "other",
+      "party": "lib",
+      "text": "The Tasmanian government will set up a not-for-profit statutory authority with a broad mandate to oversee and support the insurance ecosystem, rather than a state-owned insurance company. The government says this fulfils its commitment, because the promise was for \"fairer, cheaper insurance\".",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.74a9301b"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-05-14"
     },
     {
       "id": "tas.other.lab.1",
@@ -342,45 +477,58 @@
       "dated": "2026-12-08"
     },
     {
-      "id": "tas.other.lib.1",
-      "topic": "other",
-      "party": "lib",
-      "text": "The Government says it will build the stadium regardless of cost and exceed the $875 million state cap, and plans to sign a build contract with BESIX Watpac. The federal government has committed $240 million and the AFL $15 million. Parliament approved the project in December 2025.",
-      "claim_type": "fact",
-      "source_ids": [
-        "tas.abcStadium",
-        "tas.abcLabor"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-12-08"
-    },
-    {
       "id": "tas.other.grn.1",
       "topic": "other",
       "party": "grn",
-      "text": "The Greens oppose the stadium, calling it a \"billion dollar price tag that we just can't afford\", and moved a motion in November 2026 to enforce the $875 million cap, which failed.",
+      "text": "The Tasmanian Greens are seeking to introduce a conversion practices bill. A draft defines a conversion practice as conduct directed towards a person, with or without their consent, that seeks to change, suppress or eradicate sexual orientation or gender identity.",
       "claim_type": "party_claim",
       "source_ids": [
-        "tas.grnSite",
-        "tas.abcStadium"
+        "tas.d2051920"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-11-24"
+      "dated": "2026-07-11"
+    },
+    {
+      "id": "tas.other.grn.2",
+      "topic": "other",
+      "party": "grn",
+      "text": "The draft bill would add conversion practices directed towards a child to the definition of 'child abuse', excluding acts that are lawful when they occur. It would also apply to conduct partly outside Tasmania where there is a 'real and substantial link' to the state.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.d2051920"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-07-11"
     },
     {
       "id": "tas.other.on.1",
       "topic": "other",
       "party": "on",
-      "text": "One Nation was cleared to run in Tasmanian elections on 26 August 2026. Pauline Hanson said health, cost of living, energy, jobs, forestry and firearms are expected to feature in its policies.",
+      "text": "The sources give no Tasmanian state policy on this topic. The federal One Nation proposes cutting migration by 750,000 over three years, with net overseas migration negative during that period. After that it would set a net overseas migration ceiling of 130,000 a year.",
       "claim_type": "party_claim",
       "source_ids": [
-        "tas.pulseOn"
+        "tas.ed73d0bc",
+        "tas.c432f12c"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-08-26"
+      "dated": "2026-09-13"
+    },
+    {
+      "id": "tas.other.on.2",
+      "topic": "other",
+      "party": "on",
+      "text": "The federal One Nation proposes cutting international student places from 590,000 to 350,000 and cutting visas for families of students on standard visas and of skilled migrants to zero. It also proposes a lifetime ban for visa overstayers and a pause on migration from countries rated \"do not travel\" for terrorism or other extreme security risks.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "tas.c432f12c",
+        "tas.ed73d0bc"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-09-13"
     },
     {
       "id": "tas.polls.1",

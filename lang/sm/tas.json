@@ -1,0 +1,218 @@
+{
+  "strings": {
+    "title": {
+      "text": "Fa'atonuga o Palota Tasmania 2029: Fa'atusatusaga o Faiga Fa'avae a Pati",
+      "src_hash": "638ffe0bf9aa"
+    },
+    "sub": {
+      "text": "Liberal, Labor, Greens, One Nation. O mea na faia po'o na fa'atinoina e pati ta'itasi talu ai le palota o Iulai 2025. O upu ta'itasi e iai le punaoa fa'anumera; “e lei maua” o lona uiga e lei ta'ua i punaoa na faitauina. Na fa'afouina mai i le 15 Tesema 2026.",
+      "src_hash": "b66180181044"
+    },
+    "notice": {
+      "text": "Ua pule le Liberal i Tasmania i se tulaga le matagaluega talu ai le palota o le 19 Iulai 2025, lalo o le Sili Jeremy Rockliff. O mea o lo'o tusia mo le Liberal o ni fa'aiuga a le malo ma ni mea o le Budget; o mea o pati isi o ni fuafuaga ma e mafai ona suia a'o le'i o'o i le palota e sosoo ai, lea e mafai ona valaʻau muamua. E le aofia tagata tuto'atasi ma le Shooters Fishers and Farmers (1 nofoa). E leai se nofoa a le One Nation ma e leai sana faiga fa'avae na lolomiina mo Tasmania, o lea e tele lava le fa'aletonu o lona kolama.",
+      "src_hash": "703adb4b79ab"
+    },
+    "cdLabel": {
+      "text": "Fa'agaau i le aso palota mulimuli fa'atatauina, Aso Gafua 15 Setema 2029 (8:00 i le taeao AEST, aso ua fa'atatauina). E mafai ona valaʻau muamua le palota.",
+      "src_hash": "b97d4933370d"
+    },
+    "termLine": {
+      "text": "Vaitau: 19 Iulai 2025 e oo atu i le tusa ma 15 Setema 2029 (fuafuaga). {p}% ua mavae.",
+      "src_hash": "306f759d3a72"
+    },
+    "polled": {
+      "text": "Ua oo mai pe ua mavae le aso fuafuaga. Siaki le Tasmanian Electoral Commission mo iuga.",
+      "src_hash": "3723c7b62e2e"
+    },
+    "noteB": {
+      "text": "Mataupu a le Liberals ua maua mai i le Lauga o le Tusi Tau Tupe 2026-27; o itulau a le Malo na musu i le tuʻuina atu o faiga otometi. O finauga e uiga i tau poʻo aafiaga ua faaalia o le finauga a lela pati. O itulau o faiga a le Greens e leai ni aso. O numera o nofoa e mai i aotelega a Wikipedia ma e lei siaki i lisi a le Palemene.",
+      "src_hash": "12d2844d1b33"
+    },
+    "pn_lab": {
+      "text": "Tasmanian Labor",
+      "src_hash": "f19277952c82"
+    },
+    "pn_lib": {
+      "text": "Tasmanian Liberals",
+      "src_hash": "f2c4b506d272"
+    },
+    "pn_grn": {
+      "text": "Tasmanian Greens",
+      "src_hash": "2b4052b5012d"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (Tasmania)",
+      "src_hash": "5cdbe1ba8c86"
+    },
+    "pd_lab": {
+      "text": "Oppositio. Taitai Josh Willie (talu mai 20 Aukuso 2025)",
+      "src_hash": "81e748174e4c"
+    },
+    "pd_lib": {
+      "text": "I le malo itiiti (minority government). Palemia Jeremy Rockliff",
+      "src_hash": "5af78ecbf9e0"
+    },
+    "pd_grn": {
+      "text": "Taitai Rosalie Woodruff; sui taitai Vica Bayley",
+      "src_hash": "20789f569ba4"
+    },
+    "pd_on": {
+      "text": "Leai ni nofoa. Kua resitala e tauva i palota a Tasmania ia Aukuso 2026",
+      "src_hash": "a1309d80d06e"
+    },
+    "ctx": {
+      "text": "Na faia le palota gafa a Tasmania i le aso 19 Iulai 2025{1}. E faaauau le House of Assembly mo fa tausaga talu ai le toe avanoa o tusi faatonu, o le aso 5 Aukuso 2025, ma e mafai ona valaauina le palota i se taimi muamua. O le aso 15 Setema 2029 o se faitauga o le aso palota mulimuli tele lava, ae le o se aso ua faaalia{2}.",
+      "src_hash": "f485d384de8a"
+    }
+  },
+  "bullets": {
+    "tas.energy.lib.1": {
+      "text": "O le Tuatusi Tupe 2026-27 (21 Me 2026) e tuʻuina atu ai le tusa ma le $1.5 piliona o sapalai tupe i pisinisi a le malo mo faavaaiga o le malosi, felauaiga, uafu, nofoaga o alavai, vai faatoʻaga ma nofoaga faaaiga i le nuu, ma o le lauga e taʻua ai le Marinus Link o se faavaaiga e lagolagoina ai isi mea.",
+      "src_hash": "4ddc2d3a46b6"
+    },
+    "tas.energy.lab.1": {
+      "text": "Leai se faiga a le Tasmanian Labor e uiga i le malosi na maua i faamatalaga na suesuega.",
+      "src_hash": "44ee1500185a"
+    },
+    "tas.energy.grn.1": {
+      "text": "Leai se faiga a le Tasmanian Greens e uiga i le malosi na maua i faamatalaga na suesuega.",
+      "src_hash": "aef04288832a"
+    },
+    "tas.energy.on.1": {
+      "text": "Leai se faiga a One Nation Tasmania a le setete na maua: e leai sana nofoa i le palemene, ma o lana faiga lautele Ma le taimi na resitalaina ai (26 Aukuso 2026) na lei lolomiina.",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.housing.lib.1": {
+      "text": "Na lisi e le Liberal Tasmania i lana faiga o le tausaga 2024 le \"10,000 Fale Lagolago ma Taugofie mo Tagata Tasmania\", se totogi 5% mo fale nofo puupuu, ma le aveeseina o le totogi tautala mo tagata faatau fale muamua. E lisi foi le \"Faiga Malosi mo Tagata Tasmania e Nofoaga Faaapa\", le faaitiitiina o le totogi o fanua, ma le faatuputupuina o fale e sili atu.",
+      "src_hash": "6e9f7ccb9aae"
+    },
+    "tas.housing.lib.2": {
+      "text": "Ua faaali mai e se lipoti a Homes Tasmania e 1,923 fale lagolago ua fausia talu ai Oketopa 2020, ma e 836 o se sini o 2,000 fale mo le vaitau mai le ogatotonu o 2023 i le ogatotonu o 2027, ma e 1,554 o loo i le faagasologa. O le sini a le malo o le 2022 o le 10,000 fale lagolago ma taugofie e oo i le 2032, ma se pili e faatamaoaia ai fale faamanu na pasia i le palemene ma le lagolago a Labor, Greens ma tagata tuto'atasi.",
+      "src_hash": "b68d4f1e7085"
+    },
+    "tas.housing.lab.1": {
+      "text": "I le tali a le State of the State ia Mati 2026, na folafola e Josh Willie, Taitai o le Tetee, se fuafuaga e fausia ai le sili atu o fale, e aunoa ma se sini po o se tau.",
+      "src_hash": "8276bd225557"
+    },
+    "tas.housing.grn.1": {
+      "text": "Ua fai mai Vica Bayley, o le sui-tautala a Greens mo fale, e \"faaletonu tele\" le malo a Rockliff i le fausiaina o fale e ogatotonu, ma e le o tuuina atu ni tupe e lava i fale a le malo ma fale lagolago. Na ia faapipiiina lenei mea i le taulaga a le malo i le faleitumalo o Macquarie Point.",
+      "src_hash": "5e188af7f5c1"
+    },
+    "tas.housing.grn.2": {
+      "text": "Ua fai mai le Greens na latou tetee mai le amataga i le tulafono e toe faaliliuina ai le Homes Tasmania i lalo o le pulega a le matagaluega. Ua latou fai mai o le tulafono lea o le a toe faia ai le tiute tuusaʻo a le malo i fale nofoaiga lautele ma auaunaga mo le le fale nofo.",
+      "src_hash": "a8afdaf9ae1d"
+    },
+    "tas.housing.grn.3": {
+      "text": "Ua valaaulia e le Greens le faateleina o fale nofoaiga lautele ma fale nofoaiga e mafa ona fai, faatasi ai ma tupe lava e lagolagoina. Ua latou fai mai foi e manaʻo i se faamatalaga manino e uiga i le auala e faagaoioia ai e le malo fale nofoaiga lautele pe a uma ona amata le suiga.",
+      "src_hash": "dbae1c2d88f1"
+    },
+    "tas.housing.on.1": {
+      "text": "E leai se faiga faavaitaimi a One Nation Tasmania na maua: e leai se nofoa a le pati, ma o lana faiga e le'i lolomiina ina ua resitala i le aso 26 Aukuso 2026.",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.transport.lib.1": {
+      "text": "O le Strong Plan 2030 a le Tasmanian Liberals e folafola ai le $20 miliona mo ni nofoaga vaa e tolu fou i le Derwent i le toe lua tausaga, amata i Lindisfarne Bay, ona sosoo ai lea ma Wilkinsons Point ma Sandy Bay. Ua folafola foi e le Liberals le faaitiitia i le afa o tau o vaa i le 1 Iuni 2024, ma o le faamatalaga e lisiina ai le isi $20 miliona mai le Malo o Ausetalia.",
+      "src_hash": "a5898f5c63ba"
+    },
+    "tas.transport.lib.2": {
+      "text": "E saoloto le faigaluega lautele i Tasmania seia oo i Iulai 2027. Na faalauiteleina e le malo a le setete le vaitaimi saoloto i le tupe a le setete, ma e $24 miliona le tau. Na muamua ona faasalalauina i Mati le malaga saoloto mo masina e tolu, ona o le maualuga o tau o suauu.",
+      "src_hash": "ceb3cb837daa"
+    },
+    "tas.transport.lib.3": {
+      "text": "Ua fai mai le Minisita o Faigaluega, Kerry Vincent, o loo suesueina e le malo pe mafai ona ia totogi le faaauauina o le faigaluega lautele saoloto e aunoa ma se taimi faatapulaa. Ua faatoaga e le malo le galuega o le faiga fou o faatauga o pepa malaga, o se konekarate ma Cubic e $27.7 miliona le tau, ina ia suesueina ai ona filifiliga.",
+      "src_hash": "c6558752d847"
+    },
+    "tas.transport.lab.1": {
+      "text": "I le tali a le Tapaʻaga 2026, na fautua ai e Willie ina ia liliuina TasPorts i se \"faalapotopotoga faapitoa o le faatinoga o faigaluega\" e umia ai vaa, nofoaga tautau ma nofoaga faamau a TT-Line, ma ave ai foi lana aitalafu ua tusa ma $1 piliona. E manaʻo foi Labor e iai se feagaiga tupe a le Commonwealth mo le auaunaga o Bass Strait.",
+      "src_hash": "0d23b59d83e3"
+    },
+    "tas.transport.grn.1": {
+      "text": "E leai se faiga faigaluega a le Tasmanian Greens na maua i punaoa na faitauina.",
+      "src_hash": "d0a9a9beed0d"
+    },
+    "tas.transport.on.1": {
+      "text": "E leai se faiga a le setete o One Nation Tasmania na maua: e leai se nofoa a le pati, ma o lana faiga e le'i lolomiina ina ua resitala (26 Aukuso 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.budget.lib.1": {
+      "text": "O le Tupe a le 2026-27 (21 Me 2026, Taitai o Tupe Eric Abetz) e leai ni faalapotopotoga o tupe. E faamoemoe i faaitiitiga tupe e tusa ma $216 miliona i le 2026-27, e siitia i le silia ma $440 miliona i le faaiuga o tau faatatauga i luma, o se tupe faaopoopo o le galuega \"i ni nai tausaga\", ma le maualuga o aitalafu sili ona tele i le 2028-29.",
+      "src_hash": "2f25d1762d24"
+    },
+    "tas.budget.lab.1": {
+      "text": "E leai se tusi tupe filifilia a le Leipa a Tasmania na maua i faamaumauga na faitauina.",
+      "src_hash": "276e9e102923"
+    },
+    "tas.budget.grn.1": {
+      "text": "E leai se tali a le Tupe a le Greens o Tasmania na maua i faamaumauga na faitauina.",
+      "src_hash": "8ff3f417be11"
+    },
+    "tas.budget.on.1": {
+      "text": "Leai se faiga a One Nation Tasmania mo le setete: e leai se nofoa a le pati, ma o lana polisi e lei lomia i le taimi na resitala ai (26 Aukuso 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.services.lib.1": {
+      "text": "O le 2030 Strong Plan a Tasmanian Liberals e folafola ai le $188 miliona faaopoopo mo ono tausaga mo le School Building Blitz, ma faafouga tetele i aoga e 15. E folafola fo'i le $45 miliona mo se Ao Lagolago Aoga Faapitoa fou i Devonport ma faafouga o le Burnie North-West Support School.",
+      "src_hash": "4d9f19bc2dcc"
+    },
+    "tas.services.lib.2": {
+      "text": "E folafola e le Liberals le $3 miliona e faalautele ai le structured literacy, e aofia ai le phonics, i Tausaga 3 i le 6 i aoga autu a le malo ia 2026. E folafola fo'i le faaulufale mai o faiaoga maths ma saienisi e 25 e tumau i galuega atoa.",
+      "src_hash": "037dc48616ac"
+    },
+    "tas.services.lib.3": {
+      "text": "O lisi o polisi a le pooti a Liberals e aofia ai ogaumu GP fou e lima mo le bulk-billing ma 250 isi nofoaga faamalosi e ala i le Northern Health Complex fou i le Launceston General Hospital. E fai mai se iloiloga o tala na tusa ma le folafolaga a Labor mo ogaumu GP a le setete, ae o le a avatu mo nei meaalofa i tagata tautua soifua maloloina tumau e faalautele ai tautuaga.",
+      "src_hash": "5ce610a7ba12"
+    },
+    "tas.services.lab.1": {
+      "text": "Soifua maloloina: i le tali ia Mati 2026, na folafola ai e Willie \"se fuafuaga e faamalosia ai le faiga o soifua maloloina\", ae leai ni numera. Aoga: i le aso 19 Fepuari 2026, na fautua ai e Labor le aoga kinitegaten i aso e lima i aoga lautele uma (o lenei e 15 itula i le vaiaso), lea e fai mai e tusa ma $15 miliona e aunoa ma galuega faavaomalo, ma le aoga muamua mo tamaiti e tolu tausaga e faamautinoaina. Na fai mai le Minisita o Aoga e leai le faamatalaga atoatoa ma tau o le fuafuaga.",
+      "src_hash": "8f6aec7bbf82"
+    },
+    "tas.services.lab.2": {
+      "text": "Faamasinoga: Labor e fautua ai se tapulaa o pu e lima mo tagata faafiafia i le manu, ma e sefulu mo tagata faatupu oloa autu ma tagata pu i taaloga (Mati 2026).",
+      "src_hash": "6d80f5d222cc"
+    },
+    "tas.services.grn.1": {
+      "text": "Greens fai mai e tatau i kamupani tetele ona \"totogi lo latou vaega tatau\" e faamalosia atoa ai le faiga o soifua maloloina ma faatupe le soifua maloloina puipui (leai se aso na faailoa).",
+      "src_hash": "1445f271c22d"
+    },
+    "tas.services.grn.2": {
+      "text": "Pili a Greens e faasaina ai faiga o le suia o tagata (conversion practices) na pasi i le Fale o Faipule i le aso 29 Oketopa 2026 ma alu i le Fale Faavae. Na lagolago ai Labor ma pōti uma e 10, ae sa i ai le pōti a le lotomalie mo Liberal.",
+      "src_hash": "7876d82b2a1a"
+    },
+    "tas.other.lib.3": {
+      "text": "E fai e le Malo o Tasmania se pulega faavae e le faia ni tupe mo le tupe (not-for-profit), e lautele lana faamoemoega e pulea ma lagolagoina le siosiomaga o inisiua, nai lo se kamupani inisiua e pule ai le setete. E fai mai le Malo o lenei mea e faamaonia ai lana tiutetauave, aua o le folafolaga sa mo \"inisiua sili ona tatau ma taugofie\".",
+      "src_hash": "317201f92eeb"
+    },
+    "tas.other.lab.1": {
+      "text": "I le aso 24 Novema 2026, na faasalalau ai e le Malo o le tau o le faletalimalo Macquarie Point ua siitia i le $1.23 piliona (le itu faalatalata $1.54 piliona), ua sili atu nai lo lana tapulaa setete $875 miliona. Na palota Labor faatasi ma le Malo e tetee i se talosaga a Greens e faamaonia ai le tapulaa, ma o Willie e manao le malo feterale e totogi atili.",
+      "src_hash": "7ae7282e2133"
+    },
+    "tas.other.grn.1": {
+      "text": "Ua taumafai le Greens o Tasmania e tuuina atu se pili o conversion practices. Ua faamatalaina e le faataitaiga o le pili o se conversion practice o se amio e faia i se tagata, faatagaina pe leai lona loto malie, e taumafai e suia, faaitiitia pe faaumatia le faafeusuaiga o le tagata (sexual orientation) po o le tulaga o le itupa (gender identity).",
+      "src_hash": "64bff77b7059"
+    },
+    "tas.other.grn.2": {
+      "text": "E faaopoopo e le pili faataitaiga conversion practices e faia i se tamaiti i le faamatalaga o 'child abuse', e aunoa ai gaioiga e aoga pe a faia. E faaaogaina foi i amioga e faia i fafo atu o Tasmania i se itu, pe a iai se 'real and substantial link' ma le setete.",
+      "src_hash": "84c58fea2095"
+    },
+    "tas.other.on.1": {
+      "text": "E leai ni faamatalaga o loo maua mai ia puna e uiga i se faiga a le setete o Tasmania i lenei mataupu. O le One Nation a le feterale e fuafuaina ona faaitiitia le malaga mai fafo i le 750,000 i le tolu tausaga, ma o le net overseas migration e maualalo i lea vaitau. Ina ua mavae lena, e tuuina atu e ia se tapulaa o le net overseas migration e 130,000 i le tausaga.",
+      "src_hash": "f55e79fd256e"
+    },
+    "tas.other.on.2": {
+      "text": "O le One Nation a le feterale e fuafuaina ona faaitiitia nofoaga o tamaiti aoga mai atunuu i fafo mai le 590,000 i le 350,000, ma faaitiitia viza mo aiga o tamaiti aoga i viza masani ma tagata faatufugaga poto i le zero. E fuafuaina foi se faasalaga e le mafai ona toe foi mai mo tagata ua uma ona pau a latou viza, ma le taofiofia o malaga mai atunuu ua faavasegaina o \"do not travel\" ona o le lamatiaga o faiga faatupu fasioti tagata poo isi lamatiaga tetele o le saogalemu.",
+      "src_hash": "1e533fd19748"
+    },
+    "tas.polls.1": {
+      "text": "EMRS Omnibus (17 i le 18 Aukuso 2026, 1,000 tagata palota): Liberal 26%, Labor 23%, One Nation 21%, Greens 16%, tagata tutoatasi 14%. Palemia e filifilia: Rockliff 37, Willie 30.",
+      "src_hash": "565857632588"
+    },
+    "tas.polls.2": {
+      "text": "EMRS (11 i le 13 Me 2026, 1,000 tagata palota): Liberal 25%, Labor 24%, One Nation 19%, Greens 14%, tagata tutoatasi 16%. O le taimi muamua lea na pa'u ai le palota a Liberal ma Labor i lalo o le 50% i le faasologa o EMRS. Palemia e filifilia: Rockliff 44, Willie 25.",
+      "src_hash": "ba146c988051"
+    },
+    "tas.polls.3": {
+      "text": "Nofoaga i le Fale o le Fonotaga e 35 nofoaga: Liberal 14, Labor 10, sui tuto'atasi 6, Greens 4, Shooters Fishers and Farmers 1, One Nation 0. Helen Burnet na tuua le Greens ina ia nofo ma le tuto'atasi i le aso 2 Ianuari 2026.",
+      "src_hash": "6d285a7bbd37"
+    }
+  }
+}
