@@ -74,10 +74,12 @@ def merge_translations(root, election_id, data, src):
     texts = {b['id']: b['text'] for b in data['bullets']}
     order = list(texts)
     for f in sorted(src.glob('*.json')):
-        if f.stem not in codes or not (root / 'lang' / f.stem / f'{election_id}.json').exists():
+        if f.stem not in codes:
             sys.exit(f'translation file for an unknown language: {f.name}')
         new = json.loads(f.read_text())
-        t = json.loads((root / 'lang' / f.stem / f'{election_id}.json').read_text())
+        dest = root / 'lang' / f.stem / f'{election_id}.json'
+        # An election's first translation into a language creates its file.
+        t = json.loads(dest.read_text()) if dest.exists() else {'strings': {}, 'bullets': {}}
         for kind, ref in (('bullets', texts), ('strings', english)):
             for key, e in (new.get(kind) or {}).items():
                 ok = (key in ref and isinstance(e, dict) and isinstance(e.get('text'), str) and 0 < len(e['text']) <= 4 * len(ref[key]) + 100
@@ -87,7 +89,7 @@ def merge_translations(root, election_id, data, src):
                 if ok:
                     t.setdefault(kind, {})[key] = {'text': e['text'], 'src_hash': e['src_hash']}
         t['bullets'] = {k: t['bullets'][k] for k in order if k in t.get('bullets', {})}
-        (root / 'lang' / f.stem / f'{election_id}.json').write_text(json.dumps(t, indent=2, ensure_ascii=False) + '\n')
+        dest.write_text(json.dumps(t, indent=2, ensure_ascii=False) + '\n')
 
 
 def drop_stale_translations(root, election_id, ids):
