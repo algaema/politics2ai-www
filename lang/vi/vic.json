@@ -1,0 +1,330 @@
+{
+  "strings": {
+    "title": {
+      "text": "Bầu cử Victoria 2030: So sánh chính sách các đảng",
+      "src_hash": "0e6ea7d55b3d"
+    },
+    "sub": {
+      "text": "Liên minh Tự do-Quốc gia (Liberal-National Coalition), Đảng Xanh (Greens), Đảng Lao động (Labor), One Nation. Các đảng đã đưa ra gì trong cuộc bầu cử tháng 11 năm 2026, và đã thay đổi gì kể từ đó. Mỗi điểm đều có nguồn được đánh số. Cập nhật lần cuối ngày 15 tháng 12 năm 2026.",
+      "src_hash": "5b32fa0bfe79"
+    },
+    "notice": {
+      "text": "Đảng Lao động đã mất quyền điều hành chính phủ trong cuộc bầu cử ngày 28 tháng 11 năm 2026, nên các cam kết tranh cử của đảng này sẽ không được thực hiện trừ khi chính phủ hoặc quốc hội mới thông qua. Điều tương tự cũng áp dụng cho Đảng Xanh và One Nation. Các cam kết tranh cử của Liên minh có thể cũng thay đổi vì hiện nay Liên minh đang nắm chính quyền. Mỗi điểm được đánh dấu là đã nói trước hay sau cuộc bầu cử, kèm ngày của nguồn mới nhất.",
+      "src_hash": "52d5f3a060be"
+    },
+    "cdLabel": {
+      "text": "Đếm ngược đến cuộc bầu cử tiếp theo: Thứ Bảy, ngày 30 tháng 11 năm 2030, 8:00 sáng (AEDT) (ngày giả định)",
+      "src_hash": "a2257b14c40e"
+    },
+    "termLine": {
+      "text": "Nhiệm kỳ: từ ngày 28 tháng 11 năm 2026 đến ngày 30 tháng 11 năm 2030 (giả định). Đã trôi qua {p}%.",
+      "src_hash": "721ed73982ea"
+    },
+    "polled": {
+      "text": "Ngày bầu cử đã đến hoặc đã qua. Hãy xem kết quả trên trang của Ủy ban Bầu cử Victoria.",
+      "src_hash": "c41be3db99d2"
+    },
+    "noteB": {
+      "text": "Liên minh đã thành lập chính phủ sau cuộc bầu cử tháng 11 năm 2026, nên một số mục trong đó là quyết định đã thực hiện, còn lại là kế hoạch. “Chiến dịch” đánh dấu những gì một đảng đã hứa trước cuộc bầu cử đó; các đảng có thể thay đổi lập trường này trước năm 2030. Các nhận định về đối thủ được trình bày như tuyên bố của đảng đó. Không tìm thấy chính sách nhập cư nào của bang Victoria trong các nguồn đã đọc; nhập cư chủ yếu là vấn đề thuộc liên bang.",
+      "src_hash": "18b9ab736c8f"
+    },
+    "pn_lab": {
+      "text": "Đảng Lao động Victoria",
+      "src_hash": "78bff48e9290"
+    },
+    "pn_lib": {
+      "text": "Liên minh Tự do–Quốc gia",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Đảng Xanh bang Victoria",
+      "src_hash": "82f5c7df7cff"
+    },
+    "pn_on": {
+      "text": "One Nation (Victoria)",
+      "src_hash": "aa417f50d62d"
+    },
+    "pd_lab": {
+      "text": "Mất chính quyền vào tháng 11 năm 2026. Lãnh đạo Ben Carroll mất ghế; chưa tìm được người kế nhiệm tính đến ngày 8 tháng 12.",
+      "src_hash": "a683a9ae0cb0"
+    },
+    "pd_lib": {
+      "text": "Trong chính phủ. Thủ hiến Jess Wilson (Liberal) và Phó thủ hiến Danny O’Brien (Nationals)",
+      "src_hash": "3ed67bdd8959"
+    },
+    "pd_grn": {
+      "text": "Phe đối lập chính thức. Lãnh đạo Ellen Sandell",
+      "src_hash": "21d1fbf0d23d"
+    },
+    "pd_on": {
+      "text": "Lãnh đạo Colleen Harkin, được bổ nhiệm sau cuộc bầu cử",
+      "src_hash": "408f560ce3aa"
+    },
+    "ctx": {
+      "text": "Cuộc bầu cử Victoria gần nhất được tổ chức vào ngày 28 tháng 11 năm 2026{1}, và việc kiểm phiếu chưa hoàn tất vào ngày 8 tháng 12{2}. Victoria có nhiệm kỳ cố định, nên cuộc bầu cử tiếp theo dự kiến diễn ra vào thứ Bảy cuối cùng của tháng 11 năm 2030. Ngày này là giả định, chưa được công bố; hãy xác nhận trên trang web của Ủy ban Bầu cử Victoria.",
+      "src_hash": "29b7403be94d"
+    }
+  },
+  "bullets": {
+    "vic.energy.lib.1": {
+      "text": "Liên minh (Coalition) nói rằng họ sẽ hủy bỏ đường dây truyền tải VNI West và bãi bỏ quyền trưng thu bắt buộc cùng các khoản phạt đối với nông dân từ chối cho tiếp cận đất. Họ cũng nói sẽ cho phép các dự án khí đốt thông thường mới và mở lại Victoria cho việc thăm dò khí đốt.",
+      "src_hash": "653d0a05c23f"
+    },
+    "vic.energy.lib.2": {
+      "text": "Liên minh (Coalition) đề xuất một Yêu cầu An ninh Năng lượng, theo đó các doanh nghiệp đấu thầu trong một cuộc đấu giá để cung cấp công suất ổn định. Họ mô tả đây là \"trung lập về công nghệ\" nhưng nói rằng phát điện bằng khí đốt được kỳ vọng sẽ cung cấp phần lớn công suất ổn định.",
+      "src_hash": "002792ebe380"
+    },
+    "vic.energy.lib.3": {
+      "text": "Liên minh (Coalition) nói rằng họ sẽ bãi bỏ các yêu cầu thay thế một số thiết bị dùng khí đốt bằng thiết bị điện, và hỗ trợ các công viên điện mặt trời đô thị trên mái nhà thương mại và công nghiệp. Họ đã bỏ phiếu ủng hộ luật về mục tiêu không phát thải ròng vào năm 2045 và 95% điện tái tạo vào năm 2035.",
+      "src_hash": "1a79c5d9b532"
+    },
+    "vic.energy.grn.1": {
+      "text": "Đảng Xanh Victoria (Victorian Greens) nói rằng họ sẽ đầu tư thêm 2 tỷ đô la vào Ủy ban Điện lực Nhà nước (State Electricity Commission) để xây dựng quy mô lớn các dự án năng lượng tái tạo do nhà nước sở hữu, và thành lập một nhà bán lẻ điện công lập trực thuộc SEC. Họ cũng sẽ bảo đảm bốn tổ máy của Yallourn đóng cửa đúng kế hoạch vào năm 2028, cấm khoan dầu và khí đốt ở vùng biển của Victoria, và tăng gấp đôi tiền bản quyền đối với các công ty than và khí đốt.",
+      "src_hash": "254f3bdf32af"
+    },
+    "vic.energy.grn.2": {
+      "text": "Đảng Xanh đề xuất phiếu Greens Power trị giá tối đa $3.000 cho người thuê nhà và tối đa $1.500 cho chủ sở hữu tự ở, có thể dùng cho điện mặt trời, pin lưu trữ, cách nhiệt và thiết bị điện hiệu suất cao. Chính sách năng lượng cấp bang của họ cũng kêu gọi các khoản vay có chính phủ bảo lãnh để nâng cấp hiệu suất hộ gia đình, lắp đặt điện mặt trời và pin, với việc trả nợ được hoãn lại cho đến khi ngôi nhà được bán.",
+      "src_hash": "6863f30641e1"
+    },
+    "vic.energy.lab.1": {
+      "text": "Các mục tiêu theo luật định của Victoria là phát thải ròng bằng không vào năm 2045 và cắt giảm 75–80% phát thải vào năm 2035. Bang cũng có các mục tiêu theo luật định về điện tái tạo: 65% vào năm 2030 và 95% vào năm 2035.",
+      "src_hash": "e7862041750e"
+    },
+    "vic.energy.lab.2": {
+      "text": "Chính phủ Lao động đã ký thỏa thuận với Iberdrola để xây dựng VNI West, một đường truyền tải dài 240 km trị giá $7,6 tỷ, và Lao động vẫn cam kết thực hiện dự án này. Thủ hiến Ben Carroll đã bắt đầu rà soát chi phí của Western Renewables Link.",
+      "src_hash": "7e429c5c93fe"
+    },
+    "vic.energy.lab.3": {
+      "text": "Các mục tiêu điện gió ngoài khơi của Victoria là ít nhất 2 GW vào năm 2032, 4 GW vào năm 2035 và 9 GW vào năm 2040; đợt đấu giá 2 GW đầu tiên có thời hạn nộp thầu đến tháng 8 năm 2027. Từ tháng 1 năm 2027, các ngôi nhà mới sẽ được xây dựng hoàn toàn dùng điện, và chính phủ đang cấm các ngôi nhà mới kết nối với mạng lưới khí đốt.",
+      "src_hash": "535f08ff90ab"
+    },
+    "vic.energy.on.1": {
+      "text": "One Nation cho biết sẽ không để nhà máy điện Loy Yang A đóng cửa vào năm 2035 như kế hoạch, và sẽ duy trì hoạt động của các nhà máy điện than ở Victoria. Lãnh đạo bang của đảng, ông Warren Pickering, nói rằng đảng chưa trao đổi với chủ sở hữu nhà máy về việc này hay về chi phí đối với bang.",
+      "src_hash": "15790680304d"
+    },
+    "vic.energy.on.2": {
+      "text": "One Nation cam kết bãi bỏ tất cả các mục tiêu và trợ cấp về phát thải ròng bằng không, hủy bỏ lệnh cấm năng lượng hạt nhân năm 1983 của Victoria, và hủy dự án VNI West, Western Renewables Link cùng các dự án truyền tải quy mô lớn khác. Đảng cũng sẽ bãi bỏ các khu vực năng lượng tái tạo và một khu vực ven biển dành cho điện gió ngoài khơi.",
+      "src_hash": "8fa73e0faf0a"
+    },
+    "vic.energy.on.3": {
+      "text": "One Nation cho biết sẽ đảo ngược lệnh cấm sử dụng khí đốt trong nhà ở và ủng hộ việc khai thác khí đốt ngoài khơi mang tính thương mại. Đảng cũng sẽ cấm các trung tâm dữ liệu mới và hệ thống lưu trữ pin trên đất nông nghiệp, đồng thời yêu cầu tham vấn cộng đồng và kế hoạch quản lý nước đối với những dự án gần nhà dân.",
+      "src_hash": "d89fafa136ca"
+    },
+    "vic.housing.lib.1": {
+      "text": "Liên minh (Coalition) muốn dần dần khôi phục ngưỡng miễn thuế đất chung xuống còn 300.000 đô la. Các đề xuất quy hoạch nhà ở của đảng bao gồm đẩy nhanh phát triển ở một số khu vực tăng trưởng ngoại vi nhất định, tăng vai trò quy hoạch của chính quyền địa phương, và giải quyết tồn đọng các Kế hoạch Cấu trúc Khu vực (Precinct Structure Plans).",
+      "src_hash": "9f8182c1a1ad"
+    },
+    "vic.housing.grn.1": {
+      "text": "Cam kết trong chiến dịch: 4 tỷ đô la để xây 88.000 nhà công và nâng cấp các căn hiện có, đồng thời chặn việc phá dỡ các tòa nhà chung cư công.",
+      "src_hash": "fdc4b8637925"
+    },
+    "vic.housing.grn.2": {
+      "text": "Đóng băng tiền thuê nhà, sau đó áp trần để tiền thuê không bao giờ tăng nhanh hơn tiền lương.",
+      "src_hash": "ab718bb46994"
+    },
+    "vic.housing.grn.3": {
+      "text": "Bãi bỏ thuế trước bạ đối với nhà dưới 1,1 triệu đô la và giảm thuế đối với nhà dưới 1,6 triệu đô la.",
+      "src_hash": "51d7464ef9ed"
+    },
+    "vic.housing.lab.1": {
+      "text": "Đảng Lao động cho biết sẽ khôi phục ngưỡng thuế đất chung lên 300.000 đô la, đảo ngược thay đổi năm 2023 đã hạ ngưỡng này xuống còn 50.000 đô la. Ngưỡng này sẽ tăng thêm 25.000 đô la vào mỗi năm 2027/28, 2028/29 và 2029/30, sau đó tiếp tục tăng cho đến khi đạt 300.000 đô la vào năm 2033/34, với chi phí mà Đảng Lao động ước tính là 230 triệu đô la trong năm năm.",
+      "src_hash": "3f2faddc096d"
+    },
+    "vic.housing.lab.2": {
+      "text": "Đảng Lao động cho biết sẽ xây dựng 25.600 căn nhà mới cùng với Khối Thịnh vượng chung và dành riêng những căn nhà này cho người mua nhà lần đầu trong một khoảng thời gian sau khi hoàn thành. Các dự án sẽ trải rộng trên hơn 20 địa điểm, với đợt đầu tiên dự kiến hoàn thành vào năm 2027, và Đảng Lao động mô tả đây là khoản đầu tư 499 triệu đô la.",
+      "src_hash": "5a799ee8ec49"
+    },
+    "vic.housing.lab.3": {
+      "text": "Chương trình trung tâm hoạt động của Đảng Lao động nhằm tạo ra sức chứa cho hơn 300.000 căn nhà gần giao thông, việc làm và các dịch vụ. Đảng Lao động cũng chỉ ra rằng chương trình Big Housing Build đã mang lại hơn 16.000 căn nhà xã hội và nhà ở giá phải chăng, trong đó hơn 12.000 căn đã hoàn thành hoặc đang được thi công.",
+      "src_hash": "65fed19a92b9"
+    },
+    "vic.housing.on.1": {
+      "text": "One Nation Victoria đề xuất rà soát mọi khoản phí, thuế và lệ phí của chính phủ làm tăng chi phí xây nhà mới, đồng thời cắt bỏ những khoản mà đảng này cho là không còn chính đáng. Đảng này cũng đề xuất hoàn tác việc Đảng Lao động tăng thuế đất đối với bất động sản cho thuê và chủ sở hữu bất động sản nhỏ, và bãi bỏ thuế trước bạ 10% đối với bảo hiểm nhà cửa, đồ đạc và xe hơi.",
+      "src_hash": "f319bfd5290f"
+    },
+    "vic.transport.lib.1": {
+      "text": "Liên minh cho biết sẽ đầu tư 5 tỷ đô la trong bốn năm cho việc bảo trì đường bộ và đặt mục tiêu loại bỏ một triệu ổ gà. Liên minh cũng sẽ thành lập Better Roads Victoria như một bộ phận độc lập trực thuộc Bộ Giao thông và Quy hoạch.",
+      "src_hash": "ca7d7aa228fe"
+    },
+    "vic.transport.lib.2": {
+      "text": "Liên minh cho biết 25% chi tiêu cho hạ tầng của bang sẽ được dành cho vùng nông thôn Victoria theo Cam kết Chia sẻ Công bằng của mình. Lãnh đạo Đảng Quốc gia Danny O'Brien cho biết hiện nay các vùng nông thôn nhận được ít hơn 12% chi tiêu cho hạ tầng.",
+      "src_hash": "26c9857695c0"
+    },
+    "vic.transport.lib.3": {
+      "text": "Liên minh đã cam kết một mức trần phí cầu đường mà Đảng Lao động cho biết họ đã sao chép bằng mức trần 30 đô la mỗi tuần đối với xe nhỏ hơn. Phiên bản của Đảng Lao động được ước tính chi phí là 191 triệu đô la.",
+      "src_hash": "66806cd8f31f"
+    },
+    "vic.transport.grn.1": {
+      "text": "Cam kết trong chiến dịch: giao thông công cộng miễn phí vĩnh viễn, với tàu điện và tàu hỏa chạy ít nhất mỗi 10 phút từ 7 giờ sáng đến 10 giờ tối trên phần lớn mạng lưới.",
+      "src_hash": "f7b971e8a4cb"
+    },
+    "vic.transport.grn.2": {
+      "text": "Ủng hộ xây dựng đường hầm Melbourne Metro thứ hai và điện khí hóa tuyến Melton.",
+      "src_hash": "45af8fc118b9"
+    },
+    "vic.transport.grn.3": {
+      "text": "Đưa VicRoads trở lại tay chính phủ và dùng khoản tiết kiệm để sửa chữa đường sá.",
+      "src_hash": "33a578f8b1f0"
+    },
+    "vic.transport.lab.1": {
+      "text": "Lập trường vận động: xây dựng Vòng tàu Đô thị Ngoại ô (Suburban Rail Loop), với khoản tiết kiệm để đưa chi phí ước tính xuống còn 32,3 tỷ đô la.",
+      "src_hash": "f940556e34cc"
+    },
+    "vic.transport.lab.2": {
+      "text": "673,6 triệu đô la cho 25 chuyến tàu bổ sung và 400 triệu đô la cho xe buýt ở khu vực phía tây Melbourne.",
+      "src_hash": "77c880ced5f1"
+    },
+    "vic.transport.lab.3": {
+      "text": "352 triệu đô la để tăng gấp đôi số ổ gà được sửa trong năm nay, lên 500.000 ổ.",
+      "src_hash": "aa3d907a13af"
+    },
+    "vic.transport.on.1": {
+      "text": "Cam kết trong chiến dịch: hủy bỏ Vòng Đường sắt Ngoại ô (Suburban Rail Loop) và chuyển hướng ngân quỹ, bao gồm cho tuyến Melton và Tuyến Liên kết Đường sắt Sân bay (Airport Rail Link).",
+      "src_hash": "b154084e7b30"
+    },
+    "vic.transport.on.2": {
+      "text": "Công bố tình trạng và nguồn tài trợ của mọi tuyến đường bộ khu vực quan trọng, cùng với một cổng thông tin công khai về ổ gà.",
+      "src_hash": "7b7473b9df71"
+    },
+    "vic.transport.on.3": {
+      "text": "Cam kết duy trì nguồn tài trợ liên tục cho các tuyến đường bộ khu vực.",
+      "src_hash": "ec227b07bba7"
+    },
+    "vic.budget.lib.1": {
+      "text": "Liên minh đề xuất 5 tỷ đô la cho việc bảo trì đường bộ trong bốn năm và 1,1 tỷ đô la cho việc nâng cấp đường bộ. Đảng này cũng đề xuất nâng ngưỡng miễn thuế tiền lương lên 1,2 triệu đô la vào năm 2028–29 và cho biết sẽ không đưa ra thuế tiểu bang mới cũng như không tăng các loại thuế hiện có.",
+      "src_hash": "4bf9b48c95cc"
+    },
+    "vic.budget.grn.1": {
+      "text": "Kế hoạch \"Chia sẻ công bằng\" trị giá 18 tỷ USD: tăng thuế đối với các ngân hàng lớn, các công ty cờ bạc và các nhà đầu tư bất động sản siêu giàu, đồng thời tăng tiền bản quyền đối với các công ty khai thác than và khí đốt.",
+      "src_hash": "e110830b5d62"
+    },
+    "vic.budget.grn.2": {
+      "text": "Phản đối hợp đồng cho thuê hệ thống thoát nước, mà đảng này gọi là tư nhân hóa. Ngăn chặn tư nhân hóa là ưu tiên đã được nêu rõ khi đảng này ở phe đối lập.",
+      "src_hash": "be0474caf2e1"
+    },
+    "vic.budget.lab.1": {
+      "text": "Dự toán chi phí tranh cử: không đánh thuế mới, và nợ đạt 195 tỷ USD vào năm 2030-31.",
+      "src_hash": "b20630b54782"
+    },
+    "vic.budget.lab.2": {
+      "text": "Đã tuyên bố sẽ không tư nhân hóa bất kỳ phần nào của Melbourne Water.",
+      "src_hash": "cbad29429be1"
+    },
+    "vic.budget.on.1": {
+      "text": "Lãnh đạo mới của đảng này nói rằng One Nation sẽ không chấp nhận việc tư nhân hóa hệ thống thoát nước thải.",
+      "src_hash": "128995486aa9"
+    },
+    "vic.budget.on.2": {
+      "text": "Cam kết trong chiến dịch: chấm dứt các chương trình đa dạng và quản trị môi trường, xã hội (ESG) hoạt động độc lập nếu không có \"mục đích cần thiết\", và dùng khoản tiết kiệm để chi cho chăm sóc tuyến đầu.",
+      "src_hash": "4e840484a0ba"
+    },
+    "vic.services.lib.1": {
+      "text": "Liên minh cam kết 1,27 tỷ đô la để giảm danh sách chờ phẫu thuật tự chọn, với thêm 25.000 ca thủ thuật mỗi năm, và 99 triệu đô la cho các phòng chờ vận chuyển bệnh nhân tại bệnh viện. Liên minh cho biết các ca phẫu thuật sẽ được thực hiện thông qua hợp tác với bệnh viện tư cho bệnh nhân công lập, không tốn chi phí cho bệnh nhân.",
+      "src_hash": "051e7eed5e2e"
+    },
+    "vic.services.lib.2": {
+      "text": "Liên minh hứa tài trợ cho các bệnh viện khu vực: 850 triệu đô la cho Bệnh viện West Gippsland ở Drouin East, 350 triệu đô la cho Bệnh viện Wonthaggi, 180 triệu đô la cho Bệnh viện Công lập Base Mildura, 100 triệu đô la cho Albury Wodonga Health và 45 triệu đô la cho Bệnh viện Base Hamilton.",
+      "src_hash": "99b9f38cd6c1"
+    },
+    "vic.services.lib.3": {
+      "text": "Liên minh (Coalition) cho biết sẽ tuyển thêm 3.000 cảnh sát và mở lại hơn 40 đồn cảnh sát. Liên minh cũng sẽ đóng cửa phòng tiêm chích có giám sát y tế ở North Richmond, và có thể chuyển dịch vụ này vào trong một cơ sở y tế.",
+      "src_hash": "ac5dd6eb2404"
+    },
+    "vic.services.grn.1": {
+      "text": "Đảng Xanh (Greens) cho biết sẽ đầu tư 3 tỷ đô la để mở 20 phòng khám nha khoa thuộc sở hữu công và miễn phí chăm sóc nha khoa cho mọi người dân Victoria. Đảng cũng cho biết sẽ quy định dành 5% ngân sách y tế hiện nay cho công tác phòng ngừa và nâng cao sức khỏe, và thêm 3% cho các dịch vụ y tế cộng đồng.",
+      "src_hash": "35b01ad02462"
+    },
+    "vic.services.grn.2": {
+      "text": "Đảng Xanh cho biết sẽ sử dụng ảnh hưởng của mình trong quốc hội nhiệm kỳ tới để đấu tranh giành 15 triệu đô la nhằm mở rộng khả năng tiếp cận dịch vụ phá thai và 10 triệu đô la cho các chương trình sinh con tại nhà được tài trợ công nhiều hơn. Cương lĩnh của đảng cũng kêu gọi cung cấp miễn phí dịch vụ phá thai và tránh thai toàn diện cho mọi người dân Victoria.",
+      "src_hash": "671facf840ca"
+    },
+    "vic.services.lab.1": {
+      "text": "Cảnh sát: cam kết trong chiến dịch tuyển thêm 1.500 sĩ quan, thành lập học viện cảnh sát thứ hai và một đơn vị tội phạm có tổ chức trị giá 170 triệu đô la.",
+      "src_hash": "f02d705ad39c"
+    },
+    "vic.services.lab.2": {
+      "text": "Y tế: các phòng khám nha khoa công miễn phí. ABC đưa tin 230 triệu đô la cho 10 phòng khám; Đảng Lao động đã nói với Crikey vào ngày 27 tháng 11 rằng họ sẽ mở 20 phòng khám, trong đó 6 phòng khám ở khu vực nông thôn.",
+      "src_hash": "68c9798d33a4"
+    },
+    "vic.services.lab.3": {
+      "text": "Giáo dục: 59,4 triệu đô la cho đồng phục và bữa sáng miễn phí dành cho các gia đình đang gặp khó khăn tài chính.",
+      "src_hash": "6f5cc818e469"
+    },
+    "vic.services.on.1": {
+      "text": "Đảng One Nation cam kết cắt giảm bộ máy hành chính bệnh viện và đầu tư thêm bác sĩ và y tá, đồng thời bảo đảm các dịch vụ tối thiểu và khoa cấp cứu hoạt động 24/7 ở khu vực nông thôn. Đảng này cũng đề xuất để y tá chủ trì việc xuất viện và kê đơn thuốc.",
+      "src_hash": "b25aa0b071bf"
+    },
+    "vic.services.on.2": {
+      "text": "Đảng One Nation đề xuất thay thế chương trình giảng dạy hiện hành của Victoria bằng \"một chương trình học rõ ràng, có trình tự và giàu kiến thức\", và áp dụng hệ thống phiếu giáo dục (voucher) để các gia đình có thể lựa chọn giữa các trường. Đảng này cũng cho biết sẽ mở rộng các trường dạy nghề chuyên biệt và dễ dàng hơn trong việc thành lập các trường độc lập, chuyên biệt và trường theo phương pháp thay thế.",
+      "src_hash": "c0e0d24abcf6"
+    },
+    "vic.services.on.3": {
+      "text": "One Nation cho biết sẽ rà soát các cơ quan và tổ chức công của tiểu bang, đồng thời đưa ra thời hạn hoạt động cho chúng. Đảng này sẽ hủy bỏ Vòng Đường sắt Ngoại ô (Suburban Rail Loop) và chuyển nguồn tiền sang các hạ tầng như tuyến Airport Rail và điện khí hóa tuyến Melton.",
+      "src_hash": "61c6c967016b"
+    },
+    "vic.other.lib.1": {
+      "text": "Liên minh (Coalition) sẽ tư nhân hóa Chợ Bán sỉ Rau quả Melbourne tại Epping và giải thể Cơ quan Chợ Melbourne (Melbourne Market Authority). Liên minh cho biết động thái này sẽ thu về 578 triệu đô la.",
+      "src_hash": "887dd4dadb0c"
+    },
+    "vic.other.lib.2": {
+      "text": "Liên minh đã cam kết thống nhất các luật kinh doanh địa phương trên toàn tiểu bang và hiện đại hóa các quy định quy hoạch đối với hoạt động kinh doanh tại nhà. Đảng này cũng sẽ biến Service Victoria thành một nền tảng duy nhất cho mọi thủ tục phê duyệt kinh doanh, bao gồm quy hoạch, cấp phép và đăng ký.",
+      "src_hash": "0f89f3b98bba"
+    },
+    "vic.other.lib.3": {
+      "text": "Liên minh cũng công bố các chính sách tư nhân hóa một phần hệ thống thoát nước thải của Melbourne và cắt giảm chương trình mẫu giáo (kinder) miễn phí.",
+      "src_hash": "42d11e450782"
+    },
+    "vic.other.grn.1": {
+      "text": "Đảng Xanh cho biết họ sẽ cố gắng đưa ra thuế đối với siêu giàu áp dụng cho các nhà đầu tư sở hữu bất động sản dân cư trị giá trên 5 triệu đô la. Đảng này cũng cho biết khoản thu hằng quý 0,1% đối với năm ngân hàng lớn sẽ mang lại hơn 3 tỷ đô la mỗi năm.",
+      "src_hash": "586a9e424b8b"
+    },
+    "vic.other.grn.2": {
+      "text": "Đảng Xanh đề xuất tăng thuế cờ bạc: máy đánh bạc (pokies) lên 75%, cờ bạc trực tuyến lên 25%, và tăng gấp đôi thuế đối với các trò chơi bàn ở sòng bạc.",
+      "src_hash": "572b48ff96a8"
+    },
+    "vic.other.grn.3": {
+      "text": "Đảng Xanh đang vận động theo cương lĩnh giảm thiểu tác hại do ma túy. Đảng này hứa sẽ hợp pháp hóa cần sa, mở rộng việc kiểm tra thuốc viên (pill testing) hợp pháp và mở rộng khả năng tiếp cận các phòng tiêm chích có giám sát y tế.",
+      "src_hash": "17f85b32694b"
+    },
+    "vic.other.lab.1": {
+      "text": "Đảng Lao động cho biết họ sẽ tạo ra 5.000 việc làm trong lĩnh vực sản xuất thông qua gói 350 triệu đô la dành cho sản xuất tiên tiến, thực phẩm và sợi, y tế và nghiên cứu y học, và quốc phòng. Gói này sẽ được chia thành các khoản trợ cấp cho ngành công nghiệp và đồng đầu tư công/tư, đồng thời Đảng Lao động cũng sẽ đầu tư 80 triệu đô la vào Quỹ Ngành Đua ngựa Victoria.",
+      "src_hash": "612fa830fdae"
+    },
+    "vic.other.lab.2": {
+      "text": "Đảng Lao động cam kết cho phép tất cả quán rượu được mở cửa đến 3 giờ sáng và đẩy nhanh việc xử lý đơn xin giấy phép bán rượu. Đảng cũng cho biết sẽ sửa đổi Đạo luật Thực phẩm 1984 để dỡ bỏ lệnh cấm đưa chó vào bên trong quán rượu.",
+      "src_hash": "ce57d5a9bc6b"
+    },
+    "vic.other.on.1": {
+      "text": "Đảng One Nation cho biết sẽ hủy bỏ Vòng đường sắt Suburban để giải phóng nguồn quỹ cho các dự án khác. Đảng cũng cho biết sẽ cắt giảm bộ máy hành chính chính phủ và áp dụng hệ thống đánh giá định kỳ tự động chấm dứt (sunset review) đối với các cơ quan chính phủ, mà đảng cho rằng chiếm 35 tỷ đô la chi phí vận hành hằng năm.",
+      "src_hash": "ea1291bbc13c"
+    },
+    "vic.other.on.2": {
+      "text": "Đảng One Nation đề xuất nâng ngưỡng thuế trả lương để nhiều doanh nghiệp nhỏ hơn được miễn thuế. Đảng cũng đề xuất bãi bỏ thuế trước bạ đối với các thực thể kinh doanh mới trong 12 tháng, xóa bỏ thuế trước bạ 10% đối với bảo hiểm nhà cửa, đồ đạc và xe hơi, cùng một cam kết dành cho gia đình trị giá 136 triệu đô la, bao gồm 150 đô la phiếu mua hàng thể thao cho mỗi trẻ em trong độ tuổi đi học.",
+      "src_hash": "ac5415caed78"
+    },
+    "vic.other.on.3": {
+      "text": "Đảng One Nation cho biết sẽ hủy bỏ các mục tiêu và trợ cấp về phát thải ròng bằng không, đồng thời hạn chế các dự án điện tái tạo quy mô lớn và dự án truyền tải trên đất nông nghiệp và đất nhạy cảm về môi trường. Lãnh đạo Warren Pickering đã nói vào tháng 8 rằng One Nation sẽ không cho phép Loy Yang A đóng cửa vào năm 2035 như kế hoạch, và ông xác nhận ý tưởng này chưa được tính toán chi phí.",
+      "src_hash": "cfde2fc00f91"
+    },
+    "vic.polls.1": {
+      "text": "Liên minh (Coalition) đã thắng cuộc bầu cử ngày 28 tháng 11 năm 2026. Kết quả kiểm phiếu của ABC ngày 8 tháng 12 (đã kiểm 89,9%, chưa chính thức): Liên minh 69 trên 88 ghế Hạ viện, Đảng Xanh 8, Đảng Lao động 3, One Nation 1, còn 7 ghế chưa rõ kết quả.",
+      "src_hash": "1f87abb467e9"
+    },
+    "vic.polls.2": {
+      "text": "Jess Wilson tuyên thệ nhậm chức thủ hiến ngày 30 tháng 11 và nội các của bà tuyên thệ ngày 4 tháng 12.",
+      "src_hash": "baa632f75fe4"
+    },
+    "vic.polls.3": {
+      "text": "Đảng Xanh trở thành phe đối lập chính thức, lần đầu tiên đảng này lãnh đạo phe đối lập ở Úc.",
+      "src_hash": "cbcee3eea02e"
+    },
+    "vic.polls.4": {
+      "text": "Lãnh đạo Đảng Lao động Ben Carroll đã mất ghế của mình. Tính đến ngày 8 tháng 12, không tìm thấy thông tin nào về việc bầu lãnh đạo mới của Đảng Lao động. Đảng đang xem xét lại thất bại này.",
+      "src_hash": "952803a29944"
+    },
+    "vic.polls.5": {
+      "text": "Thượng viện, với 10 trên 40 ghế chưa được quyết định vào ngày 2 tháng 12: Liên minh 12, One Nation 7, Greens 6, Lao động 5.",
+      "src_hash": "b8d9ea9c8d87"
+    }
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "strings": {
+    "title": {
+      "text": "Victoria Seçimi 2030: Parti Politikaları Karşılaştırması",
+      "src_hash": "0e6ea7d55b3d"
+    },
+    "sub": {
+      "text": "Liberal-National Koalisyonu, Greens, Labor, One Nation. Her partinin Kasım 2026 seçimine götürdüğü politikalar ve o tarihten bu yana değişenler. Her madde numaralı bir kaynakla desteklenir. Son güncelleme: 15 Ara 2026.",
+      "src_hash": "5b32fa0bfe79"
+    },
+    "notice": {
+      "text": "Labor, 28 Kasım 2026 seçiminde hükümeti kaybetti; bu nedenle partinin seçim vaatleri, yeni hükümet veya meclis bunları benimsemedikçe hayata geçmeyecek. Aynı durum Greens ve One Nation için de geçerli. Koalisyonun seçim vaatleri de artık hükümette olduğu için değişebilir. Her madde, seçimden önce mi yoksa sonra mı söylendiği ve en yeni kaynağının tarihiyle işaretlenmiştir.",
+      "src_hash": "52d5f3a060be"
+    },
+    "cdLabel": {
+      "text": "Bir sonraki seçime geri sayım: Cumartesi 30 Kasım 2030, 08:00 AEDT (varsayılan tarih)",
+      "src_hash": "a2257b14c40e"
+    },
+    "termLine": {
+      "text": "Dönem: 28 Kasım 2026 ile 30 Kasım 2030 arası (varsayılan). Sürenin {p}%'i geçti.",
+      "src_hash": "721ed73982ea"
+    },
+    "polled": {
+      "text": "Seçim günü geldi ya da geçti. Sonuçlar için Victorian Electoral Commission'a bakın.",
+      "src_hash": "c41be3db99d2"
+    },
+    "noteB": {
+      "text": "Koalisyon, Kasım 2026 seçiminden sonra hükümeti kurdu; bu nedenle listelerindeki bazı maddeler kararlar, geri kalanları ise planlardır. “Kampanya”, bir partinin o seçimden önce vaat ettiklerini gösterir; partiler bu konumları 2030'a kadar değiştirebilir. Rakipler hakkındaki ifadeler, ilgili partinin iddiası olarak gösterilir. İncelenen kaynaklarda Victoria'ya ait bir göçmenlik politikası bulunmadı; göçmenlik esas olarak federal bir konudur.",
+      "src_hash": "18b9ab736c8f"
+    },
+    "pn_lab": {
+      "text": "Victorian Labor",
+      "src_hash": "78bff48e9290"
+    },
+    "pn_lib": {
+      "text": "Liberal-Ulusal Koalisyon",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Victoria Yeşiller Partisi",
+      "src_hash": "82f5c7df7cff"
+    },
+    "pn_on": {
+      "text": "One Nation (Victoria)",
+      "src_hash": "aa417f50d62d"
+    },
+    "pd_lab": {
+      "text": "Kasım 2026'da hükümeti kaybetti. Lider Ben Carroll koltuğunu kaybetti; 8 Aralık itibarıyla halef bulunamadı",
+      "src_hash": "a683a9ae0cb0"
+    },
+    "pd_lib": {
+      "text": "Hükümette. Başbakan Jess Wilson (Liberal) ve Başbakan Yardımcısı Danny O’Brien (Nationals)",
+      "src_hash": "3ed67bdd8959"
+    },
+    "pd_grn": {
+      "text": "Resmi muhalefet. Lider Ellen Sandell",
+      "src_hash": "21d1fbf0d23d"
+    },
+    "pd_on": {
+      "text": "Lider Colleen Harkin, seçimden sonra atandı",
+      "src_hash": "408f560ce3aa"
+    },
+    "ctx": {
+      "text": "Victoria’nın son eyalet seçimi 28 Kasım 2026{1} tarihinde yapıldı ve 8 Aralık{2} tarihinde sayım henüz tamamlanmamıştı. Victoria’da sabit dönemler uygulandığı için bir sonraki seçimin 2030 yılının Kasım ayının son Cumartesi günü yapılması bekleniyor. Bu tarih varsayımdır, resmen açıklanmamıştır; lütfen Victorian Electoral Commission sitesinden doğrulayın.",
+      "src_hash": "29b7403be94d"
+    }
+  },
+  "bullets": {
+    "vic.energy.lib.1": {
+      "text": "Koalisyon, VNI West iletim hattını iptal etmeyi ve çiftçilerin arazi erişimini reddetmeleri hâlinde uygulanan zorunlu kamulaştırma yetkilerini ve para cezalarını yürürlükten kaldırmayı vaat ediyor. Ayrıca yeni geleneksel gaz projelerine izin vereceğini ve Victoria'da gaz aramalarını yeniden başlatacağını söylüyor.",
+      "src_hash": "653d0a05c23f"
+    },
+    "vic.energy.lib.2": {
+      "text": "Koalisyon, sanayi kuruluşlarının sürekli kapasite sağlamak için bir açık artırmada teklif verdiği bir Enerji Güvenliği Gereksinimi öneriyor. Bunu \"teknolojiden bağımsız\" olarak tanımlıyor, ancak gaz yakıtlı üretimin sürekli kapasitenin büyük bölümünü sağlamasının beklendiğini belirtiyor.",
+      "src_hash": "002792ebe380"
+    },
+    "vic.energy.lib.3": {
+      "text": "Koalisyon, belirli gaz cihazlarını elektrikli olanlarla değiştirme zorunluluklarını yürürlükten kaldırmayı ve ticari ve endüstriyel çatı alanları için kentsel güneş enerjisi santrallerini desteklemeyi vaat ediyor. Koalisyon, 2045'e kadar net sıfır ve 2035'e kadar elektriğin %95'inin yenilenebilir kaynaklardan sağlanmasına ilişkin mevzuata oy vermiş.",
+      "src_hash": "1a79c5d9b532"
+    },
+    "vic.energy.grn.1": {
+      "text": "Victoria Yeşilleri, kamuya ait yenilenebilir enerji yatırımlarının büyük ölçekli kurulumu için Devlet Elektrik Komisyonu'na (SEC) ek olarak 2 milyar dolar yatırım yapmayı ve SEC bünyesinde kamu enerji perakendecisi kurmayı vaat ediyor. Ayrıca Yallourn'un dört ünitesinin 2028'de planlandığı gibi kapanmasını sağlamayı, Victoria'nın okyanuslarında petrol ve gaz sondajını yasaklamayı ve kömür ve gaz şirketlerinin telif ödemelerini iki katına çıkarmayı vaat ediyor.",
+      "src_hash": "254f3bdf32af"
+    },
+    "vic.energy.grn.2": {
+      "text": "Yeşiller, kiracılar için 3.000 $'a kadar, ev sahibi oturanlar için 1.500 $'a kadar değerinde bir Greens Power kuponu öneriyor. Bu kupon güneş enerjisi panelleri, bataryalar, yalıtım ve verimli elektrikli cihazlarda kullanılabilecek. Yeşillerin eyalet enerji politikası ayrıca ev verimliliği iyileştirmeleri, güneş panelleri ve bataryalar için devlet destekli krediler öngörüyor; geri ödeme ise evin satılmasına kadar ertelenecek.",
+      "src_hash": "6863f30641e1"
+    },
+    "vic.energy.lab.1": {
+      "text": "Victoria'nın yasal hedefleri 2045'e kadar net sıfır emisyon ve 2035'e kadar emisyonlarda %75-80 azalma. Eyaletin ayrıca yasal yenilenebilir elektrik hedefleri var: 2030'a kadar %65 ve 2035'e kadar %95.",
+      "src_hash": "e7862041750e"
+    },
+    "vic.energy.lab.2": {
+      "text": "İşçi Partisi hükümeti, 240 kilometrelik, 7,6 milyar $ değerindeki VNI West iletim hattını inşa etmek için Iberdrola ile anlaşma imzaladı ve Parti buna bağlı kalmaya devam ediyor. Başbakan Ben Carroll, Western Renewables Link projesinin maliyetini gözden geçirme sürecini başlattı.",
+      "src_hash": "7e429c5c93fe"
+    },
+    "vic.energy.lab.3": {
+      "text": "Victoria'nın açık deniz rüzgâr hedefleri en az 2032'ye kadar 2 GW, 2035'e kadar 4 GW ve 2040'a kadar 9 GW; ilk 2 GW ihalesinin teklif kabulü Ağustos 2027'de sona eriyor. Ocak 2027'den itibaren yeni konutlar tamamen elektrikli inşa edilecek ve hükümet yeni konutların doğalgaz şebekesine bağlanmasını yasaklıyor.",
+      "src_hash": "535f08ff90ab"
+    },
+    "vic.energy.on.1": {
+      "text": "Pauline Hanson'ın One Nation partisi, Loy Yang A santralinin 2035'te planlandığı gibi kapatılmasına izin vermeyeceğini ve Victoria'da kömür yakıtlı enerji üretiminin sürmesini sağlayacağını söylüyor. Eyalet lideri Warren Pickering, parti olarak bu konuda santralin sahibiyle ya da bunun eyalete maliyetiyle ilgili görüşmediklerini belirtti.",
+      "src_hash": "15790680304d"
+    },
+    "vic.energy.on.2": {
+      "text": "One Nation, tüm net sıfır hedeflerini ve sübvansiyonları kaldırmayı, Victoria'nın 1983 tarihli nükleer enerji yasağını yürürlükten kaldırmayı ve VNI West, Western Renewables Link ile diğer büyük ölçekli iletim projelerini iptal etmeyi vaat ediyor. Parti ayrıca yenilenebilir enerji bölgelerini ve açık deniz rüzgâr enerjisi için kıyı bölgesini kaldıracağını söylüyor.",
+      "src_hash": "8fa73e0faf0a"
+    },
+    "vic.energy.on.3": {
+      "text": "One Nation, evlerde gaz kullanımına getirilen yasağı geri alacağını ve ticari açık deniz gaz çıkarımını destekleyeceğini söylüyor. Parti ayrıca tarım arazileri üzerinde yeni veri merkezleri ve batarya depolamasını yasaklayacağını, evlere yakın olanlar için ise topluluk danışması ve su yönetimi planları zorunlu kılacağını belirtiyor.",
+      "src_hash": "d89fafa136ca"
+    },
+    "vic.housing.lib.1": {
+      "text": "Koalisyon, genel arazi vergisi muafiyet eşiğini kademeli olarak 300.000 dolara geri getirmek istiyor. Konut planlama önerileri arasında belirli dış büyüme bölgelerinde daha hızlı geliştirme, yerel yönetimlere planlamada daha büyük rol ve birikmiş Precinct Structure Plan'ların (Bölge Yapı Planları) işlemden geçirilmesi yer alıyor.",
+      "src_hash": "9f8182c1a1ad"
+    },
+    "vic.housing.grn.1": {
+      "text": "Kampanya vaadleri: 88.000 kamu konutu inşa etmek ve mevcut konutları iyileştirmek için 4 milyar dolar, ayrıca kamu konutu bloklarının yıkılmasını engellemek.",
+      "src_hash": "fdc4b8637925"
+    },
+    "vic.housing.grn.2": {
+      "text": "Önce kira dondurma, ardından kiraların hiçbir zaman ücretlerden daha hızlı artmamasını sağlayacak tavanlar.",
+      "src_hash": "ab718bb46994"
+    },
+    "vic.housing.grn.3": {
+      "text": "1,1 milyon doların altındaki konutlarda damga vergisini kaldırmak ve 1,6 milyon doların altındakilerde bu vergiyi indirimli uygulamak.",
+      "src_hash": "51d7464ef9ed"
+    },
+    "vic.housing.lab.1": {
+      "text": "Labor, genel arazi vergisi muafiyet eşiğini 300.000 dolara geri getireceğini, bu eşiği 2023 değişikliğiyle 50.000 dolara düşüren düzenlemeyi geri alacağını söylüyor. Eşik 2027/28, 2028/29 ve 2029/30 yıllarının her birinde 25.000 dolar artırılacak, ardından 2033/34 yılında 300.000 dolara ulaşana kadar artmaya devam edecek. Labor'un beş yıllık maliyeti 230 milyon dolar olarak öngördüğü belirtiliyor.",
+      "src_hash": "3f2faddc096d"
+    },
+    "vic.housing.lab.2": {
+      "text": "Labor says it will build 25.600 new homes with the Commonwealth and reserve them for first-home buyers for a period after completion. They would be across more than 20 locations, with the first lot expected in 2027, and Labor describes it as a $499 million investment.",
+      "src_hash": "5a799ee8ec49"
+    },
+    "vic.housing.lab.3": {
+      "text": "Labor's activity-centre program is intended to create capacity for more than 300.000 homes near transport, employment and services. Labor also points to the Big Housing Build delivering more than 16.000 social and affordable homes, with over 12.000 complete or underway.",
+      "src_hash": "65fed19a92b9"
+    },
+    "vic.housing.on.1": {
+      "text": "One Nation Victoria proposes to review every government fee, tax and charge that adds to the cost of a new home and cut those it considers no longer justified. It also proposes to wind back Labor's land tax increases on rental properties and small property owners, and to abolish the 10% stamp duty on home, contents and car insurance.",
+      "src_hash": "f319bfd5290f"
+    },
+    "vic.transport.lib.1": {
+      "text": "The Coalition says it would invest $5 billion over four years in road maintenance and aims to eliminate one million potholes. It would also set up Better Roads Victoria as a standalone division within the Department of Transport and Planning.",
+      "src_hash": "ca7d7aa228fe"
+    },
+    "vic.transport.lib.2": {
+      "text": "Koalisyon, Fair Share Guarantee (Adil Pay Garantisi) kapsamında eyaletin altyapı harcamalarının yüzde 25'inin kırsal Victoria'ya gideceğini söylüyor. Ulusal Parti Lideri Danny O'Brien ise bölgelerin şu anda altyapı harcamalarının yüzde 12'sinden daha azını aldığını belirtiyor.",
+      "src_hash": "26c9857695c0"
+    },
+    "vic.transport.lib.3": {
+      "text": "Koalisyon, İşçi Partisi'nin küçük araçlar için haftalık 30 dolarlık bir sınırla kendi önerisini yansıttığını söylediği bir otoyol geçiş ücreti tavanı vaat etti. İşçi Partisi'nin versiyonunun maliyeti 191 milyon dolar olarak hesaplanıyor.",
+      "src_hash": "66806cd8f31f"
+    },
+    "vic.transport.grn.1": {
+      "text": "Kampanya vaatleri: Kalıcı olarak ücretsiz toplu taşıma; ağın çoğunda sabah 7'den gece 10'a kadar tramvay ve trenlerin en az her 10 dakikada bir kalkması.",
+      "src_hash": "f7b971e8a4cb"
+    },
+    "vic.transport.grn.2": {
+      "text": "İkinci Melbourne Metro tüneline ve Melton hattının elektrifikasyonuna destek veriyor.",
+      "src_hash": "45af8fc118b9"
+    },
+    "vic.transport.grn.3": {
+      "text": "VicRoads'ı yeniden devlet elinde toplayın ve tasarruflari yol onarımlarına yönlendirin.",
+      "src_hash": "33a578f8b1f0"
+    },
+    "vic.transport.lab.1": {
+      "text": "Kampanya tutumu: Suburban Rail Loop'u inşa etmek, tahmini maliyetini 32,3 milyar dolara indirmek için tasarruflarla birlikte.",
+      "src_hash": "f940556e34cc"
+    },
+    "vic.transport.lab.2": {
+      "text": "25 yeni tren için 673,6 milyon dolar ve Melbourne'ün batısındaki otobüsler için 400 milyon dolar.",
+      "src_hash": "77c880ced5f1"
+    },
+    "vic.transport.lab.3": {
+      "text": "Bu yıl onarılan çukur sayısını iki katına çıkararak 500.000'e çıkarmak için 352 milyon dolar.",
+      "src_hash": "aa3d907a13af"
+    },
+    "vic.transport.on.1": {
+      "text": "Kampanya taahhüdü: Suburban Rail Loop projesini iptal etmek ve kaynakları Melton hattı ile Airport Rail Link dahil olmak üzere başka alanlara yönlendirmek.",
+      "src_hash": "b154084e7b30"
+    },
+    "vic.transport.on.2": {
+      "text": "Her büyük bölgesel yolun durumunu ve finansmanını, halka açık bir çukur (pothole) portalı ile yayımlamak.",
+      "src_hash": "7b7473b9df71"
+    },
+    "vic.transport.on.3": {
+      "text": "Bölgesel yollar için sürekli finansmanı güvence altına almak.",
+      "src_hash": "ec227b07bba7"
+    },
+    "vic.budget.lib.1": {
+      "text": "Koalisyon, dört yıl boyunca yol bakımı için 5 milyar dolar ve yol iyileştirmeleri için 1,1 milyar dolar ayırmayı planlıyor. Ayrıca bordro vergisi vergi muafiyeti eşiğini 2028–29 yılına kadar 1,2 milyon dolara çıkarmayı öneriyor ve yeni eyalet vergileri getirmeyeceğini ya da mevcut vergilerde artış yapmayacağını belirtiyor.",
+      "src_hash": "4bf9b48c95cc"
+    },
+    "vic.budget.grn.1": {
+      "text": "18 milyar dolarlık \"Adil Pay Planı\": büyük bankalar, kumar şirketleri ve aşırı zengin gayrimenkul yatırımcıları üzerindeki vergilerin artırılması ile kömür ve gaz şirketleri için daha yüksek telif ücretleri.",
+      "src_hash": "e110830b5d62"
+    },
+    "vic.budget.grn.2": {
+      "text": "Bunu özelleştirme olarak nitelendirdiği kanalizasyon kiralamasına karşı çıkıyor. Muhalefetteyken özelleştirmeyi engellemek belirtilmiş bir öncelik.",
+      "src_hash": "be0474caf2e1"
+    },
+    "vic.budget.lab.1": {
+      "text": "Seçim kampanyası maliyet hesapları: yeni vergi yok ve 2030-31 yılına kadar 195 milyar dolar borç.",
+      "src_hash": "b20630b54782"
+    },
+    "vic.budget.lab.2": {
+      "text": "Melbourne Water'ın hiçbir bölümünü özelleştirmeyeceğini söyledi.",
+      "src_hash": "cbad29429be1"
+    },
+    "vic.budget.on.1": {
+      "text": "Yeni lideri, One Nation'ın kanalizasyon sisteminin özelleştirilmesini kabul etmeyeceğini söylüyor.",
+      "src_hash": "128995486aa9"
+    },
+    "vic.budget.on.2": {
+      "text": "Kampanya vaadi: \"gerekli bir amacı\" olmayan bağımsız çeşitlilik ile çevresel ve sosyal yönetişim (ESG) programlarına son vermek ve tasarruf edilen kaynakları ön saf bakım hizmetlerine harcamak.",
+      "src_hash": "4e840484a0ba"
+    },
+    "vic.services.lib.1": {
+      "text": "Koalisyon, ameliyat bekleme listesini kısaltmak için 1,27 milyar dolar ayırmayı, yılda 25.000 ek işlem yapmayı ve hastanelerde hasta transfer salonları için 99 milyon dolar ayırmayı vaat ediyor. Koalisyon, ameliyatların özel hastanelerle ortaklık içinde, kamu hastaları için hastalara herhangi bir maliyet yüklenmeden yapılacağını söylüyor.",
+      "src_hash": "051e7eed5e2e"
+    },
+    "vic.services.lib.2": {
+      "text": "Koalisyon bölgesel hastane finansmanı vaat ediyor: Drouin East'teki West Gippsland Hastanesi için 850 milyon dolar, Wonthaggi Hastanesi için 350 milyon dolar, Mildura Base Public Hastanesi için 180 milyon dolar, Albury Wodonga Health için 100 milyon dolar ve Hamilton Base Hastanesi için 45 milyon dolar.",
+      "src_hash": "99b9f38cd6c1"
+    },
+    "vic.services.lib.3": {
+      "text": "Koalisyon, 3.000 polis memuru daha işe almayı ve 40'tan fazla polis karakolunu yeniden açmayı vaat ediyor. Ayrıca North Richmond'daki tıbbi gözetim altında enjeksiyon odasını kapatmayı, hizmetin bir sağlık tesisi içine taşınabileceğini belirtiyor.",
+      "src_hash": "ac5dd6eb2404"
+    },
+    "vic.services.grn.1": {
+      "text": "Yeşiller, 3 milyar dolar yatırımla 20 kamuya ait diş kliniği açmayı ve tüm Victorialılar için diş bakımını ücretsiz yapmayı vaat ediyor. Ayrıca mevcut sağlık bütçesinin yüzde 5'inin koruyucu sağlık ve sağlığı geliştirme için zorunlu kılınmasını, buna ek olarak yüzde 3'ünün toplum sağlığı hizmetlerine ayrılmasını savunuyor.",
+      "src_hash": "35b01ad02462"
+    },
+    "vic.services.grn.2": {
+      "text": "Yeşiller, bir sonraki parlamentoda abortus hizmetlerine erişimin artırılması için 15 milyon dolar ve kamu finansmanlı evde doğum programlarının genişletilmesi için 10 milyon dolar elde etmek amacıyla nüfuzlarını kullanacaklarını söylüyor. Platformları ayrıca tüm Victorialılar için ücretsiz ve kapsamlı abortus ve doğum kontrolü bakımı çağrısında bulunuyor.",
+      "src_hash": "671facf840ca"
+    },
+    "vic.services.lab.1": {
+      "text": "Polis: Kampanya vaatleri arasında 1.500 ek memur, ikinci bir polis akademisi ve 170 milyon dolarlık organize suç birimi yer alıyor.",
+      "src_hash": "f02d705ad39c"
+    },
+    "vic.services.lab.2": {
+      "text": "Sağlık: ücretsiz kamu diş klinikleri. ABC, 10 klinik için 230 milyon dolar ayrıldığını bildirdi; Labor, 27 Kasım'da Crikey'e 20 klinik açacağını ve bunların altısının bölgesel alanlarda olacağını söyledi.",
+      "src_hash": "68c9798d33a4"
+    },
+    "vic.services.lab.3": {
+      "text": "Eğitim: mali sıkıntı içindeki aileler için ücretsiz okul üniformaları ve kahvaltılar için 59,4 milyon dolar.",
+      "src_hash": "6f5cc818e469"
+    },
+    "vic.services.on.1": {
+      "text": "One Nation, hastane yönetim giderlerini kısmayı ve daha fazla doktor ile hemşireye yatırım yapmayı vaat ediyor; bölgesel alanlarda asgari hizmetler ve 7/24 acil servisler konusunda garantiler veriyor. Ayrıca hemşire liderliğinde taburcu etme ve reçete yazma uygulamasını öneriyor.",
+      "src_hash": "b25aa0b071bf"
+    },
+    "vic.services.on.2": {
+      "text": "One Nation, mevcut Victoria müfredatının yerine \"açık, sıralı ve bilgi açısından zengin bir müfredat\" koymayı ve ailelerin okullar arasında seçim yapabilmesi için bir okul kuponu (voucher) sistemi getirmeyi öneriyor. Ayrıca özel meslek okullarını genişleteceğini ve bağımsız, uzmanlaşmış ve alternatif okulların kurulmasını kolaylaştıracağını belirtiyor.",
+      "src_hash": "c0e0d24abcf6"
+    },
+    "vic.services.on.3": {
+      "text": "One Nation says it would review the state's public entities and agencies and introduce expiry dates for them. It would scrap the Suburban Rail Loop and divert the funds to infrastructure such as the Airport Rail line and electrification of the Melton line.",
+      "src_hash": "61c6c967016b"
+    },
+    "vic.other.lib.1": {
+      "text": "The Coalition would privatise the Melbourne Wholesale Fruit and Vegetable Market at Epping and wind up the Melbourne Market Authority. It says the move will raise $578 million.",
+      "src_hash": "887dd4dadb0c"
+    },
+    "vic.other.lib.2": {
+      "text": "The Coalition has pledged to standardise local business laws across the state and modernise planning rules for businesses run out of homes. It would also turn Service Victoria into a single platform for all business approvals, including planning, licensing and registration.",
+      "src_hash": "0f89f3b98bba"
+    },
+    "vic.other.lib.3": {
+      "text": "The Coalition also announced policies to partly privatise Melbourne's sewerage and to cut back on free kinder.",
+      "src_hash": "42d11e450782"
+    },
+    "vic.other.grn.1": {
+      "text": "Yeşiller, 5 milyon doların üzerinde konut mülkü olan yatırımcılara yönelik bir aşırı servet vergisini hayata geçirmeye çalışacaklarını söylüyor. Ayrıca, büyük beş bankaya uygulanacak yüzde 0,1 oranındaki üç aylık bir vergi ile yılda 3 milyar doların üzerinde gelir sağlanacağını belirtiyorlar.",
+      "src_hash": "586a9e424b8b"
+    },
+    "vic.other.grn.2": {
+      "text": "Yeşiller, kumar vergilerinin artırılmasını öneriyor: slot makinelerinde (pokies) vergi oranı yüzde 75'e, çevrimiçi kumarda yüzde 25'e çıkarılacak ve kumarhanelerdeki masa oyunlarına uygulanan vergiler iki katına çıkarılacak.",
+      "src_hash": "572b48ff96a8"
+    },
+    "vic.other.grn.3": {
+      "text": "Yeşiller, uyuşturucunun zararlarını azaltmaya yönelik bir politika platformuyla seçim kampanyası yürütüyor. Kenevirin yasallaştırılmasını, yasal hap testlerinin genişletilmesini ve tıbbi gözetim altındaki enjeksiyon odalarına erişimin artırılmasını vaat ediyorlar.",
+      "src_hash": "17f85b32694b"
+    },
+    "vic.other.lab.1": {
+      "text": "İşçi Partisi, ileri imalat, gıda ve lif, sağlık ve tıbbi araştırma ile savunma alanlarını kapsayan 350 milyon dolarlık bir paketle 5.000 imalat işi yaratacağını söylüyor. Paket, sanayi hibeleri ile kamu-özel ortak yatırım arasında bölüşülecek; ayrıca İşçi Partisi Victoria Yarış Endüstrisi Fonu'na 80 milyon dolar yatıracak.",
+      "src_hash": "612fa830fdae"
+    },
+    "vic.other.lab.2": {
+      "text": "İşçi Partisi, tüm barların sabah 3'e kadar açık kalmasına izin vereceğini ve alkollü içki ruhsatı başvurularını hızlandıracağını taahhüt etti. Parti ayrıca, barlarda köpeklerin bulunmasına ilişkin yasağı kaldırmak için 1984 tarihli Gıda Yasası'nda (Food Act 1984) değişiklik yapacağını açıkladı.",
+      "src_hash": "ce57d5a9bc6b"
+    },
+    "vic.other.on.1": {
+      "text": "One Nation, diğer projeler için kaynak açmak amacıyla Suburban Rail Loop projesini iptal edeceğini açıklıyor. Parti ayrıca hükümet bürokrasisini azaltacağını ve devlet kurumları için, partinin yıllık işletme harcamalarının 35 milyar dolar tuttuğunu belirttiği, bir 'sona erme incelemesi' (sunset review) sistemi getireceğini söylüyor.",
+      "src_hash": "ea1291bbc13c"
+    },
+    "vic.other.on.2": {
+      "text": "One Nation, daha fazla küçük işletmenin muaf tutulması için bordro vergisi eşiğini yükseltmeyi öneriyor. Parti ayrıca yeni işletme kuruluşlarında 12 ay boyunca damga vergisini kaldırmayı, ev, eşya ve araba sigortalarındaki yüzde 10 damga vergisini kaldırmayı ve okul çağındaki çocuk başına 150 dolarlık spor kuponu içeren 136 milyon dolarlık bir aile taahhüdünü öneriyor.",
+      "src_hash": "ac5415caed78"
+    },
+    "vic.other.on.3": {
+      "text": "One Nation, net sıfır hedeflerini ve sübvansiyonları kaldırmayı, tarım arazileri ve çevresel açıdan hassas alanlardaki büyük ölçekli yenilenebilir enerji ve iletim projelerini ise kısıtlamayı öneriyor. Lider Warren Pickering, Ağustos ayında One Nation'ın Loy Yang A santralinin planlandığı gibi 2035'te kapanmasına izin vermeyeceğini söyledi ve bu fikrin maliyetlendirilmediğini doğruladı.",
+      "src_hash": "cfde2fc00f91"
+    },
+    "vic.polls.1": {
+      "text": "Koalisyon, 28 Kasım 2026 seçimini kazandı. ABC'nin 8 Aralık tarihli sayımına göre (oyların %89,9'u sayıldı, nihai değil): Koalisyon 88 alt meclis sandalyesinin 69'unu, Greens 8'ini, Labor 3'ünü, One Nation 1'ini kazandı; 7 sandalyenin sonucu belirsiz.",
+      "src_hash": "1f87abb467e9"
+    },
+    "vic.polls.2": {
+      "text": "Jess Wilson, 30 Kasım'da başbakan olarak yemin etti; kabinesi ise 4 Aralık'ta yemin etti.",
+      "src_hash": "baa632f75fe4"
+    },
+    "vic.polls.3": {
+      "text": "Greens resmi muhalefettir; parti, Avustralya'da bir muhalefete ilk kez liderlik ediyor.",
+      "src_hash": "cbcee3eea02e"
+    },
+    "vic.polls.4": {
+      "text": "Labor lideri Ben Carroll sandalyesini kaybetti. 8 Aralık itibarıyla Labor'un yeni bir lider seçtiğine dair bir habere ulaşılamadı. Parti yenilgisini gözden geçiriyor.",
+      "src_hash": "952803a29944"
+    },
+    "vic.polls.5": {
+      "text": "Üst meclis, 2 Aralık itibarıyla 40 koltuğun 10'u henüz belli olmadığında: Koalisyon 12, One Nation 7, Greens 6, Labor 5.",
+      "src_hash": "b8d9ea9c8d87"
+    }
+  }
+}

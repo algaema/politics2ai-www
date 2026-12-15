@@ -1,0 +1,326 @@
+{
+  "strings": {
+    "title": {
+      "text": "Eleição Estadual de Victoria 2030: Comparação das Propostas dos Partidos",
+      "src_hash": "0e6ea7d55b3d"
+    },
+    "sub": {
+      "text": "Coligação Liberal-Nacional, Verdes, Labor, One Nation. O que cada partido levou às eleições de novembro de 2026 e o que mudou desde então. Cada ponto tem uma fonte numerada. Última atualização: 15 dez 2026.",
+      "src_hash": "5b32fa0bfe79"
+    },
+    "notice": {
+      "text": "O Labor perdeu o governo nas eleições de 28 de novembro de 2026, por isso as suas promessas de campanha não avançarão, a menos que o novo governo ou o parlamento as adotem. O mesmo se aplica aos Verdes e à One Nation. As promessas de campanha da Coligação também podem mudar agora que está no governo. Cada ponto está marcado como dito antes ou depois das eleições, com a data da fonte mais recente.",
+      "src_hash": "52d5f3a060be"
+    },
+    "cdLabel": {
+      "text": "Contagem regressiva para as próximas eleições: sábado, 30 de novembro de 2030, às 8h00 AEDT (data presumida)",
+      "src_hash": "a2257b14c40e"
+    },
+    "termLine": {
+      "text": "Mandato: de 28 de novembro de 2026 a 30 de novembro de 2030 (presumido). {p}% decorrido.",
+      "src_hash": "721ed73982ea"
+    },
+    "polled": {
+      "text": "O dia das eleições chegou ou já passou. Consulte a Comissão Eleitoral de Vitória para os resultados.",
+      "src_hash": "c41be3db99d2"
+    },
+    "noteB": {
+      "text": "A Coalizão formou governo após as eleições de novembro de 2026, por isso algumas das suas entradas são decisões e as restantes são planos. “Campanha” assinala o que um partido prometeu antes dessas eleições; os partidos podem alterar estas posições antes de 2030. As afirmações sobre adversários são apresentadas como alegação desse partido. Não foram encontradas políticas de imigração de Vitória nas fontes consultadas; a imigração é sobretudo uma matéria federal.",
+      "src_hash": "18b9ab736c8f"
+    },
+    "pn_lab": {
+      "text": "Trabalhistas de Vitória",
+      "src_hash": "78bff48e9290"
+    },
+    "pn_lib": {
+      "text": "Coligação Liberal-Nacional",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Verdes de Vitória",
+      "src_hash": "82f5c7df7cff"
+    },
+    "pn_on": {
+      "text": "One Nation (Vitória)",
+      "src_hash": "aa417f50d62d"
+    },
+    "pd_lab": {
+      "text": "Perdeu o governo em novembro de 2026. O líder Ben Carroll perdeu o seu lugar; nenhum sucessor encontrado até 8 de dezembro",
+      "src_hash": "a683a9ae0cb0"
+    },
+    "pd_lib": {
+      "text": "No governo. Primeira-ministra Jess Wilson (Liberal) e vice-primeiro-ministro Danny O’Brien (Nationals)",
+      "src_hash": "3ed67bdd8959"
+    },
+    "pd_grn": {
+      "text": "Oposição oficial. Líder Ellen Sandell",
+      "src_hash": "21d1fbf0d23d"
+    },
+    "pd_on": {
+      "text": "Líder Colleen Harkin, nomeada após a eleição",
+      "src_hash": "408f560ce3aa"
+    },
+    "ctx": {
+      "text": "A última eleição de Vitória foi realizada em 28 de novembro de 2026{1}, e a contagem não estava concluída em 8 de dezembro{2}. Vitória tem mandatos de duração fixa, pelo que a próxima eleição está prevista para o último sábado de novembro de 2030. Essa data é presumida, não anunciada; confirme-a no site da Comissão Eleitoral de Vitória.",
+      "src_hash": "29b7403be94d"
+    }
+  },
+  "bullets": {
+    "vic.energy.lib.1": {
+      "text": "A Coligação diz que cancelaria a linha de transmissão VNI West e revogaria os poderes de aquisição compulsória e as multas aplicadas aos agricultores que recusem o acesso às suas terras. Diz também que permitiria novos projetos convencionais de gás e reabriria Vitória à exploração de gás.",
+      "src_hash": "653d0a05c23f"
+    },
+    "vic.energy.lib.2": {
+      "text": "A Coligação propõe um Requisito de Segurança Energética, com a indústria a licitar num leilão para fornecer capacidade firme. Descreve isto como \"tecnologicamente agnóstico\", mas afirma que se espera que a geração a gás forneça a maior parte da capacidade firme.",
+      "src_hash": "002792ebe380"
+    },
+    "vic.energy.lib.3": {
+      "text": "A Coligação diz que revogaria os requisitos para substituir certos aparelhos a gás por elétricos, e apoiaria parques solares urbanos para telhados comerciais e industriais. Votou a favor da legislação para emissões líquidas zero até 2045 e 95% de eletricidade renovável até 2035.",
+      "src_hash": "1a79c5d9b532"
+    },
+    "vic.energy.grn.1": {
+      "text": "Os Verdes de Vitória dizem que investiriam mais 2 mil milhões de dólares na Comissão Estatal de Eletricidade para uma grande expansão de energias renováveis de propriedade pública, e criariam uma comercializadora pública de energia no âmbito da SEC. Também garantiriam que as quatro unidades de Yallourn encerrem conforme planeado em 2028, proibiriam a perfuração de petróleo e gás nas águas oceânicas de Vitória, e duplicariam as royalties pagas pelas empresas de carvão e gás.",
+      "src_hash": "254f3bdf32af"
+    },
+    "vic.energy.grn.2": {
+      "text": "Os Verdes propõem um vale Greens Power de até 3.000 dólares para inquilinos e até 1.500 dólares para proprietários que residem no imóvel, utilizável em painéis solares, baterias, isolamento e eletrodomésticos elétricos eficientes. A sua política estadual de energia também prevê empréstimos com garantia governamental para melhorias de eficiência energética nas residências, painéis solares e baterias, com o reembolso adiado até à venda da casa.",
+      "src_hash": "6863f30641e1"
+    },
+    "vic.energy.lab.1": {
+      "text": "As metas legisladas de Vitória são emissões líquidas zero até 2045 e reduções de emissões de 75-80% até 2035. O estado também tem metas legisladas de eletricidade renovável de 65% até 2030 e 95% até 2035.",
+      "src_hash": "e7862041750e"
+    },
+    "vic.energy.lab.2": {
+      "text": "O governo trabalhista assinou um acordo com a Iberdrola para construir a VNI West, uma linha de transmissão de 240 quilómetros e 7,6 mil milhões de dólares, e o Partido Trabalhista mantém o seu compromisso com o projeto. A primeira-ministra Ben Carroll iniciou uma revisão de custos da Western Renewables Link.",
+      "src_hash": "7e429c5c93fe"
+    },
+    "vic.energy.lab.3": {
+      "text": "As metas de energia eólica offshore de Vitória são pelo menos 2 GW até 2032, 4 GW até 2035 e 9 GW até 2040, e o primeiro leilão de 2 GW tem propostas a fechar em agosto de 2027. As novas casas serão construídas totalmente elétricas a partir de janeiro de 2027, e o governo proíbe a ligação de novas casas à rede de gás.",
+      "src_hash": "535f08ff90ab"
+    },
+    "vic.energy.on.1": {
+      "text": "One Nation afirma que não permitiria o fechamento da usina Loy Yang A em 2035, conforme planejado, e manteria a energia a carvão em operação em Victoria. Seu líder estadual, Warren Pickering, disse que o partido não conversou com o proprietário da usina sobre isso nem sobre seu custo para o estado.",
+      "src_hash": "15790680304d"
+    },
+    "vic.energy.on.2": {
+      "text": "One Nation prometeu acabar com todas as metas de emissão líquida zero e com os subsídios, revogar a proibição de energia nuclear de 1983 em Victoria e cancelar o VNI West, o Western Renewables Link e outros projetos de transmissão em grande escala. Também eliminaria as zonas de energia renovável e uma zona costeira para energia eólica offshore.",
+      "src_hash": "8fa73e0faf0a"
+    },
+    "vic.energy.on.3": {
+      "text": "One Nation afirma que reverteria a proibição do uso de gás em residências e apoiaria a extração comercial de gás offshore. Também proibiria novos data centers e armazenamento em baterias em terras agrícolas e exigiria consulta comunitária e planos de gestão hídrica para os projetos próximos a residências.",
+      "src_hash": "d89fafa136ca"
+    },
+    "vic.housing.lib.1": {
+      "text": "A Coalizão quer restabelecer progressivamente o limite de isenção do imposto sobre a terra em geral para $300.000. Suas propostas de planejamento habitacional incluem desenvolvimento mais rápido em determinadas áreas de crescimento periférico, um papel maior das prefeituras no planejamento e a eliminação do acúmulo de Precinct Structure Plans.",
+      "src_hash": "9f8182c1a1ad"
+    },
+    "vic.housing.grn.1": {
+      "text": "Promessas de campanha: US$ 4 bilhões para construir 88.000 moradias públicas e modernizar as existentes, e impedir a demolição das torres de habitação pública.",
+      "src_hash": "fdc4b8637925"
+    },
+    "vic.housing.grn.2": {
+      "text": "Um congelamento dos aluguéis, depois limites para que os aluguéis nunca subam mais rápido que os salários.",
+      "src_hash": "ab718bb46994"
+    },
+    "vic.housing.grn.3": {
+      "text": "Abolir o imposto de selo (stamp duty) sobre imóveis de até US$ 1,1 milhão e aplicar desconto para imóveis de até US$ 1,6 milhão.",
+      "src_hash": "51d7464ef9ed"
+    },
+    "vic.housing.lab.1": {
+      "text": "O Partido Trabalhista afirma que restabelecerá o limite do imposto geral sobre a terra em US$ 300.000, revertendo a mudança de 2023 que o reduziu para US$ 50.000. O limite subiria US$ 25.000 em cada um dos exercícios de 2027/28, 2028/29 e 2029/30, depois continuaria a subir até atingir US$ 300.000 em 2033/34, a um custo que o Partido Trabalhista estima em US$ 230 milhões em cinco anos.",
+      "src_hash": "3f2faddc096d"
+    },
+    "vic.housing.lab.2": {
+      "text": "O Partido Trabalhista afirma que construirá 25.600 novas casas com a Commonwealth e as reservará para compradores de primeira casa por um período após a conclusão. Serão distribuídas por mais de 20 localidades, com o primeiro lote previsto para 2027, e o Partido Trabalhista descreve isso como um investimento de US$ 499 milhões.",
+      "src_hash": "5a799ee8ec49"
+    },
+    "vic.housing.lab.3": {
+      "text": "O programa de centros de atividade do Partido Trabalhista pretende criar capacidade para mais de 300.000 casas perto de transporte, empregos e serviços. O Partido Trabalhista também aponta que o Big Housing Build está entregando mais de 16.000 casas sociais e acessíveis, com mais de 12.000 concluídas ou em andamento.",
+      "src_hash": "65fed19a92b9"
+    },
+    "vic.housing.on.1": {
+      "text": "O One Nation Victoria propõe revisar todas as taxas, impostos e encargos governamentais que aumentam o custo de uma nova casa e cortar aqueles que considera não mais justificados. Propõe também reverter os aumentos do imposto sobre a terra do Partido Trabalhista em imóveis de aluguel e em pequenos proprietários, e abolir o imposto de selo de 10% sobre seguros de casa, conteúdo e automóvel.",
+      "src_hash": "f319bfd5290f"
+    },
+    "vic.transport.lib.1": {
+      "text": "A Coalizão afirma que investiria US$ 5 bilhões ao longo de quatro anos em manutenção de estradas e tem como objetivo eliminar um milhão de buracos na pista. Também criaria o Better Roads Victoria como uma divisão independente dentro do Departamento de Transporte e Planejamento.",
+      "src_hash": "ca7d7aa228fe"
+    },
+    "vic.transport.lib.2": {
+      "text": "A Coalizão afirma que 25% dos gastos estaduais em infraestrutura iriam para o interior de Vitória, no âmbito da sua Garantia de Partilha Justa. O líder dos Nacionais, Danny O'Brien, afirma que as regiões recebem atualmente menos de 12% dos gastos em infraestrutura.",
+      "src_hash": "26c9857695c0"
+    },
+    "vic.transport.lib.3": {
+      "text": "A Coalizão prometeu um teto para as portagens, que o Partido Trabalhista diz ter copiado com um teto semanal de 30 dólares para veículos mais pequenos. A versão do Partido Trabalhista tem um custo estimado de 191 milhões de dólares.",
+      "src_hash": "66806cd8f31f"
+    },
+    "vic.transport.grn.2": {
+      "text": "Apoia um segundo túnel do Melbourne Metro e a eletrificação da linha de Melton.",
+      "src_hash": "45af8fc118b9"
+    },
+    "vic.transport.grn.3": {
+      "text": "Devolver a VicRoads às mãos do governo e direcionar as economias para reparos de estradas.",
+      "src_hash": "33a578f8b1f0"
+    },
+    "vic.transport.lab.1": {
+      "text": "Posição de campanha: construir a Suburban Rail Loop, com economias para reduzir o custo estimado para US$ 32,3 bilhões.",
+      "src_hash": "f940556e34cc"
+    },
+    "vic.transport.lab.2": {
+      "text": "US$ 673,6 milhões para 25 trens adicionais e US$ 400 milhões para ônibus no oeste de Melbourne.",
+      "src_hash": "77c880ced5f1"
+    },
+    "vic.transport.lab.3": {
+      "text": "US$ 352 milhões para dobrar o número de buracos reparados neste ano, para 500.000.",
+      "src_hash": "aa3d907a13af"
+    },
+    "vic.transport.on.1": {
+      "text": "Promessa de campanha: cancelar o Suburban Rail Loop e redirecionar os recursos, inclusive para a linha Melton e para o Airport Rail Link.",
+      "src_hash": "b154084e7b30"
+    },
+    "vic.transport.on.2": {
+      "text": "Publicar o estado e o financiamento de cada grande rodovia regional, com um portal público para buracos na pista.",
+      "src_hash": "7b7473b9df71"
+    },
+    "vic.transport.on.3": {
+      "text": "Garantir financiamento contínuo para as rodovias regionais.",
+      "src_hash": "ec227b07bba7"
+    },
+    "vic.budget.lib.1": {
+      "text": "A Coalizão planeja US$ 5 bilhões para a manutenção de rodovias ao longo de quatro anos e US$ 1,1 bilhão para melhorias em rodovias. Também propõe elevar o limite de isenção da folha de pagamento para US$ 1,2 milhão até 2028–29 e afirma que não introduziria novos impostos estaduais nem aumentos dos já existentes.",
+      "src_hash": "4bf9b48c95cc"
+    },
+    "vic.budget.grn.1": {
+      "text": "Plano \"Fair Share\" de US$ 18 bilhões: impostos mais altos sobre grandes bancos, empresas de apostas e investidores imobiliários ultrarricos, e royalties mais altos para empresas de carvão e gás.",
+      "src_hash": "e110830b5d62"
+    },
+    "vic.budget.grn.2": {
+      "text": "Opõe-se ao arrendamento do esgoto, que chama de privatização. Bloquear a privatização é uma prioridade declarada na oposição.",
+      "src_hash": "be0474caf2e1"
+    },
+    "vic.budget.lab.1": {
+      "text": "Cálculos de campanha: nenhum novo imposto, e dívida de US$ 195 bilhões até 2030-31.",
+      "src_hash": "b20630b54782"
+    },
+    "vic.budget.lab.2": {
+      "text": "Declarou que não privatizaria nenhuma parte da Melbourne Water.",
+      "src_hash": "cbad29429be1"
+    },
+    "vic.budget.on.1": {
+      "text": "O seu novo líder afirma que a One Nation não aceitará a privatização do sistema de esgoto.",
+      "src_hash": "128995486aa9"
+    },
+    "vic.budget.on.2": {
+      "text": "Promessa de campanha: acabar com programas independentes de diversidade e de governança ambiental ou social que não tenham uma \"finalidade necessária\", e destinar as economias ao atendimento na linha de frente.",
+      "src_hash": "4e840484a0ba"
+    },
+    "vic.services.lib.1": {
+      "text": "A Coalizão prometeu 1,27 bilhão de dólares para reduzir a lista de espera por cirurgias eletivas, com 25.000 procedimentos extras por ano, e 99 milhões de dólares para salas de transição de pacientes em hospitais. Segundo ela, as cirurgias seriam realizadas em parceria com hospitais privados para pacientes do sistema público, sem custo para os pacientes.",
+      "src_hash": "051e7eed5e2e"
+    },
+    "vic.services.lib.2": {
+      "text": "A Coalizão prometeu financiamento para hospitais regionais: 850 milhões de dólares para um Hospital West Gippsland em Drouin East, 350 milhões de dólares para o Hospital de Wonthaggi, 180 milhões de dólares para o Mildura Base Public Hospital, 100 milhões de dólares para a Albury Wodonga Health e 45 milhões de dólares para o Hamilton Base Hospital.",
+      "src_hash": "99b9f38cd6c1"
+    },
+    "vic.services.lib.3": {
+      "text": "A Coligação afirma que recrutaria mais 3.000 agentes da polícia e reabriria mais de 40 esquadras da polícia. Também encerraria a sala de injeção supervisionada por profissionais de saúde em North Richmond, podendo transferir o serviço para dentro de uma unidade de saúde.",
+      "src_hash": "ac5dd6eb2404"
+    },
+    "vic.services.grn.1": {
+      "text": "Os Verdes afirmam que investiriam 3 mil milhões de dólares para abrir 20 clínicas dentárias de propriedade pública e tornar os cuidados dentários gratuitos para todos os habitantes de Vitória. Dizem também que destinariam 5 por cento do orçamento atual da saúde à prevenção e promoção da saúde, e mais 3 por cento aos serviços de saúde comunitários.",
+      "src_hash": "35b01ad02462"
+    },
+    "vic.services.grn.2": {
+      "text": "Os Verdes afirmam que usariam a sua influência no próximo parlamento para lutar por 15 milhões de dólares para um maior acesso aos serviços de aborto e 10 milhões de dólares para mais programas de partos domiciliários financiados pelo Estado. A sua plataforma também exige cuidados de aborto e contracetivos gratuitos e abrangentes para todos os habitantes de Vitória.",
+      "src_hash": "671facf840ca"
+    },
+    "vic.services.lab.1": {
+      "text": "Polícia: promessas de campanha de 1.500 agentes adicionais, uma segunda academia de polícia e uma unidade de crime organizado no valor de 170 milhões de dólares.",
+      "src_hash": "f02d705ad39c"
+    },
+    "vic.services.lab.2": {
+      "text": "Saúde: clínicas odontológicas públicas gratuitas. A ABC informou 230 milhões de dólares para 10 clínicas; o Partido Trabalhista disse à Crikey, em 27 de novembro, que abriria 20, seis delas em regiões do interior.",
+      "src_hash": "68c9798d33a4"
+    },
+    "vic.services.lab.3": {
+      "text": "Educação: 59,4 milhões de dólares para uniformes e cafés da manhã gratuitos para famílias em dificuldade financeira.",
+      "src_hash": "6f5cc818e469"
+    },
+    "vic.services.on.1": {
+      "text": "O One Nation comprometeu-se a cortar a administração hospitalar e investir em mais médicos e enfermeiros, com garantias de serviços mínimos e de serviços de emergência 24 horas por dia, 7 dias por semana, em regiões do interior. Também propõe alta hospitalar e prescrição de medicamentos conduzidas por enfermeiros.",
+      "src_hash": "b25aa0b071bf"
+    },
+    "vic.services.on.2": {
+      "text": "O One Nation propõe substituir o currículo atual de Victoria por \"um programa de ensino claro, sequenciado e rico em conhecimento\" e introduzir um sistema de vales-educação para que as famílias possam escolher entre escolas. Também afirma que ampliaria escolas técnicas dedicadas e facilitaria a criação de escolas independentes, especializadas e alternativas.",
+      "src_hash": "c0e0d24abcf6"
+    },
+    "vic.services.on.3": {
+      "text": "O One Nation diz que revisaria as entidades e agências públicas do estado e introduziria datas de validade para elas. Cancelaria o Suburban Rail Loop e desviaria os fundos para infraestruturas como a linha Airport Rail e a eletrificação da linha Melton.",
+      "src_hash": "61c6c967016b"
+    },
+    "vic.other.lib.1": {
+      "text": "A Coalizão privatizaria o Melbourne Wholesale Fruit and Vegetable Market em Epping e extinguiria a Melbourne Market Authority. Diz que a medida arrecadará 578 milhões de dólares.",
+      "src_hash": "887dd4dadb0c"
+    },
+    "vic.other.lib.2": {
+      "text": "A Coalizão prometeu padronizar as leis locais de negócios em todo o estado e modernizar as regras de planejamento para empresas que funcionam em residências. Também transformaria o Service Victoria em uma plataforma única para todas as aprovações de negócios, incluindo planejamento, licenciamento e registro.",
+      "src_hash": "0f89f3b98bba"
+    },
+    "vic.other.lib.3": {
+      "text": "A Coalizão também anunciou políticas para privatizar parcialmente o esgoto de Melbourne e reduzir o kinder gratuito.",
+      "src_hash": "42d11e450782"
+    },
+    "vic.other.grn.1": {
+      "text": "Os Verdes afirmam que tentariam introduzir um imposto sobre a ultra-riqueza para investidores que possuam mais de 5 milhões de dólares em imóveis residenciais. Também afirmam que uma taxa trimestral de 0,1 por cento sobre os cinco grandes bancos arrecadaria mais de 3 mil milhões de dólares por ano.",
+      "src_hash": "586a9e424b8b"
+    },
+    "vic.other.grn.2": {
+      "text": "Os Verdes propõem aumentar os impostos sobre jogos de azar: máquinas de slot (pokies) para 75 por cento, jogos de azar online para 25 por cento, e duplicar os impostos sobre os jogos de mesa nos casinos.",
+      "src_hash": "572b48ff96a8"
+    },
+    "vic.other.grn.3": {
+      "text": "Os Verdes fazem campanha com uma plataforma de redução de danos relacionados às drogas. Prometem legalizar a cannabis, expandir os testes legais de pílulas (pill testing) e ampliar o acesso a salas de consumo de drogas injetáveis supervisionadas por profissionais de saúde.",
+      "src_hash": "17f85b32694b"
+    },
+    "vic.other.lab.1": {
+      "text": "O Partido Trabalhista afirma que criaria 5.000 empregos na indústria transformadora por meio de um pacote de 350 milhões de dólares para manufatura avançada, alimentos e fibras, saúde e pesquisa médica, e defesa. O pacote seria dividido entre subsídios à indústria e coinvestimento público/privado, e o Partido Trabalhista também investiria 80 milhões de dólares no Victorian Racing Industry Fund.",
+      "src_hash": "612fa830fdae"
+    },
+    "vic.other.lab.2": {
+      "text": "O Partido Trabalhista prometeu permitir que todos os bares funcionem até às 3h da manhã e acelerar a análise dos pedidos de licença para venda de bebidas alcoólicas. Também afirma que alteraria a Lei de Alimentos de 1984 para suspender a proibição de cães dentro dos bares.",
+      "src_hash": "ce57d5a9bc6b"
+    },
+    "vic.other.on.1": {
+      "text": "A One Nation afirma que cancelaria a Suburban Rail Loop para liberar recursos para outros projetos. Também afirma que cortaria a burocracia governamental e introduziria um sistema de revisão com data de expiração para os órgãos governamentais, que, segundo o partido, representam 35 bilhões de dólares em despesas operacionais anuais.",
+      "src_hash": "ea1291bbc13c"
+    },
+    "vic.other.on.2": {
+      "text": "A One Nation propõe elevar o limite da folha de pagamento para que mais pequenas empresas fiquem isentas. Também propõe eliminar o imposto de selo sobre novas entidades empresariais por 12 meses, abolir o imposto de selo de 10% sobre seguros residenciais, de conteúdo e de automóveis, e um pacote para famílias de 136 milhões de dólares que inclui vales de 150 dólares para esporte por criança em idade escolar.",
+      "src_hash": "ac5415caed78"
+    },
+    "vic.other.on.3": {
+      "text": "A One Nation afirma que cancelaria as metas de emissões líquidas zero e os subsídios, e restringiria projetos de energia renovável em grande escala e de transmissão em terras agrícolas e ambientalmente sensíveis. O líder Warren Pickering disse em agosto que a One Nation não permitiria o fechamento da Loy Yang A em 2035, como planejado, e confirmou que a ideia não havia sido orçada.",
+      "src_hash": "cfde2fc00f91"
+    },
+    "vic.polls.1": {
+      "text": "A Coalizão venceu as eleições de 28 de novembro de 2026. Contagem da ABC em 8 de dezembro (89,9% dos votos apurados, não definitiva): Coalizão 69 dos 88 assentos da câmara baixa, Verdes 8, Partido Trabalhista 3, One Nation 1, com 7 em dúvida.",
+      "src_hash": "1f87abb467e9"
+    },
+    "vic.polls.2": {
+      "text": "Jess Wilson foi empossada como premiê em 30 de novembro, e seu gabinete, em 4 de dezembro.",
+      "src_hash": "baa632f75fe4"
+    },
+    "vic.polls.3": {
+      "text": "Os Verdes são a oposição oficial, a primeira vez que o partido lidera uma na Austrália.",
+      "src_hash": "cbcee3eea02e"
+    },
+    "vic.polls.4": {
+      "text": "O líder do Partido Trabalhista, Ben Carroll, perdeu sua cadeira. Até 8 de dezembro, não foi encontrado nenhum relato sobre um novo líder do partido. O Partido Trabalhista está analisando sua derrota.",
+      "src_hash": "952803a29944"
+    },
+    "vic.polls.5": {
+      "text": "Câmara alta, com 10 dos 40 assentos ainda indefinidos em 2 de dezembro: Coligação 12, One Nation 7, Verdes 6, Trabalhista 5.",
+      "src_hash": "b8d9ea9c8d87"
+    }
+  }
+}

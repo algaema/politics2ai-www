@@ -1,0 +1,326 @@
+{
+  "strings": {
+    "title": {
+      "text": "Victoriaanse verkiezingen 2030: vergelijking van partijbeleid",
+      "src_hash": "0e6ea7d55b3d"
+    },
+    "sub": {
+      "text": "Liberal-National Coalition, Greens, Labor, One Nation. Wat elke partij bij de verkiezingen van november 2026 naar voren bracht, en wat er sindsdien is veranderd. Elk punt heeft een genummerde bron. Laatst bijgewerkt op 15 december 2026.",
+      "src_hash": "5b32fa0bfe79"
+    },
+    "notice": {
+      "text": "Labor verloor de regering bij de verkiezingen van 28 november 2026, dus de verkiezingsbeloften van die partij worden niet uitgevoerd, tenzij de nieuwe regering of het nieuwe parlement die overneemt. Hetzelfde geldt voor de Greens en One Nation. De verkiezingsbeloften van de Coalition kunnen ook veranderen nu die in de regering zit. Bij elk punt staat of het vóór of ná de verkiezingen is gezegd, met de datum van de nieuwste bron.",
+      "src_hash": "52d5f3a060be"
+    },
+    "cdLabel": {
+      "text": "Aftellen naar de volgende verkiezingen: zaterdag 30 november 2030, 08:00 AEDT (aangenomen datum)",
+      "src_hash": "a2257b14c40e"
+    },
+    "termLine": {
+      "text": "Zittingsperiode: 28 november 2026 tot 30 november 2030 (aangenomen). {p}% verstreken.",
+      "src_hash": "721ed73982ea"
+    },
+    "polled": {
+      "text": "De verkiezingsdag is aangebroken of voorbij. Raadpleeg de Victorian Electoral Commission voor de resultaten.",
+      "src_hash": "c41be3db99d2"
+    },
+    "noteB": {
+      "text": "De Coalitie heeft na de verkiezingen van november 2026 de regering gevormd, dus sommige van haar punten zijn beslissingen en de rest zijn plannen. “Campagne” geeft aan wat een partij vóór die verkiezingen heeft beloofd; partijen kunnen deze standpunten vóór 2030 wijzigen. Uitspraken over tegenstanders worden weergegeven als de claim van die partij. In de gelezen bronnen zijn geen Victoriaanse immigratiebeleidsmaatregelen gevonden; immigratie is voornamelijk een federale aangelegenheid.",
+      "src_hash": "18b9ab736c8f"
+    },
+    "pn_lab": {
+      "text": "Victorian Labor",
+      "src_hash": "78bff48e9290"
+    },
+    "pn_lib": {
+      "text": "Liberal-National Coalition",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Victorian Greens",
+      "src_hash": "82f5c7df7cff"
+    },
+    "pn_on": {
+      "text": "One Nation (Victoria)",
+      "src_hash": "aa417f50d62d"
+    },
+    "pd_lab": {
+      "text": "Verloor de regering in november 2026. Leider Ben Carroll verloor zijn zetel; tegen 8 december was nog geen opvolger gevonden",
+      "src_hash": "a683a9ae0cb0"
+    },
+    "pd_lib": {
+      "text": "In de regering. Premier Jess Wilson (Liberal) en vice-premier Danny O’Brien (Nationals)",
+      "src_hash": "3ed67bdd8959"
+    },
+    "pd_grn": {
+      "text": "Officiële oppositie. Leider Ellen Sandell",
+      "src_hash": "21d1fbf0d23d"
+    },
+    "pd_on": {
+      "text": "Leider Colleen Harkin, benoemd na de verkiezingen",
+      "src_hash": "408f560ce3aa"
+    },
+    "ctx": {
+      "text": "De vorige Victoriaanse verkiezing werd gehouden op 28 november 2026{1}, en de stemtelling was op 8 december{2} nog niet afgerond. Victoria kent vaste zittingstermijnen, dus de volgende verkiezing wordt verwacht op de laatste zaterdag van november 2030. Die datum is aangenomen en niet aangekondigd; controleer deze op de website van de Victorian Electoral Commission.",
+      "src_hash": "29b7403be94d"
+    }
+  },
+  "bullets": {
+    "vic.energy.lib.1": {
+      "text": "De Coalition zegt dat ze de transmissielijn VNI West zou schrappen en de bevoegdheden tot gedwongen onteigening en de boetes voor boeren die toegang tot hun grond weigeren, zou intrekken. Ze zegt ook dat ze nieuwe conventionele gasprojecten zou toestaan en Victoria opnieuw open zou stellen voor gasexploratie.",
+      "src_hash": "653d0a05c23f"
+    },
+    "vic.energy.lib.2": {
+      "text": "De Coalition stelt een Energy Security Requirement voor, waarbij de industrie in een veiling biedt om vast vermogen te leveren. Ze omschrijft dit als \"technologisch neutraal\", maar zegt dat van gasgestookte opwekking wordt verwacht dat ze het grootste deel van het vaste vermogen levert.",
+      "src_hash": "002792ebe380"
+    },
+    "vic.energy.lib.3": {
+      "text": "De Coalition zegt dat ze de verplichtingen om bepaalde gastoestellen door elektrische te vervangen, zou intrekken, en zegt dat ze zonneparken in stedelijke gebieden voor commerciële en industriële daken zou steunen. Ze heeft voor de wetgeving voor netto nul tegen 2045 en 95% hernieuwbare elektriciteit tegen 2035 gestemd.",
+      "src_hash": "1a79c5d9b532"
+    },
+    "vic.energy.grn.1": {
+      "text": "De Victoriaanse Greens zeggen dat ze extra 2 miljard dollar zouden investeren in de State Electricity Commission voor een grootschalige uitbouw van publiek eigendom van hernieuwbare energie, en binnen de SEC een publieke energieleverancier zouden opzetten. Ze zouden ook ervoor zorgen dat de vier eenheden van Yallourn zoals gepland in 2028 sluiten, het boren naar olie en gas in de oceanen van Victoria verbieden, en de royalty's op kolen- en gasbedrijven verdubbelen.",
+      "src_hash": "254f3bdf32af"
+    },
+    "vic.energy.grn.2": {
+      "text": "De Greens stellen een Greens Power-voucher voor van maximaal $3.000 voor huurders en maximaal $1.500 voor eigenaar-bewoners, te gebruiken voor zonnepanelen, batterijen, isolatie en efficiënte elektrische apparaten. Hun energiebeleid op staatsniveau pleit ook voor door de overheid gesteunde leningen voor energiebesparende verbeteringen van huishoudens, zonnepanelen en batterijen, waarbij de terugbetaling wordt uitgesteld tot de woning wordt verkocht.",
+      "src_hash": "6863f30641e1"
+    },
+    "vic.energy.lab.1": {
+      "text": "De wettelijke doelstellingen van Victoria zijn netto-nulemissies in 2045 en een emissiereductie van 75-80% in 2035. De deelstaat heeft ook wettelijke doelstellingen voor hernieuwbare elektriciteit van 65% in 2030 en 95% in 2035.",
+      "src_hash": "e7862041750e"
+    },
+    "vic.energy.lab.2": {
+      "text": "De Labor-regering heeft een overeenkomst getekend met Iberdrola om VNI West te bouwen, een transmissielijn van 240 kilometer en $7,6 miljard, en Labor blijft zich daaraan committeren. Premier Ben Carroll is begonnen met een kostenherziening van de Western Renewables Link.",
+      "src_hash": "7e429c5c93fe"
+    },
+    "vic.energy.lab.3": {
+      "text": "De doelstellingen voor offshore wind van Victoria zijn minstens 2 GW in 2032, 4 GW in 2035 en 9 GW in 2040, en de eerste veiling van 2 GW heeft een sluitingsdatum voor biedingen in augustus 2027. Nieuwe woningen worden vanaf januari 2027 volledig elektrisch gebouwd, en de overheid verbiedt nieuwe woningen om op het gasnet aan te sluiten.",
+      "src_hash": "535f08ff90ab"
+    },
+    "vic.energy.on.1": {
+      "text": "One Nation zegt dat het de kolencentrale Loy Yang A niet zou toestaan in 2035 zoals gepland te sluiten, en dat het steenkoolgestookte elektriciteitsopwekking in Victoria in stand zou houden. Partijleider in de deelstaat Warren Pickering zei dat de partij hierover niet met de eigenaar van de centrale heeft gesproken, noch over de kosten daarvan voor de deelstaat.",
+      "src_hash": "15790680304d"
+    },
+    "vic.energy.on.2": {
+      "text": "One Nation heeft beloofd alle netto-nuldoelstellingen en subsidies te schrappen, het verbod op kernenergie in Victoria uit 1983 in te trekken, en VNI West, de Western Renewables Link en andere grootschalige transmissieprojecten te annuleren. De partij zou ook zones voor hernieuwbare energie en een kustzone voor windenergie op zee schrappen.",
+      "src_hash": "8fa73e0faf0a"
+    },
+    "vic.energy.on.3": {
+      "text": "One Nation zegt dat het het verbod op gas in woningen zou terugdraaien en commerciële winning van gas op zee zou steunen. De partij zou ook nieuwe datacentra en batterijopslag op landbouwgrond verbieden, en voor die projecten in de buurt van woningen verplichte consultatie van de gemeenschap en waterbeheerplannen eisen.",
+      "src_hash": "d89fafa136ca"
+    },
+    "vic.housing.lib.1": {
+      "text": "De Coalition wil de algemene vrijstelling van grondbelasting geleidelijk terugbrengen naar $300.000. Haar voorstellen voor woningbouwplanning omvatten snellere ontwikkeling in bepaalde gebieden aan de rand van de stad, een grotere planningsrol voor lokale gemeenteraden, en het wegwerken van een achterstand bij Precinct Structure Plans.",
+      "src_hash": "9f8182c1a1ad"
+    },
+    "vic.housing.grn.1": {
+      "text": "Campagnebelofte: 4 miljard dollar om 88.000 openbare woningen te bouwen en bestaande woningen op te waarderen, en de sloop van openbare woningtorens tegen te houden.",
+      "src_hash": "fdc4b8637925"
+    },
+    "vic.housing.grn.2": {
+      "text": "Een huurbevriezing, daarna plafonds zodat huren nooit sneller stijgen dan lonen.",
+      "src_hash": "ab718bb46994"
+    },
+    "vic.housing.grn.3": {
+      "text": "Afschaffing van de overdrachtsbelasting op woningen tot 1,1 miljoen dollar en een korting daarop tot 1,6 miljoen dollar.",
+      "src_hash": "51d7464ef9ed"
+    },
+    "vic.housing.lab.1": {
+      "text": "Labor zegt de algemene grondbelastingdrempel terug te brengen naar 300.000 dollar en de wijziging van 2023 ongedaan te maken, die de drempel had verlaagd naar 50.000 dollar. De drempel zou in elk van de jaren 2027/28, 2028/29 en 2029/30 met 25.000 dollar stijgen en daarna blijven stijgen tot 300.000 dollar in 2033/34, tegen een kost die Labor op 230 miljoen dollar over vijf jaar raamt.",
+      "src_hash": "3f2faddc096d"
+    },
+    "vic.housing.lab.2": {
+      "text": "Labor zegt dat het samen met het Gemenebest 25.600 nieuwe woningen zal bouwen en die na oplevering een tijd zal reserveren voor kopers van een eerste woning. Ze komen op meer dan 20 locaties, en de eerste groep wordt verwacht in 2027. Labor noemt het een investering van $499 miljoen.",
+      "src_hash": "5a799ee8ec49"
+    },
+    "vic.housing.lab.3": {
+      "text": "Labors programma voor activiteitencentra is bedoeld om ruimte te creëren voor meer dan 300.000 woningen in de buurt van vervoer, werkgelegenheid en voorzieningen. Labor wijst ook op de Big Housing Build, die meer dan 16.000 sociale en betaalbare woningen oplevert, waarvan er meer dan 12.000 af zijn of in aanbouw zijn.",
+      "src_hash": "65fed19a92b9"
+    },
+    "vic.housing.on.1": {
+      "text": "One Nation Victoria stelt voor elke overheidsheffing, belasting en vergoeding die de kosten van een nieuwe woning verhoogt, te herzien en die te schrappen die volgens de partij niet meer gerechtvaardigd zijn. Ook stelt de partij voor de door Labor doorgevoerde verhogingen van de grondbelasting op huurwoningen en van kleine vastgoedeigenaren terug te draaien, en de zegelrechten van 10% op woning-, inboedel- en autoverzekeringen af te schaffen.",
+      "src_hash": "f319bfd5290f"
+    },
+    "vic.transport.lib.1": {
+      "text": "De Coalition zegt dat het over vier jaar $5 miljard zal investeren in het onderhoud van wegen en dat het een miljoen gaten in de weg wil wegwerken. Ook zou het Better Roads Victoria oprichten als zelfstandige afdeling binnen het Department of Transport and Planning.",
+      "src_hash": "ca7d7aa228fe"
+    },
+    "vic.transport.lib.2": {
+      "text": "De Coalitie zegt dat 25 procent van de infrastructuurinvesteringen van de deelstaat via haar Fair Share Guarantee naar regionaal Victoria zou gaan. Nationals-leider Danny O'Brien zegt dat regio's momenteel minder dan 12 procent van de infrastructuurinvesteringen ontvangen.",
+      "src_hash": "26c9857695c0"
+    },
+    "vic.transport.lib.3": {
+      "text": "De Coalitie heeft een tolplafond beloofd, waarvan Labor zegt dat het dat heeft nagebootst met een wekelijks plafond van $30 voor kleinere voertuigen. De versie van Labor wordt geraamd op $191 miljoen.",
+      "src_hash": "66806cd8f31f"
+    },
+    "vic.transport.grn.2": {
+      "text": "Steunt een tweede Melbourne Metro-tunnel en de elektrificatie van de Melton-lijn.",
+      "src_hash": "45af8fc118b9"
+    },
+    "vic.transport.grn.3": {
+      "text": "VicRoads weer in overheidshanden brengen en de besparingen steken in wegherstel.",
+      "src_hash": "33a578f8b1f0"
+    },
+    "vic.transport.lab.1": {
+      "text": "Campagnestandpunt: de Suburban Rail Loop bouwen, met besparingen om de geraamde kosten op 32,3 miljard dollar te brengen.",
+      "src_hash": "f940556e34cc"
+    },
+    "vic.transport.lab.2": {
+      "text": "673,6 miljoen dollar voor 25 extra treinen en 400 miljoen dollar voor bussen in het westen van Melbourne.",
+      "src_hash": "77c880ced5f1"
+    },
+    "vic.transport.lab.3": {
+      "text": "352 miljoen dollar om het aantal gerepareerde gaten in het wegdek dit jaar te verdubbelen tot 500.000.",
+      "src_hash": "aa3d907a13af"
+    },
+    "vic.transport.on.1": {
+      "text": "Campagnebelofte: het Suburban Rail Loop annuleren en de middelen herverdelen, onder meer naar de Melton-lijn en de Airport Rail Link.",
+      "src_hash": "b154084e7b30"
+    },
+    "vic.transport.on.2": {
+      "text": "De staat en het onderhoud van elke grote regionale weg publiceren, met een openbaar meldpunt voor putten in het wegdek.",
+      "src_hash": "7b7473b9df71"
+    },
+    "vic.transport.on.3": {
+      "text": "Doorlopende financiering voor regionale wegen vastleggen.",
+      "src_hash": "ec227b07bba7"
+    },
+    "vic.budget.lib.1": {
+      "text": "De Coalition plant $5 miljard voor wegonderhoud over vier jaar en $1,1 miljard voor wegverbeteringen. Ook stelt zij voor de belastingvrije drempel van de loonbelasting tegen 2028–29 te verhogen naar $1,2 miljoen en zegt dat zij geen nieuwe staatsbelastingen zou invoeren en bestaande belastingen niet zou verhogen.",
+      "src_hash": "4bf9b48c95cc"
+    },
+    "vic.budget.grn.1": {
+      "text": "Het \"Fair Share Plan\" van $18 miljard: hogere belastingen voor grote banken, gokbedrijven en vastgoedinvesteerders met zeer grote vermogens, en hogere royalty's voor kolen- en gasbedrijven.",
+      "src_hash": "e110830b5d62"
+    },
+    "vic.budget.grn.2": {
+      "text": "Is tegen de riolerings­pacht, die zij privatisering noemt. Het tegenhouden van privatisering is in de oppositie een uitgesproken prioriteit.",
+      "src_hash": "be0474caf2e1"
+    },
+    "vic.budget.lab.1": {
+      "text": "Verkiezingsdoorrekening: geen nieuwe belastingen, en een schuld van $195 miljard tegen 2030-31.",
+      "src_hash": "b20630b54782"
+    },
+    "vic.budget.lab.2": {
+      "text": "Heeft gezegd dat het geen enkel deel van Melbourne Water zou privatiseren.",
+      "src_hash": "cbad29429be1"
+    },
+    "vic.budget.on.1": {
+      "text": "De nieuwe leider zegt dat One Nation de privatisering van het rioleringssysteem niet zal accepteren.",
+      "src_hash": "128995486aa9"
+    },
+    "vic.budget.on.2": {
+      "text": "Campagnebelofte: een einde maken aan op zichzelf staande diversiteits- en ESG-programma's (milieu-, sociaal en bestuursprogramma's) zonder \"noodzakelijk doel\", en de besparingen uitgeven aan zorg in de frontlinie.",
+      "src_hash": "4e840484a0ba"
+    },
+    "vic.services.lib.1": {
+      "text": "De Coalitie heeft 1,27 miljard dollar toegezegd om de wachtlijst voor electieve operaties terug te dringen, met 25.000 extra ingrepen per jaar, en 99 miljoen dollar voor patiënttransferlounges in ziekenhuizen. Volgens de Coalitie zouden de operaties in samenwerking met particuliere ziekenhuizen worden uitgevoerd voor publieke patiënten, zonder kosten voor de patiënten.",
+      "src_hash": "051e7eed5e2e"
+    },
+    "vic.services.lib.2": {
+      "text": "De Coalitie heeft regionale ziekenhuisfinanciering beloofd: 850 miljoen dollar voor een West Gippsland Hospital in Drouin East, 350 miljoen dollar voor het Wonthaggi Hospital, 180 miljoen dollar voor het Mildura Base Public Hospital, 100 miljoen dollar voor Albury Wodonga Health en 45 miljoen dollar voor het Hamilton Base Hospital.",
+      "src_hash": "99b9f38cd6c1"
+    },
+    "vic.services.lib.3": {
+      "text": "De Coalitie zegt dat ze 3.000 extra politieagenten zou werven en meer dan 40 politiebureaus zou heropenen. Ze zou ook de medisch begeleide injectieruimte in North Richmond sluiten, waarbij de dienstverlening mogelijk naar een gezondheidsinstelling zou worden verplaatst.",
+      "src_hash": "ac5dd6eb2404"
+    },
+    "vic.services.grn.1": {
+      "text": "De Groenen zeggen dat ze 3 miljard dollar zouden investeren om 20 publiek eigendom zijnde tandheelkundige klinieken te openen en tandzorg gratis te maken voor alle Victorianen. Ze zeggen ook dat ze verplicht 5 procent van het huidige gezondheidsbudget zouden vastleggen voor preventie en gezondheidsbevordering, en nog eens 3 procent voor gezondheidszorg in de gemeenschap.",
+      "src_hash": "35b01ad02462"
+    },
+    "vic.services.grn.2": {
+      "text": "De Groenen zeggen dat ze hun invloed in het volgende parlement zouden gebruiken om 15 miljoen dollar te vechten voor betere toegang tot abortusdiensten en 10 miljoen dollar voor meer door de overheid gefinancierde thuisbevallingsprogramma's. Hun platform roept ook op tot gratis en uitgebreide abortus- en anticonceptiezorg voor alle Victorianen.",
+      "src_hash": "671facf840ca"
+    },
+    "vic.services.lab.1": {
+      "text": "Politie: campagnebeloften van 1.500 extra agenten, een tweede politieacademie en een eenheid georganiseerde misdaad van 170 miljoen dollar.",
+      "src_hash": "f02d705ad39c"
+    },
+    "vic.services.lab.2": {
+      "text": "Gezondheid: gratis openbare tandheelkundige klinieken. The ABC meldde $230 miljoen voor 10 klinieken; Labor vertelde Crikey op 27 november dat het er 20 zou openen, waarvan zes in regionale gebieden.",
+      "src_hash": "68c9798d33a4"
+    },
+    "vic.services.lab.3": {
+      "text": "Onderwijs: $59,4 miljoen voor gratis schooluniformen en ontbijt voor gezinnen in financiële problemen.",
+      "src_hash": "6f5cc818e469"
+    },
+    "vic.services.on.1": {
+      "text": "One Nation heeft toegezegd de ziekenhuisadministratie terug te dringen en te investeren in meer artsen en verpleegkundigen, met garanties voor minimale dienstverlening en 24/7 spoedeisende hulp in regionale gebieden. Ook stelt de partij voor dat verpleegkundigen zelfstandig ontslag en voorschrijven van medicijnen mogen regelen.",
+      "src_hash": "b25aa0b071bf"
+    },
+    "vic.services.on.2": {
+      "text": "One Nation stelt voor het huidige Victoriaanse curriculum te vervangen door \"een helder, opeenvolgend en kennisrijk leerplan\" en een schoolbonnensysteem in te voeren, zodat gezinnen kunnen kiezen tussen scholen. De partij zegt ook dat zij het aantal speciale vakscholen zou uitbreiden en het makkelijker zou maken om onafhankelijke, gespecialiseerde en alternatieve scholen op te richten.",
+      "src_hash": "c0e0d24abcf6"
+    },
+    "vic.services.on.3": {
+      "text": "One Nation zegt dat het de overheidsinstanties en -agentschappen van de staat zou doorlichten en vervaldatums voor hen zou invoeren. Het zou de Suburban Rail Loop schrappen en de middelen omleiden naar infrastructuur, zoals de Airport Rail-lijn en de elektrificatie van de Melton-lijn.",
+      "src_hash": "61c6c967016b"
+    },
+    "vic.other.lib.1": {
+      "text": "De Coalition zou de Melbourne Wholesale Fruit and Vegetable Market in Epping privatiseren en de Melbourne Market Authority opheffen. Zij zegt dat de maatregel 578 miljoen dollar zal opbrengen.",
+      "src_hash": "887dd4dadb0c"
+    },
+    "vic.other.lib.2": {
+      "text": "De Coalition heeft beloofd de lokale bedrijfswetgeving in de hele staat te standaardiseren en de planningsregels voor bedrijven die vanuit huis worden gerund te moderniseren. Daarnaast zou zij Service Victoria omvormen tot één platform voor alle bedrijfsvergunningen, waaronder planning, licenties en registratie.",
+      "src_hash": "0f89f3b98bba"
+    },
+    "vic.other.lib.3": {
+      "text": "De Coalition heeft ook beleid aangekondigd om de riolering van Melbourne gedeeltelijk te privatiseren en het gratis kleuteronderwijs (kinder) in te perken.",
+      "src_hash": "42d11e450782"
+    },
+    "vic.other.grn.1": {
+      "text": "De Groenen zeggen dat ze zouden proberen een vermogensbelasting voor de super-rijken in te voeren voor beleggers die woningen ter waarde van meer dan 5 miljoen dollar bezitten. Ze zeggen ook dat een kwartaalheffing van 0,1 procent op de grote vijf banken meer dan 3 miljard dollar per jaar zou opbrengen.",
+      "src_hash": "586a9e424b8b"
+    },
+    "vic.other.grn.2": {
+      "text": "De Groenen stellen voor de belastingen op gokken te verhogen: pokies naar 75 procent, online gokken naar 25 procent, en de belastingen op casinotafelspellen verdubbelen.",
+      "src_hash": "572b48ff96a8"
+    },
+    "vic.other.grn.3": {
+      "text": "De Groenen voeren campagne met een platform voor drugsschadebeperking. Ze beloven cannabis te legaliseren, legale pillentesten uit te breiden en de toegang tot medisch begeleide injectieruimtes te vergroten.",
+      "src_hash": "17f85b32694b"
+    },
+    "vic.other.lab.1": {
+      "text": "Labor zegt 5.000 banen in de maakindustrie te zullen creëren via een pakket van 350 miljoen dollar voor geavanceerde productie, voedsel en vezels, gezondheidszorg en medisch onderzoek, en defensie. Het pakket zou worden verdeeld tussen subsidies voor de industrie en publiek-private coïnvesteringen, en Labor zou daarnaast 80 miljoen dollar investeren in het Victorian Racing Industry Fund.",
+      "src_hash": "612fa830fdae"
+    },
+    "vic.other.lab.2": {
+      "text": "Labor heeft toegezegd dat alle kroegen tot 3 uur 's nachts open mogen blijven en dat aanvragen voor alcoholvergunningen sneller worden afgehandeld. De partij zegt ook dat zij de Food Act 1984 zou wijzigen om het verbod op honden binnen in kroegen op te heffen.",
+      "src_hash": "ce57d5a9bc6b"
+    },
+    "vic.other.on.1": {
+      "text": "One Nation zegt dat zij de Suburban Rail Loop zou schrappen om geld vrij te maken voor andere projecten. Ook zegt de partij dat zij de overheidsbureaucratie zou terugdringen en een systeem van sunset reviews voor overheidsinstanties zou invoeren, waarvan de partij zei dat ze jaarlijks 35 miljard dollar aan exploitatie-uitgaven vertegenwoordigen.",
+      "src_hash": "ea1291bbc13c"
+    },
+    "vic.other.on.2": {
+      "text": "One Nation stelt voor de drempel voor de loonbelasting te verhogen, zodat meer kleine bedrijven vrijgesteld zijn. Ook stelt de partij voor de zegelrechten op nieuwe bedrijfsentiteiten gedurende 12 maanden af te schaffen, de zegelrechten van 10 procent op woning-, inboedel- en autoverzekeringen af te schaffen, en een gezinsbelofte van 136 miljoen dollar in te voeren, die 150 dollar aan sportvouchers per schoolgaand kind omvat.",
+      "src_hash": "ac5415caed78"
+    },
+    "vic.other.on.3": {
+      "text": "One Nation zegt dat zij de netto-nulemissiedoelen en -subsidies zou schrappen en grootschalige projecten voor hernieuwbare energie en transmissie op landbouwgrond en milieugevoelige gebieden zou beperken. Partijleider Warren Pickering zei in augustus dat One Nation niet zou toestaan dat Loy Yang A in 2035 zoals gepland sluit, en hij bevestigde dat dit idee niet becijferd was.",
+      "src_hash": "cfde2fc00f91"
+    },
+    "vic.polls.1": {
+      "text": "De Coalitie won de verkiezingen van 28 november 2026. De ABC-telling op 8 december (89,9% geteld, niet definitief): Coalitie 69 van 88 zetels in het lagerhuis, Groenen 8, Labor 3, One Nation 1, met 7 nog onzeker.",
+      "src_hash": "1f87abb467e9"
+    },
+    "vic.polls.2": {
+      "text": "Jess Wilson werd op 30 november beëdigd als premier en haar kabinet op 4 december.",
+      "src_hash": "baa632f75fe4"
+    },
+    "vic.polls.3": {
+      "text": "De Groenen vormen de officiële oppositie, voor het eerst dat de partij in Australië de oppositie leidt.",
+      "src_hash": "cbcee3eea02e"
+    },
+    "vic.polls.4": {
+      "text": "Labor-leider Ben Carroll verloor zijn zetel. Vanaf 8 december werd geen bericht over een nieuwe Labor-leider gevonden. De partij onderzoekt haar nederlaag.",
+      "src_hash": "952803a29944"
+    },
+    "vic.polls.5": {
+      "text": "Hogerhuis, met 10 van 40 zetels nog onbeslist op 2 december: Coalitie 12, One Nation 7, Groenen 6, Labor 5.",
+      "src_hash": "b8d9ea9c8d87"
+    }
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "strings": {
+    "title": {
+      "text": "Doorashada Victoria 2030: Isbarbardhigga Siyaasadaha Xisbiyada",
+      "src_hash": "0e6ea7d55b3d"
+    },
+    "sub": {
+      "text": "Isbahaysiga Liberal-National, Greens, Labor, One Nation. Waxa ay xisbi kasta soo bandhigeen doorashadii Noofambar 2026, iyo waxa isbedel ka dhacay tan iyo markaas. Qodob kasta waxa uu leeyahay il lambar leh. Waxa ugu dambeyn la cusboonaysiiyay 15 Diseembar 2026.",
+      "src_hash": "5b32fa0bfe79"
+    },
+    "notice": {
+      "text": "Labor waxay lumisay talada dowladda doorashadii 28 Noofambar 2026, sidaas darteed ballamadii ololaha ma hirgali doonaan ilaa dowladda cusub ama baarlamaanka cusub aysan ansixin. Taas waxa la mid ah Greens iyo One Nation. Ballamadii ololaha Isbahaysiga ayaa sidoo kale isbedeli kara hadda oo ay dowlad tahay. Qodob kasta waxa lagu calaamadeeyay in la sheegay ka hor ama ka dib doorashada, iyo taariikhda ilaha ugu dambeeya.",
+      "src_hash": "52d5f3a060be"
+    },
+    "cdLabel": {
+      "text": "Tirinta dib-u-celinta doorashada xigta: Sabti 30 Noofambar 2030, 8:00 subaxnimo AEDT (taariikh la qaatay)",
+      "src_hash": "a2257b14c40e"
+    },
+    "termLine": {
+      "text": "Muddada: 28 Noofembar 2026 ilaa 30 Noofembar 2030 (la qiyaasay). {p}% ayaa dhaafay.",
+      "src_hash": "721ed73982ea"
+    },
+    "polled": {
+      "text": "Maalintii codbixinta ayaa timid ama way dhaafday. Natiijooyinka eeg Guddiga Doorashooyinka Victoria (Victorian Electoral Commission).",
+      "src_hash": "c41be3db99d2"
+    },
+    "noteB": {
+      "text": "Isbahaysiga ayaa dawlad sameeyay ka dib doorashadii Noofembar 2026, sidaas darteed qaar ka mid ah qoraalladiisa waa go'aano, kuwa kalena waa qorshooyin. “Olole” waxa uu calaamadeynayaa waxa xisbi ku balan-qaaday ka hor doorashadaas; xisbiyada ayaa suurtogal ah inay jagadahan wax ka beddelaan ka hor 2030. Hadallada ku saabsan mucaaradka waxa lagu soo bandhigay sida sheegashada xisbigaas. Ilaha la akhriyay lama helin siyaasado socdaal oo Victoria ah; socdaalku inta badan waa arrin federaal ah.",
+      "src_hash": "18b9ab736c8f"
+    },
+    "pn_lab": {
+      "text": "Victorian Labor",
+      "src_hash": "78bff48e9290"
+    },
+    "pn_lib": {
+      "text": "Isbahaysiga Liberal-National",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Greens-ka Victoria",
+      "src_hash": "82f5c7df7cff"
+    },
+    "pn_on": {
+      "text": "One Nation (Victoria)",
+      "src_hash": "aa417f50d62d"
+    },
+    "pd_lab": {
+      "text": "Lumiyay dowladda bishii Noofembar 2026. Hogaamiyaha Ben Carroll wuxuu lumiyay kursigiisa; ilaa 8-ka Diseembar lama helin qof kale oo ku xigta.",
+      "src_hash": "a683a9ae0cb0"
+    },
+    "pd_lib": {
+      "text": "Dowladda ku jirta. Ra'iisul wasaare Jess Wilson (Liberal) iyo ra'iisul wasaare ku xigeen Danny O’Brien (Nationals)",
+      "src_hash": "3ed67bdd8959"
+    },
+    "pd_grn": {
+      "text": "Mucaaradka rasmiga ah. Hogaamiye Ellen Sandell",
+      "src_hash": "21d1fbf0d23d"
+    },
+    "pd_on": {
+      "text": "Hogaamiye Colleen Harkin, oo loo magacaabay doorashada ka dib",
+      "src_hash": "408f560ce3aa"
+    },
+    "ctx": {
+      "text": "Doorashadii ugu dambaysay ee Victoria waxa la qabtay 28 Noofambar 2026{1}, tirinta codadkana ma dhammaan 8 Disembar{2}. Victoria waxay leedahay xilliyo go'an, sidaas darteed doorashada xigta waxa la filayaa Sabtida ugu dambaysa ee bisha Noofambar 2030. Taariikhdaas waa mid la malaynayo, looma shaacin; fadlan ka xaqiiji websaydka Victorian Electoral Commission.",
+      "src_hash": "29b7403be94d"
+    }
+  },
+  "bullets": {
+    "vic.energy.lib.1": {
+      "text": "Isbahaysigu wuxuu sheegay inuu joojin doono mashruuca khadka korontada ee VNI West, oo wuxuu soo celin doonaa awoodaha dhul-qabsiga khasabka ah iyo ciqaabaha beeraleyda diida in dhulkooda la galo. Wuxuu sidoo kale sheegay inuu oggolaan doono mashaariic gaas caadi ah oo cusub, iyo inuu dib u furi doono Victoria si loo baaro gaaska.",
+      "src_hash": "653d0a05c23f"
+    },
+    "vic.energy.lib.2": {
+      "text": "Isbahaysigu wuxuu soo jeedinayaa Shuruudda Amniga Tamarta, oo shirkadaha ku tartami doonaan tartan dalab (auction) ah si ay u bixiyaan awood korontada joogtada ah. Wuxuu taas ku tilmaamay \"mid aan teknolojiyad xulasho lahayn\", laakiin wuxuu sheegay in korontada gaasta ku shaqeysa ay bixin doonto inta badan awoodda joogtada ah.",
+      "src_hash": "002792ebe380"
+    },
+    "vic.energy.lib.3": {
+      "text": "Isbahaysigu wuxuu sheegay inuu joojin doono shuruudaha ah in qalabka gaasta qaarkood lagu beddelo kuwa korontada, wuxuuna taageeri doonaa beerta qorraxda ee magaalooyinka oo ku taal saqafyada ganacsiyada iyo warshadaha. Wuxuu u codeeyay sharciga net zero ilaa 2045 iyo korontada dib loo soo celin karo ee ah 95% ilaa 2035.",
+      "src_hash": "1a79c5d9b532"
+    },
+    "vic.energy.grn.1": {
+      "text": "Greens-ka Victoria waxay sheegeen inay maalgelin doonaan $2 bilyan oo dheeri ah Guddiga Korontada ee Gobolka (SEC) si loo dhiso tamar-soo-celin dadweyne oo ballaaran, iyo inay dhex-dhigi doonaan iibiye korontada dadweynaha oo ka tirsan SEC. Waxay sidoo kale hubin doonaan in afarta unug ee Yallourn ay xirmaan sida qorshuhu yahay sannadka 2028, inay mamnuucaan macdan-qodista saliidda iyo gaasta badaha Victoria, iyo inay laba-jibbaaraan lacagaha royalty ee shirkadaha dhuxusha iyo gaasta.",
+      "src_hash": "254f3bdf32af"
+    },
+    "vic.energy.grn.2": {
+      "text": "Greens waxay soo jeedinaysaa lacag-tikidh Greens Power oo qiimaheedu yahay ilaa $3,000 kireystayaasha iyo ilaa $1,500 milkiilayaasha degganaanta, oo lagu isticmaali karo qalabka qorraxda, batteries-ka, dhismaha dhexe ee kulaylka ilaaliya (insulation) iyo qalabka korontada ee waxtarka leh. Siyaasadda tamarta gobolkooda ayaa sidoo kale dalbanaysa amaahyo ay dawladdu taageerto oo loogu talagalay hagaajinta waxtarka guriga, panels-ka qorraxda iyo batteries-ka, iyadoo bixinta lagu dhigayo ilaa guriga la iibiyo.",
+      "src_hash": "6863f30641e1"
+    },
+    "vic.energy.lab.1": {
+      "text": "Yoolalka sharciga ku qoran ee Victoria waa eber karbon (net zero) ilaa 2045 iyo dhimista qiiqa 75-80% ilaa 2035. Gobolka sidoo kale wuxuu leeyahay yoolalka sharciga ah ee korontada dib loo soo celin karo oo ah 65% ilaa 2030 iyo 95% ilaa 2035.",
+      "src_hash": "e7862041750e"
+    },
+    "vic.energy.lab.2": {
+      "text": "Dowladda Labor waxay heshiis la gashay Iberdrola si ay u dhisto VNI West, khad korontada oo dherigiisu yahay 240 kilomitir oo qiimihiisu yahay $7.6 bilyan, Labor-na weli way ku dadaashaa. Premier Ben Carroll wuxuu bilaabay dib-u-eegis kharashka Western Renewables Link.",
+      "src_hash": "7e429c5c93fe"
+    },
+    "vic.energy.lab.3": {
+      "text": "Yoolalka dhinaca badda ee doorka korontada ee Victoria waa ugu yaraan 2 GW ilaa 2032, 4 GW ilaa 2035 iyo 9 GW ilaa 2040, iyo codsiyadii ugu horreeyay ee 2 GW ayaa la xidhayaa Ogosto 2027. Guryaha cusub waxaa laga bilaabayaa inay noqdaan kuwo korontada keliya ku shaqeeya laga bilaabo Janaayo 2027, dowladduna waxay mamnuucaysaa in guryaha cusub lagu xidho shabakadda gaasta.",
+      "src_hash": "535f08ff90ab"
+    },
+    "vic.energy.on.1": {
+      "text": "One Nation waxay sheegtay inaysan oggolaan doonin in xarunta korontada Loy Yang A la xiro 2035 sida la qorsheeyay, waxayna ku dhawrayso in korontada dhuxusha lagu shido Victoria ay sii socoto. Hogaamiyaha gobolka Warren Pickering wuxuu sheegay in xisbigu aanu la hadlin milkiilaha warshadda ama kharashkeeda gobolka.",
+      "src_hash": "15790680304d"
+    },
+    "vic.energy.on.2": {
+      "text": "One Nation waxay ballan qaadday inay baabi'in doonto dhammaan yoolalka iyo deeqaha net-zero, inay bixiso mamnuucidda 1983 ee tamarta nukliyeerka ee Victoria, iyo inay joojiso VNI West, Western Renewables Link iyo mashaariicda kale ee waaweyn ee xiritaanka korontada. Waxay sidoo kale baabi'in doonto aagagga tamarta cusub iyo aagga xeebta ee daminta badda ee hawada.",
+      "src_hash": "8fa73e0faf0a"
+    },
+    "vic.energy.on.3": {
+      "text": "One Nation wuxuu sheegay inuu soo celin doono mamnuucidda gaaska guryaha, wuxuuna taageeri doonaa soo saarista ganacsi ee gaasta badda. Waxay sidoo kale mamnuuci doontaa xarumaha xogta cusub iyo kaydinta batteriga ee dhulka beeraha, waxayna u baahan doontaa wada-tashi bulshada iyo qorshe maareynta biyaha kuwa ku dhow guryaha.",
+      "src_hash": "d89fafa136ca"
+    },
+    "vic.housing.lib.1": {
+      "text": "Coalition wuxuu doonayaa inuu si tallaabo tallaabo ah ugu soo celiyo heerka canshuuraha dhulka ee aan lagu bixin karin, oo ah $300,000. Soo jeedinnadiisa qorshaynta guryaha waxaa ka mid ah horumar dhakhso leh oo ku yimaada aagagga koritaanka dibadda ah qaarkood, doorka weyn ee golaha degaanka qorshaynta, iyo nadiifinta dib-u-dhaca Precinct Structure Plans.",
+      "src_hash": "9f8182c1a1ad"
+    },
+    "vic.housing.grn.1": {
+      "text": "Ballanka ololaha: $4bn si loo dhiso 88,000 guri oo dadweyne iyo in la hagaajiyo kuwa jira, iyo in la joojiyo burburinta dhismayaasha guryaha dadweynaha.",
+      "src_hash": "fdc4b8637925"
+    },
+    "vic.housing.grn.2": {
+      "text": "Joojin kirada, ka dibna xadead ah si kirada aysan waligood uga kor kacin xagga mushaharka.",
+      "src_hash": "ab718bb46994"
+    },
+    "vic.housing.grn.3": {
+      "text": "Ka saarista stamp duty guryaha ka qiimaha yar $1.1m, iyo dhimista ka hooseeya $1.6m.",
+      "src_hash": "51d7464ef9ed"
+    },
+    "vic.housing.lab.1": {
+      "text": "Labor waxay sheegtay inay soo celin doonto heerka guud ee cashuurta dhulka ee $300,000, iyada oo beddelaysa isbeddelkii 2023 ee hoos u dhigay ilaa $50,000. Heerkaasi wuxuu kor u kici doonaa $25,000 sannad kasta 2027/28, 2028/29 iyo 2029/30, ka dibna wuu sii kor kici doonaa ilaa uu gaaro $300,000 sanadka 2033/34, kharash ay Labor qiyaasto $230 milyan sannadaha shanta ah.",
+      "src_hash": "3f2faddc096d"
+    },
+    "vic.housing.lab.2": {
+      "text": "Labor waxay sheegaysaa inay dhisi doonto 25,600 guri oo cusub iyadoo la shaqeynayo Commonwealth-ka, waxayna u kaydin doontaa iibsadayaasha guriga koowaad muddo ka dib markii dhammaystirka la dhammeeyo. Waxay ku yaalli doonaan in ka badan 20 meel, qeybtii ugu horraysay oo la filayo sannadka 2027, Labor waxay ku tilmaamaysaa inay yihiin maal-gelin $499 milyan ah.",
+      "src_hash": "5a799ee8ec49"
+    },
+    "vic.housing.lab.3": {
+      "text": "Barnaamijka xarumaha waxqabadka ee Labor waxaa loogu talagalay in la abuuro awood lagu dhiso in ka badan 300,000 guri oo u dhow gaadiidka, shaqada iyo adeegyada. Labor waxay sidoo kale tilmaamaysaa Big Housing Build oo keenaysa in ka badan 16,000 guri oo bulsho iyo kuwo qiimo jaban ah, kuwaas oo ka badan 12,000 la dhammeeyay ama socda.",
+      "src_hash": "65fed19a92b9"
+    },
+    "vic.housing.on.1": {
+      "text": "One Nation Victoria waxay soo jeedinaysaa in la dib u eego koolal kasta oo dowladda, canshuur iyo lacag ah oo kordhiya kharashka guri cusub, oo la joojiyo kuwa ay u aragto inaysan mar dambe lagama maarmaan ahayn. Waxay sidoo kale soo jeedinaysaa in la dib u celiyo kordhinta canshuurta dhulka ee Labor ee guryaha kirada iyo milkiileyaasha hantida yar-yar, iyo in la kala saaro stamp duty-ga 10% ee caymiska guriga, alaabta gudaha iyo gaadiidka.",
+      "src_hash": "f319bfd5290f"
+    },
+    "vic.transport.lib.1": {
+      "text": "Coalition-ku wuxuu sheegayaa inuu maal-gelin doono $5 bilyan muddo afar sano ah oo lagu dayactiro waddooyinka, wuxuuna ujeedadiisu tahay in la baabi'iyo hal milyan oo godad waddo. Waxay kaloo dejin doontaa Better Roads Victoria oo ah qeyb madax-bannaan oo ku jira Waaxda Gaadiidka iyo Qorsheynta.",
+      "src_hash": "ca7d7aa228fe"
+    },
+    "vic.transport.lib.2": {
+      "text": "Ururka Coalition-ku wuxuu sheegay in 25 boqolkiiba kharashka dhismaha kaabayaasha gobolka ee Victoria uu u gali doono gobollada, iyadoo ku salaysan Fair Share Guarantee. Hogaamiyaha Nationals, Danny O'Brien, wuxuu sheegay in gobollada hadda ay helaan wax ka yar 12 boqolkiiba kharashka dhismaha kaabayaasha.",
+      "src_hash": "26c9857695c0"
+    },
+    "vic.transport.lib.3": {
+      "text": "Ururka Coalition-ku wuxuu ballan qaaday xadka qiimaha waddooyinka lacag-bixinta, kaasoo Labor ay sheegtay inay la mid tahay, iyadoo Labor ay ku dartay xadka 30 $ todobaadkiiba gaadiidka yaryar. Nooca Labor waxaa lagu qiyaasay 191 milyan oo $.",
+      "src_hash": "66806cd8f31f"
+    },
+    "vic.transport.grn.1": {
+      "text": "Ballamaha oloolka: gaadiidka dadweynaha oo bilaash ah si joogto ah, iyo tiraamka iyo tareennada oo imaan kara ugu yaraan kasta 10 daqiiqo, laga bilaabo 7aad subaxnimo ilaa 10-ka habeenka qaybta badan ee shabakadda.",
+      "src_hash": "f7b971e8a4cb"
+    },
+    "vic.transport.grn.2": {
+      "text": "Waxay taageertaa tuunelka labaad ee Melbourne Metro iyo korantrigayntii khadka Melton.",
+      "src_hash": "45af8fc118b9"
+    },
+    "vic.transport.grn.3": {
+      "text": "Dib u celi VicRoads gacmaha dowladda, kaydinta ku geli dayactirka waddooyinka.",
+      "src_hash": "33a578f8b1f0"
+    },
+    "vic.transport.lab.1": {
+      "text": "Jaangoyn ololaha: dhis Suburban Rail Loop, iyadoo kaydinta lagu gaarayo qiimaha lagu qiyaasay ee $32.3 bilyan.",
+      "src_hash": "f940556e34cc"
+    },
+    "vic.transport.lab.2": {
+      "text": "$673.6 milyan oo loogu talagalay 25 tareen oo dheeraad ah iyo $400 milyan oo loogu talagalay baabuurka bas-ka ee galbeedka Melbourne.",
+      "src_hash": "77c880ced5f1"
+    },
+    "vic.transport.lab.3": {
+      "text": "$352 milyan si loo laba jibbaaro tirada godadka waddooyinka ee la sifeeyay sannadkan, ilaa 500,000.",
+      "src_hash": "aa3d907a13af"
+    },
+    "vic.transport.on.1": {
+      "text": "Ballan doorasho ololaha: joojinta Suburban Rail Loop iyo u wareejinta lacagihiisa, oo ay ku jiraan khadka Melton iyo Airport Rail Link.",
+      "src_hash": "b154084e7b30"
+    },
+    "vic.transport.on.2": {
+      "text": "Daabacaadda xaaladda iyo maalgelinta waddo kasta oo weyn oo gobolka ah, iyo bog dadweyne oo lagu soo sheegi karo godadka waddada.",
+      "src_hash": "7b7473b9df71"
+    },
+    "vic.transport.on.3": {
+      "text": "Xidhidhka maalgelinta joogtada ah ee waddooyinka gobolka.",
+      "src_hash": "ec227b07bba7"
+    },
+    "vic.budget.lib.1": {
+      "text": "Isbahaysiga wuxuu qorsheeyay $5 bilyan oo loogu talagalay dayactirka waddooyinka muddo afar sano ah iyo $1.1 bilyan oo loogu talagalay horumarinta waddooyinka. Wuxuu sidoo kale soo jeedinayaa in la kordhiyo heerka mushahara ee aan canshuur lagu dalin ilaa $1.2 milyan sannadka 2028–29, wuxuuna sheegay inaanu soo bandhigi doonin canshuuro cusub oo gobol ah ama kor u qaadis canshuuraha jira.",
+      "src_hash": "4bf9b48c95cc"
+    },
+    "vic.budget.grn.1": {
+      "text": "Qorshaha \"Qayb Cadaalad ah\" oo qiimihiisu yahay $18bn: cashuuraha bangiyada waaweyn, shirkadaha ciyaaraha qamaarka iyo maalgashatada guryaha ee aad u taajirka ah oo lagu kordhinayo, iyo lacagta xaqa ah ee shirkadaha dhuxusha iyo gaaska oo la kordhinayo.",
+      "src_hash": "e110830b5d62"
+    },
+    "vic.budget.grn.2": {
+      "text": "Waxay ka soo horjeedaa kirada nidaamka biyaha wasakhda, taas oo ay ku tilmaamto khaas-u-ogeysiin. Joojinta khaas-u-ogeysiinta waa mudnaanta ay ku sheegtay inay leedahay markii ay muucaaradda ahayd.",
+      "src_hash": "be0474caf2e1"
+    },
+    "vic.budget.lab.1": {
+      "text": "Xisaabinta ololaha: ma jiro cashuur cusub, iyo deyn ah $195bn ilaa 2030-31.",
+      "src_hash": "b20630b54782"
+    },
+    "vic.budget.lab.2": {
+      "text": "Waxay sheegtay inaysan khaas-u-ogeysiin doonin qayb kasta oo ka mid ah Melbourne Water.",
+      "src_hash": "cbad29429be1"
+    },
+    "vic.budget.on.1": {
+      "text": "Hogaamiyihiisa cusub wuxuu sheegay in One Nation aysan aqbali doonin in nidaamka biyo-dhaqidda la gacan-siiyo.",
+      "src_hash": "128995486aa9"
+    },
+    "vic.budget.on.2": {
+      "text": "Ballan-qaadka olole: joojinta barnaamijyada kala-duwanaanta iyo deegaanka ama bulshada (ESG) ee madax-bannaan oo aan \"ujeedo lagama maarmaan ah\" lahayn, iyo in kaydka laga helo lagu bixiyo daryeelka hore ee bulshada.",
+      "src_hash": "4e840484a0ba"
+    },
+    "vic.services.lib.1": {
+      "text": "Isbahaysiga ayaa ballan qaaday in $1.27 bilyan lagu bixiyo yareynta liiska sugitaanka qalliinada doorasho, iyada oo sannadkiiba 25,000 qalliin oo dheeraad ah la sameynayo, iyo $99 milyan oo loogu talagalay goobaha raaxada bukaanka ee isbitaallada. Wuxuu sheegay in qalliinadaas lagu sameyn doono iskaashi la leh isbitaallada gaarka ah oo bukaanka dadweynaha ah loogu sameynayo iyada oo aan bukaanka wax lacag ah laga qaadin.",
+      "src_hash": "051e7eed5e2e"
+    },
+    "vic.services.lib.2": {
+      "text": "Isbahaysiga ayaa ballan qaaday maalgelinta isbitaallada gobolka: $850 milyan oo loogu talagalay Isbitaalka West Gippsland ee Drouin East, $350 milyan oo loogu talagalay Isbitaalka Wonthaggi, $180 milyan oo loogu talagalay Isbitaalka Dadweynaha ee Mildura Base, $100 milyan oo loogu talagalay Albury Wodonga Health iyo $45 milyan oo loogu talagalay Isbitaalka Hamilton Base.",
+      "src_hash": "99b9f38cd6c1"
+    },
+    "vic.services.lib.3": {
+      "text": "Koalisyonku wuxuu sheegay inuu shaqo siin doono 3,000 oo saraakiil booliis ah oo dheeraad ah, wuxuuna dib u furi doonaa in ka badan 40 xarun booliis. Sidoo kale wuxuu xidhi doonaa qolka madaxa lagu dhigo ee la kormeero ee North Richmond, iyo in adeegga loo wareejin karo xarun caafimaad oo gudaha ah.",
+      "src_hash": "ac5dd6eb2404"
+    },
+    "vic.services.grn.1": {
+      "text": "Greens waxay sheegtay inay maal-galin doonto 3 bilyan oo dollar si ay u furto 20 xarumood oo deegaan-leeyahal ah oo daawada ilkaha ah, waxayna ka dhigi doontaa daryeelka ilkaha bilaash dhammaan dadka Victoria. Waxay sidoo kale sheegtay inay u qoondayn doontaa 5 boqolkiiba miisaaniyadda caafimaadka ee hadda jirta ilaalinta iyo kor u qaadista caafimaadka, iyo 3 boqolkiiba oo dheeraad ah adeegyada caafimaadka bulshada.",
+      "src_hash": "35b01ad02462"
+    },
+    "vic.services.grn.2": {
+      "text": "Greens waxay sheegtay inay isticmaali doonto saamaynta ay ku leedahay baarlamaanka soo socda si ay u halgan u dhex-gelaysa 15 milyan oo dollar oo loogu talagalay helitaanka adeegyada soo afjarista ilmaha oo aad u fiican, iyo 10 milyan oo dollar oo loogu talagalay barnaamijyo badan oo dadweyne ku maal-gashan oo dhalmada guriga. Qorshahooda ayaa sidoo kale dalbanaya daryeel bilaash oo buuxa oo soo afjarista ilmaha iyo ka-hortagga uurka dhammaan dadka Victoria.",
+      "src_hash": "671facf840ca"
+    },
+    "vic.services.lab.1": {
+      "text": "Booliska: ballamada ololaha ah ee ah 1,500 oo saraakiil oo dheeraad ah, iskuulka labaad ee booliska iyo unug lagu la dagaallamo dambiyada abaabulan oo qiimihiisu yahay $170m.",
+      "src_hash": "f02d705ad39c"
+    },
+    "vic.services.lab.2": {
+      "text": "Caafimaadka: xarumaha ilkaha ee dadweynaha oo bilaash ah. ABC waxay sheegtay $230m oo loogu talagalay 10 xarumood; Labor waxay u sheegtay Crikey 27 November inay furi doonto 20, lixdood ka mid ah degaannada.",
+      "src_hash": "68c9798d33a4"
+    },
+    "vic.services.lab.3": {
+      "text": "Waxbarashada: $59.4m oo loogu talagalay dhar dugsi iyo quraac bilaash ah qoysaska ku jira dhibaato dhaqaale.",
+      "src_hash": "6f5cc818e469"
+    },
+    "vic.services.on.1": {
+      "text": "One Nation waxay ballan qaadday inay yareyso maamulka isbitaalada oo ay maal gelin ku sameyso dhakhaatiir iyo kalkaaliyayaal dheeraad ah, iyada oo la siinayo damaanad ku saabsan adeegyada ugu yar iyo xarumaha degdegga ah ee 24/7 degaannada. Waxay sidoo kale soo jeedinaysaa in kalkaaliyayaasha hogaamiyaan siidaynta bukaanka iyo qorista daawada.",
+      "src_hash": "b25aa0b071bf"
+    },
+    "vic.services.on.2": {
+      "text": "One Nation waxay soo jeedinaysaa in manhajka hadda jira ee Victoria lagu beddelo \"manhaj cad, oo si tartiib ah loo habeeyay, oo aqoon badan\" iyo in la dejiyo nidaam shahaadooyin dugsi (vouchers) si qoysasku u dooran karaan dugsiyada. Waxay sidoo kale sheegtay inay ballaarin doonto dugsiyada tababarka shaqada ee gaarka ah, iyo inay fududayn doonto dhismaha dugsiyo madaxbannaan, khaas ah iyo kuwa kale.",
+      "src_hash": "c0e0d24abcf6"
+    },
+    "vic.services.on.3": {
+      "text": "Hizbu One Nation waxay sheegtay inay dib u eegi doonto hay'adaha iyo hay'adaha dawladda ee dadweynaha, waxayna soo bandhigi doontaa taariikhda dhicitaanka ee hay'adahaas. Waxay joojin doontaa Suburban Rail Loop waxayna lacagahaas u wareejin doontaa kaabayaasha sida xariiqda Airport Rail iyo korontada xariiqda Melton.",
+      "src_hash": "61c6c967016b"
+    },
+    "vic.other.lib.1": {
+      "text": "Ururka Coalition wuxuu hantiwadaag ka dhigi doonaa Suuqa Jumbada ee Khudaarta iyo Miraha ee Melbourne ee Epping, waxayna xidhi doontaa Hay'adda Suuqa Melbourne. Waxay sheegtay in tallaabadani ay soo saari doonto $578 milyan.",
+      "src_hash": "887dd4dadb0c"
+    },
+    "vic.other.lib.2": {
+      "text": "Ururka Coalition wuxuu ballan qaaday inuu dhammaan gobolka u wada heshiisiinayo sharciyada ganacsiga maxalliga ah, isagoo sidoo kale casriyeynaya qawaaniinta qorshaynta ee ganacsiyada ka shaqeeya guryaha. Waxa kale oo uu Service Victoria ka dhigi doonaa madal keliya oo dhammaan ansixinta ganacsiga ah, oo ay ku jiraan qorshaynta, shatiga iyo diiwaangelinta.",
+      "src_hash": "0f89f3b98bba"
+    },
+    "vic.other.lib.3": {
+      "text": "Ururka Coalition wuxuu sidoo kale ku dhawaaqay siyaasado qayb ka mid ah nidaamka biyaha wasakhda ee Melbourne uu hantiwadaag ka dhigi doono, iyo in uu yareyn doono kinder-ka bilaashka ah.",
+      "src_hash": "42d11e450782"
+    },
+    "vic.other.grn.1": {
+      "text": "Golaha Greens waxay sheegeen inay isku dayi doonaan inay soo bandhigaan cashuur ku saabsan maal-aad-u-badan oo ah ganacsatada leh guryaha deegaanka oo qiimahoodu ka badan yahay $5 milyan. Waxay sidoo kale sheegeen in cashuur rubuc-rubuc ah oo ah 0.1 boqolkiiba oo lagu rido bangiyada shanta ugu waaweyn ay soo saari doonto in ka badan $3 bilyan sannad kasta.",
+      "src_hash": "586a9e424b8b"
+    },
+    "vic.other.grn.2": {
+      "text": "Greens waxay soo jeedinayaan in laga kordhiyo cashuurta ciyaaraha qamaarka: pokies ilaa 75 boqolkiiba, qamaarka online-ka ilaa 25 boqolkiiba, iyo in cashuurta miisaska casino-ka laba jeer laga dhigo.",
+      "src_hash": "572b48ff96a8"
+    },
+    "vic.other.grn.3": {
+      "text": "Greens waxay ololaha ku marayaan barnaamij yareynta waxyeelada daroogada. Waxay ballan qaadaysaa in la xalaaliyo cannabis, in la balaadhiyo tijaabinta kiniinta ee sharciga ah, iyo in la balaadhiyo helitaanka qolalka qaadista daroogada ee la kormeero.",
+      "src_hash": "17f85b32694b"
+    },
+    "vic.other.lab.1": {
+      "text": "Labor waxay sheegtay inay abuuri doonto 5,000 oo shaqo wax-soo-saarka ah iyada oo loo marayo xirmo $350 milyan ah oo loogu talagalay wax-soo-saarka horumarsan, cunto iyo fiber, caafimaadka iyo cilmi-baadhista caafimaadka, iyo difaaca. Xirmada waxaa lagu kala qaybin doonaa deeqaha warshadaha iyo maal-gelinta wadajirka ah ee dawladda iyo gaarka ah, Labor waxay sidoo kale maal-gelin doonto $80 milyan oo ku jirta Victorian Racing Industry Fund.",
+      "src_hash": "612fa830fdae"
+    },
+    "vic.other.lab.2": {
+      "text": "Xisbiga Labor wuxuu ballan qaaday inuu ogolaado in dhammaan xanaanooyinka khamriga (pubs) ay shaqeeyaan ilaa saacad 3-ta subaxnimo, iyo inuu dardar geliyo codsiyada ruqsadda khamriga. Sidoo kale wuxuu sheegay inuu wax ka beddeli doono Sharciga Cuntada ee 1984 si uu u joojiyo mamnuucidda eeyaha gudaha xanaanooyinka khamriga.",
+      "src_hash": "ce57d5a9bc6b"
+    },
+    "vic.other.on.1": {
+      "text": "One Nation wuxuu sheegay inuu joojin doono Suburban Rail Loop si lacag loogu sii daayo mashaariic kale. Sidoo kale wuxuu sheegay inuu yareyn doono maamulka dowladda iyo inuu soo bandhigi doono nidaam dib u eegis ah oo ku saabsan hay'adaha dowladda, kaas oo xisbigu sheegay inuu ku lugaynayo $35 bilyan oo kharash hawlgal sannad walba.",
+      "src_hash": "ea1291bbc13c"
+    },
+    "vic.other.on.2": {
+      "text": "One Nation wuxuu soo jeedinayaa in la kordhiyo heerka canshuurta mushaharka si ganacsatada yaryar ee badan u noqdaan kuwo laga dhaafay. Wuxuu sidoo kale soo jeedinayaa in laga saaro canshuurta stamp duty ee ganacsiyada cusub muddo 12 bilood ah, in la joojiyo canshuurta stamp duty ee 10 boqolkiiba ee caymiska guriga, agabka guriga iyo baabuurka, iyo ballan qaadka qoysaska oo ku jira $136 milyan, oo ay ku jiraan $150 oo shaxan spoort ah ilmo kasta oo da' dugsiga ah.",
+      "src_hash": "ac5415caed78"
+    },
+    "vic.other.on.3": {
+      "text": "One Nation wuxuu sheegay inuu joojin doono bartilmaameedyada net-zero iyo deeqaha, wuxuuna xaddidi doonaa mashaariicda tamarta dib loo cusbooneysiin karo ee cabbirka weyn leh iyo mashaariicda gudbinta ee dhulka beeraha iyo dhulka deegaanka ee xasaasiga ah. Hogaamiyaha Warren Pickering wuxuu bishii Ogosto sheegay in One Nation aysan ogolaan doonin in Loy Yang A la xirto 2035 sida loo qorsheeyay, wuxuuna xaqiijiyay in fikradaas aan lagu qiimeyn kharashkeeda.",
+      "src_hash": "cfde2fc00f91"
+    },
+    "vic.polls.1": {
+      "text": "Iskaashigu wuxuu ku guulaystay doorashadii 28 Noofambar 2026. Tirinta ABC ee 8 Disembar (89.9% la tiriyay, ma aha natiijo dhammaystiran): Iskaashiga 69 kursi oo ka mid ah 88 kursi golaha hoose, Greens 8, Labor 3, One Nation 1, iyo 7 oo wali shaki ku jira.",
+      "src_hash": "1f87abb467e9"
+    },
+    "vic.polls.2": {
+      "text": "Jess Wilson waxaa lagu dhaariyay madaxweyne ahaan 30 Noofambar, kabinkeedana 4 Disembar.",
+      "src_hash": "baa632f75fe4"
+    },
+    "vic.polls.3": {
+      "text": "Greens waa mucaaradka rasmiga ah, waana markii ugu horreysay ee xisbigaas uu hogaamiyo mucaaradka Australia.",
+      "src_hash": "cbcee3eea02e"
+    },
+    "vic.polls.4": {
+      "text": "Hogaamiyaha Labor Ben Carroll kursigiisii ayuu lumiyay. Lama helin warbixin ku saabsan hogaamiye cusub oo Labor ah ilaa 8 Disembar. Xisbigu wuxuu dib u eegayaa guuldarradiisa.",
+      "src_hash": "952803a29944"
+    },
+    "vic.polls.5": {
+      "text": "Golaha sare, iyadoo 10 kursi oo ka mid ah 40-ka aan wali lagu go'aamin 2-da Disembar: Isbahaysiga 12, One Nation 7, Greens 6, Labor 5.",
+      "src_hash": "b8d9ea9c8d87"
+    }
+  }
+}

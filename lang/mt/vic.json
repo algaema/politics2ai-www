@@ -1,0 +1,330 @@
+{
+  "strings": {
+    "title": {
+      "text": "Elezzjoni Victoria 2030: Paragun tal-Politika tal-Partiti",
+      "src_hash": "0e6ea7d55b3d"
+    },
+    "sub": {
+      "text": "Koalizzjoni Liberali-Nazzjonali, Greens, Labor, One Nation. Dak li kull partit ressaq fl-elezzjoni ta' Novembru 2026, u dak li nbidel minn dakinhar. Kull punt għandu sors innumerat. L-aħħar aġġornament: 15 ta' Diċembru 2026.",
+      "src_hash": "5b32fa0bfe79"
+    },
+    "notice": {
+      "text": "Labor tilef il-gvern fl-elezzjoni tat-28 ta' Novembru 2026, għalhekk il-wegħdi elettorali tiegħu ma jiġux implimentati sakemm il-gvern jew il-parlament il-ġdid ma jadottawhomx. L-istess japplika għall-Greens u għal One Nation. Il-wegħdi elettorali tal-Koalizzjoni jistgħu wkoll jinbidlu issa li hija fil-gvern. Kull punt huwa mmarkat bħala li ntqal qabel jew wara l-elezzjoni, bid-data tal-aktar sors reċenti tiegħu.",
+      "src_hash": "52d5f3a060be"
+    },
+    "cdLabel": {
+      "text": "Konteg lura għall-elezzjoni li jmiss: is-Sibt 30 ta' Novembru 2030, is-8:00 am AEDT (data assunta)",
+      "src_hash": "a2257b14c40e"
+    },
+    "termLine": {
+      "text": "Mandat: 28 ta' Novembru 2026 sal-30 ta' Novembru 2030 (ipotetiku). {p}% għadda.",
+      "src_hash": "721ed73982ea"
+    },
+    "polled": {
+      "text": "Jum l-elezzjoni wasal jew għadda. Ikkonsulta l-Victorian Electoral Commission għar-riżultati.",
+      "src_hash": "c41be3db99d2"
+    },
+    "noteB": {
+      "text": "Il-Koalizzjoni ffurmat il-gvern wara l-elezzjoni ta' Novembru 2026, għalhekk xi wħud mid-dħulijiet tagħha huma deċiżjonijiet u l-bqija huma pjanijiet. “Kampanja” tindika dak li partit wiegħed qabel dik l-elezzjoni; il-partiti jistgħu jbiddlu dawn il-pożizzjonijiet qabel l-2030. Dikjarazzjonijiet dwar l-avversarji jintwerew bħala t-talba ta' dak il-partit. Ma nstab l-ebda politika vittorjana dwar l-immigrazzjoni fis-sorsi li ġew eżaminati; l-immigrazzjoni hija prinċipalment kwistjoni federali.",
+      "src_hash": "18b9ab736c8f"
+    },
+    "pn_lab": {
+      "text": "Victorian Labor",
+      "src_hash": "78bff48e9290"
+    },
+    "pn_lib": {
+      "text": "Liberal-National Coalition",
+      "src_hash": "5f490ffa15f5"
+    },
+    "pn_grn": {
+      "text": "Victorian Greens",
+      "src_hash": "82f5c7df7cff"
+    },
+    "pn_on": {
+      "text": "One Nation (Victoria)",
+      "src_hash": "aa417f50d62d"
+    },
+    "pd_lab": {
+      "text": "Tilef il-gvern f'Novembru 2026. Il-mexxej Ben Carroll tilef is-siġġu tiegħu; ma nstab l-ebda suċċessur sat-8 ta' Diċembru",
+      "src_hash": "a683a9ae0cb0"
+    },
+    "pd_lib": {
+      "text": "Fil-gvern. Premier Jess Wilson (Liberal) u Viċi Premier Danny O’Brien (Nationals)",
+      "src_hash": "3ed67bdd8959"
+    },
+    "pd_grn": {
+      "text": "Opposizzjoni uffiċjali. Mexxejja Ellen Sandell",
+      "src_hash": "21d1fbf0d23d"
+    },
+    "pd_on": {
+      "text": "Mexxejja Colleen Harkin, maħtura wara l-elezzjoni",
+      "src_hash": "408f560ce3aa"
+    },
+    "ctx": {
+      "text": "L-aħħar elezzjoni Vittorjana saret fit-28 ta’ Novembru 2026{1}, u l-għadd ma kienx lest fit-8 ta’ Diċembru{2}. Vittorja għandha termini fissi, għalhekk l-elezzjoni li jmiss hija mistennija fl-aħħar Sibt ta’ Novembru 2030. Din id-data hija assunta, mhux imħabbra; ikkonfermaha fuq is-sit tal-Victorian Electoral Commission.",
+      "src_hash": "29b7403be94d"
+    }
+  },
+  "bullets": {
+    "vic.energy.lib.1": {
+      "text": "Il-Koalizzjoni tgħid li tkanċella l-linja tat-trażmissjoni VNI West u tħassar is-setgħat ta' akkwist obbligatorju u l-multi għall-bdgiet li jirrifjutaw aċċess għall-art. Tgħid ukoll li tippermetti proġetti ġodda konvenzjonali tal-gas u terġa' tiftaħ Victoria għall-esplorazzjoni tal-gas.",
+      "src_hash": "653d0a05c23f"
+    },
+    "vic.energy.lib.2": {
+      "text": "Il-Koalizzjoni tipproponi Rekwiżit tas-Sigurtà tal-Enerġija, bl-industrija tiffcharacteriżża f'irkant biex tipprovdi kapaċità firm. Hija tiddeskrivi dan bħala \"aġnostiku teknoloġikament\" iżda tgħid li l-ġenerazzjoni bil-gas hija mistennija tipprovdi l-biċċa l-kbira tal-kapaċità firming.",
+      "src_hash": "002792ebe380"
+    },
+    "vic.energy.lib.3": {
+      "text": "Il-Koalizzjoni tgħid li tħassar ir-rekwiżiti biex certi apparat tal-gas jiġi sostitwit b'elettriku, u tappoġġja parks solari urbani għal bjut kummerċjali u industrijali. Hija vvotat favur il-leġiżlazzjoni għal net zero sal-2045 u 95% elettriku rinnovabbli sal-2035.",
+      "src_hash": "1a79c5d9b532"
+    },
+    "vic.energy.grn.1": {
+      "text": "Il-Greens ta' Victoria jgħidu li jinvestu $2 biljun addizzjonali fil-Kummissjoni Statali tal-Elettriku għal bini kbir ta' rinnovabbli pubbliċi, u jistabbilixxu bejjiegħ pubbliku tal-enerġija taħt is-SEC. Jgħidu wkoll li jiżguraw li l-erba' unitajiet ta' Yallourn jagħlqu kif ippjanat fl-2028, jipprojbixxu l-ħfir taż-żejt u l-gas fl-oċeani ta' Victoria, u jdoppjaw ir-royalties fuq kumpaniji tal-faħam u tal-gas.",
+      "src_hash": "254f3bdf32af"
+    },
+    "vic.energy.grn.2": {
+      "text": "Il-Greens jipproponu vawċer tal-Greens Power li jilħaq sa $3,000 għal kerrejja u sa $1,500 għal min jgħix f'daru proprja, li jista' jintuża fuq pannelli solari, batteriji, insulazzjoni u apparat elettriku effiċjenti. Il-politika tagħhom dwar l-enerġija fl-istat titlob ukoll self appoġġjat mill-gvern għal titjib effiċjenti tad-djar, pannelli solari u batteriji, bil-ħlas ta' dan is-self imdewwem sa ma tinbiegħ id-dar.",
+      "src_hash": "6863f30641e1"
+    },
+    "vic.energy.lab.1": {
+      "text": "Il-miri leġiżlati ta' Victoria huma emissjonijiet nett żero sal-2045 u tnaqqis ta' 75-80% fl-emissjonijiet sal-2035. L-istat għandu wkoll miri leġiżlati għall-elettriku mir-rinnovabbli ta' 65% sal-2030 u 95% sal-2035.",
+      "src_hash": "e7862041750e"
+    },
+    "vic.energy.lab.2": {
+      "text": "Il-gvern Labor iffirma ftehim ma' Iberdrola biex jibni VNI West, linja ta' trażmissjoni ta' 240 kilometru b'kost ta' $7.6 biljun, u Labor għadu impenjat għaliha. Il-Premier Ben Carroll beda reviżjoni tal-ispiża tal-Western Renewables Link.",
+      "src_hash": "7e429c5c93fe"
+    },
+    "vic.energy.lab.3": {
+      "text": "Il-miri ta' Victoria għall-enerġija eolika offshore huma mill-inqas 2 GW sal-2032, 4 GW sal-2035 u 9 GW sal-2040, u l-ewwel irkant ta' 2 GW għandu offerti li jagħlqu f'Awwissu 2027. Djar ġodda se jinbnew kollha bl-elettriku minn Jannar 2027, u l-gvern qed iipprojbixxi li djar ġodda jitqabbdu man-netwerk tal-gass.",
+      "src_hash": "535f08ff90ab"
+    },
+    "vic.energy.on.1": {
+      "text": "Një Nation thotë se nuk do tħalli l-istazzjon tal-enerġija Loy Yang A jingħalaq fl-2035 kif ippjanat, u se jżomm l-enerġija mill-faħam tħaddem fi Victoria. Il-mexxej tiegħu tal-istat, Warren Pickering, qal li l-partit ma kellux kellmu mas-sid tal-impjant dwar dan jew dwar il-kost tiegħu għall-istat.",
+      "src_hash": "15790680304d"
+    },
+    "vic.energy.on.2": {
+      "text": "Një Nation wiegħed li se jħassar it-tibgħid kollu tal-emissjonijiet nett-zero u s-sussidji, jirrevoka l-projbizzjoni tal-1983 ta' Victoria fuq l-enerġija nukleari, u jikkanċella VNI West, il-Western Renewables Link u proġetti oħra kbar ta' trażmissjoni. Se jħassar ukoll iż-żoni tal-enerġija rinnovabbli u żona kostali għall-enerġija tar-riħ offshore.",
+      "src_hash": "8fa73e0faf0a"
+    },
+    "vic.energy.on.3": {
+      "text": "Një Nation qal li se jirrevoka l-projbizzjoni fuq il-gass fid-djar u se jappoġġa l-estrazzjoni kummerċjali tal-gass offshore. Se jipprojbixxi wkoll iċ-ċentri ġodda tad-data u l-ħażna tal-batteriji fuq art agrikola, u se jeħtieġ konsultazzjoni mal-komunità u pjanijiet ta' ġestjoni tal-ilma għal dawk qrib id-djar.",
+      "src_hash": "d89fafa136ca"
+    },
+    "vic.housing.lib.1": {
+      "text": "Il-Koalizzjoni tixtieq terġa' tistabbilixxi gradwalment il-limitu ġenerali ta' eżenzjoni mit-taxxa fuq l-art għal $300,000. Il-proposti tagħha għall-ippjanar tad-djar jinkludu żvilupp aktar mgħaġġel f'ċerti żoni ta' tkabbir barra l-belt, rwol akbar għall-kunsilli lokali, u t-tnaqqis tal-lista ta' pjanijiet strutturali tal-Precinct li jinsabu pendenti.",
+      "src_hash": "9f8182c1a1ad"
+    },
+    "vic.housing.grn.1": {
+      "text": "Wegħdiet elettorali: $4bn biex jinbnew 88,000 dar pubblika u jiġu aġġornati dawk eżistenti, u tiġi mblukkata d-dimolizzjoni tat-torrijiet tal-akkomodazzjoni pubblika.",
+      "src_hash": "fdc4b8637925"
+    },
+    "vic.housing.grn.2": {
+      "text": "Iffriżar tal-kera, imbagħad limiti biex il-kera qatt ma togħla aktar malajr mill-pagi.",
+      "src_hash": "ab718bb46994"
+    },
+    "vic.housing.grn.3": {
+      "text": "Tneħħija tat-taxxa tat-trasferiment (stamp duty) fuq djar taħt $1.1m u tnaqqis fuqha taħt $1.6m.",
+      "src_hash": "51d7464ef9ed"
+    },
+    "vic.housing.lab.1": {
+      "text": "Il-Labor jgħid li se jerġa' jqiegħed il-limitu ġenerali tat-taxxa fuq l-art għal $300,000, billi jirrevoka t-tibdil tal-2023 li niżżlu għal $50,000. Il-limitu jiżdied b'$25,000 fis-snin 2027/28, 2028/29 u 2029/30, imbagħad ikompli jiżdied sa ma jilħaq $300,000 fl-2033/34, b'kost li l-Labor jqiegħed fuq $230 miljun fuq ħames snin.",
+      "src_hash": "3f2faddc096d"
+    },
+    "vic.housing.lab.2": {
+      "text": "Il-Labor jgħid li se jibni 25,600 dar ġdida mal-Commonwealth u jiddedikahom għall-kumpratur ta' l-ewwel dar għal perjodu wara li jitlestew. Dawn ikunu f'aktar minn 20 post, bl-ewwel lott mistenni fl-2027, u l-Labor jiddeskrivihom bħala investiment ta' $499 million.",
+      "src_hash": "5a799ee8ec49"
+    },
+    "vic.housing.lab.3": {
+      "text": "Il-programm tal-Labor għaċ-ċentri ta' attività huwa maħsub biex joħloq kapaċità għal aktar minn 300,000 dar qrib it-trasport, l-impjiegi u s-servizzi. Il-Labor isemmi wkoll il-Big Housing Build, li qed jipprovdi aktar minn 16,000 dar soċjali u affordabbli, b'aktar minn 12,000 lesta jew għaddejja.",
+      "src_hash": "65fed19a92b9"
+    },
+    "vic.housing.on.1": {
+      "text": "Il-One Nation Victoria jipproponi li jirrevedi kull ħlas, taxxa u tariffa tal-gvern li tiżid il-kost ta' dar ġdida, u jnaqqas dawk li jqis li m'għadhomx ġustifikati. Jipproponi wkoll li jirrevoka ż-żidiet tal-Labor fit-taxxa fuq l-art għall-proprjetajiet tal-kiri u għas-sidien ta' proprjetajiet żgħar, u li jabolixxi d-dazju tat-timbru ta' 10% fuq l-assigurazzjoni tad-dar, tal-oġġetti domestiċi u tal-karozza.",
+      "src_hash": "f319bfd5290f"
+    },
+    "vic.transport.lib.1": {
+      "text": "Il-Koalizzjoni tgħid li tinvesti $5 biljun fuq erba' snin fil-manutenzjoni tat-toroq u għandha l-għan li teħles minn miljun ħofra. Tipproponi wkoll li tistabbilixxi Better Roads Victoria bħala diviżjoni indipendenti fi ħdan id-Dipartiment tat-Trasport u l-Ippjanar.",
+      "src_hash": "ca7d7aa228fe"
+    },
+    "vic.transport.lib.2": {
+      "text": "Koalisjoni jgħid li 25 fil-mija tal-infrastruttura tal-istat tal-infiq ikun imħallas lil Victoria reġjonali taħt il-Garanzija tal-Kondiviżjoni Ġusta tiegħu. Il-Mexxej tan-Nationals Danny O'Brien jgħid li r-reġjuni bħalissa jirċievu inqas minn 12 fil-mija tal-infiq fuq l-infrastruttura.",
+      "src_hash": "26c9857695c0"
+    },
+    "vic.transport.lib.3": {
+      "text": "Il-Koalisjoni wiegħdet limitu fuq it-tolls li l-Labor jgħid li rrifletta bi cap ta' $30 kull ġimgħa għal vetturi iżgħar. Il-verżjoni tal-Labor hija stmata għal $191 miljun.",
+      "src_hash": "66806cd8f31f"
+    },
+    "vic.transport.grn.1": {
+      "text": "Wegħdiet tal-kampanja: trasport pubbliku bla ħlas permanentement, b'trams u ferroviji mill-inqas kull 10 minuti minn 7am sa 10pm fuq il-biċċa l-kbira tan-netwerk.",
+      "src_hash": "f7b971e8a4cb"
+    },
+    "vic.transport.grn.2": {
+      "text": "Jappoġġja t-tieni mina tal-Metro ta' Melbourne u l-elettrifikazzjoni tal-linja ta' Melton.",
+      "src_hash": "45af8fc118b9"
+    },
+    "vic.transport.grn.3": {
+      "text": "Ġib lura l-VicRoads f'idejn il-gvern u poġġi l-iffrankar fit-tiswijiet tat-toroq.",
+      "src_hash": "33a578f8b1f0"
+    },
+    "vic.transport.lab.1": {
+      "text": "Pożizzjoni tal-kampanja: ibni s-Suburban Rail Loop, bl-iffrankar biex jitla' l-kost stmat tiegħu għal $32.3bn.",
+      "src_hash": "f940556e34cc"
+    },
+    "vic.transport.lab.2": {
+      "text": "$673.6m għal 25 tren ieħor u $400m għall-karozzi tal-linja fil-Punent ta' Melbourne.",
+      "src_hash": "77c880ced5f1"
+    },
+    "vic.transport.lab.3": {
+      "text": "$352m biex in-numru ta' toqob fit-toroq li jiġu rranġati din is-sena jiddoppja għal 500,000.",
+      "src_hash": "aa3d907a13af"
+    },
+    "vic.transport.on.1": {
+      "text": "Wegħda elettorali: ikkanċella s-Suburban Rail Loop u ridiriġi l-fondi, inkluż lejn il-linja ta' Melton u l-Airport Rail Link.",
+      "src_hash": "b154084e7b30"
+    },
+    "vic.transport.on.2": {
+      "text": "Ippubblika l-kundizzjoni u l-finanzjament ta' kull triq reġjonali maġġuri, b'portal pubbliku għat-toqob fit-triq.",
+      "src_hash": "7b7473b9df71"
+    },
+    "vic.transport.on.3": {
+      "text": "Iżgura finanzjament kontinwu għat-toroq reġjonali.",
+      "src_hash": "ec227b07bba7"
+    },
+    "vic.budget.lib.1": {
+      "text": "Il-Koalizzjoni tippjana $5 biljun għall-manutenzjoni tat-toroq matul erba' snin u $1.1 biljun għat-titjib tat-toroq. Tipproponi wkoll li l-limitu tal-ħlas mingħajr taxxa fuq il-pagi jitla' għal $1.2 miljun sal-2028–29, u tgħid li ma tintroduċi l-ebda taxxa ġdida mill-istat u lanqas żidiet fit-taxxi eżistenti.",
+      "src_hash": "4bf9b48c95cc"
+    },
+    "vic.budget.grn.1": {
+      "text": "\"Pjan Ħaqq Ġust\" ta' $18bn: taxxi ogħla fuq il-banek kbar, kumpaniji tal-logħba tal-azzard u investituri tal-proprjetà ultra-sinjuri, u royalties ogħla fuq kumpaniji tal-faħam u tal-gass.",
+      "src_hash": "e110830b5d62"
+    },
+    "vic.budget.grn.2": {
+      "text": "Joġġezzjona għall-kiri tal-ilma tal-iskart, li jsejjaħ privatizzazzjoni. Il-prevenzjoni tal-privatizzazzjoni hija prijorità dikjarata fl-opposizzjoni.",
+      "src_hash": "be0474caf2e1"
+    },
+    "vic.budget.lab.1": {
+      "text": "Kalkoli tal-kampanja: l-ebda taxxa ġdida, u dejn ta' $195bn sal-2030-31.",
+      "src_hash": "b20630b54782"
+    },
+    "vic.budget.lab.2": {
+      "text": "Qal li ma jipprivatizzax l-ebda parti minn Melbourne Water.",
+      "src_hash": "cbad29429be1"
+    },
+    "vic.budget.on.1": {
+      "text": "Il-mexxej il-ġdid tagħha jgħid li One Nation ma taċċettax il-privatizzazzjoni tas-sistema tal-kanalizzazzjoni.",
+      "src_hash": "128995486aa9"
+    },
+    "vic.budget.on.2": {
+      "text": "Wegħda ta' kampanja: itemmu l-programmi separati ta' diversità u ta' governanza ambjentali jew soċjali (ESG) mingħajr \"skop neċessarju\", u jiġi investit il-ffrankar f'kura fil-linja ta' quddiem.",
+      "src_hash": "4e840484a0ba"
+    },
+    "vic.services.lib.1": {
+      "text": "Il-Koalizzjoni wiegħdet $1.27 biljun biex tnaqqas il-lista ta' stennija għal kirurġija elettiva, b'25,000 proċedura addizzjonali fis-sena, u $99 miljun għal lounges tat-trasport għall-pazjenti fl-isptarijiet. Tgħid li l-kirurġiji jsiru b'sħubija ma' sptarijiet privati għal pazjenti pubbliċi, mingħajr ħlas għall-pazjenti.",
+      "src_hash": "051e7eed5e2e"
+    },
+    "vic.services.lib.2": {
+      "text": "Il-Koalizzjoni wiegħdet finanzjament għal sptarijiet reġjonali: $850 miljun għal Sptar West Gippsland f'Drouin East, $350 miljun għall-Isptar ta' Wonthaggi, $180 miljun għall-Isptar Pubbliku Bażi ta' Mildura, $100 miljun għal Albury Wodonga Health u $45 miljun għall-Isptar Bażi ta' Hamilton.",
+      "src_hash": "99b9f38cd6c1"
+    },
+    "vic.services.lib.3": {
+      "text": "Koalizzjoni tgħid li tirrekluta 3,000 uffiċjal ieħor tal-pulizija u li terġa' tiftaħ aktar minn 40 stazzjon tal-pulizija. Tgħid ukoll li tagħlaq il-kamra tal-injezzjonijiet issorveljata mediċinalment f'North Richmond, u s-servizz jista' jiġi trasferit f'faċilità tas-saħħa.",
+      "src_hash": "ac5dd6eb2404"
+    },
+    "vic.services.grn.1": {
+      "text": "Il-Greens jgħidu li jinvestu $3 biljun biex jiftħu 20 klinika tan-snien fil-pussess pubbliku u biex il-kura tan-snien issir b'xejn għal Victorians kollha. Jgħidu wkoll li jobbligaw 5 fil-mija tal-baġit attwali tas-saħħa għall-prevenzjoni u l-promozzjoni tas-saħħa, u 3 fil-mija oħra għas-servizzi tas-saħħa tal-komunità.",
+      "src_hash": "35b01ad02462"
+    },
+    "vic.services.grn.2": {
+      "text": "Il-Greens jgħidu li jużaw l-influwenza tagħhom fil-parlament li jmiss biex jiggieldu għal $15-il miljun għal aċċess aktar wiesa' għas-servizzi tal-abort u $10 miljun għal programmi aktar ta' twelid fid-dar ffinanzjati mill-pubbliku. Il-pjattaforma tagħhom titlob ukoll kura bla ħlas u komprensiva tal-abort u tal-kontraċezzjoni għal Victorians kollha.",
+      "src_hash": "671facf840ca"
+    },
+    "vic.services.lab.1": {
+      "text": "Pulizija: wegħdi tal-kampanja ta' 1,500 uffiċjal ieħor, tieni akkademja tal-pulizija u unità ta' $170m kontra l-kriminalità organizzata.",
+      "src_hash": "f02d705ad39c"
+    },
+    "vic.services.lab.2": {
+      "text": "Saħħa: klinika pubbliċi tas-snien b'xejn. L-ABC irrapportat $230m għal 10 klinika; Labor qalet lil Crikey fis-27 ta' Novembru li se tiftaħ 20, sitta minnhom fir-reġjuni.",
+      "src_hash": "68c9798d33a4"
+    },
+    "vic.services.lab.3": {
+      "text": "Edukazzjoni: $59.4m għal uniformijiet u kolazzjonijiet b'xejn għal familji f'diffikultà finanzjarja.",
+      "src_hash": "6f5cc818e469"
+    },
+    "vic.services.on.1": {
+      "text": "One Nation wiegħdet li se tnaqqas l-amministrazzjoni tal-isptarijiet u tinvesti f'aktar tobba u infermiera, b'garanziji dwar servizzi minimi u dipartimenti tal-emerġenza 24/7 f'żoni reġjonali. Tipproponi wkoll il-ħruġ tal-pazjenti mill-isptar u l-preskrizzjoni mmexxija mill-infermiera.",
+      "src_hash": "b25aa0b071bf"
+    },
+    "vic.services.on.2": {
+      "text": "One Nation tipproponi li tissostitwixxi l-kurrikulu Vittorjan attwali b'\"sillabu ċar, sekwenzjali u rikk fl-għarfien\" u li tintroduċi sistema ta' vouchers għall-iskejjel, sabiex il-familji jkunu jistgħu jagħżlu bejn l-iskejjel. Tgħid ukoll li se tespandi l-iskejjel tal-kummerċ dedikati u tagħmel aktar faċli l-ftuħ ta' skejjel indipendenti, speċjalizzati u alternattivi.",
+      "src_hash": "c0e0d24abcf6"
+    },
+    "vic.services.on.3": {
+      "text": "One Nation tgħid li teżamina l-entitajiet u l-aġenziji pubbliċi tal-istat u tintroduċi dati ta' skadenza għalihom. Tħassar is-Suburban Rail Loop u tittrasferixxi l-fondi għal infrastruttura bħal-linja Airport Rail u l-elettrifikazzjoni tal-linja ta' Melton.",
+      "src_hash": "61c6c967016b"
+    },
+    "vic.other.lib.1": {
+      "text": "Il-Koalizzjoni tipprivatizza s-Suq Ġenerali tal-Frott u l-Ħaxix ta' Melbourne f'Epping u tgħalaq l-Awtorità tas-Swieq ta' Melbourne. Tgħid li din il-mossa se tiġbor $578 miljun.",
+      "src_hash": "887dd4dadb0c"
+    },
+    "vic.other.lib.2": {
+      "text": "Il-Koalizzjoni wiegħdet li tistandardizza l-liġijiet lokali dwar in-negozju madwar l-istat u tammodernizza r-regoli tal-ippjanar għal negozji mmexxija minn djar. Tqallib ukoll is-Service Victoria f'pjattaforma waħda għall-approvazzjonijiet kollha tan-negozju, inklużi l-ippjanar, il-liċenzjar u r-reġistrazzjoni.",
+      "src_hash": "0f89f3b98bba"
+    },
+    "vic.other.lib.3": {
+      "text": "Il-Koalizzjoni ħabbret ukoll politiki biex tipprivatizza parzjalment is-sistema tad-drenaġġ ta' Melbourne u biex tnaqqas il-kinder b'xejn.",
+      "src_hash": "42d11e450782"
+    },
+    "vic.other.grn.1": {
+      "text": "Il-Greens jgħidu li jippruvaw jintroduċu taxxa fuq l-ultra-sinjuri għal investituri li jippossjedu proprjetajiet residenzjali ta' aktar minn $5 miljun. Jgħidu wkoll li taxxa kwartali ta' 0.1 fil-mija fuq il-ħames banek kbar tiġbor aktar minn $3 biljun fis-sena.",
+      "src_hash": "586a9e424b8b"
+    },
+    "vic.other.grn.2": {
+      "text": "Il-Greens jipproponu żieda fit-taxxi fuq il-logħob bl-azzard: il-pokies għal 75 fil-mija, il-logħob bl-azzard online għal 25 fil-mija, u t-tnejn tat-taxxi fuq il-logħbiet tal-mejda tal-kazinò.",
+      "src_hash": "572b48ff96a8"
+    },
+    "vic.other.grn.3": {
+      "text": "Il-Greens qed jiffukaw il-kampanja tagħhom fuq pjattaforma ta' tnaqqis tal-ħsara mid-droga. Jiwiegħdu li jillegalizzaw il-kannabis, jespandu t-testijiet legali tal-pilloli u jespandu l-aċċess għal kmamar tal-injezzjoni supervizzati mediċinalment.",
+      "src_hash": "17f85b32694b"
+    },
+    "vic.other.lab.1": {
+      "text": "Il-Labour jgħid li joħloq 5,000 impjieg fil-manifattura permezz ta' pakkett ta' $350 miljun għall-manifattura avvanzata, l-ikel u l-fibri, ir-riċerka fis-saħħa u l-mediċina, u d-difiża. Il-pakkett jinqasam bejn għotjiet lill-industrija u ko-investiment pubbliku/privat, u l-Labour investi wkoll $80 miljun fil-Victorian Racing Industry Fund.",
+      "src_hash": "612fa830fdae"
+    },
+    "vic.other.lab.2": {
+      "text": "Il-Partit Labour wiegħed li se jħalli l-pubs kollha jibqgħu miftuħin sal-3ta' filgħodu u li se jħaffef il-proċess tal-applikazzjonijiet għal liċenzji tal-alkoħol. Qal ukoll li se jemenda l-Att dwar l-Ikel tal-1984 biex jitneħħa l-projbizzjoni fuq il-klieb ġewwa l-pubs.",
+      "src_hash": "ce57d5a9bc6b"
+    },
+    "vic.other.on.1": {
+      "text": "One Nation qal li se jħassar is-Suburban Rail Loop biex jiffranka fondi għal proġetti oħra. Qal ukoll li se jnaqqas il-burokrazija tal-gvern u jintroduċi sistema ta' reviżjoni bi sunset għall-korpi tal-gvern, li l-partit qal li kienu jammontaw għal $35 biljun ta' nfiq operattiv annwali.",
+      "src_hash": "ea1291bbc13c"
+    },
+    "vic.other.on.2": {
+      "text": "One Nation jipproponi li jitla' l-limitu tat-taxxa fuq il-pagi, sabiex aktar negozji żgħar ikunu eżenti. Jipproponi wkoll it-tneħħija tad-dazju tal-istampa fuq entitajiet kummerċjali ġodda għal 12-il xahar, l-abolizzjoni tad-dazju tal-istampa ta' 10 fil-mija fuq l-assigurazzjoni tad-dar, tal-kontenut u tal-karozza, u wegħda ta' $136 miljun għall-familji li tinkludi $150 f'vawċers tal-isport għal kull tifel jew tifla fl-età tal-iskola.",
+      "src_hash": "ac5415caed78"
+    },
+    "vic.other.on.3": {
+      "text": "One Nation qal li se jħassar il-miri u s-sussidji tan-net-zero, u se jillimita proġetti kbar ta' enerġija rinnovabbli u ta' trażmissjoni fuq art agrikola u art sensittiva għall-ambjent. Il-mexxej Warren Pickering qal f'Awwissu li One Nation ma jippermettix lil Loy Yang A jagħlaq fl-2035 kif ippjanat, u kkonferma li l-idea ma kinitx ġiet ikkalkulata fl-ispejjeż.",
+      "src_hash": "cfde2fc00f91"
+    },
+    "vic.polls.1": {
+      "text": "Il-Koalizzjoni rebħet l-elezzjoni tat-28 ta' Novembru 2026. Il-għadd ta' ABC fit-8 ta' Diċembru (89.9% mill-voti ġew megħdud, mhux finali): Koalizzjoni 69 minn 88 siġġu fil-Kamra Baxxa, Greens 8, Labor 3, One Nation 1, b'7 oħrajn għadhom dubjużi.",
+      "src_hash": "1f87abb467e9"
+    },
+    "vic.polls.2": {
+      "text": "Jess Wilson ħalfet bħala Premier fit-30 ta' Novembru, u l-kabinett tagħha fl-4 ta' Diċembru.",
+      "src_hash": "baa632f75fe4"
+    },
+    "vic.polls.3": {
+      "text": "Il-Greens huma l-oppożizzjoni uffiċjali, l-ewwel darba li l-partit imexxi waħda bħal din fl-Awstralja.",
+      "src_hash": "cbcee3eea02e"
+    },
+    "vic.polls.4": {
+      "text": "Il-kap tal-Labor Ben Carroll tilef is-siġġu tiegħu. Ma nstab l-ebda rapport dwar kap ġdid tal-Labor sat-8 ta' Diċembru. Il-partit qed janalizza t-telf tiegħu.",
+      "src_hash": "952803a29944"
+    },
+    "vic.polls.5": {
+      "text": "Il-Kamra ta' Fuq, b'10 minn 40 siġġijiet li għadhom ma ġewx iddeċiżi fit-2 ta' Diċembru: Koalizzjoni 12, One Nation 7, Greens 6, Labor 5.",
+      "src_hash": "b8d9ea9c8d87"
+    }
+  }
+}
