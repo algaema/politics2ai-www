@@ -1,0 +1,234 @@
+{
+  "strings": {
+    "title": {
+      "text": "Tasmanya Seçimi 2029: Parti Politikası Karşılaştırması",
+      "src_hash": "638ffe0bf9aa"
+    },
+    "sub": {
+      "text": "Liberal, Labor, Greens, One Nation. Her partinin 19 Temmuz 2025 seçiminden bu yana yaptığı veya önerdiği şeyler. Her madde numaralı bir kaynak taşır; “bulunamadı” ifadesi okunan kaynaklarda bunun belirtilmediği anlamına gelir. Son güncelleme: 15 Aralık 2026.",
+      "src_hash": "b66180181044"
+    },
+    "notice": {
+      "text": "Liberaller, 19 Temmuz 2025 seçiminden bu yana Başbakan Jeremy Rockliff yönetiminde azınlık hükümeti olarak Tasmanya'yı yönetiyor. Onların girişleri hükümet kararları ve Bütçe tedbirleridir; diğer partilerin girişleri ise önerilerdir ve bir sonraki seçimden önce değişebilir; seçim daha erken de ilan edilebilir. Bağımsızlar ve Shooters Fishers and Farmers (1 koltuk) kapsam dışındadır. One Nation'ın hiç koltuğu yoktur ve Tasmanya platformunu yayımlamamıştır, bu nedenle sütunu büyük ölçüde boştur.",
+      "src_hash": "703adb4b79ab"
+    },
+    "cdLabel": {
+      "text": "Tahmini en geç oy verme günü olan Cumartesi 15 Eylül 2029'a geri sayım (sabah 8:00 AEST, varsayılan tarih). Seçim daha erken ilan edilebilir.",
+      "src_hash": "b97d4933370d"
+    },
+    "termLine": {
+      "text": "Dönem: 19 Temmuz 2025'ten yaklaşık 15 Eylül 2029'a kadar (tahmini). Sürenin %{p}'i geçti.",
+      "src_hash": "306f759d3a72"
+    },
+    "polled": {
+      "text": "Tahmini tarih geldi veya geçti. Sonuçlar için Tasmanya Seçim Komisyonu'nu kontrol edin.",
+      "src_hash": "3723c7b62e2e"
+    },
+    "noteB": {
+      "text": "Liberallerin girdileri 2026-27 Bütçe Konuşmasından alınmıştır; Hükümetin kendi sayfaları otomatik erişimi reddetti. Maliyet ya da etkilere ilişkin ifadeler o partinin iddiası olarak gösterilmektedir. Yeşillerin politika sayfasında tarih yoktur. Koltuk sayıları Wikipedia özetlerinden alınmıştır ve Parlamentonun kadro listesiyle karşılaştırılmamıştır.",
+      "src_hash": "12d2844d1b33"
+    },
+    "pn_lab": {
+      "text": "Tasmanya İşçi Partisi",
+      "src_hash": "f19277952c82"
+    },
+    "pn_lib": {
+      "text": "Tasmanya Liberalleri",
+      "src_hash": "f2c4b506d272"
+    },
+    "pn_grn": {
+      "text": "Tasmanya Yeşiller Partisi",
+      "src_hash": "2b4052b5012d"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson'un Tek Ulus Partisi (Tasmanya)",
+      "src_hash": "5cdbe1ba8c86"
+    },
+    "pd_lab": {
+      "text": "Muhalefet. Lider Josh Willie (20 Ağustos 2025'ten itibaren)",
+      "src_hash": "81e748174e4c"
+    },
+    "pd_lib": {
+      "text": "Azınlık hükümetinde. Başbakan Jeremy Rockliff",
+      "src_hash": "5af78ecbf9e0"
+    },
+    "pd_grn": {
+      "text": "Lider Rosalie Woodruff; yardımcısı Vica Bayley",
+      "src_hash": "20789f569ba4"
+    },
+    "pd_on": {
+      "text": "Koltuk yok. Ağustos 2026'da Tasmanya seçimlerinde aday olmak için kayıtlı",
+      "src_hash": "a1309d80d06e"
+    },
+    "ctx": {
+      "text": "Tasmanya'daki son seçim 19 Temmuz 2025{1} tarihinde yapıldı. Meclis, seçim evraklarının iadesinden sonra dört yıl boyunca görevinde kalır; bu iade 5 Ağustos 2025 tarihindeydi ve seçim daha erken çağrılabilir. 15 Eylül 2029 geri sayım tarihi, ilan edilmiş bir tarih değil, en geç oy verme gününe yaklaşık bir tahmindir{2}.",
+      "src_hash": "f485d384de8a"
+    }
+  },
+  "bullets": {
+    "tas.energy.lib.1": {
+      "text": "2026-27 bütçesi (21 Mayıs 2026), enerji, ulaşım, limanlar, demiryolu, sulama ve toplum tesisleri gibi alanlardaki altyapı için devlet işletmelerine yaklaşık 1,5 milyar dolar sermaye katkısı sağlıyor; konuşmada Marinus Link, olanak sağlayıcı altyapı olarak adı geçiyor.",
+      "src_hash": "4ddc2d3a46b6"
+    },
+    "tas.energy.lab.1": {
+      "text": "Okunan kaynaklarda Tasmanya İşçi Partisi'ne ait bir enerji politikası bulunamadı.",
+      "src_hash": "44ee1500185a"
+    },
+    "tas.energy.grn.1": {
+      "text": "Okunan kaynaklarda Tasmanya Yeşiller Partisi'ne ait bir enerji politikası bulunamadı.",
+      "src_hash": "aef04288832a"
+    },
+    "tas.energy.on.1": {
+      "text": "Tek Ulus Tasmanya eyalet politikası bulunamadı: parti hiç koltuk tutmuyor ve kayıt tarihinde (26 Ağustos 2026) platformu henüz yayımlanmamıştı.",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.housing.lib.1": {
+      "text": "Tasmanian Liberals'ın 2024 kampanya programı, \"Tasmanyalılar için 10.000 Sosyal ve Uygun Fiyatlı Konut\" hedefini, yüzde 5'lik kısa süreli konaklama vergisini ve ilk ev alıcıları için harç (stamp duty) kaldırılmasını listeliyor. Ayrıca \"Tasmanyalı Kiracılar için Güçlü Plan\", arazi vergisinde rahatlama ve konut arzının artırılmasını da içeriyor.",
+      "src_hash": "6e9f7ccb9aae"
+    },
+    "tas.housing.lib.2": {
+      "text": "Homes Tasmania raporu, Ekim 2020'den bu yana inşa edilen 1.923 sosyal konutu ve 2023 ortasından 2027 ortasına kadarki 2.000 konutluk hedefin 836'sını gösteriyor; ayrıca 1.554 konut hazırlık aşamasında. Hükümetin 2022 hedefi, 2032'ye kadar 10.000 sosyal ve uygun fiyatlı konut; modüler konutlar için finansman garantisi yasa tasarısı ise İşçi Partisi, Yeşiller ve bağımsız milletvekillerinin desteğiyle parlamentodan geçti.",
+      "src_hash": "b68d4f1e7085"
+    },
+    "tas.housing.lab.1": {
+      "text": "Mart 2026 \"State of the State\" yanıt konuşmasında Muhalefet Lideri Josh Willie, hedef ya da maliyet belirtmeden daha fazla konut inşa etmek için bir plan vaat etti.",
+      "src_hash": "8276bd225557"
+    },
+    "tas.housing.grn.1": {
+      "text": "Yeşiller'in konut sözcüsü Vica Bayley, Rockliff hükümetinin yeterli konut inşa etmekte \"korkunç biçimde başarısız olduğunu\" ve kamu ile sosyal konutlara yeterince yatırım yapmadığını söylüyor. Bunu, hükümetin Macquarie Point stadyumuna odaklanmasıyla ilişkilendiriyor.",
+      "src_hash": "5e188af7f5c1"
+    },
+    "tas.housing.grn.2": {
+      "text": "Yeşiller, sosyal konutların doğrudan hükümet denetimi dışına taşınmasına en baştan karşı çıktıklarını söylüyor. Homes Tasmania'yı yeniden bakanlık denetimine geri getirecek yasa tasarısının, kamu konutu ve evsizlik hizmetlerini yeniden doğrudan hükümet sorumluluğuna döndüreceğini belirtiyorlar.",
+      "src_hash": "a8afdaf9ae1d"
+    },
+    "tas.housing.grn.3": {
+      "text": "Yeşiller, yeterli finansmanla desteklenen daha fazla sosyal ve uygun fiyatlı konut çağrısı yapıyor. Ayrıca değişiklik yürürlüğe girdiğinde hükümetin kamu konutunu nasıl yöneteceğine dair açıklık istediklerini söylüyorlar.",
+      "src_hash": "dbae1c2d88f1"
+    },
+    "tas.housing.on.1": {
+      "text": "Tasmanya One Nation'ın eyalet politikası bulunamadı: parti hiçbir koltuğa sahip değil ve kaydedildiği tarihte (26 Ağustos 2026) platformu yayımlanmamıştı.",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.transport.lib.1": {
+      "text": "Tasmanya Liberalleri'nin 2030 Strong Plan'ı, dört yıl içinde üç yeni Derwent feribot iskelesi için 20 milyon dolar vaat ediyor; ilk olarak Lindisfarne Bay, ardından Wilkinsons Point ve Sandy Bay yapılacak. Liberaller ayrıca 1 Haziran 2024'ten itibaren feribot ücretlerinin yarıya indirileceğini vaat etti ve kaynak, Avustralya Hükümeti'nden ek 20 milyon dolar daha olduğunu belirtiyor.",
+      "src_hash": "a5898f5c63ba"
+    },
+    "tas.transport.lib.2": {
+      "text": "Tasmanya genelinde toplu taşıma Temmuz 2027'ye kadar ücretsizdir. Eyalet hükümeti, Mart ayında yüksek yakıt fiyatlarına yanıt olarak üç aylık ücretsiz seyahat duyurduktan sonra ücretsiz dönemi eyalet bütçesinde 24 milyon dolara uzattı.",
+      "src_hash": "ceb3cb837daa"
+    },
+    "tas.transport.lib.3": {
+      "text": "Ulaştırma Bakanı Kerry Vincent, hükümetin toplu taşımayı süresiz olarak ücretsiz tutmayı karşılayıp karşılayamayacağını değerlendirdiğini söylüyor. Hükümet, seçeneklerini değerlendirirken Cubic ile yapılan 27,7 milyon dolar değerindeki yeni bilet sistemi projesini askıya aldı.",
+      "src_hash": "c6558752d847"
+    },
+    "tas.transport.lab.1": {
+      "text": "Willie, 2026 Bütçe yanıtında TasPorts'u, TT-Line'ın gemilerine, iskelelerine ve terminallerine sahip olacak ve tahmini 1 milyar dolarlık borcunu üstlenecek \"özel bir ulaştırma altyapı kuruluşuna\" dönüştürmeyi önerdi. İşçi Partisi ayrıca Bass Boğazı hizmeti için bir Commonwealth finansman anlaşması istiyor.",
+      "src_hash": "0d23b59d83e3"
+    },
+    "tas.transport.grn.1": {
+      "text": "Okunan kaynaklarda Tasmanya Yeşilleri'nin bir ulaştırma politikasına rastlanmadı.",
+      "src_hash": "d0a9a9beed0d"
+    },
+    "tas.transport.on.1": {
+      "text": "Tasmanya'daki One Nation için eyalet düzeyinde bir ulaştırma politikası bulunamadı: partinin eyalet meclisinde hiç sandalyesi yok ve partinin programı, partinin kaydedildiği tarihte (26 Ağustos 2026) henüz yayımlanmamıştı.",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.budget.lib.1": {
+      "text": "2026-27 bütçesinde (21 Mayıs 2026, Hazine Bakanı Eric Abetz) vergi artışı yok. Bütçe, 2026-27'de yaklaşık 216 milyon dolarlık verimlilik tasarrufu hedefliyor; bu tutar ileriye dönük tahminler döneminin sonunda 440 milyon doların üzerine çıkıyor. Bütçe ayrıca \"yalnızca iki yılda\" net işletme fazlası ve 2028-29'da en yüksek net borç öngörüyor.",
+      "src_hash": "2f25d1762d24"
+    },
+    "tas.budget.lab.1": {
+      "text": "Okunan kaynaklarda Tasmanya İşçi Partisi'nin maliyetlendirilmiş alternatif bütçesine dair bir bilgi bulunamadı.",
+      "src_hash": "276e9e102923"
+    },
+    "tas.budget.grn.1": {
+      "text": "Okunan kaynaklarda Tasmanya Yeşilleri'nin bütçeye yönelik bir yanıtına dair bir bilgi bulunamadı.",
+      "src_hash": "8ff3f417be11"
+    },
+    "tas.budget.on.1": {
+      "text": "Hiçbir One Nation Tasmania eyalet politikası bulunamadı: parti hiç koltuk kazanmadı ve kayda alındığında (26 Ağustos 2026) platformu henüz yayımlanmamıştı.",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.services.lib.1": {
+      "text": "Tasmanya Liberalleri'nin 2030 Güçlü Planı, bir Okul Binası Hamlesi için altı yılda ek 188 milyon dolar ayırıyor; 15 okulda büyük yenilemeler yapılacak. Plan ayrıca Devonport'ta yeni bir Kuzeybatı Destek Okulu için 45 milyon dolar ve Burnie Kuzeybatı Destek Okulu'nun yükseltilmesini taahhüt ediyor.",
+      "src_hash": "4d9f19bc2dcc"
+    },
+    "tas.services.lib.2": {
+      "text": "Liberaller, 2026 yılına kadar devlet ilkokullarında 3. ila 6. sınıflara, sesbilgisi dahil yapılandırılmış okuryazarlık eğitimini genişletmek için 3 milyon dolar öneriyor. Ayrıca matematik ve fen alanlarında tam zamanlı eşdeğer 25 ek öğretmen istihdam etmeyi öneriyorlar.",
+      "src_hash": "037dc48616ac"
+    },
+    "tas.services.lib.3": {
+      "text": "Liberallerin seçim kampanyası politika listelerinde beş yeni GP toplu fatura (bulk-billing) kliniği ve Launceston Genel Hastanesi'nde yeni bir Kuzey Sağlık Kompleksi aracılığıyla 250 ek yatak yer alıyor. Bir haber analizi, Liberallerin devlete ait GP klinikleri konusundaki İşçi Partisi vaadini karşıladığını, ancak bunun yerine hizmetleri genişletmek için özel sağlık işletmecilerine hibe vereceklerini belirtiyor.",
+      "src_hash": "5ce610a7ba12"
+    },
+    "tas.services.lab.1": {
+      "text": "Sağlık: Mart 2026 yanıtında Willie, rakam vermeden \"sağlık sistemini güçlendirmeye yönelik bir plan\" vaat etti. Eğitim: 19 Şubat 2026'da Labor, tüm devlet okullarında beş günlük anaokulu önerdi (şu anda haftada 15 saat); bunun sermaye yatırımları hariç yaklaşık 15 milyon dolara mal olacağını söylüyor. Ayrıca üç yaşındaki çocuklar için garantili okul öncesi eğitim öneriyor. Eğitim Bakanı, planda ayrıntı ve maliyet hesaplamalarının eksik olduğunu söyledi.",
+      "src_hash": "8f6aec7bbf82"
+    },
+    "tas.services.lab.2": {
+      "text": "Adalet: Labor, rekreasyonel avcılar için beş, birincil üreticiler ve spor atıcıları için on silah sınırı önermektedir (Mart 2026).",
+      "src_hash": "6d80f5d222cc"
+    },
+    "tas.services.grn.1": {
+      "text": "Yeşiller, sağlık sistemini tam kadrolu hale getirmek ve koruyucu sağlık hizmetlerini finanse etmek için büyük şirketlerin \"adil paylarını ödemesi\" gerektiğini söylüyor (tarih belirtilmemiş).",
+      "src_hash": "1445f271c22d"
+    },
+    "tas.services.grn.2": {
+      "text": "Yeşillerin dönüştürme uygulamalarını (conversion practices) yasaklama tasarısı, 29 Ekim 2026'da Temsilciler Meclisi'nden (House of Assembly) geçti ve Yasama Konseyi'ne (Legislative Council) gönderildi. Labor, 10 oyun tamamıyla destek verdi; Liberaller ise vicdan oylamasına (conscience vote) izin verdi.",
+      "src_hash": "7876d82b2a1a"
+    },
+    "tas.services.on.1": {
+      "text": "Tasmanya One Nation eyalet başkanı Lee Hanson, sağlık, geçim maliyeti, enerji, istihdam, ormancılık ve silah ruhsatlarının partinin politika programında yer alacağını söyledi. Yeni bir web sitesi ve politikaların \"önümüzdeki günlerde\" açıklanması bekleniyordu.",
+      "src_hash": "1ff88597f238"
+    },
+    "tas.services.on.2": {
+      "text": "Federal One Nation, Avustralya'yı Dünya Sağlık Örgütü'nden çekmeyi ve Therapeutic Goods Administration'ın \"temel işlevlerini\" sağlık bakanlığına devretmeyi vaat etti. Ayrıca Medicare kartlarına fotoğraflı kimlik eklenmesini önerdi; partinin web sitesi, sahte talepler ve Medicare'in kötüye kullanılması nedeniyle yılda en fazla 3 milyar dolar kaybedildiğini belirtiyor.",
+      "src_hash": "e5c150268645"
+    },
+    "tas.other.lib.1": {
+      "text": "Başbakan Jeremy Rockliff, Parlamenter Liberal Parti'nin kararının ardından Tasmanya Liberal milletvekillerinin, Yeşiller'in dönüşüm uygulamalarını yasaklama tasarısı üzerinde vicdani oy kullanacağını söylüyor. Rockliff, \"genel bir ilke olarak\" yasağa katıldığını ancak tasarının fazla ileri gittiğine dair kaygılar bulunduğunu belirtiyor ve değişiklik önergelerini değerlendireceğini ifade ediyor.",
+      "src_hash": "cbec42238fff"
+    },
+    "tas.other.lib.2": {
+      "text": "Bakan Felix Ellis, Yeşiller'in tasarısına \"hayır\" oyu vereceğini söylüyor. Bakan Gavin Pearce ise tasarının mevcut haliyle buna destek vermeyeceğini belirtiyor.",
+      "src_hash": "7deeb3d54e40"
+    },
+    "tas.other.lib.3": {
+      "text": "Tasmanya hükümeti, devlet sigorta şirketi kurmak yerine, sigorta ekosistemini denetlemek ve desteklemek için geniş yetkilere sahip, kâr amacı gütmeyen yasal bir kurum kuracak. Hükümet, bu adımın \"daha adil, daha ucuz sigorta\" vaadini yerine getirdiğini söylüyor, çünkü vaat bu yöndeydi.",
+      "src_hash": "317201f92eeb"
+    },
+    "tas.other.lab.1": {
+      "text": "Hükümet, 24 Kasım 2026'da Macquarie Point stadyumunun maliyetinin 1,23 milyar dolara (bölge 1,54 milyar dolar) yükseldiğini ve bunun 875 milyon dolarlık eyalet tavanının üzerinde olduğunu duyurdu. İşçi Partisi, tavana uyulmasını isteyen bir Yeşiller önergesine karşı hükümetle birlikte oy kullandı; Willie ise federal hükümetin daha fazla ödeme yapmasını istiyor.",
+      "src_hash": "7ae7282e2133"
+    },
+    "tas.other.grn.1": {
+      "text": "Tasmanya Yeşilleri bir dönüştürme uygulamaları yasa teklifi sunmak istiyor. Taslağa göre dönüştürme uygulaması, cinsel yönelimi veya cinsiyet kimliğini değiştirmeyi, bastırmayı ya da ortadan kaldırmayı amaçlayan, bir kişiye yönelik ve kişinin rızasıyla ya da rızası olmadan gerçekleştirilen davranıştır.",
+      "src_hash": "64bff77b7059"
+    },
+    "tas.other.grn.2": {
+      "text": "Taslak yasa teklifi, bir çocuğa yönelik dönüştürme uygulamalarını \"çocuk istismarı\" tanımına ekleyecek; ancak eylemler gerçekleştiği anda yasal olan fiilleri bu kapsamın dışında tutacak. Ayrıca, Tasmanya ile \"gerçek ve önemli bir bağlantısı\" bulunan, kısmen eyalet dışında gerçekleşen davranışlara da uygulanacak.",
+      "src_hash": "84c58fea2095"
+    },
+    "tas.other.on.1": {
+      "text": "Kaynaklar Tasmanya eyaleti düzeyinde bu konuda bir politika vermiyor. Federal düzeydeki One Nation, üç yıl içinde göç sayısını 750.000 azaltmayı öneriyor; bu dönemde net denizaşırı göç negatif olacak. Bu dönemden sonra ise yıllık net denizaşırı göç için 130.000 üst sınırı belirleyecek.",
+      "src_hash": "f55e79fd256e"
+    },
+    "tas.other.on.2": {
+      "text": "Federal düzeydeki One Nation, uluslararası öğrenci kontenjanını 590.000'den 350.000'e düşürmeyi; standart vizede bulunan öğrencilerin ve becerikli göçmenlerin ailelerine yönelik vizeleri sıfıra indirmeyi öneriyor. Ayrıca vize süresini aşanlar için ömür boyu yasak ve terörizm veya diğer aşırı güvenlik riskleri nedeniyle \"seyahat etmeyin\" olarak derecelendirilen ülkelerden göçe ara verilmesini öneriyor.",
+      "src_hash": "1e533fd19748"
+    },
+    "tas.polls.1": {
+      "text": "EMRS Omnibus (17-18 Ağustos 2026, 1.000 seçmen): Liberal %26, Labor %23, One Nation %21, Greens %16, bağımsızlar %14. Tercih edilen eyalet başbakanı: Rockliff 37, Willie 30.",
+      "src_hash": "565857632588"
+    },
+    "tas.polls.2": {
+      "text": "EMRS (11-13 Mayıs 2026, 1.000 seçmen): Liberal %25, Labor %24, One Nation %19, Greens %14, bağımsızlar %16. Liberal ve Labor oylarının toplamının EMRS serisinde ilk kez %50'nin altına düştüğü ankettir. Tercih edilen eyalet başbakanı: Rockliff 44, Willie 25.",
+      "src_hash": "ba146c988051"
+    },
+    "tas.polls.3": {
+      "text": "35 kişilik Temsilciler Meclisi'ndeki koltuklar: Liberal 14, İşçi Partisi 10, bağımsızlar 6, Yeşiller 4, Avcılar Balıkçılar ve Çiftçiler 1, One Nation 0. Helen Burnet, 2 Ocak 2026'da Yeşiller'den ayrılarak bağımsız milletvekili olarak görev yapmaya başladı.",
+      "src_hash": "6d285a7bbd37"
+    }
+  }
+}

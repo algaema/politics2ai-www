@@ -1,0 +1,234 @@
+{
+  "strings": {
+    "title": {
+      "text": "Bầu cử Tasmania 2029: So sánh chính sách các đảng",
+      "src_hash": "638ffe0bf9aa"
+    },
+    "sub": {
+      "text": "Liberal, Labor, Greens, One Nation. Mỗi đảng đã làm hoặc đề xuất gì kể từ cuộc bầu cử tháng 7 năm 2025. Mỗi điểm đều có nguồn được đánh số; “not found” nghĩa là các nguồn đã đọc không nêu nội dung này. Cập nhật lần cuối ngày 15 tháng 12 năm 2026.",
+      "src_hash": "b66180181044"
+    },
+    "notice": {
+      "text": "Đảng Liberal cầm quyền Tasmania theo thể chế thiểu số kể từ cuộc bầu cử ngày 19 tháng 7 năm 2025, dưới thời Thủ hiến Jeremy Rockliff. Các mục của họ là quyết định của chính phủ và các biện pháp trong Ngân sách; các mục của các đảng khác là đề xuất và có thể thay đổi trước cuộc bầu cử tiếp theo, cuộc bầu cử này có thể được triệu tập sớm hơn. Không bao gồm các ứng cử viên độc lập và Shooters Fishers and Farmers (1 ghế). One Nation không có ghế nào và chưa công bố cương lĩnh cho Tasmania, nên cột của đảng này hầu như trống.",
+      "src_hash": "703adb4b79ab"
+    },
+    "cdLabel": {
+      "text": "Đếm ngược đến ngày bỏ phiếu muộn nhất ước tính, thứ Bảy ngày 15 tháng 9 năm 2029 (8:00 sáng AEST, ngày giả định). Cuộc bầu cử có thể được triệu tập sớm hơn.",
+      "src_hash": "b97d4933370d"
+    },
+    "termLine": {
+      "text": "Nhiệm kỳ: từ ngày 19 tháng 7 năm 2025 đến khoảng ngày 15 tháng 9 năm 2029 (ước tính). Đã trôi qua {p}%.",
+      "src_hash": "306f759d3a72"
+    },
+    "polled": {
+      "text": "Ngày ước tính đã đến hoặc đã qua. Hãy kiểm tra Ủy ban Bầu cử Tasmania để biết kết quả.",
+      "src_hash": "3723c7b62e2e"
+    },
+    "noteB": {
+      "text": "Các mục của Đảng Tự do được lấy từ Diễn văn Ngân sách 2026-27; các trang chính thức của Chính phủ đã từ chối truy cập tự động. Các tuyên bố về chi phí hoặc tác động được hiển thị như là tuyên bố của đảng đó. Trang chính sách của Đảng Xanh không ghi ngày. Số ghế được lấy từ các bản tóm tắt trên Wikipedia và chưa được đối chiếu với danh sách chính thức của Quốc hội.",
+      "src_hash": "12d2844d1b33"
+    },
+    "pn_lab": {
+      "text": "Đảng Lao động Tasmania",
+      "src_hash": "f19277952c82"
+    },
+    "pn_lib": {
+      "text": "Đảng Tự do Tasmania (Tasmanian Liberals)",
+      "src_hash": "f2c4b506d272"
+    },
+    "pn_grn": {
+      "text": "Đảng Xanh Tasmania (Tasmanian Greens)",
+      "src_hash": "2b4052b5012d"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (Tasmania)",
+      "src_hash": "5cdbe1ba8c86"
+    },
+    "pd_lab": {
+      "text": "Đối lập. Lãnh đạo Josh Willie (từ ngày 20 tháng 8 năm 2025)",
+      "src_hash": "81e748174e4c"
+    },
+    "pd_lib": {
+      "text": "Đang trong chính phủ thiểu số. Thủ hiến Jeremy Rockliff",
+      "src_hash": "5af78ecbf9e0"
+    },
+    "pd_grn": {
+      "text": "Lãnh đạo Rosalie Woodruff; phó lãnh đạo Vica Bayley",
+      "src_hash": "20789f569ba4"
+    },
+    "pd_on": {
+      "text": "Không có ghế. Đã đăng ký tranh cử trong các cuộc bầu cử Tasmania vào tháng 8 năm 2026",
+      "src_hash": "a1309d80d06e"
+    },
+    "ctx": {
+      "text": "Cuộc bầu cử Tasmania gần nhất được tổ chức vào ngày 19 tháng 7 năm 2025{1}. Hạ viện (House of Assembly) tồn tại bốn năm kể từ ngày trao lại các trát bầu cử (return of the writs), tức ngày 5 tháng 8 năm 2025, và có thể triệu tập bầu cử sớm hơn. Ngày đếm ngược 15 tháng 9 năm 2029 là ước tính về ngày bỏ phiếu muộn nhất, không phải ngày đã được công bố{2}.",
+      "src_hash": "f485d384de8a"
+    }
+  },
+  "bullets": {
+    "tas.energy.lib.1": {
+      "text": "Ngân sách 2026-27 (21/5/2026) cấp khoảng 1,5 tỷ đô la tiền góp vốn cho các doanh nghiệp nhà nước đầu tư hạ tầng trong các lĩnh vực năng lượng, giao thông, cảng biển, đường sắt, thủy lợi và công trình cộng đồng; bài phát biểu nêu Marinus Link là hạ tầng tạo điều kiện thực hiện.",
+      "src_hash": "4ddc2d3a46b6"
+    },
+    "tas.energy.lab.1": {
+      "text": "Không tìm thấy chính sách năng lượng nào của Đảng Lao động Tasmania trong các nguồn đã đọc.",
+      "src_hash": "44ee1500185a"
+    },
+    "tas.energy.grn.1": {
+      "text": "Không tìm thấy chính sách năng lượng nào của Đảng Xanh Tasmania trong các nguồn đã đọc.",
+      "src_hash": "aef04288832a"
+    },
+    "tas.energy.on.1": {
+      "text": "Không tìm thấy chính sách tiểu bang nào của Đảng One Nation Tasmania: đảng này không có ghế nào, và cương lĩnh của đảng chưa được công bố vào thời điểm đăng ký (26/8/2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.housing.lib.1": {
+      "text": "Kế hoạch tranh cử năm 2024 của Đảng Tự do Tasmania nêu \"10.000 ngôi nhà xã hội và giá cả phải chăng cho người Tasmania\", mức phí lưu trú ngắn hạn 5% và việc bãi bỏ thuế trước bạ đối với người mua nhà lần đầu. Kế hoạch cũng nêu \"Kế hoạch mạnh mẽ cho người thuê nhà Tasmania\", giảm thuế đất và gia tăng nguồn cung nhà ở.",
+      "src_hash": "6e9f7ccb9aae"
+    },
+    "tas.housing.lib.2": {
+      "text": "Báo cáo của Homes Tasmania cho thấy 1.923 ngôi nhà xã hội đã được xây từ tháng 10 năm 2020, và 836 ngôi trên mục tiêu 2.000 ngôi cho giai đoạn từ giữa năm 2023 đến giữa năm 2027, với 1.554 ngôi đang trong giai đoạn chuẩn bị. Mục tiêu năm 2022 của chính phủ là 10.000 ngôi nhà xã hội và giá cả phải chăng vào năm 2032, và một dự luật bảo lãnh tài chính cho nhà ở module đã được quốc hội thông qua với sự ủng hộ của Lao động, Xanh và các nghị sĩ độc lập.",
+      "src_hash": "b68d4f1e7085"
+    },
+    "tas.housing.lab.1": {
+      "text": "Trong bài phản hồi Tình hình Tiểu bang tháng 3 năm 2026, Lãnh đạo phe đối lập Josh Willie hứa sẽ có kế hoạch xây thêm nhà ở, nhưng không nêu mục tiêu hay chi phí.",
+      "src_hash": "8276bd225557"
+    },
+    "tas.housing.grn.1": {
+      "text": "Người phát ngôn nhà ở của Đảng Xanh, Vica Bayley, cho rằng chính phủ Rockliff đang \"thất bại thảm hại\" trong việc xây đủ nhà ở và không đầu tư đủ vào nhà ở công và nhà ở xã hội. Ông liên hệ điều này với việc chính phủ tập trung vào sân vận động Macquarie Point.",
+      "src_hash": "5e188af7f5c1"
+    },
+    "tas.housing.grn.2": {
+      "text": "Đảng Xanh cho biết họ đã phản đối việc đưa nhà ở xã hội ra khỏi sự kiểm soát trực tiếp của chính phủ ngay từ đầu. Họ nói rằng dự luật đưa Homes Tasmania trở lại dưới sự kiểm soát của bộ sẽ đưa các dịch vụ nhà ở công và tình trạng vô gia cư trở lại trách nhiệm trực tiếp của chính phủ.",
+      "src_hash": "a8afdaf9ae1d"
+    },
+    "tas.housing.grn.3": {
+      "text": "Đảng Xanh kêu gọi tăng nguồn nhà ở xã hội và nhà ở giá phải chăng, được hỗ trợ bằng nguồn tài chính đầy đủ. Họ cũng nói rằng muốn có sự rõ ràng về cách chính phủ sẽ vận hành nhà ở công khi thay đổi này có hiệu lực.",
+      "src_hash": "dbae1c2d88f1"
+    },
+    "tas.housing.on.1": {
+      "text": "Không tìm thấy chính sách của bang Tasmania của One Nation: đảng này không có ghế nào, và nền tảng chính sách của đảng chưa được công bố khi đăng ký (ngày 26 tháng 8 năm 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.transport.lib.1": {
+      "text": "Kế hoạch Strong Plan 2030 của Đảng Tự do Tasmania hứa dành 20 triệu đô la cho ba bến phà mới trên sông Derwent trong bốn năm, bắt đầu với Lindisfarne Bay, sau đó là Wilkinsons Point và Sandy Bay. Đảng Tự do cũng hứa giảm một nửa giá vé phà từ ngày 1 tháng 6 năm 2024, và nguồn tin nêu thêm 20 triệu đô la từ Chính phủ Úc.",
+      "src_hash": "a5898f5c63ba"
+    },
+    "tas.transport.lib.2": {
+      "text": "Giao thông công cộng trên toàn Tasmania miễn phí đến tháng 7 năm 2027. Chính quyền bang đã kéo dài thời gian miễn phí trong ngân sách bang với chi phí 24 triệu đô la, sau khi công bố miễn phí đi lại trong ba tháng vào tháng 3 để ứng phó với giá nhiên liệu tăng cao.",
+      "src_hash": "ceb3cb837daa"
+    },
+    "tas.transport.lib.3": {
+      "text": "Bộ trưởng Giao thông Kerry Vincent cho biết chính quyền đang xem xét liệu có đủ khả năng tài chính để giữ giao thông công cộng miễn phí vô thời hạn hay không. Chính quyền đã tạm dừng dự án hệ thống vé mới, một hợp đồng với Cubic trị giá 27,7 triệu đô la, trong lúc cân nhắc các lựa chọn.",
+      "src_hash": "c6558752d847"
+    },
+    "tas.transport.lab.1": {
+      "text": "Trong phản hồi Ngân sách 2026, ông Willie đề xuất chuyển TasPorts thành một \"thực thể hạ tầng giao thông chuyên dụng\", sở hữu các tàu, bến và nhà ga của TT-Line và đảm nhận khoản nợ ước tính 1 tỷ đô la. Đảng Lao động cũng muốn có một thỏa thuận tài trợ của Khối Thịnh vượng chung cho dịch vụ qua eo biển Bass.",
+      "src_hash": "0d23b59d83e3"
+    },
+    "tas.transport.grn.1": {
+      "text": "Không tìm thấy chính sách giao thông của Đảng Xanh Tasmania trong các nguồn đã đọc.",
+      "src_hash": "d0a9a9beed0d"
+    },
+    "tas.transport.on.1": {
+      "text": "Không tìm thấy chính sách cấp bang Tasmania của One Nation: đảng này không có ghế nào, và cương lĩnh của đảng chưa được công bố khi đăng ký (26/8/2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.budget.lib.1": {
+      "text": "Ngân sách 2026-27 (21/5/2026, Bộ trưởng Ngân khố Eric Abetz) không có tăng thuế. Mục tiêu tiết kiệm khoảng 216 triệu đô la trong 2026-27, tăng lên hơn 440 triệu đô la vào cuối giai đoạn dự báo, thặng dư thuần từ hoạt động \"chỉ trong hai năm\", và nợ thuần đạt đỉnh vào 2028-29.",
+      "src_hash": "2f25d1762d24"
+    },
+    "tas.budget.lab.1": {
+      "text": "Không tìm thấy bản ngân sách thay thế có tính toán chi phí của Đảng Lao động Tasmania trong các nguồn đã đọc.",
+      "src_hash": "276e9e102923"
+    },
+    "tas.budget.grn.1": {
+      "text": "Không tìm thấy phản hồi ngân sách của Đảng Xanh Tasmania trong các nguồn đã đọc.",
+      "src_hash": "8ff3f417be11"
+    },
+    "tas.budget.on.1": {
+      "text": "Không tìm thấy chính sách cấp bang Tasmania nào của One Nation: đảng này không có ghế nào, và cương lĩnh của đảng chưa được công bố khi đăng ký (ngày 26 tháng 8 năm 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.services.lib.1": {
+      "text": "Kế hoạch Mạnh mẽ 2030 của Đảng Tự do Tasmania cam kết bổ sung $188 triệu trong sáu năm cho chương trình \"School Building Blitz\", với các đợt nâng cấp lớn tại 15 trường. Kế hoạch cũng cam kết $45 triệu để xây trường hỗ trợ North-West mới ở Devonport và nâng cấp Trường hỗ trợ North-West ở Burnie.",
+      "src_hash": "4d9f19bc2dcc"
+    },
+    "tas.services.lib.2": {
+      "text": "Đảng Tự do đề xuất $3 triệu để mở rộng việc dạy đọc có cấu trúc, bao gồm ngữ âm, đến lớp 3 đến lớp 6 tại các trường tiểu học công lập vào năm 2026. Đảng cũng đề xuất tuyển thêm 25 giáo viên toán và khoa học tương đương toàn thời gian.",
+      "src_hash": "037dc48616ac"
+    },
+    "tas.services.lib.3": {
+      "text": "Danh mục chính sách tranh cử của Đảng Tự do gồm năm phòng khám bác sĩ gia đình thanh toán theo hình thức bulk-billing mới và 250 giường bệnh bổ sung thông qua Khu phức hợp Y tế Phía Bắc mới tại Bệnh viện Đa khoa Launceston. Một phân tích tin tức cho rằng Đảng Tự do đã đáp ứng cam kết của Lao động về các phòng khám bác sĩ gia đình do nhà nước sở hữu, nhưng thay vào đó sẽ trao tài trợ cho các đơn vị y tế tư nhân để mở rộng dịch vụ.",
+      "src_hash": "5ce610a7ba12"
+    },
+    "tas.services.lab.1": {
+      "text": "Y tế: trong phản hồi tháng 3 năm 2026, Willie hứa \"một kế hoạch củng cố hệ thống y tế\", nhưng không đưa ra con số nào. Giáo dục: ngày 19 tháng 2 năm 2026, Đảng Lao động đề xuất mẫu giáo học năm ngày mỗi tuần tại tất cả trường công lập (hiện là 15 giờ mỗi tuần), mà đảng này cho rằng tốn khoảng 15 triệu đô la, chưa tính công trình xây dựng, cùng với việc đảm bảo chương trình mầm non cho trẻ ba tuổi. Bộ trưởng Giáo dục cho rằng kế hoạch thiếu chi tiết và thiếu dự toán chi phí.",
+      "src_hash": "8f6aec7bbf82"
+    },
+    "tas.services.lab.2": {
+      "text": "Tư pháp: Đảng Lao động đề xuất giới hạn năm khẩu súng đối với người săn bắn giải trí và mười khẩu đối với người sản xuất chính và xạ thủ thể thao (tháng 3 năm 2026).",
+      "src_hash": "6d80f5d222cc"
+    },
+    "tas.services.grn.1": {
+      "text": "Đảng Xanh cho rằng các tập đoàn lớn nên \"đóng góp công bằng phần của mình\" để đảm bảo đủ nhân lực cho hệ thống y tế và tài trợ cho chăm sóc y tế dự phòng (không ghi ngày).",
+      "src_hash": "1445f271c22d"
+    },
+    "tas.services.grn.2": {
+      "text": "Dự luật cấm các liệu pháp chuyển đổi của Đảng Xanh đã được Hạ viện Tasmania (House of Assembly) thông qua ngày 29 tháng 10 năm 2026 và chuyển sang Hội đồng Lập pháp (Legislative Council). Đảng Lao động ủng hộ với cả 10 phiếu, còn Đảng Tự do được phép biểu quyết theo lương tâm.",
+      "src_hash": "7876d82b2a1a"
+    },
+    "tas.services.on.1": {
+      "text": "Chủ tịch bang Tasmania của One Nation, Lee Hanson, cho biết y tế, chi phí sinh hoạt, năng lượng, việc làm, lâm nghiệp và súng đạn đều sẽ nằm trong nền tảng chính sách của đảng. Một trang web mới và các chính sách được dự kiến công bố \"trong những ngày tới\".",
+      "src_hash": "1ff88597f238"
+    },
+    "tas.services.on.2": {
+      "text": "One Nation liên bang đã hứa rút Australia khỏi Tổ chức Y tế Thế giới và chuyển \"các chức năng thiết yếu\" của Cơ quan Quản lý Hàng hóa Trị liệu vào bộ y tế. Đảng cũng đề xuất thêm ảnh chân dung vào thẻ Medicare, và trang web của đảng cho biết hằng năm có tới 3 tỷ đô la bị thất thoát do các yêu cầu bồi hoàn gian lận và việc lạm dụng Medicare.",
+      "src_hash": "e5c150268645"
+    },
+    "tas.other.lib.1": {
+      "text": "Thủ hiến Jeremy Rockliff cho biết các nghị sĩ Đảng Tự do bang Tasmania sẽ được bỏ phiếu theo lương tâm đối với dự luật của Đảng Xanh nhằm cấm các liệu pháp chuyển đổi, theo quyết định của Đảng Tự do trong quốc hội. Ông cho biết ông đồng ý với việc cấm này \"về nguyên tắc chung\" nhưng có những lo ngại rằng dự luật đi quá xa, và ông sẽ xem xét các sửa đổi.",
+      "src_hash": "cbec42238fff"
+    },
+    "tas.other.lib.2": {
+      "text": "Bộ trưởng Felix Ellis cho biết ông sẽ \"bỏ phiếu không\" đối với dự luật của Đảng Xanh. Bộ trưởng Gavin Pearce cho biết theo hiện trạng của dự luật, ông sẽ không ủng hộ.",
+      "src_hash": "7deeb3d54e40"
+    },
+    "tas.other.lib.3": {
+      "text": "Chính quyền Tasmania sẽ thành lập một cơ quan luật định phi lợi nhuận, có nhiệm vụ rộng để giám sát và hỗ trợ hệ sinh thái bảo hiểm, thay vì một công ty bảo hiểm do nhà nước sở hữu. Chính phủ cho rằng điều này thực hiện đúng cam kết, vì lời hứa là về \"bảo hiểm công bằng hơn, rẻ hơn\".",
+      "src_hash": "317201f92eeb"
+    },
+    "tas.other.lab.1": {
+      "text": "Vào ngày 24 tháng 11 năm 2026, Chính phủ thông báo chi phí sân vận động Macquarie Point đã tăng lên 1,23 tỷ đô la (khu phức hợp 1,54 tỷ đô la), vượt mức giới hạn 875 triệu đô la của bang. Đảng Lao động đã bỏ phiếu cùng Chính phủ chống lại đề nghị của Đảng Xanh yêu cầu tôn trọng mức giới hạn này, và Willie muốn chính phủ liên bang chi trả nhiều hơn.",
+      "src_hash": "7ae7282e2133"
+    },
+    "tas.other.grn.1": {
+      "text": "Đảng Xanh Tasmania đang tìm cách đưa ra dự luật về các hành vi chuyển đổi. Bản dự thảo định nghĩa hành vi chuyển đổi là hành vi nhắm vào một người, có hoặc không có sự đồng ý của họ, nhằm thay đổi, đàn áp hoặc xóa bỏ xu hướng tình dục hoặc bản dạng giới.",
+      "src_hash": "64bff77b7059"
+    },
+    "tas.other.grn.2": {
+      "text": "Dự thảo luật sẽ đưa các hành vi chuyển đổi nhắm vào trẻ em vào định nghĩa \"lạm dụng trẻ em\", loại trừ những hành vi hợp pháp tại thời điểm xảy ra. Luật cũng sẽ áp dụng đối với hành vi diễn ra một phần bên ngoài Tasmania nếu có \"mối liên hệ thực chất và đáng kể\" với bang này.",
+      "src_hash": "84c58fea2095"
+    },
+    "tas.other.on.1": {
+      "text": "Các nguồn không đưa ra chính sách nào của bang Tasmania về vấn đề này. Đảng One Nation liên bang đề xuất giảm di cư 750.000 người trong ba năm, với di cư ròng từ nước ngoài âm trong giai đoạn đó. Sau đó, đảng này sẽ đặt trần di cư ròng từ nước ngoài ở mức 130.000 người mỗi năm.",
+      "src_hash": "f55e79fd256e"
+    },
+    "tas.other.on.2": {
+      "text": "Đảng One Nation liên bang đề xuất cắt giảm số suất du học sinh quốc tế từ 590.000 xuống 350.000, và cắt thị thực cho gia đình của sinh viên có thị thực tiêu chuẩn cũng như của lao động có tay nghề di cư xuống còn không. Đảng này cũng đề xuất cấm vĩnh viễn những người ở quá hạn thị thực và tạm dừng di cư từ các quốc gia được xếp hạng \"không du lịch\" vì khủng bố hoặc các rủi ro an ninh cực đoan khác.",
+      "src_hash": "1e533fd19748"
+    },
+    "tas.polls.1": {
+      "text": "EMRS Omnibus (17 đến 18 tháng 8 năm 2026, 1.000 cử tri): Đảng Tự do 26%, Lao động 23%, One Nation 21%, Xanh 16%, ứng viên độc lập 14%. Thủ hiến được ưa thích: Rockliff 37, Willie 30.",
+      "src_hash": "565857632588"
+    },
+    "tas.polls.2": {
+      "text": "EMRS (11 đến 13 tháng 5 năm 2026, 1.000 cử tri): Đảng Tự do 25%, Lao động 24%, One Nation 19%, Xanh 14%, ứng viên độc lập 16%. Đây là lần đầu tiên, trong chuỗi khảo sát EMRS, tổng số phiếu của Đảng Tự do và Lao động giảm xuống dưới 50%. Thủ hiến được ưa thích: Rockliff 44, Willie 25.",
+      "src_hash": "ba146c988051"
+    },
+    "tas.polls.3": {
+      "text": "Số ghế trong Hạ viện Tasmania gồm 35 ghế: Đảng Tự do 14, Đảng Lao động 10, các nghị sĩ độc lập 6, Đảng Xanh 4, Đảng Săn bắn, Đánh cá và Nông dân 1, Một Quốc gia 0. Helen Burnet đã rời Đảng Xanh để ngồi với tư cách nghị sĩ độc lập vào ngày 2 tháng 1 năm 2026.",
+      "src_hash": "6d285a7bbd37"
+    }
+  }
+}

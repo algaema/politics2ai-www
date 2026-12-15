@@ -1,0 +1,234 @@
+{
+  "strings": {
+    "title": {
+      "text": "Tasmanijski izbori 2029: poređenje politika stranaka",
+      "src_hash": "638ffe0bf9aa"
+    },
+    "sub": {
+      "text": "Liberali, Laburisti, Zeleni, One Nation. Šta je svaka stranka uradila ili predložila od izbora u julu 2025. Svaka tačka ima numerisani izvor; „not found“ znači da u pročitanim izvorima to nije navedeno. Posljednje ažuriranje: 15. decembar 2026.",
+      "src_hash": "b66180181044"
+    },
+    "notice": {
+      "text": "Liberali vode Tasmaniju kao manjinska vlada od izbora 19. jula 2025, pod premijerom Jeremyjem Rockliffom. Njihovi unosi su vladine odluke i budžetske mjere; unosi ostalih stranaka su prijedlozi i mogu se promijeniti prije sljedećih izbora, koji mogu biti raspisani ranije. Nezavisni kandidati i Shooters Fishers and Farmers (1 mjesto) nisu obuhvaćeni. One Nation nema mjesta i nije objavila tasmanijski program, pa je njihova kolona uglavnom prazna.",
+      "src_hash": "703adb4b79ab"
+    },
+    "cdLabel": {
+      "text": "Odbrojavanje do procijenjenog posljednjeg dana glasanja, subota 15. septembar 2029. (8:00 ujutro AEST, pretpostavljeni datum). Izbori mogu biti raspisani ranije.",
+      "src_hash": "b97d4933370d"
+    },
+    "termLine": {
+      "text": "Mandat: 19. jula 2025. do otprilike 15. septembra 2029. (procjena). Proteklo {p}%.",
+      "src_hash": "306f759d3a72"
+    },
+    "polled": {
+      "text": "Procijenjeni datum je nastupio ili prošao. Provjerite rezultate na stranici Tasmanijske izborne komisije.",
+      "src_hash": "3723c7b62e2e"
+    },
+    "noteB": {
+      "text": "Unosi Liberala potiču iz Budžetskog govora za 2026–27; vlastite stranice Vlade odbile su automatizovani pristup. Tvrdnje o troškovima ili učincima prikazane su kao tvrdnja te stranke. Stranica s politikama Zelenih nije datirana. Brojevi mjesta potiču iz sažetaka na Wikipediji i nisu provjereni u odnosu na spisak Parlamenta.",
+      "src_hash": "12d2844d1b33"
+    },
+    "pn_lab": {
+      "text": "Tasmanian Labor",
+      "src_hash": "f19277952c82"
+    },
+    "pn_lib": {
+      "text": "Tasmanijski liberali",
+      "src_hash": "f2c4b506d272"
+    },
+    "pn_grn": {
+      "text": "Tasmanijski zeleni",
+      "src_hash": "2b4052b5012d"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (Tasmanija)",
+      "src_hash": "5cdbe1ba8c86"
+    },
+    "pd_lab": {
+      "text": "Opozicija. Lider Josh Willie (od 20. augusta 2025.)",
+      "src_hash": "81e748174e4c"
+    },
+    "pd_lib": {
+      "text": "U manjinskoj vladi. Premijer Jeremy Rockliff",
+      "src_hash": "5af78ecbf9e0"
+    },
+    "pd_grn": {
+      "text": "Lider Rosalie Woodruff; zamjenica Vica Bayley",
+      "src_hash": "20789f569ba4"
+    },
+    "pd_on": {
+      "text": "Bez mandata. Registrovana za učešće na tasmanijskim izborima u augustu 2026.",
+      "src_hash": "a1309d80d06e"
+    },
+    "ctx": {
+      "text": "Posljednji tasmanijski izbori održani su 19. jula 2025.{1} Zastupnički dom ostaje na snazi četiri godine nakon vraćanja izbornih naloga (writs), što je bilo 5. augusta 2025, a izbori mogu biti raspisani i ranije. Datum odbrojavanja, 15. septembar 2029., procjena je približno posljednjeg dana glasanja, a ne najavljeni datum.{2}",
+      "src_hash": "f485d384de8a"
+    }
+  },
+  "bullets": {
+    "tas.energy.lib.1": {
+      "text": "Budžet za 2026–27. godinu (21. maj 2026) predviđa oko 1,5 milijardi dolara kapitalnih ulaganja u državna preduzeća za infrastrukturu u oblastima energetike, saobraćaja, luka, željeznice, navodnjavanja i objekata za zajednicu, a govor navodi Marinus Link kao infrastrukturu koja omogućava ostale projekte.",
+      "src_hash": "4ddc2d3a46b6"
+    },
+    "tas.energy.lab.1": {
+      "text": "U izvorima koji su pregledani nije pronađena politika energetike Tasmanijske laburističke stranke.",
+      "src_hash": "44ee1500185a"
+    },
+    "tas.energy.grn.1": {
+      "text": "U izvorima koji su pregledani nije pronađena politika energetike Zelenih Tasmanije.",
+      "src_hash": "aef04288832a"
+    },
+    "tas.energy.on.1": {
+      "text": "Nije pronađena državna politika stranke One Nation Tasmania: stranka nema nijedno mjesto, a njena platforma nije bila objavljena kada je registrovana (26. august 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.housing.lib.1": {
+      "text": "Platforma Liberala Tasmanije iz kampanje 2024. godine navodi „10.000 socijalnih i pristupačnih domova za Tasmance“, naknadu od 5% za kratkoročni boravak i ukidanje takse na prijenos nekretnine (stamp duty) za kupce prve kuće. Također navodi „Snažan plan za stanare na Tasmaniji“, olakšice na porez na zemljište i povećanje ponude stanova.",
+      "src_hash": "6e9f7ccb9aae"
+    },
+    "tas.housing.lib.2": {
+      "text": "Izvještaj Homes Tasmania pokazuje da je od oktobra 2020. izgrađeno 1.923 socijalna doma, te 836 od cilja od 2.000 domova za period od sredine 2023. do sredine 2027., uz 1.554 u pripremi. Cilj vlade iz 2022. je 10.000 socijalnih i pristupačnih domova do 2032. godine, a zakon o garanciji finansiranja modularnih domova prošao je parlament uz podršku Laburista, Zelenih i nezavisnih poslanika.",
+      "src_hash": "b68d4f1e7085"
+    },
+    "tas.housing.lab.1": {
+      "text": "U odgovoru na govor „State of the State“ iz marta 2026. godine, lider opozicije Josh Willie obećao je plan za izgradnju više domova, bez cilja i troška.",
+      "src_hash": "8276bd225557"
+    },
+    "tas.housing.grn.1": {
+      "text": "Glasnogovornik Zelenih za stanovanje Vica Bayley kaže da vlada Rockliff „žalosno ne uspijeva“ izgraditi dovoljno domova i da ne ulaže dovoljno u javno i socijalno stanovanje. On to povezuje s fokusom vlade na stadion Macquarie Point.",
+      "src_hash": "5e188af7f5c1"
+    },
+    "tas.housing.grn.2": {
+      "text": "Zeleni kažu da su se od samog početka protivili prebacivanju stambenog zbrinjavanja van direktne kontrole vlade. Kažu da bi zakon kojim se Homes Tasmania vraća pod kontrolu resornog odjeljenja vratio javno stanovanje i usluge za beskućnike pod direktnu odgovornost vlade.",
+      "src_hash": "a8afdaf9ae1d"
+    },
+    "tas.housing.grn.3": {
+      "text": "Zeleni traže više socijalnog i pristupačnog stanovanja uz adekvatno finansiranje. Također kažu da žele jasnoću o tome kako će vlada upravljati javnim stanovanjem nakon što promjena stupi na snagu.",
+      "src_hash": "dbae1c2d88f1"
+    },
+    "tas.housing.on.1": {
+      "text": "Nije pronađena državna politika One Nation Tasmania: stranka nema nijedan mandat, a njezin program nije bio objavljen kada je registrovana (26. august 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.transport.lib.1": {
+      "text": "Strong Plan Tasmanijskih liberala za 2030. obećava 20 miliona dolara za tri nova trajektna terminala na rijeci Derwent tokom četiri godine, počevši od Lindisfarne Baya, zatim Wilkinsons Pointa i Sandy Baya. Liberali su također obećali da će prepoloviti cijene trajektnih karata od 1. juna 2024, a izvor navodi dodatnih 20 miliona dolara od Vlade Australije.",
+      "src_hash": "a5898f5c63ba"
+    },
+    "tas.transport.lib.2": {
+      "text": "Javni prijevoz širom Tasmanije besplatan je do jula 2027. Državna vlada je produžila besplatni period u državnom budžetu, s troškom od 24 miliona dolara, nakon što je u martu najavila tri mjeseca besplatnog putovanja kao odgovor na visoke cijene goriva.",
+      "src_hash": "ceb3cb837daa"
+    },
+    "tas.transport.lib.3": {
+      "text": "Ministar za saobraćaj Kerry Vincent kaže da vlada procjenjuje može li si priuštiti da javni prijevoz ostane besplatan neograničeno. Vlada je projekat novog sistema naplate karata, ugovor s kompanijom Cubic vrijedan 27,7 miliona dolara, stavila na pauzu dok razmatra svoje opcije.",
+      "src_hash": "c6558752d847"
+    },
+    "tas.transport.lab.1": {
+      "text": "U odgovoru na budžet za 2026. godinu, Willie je predložio da se TasPorts pretvori u \"namjenski subjekt za transportnu infrastrukturu\" koji bi posjedovao brodove, vezove i terminale kompanije TT-Line i preuzeo njen procijenjeni dug od 1 milijarde dolara. Laburisti također žele sporazum o finansiranju usluge preko Bass tjesnaca s Commonwealthom.",
+      "src_hash": "0d23b59d83e3"
+    },
+    "tas.transport.grn.1": {
+      "text": "U pregledanim izvorima nije pronađena politika zelenih u Tasmaniji o saobraćaju.",
+      "src_hash": "d0a9a9beed0d"
+    },
+    "tas.transport.on.1": {
+      "text": "Nije pronađena državna politika One Nation Tasmania: stranka nema nijedan mandat, a njena platforma nije bila objavljena kada je registrovana (26. august 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.budget.lib.1": {
+      "text": "Budžet za 2026–27. (21. maj 2026, trezorar Eric Abetz) ne uključuje povećanje poreza. Cilj su uštede od oko 216 miliona dolara u 2026–27, koje će do kraja projekcija porasti na više od 440 miliona dolara, neto operativni suficit „za samo dvije godine” i vrhunac neto duga u 2028–29.",
+      "src_hash": "2f25d1762d24"
+    },
+    "tas.budget.lab.1": {
+      "text": "U pročitanim izvorima nije pronađen nijedan alternativni budžet Tasmanijske laburističke stranke s procijenjenim troškovima.",
+      "src_hash": "276e9e102923"
+    },
+    "tas.budget.grn.1": {
+      "text": "U pročitanim izvorima nije pronađen nijedan odgovor Tasmanijskih zelenih na budžet.",
+      "src_hash": "8ff3f417be11"
+    },
+    "tas.budget.on.1": {
+      "text": "Nije pronađena državna politika stranke One Nation Tasmania: stranka nema nijedan mandat, a njena platforma nije bila objavljena kada je registrovana (26. august 2026.).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.services.lib.1": {
+      "text": "Plan 2030 Strong tasmanskih liberala predviđa dodatnih 188 miliona dolara tokom šest godina za program „School Building Blitz”, sa većim rekonstrukcijama u 15 škola. Također predviđa 45 miliona dolara za novu školu za podršku u Devonportu na sjeverozapadu i rekonstrukciju škole za podršku Burnie North-West.",
+      "src_hash": "4d9f19bc2dcc"
+    },
+    "tas.services.lib.2": {
+      "text": "Liberali predlažu 3 miliona dolara za proširenje strukturiranog pristupa čitanju i pisanju, uključujući fonetiku, na razrede od 3. do 6. u državnim osnovnim školama do 2026. godine. Također predlažu zapošljavanje 25 dodatnih nastavnika matematike i prirodnih nauka sa punim radnim vremenom.",
+      "src_hash": "037dc48616ac"
+    },
+    "tas.services.lib.3": {
+      "text": "Izborni programi liberala uključuju pet novih klinika opšte prakse sa naplatom bez doplate (bulk-billing) i 250 dodatnih kreveta kroz novi Sjeverni zdravstveni kompleks u bolnici Launceston General. Analiza medija navodi da su liberali uskladili svoje obećanje sa laburistički obećanjem o državnim klinikama opšte prakse, ali će umjesto toga dodijeliti grantove privatnim zdravstvenim operaterima za proširenje usluga.",
+      "src_hash": "5ce610a7ba12"
+    },
+    "tas.services.lab.1": {
+      "text": "Zdravstvo: u odgovoru iz marta 2026. Willie je obećao „plan za jačanje zdravstvenog sistema“, bez ikakvih brojki. Obrazovanje: 19. februara 2026. Laburistička stranka je predložila petodnevni vrtić u svim javnim školama (trenutno 15 sati sedmično), za koji tvrdi da košta oko 15 miliona dolara, isključujući kapitalne radove, te garantovano predškolsko obrazovanje za trogodišnjake. Ministar obrazovanja je rekao da plan nema detalja ni procjene troškova.",
+      "src_hash": "8f6aec7bbf82"
+    },
+    "tas.services.lab.2": {
+      "text": "Pravosuđe: Laburistička stranka predlaže ograničenje od pet vatrenog oružja za rekreativne lovce i deset za primarne proizvođače i sportske strijelce (mart 2026).",
+      "src_hash": "6d80f5d222cc"
+    },
+    "tas.services.grn.1": {
+      "text": "Zeleni kažu da velike korporacije treba da „plate svoj pravični udio“ kako bi se zdravstveni sistem u potpunosti popunio kadrovima i finansirala preventivna zdravstvena zaštita (datum nije naveden).",
+      "src_hash": "1445f271c22d"
+    },
+    "tas.services.grn.2": {
+      "text": "Zakon Zelenih o zabrani praksi konverzije usvojen je u Zastupničkom domu 29. oktobra 2026. i upućen je u Zakonodavni savjet. Laburistička stranka ga je podržala sa svih 10 glasova, a liberali su imali glasanje po savjesti.",
+      "src_hash": "7876d82b2a1a"
+    },
+    "tas.services.on.1": {
+      "text": "Državna predsjednica Tasmanijske One Nation stranke, Lee Hanson, rekla je da će zdravstvo, troškovi života, energija, poslovi, šumarstvo i vatreno oružje svi biti dio političke platforme stranke. Nova web-stranica i politike trebale su biti objavljene \"u narednim danima\".",
+      "src_hash": "1ff88597f238"
+    },
+    "tas.services.on.2": {
+      "text": "Savezna One Nation stranka obećala je da će Australiju povući iz Svjetske zdravstvene organizacije i da će \"ključne funkcije\" Uprave za terapeutska dobra prebaciti u ministarstvo zdravlja. Također je predložila dodavanje fotografije na Medicare kartice, a na njihovoj web-stranici stoji da se godišnje gubi do 3 milijarde dolara zbog lažnih zahtjeva i zloupotrebe Medicarea.",
+      "src_hash": "e5c150268645"
+    },
+    "tas.other.lib.1": {
+      "text": "Premijer Jeremy Rockliff kaže da će poslanici Liberalne stranke Tasmanije imati slobodno glasanje o prijedlogu zakona Zelenih o zabrani praksi konverzije, u skladu s odlukom Parlamentarne liberalne stranke. Kaže da se načelno slaže sa zabranom \"kao općim principom\", ali da postoje zabrinutosti da zakon ide predaleko, te da će razmotriti amandmane.",
+      "src_hash": "cbec42238fff"
+    },
+    "tas.other.lib.2": {
+      "text": "Ministar Felix Ellis kaže da će na prijedlog zakona Zelenih glasati \"protiv\". Ministar Gavin Pearce kaže da u sadašnjem obliku zakona neće podržati prijedlog.",
+      "src_hash": "7deeb3d54e40"
+    },
+    "tas.other.lib.3": {
+      "text": "Tasmanijska vlada će osnovati neprofitno zakonski utemeljeno tijelo sa širokim mandatom da nadzire i podržava ekosistem osiguranja, umjesto državne osiguravajuće kompanije. Vlada navodi da time ispunjava svoju obavezu, jer je obećanje glasilo na „pravednije i jeftinije osiguranje“.",
+      "src_hash": "317201f92eeb"
+    },
+    "tas.other.lab.1": {
+      "text": "Vlada je 24. novembra 2026. objavila da je trošak stadiona Macquarie Point porastao na 1,23 milijarde dolara (cijeli kompleks 1,54 milijarde dolara), što je iznad državnog ograničenja od 875 miliona dolara. Laburisti su glasali sa Vladom protiv prijedloga Zelenih da se ograničenje poštuje, a Willie želi da savezna vlada plati više.",
+      "src_hash": "7ae7282e2133"
+    },
+    "tas.other.grn.1": {
+      "text": "Zeleni Tasmanije nastoje uputiti zakonski prijedlog o praksama konverzije. Nacrt definiše praksu konverzije kao ponašanje usmjereno prema osobi, sa ili bez njenog pristanka, koje nastoji promijeniti, potisnuti ili iskorijeniti seksualnu orijentaciju ili rodni identitet.",
+      "src_hash": "64bff77b7059"
+    },
+    "tas.other.grn.2": {
+      "text": "Nacrt zakona bi prakse konverzije usmjerene prema djetetu dodao u definiciju 'zlostavljanja djece', isključujući radnje koje su u trenutku izvršenja zakonite. Primjenjivao bi se i na ponašanje koje se dijelom odvija van Tasmanije, ako postoji 'stvarna i znatna veza' sa ovom državom.",
+      "src_hash": "84c58fea2095"
+    },
+    "tas.other.on.1": {
+      "text": "Izvori ne navode tasmanijsku državnu politiku o ovoj temi. Federalna One Nation predlaže smanjenje migracije za 750.000 tokom tri godine, uz negativnu neto migraciju u tom periodu. Nakon toga bi uvela gornju granicu neto migracije od 130.000 godišnje.",
+      "src_hash": "f55e79fd256e"
+    },
+    "tas.other.on.2": {
+      "text": "Federalna One Nation predlaže smanjenje broja mjesta za međunarodne studente sa 590.000 na 350.000 i ukidanje viza za porodice studenata sa standardnim vizama i kvalifikovanih migranata na nulu. Također predlaže doživotnu zabranu ulaska za osobe koje su prekoračile boravak na vizi i obustavu migracije iz zemalja označenih kao \"ne putovati\" zbog terorizma ili drugih ekstremnih sigurnosnih rizika.",
+      "src_hash": "1e533fd19748"
+    },
+    "tas.polls.1": {
+      "text": "EMRS Omnibus (17. do 18. augusta 2026, 1.000 birača): Liberalna 26%, Laburisti 23%, One Nation 21%, Zeleni 16%, nezavisni 14%. Preferirani premijer: Rockliff 37, Willie 30.",
+      "src_hash": "565857632588"
+    },
+    "tas.polls.2": {
+      "text": "EMRS (11. do 13. maja 2026, 1.000 birača): Liberalna 25%, Laburisti 24%, One Nation 19%, Zeleni 14%, nezavisni 16%. Bio je to prvi put u EMRS seriji da su glasovi za Liberalnu i Laburiste zajedno pali ispod 50%. Preferirani premijer: Rockliff 44, Willie 25.",
+      "src_hash": "ba146c988051"
+    },
+    "tas.polls.3": {
+      "text": "Mjesta u 35-članom House of Assembly: Liberal 14, Labor 10, nezavisni 6, Greens 4, Shooters Fishers and Farmers 1, One Nation 0. Helen Burnet napustila je Greens i od 2. januara 2026. sjedi kao nezavisna.",
+      "src_hash": "6d285a7bbd37"
+    }
+  }
+}

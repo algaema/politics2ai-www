@@ -1,0 +1,234 @@
+{
+  "strings": {
+    "title": {
+      "text": "Wybory w Tasmanii 2029: porównanie programów partii",
+      "src_hash": "638ffe0bf9aa"
+    },
+    "sub": {
+      "text": "Liberałowie, Labor, Zieloni, One Nation. Co każda partia zrobiła lub zaproponowała od wyborów z lipca 2025 roku. Każdy punkt ma ponumerowane źródło; „nie znaleziono” oznacza, że przeczytane źródła tego nie podawały. Ostatnia aktualizacja: 15 grudnia 2026.",
+      "src_hash": "b66180181044"
+    },
+    "notice": {
+      "text": "Liberałowie rządzą w Tasmanii w mniejszości od wyborów 19 lipca 2025 roku, z premierem Jeremym Rockliffem. Ich wpisy dotyczą decyzji rządowych i działań budżetowych; wpisy pozostałych partii to propozycje, które mogą się zmienić przed następnymi wyborami, a te mogą zostać ogłoszone wcześniej. Niezależni oraz Shooters Fishers and Farmers (1 mandat) nie są uwzględnieni. One Nation nie ma mandatu i nie opublikowała tasmańskiego programu, więc jej kolumna jest w większości pusta.",
+      "src_hash": "703adb4b79ab"
+    },
+    "cdLabel": {
+      "text": "Odliczanie do szacunkowego najpóźniejszego dnia głosowania, sobota 15 września 2029 (godz. 8:00 AEST, data przyjęta założeniowo). Wybory mogą zostać ogłoszone wcześniej.",
+      "src_hash": "b97d4933370d"
+    },
+    "termLine": {
+      "text": "Kadencja: od 19 lipca 2025 do około 15 września 2029 (szacunek). Upłynęło {p}%.",
+      "src_hash": "306f759d3a72"
+    },
+    "polled": {
+      "text": "Szacowana data już nadeszła lub minęła. Wyniki sprawdź na stronie Tasmańskiej Komisji Wyborczej.",
+      "src_hash": "3723c7b62e2e"
+    },
+    "noteB": {
+      "text": "Pozycje Liberałów pochodzą z przemówienia budżetowego na lata 2026–27; strony samego rządu odmówiły zautomatyzowanego dostępu. Stwierdzenia o kosztach lub skutkach są przedstawione jako twierdzenia danej partii. Strona programowa Zielonych nie jest datowana. Liczby mandatów pochodzą z podsumowań na Wikipedii i nie zostały sprawdzone z listą składu parlamentu.",
+      "src_hash": "12d2844d1b33"
+    },
+    "pn_lab": {
+      "text": "Tasmańska Partia Pracy",
+      "src_hash": "f19277952c82"
+    },
+    "pn_lib": {
+      "text": "Liberałowie z Tasmanii",
+      "src_hash": "f2c4b506d272"
+    },
+    "pn_grn": {
+      "text": "Zieloni z Tasmanii",
+      "src_hash": "2b4052b5012d"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (Tasmania)",
+      "src_hash": "5cdbe1ba8c86"
+    },
+    "pd_lab": {
+      "text": "Opozycja. Lider Josh Willie (od 20 sierpnia 2025)",
+      "src_hash": "81e748174e4c"
+    },
+    "pd_lib": {
+      "text": "W rządzie mniejszościowym. Premier Jeremy Rockliff",
+      "src_hash": "5af78ecbf9e0"
+    },
+    "pd_grn": {
+      "text": "Liderka Rosalie Woodruff; zastępczyni Vica Bayley",
+      "src_hash": "20789f569ba4"
+    },
+    "pd_on": {
+      "text": "Brak mandatów. Zarejestrowana do startu w wyborach w Tasmanii w sierpniu 2026",
+      "src_hash": "a1309d80d06e"
+    },
+    "ctx": {
+      "text": "Ostatnie wybory w Tasmanii odbyły się 19 lipca 2025{1}. Izba Assembly działa przez cztery lata od zwrotu nakazów wyborczych, co nastąpiło 5 sierpnia 2025, a wybory mogą zostać zwołane wcześniej. Data odliczania, 15 września 2029, jest szacunkiem mniej więcej najpóźniejszego dnia głosowania, a nie ogłoszoną datą{2}.",
+      "src_hash": "f485d384de8a"
+    }
+  },
+  "bullets": {
+    "tas.energy.lib.1": {
+      "text": "Budżet na lata 2026–27 (21 maja 2026) przewiduje około 1,5 miliarda dolarów wkładów kapitałowych do przedsiębiorstw rządowych na infrastrukturę w obszarach energetyki, transportu, portów, kolei, nawadniania i obiektów użyteczności publicznej, a przemówienie wymienia Marinus Link jako infrastrukturę umożliwiającą.",
+      "src_hash": "4ddc2d3a46b6"
+    },
+    "tas.energy.lab.1": {
+      "text": "W przeczytanych źródłach nie znaleziono polityki energetycznej Tasmańskiej Partii Pracy.",
+      "src_hash": "44ee1500185a"
+    },
+    "tas.energy.grn.1": {
+      "text": "W przeczytanych źródłach nie znaleziono polityki energetycznej Zielonych Tasmanii.",
+      "src_hash": "aef04288832a"
+    },
+    "tas.energy.on.1": {
+      "text": "Nie znaleziono państwowej polityki One Nation Tasmania: partia nie posiada mandatu, a jej program nie został opublikowany w chwili rejestracji (26 sierpnia 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.housing.lib.1": {
+      "text": "Platforma wyborcza Tasmanian Liberals z 2024 roku obejmuje hasło „10,000 Social and Affordable Homes for Tasmanians”, 5-procentową opłatę od krótkoterminowego najmu oraz zniesienie podatku od przeniesienia własności dla osób kupujących pierwszy dom. Wymienia też „Strong Plan for Tasmanian Renters”, ulgi w podatku od gruntów i zwiększanie podaży mieszkań.",
+      "src_hash": "6e9f7ccb9aae"
+    },
+    "tas.housing.lib.2": {
+      "text": "Raport Homes Tasmania pokazuje, że od października 2020 roku powstało 1,923 mieszkania socjalne, a w ramach celu 2,000 mieszkań na okres od połowy 2023 do połowy 2027 roku – 836. W realizacji jest 1,554 mieszkań. Cel rządu z 2022 roku to 10,000 mieszkań socjalnych i przystępnych cenowo do 2032 roku. Ustawa o gwarancji finansowania modułowych domów przeszła przez parlament dzięki poparciu Partii Pracy, Zielonych i niezależnych posłów.",
+      "src_hash": "b68d4f1e7085"
+    },
+    "tas.housing.lab.1": {
+      "text": "W odpowiedzi na wystąpienie o stanie stanu z marca 2026 roku lider opozycji Josh Willie obiecał plan budowy większej liczby mieszkań, bez podania celu ani kosztów.",
+      "src_hash": "8276bd225557"
+    },
+    "tas.housing.grn.1": {
+      "text": "Rzecznik Zielonych ds. mieszkalnictwa Vica Bayley twierdzi, że rząd Rockliffa „dismally failing” w budowie wystarczającej liczby mieszkań i że nie inwestuje wystarczająco w mieszkalnictwo publiczne i socjalne. Wiąże to z koncentracją rządu na stadionie w Macquarie Point.",
+      "src_hash": "5e188af7f5c1"
+    },
+    "tas.housing.grn.2": {
+      "text": "Zieloni twierdzą, że od początku sprzeciwiali się przeniesieniu mieszkań socjalnych poza bezpośrednią kontrolę rządu. Twierdzą też, że ustawa przywracająca Homes Tasmania pod kontrolę departamentu oznaczałaby powrót mieszkalnictwa publicznego i usług na rzecz osób bezdomnych do bezpośredniej odpowiedzialności rządu.",
+      "src_hash": "a8afdaf9ae1d"
+    },
+    "tas.housing.grn.3": {
+      "text": "Zieloni domagają się większej liczby mieszkań socjalnych i przystępnych cenowo, wspieranych odpowiednim finansowaniem. Twierdzą także, że chcą jasności co do tego, jak rząd będzie prowadził mieszkalnictwo publiczne po wejściu zmiany w życie.",
+      "src_hash": "dbae1c2d88f1"
+    },
+    "tas.housing.on.1": {
+      "text": "Nie znaleziono stanowiska tasmańskiej partii One Nation dotyczącego polityki stanowej: partia nie ma mandatu w parlamencie, a jej program nie został opublikowany w chwili rejestracji (26 sierpnia 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.transport.lib.1": {
+      "text": "Strategia tasmańskich liberałów „2030 Strong Plan” obiecuje 20 milionów dolarów na trzy nowe przystanki promowe na rzece Derwent w ciągu czterech lat, począwszy od Lindisfarne Bay, a następnie Wilkinsons Point i Sandy Bay. Liberałowie obiecali także obniżenie o połowę cen biletów promowych od 1 czerwca 2024 roku, a źródło podaje dodatkowe 20 milionów dolarów od rządu Australii.",
+      "src_hash": "a5898f5c63ba"
+    },
+    "tas.transport.lib.2": {
+      "text": "Transport publiczny na całej Tasmanii jest bezpłatny do lipca 2027 roku. Rząd stanowy przedłużył okres bezpłatnych przejazdów w budżecie stanu, na koszt 24 mln dolarów, po tym jak w marcu ogłosił trzy miesiące bezpłatnych przejazdów w odpowiedzi na wysokie ceny paliw.",
+      "src_hash": "ceb3cb837daa"
+    },
+    "tas.transport.lib.3": {
+      "text": "Minister transportu Kerry Vincent mówi, że rząd ustala, czy stać go na utrzymanie bezpłatnego transportu publicznego w nieskończoność. Rząd wstrzymał projekt nowego systemu biletowego, czyli umowę z firmą Cubic wartą 27,7 mln dolarów, na czas rozważania swoich opcji.",
+      "src_hash": "c6558752d847"
+    },
+    "tas.transport.lab.1": {
+      "text": "W odpowiedzi na budżet na 2026 rok Willie zaproponował przekształcenie TasPorts w \"dedykowany podmiot infrastruktury transportowej\", który przejąłby statki, nabrzeża i terminale TT-Line oraz jej szacowany dług w wysokości 1 mld dolarów. Partia Pracy chce też porozumienia o finansowaniu z budżetu federalnego (Commonwealth) dla połączenia przez cieśninę Bass.",
+      "src_hash": "0d23b59d83e3"
+    },
+    "tas.transport.grn.1": {
+      "text": "W przeczytanych źródłach nie znaleziono polityki transportowej Zielonych Tasmanii.",
+      "src_hash": "d0a9a9beed0d"
+    },
+    "tas.transport.on.1": {
+      "text": "Nie znaleziono stanowego programu One Nation dla Tasmanii: partia nie ma mandatu w parlamencie, a jej platforma nie została opublikowana w chwili rejestracji (26 sierpnia 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.budget.lib.1": {
+      "text": "Budżet na lata 2026-27 (21 maja 2026, minister finansów Eric Abetz) nie zawiera podwyżek podatków. Zakłada oszczędności w wysokości ok. 216 mln dolarów w 2026-27, rosnące do ponad 440 mln dolarów do końca prognoz na kolejne lata, nadwyżkę operacyjną netto „w ciągu zaledwie dwóch lat” oraz szczytowy poziom długu netto w 2028-29.",
+      "src_hash": "2f25d1762d24"
+    },
+    "tas.budget.lab.1": {
+      "text": "W przeczytanych źródłach nie znaleziono wyliczonego alternatywnego budżetu Partii Pracy w Tasmanii.",
+      "src_hash": "276e9e102923"
+    },
+    "tas.budget.grn.1": {
+      "text": "W przeczytanych źródłach nie znaleziono odpowiedzi Zielonych Tasmanii na budżet.",
+      "src_hash": "8ff3f417be11"
+    },
+    "tas.budget.on.1": {
+      "text": "Nie znaleziono stanowego programu partii No One Nation w Tasmanii: partia nie ma mandatu, a jej platforma nie została opublikowana w chwili rejestracji (26 sierpnia 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.services.lib.1": {
+      "text": "Program Liberałów Tasmanii 2030 Strong Plan przewiduje dodatkowe 188 mln dolarów w ciągu sześciu lat na School Building Blitz, z większymi modernizacjami w 15 szkołach. Przewidziano też 45 mln dolarów na nową szkołę wsparcia North-West Support School w Devonport oraz modernizację szkoły wsparcia Burnie North-West Support School.",
+      "src_hash": "4d9f19bc2dcc"
+    },
+    "tas.services.lib.2": {
+      "text": "Liberałowie proponują 3 mln dolarów na rozszerzenie strukturalnego nauczania czytania, w tym fonetyki, na klasy 3–6 w państwowych szkołach podstawowych do 2026 roku. Proponują także zatrudnienie 25 dodatkowych nauczycieli matematyki i nauk ścisłych w przeliczeniu na pełne etaty.",
+      "src_hash": "037dc48616ac"
+    },
+    "tas.services.lib.3": {
+      "text": "Zestawienia kampanijnych propozycji Liberałów obejmują pięć nowych klinik lekarzy rodzinnych stosujących model bulk-billing oraz 250 dodatkowych łóżek dzięki nowemu Northern Health Complex przy Launceston General Hospital. Analiza prasowa wskazuje, że Liberałowie dorównali obietnicy Labor dotyczącej państwowych klinik lekarzy rodzinnych, lecz zamiast tego przekażą dotacje prywatnym podmiotom ochrony zdrowia na rozszerzenie usług.",
+      "src_hash": "5ce610a7ba12"
+    },
+    "tas.services.lab.1": {
+      "text": "Zdrowie: w odpowiedzi z marca 2026 r. Willie obiecał „plan wzmocnienia systemu ochrony zdrowia”, bez żadnych liczb. Edukacja: 19 lutego 2026 r. Partia Pracy zaproponowała przedszkole pięć dni w tygodniu we wszystkich szkołach publicznych (obecnie 15 godzin tygodniowo), które – jak twierdzi – kosztowałoby około 15 mln dolarów bez wydatków inwestycyjnych, a także gwarantowane przedszkole dla trzylatków. Minister edukacji stwierdził, że planowi brakuje szczegółów i wyliczeń kosztów.",
+      "src_hash": "8f6aec7bbf82"
+    },
+    "tas.services.lab.2": {
+      "text": "Sprawiedliwość: Labor proponuje limit pięciu sztuk broni palnej dla myśliwych rekreacyjnych oraz dziesięciu dla producentów rolnych i strzelców sportowych (marzec 2026).",
+      "src_hash": "6d80f5d222cc"
+    },
+    "tas.services.grn.1": {
+      "text": "Zieloni twierdzą, że wielkie korporacje powinny „płacić uczciwy udział”, aby w pełni obsadzić system ochrony zdrowia i sfinansować profilaktykę zdrowotną (bez daty).",
+      "src_hash": "1445f271c22d"
+    },
+    "tas.services.grn.2": {
+      "text": "Projekt ustawy Zielonych o zakazie praktyk konwersyjnych został przyjęty przez House of Assembly 29 października 2026 r. i trafia do Legislative Council. Labor poparł go wszystkimi 10 głosami, a Liberałowie mieli w tej sprawie głosowanie zgodne z sumieniem.",
+      "src_hash": "7876d82b2a1a"
+    },
+    "tas.services.on.1": {
+      "text": "Przewodnicząca stanowej struktury Tasmańskiej One Nation, Lee Hanson, powiedziała, że zdrowie, koszty życia, energetyka, miejsca pracy, leśnictwo i broń palna znajdą się w programie politycznym partii. Nowa strona internetowa i polityki miały zostać ogłoszone „w najbliższych dniach”.",
+      "src_hash": "1ff88597f238"
+    },
+    "tas.services.on.2": {
+      "text": "Federalna One Nation obiecała wycofanie Australii z Światowej Organizacji Zdrowia oraz włączenie „podstawowych funkcji” Therapeutic Goods Administration do ministerstwa zdrowia. Partia zaproponowała też dodanie zdjęcia do kart Medicare, a na jej stronie internetowej podano, że rocznie traci się do 3 mld dolarów na fałszywe roszczenia i nadużycia w systemie Medicare.",
+      "src_hash": "e5c150268645"
+    },
+    "tas.other.lib.1": {
+      "text": "Premier Jeremy Rockliff powiedział, że posłowie tasmańskiej Partii Liberalnej będą mieli swobodę sumienia w głosowaniu nad projektem ustawy Zielonych o zakazie praktyk konwersyjnych, zgodnie z decyzją Parlamentarnej Partii Liberalnej. Stwierdził, że zgadza się z zakazem „jako zasadą ogólną”, ale że istnieją obawy, iż projekt idzie za daleko, i że rozważy poprawki.",
+      "src_hash": "cbec42238fff"
+    },
+    "tas.other.lib.2": {
+      "text": "Minister Felix Ellis powiedział, że zagłosuje „przeciw” projektowi ustawy Zielonych. Minister Gavin Pearce stwierdził, że w obecnym kształcie projektu nie będzie go popierał.",
+      "src_hash": "7deeb3d54e40"
+    },
+    "tas.other.lib.3": {
+      "text": "Rząd Tasmanii powoła ustawowy organ non-profit o szerokim mandacie do nadzoru i wspierania ekosystemu ubezpieczeń, a nie państwową firmę ubezpieczeniową. Rząd twierdzi, że spełnia to jego zobowiązanie, ponieważ obietnica dotyczyła \"sprawiedliwszych, tańszych ubezpieczeń\".",
+      "src_hash": "317201f92eeb"
+    },
+    "tas.other.lab.1": {
+      "text": "24 listopada 2026 roku rząd ogłosił, że koszt stadionu Macquarie Point wzrósł do 1,23 miliarda dolarów (cały zespół inwestycyjny 1,54 miliarda dolarów), czyli powyżej stanowego limitu 875 milionów dolarów. Labor głosował razem z rządem przeciwko wnioskowi Zielonych, by przestrzegać tego limitu, a Willie chce, aby rząd federalny dołożył więcej.",
+      "src_hash": "7ae7282e2133"
+    },
+    "tas.other.grn.1": {
+      "text": "Partia Zieloni Tasmanii zamierza wnieść projekt ustawy o praktykach konwersyjnych. Projekt definiuje praktykę konwersyjną jako działanie skierowane wobec osoby, z jej zgodą lub bez niej, które ma na celu zmianę, stłumienie lub wyeliminowanie orientacji seksualnej lub tożsamości płciowej.",
+      "src_hash": "64bff77b7059"
+    },
+    "tas.other.grn.2": {
+      "text": "Projekt ustawy dodałby praktyki konwersyjne skierowane wobec dziecka do definicji \"krzywdzenia dziecka\", z wyłączeniem działań, które są zgodne z prawem w chwili ich podjęcia. Obejmowałby on także działania częściowo prowadzone poza Tasmanią, jeżeli istnieje \"realny i istotny związek\" z tym stanem.",
+      "src_hash": "84c58fea2095"
+    },
+    "tas.other.on.1": {
+      "text": "Źródła nie podają tasmańskiej polityki stanowej w tej sprawie. Federalna partia One Nation proponuje ograniczenie migracji o 750 000 w ciągu trzech lat, przy ujemnej migracji netto zagranicznej w tym okresie. Potem wprowadziłaby pułap migracji netto zagranicznej na poziomie 130 000 rocznie.",
+      "src_hash": "f55e79fd256e"
+    },
+    "tas.other.on.2": {
+      "text": "Federalna partia One Nation proponuje zmniejszenie liczby miejsc dla studentów zagranicznych z 590 000 do 350 000 oraz obniżenie do zera wiz dla rodzin studentów na standardowych wizach i wykwalifikowanych migrantów. Proponuje też dożywotni zakaz wjazdu dla osób, które przekroczyły termin pobytu na wizie, oraz wstrzymanie migracji z państw oznaczonych jako „do not travel” ze względu na terroryzm lub inne skrajne zagrożenia bezpieczeństwa.",
+      "src_hash": "1e533fd19748"
+    },
+    "tas.polls.1": {
+      "text": "EMRS Omnibus (17–18 sierpnia 2026, 1000 wyborców): Liberałowie 26%, Labour 23%, One Nation 21%, Zieloni 16%, niezależni 14%. Preferowany premier: Rockliff 37, Willie 30.",
+      "src_hash": "565857632588"
+    },
+    "tas.polls.2": {
+      "text": "EMRS (11–13 maja 2026, 1000 wyborców): Liberałowie 25%, Labour 24%, One Nation 19%, Zieloni 14%, niezależni 16%. Był to pierwszy raz, gdy łączne poparcie dla Liberałów i Labour spadło poniżej 50% w serii badań EMRS. Preferowany premier: Rockliff 44, Willie 25.",
+      "src_hash": "ba146c988051"
+    },
+    "tas.polls.3": {
+      "text": "Mandaty w 35-osobowej Izbie Zgromadzenia: Liberałowie 14, Partia Pracy 10, niezależni 6, Zieloni 4, Shooters Fishers and Farmers 1, One Nation 0. Helen Burnet opuściła Zielonych, aby zasiadać jako niezależna, 2 stycznia 2026 roku.",
+      "src_hash": "6d285a7bbd37"
+    }
+  }
+}

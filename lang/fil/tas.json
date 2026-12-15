@@ -1,0 +1,234 @@
+{
+  "strings": {
+    "title": {
+      "text": "Halalan sa Tasmania 2029: Paghahambing ng mga Patakaran ng Partido",
+      "src_hash": "638ffe0bf9aa"
+    },
+    "sub": {
+      "text": "Liberal, Labor, Greens, One Nation. Ang ginawa o iminungkahi ng bawat partido mula nang halalan noong Hulyo 2025. Bawat punto ay may numerong pinagmulan; ang “hindi natagpuan” ay nangangahulugang hindi binanggit ng mga sanggunian na nabasa ang impormasyon. Huling na-update: 15 Dis 2026.",
+      "src_hash": "b66180181044"
+    },
+    "notice": {
+      "text": "Namumuno ang mga Liberal sa Tasmania bilang minorya mula nang halalan noong 19 Hulyo 2025, sa ilalim ni Premier Jeremy Rockliff. Ang kanilang mga entry ay mga desisyon ng pamahalaan at mga hakbang sa Budget; ang mga entry ng ibang partido ay mga panukala at maaaring magbago bago ang susunod na halalan, na maaaring itakda nang mas maaga. Hindi saklaw ang mga independent at ang Shooters Fishers and Farmers (1 puwesto). Walang puwesto ang One Nation at wala pa itong nailathalang plataporma para sa Tasmania, kaya halos walang laman ang kanilang hanay.",
+      "src_hash": "703adb4b79ab"
+    },
+    "cdLabel": {
+      "text": "Bilang pababa hanggang sa tinatayang huling araw ng botohan, Sabado 15 Setyembre 2029 (8:00 ng umaga AEST, ipinapalagay na petsa). Maaaring itakda nang mas maaga ang halalan.",
+      "src_hash": "b97d4933370d"
+    },
+    "termLine": {
+      "text": "Termino: 19 Hulyo 2025 hanggang humigit-kumulang 15 Setyembre 2029 (pagtantiya). {p}% na ang lumipas.",
+      "src_hash": "306f759d3a72"
+    },
+    "polled": {
+      "text": "Dumating o lumampas na ang tinatayang petsa. Tingnan ang Tasmanian Electoral Commission para sa mga resulta.",
+      "src_hash": "3723c7b62e2e"
+    },
+    "noteB": {
+      "text": "Ang mga entry ng Liberals ay galing sa 2026-27 Budget Speech; tumanggi ang sariling mga pahina ng Gobyerno sa awtomatikong access. Ang mga pahayag tungkol sa gastos o epekto ay ipinapakita bilang pahayag ng partidong iyon. Walang petsa ang pahina ng patakaran ng Greens. Ang bilang ng upuan ay galing sa mga buod ng Wikipedia at hindi sinuri laban sa talaan ng Parliament.",
+      "src_hash": "12d2844d1b33"
+    },
+    "pn_lab": {
+      "text": "Tasmanian Labor",
+      "src_hash": "f19277952c82"
+    },
+    "pn_lib": {
+      "text": "Tasmanian Liberals",
+      "src_hash": "f2c4b506d272"
+    },
+    "pn_grn": {
+      "text": "Tasmanian Greens",
+      "src_hash": "2b4052b5012d"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (Tasmania)",
+      "src_hash": "5cdbe1ba8c86"
+    },
+    "pd_lab": {
+      "text": "Oposisyon. Lider si Josh Willie (mula 20 Agosto 2025)",
+      "src_hash": "81e748174e4c"
+    },
+    "pd_lib": {
+      "text": "Nasa minoryang pamahalaan. Premier Jeremy Rockliff",
+      "src_hash": "5af78ecbf9e0"
+    },
+    "pd_grn": {
+      "text": "Pinuno si Rosalie Woodruff; pangalawang pinuno si Vica Bayley",
+      "src_hash": "20789f569ba4"
+    },
+    "pd_on": {
+      "text": "Walang puwesto. Nakarehistro para tumakbo sa mga halalan sa Tasmania sa Agosto 2026",
+      "src_hash": "a1309d80d06e"
+    },
+    "ctx": {
+      "text": "Ginanap ang huling halalan sa Tasmania noong 19 Hulyo 2025{1}. Ang House of Assembly ay nagpapatuloy nang apat na taon matapos ang pagbabalik ng mga writ, na naganap noong 5 Agosto 2025, at maaaring tawagin nang mas maaga ang halalan. Ang petsang binibilang pababa na 15 Setyembre 2029 ay tinatayang malapit sa pinakahuling araw ng botohan, hindi isang inihayag na petsa{2}.",
+      "src_hash": "f485d384de8a"
+    }
+  },
+  "bullets": {
+    "tas.energy.lib.1": {
+      "text": "Naglalaan ang Badyet 2026-27 (21 Mayo 2026) ng humigit-kumulang $1.5 bilyon bilang equity contributions sa mga government business para sa imprastrakturang pang-enerhiya, transportasyon, pantalan, riles, irigasyon at mga pasilidad pampamayanan, at binabanggit ng talumpati ang Marinus Link bilang enabling infrastructure.",
+      "src_hash": "4ddc2d3a46b6"
+    },
+    "tas.energy.lab.1": {
+      "text": "Walang natagpuang patakaran sa enerhiya ng Tasmanian Labor sa mga sanggunaing nabasa.",
+      "src_hash": "44ee1500185a"
+    },
+    "tas.energy.grn.1": {
+      "text": "Walang natagpuang patakaran sa enerhiya ng Tasmanian Greens sa mga sanggunaing nabasa.",
+      "src_hash": "aef04288832a"
+    },
+    "tas.energy.on.1": {
+      "text": "Walang natagpuang patakaran ng estado ng One Nation Tasmania: walang upuan ang partido, at hindi pa nailalathala ang plataporma nito nang irehistro ito (26 Agosto 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.housing.lib.1": {
+      "text": "Ang plataporma ng Tasmanian Liberals para sa kampanya nila noong 2024 ay naglilista ng \"10,000 Social and Affordable Homes for Tasmanians\", isang 5% short stay levy, at pag-alis ng stamp duty para sa mga unang bibili ng bahay. Kasama rin dito ang \"Strong Plan for Tasmanian Renters\", pagbabawas ng land tax, at pagpapalaki ng suplay ng pabahay.",
+      "src_hash": "6e9f7ccb9aae"
+    },
+    "tas.housing.lib.2": {
+      "text": "Ayon sa ulat ng Homes Tasmania, 1,923 na social home ang naitayo mula Oktubre 2020, at 836 mula sa target na 2,000 na bahay para sa kalagitnaan ng 2023 hanggang kalagitnaan ng 2027, na may 1,554 pang nasa pipeline. Ang target ng pamahalaan noong 2022 ay 10,000 na social at affordable na bahay pagsapit ng 2032, at pumasa sa parlamento ang isang panukalang batas tungkol sa modular home finance guarantee na sinuportahan ng Labor, Greens, at mga independent.",
+      "src_hash": "b68d4f1e7085"
+    },
+    "tas.housing.lab.1": {
+      "text": "Sa tugon noong Marso 2026 sa State of the State, nangako ang Opposition Leader na si Josh Willie ng plano para magtayo ng mas maraming bahay, ngunit walang target o gastos na binanggit.",
+      "src_hash": "8276bd225557"
+    },
+    "tas.housing.grn.1": {
+      "text": "Sinabi ng tagapagsalita ng Greens sa pabahay na si Vica Bayley na \"dismally failing\" ang pamahalaang Rockliff sa pagtatayo ng sapat na bahay at hindi sapat ang pamumuhunan nito sa pampubliko at social na pabahay. Iniuugnay niya ito sa pokus ng pamahalaan sa stadium ng Macquarie Point.",
+      "src_hash": "5e188af7f5c1"
+    },
+    "tas.housing.grn.2": {
+      "text": "Sinasabi ng Greens na mula pa sa simula ay tutol sila sa paglipat ng social housing palabas ng direktang kontrol ng pamahalaan. Ayon sa kanila, ang panukalang batas na ibalik ang Homes Tasmania sa kontrol ng departamento ay magbabalik sa direktang responsibilidad ng pamahalaan ang pampublikong pabahay at mga serbisyo para sa kawalan ng tirahan.",
+      "src_hash": "a8afdaf9ae1d"
+    },
+    "tas.housing.grn.3": {
+      "text": "Nananawagan ang Greens ng mas maraming social at abot-kayang pabahay na sinusuportahan ng sapat na pondo. Sinasabi rin nila na nais nilang malinaw na malaman kung paano papatakbuhin ng pamahalaan ang pampublikong pabahay kapag naipatupad na ang pagbabago.",
+      "src_hash": "dbae1c2d88f1"
+    },
+    "tas.housing.on.1": {
+      "text": "Walang nakitang patakaran ng estado para sa One Nation Tasmania: wala itong puwesto sa parlamento, at hindi pa nailathala ang plataporma nito nang ito ay irehistro (26 Agosto 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.transport.lib.1": {
+      "text": "Nangangako ang 2030 Strong Plan ng Tasmanian Liberals ng $20 milyon para sa tatlong bagong terminal ng ferry sa Derwent sa loob ng apat na taon, na uunahin sa Lindisfarne Bay, susundan ng Wilkinsons Point at Sandy Bay. Nangako rin ang Liberals na babawasan sa kalahati ang pamasahe sa ferry simula 1 Hunyo 2024, at nakasaad sa pinagmulan ang karagdagang $20 milyon mula sa Pamahalaang Australia.",
+      "src_hash": "a5898f5c63ba"
+    },
+    "tas.transport.lib.2": {
+      "text": "Libre ang pampublikong transportasyon sa buong Tasmania hanggang Hulyo 2027. Pinalawig ng pamahalaan ng estado ang libreng panahon sa badyet ng estado sa halagang $24 milyon, matapos nitong ianunsyo noong Marso ang tatlong buwang libreng biyahe bilang tugon sa mataas na presyo ng gasolina.",
+      "src_hash": "ceb3cb837daa"
+    },
+    "tas.transport.lib.3": {
+      "text": "Sinabi ng Ministro ng Transportasyon na si Kerry Vincent na pinag-aaralan ng pamahalaan kung kaya nitong panatilihing libre ang pampublikong transportasyon nang walang takdang panahon. Inilagay ng pamahalaan sa pansamantalang pagtigil ang proyekto ng bagong sistema ng ticketing, isang kontrata sa Cubic na nagkakahalaga ng $27.7 milyon, habang pinag-iisipan nito ang mga opsyon nito.",
+      "src_hash": "c6558752d847"
+    },
+    "tas.transport.lab.1": {
+      "text": "Sa tugon sa Badyet 2026, iminungkahi ni Willie na gawing \"nakalaang entidad ng imprastrakturang pang-transportasyon\" ang TasPorts na magmamay-ari ng mga barko, pantalan at terminal ng TT-Line at tatanggapin ang tinatayang utang nitong $1 bilyon. Nais din ng Labor ng kasunduan sa pondo mula sa Commonwealth para sa serbisyo sa Bass Strait.",
+      "src_hash": "0d23b59d83e3"
+    },
+    "tas.transport.grn.1": {
+      "text": "Walang nakitang patakaran ng Tasmanian Greens tungkol sa transportasyon sa mga sanggunian na binasa.",
+      "src_hash": "d0a9a9beed0d"
+    },
+    "tas.transport.on.1": {
+      "text": "Walang natagpuang patakaran ng estado ang No One Nation Tasmania: walang upuan ang partido, at hindi pa nailalathala ang plataporma nito nang ito ay nirehistro (26 Agosto 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.budget.lib.1": {
+      "text": "Walang buwis na itinaas sa Badyet 2026-27 (21 Mayo 2026, Treasurer na si Eric Abetz). Layon nitong makatipid ng humigit-kumulang $216 milyon sa 2026-27, na lalago sa higit sa $440 milyon pagsapit ng dulo ng mga forward estimates, isang netong surplus sa operasyon \"sa loob lamang ng dalawang taon\", at pinakamataas na netong utang sa 2028-29.",
+      "src_hash": "2f25d1762d24"
+    },
+    "tas.budget.lab.1": {
+      "text": "Walang natagpuang alternatibong badyet na may pagtataya sa gastos mula sa Tasmanian Labor sa mga sanggunian na binasa.",
+      "src_hash": "276e9e102923"
+    },
+    "tas.budget.grn.1": {
+      "text": "Walang natagpuang tugon ng Tasmanian Greens sa Badyet sa mga sanggunian na binasa.",
+      "src_hash": "8ff3f417be11"
+    },
+    "tas.budget.on.1": {
+      "text": "Walang nakitang patakaran ng One Nation Tasmania sa antas ng estado: wala itong puwesto, at hindi pa nailathala ang plataporma nito nang irehistro ito (26 Agosto 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.services.lib.1": {
+      "text": "Ang 2030 Strong Plan ng Tasmanian Liberals ay naglalaan ng karagdagang $188 milyon sa loob ng anim na taon para sa School Building Blitz, na may malalaking pagsasaayos sa 15 paaralan. Naglalaan din ito ng $45 milyon para sa bagong North-West Support School sa Devonport at pagsasaayos ng Burnie North-West Support School.",
+      "src_hash": "4d9f19bc2dcc"
+    },
+    "tas.services.lib.2": {
+      "text": "Iminumungkahi ng Liberals ang $3 milyon para palawigin ang structured literacy, kabilang ang phonics, hanggang Years 3 hanggang 6 sa mga pampublikong paaralang elementarya ng pamahalaan pagsapit ng 2026. Iminumungkahi rin nilang kumuha ng 25 dagdag na full-time-equivalent na guro sa matematika at agham.",
+      "src_hash": "037dc48616ac"
+    },
+    "tas.services.lib.3": {
+      "text": "Kabilang sa mga listahan ng patakaran ng kampanya ng Liberal ang limang bagong klinika ng GP na may bulk-billing at 250 dagdag na kama sa pamamagitan ng bagong Northern Health Complex sa Launceston General Hospital. Ayon sa isang pagsusuri ng balita, itinugma ng Liberals ang pangako ng Labor para sa mga klinika ng GP na pag-aari ng estado, ngunit sa halip ay magbibigay ng grant sa mga pribadong operator ng kalusugan upang palawakin ang serbisyo.",
+      "src_hash": "5ce610a7ba12"
+    },
+    "tas.services.lab.1": {
+      "text": "Kalusugan: Sa tugon noong Marso 2026, nangako si Willie ng \"isang plano para palakasin ang sistemang pangkalusugan\" nang walang anumang bilang. Edukasyon: Noong 19 Pebrero 2026, iminungkahi ng Labor ang limang-araw na kindergarten sa lahat ng pampublikong paaralan (kasalukuyang 15 oras kada linggo), na ayon sa kanila ay nagkakahalaga ng humigit-kumulang $15 milyon hindi kasama ang mga gawaing kapital, kasama ang garantisadong preschool para sa mga batang tatlong taong gulang. Sinabi ng Ministro ng Edukasyon na kulang ang plano sa detalye at sa pagtatantiya ng gastos.",
+      "src_hash": "8f6aec7bbf82"
+    },
+    "tas.services.lab.2": {
+      "text": "Hustisya: Iminumungkahi ng Labor ang limitasyon na limang baril para sa mga mangangasong pampalipas-oras at sampu para sa mga pangunahing prodyuser at sports shooter (Marso 2026).",
+      "src_hash": "6d80f5d222cc"
+    },
+    "tas.services.grn.1": {
+      "text": "Sinasabi ng Greens na dapat \"magbayad ng patas nilang bahagi\" ang malalaking korporasyon upang ganap na mapunan ng tauhan ang sistemang pangkalusugan at pondohan ang pang-iwas na pangangalagang pangkalusugan (walang petsa).",
+      "src_hash": "1445f271c22d"
+    },
+    "tas.services.grn.2": {
+      "text": "Ipinasa ng House of Assembly noong 29 Oktubre 2026 ang panukalang batas ng Greens na nagbabawal sa conversion practices, at ipinadala ito sa Legislative Council. Sinuportahan ito ng Labor gamit ang lahat ng 10 boto nito, at ang mga Liberal ay nagkaroon ng conscience vote.",
+      "src_hash": "7876d82b2a1a"
+    },
+    "tas.services.on.1": {
+      "text": "Sinabi ng state president ng Tasmanian One Nation na si Lee Hanson na sasaklawin ng plataporma ng patakaran ng partido ang kalusugan, gastos ng pamumuhay, enerhiya, trabaho, forestry at mga baril. Inaasahang iaanunsyo ang bagong website at mga patakaran \"sa mga susunod na araw\".",
+      "src_hash": "1ff88597f238"
+    },
+    "tas.services.on.2": {
+      "text": "Ipinangako ng pederal na One Nation na aalisin ang Australia sa World Health Organization at ililipat ang \"essential functions\" ng Therapeutic Goods Administration sa departamento ng kalusugan. Iminungkahi rin nitong lagyan ng photo ID ang mga Medicare card, at sinasabi sa website nito na hanggang $3bn ang nawawala taun-taon dahil sa mapandayang claim at maling paggamit ng Medicare.",
+      "src_hash": "e5c150268645"
+    },
+    "tas.other.lib.1": {
+      "text": "Sinabi ni Premier Jeremy Rockliff na bibigyan ng conscience vote ang mga MP ng Tasmanian Liberal sa panukalang batas ng Greens na magbabawal sa conversion practices, alinsunod sa desisyon ng Parliamentary Liberal Party. Sinabi niyang sumasang-ayon siya sa pagbabawal \"as a general principle\" ngunit may mga alalahanin na lampas sa nararapat ang panukalang batas, at pag-iisipan niya ang mga susog.",
+      "src_hash": "cbec42238fff"
+    },
+    "tas.other.lib.2": {
+      "text": "Sinabi ni Minister Felix Ellis na \"voting no\" siya sa panukalang batas ng Greens. Sinabi ni Minister Gavin Pearce na sa kasalukuyang anyo ng panukalang batas, hindi niya ito susuportahan.",
+      "src_hash": "7deeb3d54e40"
+    },
+    "tas.other.lib.3": {
+      "text": "Magtatatag ang pamahalaan ng Tasmania ng isang hindi-pangkalakal (not-for-profit) na awtoridad na itinakda ng batas, na may malawak na mandato na mangasiwa at suportahan ang ekosistema ng seguro, sa halip na isang kompanya ng seguro na pag-aari ng estado. Sinasabi ng pamahalaan na natutupad nito ang pangako nito, dahil ang pangako ay para sa \"mas makatarungan at mas murang seguro\".",
+      "src_hash": "317201f92eeb"
+    },
+    "tas.other.lab.1": {
+      "text": "Noong 24 Nobyembre 2026, inanunsyo ng Pamahalaan na tumaas sa $1.23 bilyon ang gastos ng istadyum sa Macquarie Point (precinct na $1.54 bilyon), lampas sa $875 milyon na limitasyon ng estado. Bumoto ang Labor kasama ng Pamahalaan laban sa mosyon ng Greens na igalang ang limitasyong iyon, at nais ni Willie na magbayad pa ang pederal na pamahalaan.",
+      "src_hash": "7ae7282e2133"
+    },
+    "tas.other.grn.1": {
+      "text": "Nagsisikap ang Tasmanian Greens na maipakilala ang isang panukalang batas laban sa conversion practices. Ayon sa isang burador, ang conversion practice ay gawaing nakatuon sa isang tao, may o walang pahintulot niya, na naglalayong baguhin, supilin o burahin ang sekswal na oryentasyon o pagkakakilanlang pangkasarian.",
+      "src_hash": "64bff77b7059"
+    },
+    "tas.other.grn.2": {
+      "text": "Idaragdag ng burador ng panukalang batas ang conversion practices na nakatuon sa bata sa kahulugan ng 'child abuse', hindi kasama ang mga gawaing legal noong isinagawa ang mga ito. Ilalapat din ito sa mga gawaing bahagyang nagaganap sa labas ng Tasmania kung mayroong \"tunay at malaking ugnayan\" sa estado.",
+      "src_hash": "84c58fea2095"
+    },
+    "tas.other.on.1": {
+      "text": "Walang ibinigay na patakaran ng estado ng Tasmania tungkol sa paksang ito sa mga sanggunian. Iminumungkahi ng federal na One Nation na bawasan ng 750,000 ang migrasyon sa loob ng tatlong taon, na ang netong overseas migration ay negatibo sa panahong iyon. Pagkatapos nito, magtatakda ito ng netong overseas migration na limitasyon na 130,000 kada taon.",
+      "src_hash": "f55e79fd256e"
+    },
+    "tas.other.on.2": {
+      "text": "Iminumungkahi ng federal na One Nation na bawasan ang mga pwesto para sa international student mula 590,000 patungong 350,000, at gawing zero ang mga visa para sa pamilya ng mga estudyanteng may karaniwang visa at ng mga skilled migrant. Iminumungkahi rin nito ang habambuhay na pagbabawal sa mga lumalampas sa visa at ang pansamantalang pagtigil ng migrasyon mula sa mga bansang may markang \"do not travel\" dahil sa terorismo o iba pang matinding panganib sa seguridad.",
+      "src_hash": "1e533fd19748"
+    },
+    "tas.polls.1": {
+      "text": "EMRS Omnibus (17 hanggang 18 Agosto 2026, 1,000 botante): Liberal 26%, Labor 23%, One Nation 21%, Greens 16%, independents 14%. Gusto ng premier: Rockliff 37, Willie 30.",
+      "src_hash": "565857632588"
+    },
+    "tas.polls.2": {
+      "text": "EMRS (11 hanggang 13 Mayo 2026, 1,000 botante): Liberal 25%, Labor 24%, One Nation 19%, Greens 14%, independents 16%. Ito ang unang pagkakataon sa serye ng EMRS na ang pinagsamang boto ng Liberal at Labor ay bumaba sa ilalim ng 50%. Gusto ng premier: Rockliff 44, Willie 25.",
+      "src_hash": "ba146c988051"
+    },
+    "tas.polls.3": {
+      "text": "Mga upuan sa 35-upuang House of Assembly: Liberal 14, Labor 10, mga independent 6, Greens 4, Shooters Fishers and Farmers 1, One Nation 0. Umalis si Helen Burnet sa Greens at naupo bilang independent noong 2 Enero 2026.",
+      "src_hash": "6d285a7bbd37"
+    }
+  }
+}

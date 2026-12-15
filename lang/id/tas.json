@@ -1,0 +1,234 @@
+{
+  "strings": {
+    "title": {
+      "text": "Pemilihan Tasmania 2029: Perbandingan Kebijakan Partai",
+      "src_hash": "638ffe0bf9aa"
+    },
+    "sub": {
+      "text": "Liberal, Labor, Greens, One Nation. Apa yang telah dilakukan atau diusulkan masing-masing partai sejak pemilihan Juli 2025. Setiap poin memuat sumber bernomor; \"not found\" berarti sumber yang dibaca tidak menyebutkannya. Terakhir diperbarui 15 Des 2026.",
+      "src_hash": "b66180181044"
+    },
+    "notice": {
+      "text": "Partai Liberal memerintah Tasmania secara minoritas sejak pemilihan 19 Juli 2025, di bawah Premier Jeremy Rockliff. Entri mereka adalah keputusan pemerintah dan langkah-langkah Anggaran; entri partai lain adalah usulan dan dapat berubah sebelum pemilihan berikutnya, yang dapat dipanggil lebih awal. Calon independen dan Shooters Fishers and Farmers (1 kursi) tidak dicakup. One Nation tidak memegang kursi dan belum menerbitkan platform Tasmania, sehingga kolomnya sebagian besar kosong.",
+      "src_hash": "703adb4b79ab"
+    },
+    "cdLabel": {
+      "text": "Hitung mundur menuju perkiraan hari pemungutan suara terakhir, Sabtu 15 September 2029 (pukul 08.00 AEST, tanggal yang diasumsikan). Pemilihan dapat dipanggil lebih awal.",
+      "src_hash": "b97d4933370d"
+    },
+    "termLine": {
+      "text": "Masa jabatan: 19 Juli 2025 hingga sekitar 15 September 2029 (perkiraan). {p}% telah berlalu.",
+      "src_hash": "306f759d3a72"
+    },
+    "polled": {
+      "text": "Tanggal perkiraan sudah tiba atau terlewat. Periksa Komisi Pemilihan Umum Tasmania untuk hasilnya.",
+      "src_hash": "3723c7b62e2e"
+    },
+    "noteB": {
+      "text": "Entri Partai Liberal berasal dari Pidato Anggaran 2026-27; halaman resmi Pemerintah menolak akses otomatis. Pernyataan mengenai biaya atau dampak ditampilkan sebagai klaim partai tersebut. Halaman kebijakan Partai Hijau tidak bertanggal. Jumlah kursi berasal dari ringkasan Wikipedia dan tidak diperiksa terhadap daftar anggota Parlemen.",
+      "src_hash": "12d2844d1b33"
+    },
+    "pn_lab": {
+      "text": "Partai Buruh Tasmania",
+      "src_hash": "f19277952c82"
+    },
+    "pn_lib": {
+      "text": "Tasmanian Liberals",
+      "src_hash": "f2c4b506d272"
+    },
+    "pn_grn": {
+      "text": "Tasmanian Greens",
+      "src_hash": "2b4052b5012d"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (Tasmania)",
+      "src_hash": "5cdbe1ba8c86"
+    },
+    "pd_lab": {
+      "text": "Oposisi. Pemimpin Josh Willie (sejak 20 Agustus 2025)",
+      "src_hash": "81e748174e4c"
+    },
+    "pd_lib": {
+      "text": "Dalam pemerintahan minoritas. Premier Jeremy Rockliff",
+      "src_hash": "5af78ecbf9e0"
+    },
+    "pd_grn": {
+      "text": "Pemimpin Rosalie Woodruff; wakil pemimpin Vica Bayley",
+      "src_hash": "20789f569ba4"
+    },
+    "pd_on": {
+      "text": "Tidak memiliki kursi. Terdaftar untuk ikut pemilu Tasmania pada Agustus 2026",
+      "src_hash": "a1309d80d06e"
+    },
+    "ctx": {
+      "text": "Pemilu Tasmania terakhir diselenggarakan pada 19 Juli 2025{1}. House of Assembly tetap berjalan selama empat tahun setelah pengembalian writs, yang terjadi pada 5 Agustus 2025, dan pemilu dapat diselenggarakan lebih awal. Tanggal hitung mundur 15 September 2029 adalah perkiraan hari pemungutan suara paling akhir, bukan tanggal yang diumumkan{2}.",
+      "src_hash": "f485d384de8a"
+    }
+  },
+  "bullets": {
+    "tas.energy.lib.1": {
+      "text": "Anggaran 2026-27 (21 Mei 2026) menyediakan sekitar $1,5 miliar sebagai kontribusi ekuitas untuk usaha milik pemerintah guna membangun infrastruktur di sektor energi, transportasi, pelabuhan, kereta api, irigasi, dan fasilitas komunitas. Pidato anggaran tersebut menyebut Marinus Link sebagai infrastruktur pendukung.",
+      "src_hash": "4ddc2d3a46b6"
+    },
+    "tas.energy.lab.1": {
+      "text": "Tidak ditemukan kebijakan energi Partai Buruh Tasmania dalam sumber yang dibaca.",
+      "src_hash": "44ee1500185a"
+    },
+    "tas.energy.grn.1": {
+      "text": "Tidak ditemukan kebijakan energi Partai Hijau Tasmania dalam sumber yang dibaca.",
+      "src_hash": "aef04288832a"
+    },
+    "tas.energy.on.1": {
+      "text": "Tidak ditemukan kebijakan negara bagian One Nation Tasmania: partai ini tidak memiliki kursi, dan platformnya belum dipublikasikan saat didaftarkan (26 Agustus 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.housing.lib.1": {
+      "text": "Platform kampanye Partai Liberal Tasmania tahun 2024 mencantumkan \"10.000 Rumah Sosial dan Terjangkau untuk Warga Tasmania\", pungutan 5% untuk penginapan jangka pendek, dan penghapusan bea balik nama (stamp duty) bagi pembeli rumah pertama. Platform itu juga mencantumkan \"Rencana Kuat untuk Penyewa Tasmania\", keringanan pajak tanah, serta peningkatan pasokan perumahan.",
+      "src_hash": "6e9f7ccb9aae"
+    },
+    "tas.housing.lib.2": {
+      "text": "Laporan Homes Tasmania menunjukkan 1.923 rumah sosial telah dibangun sejak Oktober 2020, dan 836 dari target 2.000 rumah untuk pertengahan 2023 hingga pertengahan 2027, dengan 1.554 dalam tahap pipeline. Target pemerintah tahun 2022 adalah 10.000 rumah sosial dan terjangkau pada tahun 2032, dan sebuah rancangan undang-undang jaminan pembiayaan rumah modular disahkan parlemen dengan dukungan Partai Buruh, Partai Hijau, dan anggota independen.",
+      "src_hash": "b68d4f1e7085"
+    },
+    "tas.housing.lab.1": {
+      "text": "Dalam tanggapan State of the State Maret 2026, Pemimpin Oposisi Josh Willie menjanjikan rencana untuk membangun lebih banyak rumah, tanpa target atau biaya.",
+      "src_hash": "8276bd225557"
+    },
+    "tas.housing.grn.1": {
+      "text": "Juru bicara perumahan Partai Hijau, Vica Bayley, mengatakan pemerintahan Rockliff \"gagal total\" dalam membangun cukup rumah dan tidak berinvestasi memadai dalam perumahan publik dan sosial. Ia mengaitkan hal ini dengan fokus pemerintah pada stadion Macquarie Point.",
+      "src_hash": "5e188af7f5c1"
+    },
+    "tas.housing.grn.2": {
+      "text": "Partai Hijau mengatakan mereka sejak awal menentang pemindahan perumahan sosial ke luar kendali langsung pemerintah. Mereka mengatakan rancangan undang-undang untuk mengembalikan Homes Tasmania ke bawah kendali departemen akan mengembalikan layanan perumahan publik dan tunawisma ke tanggung jawab langsung pemerintah.",
+      "src_hash": "a8afdaf9ae1d"
+    },
+    "tas.housing.grn.3": {
+      "text": "Partai Hijau menyerukan lebih banyak perumahan sosial dan terjangkau yang didukung pendanaan yang memadai. Mereka juga mengatakan ingin kejelasan tentang bagaimana pemerintah akan mengelola perumahan publik setelah perubahan itu berlaku.",
+      "src_hash": "dbae1c2d88f1"
+    },
+    "tas.housing.on.1": {
+      "text": "Tidak ditemukan kebijakan negara bagian untuk One Nation Tasmania: partai ini tidak memiliki kursi, dan platformnya belum dipublikasikan saat didaftarkan (26 Agustus 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.transport.lib.1": {
+      "text": "Rencana 2030 Strong Partai Liberal Tasmania menjanjikan $20 juta untuk tiga terminal feri Derwent baru selama empat tahun, dimulai dari Lindisfarne Bay, kemudian Wilkinsons Point dan Sandy Bay. Partai Liberal juga menjanjikan pemangkasan separuh tarif feri mulai 1 Juni 2024, dan sumber tersebut mencantumkan tambahan $20 juta dari Pemerintah Australia.",
+      "src_hash": "a5898f5c63ba"
+    },
+    "tas.transport.lib.2": {
+      "text": "Transportasi umum di seluruh Tasmania gratis hingga Juli 2027. Pemerintah negara bagian memperpanjang periode gratis tersebut dalam anggaran negara bagian dengan biaya $24 juta, setelah mengumumkan tiga bulan perjalanan gratis pada Maret sebagai respons terhadap harga bahan bakar yang tinggi.",
+      "src_hash": "ceb3cb837daa"
+    },
+    "tas.transport.lib.3": {
+      "text": "Menteri Transportasi Kerry Vincent mengatakan pemerintah sedang menghitung apakah mampu membiayai transportasi umum gratis tanpa batas waktu. Pemerintah telah menghentikan sementara proyek sistem tiket baru, kontrak dengan Cubic senilai $27,7 juta, selama mempertimbangkan pilihan-pilihannya.",
+      "src_hash": "c6558752d847"
+    },
+    "tas.transport.lab.1": {
+      "text": "Dalam tanggapan Anggaran 2026, Willie mengusulkan agar TasPorts diubah menjadi \"entitas infrastruktur transportasi khusus\" yang akan memiliki kapal, dermaga, dan terminal milik TT-Line serta menanggung utangnya yang diperkirakan $1 miliar. Partai Buruh juga menginginkan perjanjian pendanaan Persemakmuran untuk layanan Selat Bass.",
+      "src_hash": "0d23b59d83e3"
+    },
+    "tas.transport.grn.1": {
+      "text": "Tidak ditemukan kebijakan transportasi Partai Hijau Tasmania dalam sumber yang dibaca.",
+      "src_hash": "d0a9a9beed0d"
+    },
+    "tas.transport.on.1": {
+      "text": "Tidak ditemukan kebijakan negara bagian Tasmania dari One Nation: partai ini tidak memiliki kursi, dan platformnya belum dipublikasikan ketika didaftarkan (26 Agustus 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.budget.lib.1": {
+      "text": "Anggaran 2026-27 (21 Mei 2026, Bendahara Eric Abetz) tidak memuat kenaikan pajak. Anggaran ini menargetkan efisiensi sekitar $216 juta pada 2026-27, meningkat menjadi lebih dari $440 juta pada akhir perkiraan ke depan, surplus operasional bersih \"hanya dalam dua tahun\", dan puncak utang bersih pada 2028-29.",
+      "src_hash": "2f25d1762d24"
+    },
+    "tas.budget.lab.1": {
+      "text": "Tidak ditemukan alternatif anggaran berbiaya dari Partai Buruh Tasmania dalam sumber yang dibaca.",
+      "src_hash": "276e9e102923"
+    },
+    "tas.budget.grn.1": {
+      "text": "Tidak ditemukan tanggapan anggaran dari Partai Hijau Tasmania dalam sumber yang dibaca.",
+      "src_hash": "8ff3f417be11"
+    },
+    "tas.budget.on.1": {
+      "text": "Tidak ditemukan kebijakan negara bagian Tasmania dari One Nation: partai ini tidak memiliki kursi, dan platformnya belum dipublikasikan ketika didaftarkan (26 Agustus 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.services.lib.1": {
+      "text": "Rencana 2030 Strong dari Liberal Tasmania menjanjikan tambahan $188 juta selama enam tahun untuk School Building Blitz, dengan peningkatan besar di 15 sekolah. Rencana ini juga menjanjikan $45 juta untuk Sekolah Pendukung North-West baru di Devonport dan peningkatan Sekolah Pendukung North-West Burnie.",
+      "src_hash": "4d9f19bc2dcc"
+    },
+    "tas.services.lib.2": {
+      "text": "Partai Liberal mengusulkan $3 juta untuk memperluas pengajaran literasi terstruktur, termasuk fonik, ke Kelas 3 hingga Kelas 6 di sekolah dasar negeri pada tahun 2026. Mereka juga mengusulkan perekrutan 25 guru matematika dan sains tambahan setara penuh waktu.",
+      "src_hash": "037dc48616ac"
+    },
+    "tas.services.lib.3": {
+      "text": "Daftar kebijakan kampanye Liberal mencakup lima klinik dokter umum bulk-billing baru dan 250 tempat tidur tambahan melalui Kompleks Kesehatan Utara yang baru di Launceston General Hospital. Sebuah analisis berita menyatakan bahwa Liberal menyamai janji Buruh untuk klinik dokter umum milik negara, tetapi sebagai gantinya akan memberikan hibah kepada operator kesehatan swasta untuk memperluas layanan.",
+      "src_hash": "5ce610a7ba12"
+    },
+    "tas.services.lab.1": {
+      "text": "Kesehatan: dalam balasan Maret 2026, Willie berjanji akan \"sebuah rencana untuk memperkuat sistem kesehatan\", tanpa angka. Pendidikan: pada 19 Februari 2026, Labor mengusulkan taman kanak-kanak lima hari seminggu di semua sekolah negeri (saat ini 15 jam seminggu), yang menurut mereka biayanya sekitar $15 juta di luar pekerjaan modal, ditambah prasekolah yang dijamin untuk anak berusia tiga tahun. Menteri Pendidikan mengatakan rencana itu kurang rinci dan tidak disertai perhitungan biaya.",
+      "src_hash": "8f6aec7bbf82"
+    },
+    "tas.services.lab.2": {
+      "text": "Hukum dan keamanan: Labor mengusulkan batas lima senjata api untuk pemburu rekreasional dan sepuluh untuk produsen primer dan penembak olahraga (Maret 2026).",
+      "src_hash": "6d80f5d222cc"
+    },
+    "tas.services.grn.1": {
+      "text": "Partai Greens mengatakan perusahaan besar harus \"membayar bagian yang adil\" untuk sepenuhnya mengisi staf sistem kesehatan dan mendanai layanan kesehatan preventif (tanpa tanggal).",
+      "src_hash": "1445f271c22d"
+    },
+    "tas.services.grn.2": {
+      "text": "RUU larangan praktik konversi dari Greens disahkan oleh House of Assembly pada 29 Oktober 2026 dan dibawa ke Legislative Council. Labor mendukungnya dengan seluruh 10 suara, sementara Liberal memberikan kebebasan memilih sesuai hati nurani.",
+      "src_hash": "7876d82b2a1a"
+    },
+    "tas.services.on.1": {
+      "text": "Presiden negara bagian One Nation Tasmania, Lee Hanson, mengatakan kesehatan, biaya hidup, energi, lapangan kerja, kehutanan, dan senjata api akan menjadi bagian dari platform kebijakan partai. Situs web baru dan kebijakan-kebijakan tersebut dijadwalkan akan diumumkan \"dalam beberapa hari ke depan\".",
+      "src_hash": "1ff88597f238"
+    },
+    "tas.services.on.2": {
+      "text": "One Nation federal berjanji untuk menarik Australia dari Organisasi Kesehatan Dunia (WHO) dan memindahkan \"fungsi esensial\" Therapeutic Goods Administration ke departemen kesehatan. Partai ini juga mengusulkan penambahan identitas foto pada kartu Medicare, dan situs webnya menyebutkan hingga $3 miliar hilang setiap tahun akibat klaim palsu dan penyalahgunaan Medicare.",
+      "src_hash": "e5c150268645"
+    },
+    "tas.other.lib.1": {
+      "text": "Premier Jeremy Rockliff mengatakan anggota DPR Liberal Tasmania akan memiliki kebebasan memilih sesuai hati nurani atas RUU Partai Hijau untuk melarang praktik konversi, menyusul keputusan Partai Liberal Parlemen. Ia mengatakan dirinya setuju dengan larangan tersebut \"sebagai prinsip umum\" tetapi ada kekhawatiran bahwa RUU itu terlalu jauh, dan ia akan mempertimbangkan amendemen.",
+      "src_hash": "cbec42238fff"
+    },
+    "tas.other.lib.2": {
+      "text": "Menteri Felix Ellis mengatakan ia akan \"memilih tidak\" terhadap RUU Partai Hijau. Menteri Gavin Pearce mengatakan bahwa dalam bentuknya saat ini, ia tidak akan mendukung RUU tersebut.",
+      "src_hash": "7deeb3d54e40"
+    },
+    "tas.other.lib.3": {
+      "text": "Pemerintah Tasmania akan membentuk otoritas hukum nirlaba dengan mandat luas untuk mengawasi dan mendukung ekosistem asuransi, alih-alih mendirikan perusahaan asuransi milik negara. Pemerintah menyatakan hal ini memenuhi komitmennya, karena janjinya adalah \"asuransi yang lebih adil dan lebih murah\".",
+      "src_hash": "317201f92eeb"
+    },
+    "tas.other.lab.1": {
+      "text": "Pada 24 November 2026 Pemerintah mengumumkan biaya stadion Macquarie Point naik menjadi $1,23 miliar (kawasan $1,54 miliar), melampaui batas negara bagian sebesar $875 juta. Partai Buruh memberikan suara bersama Pemerintah menolak mosi Partai Hijau untuk menghormati batas tersebut, dan Willie ingin pemerintah federal membayar lebih banyak.",
+      "src_hash": "7ae7282e2133"
+    },
+    "tas.other.grn.1": {
+      "text": "Partai Hijau Tasmania berupaya memperkenalkan rancangan undang-undang tentang praktik konversi. Draf tersebut mendefinisikan praktik konversi sebagai perilaku yang ditujukan kepada seseorang, dengan atau tanpa persetujuannya, yang berupaya mengubah, menekan, atau memberantas orientasi seksual atau identitas gender.",
+      "src_hash": "64bff77b7059"
+    },
+    "tas.other.grn.2": {
+      "text": "Draf rancangan undang-undang tersebut akan menambahkan praktik konversi yang ditujukan kepada anak ke dalam definisi 'kekerasan terhadap anak', dengan mengecualikan tindakan yang sah pada saat terjadinya. Undang-undang ini juga akan berlaku bagi perilaku yang sebagian terjadi di luar Tasmania apabila terdapat 'hubungan yang nyata dan substansial' dengan negara bagian tersebut.",
+      "src_hash": "84c58fea2095"
+    },
+    "tas.other.on.1": {
+      "text": "Sumber-sumber tidak memuat kebijakan negara bagian Tasmania mengenai topik ini. One Nation tingkat federal mengusulkan pemangkasan migrasi sebanyak 750.000 selama tiga tahun, dengan migrasi bersih luar negeri bernilai negatif selama periode tersebut. Setelah itu, mereka akan menetapkan batas migrasi bersih luar negeri sebesar 130.000 per tahun.",
+      "src_hash": "f55e79fd256e"
+    },
+    "tas.other.on.2": {
+      "text": "One Nation tingkat federal mengusulkan pemangkasan jumlah tempat mahasiswa internasional dari 590.000 menjadi 350.000, serta pemangkasan visa bagi keluarga mahasiswa yang memegang visa standar dan bagi migran terampil hingga nol. Partai ini juga mengusulkan larangan seumur hidup bagi pelanggar masa tinggal visa dan jeda migrasi dari negara-negara yang berstatus \"do not travel\" karena terorisme atau risiko keamanan ekstrem lainnya.",
+      "src_hash": "1e533fd19748"
+    },
+    "tas.polls.1": {
+      "text": "EMRS Omnibus (17 hingga 18 Agustus 2026, 1.000 pemilih): Liberal 26%, Buruh 23%, One Nation 21%, Hijau 16%, independen 14%. Preferensi premier: Rockliff 37, Willie 30.",
+      "src_hash": "565857632588"
+    },
+    "tas.polls.2": {
+      "text": "EMRS (11 hingga 13 Mei 2026, 1.000 pemilih): Liberal 25%, Buruh 24%, One Nation 19%, Hijau 14%, independen 16%. Ini adalah pertama kalinya suara gabungan Liberal dan Buruh turun di bawah 50% dalam rangkaian survei EMRS. Preferensi premier: Rockliff 44, Willie 25.",
+      "src_hash": "ba146c988051"
+    },
+    "tas.polls.3": {
+      "text": "Kursi di Dewan Majelis (House of Assembly) yang berjumlah 35 kursi: Liberal 14, Labor 10, independen 6, Greens 4, Shooters Fishers and Farmers 1, One Nation 0. Helen Burnet keluar dari Greens dan duduk sebagai independen pada 2 Januari 2026.",
+      "src_hash": "6d285a7bbd37"
+    }
+  }
+}

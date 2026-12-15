@@ -1,0 +1,234 @@
+{
+  "strings": {
+    "title": {
+      "text": "Elezzjoni Tasmanjana 2029: Tqabbil tal-Politika tal-Partiti",
+      "src_hash": "638ffe0bf9aa"
+    },
+    "sub": {
+      "text": "Liberali, Laburisti, Ħodor, One Nation. Dak li kull partit għamel jew ippropona mill-elezzjoni ta' Lulju 2025 'il quddiem. Kull punt għandu sors numerat; “ma nstabx” ifisser li s-sorsi li ġew eżaminati ma semmewx dan. Aġġornat l-aħħar fil-15 ta' Diċembru 2026.",
+      "src_hash": "b66180181044"
+    },
+    "notice": {
+      "text": "Il-Liberali ilhom jgħabbew Tasmanja b'mod minoritarju mill-elezzjoni tad-19 ta' Lulju 2025, taħt il-Prim Ministru Jeremy Rockliff. L-entrati tagħhom huma deċiżjonijiet tal-gvern u miżuri tal-Baġit; l-entrati tal-partiti l-oħra huma proposti u jistgħu jinbidlu qabel l-elezzjoni li jmiss, li tista' tiġi msejħa qabel iż-żmien. Indipendenti u l-Shooters Fishers and Farmers (siġġu 1) mhumiex koperti. One Nation ma għandu l-ebda siġġu u ma kienx ippubblika pjattaforma Tasmanjana, għalhekk il-kolonna tiegħu fil-biċċa l-kbira hija vojta.",
+      "src_hash": "703adb4b79ab"
+    },
+    "cdLabel": {
+      "text": "Konto lura sad-data stmata tal-aħħar jum ta' votazzjoni, is-Sibt 15 ta' Settembru 2029 (8:00 am AEST, data assunta). L-elezzjoni tista' tiġi msejħa qabel iż-żmien.",
+      "src_hash": "b97d4933370d"
+    },
+    "termLine": {
+      "text": "Terminu: 19 ta' Lulju 2025 sa madwar 15 ta' Settembru 2029 (stima). {p}% għadda.",
+      "src_hash": "306f759d3a72"
+    },
+    "polled": {
+      "text": "Id-data stmata wasslet jew għaddiet. Ara l-Kummissjoni Elettorali ta' Tasmania għar-riżultati.",
+      "src_hash": "3723c7b62e2e"
+    },
+    "noteB": {
+      "text": "Id-dħul tal-Liberali ġej mill-Ħitba tal-Baġit 2026-27; il-paġni tal-Gvern stess irrifjutaw aċċess awtomatizzat. Dikjarazzjonijiet dwar kostijiet jew effetti huma murija bħala pretensjoni ta' dak il-partit. Il-paġna tal-politika tal-Greens m'għandhiex data. In-numri tas-siġġijiet ġejjin minn sommarji ta' Wikipedia u ma ġewx ivverifikati mal-lista uffiċjali tal-Parlament.",
+      "src_hash": "12d2844d1b33"
+    },
+    "pn_lab": {
+      "text": "Partit Laburista ta' Tasmania",
+      "src_hash": "f19277952c82"
+    },
+    "pn_lib": {
+      "text": "Il-Liberali ta' Tasmania",
+      "src_hash": "f2c4b506d272"
+    },
+    "pn_grn": {
+      "text": "Il-Ħodor ta' Tasmania",
+      "src_hash": "2b4052b5012d"
+    },
+    "pn_on": {
+      "text": "One Nation ta' Pauline Hanson (Tasmania)",
+      "src_hash": "5cdbe1ba8c86"
+    },
+    "pd_lab": {
+      "text": "Opposizzjoni. Mexxej Josh Willie (mill-20 ta' Awwissu 2025)",
+      "src_hash": "81e748174e4c"
+    },
+    "pd_lib": {
+      "text": "F'gvern minoritarju. Prim Ministru Jeremy Rockliff",
+      "src_hash": "5af78ecbf9e0"
+    },
+    "pd_grn": {
+      "text": "Mexxejja Rosalie Woodruff; viċi mexxej Vica Bayley",
+      "src_hash": "20789f569ba4"
+    },
+    "pd_on": {
+      "text": "L-ebda siġġu. Irreġistrat biex jikkompeti fl-elezzjonijiet tat-Tasmania f'Awwissu 2026",
+      "src_hash": "a1309d80d06e"
+    },
+    "ctx": {
+      "text": "L-aħħar elezzjoni tat-Tasmania saret fid-19 ta' Lulju 2025{1}. Il-House of Assembly jibqa' jaħdem għal erba' snin wara r-restituzzjoni tal-brevi, li kienet fil-5 ta' Awwissu 2025, u l-elezzjoni tista' tiġi msejħa qabel. Id-data tal-għadd lura ta' 15 ta' Settembru 2029 hija stima ta' madwar l-aħħar jum tal-votazzjoni possibbli, u mhux data mħabbra{2}.",
+      "src_hash": "f485d384de8a"
+    }
+  },
+  "bullets": {
+    "tas.energy.lib.1": {
+      "text": "Il-Budget 2026-27 (21 ta' Mejju 2026) jipprovdi madwar $1.5 biljun f'kontribuzzjonijiet ta' ekwità lin-negozji tal-gvern għal infrastruttura fl-enerġija, it-trasport, il-portijiet, il-ferroviji, l-irrigazzjoni u l-faċilitajiet komunitarji, u d-diskors isemmi Marinus Link bħala infrastruttura li tippermetti dan.",
+      "src_hash": "4ddc2d3a46b6"
+    },
+    "tas.energy.lab.1": {
+      "text": "Ma nstab l-ebda politika ta' enerġija tal-Labor Tasmanjan fis-sorsi moqrija.",
+      "src_hash": "44ee1500185a"
+    },
+    "tas.energy.grn.1": {
+      "text": "Ma nstab l-ebda politika ta' enerġija tal-Greens Tasmanjani fis-sorsi moqrija.",
+      "src_hash": "aef04288832a"
+    },
+    "tas.energy.on.1": {
+      "text": "Ma nstab l-ebda politika statali ta' One Nation Tasmania: il-partit m'għandu l-ebda siġġu, u l-pjattaforma tiegħu ma kinetx ippubblikata meta kien irreġistrat (26 ta' Awwissu 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.housing.lib.1": {
+      "text": "Il-pjattaforma tal-kampanja tal-2024 tal-Liberals ta' Tasmania telenka \"10,000 Social and Affordable Homes for Tasmanians\", taxxa ta' 5% fuq il-kiri qasir, u t-tneħħija tad-dazju tal-bolli għal min qed jixtri d-dar tal-ewwel darba. Telenka wkoll \"Strong Plan for Tasmanian Renters\", sollievu fit-taxxa fuq l-art u t-tkabbir tal-provvista ta' djar.",
+      "src_hash": "6e9f7ccb9aae"
+    },
+    "tas.housing.lib.2": {
+      "text": "Rapport ta' Homes Tasmania juri 1,923 dar soċjali mibnija minn Ottubru 2020, u 836 minn mira ta' 2,000 dar għall-perjodu bejn nofs l-2023 u nofs l-2027, b'1,554 fil-pajplajn. Il-mira tal-gvern tal-2022 hija 10,000 dar soċjali u affordabbli sal-2032, u abbozz ta' liġi dwar garanzija ta' finanzjament għad-djar modulari għadda mill-parlament bl-appoġġ tal-Labour, tal-Greens u ta' indipendenti.",
+      "src_hash": "b68d4f1e7085"
+    },
+    "tas.housing.lab.1": {
+      "text": "Fir-reply ta' Marzu 2026 għall-State of the State, il-Kap tal-Oppożizzjoni Josh Willie wiegħed pjan biex jinbnew aktar djar, mingħajr mira jew kost.",
+      "src_hash": "8276bd225557"
+    },
+    "tas.housing.grn.1": {
+      "text": "Il-portavoċi tal-Greens għall-akkomodazzjoni, Vica Bayley, jgħid li l-gvern ta' Rockliff qed \"jonqos b'mod iebes\" milli jibni djar biżżejjed u mhux qed jinvesti biżżejjed f'djar pubbliċi u soċjali. Hu jorbot dan mal-fokus tal-gvern fuq l-istadium ta' Macquarie Point.",
+      "src_hash": "5e188af7f5c1"
+    },
+    "tas.housing.grn.2": {
+      "text": "Il-Partit Aħdar jgħid li kien oppona l-bidla li tqiegħed id-djar soċjali barra mill-kontroll dirett tal-gvern mill-bidu. Jgħidu li l-abbozz tal-liġi biex Homes Tasmania terġa' tiġi taħt il-kontroll tad-dipartiment iġib lura d-djar pubbliċi u s-servizzi kontra l-faqar tad-djar taħt ir-responsabbiltà diretta tal-gvern.",
+      "src_hash": "a8afdaf9ae1d"
+    },
+    "tas.housing.grn.3": {
+      "text": "Il-Partit Aħdar jitlob aktar djar soċjali u djar affordabbli appoġġati minn finanzjament adegwat. Jgħidu wkoll li jridu ċarezza dwar kif il-gvern se jmexxi d-djar pubbliċi meta tidħol fis-seħħ il-bidla.",
+      "src_hash": "dbae1c2d88f1"
+    },
+    "tas.housing.on.1": {
+      "text": "Ma nstab l-ebda programm tal-istat ta' One Nation Tasmania: il-partit m'għandu l-ebda siġġu, u l-pjattaforma tiegħu ma kinitx ġiet ippubblikata meta ġie rreġistrat (26 ta' Awwissu 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.transport.lib.1": {
+      "text": "Il-Liberals ta' Tasmania, fil-Pjan Qawwi tagħhom 2030, iwiegħdu $20 miljun għal tliet terminals ġodda tal-ferry fuq ix-Xmara Derwent fi żmien erba' snin, li jibdew minn Lindisfarne Bay, imbagħad Wilkinsons Point u Sandy Bay. Il-Liberals wiegħdu wkoll li jnaqqsu l-ħlasijiet tal-ferry għall-nofs mill-1 ta' Ġunju 2024, u s-sors jelenka $20 miljun oħra mill-Gvern Awstraljan.",
+      "src_hash": "a5898f5c63ba"
+    },
+    "tas.transport.lib.2": {
+      "text": "It-trasport pubbliku madwar it-Tasmania huwa b'xejn sa Lulju 2027. Il-gvern tal-istat estenda l-perjodu b'xejn fil-baġit tal-istat b'kost ta' $24 miljun, wara li f'Marzu ħabbar tliet xhur ta' vjaġġar b'xejn bħala reazzjoni għall-prezzijiet għoljin tal-fjuwil.",
+      "src_hash": "ceb3cb837daa"
+    },
+    "tas.transport.lib.3": {
+      "text": "Il-Ministru tat-Trasport Kerry Vincent jgħid li l-gvern qed jaħdem biex jara jekk jistax iżomm it-trasport pubbliku b'xejn għal żmien indefinit. Il-gvern poġġa fuq il-pawża l-proġett tas-sistema l-ġdida tal-biljetti, kuntratt ma' Cubic ta' $27.7 miljun, filwaqt li qed iqis l-għażliet tiegħu.",
+      "src_hash": "c6558752d847"
+    },
+    "tas.transport.lab.1": {
+      "text": "Fit-tweġiba tal-Baġit 2026, Willie propona li TasPorts issir \"entità ddedikata għall-infrastruttura tat-trasport\" li tkun proprjetarja tal-vapuri, tal-berths u tat-terminals ta' TT-Line u tieħu fuqha d-dejn stmat ta' $1 biljun. Labor jixtieq ukoll ftehim ta' finanzjament mal-Commonwealth għas-servizz ta' Bass Strait.",
+      "src_hash": "0d23b59d83e3"
+    },
+    "tas.transport.grn.1": {
+      "text": "Ma nstab l-ebda programm tat-trasport tal-Greens tat-Tasmania fis-sorsi li ġew eżaminati.",
+      "src_hash": "d0a9a9beed0d"
+    },
+    "tas.transport.on.1": {
+      "text": "Ma nstabet l-ebda politika statali ta' One Nation Tasmania: il-partit ma għandu l-ebda siġġu, u l-pjattaforma tiegħu ma kinitx ġiet ippubblikata meta ġie rreġistrat (26 ta' Awwissu 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.budget.lib.1": {
+      "text": "Il-Baġit 2026-27 (21 ta' Mejju 2026, it-Tesoriere Eric Abetz) ma fih l-ebda żieda fit-taxxi. Jimmira lejn effiċjenzi ta' madwar $216 miljun fl-2026-27, li jiżdiedu għal aktar minn $440 miljun sal-aħħar tal-istimi futuri, surplus operattiv nett \"f'sentejn biss\", u dejn nett massimu fl-2028-29.",
+      "src_hash": "2f25d1762d24"
+    },
+    "tas.budget.lab.1": {
+      "text": "Ma nstab l-ebda baġit alternattiv ikkalkulat mill-Labour ta' Tasmania fis-sorsi li ġew eżaminati.",
+      "src_hash": "276e9e102923"
+    },
+    "tas.budget.grn.1": {
+      "text": "Ma nstabet l-ebda tweġiba għall-baġit mill-Greens ta' Tasmania fis-sorsi li ġew eżaminati.",
+      "src_hash": "8ff3f417be11"
+    },
+    "tas.budget.on.1": {
+      "text": "Ma nstab l-ebda pjan statali ta' One Nation Tasmania: il-partit ma għandu l-ebda siġġu, u l-pjattaforma tiegħu kienet għadha ma ġietx ippubblikata meta ġie rreġistrat (26 ta' Awwissu 2026).",
+      "src_hash": "c4209b1d14fd"
+    },
+    "tas.services.lib.1": {
+      "text": "Il-Pjan Qawwi 2030 tal-Liberali jimpenja $188 miljun addizzjonali fuq sitt snin għal School Building Blitz, b'aġġornamenti kbar f'15-il skola. Jimpenja wkoll $45 miljun għal Skola ta' Appoġġ ġdida fin-North-West f'Devonport u aġġornamenti għall-Iskola ta' Appoġġ North-West f'Burnie.",
+      "src_hash": "4d9f19bc2dcc"
+    },
+    "tas.services.lib.2": {
+      "text": "Il-Liberali jipproponu $3 miljun biex jestendu l-litteriżmu strutturat, inkluża l-fonetika, għas-Snin 3 sa 6 fl-iskejjel primarji tal-gvern sal-2026. Jipproponu wkoll li jirreklutaw 25 għalliem addizzjonali ekwivalenti full-time għall-matematika u x-xjenza.",
+      "src_hash": "037dc48616ac"
+    },
+    "tas.services.lib.3": {
+      "text": "Il-listi tal-politiki tal-kampanja tal-Liberali jinkludu ħames klinika ġodda tal-GP bil-bulk-billing u 250 sodda addizzjonali permezz ta' Kumpless Ġdid tas-Saħħa fl-Isptar Ġenerali ta' Launceston. Analiżi tal-aħbarijiet tgħid li l-Liberali laqgħu l-wegħda tal-Labor għal klinika tal-GP proprjetà tal-istat, iżda minflok se jagħtu għotjiet lil operaturi privati tas-saħħa biex jespandu s-servizzi.",
+      "src_hash": "5ce610a7ba12"
+    },
+    "tas.services.lab.1": {
+      "text": "Saħħa: fit-tweġiba ta' Marzu 2026, Willie wiegħed \"pjan biex issaħħaħ is-sistema tas-saħħa\", mingħajr figuri. Edukazzjoni: fid-19 ta' Frar 2026, Labor ippropona kindergarten ta' ħamest ijiem fil-ġimgħa fl-iskejjel pubbliċi kollha (bħalissa 15-il siegħa fil-ġimgħa), li jgħid li jiswa madwar $15 miljun barra x-xogħlijiet kapitali, flimkien ma' preskola garantita għat-tfal ta' tliet snin. Il-Ministru tal-Edukazzjoni qal li l-pjan ma għandux dettalji u stimi tal-ispejjeż.",
+      "src_hash": "8f6aec7bbf82"
+    },
+    "tas.services.lab.2": {
+      "text": "Ġustizzja: Labor jipproponi limitu ta' ħames armi tan-nar għall-kaċċaturi rikreattivi u għaxar armi għall-produtturi primarji u t-tiratur sportivi (Marzu 2026).",
+      "src_hash": "6d80f5d222cc"
+    },
+    "tas.services.grn.1": {
+      "text": "Il-Greens jgħidu li l-kumpaniji kbar għandhom \"iħallsu s-sehem ġust tagħhom\" biex jimlew bis-sħiħ l-istaff tas-sistema tas-saħħa u jiffinanzjaw il-kura preventiva tas-saħħa (mhux datat).",
+      "src_hash": "1445f271c22d"
+    },
+    "tas.services.grn.2": {
+      "text": "L-abbozz ta' liġi tal-Greens dwar il-projbizzjoni tal-prattiki ta' konverżjoni għadda mill-House of Assembly fid-29 ta' Ottubru 2026 u jmur għall-Legislative Council. Labor appoġġjah bl-10 voti kollha, u l-Liberali kellhom vot ta' koxjenza.",
+      "src_hash": "7876d82b2a1a"
+    },
+    "tas.services.on.1": {
+      "text": "Il-president tal-istat ta' One Nation f'Tasmania, Lee Hanson, qal li s-saħħa, il-kost tal-għajxien, l-enerġija, ix-xogħol, il-forestrija u l-armi tan-nar se jkunu kollha fost il-punti ewlenin tal-pjattaforma politika tal-partit. Websajt ġdida u politiki kellhom jiġu annunzjati \"fil-jiem li ġejjin\".",
+      "src_hash": "1ff88597f238"
+    },
+    "tas.services.on.2": {
+      "text": "One Nation federali wiegħed li se jneħħi lill-Awstralja mill-Organizzazzjoni Dinjija tas-Saħħa u li se jgħaddi l-\"funzjonijiet essenzjali\" tal-Amministrazzjoni tal-Oġġetti Terapewtiċi fid-dipartiment tas-saħħa. Il-partit ippropona wkoll li jiżdied ID b'ritratt fuq il-karti tal-Medicare, u l-websajt tiegħu jgħid li sa $3bn jitilfu kull sena minn talbiet frodulenti u abbuż tal-Medicare.",
+      "src_hash": "e5c150268645"
+    },
+    "tas.other.lib.1": {
+      "text": "Il-Prim Ministru Jeremy Rockliff jgħid li d-deputati Liberali ta' Tasmania se jkollhom vot ta' koxjenza dwar l-abbozz ta' liġi tal-Partit Ekoloġista biex jiġu pprojbiti l-prattiki ta' konverżjoni, wara deċiżjoni tal-Partit Liberali Parlamentari. Jgħid li jaqbel mal-projbizzjoni \"bħala prinċipju ġenerali\" iżda li hemm tħassib li l-abbozz imur wisq 'il bogħod, u se jikkunsidra emendi.",
+      "src_hash": "cbec42238fff"
+    },
+    "tas.other.lib.2": {
+      "text": "Il-Ministru Felix Ellis jgħid li se \"jivvota le\" fuq l-abbozz ta' liġi tal-Partit Ekoloġista. Il-Ministru Gavin Pearce jgħid li, kif inhu bħalissa, ma se jappoġġjahx.",
+      "src_hash": "7deeb3d54e40"
+    },
+    "tas.other.lib.3": {
+      "text": "Il-gvern tat-Tasmania se jistabbilixxi awtorità statutorja mingħajr skop ta' qligħ, b'mandat wiesa' biex tissorvelja u tappoġġa l-ekosistema tal-assigurazzjoni, minflok kumpanija assigurattiva proprjetà tal-istat. Il-gvern jgħid li dan jissodisfa l-impenn tiegħu, għax il-wegħda kienet għal \"assigurazzjoni aktar ġusta u irħas\".",
+      "src_hash": "317201f92eeb"
+    },
+    "tas.other.lab.1": {
+      "text": "Fl-24 ta' Novembru 2026 il-Gvern ħabbar li l-ispiża tal-istadium ta' Macquarie Point tela' għal $1.23 biljun (il-precinct $1.54 biljun), oġġezz aktar mil-limitu statali tiegħu ta' $875 miljun. Labour ivvota mal-Gvern kontra mozzjoni tal-Greens biex jiġi rispettat il-limitu, u Willie jixtieq li l-gvern federali jħallas aktar.",
+      "src_hash": "7ae7282e2133"
+    },
+    "tas.other.grn.1": {
+      "text": "Il-Greens tat-Tasmania qed ifittxu li jippreżentaw abbozz ta' liġi dwar prattiċi ta' konverżjoni. Abbozz jiddefinixxi prattika ta' konverżjoni bħala mġieba diretta lejn persuna, bil-kunsens tagħha jew mingħajru, li tfittex li tbiddel, tikkaċċja jew teradika l-orjentazzjoni sesswali jew l-identità tal-ġeneru.",
+      "src_hash": "64bff77b7059"
+    },
+    "tas.other.grn.2": {
+      "text": "L-abbozz ta' liġi jżid prattiċi ta' konverżjoni diretti lejn tifel jew tifla mad-definizzjoni ta' 'abbuż fuq it-tfal', bl-esklużjoni ta' atti li huma leġittimi meta jseħħu. Dan japplika wkoll għal mġieba li sseħħ parzjalment barra t-Tasmania fejn hemm 'rabta reali u sostanzjali' mal-istat.",
+      "src_hash": "84c58fea2095"
+    },
+    "tas.other.on.1": {
+      "text": "Is-sorsi ma jagħtu l-ebda politika statali ta' Tasmania dwar dan is-suġġett. Il-One Nation federali jipproponi li jitnaqqas il-migrazzjoni b'750,000 matul tliet snin, b'migrazzjoni netta ta' barra mill-pajjiż negattiva matul dak il-perjodu. Wara dan, jistabbilixxi limitu ta' 130,000 fis-sena għall-migrazzjoni netta ta' barra mill-pajjiż.",
+      "src_hash": "f55e79fd256e"
+    },
+    "tas.other.on.2": {
+      "text": "Il-One Nation federali jipproponi li l-postijiet għall-istudenti internazzjonali jitnaqqsu minn 590,000 għal 350,000, u li l-viżi għall-familji tal-istudenti fuq viża standard u tal-migranti b'ħiliet jitnaqqsu għal zero. Jipproponi wkoll projbizzjoni għal tul ta' ħajja għal min jibqa' lil hinn mill-viża tiegħu, u waqfien tal-migrazzjoni minn pajjiżi kklassifikati \"do not travel\" minħabba terroriżmu jew riskji estremi oħra għas-sigurtà.",
+      "src_hash": "1e533fd19748"
+    },
+    "tas.polls.1": {
+      "text": "EMRS Omnibus (17 sa 18 ta' Awwissu 2026, 1,000 votant): Liberal 26%, Labor 23%, One Nation 21%, Greens 16%, indipendenti 14%. Premier preferut: Rockliff 37, Willie 30.",
+      "src_hash": "565857632588"
+    },
+    "tas.polls.2": {
+      "text": "EMRS (11 sa 13 ta' Mejju 2026, 1,000 votant): Liberal 25%, Labor 24%, One Nation 19%, Greens 14%, indipendenti 16%. Kienet l-ewwel darba li l-vot tal-Liberal u tal-Labor flimkien niżel taħt il-50% fis-serje tal-EMRS. Premier preferut: Rockliff 44, Willie 25.",
+      "src_hash": "ba146c988051"
+    },
+    "tas.polls.3": {
+      "text": "Siġġijiet fil-Kamra tal-Assemblea ta' 35 siġġu: Liberal 14, Labor 10, indipendenti 6, Greens 4, Shooters Fishers and Farmers 1, One Nation 0. Helen Burnet ħalliet il-Greens u saret indipendenti fit-2 ta' Jannar 2026.",
+      "src_hash": "6d285a7bbd37"
+    }
+  }
+}
