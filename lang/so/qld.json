@@ -1,0 +1,246 @@
+{
+  "strings": {
+    "title": {
+      "text": "Doorashada Queensland 2028: Isbarbardhigga Siyaasadda Xisbiyada",
+      "src_hash": "dc263c598b86"
+    },
+    "sub": {
+      "text": "Liberal National Party, Labor, Greens, One Nation. Waxa ku qoran wixii xisbiyadan ay sameeyeen ama soo jeediyeen tan iyo doorashadii Oktoobar 2024. Qodob kasta waxa ku xiran il lambar leh; “not found” waxa uu macnaheedu yahay ilaha la akhriyay ma sheegin. Waxa la cusboonaysiiyay 15 Dec 2026.",
+      "src_hash": "d38fbcba9714"
+    },
+    "notice": {
+      "text": "Liberal National Party ayaa maamulaysay Queensland tan iyo doorashadii 26 Oktoobar 2024. Qodobadeeda waa go'aamada dawladda iyo tallaabooyinka Miisaaniyadda; qodobada xisbiyada kale waa soo jeedin, waxayna isbedeli karaan ka hor doorashada soo socota. Katter's Australian Party (2 kursi) iyo madaxbannaanida lama daboolin. Ma helin wax ku saabsan ku dhawaaqida siyaasadda Labor tan iyo doorashada, website-ka One Nation ee Queensland wuxuu diiday galitaanka otomaatiga ah, sidaas darteed tiirarkaasi inta badan waa madhan.",
+      "src_hash": "4ee16d8a76f7"
+    },
+    "cdLabel": {
+      "text": "Tirinta maalinta codbixinta, Sabti 28 Oktoobar 2028 (8:00 subaxnimo AEST, taariikh la malaynayo)",
+      "src_hash": "4fdd016b4d37"
+    },
+    "termLine": {
+      "text": "Muddada: 26 Oktoobar 2024 ilaa 28 Oktoobar 2028 (la qaatay). {p}% ayaa soo dhaafay.",
+      "src_hash": "51399838d323"
+    },
+    "polled": {
+      "text": "Maalinta codbixinta ayaa timid ama way dhaafay. Natiijooyinka ka eeg Guddiga Doorashada ee Queensland (Electoral Commission of Queensland).",
+      "src_hash": "18ef9315c6f0"
+    },
+    "noteB": {
+      "text": "Qoraallada LNP waxay ka yimaadeen warbaahinta Ra'iisul wasaaraha ee 23 Juunyo 2026 ee Miisaaniyadda; tirooyinka caafimaadka, iskuulada, Making Queensland Safer iyo Games waxay ka yimaadeen soo koobidda RSM ee Miisaaniyadda, sababtoo ah dokumentiyada miisaaniyadda lama akhrin karin. Hadallada ku saabsan kharashyada ama saameynta waxaa lagu muujiyay inay yihiin sheeko xisbigaas. Bogagga Greens ee la helay inta badan ma lahan taariikh, waxaana loo tixgeliyay siyaasad joogta ah. Sahannada codka ee la muujiyay waa DemosAU iyo Resolve Strategic; sahannada kale ma la akhrin.",
+      "src_hash": "b2267cd717f6"
+    },
+    "pn_lab": {
+      "text": "Queensland Labor",
+      "src_hash": "8410b7e6f659"
+    },
+    "pn_lib": {
+      "text": "Xisbiga Qaranka Liberaalka",
+      "src_hash": "e304487721f7"
+    },
+    "pn_grn": {
+      "text": "Xisbiga Cagaaranka Queensland",
+      "src_hash": "c21ec07d15e0"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (Queensland)",
+      "src_hash": "9cc0c64371f9"
+    },
+    "pd_lab": {
+      "text": "Mucaaradka. Hogaamiye Steven Miles; ku xigeenka Cameron Dick",
+      "src_hash": "545f28bba841"
+    },
+    "pd_lib": {
+      "text": "Dowladda tan 28 Oktoobar 2024 ka bilaabmay. Ra'iisul wasaare David Crisafulli",
+      "src_hash": "490c4d0fecc7"
+    },
+    "pd_grn": {
+      "text": "Hal xildhibaan oo ku jira baarlamaanka gobolka, Michael Berkman (Maiwar)",
+      "src_hash": "fc1dde514a05"
+    },
+    "pd_on": {
+      "text": "Kuraas ma leh baarlamaanka gobolka",
+      "src_hash": "9dbf5a0945f5"
+    },
+    "ctx": {
+      "text": "Doorashadii ugu dambeysay ee Queensland waxaa la qabtay 26 Oktoobar 2024{1}. Queensland waxay leedahay muddooyin go'an oo afar sano ah, doorashooduna waxay dhacdaa Sabtidii ugu dambeysay ee Oktoobar, sidaas darteed tan xigta waxaa la filayaa 28 Oktoobar 2028{2}. Taariikhdaas waa mid la malaynayo, ma aha mid la ogeysiiyay; fadlan ku xaqiiji goobta Guddiga Doorashada ee Queensland.",
+      "src_hash": "94696ce1db9f"
+    }
+  },
+  "bullets": {
+    "qld.energy.lib.1": {
+      "text": "Dowladda LNP ee Queensland waxay baabi'isay bartilmaameedyadii sharciga ku qoran ee tamarta dib loo cusboonaysiin karo. Qorshaheeda tamarta, dhuxulka ay leeyihiin dowladda gobolka ayaa sii shaqeyn doona ilaa ugu yaraan 2046, taas oo toban sano ka dheer qorshaha Labor.",
+      "src_hash": "8479cfc2f7fa"
+    },
+    "qld.energy.lib.2": {
+      "text": "Wasiirka qorsheynta Jarrod Bleijie wuxuu soo qabtay mashaariicda tamarta dib loo cusboonaysiin karo si uu u hubiyo inay leeyihiin taageero maxalli ah. Tallaabooyada lagu sii haynayo dhuxulka ayaa ka mid ah lacag dayactir ah oo $1.6bn ah. LNP waxay sheegtay inay meesha ka saartay kaalmada gaarka ah ee tamarta dib loo cusboonaysiin karo, waxayna hubinaysaa in bulshadu taageerto mashaariicda.",
+      "src_hash": "27a360a0a8d0"
+    },
+    "qld.energy.lib.3": {
+      "text": "Ururka federaalka ee Coalition oo uu hogaamiyo Angus Taylor wuxuu sheegay inuu kor u qaadi doono mamnuucida awoodda nukliyeerka, baabi'in doona waajibaadka net zero iyo Safeguard Mechanism, wuxuuna joojin doonaa afar aagga badda hoostiisa ee damaca hawada. Kuwani waa soo jeedinno federaal, ma aha siyaasadda gobolka Queensland.",
+      "src_hash": "3ffc991b5199"
+    },
+    "qld.energy.lab.1": {
+      "text": "Siyaasad tamareed oo Labor ah oo laga dhawaaqay tan iyo doorashadii Oktoobar 2024 lama helin ilaha la akhriyay.",
+      "src_hash": "d6fe021f7e81"
+    },
+    "qld.energy.grn.1": {
+      "text": "Elektarigga dadweynaha ee 100% oo ay maamulo shirkad dawlad leh oo iibiya korontada, iyo tamar cusub oo 100% ah ilaa 2030.",
+      "src_hash": "5b413d7f98a5"
+    },
+    "qld.energy.on.1": {
+      "text": "Afhayeen u hadla Pauline Hanson ayaa sheegay in siyaasadda tamarta ee One Nation ay \"mabda'an\" taageero siyaasadda yar yar ee tamarta cusub ee saqafyada guryaha ee qorraxda. Hanson ayaa sidoo kale ku baaqday in deeqaha loo siiyo shidaalka hawada iyo qorraxda la joojiyo, xisbigana ma sheegin in taageeradiisu ay ku dhex jirto barnaamijka batteriyada guriga.",
+      "src_hash": "7be962267106"
+    },
+    "qld.housing.lib.1": {
+      "text": "Qorshaha LNP wuxuu beegsanayaa hal milyan oo guri muddo 20 sano ah, oo ay ku jiraan maal-gelin hal-ku-dhigga guryaha oo dhan 2 bilyan oo dollar iyo 53,500 oo guri oo bulsho iyo dawlad-deegaan oo dheeraad ah oo gaadhaya 2044. Dowladda Queensland waxay sheegtay inay ku adkaysanayso beegsiga hal milyan.",
+      "src_hash": "c51284a80346"
+    },
+    "qld.housing.lib.2": {
+      "text": "Sannadihii ugu horreeyay ee ay dowladda ku jirtay, 4,913 guri oo bulsho iyo kuwa qiimaha ku habboon ayaa la dhisay, 6,574 ayaana wali socda. Guryaha 34,627 ee la dhammeeyay sannadka maaliyadeed ee la soo dhaafay waxay la mid yihiin qiyaastii 50,000 oo sannadkii loo baahan yahay ilaa 2044 si loo gaaro beegsiga.",
+      "src_hash": "431419847607"
+    },
+    "qld.housing.lab.1": {
+      "text": "Ngaayib Cameron Dick, oo ah ku xigeenka hogaamiyaha mucaaradka Labour ee Queensland, wuxuu sheegay in dowladda LNP ay \"ka jarayso guryaha la awoodi karo bartamaha dhibaatada helitaanka guryaha la awoodi karo\". Dowladdu waxay sheegtay in isbeddelka uu ku saabsan yahay yareynta xeerarka dhibka badan iyo kor u qaadista bixinta dhammaan noocyada guryaha.",
+      "src_hash": "a0fdfc8eb930"
+    },
+    "qld.housing.grn.1": {
+      "text": "Kireynta guryaha ku qabo heerkii 1-da Janaayo 2023, laba sano, ka dib xadid kororka 1% sanadkiiba. Xaddidaadda waxay ku sii jiri doontaa guriga, ma aha kiraystaha.",
+      "src_hash": "d286e9599ad1"
+    },
+    "qld.housing.grn.2": {
+      "text": "Mulkiilayaashu waa inay cusboonaysiiyaan heshiiska kirada haddii aysan jirin sabab sax ah, waxaana muddada ogeysiinta diidmada cusboonaysiinta ama dhamaynta kirada xilliyeed laga kordhinayaa laba bilood ilaa lix bilood.",
+      "src_hash": "f69bb6f3b3dc"
+    },
+    "qld.housing.grn.3": {
+      "text": "Bangi dadweyne oo gobolka ah oo siiya heerarka milkiilayaasha degan oo ka hooseeya 1.5% kuwa Big Four banks-ka, taas oo Greens-ku sheegtay inay kaydin doonto kiriyaha guriga ugu horreeya celceliska $514 bishiiba. Sidoo kale waxaa jira maal-galiye guryaha ah oo dadweyne leeyahay iyo shirkad dhismo dadweyne oo xoogan.",
+      "src_hash": "c34efc88cee0"
+    },
+    "qld.housing.grn.4": {
+      "text": "100,000 guri oo dadweyne ah oo lagu dhisayo iyada oo loo marayo horumariye ay dawladdu leedahay iyo QBuild oo la ballaadhiyay. Ciyaaraha Olombikada 2032-kii, Greens waxay sheegaysaa in qorshaha ciyaaraha uusan ku jirin \"guri cusub oo dadweyne ama oo qiimo jaban\", waxayna doonaysaa in guryaha lagu dhiso dhulka dadweynaha.",
+      "src_hash": "7600202ee211"
+    },
+    "qld.housing.on.1": {
+      "text": "Qorshaha federaalka ee One Nation hoostiisa, milkiilayaasha ajnabiga ah ee guryaha Australia ku leh waxay yeelan doonaan laba sano si ay u iibiyaan ama dawladdu u qabsato hantidooda. Pauline Hanson waxay sheegtay in xeerkani khuseeyo dadka haysta viisooyin ku meel gaarka ah iyo muwaadiniinta ajnabiga ah ee ku nool dibadda, ee aan khuseyn dadka degganaanta joogtada ah, iyo in dadka aan muwaadin ahayn iyo kuwa aan degganaanta joogtada ahayn laga mamnuucayo iibsashada hanti mustaqbalka.",
+      "src_hash": "d9c11234b2a6"
+    },
+    "qld.transport.lib.1": {
+      "text": "Maalgashi kaabayaasha gaadiidka oo rikoord ah oo gaaraya $55.9 bilyan, oo ay ku jirto barnaamijka casriyeynta Bruce Highway ee $9 bilyan, iyada oo lagu soo celiyay heshiis maaliyadeed 80:20 oo la Commonwealth-ka.",
+      "src_hash": "195217a0abc9"
+    },
+    "qld.transport.lib.2": {
+      "text": "Qorshe cusub oo gaadiidka Gold Coast ah iyo \"The Wave\" oo ku xidha Sunshine Coast Airport. Qiimaha joogtada ah ee 50 senti ayaa sharci lagu xakameyn doonaa.",
+      "src_hash": "f39685d0f887"
+    },
+    "qld.transport.lib.3": {
+      "text": "Dollar miliyan 7.1 oo billion u ah Qorshaha Keenadda Ciyaaraha, iyadoo shuqullada Istaadiyaamka Brisbane ee cusub ay bilaabmayaan (koobka RSM ee Miisaaniyadda).",
+      "src_hash": "b0f2e82fc738"
+    },
+    "qld.transport.lab.1": {
+      "text": "Siyaasad gaadiidka oo Labor ah oo laga dhawaaqay doorashadii Oktoobar 2024 ka dib lagama helin ilaha la akhriyay.",
+      "src_hash": "f01481095ac5"
+    },
+    "qld.transport.grn.1": {
+      "text": "Dib u iibso Airtrain: heshiiska khuseeya khaska oo hore loo joojiyo, ka dibna gacanta dadweynaha la geliyo, iyadoo qiimaha safarka uu noqonayo 50 cent. Greens waxay soo gudbisay sharci bishii Ogosto 2026, kaas oo Guddoomiyaha golaha uu ku tilmaamay mid aan habboonayn.",
+      "src_hash": "402f4c9e69d5"
+    },
+    "qld.transport.grn.2": {
+      "text": "Ciyaaraha Olombikada 2032 ku saabsan, Greens waxay sheegtay in qorshaha dowladdu aanu lahayn \"mashaariic gaadiid dadweyne oo dheeraad ah\", waxayna doonayaan in Ciyaaraha ay ka tagaan gaadiid dadweyne oo ka wanaagsan.",
+      "src_hash": "85a69fa31c62"
+    },
+    "qld.transport.on.1": {
+      "text": "Hogaha xisbiga federaalka, Pauline Hanson, ayaa ku taageeray dhamaystirka Inland Rail kadib in loo kordhiyo ilaa Gladstone, jawaabtiisa miisaaniyadda federaalka. Ilaha la akhriyay ma bixinayaan siyaasad gaar ah oo gaadiidka Queensland ee One Nation ku saabsan qodobkan.",
+      "src_hash": "0f2016be2252"
+    },
+    "qld.budget.lib.1": {
+      "text": "Dowladdu waxay sheegtay in miisaaniyaddu leedahay kharash kaabayaasha rikoor ah oo ka badan $119 bilyan sanadaha afar ah. Tan waxaa ku jira $55.9 bilyan gaadiidka, barnaamijka hagaajinta Bruce Highway ee $9 bilyan oo ku salaysan heshiis maalgelin 80:20 oo dib loo soo celiyay, iyo Sanduuqa Dib-u-kicinta Deegaanka ee $2 bilyan.",
+      "src_hash": "02512f9e4650"
+    },
+    "qld.budget.lab.1": {
+      "text": "Siyaasad miisaaniyad oo Labor ah oo laga soo saaray doorashadii Oktoobar 2024 kadib lama helin ilaha la akhriyay.",
+      "src_hash": "1aa9ba07c086"
+    },
+    "qld.budget.grn.1": {
+      "text": "Quraacda iyo lunchka dugsiga oo bilaash ah oo laga bixinayo dakhliga macdanta, iyo $200 milyan oo loogu talagalay garoomada ciyaaraha oo leh gacan-ka-hadalka qalab ciyaareed oo $150.",
+      "src_hash": "631e2e1091da"
+    },
+    "qld.budget.on.1": {
+      "text": "Ma jiro siyaasad miisaaniyadda Queensland ee One Nation la akhriyay: websaydhka xisbiga Queensland wuxuu diiday helitaanka otomaatiga.",
+      "src_hash": "d589a7eab10f"
+    },
+    "qld.services.lib.1": {
+      "text": "Miisaaniyadda 2025-26 ee Queensland, oo ay soo gudbisay dowlada LNP, waxay ku jirtaa Qorshaha Badbaadinta Isbitaallada oo qiimihiisu yahay $18.5 bilyan. Waxay daboolaysaa 3 isbitaal oo cusub iyo 10 oo la casriyeeyay, kor u qaadista $1 bilyan ee Adeegga Gaadiidka Degdegga ee Queensland (Queensland Ambulance Service) iyo in ka badan 4,500 oo shaqaale caafimaad cusub.",
+      "src_hash": "76170f4b0947"
+    },
+    "qld.services.lib.2": {
+      "text": "Isla miisaaniyaddaas waxay liistada ku dartaa $5.6 bilyan oo loogu talagalay guryaha bulshada iyo guryaha la wadaago, iyadoo ujeedadu tahay 53,500 oo guri cusub ilaa 2044. Waxay sidoo kale liistada ku dartaa 1,600 oo askari cusub, 15 iskuul cusub oo ay ku jiraan 6 iskuul gaar ah, iyo $560 milyan oo loogu talagalay barnaamijyada ka-hortagga hore iyo dib-u-soo-celinta.",
+      "src_hash": "04a7a61196d2"
+    },
+    "qld.services.lab.1": {
+      "text": "Hogaamiyaha Labor Steven Miles wuxuu isbeddelada shaqada ee dowlada Queensland ay soo jeediyeen ku tilmaamay \"weerar ka dhan ah shaqaalaha oo ka dhacay xilligii Newman\". Soo jeedinta waxay siin doontaa ra'iisul wasaaraha ku xigeenka inuu joojiyo shaqo-joojinta shaqaalaha dowladda xaaladaha qaarkood, waxayna ka dhigi doontaa in dalabyada magdhowga dhaawaca maskaxda ee shaqaalaha dowladda, oo ay ku jiraan shaqaalaha adeegyada degdegga, ka adag yihiin.",
+      "src_hash": "8c782c619ff2"
+    },
+    "qld.services.lab.2": {
+      "text": "Labor iyo dhaqdhaqaaqa ururada shaqaalaha ayaa dhaleeceeyay sharciga xiriirka shaqada ee dawladda, oo siinaya wasiirka awoodo cusub oo uu ku joojin karo ficilada shaqada ee qaybta dadweynaha. Su'aalaha Waqtiga Su'aalaha, Miles wuxuu su'aal ka weydiiyay Wasiirka Caafimaadka Tim Nicholls oo ku saabsan kiis la xiriira wicitaanka Triple Zero, Nicholls wuxuu ku eedeeyay Labor inay raadinayso raasumaal siyaasadeed oo ku saabsan khasaare naxdin leh.",
+      "src_hash": "484bbbb92277"
+    },
+    "qld.services.grn.1": {
+      "text": "200 kiliinik GP oo dadweyne ah oo cusub sannado afar ah, 20 kalfadhi oo bilaash ah sanadkiiba oo lala yeelanayo cilmi-nafsiyeed uu dawladdu shaqaaleysiiyey, iyo maal-gelin dheeraad ah oo loogu talagalay sariiraha isbitaalada dadweynaha, unugyada iyo dhakhaatiirta.",
+      "src_hash": "439d634f171c"
+    },
+    "qld.services.on.1": {
+      "text": "Ma la akhriyn siyaasadda caafimaadka ama caddaaladda ee One Nation Queensland: websaydka xisbiga Queensland wuxuu diiday helitaanka otomaatiga ah.",
+      "src_hash": "eab3d6c6d420"
+    },
+    "qld.other.lib.1": {
+      "text": "Ismaamulka federaalka ee Coalition wuxuu sheegay in dawladda ay hogaamineyso Taylor ay dhimi doonto socdaalka badnaanta ee dibadda ee net 100,000 sannadkiiba muddo laba sano ah, ka dibna ay ku xasilliso qiyaastii 160,000 sannadka afraad. Waxay sidoo kale sheegtay inay dhimi doonto qiyaastii 650,000 oo ah dadka haya fiisas ku meel gaar ah afar sano gudahood.",
+      "src_hash": "3822cfe1b5f2"
+    },
+    "qld.other.lib.2": {
+      "text": "Dhinaca Isbahaysiga federaalka ee Coalition-ka waxay sheegaysaa inay ka dhigi doonto in la raaco Bayaanka Qiimaha Australia shuruud waajib ah oo loo baahan yahay si loo helo oo loo sii haysto fiiso. Waxay sheegaysaa in xirmada socdaalkeeda aan saameyn ku yeelan miisaaniyadda, iyada oo ay qiyaasteeda u sheegtay saameyn wanaagsan oo miisaaniyadda ah qiyaastii $260 milyan muddo afar sano ah.",
+      "src_hash": "dc11ac7b291c"
+    },
+    "qld.other.lab.1": {
+      "text": "Hogaamiyaha mucaaradka Queensland Steven Miles wuxuu ku tilmaamay isbeddelada shaqada ee uu soo jeediyay dowladda LNP \"weerar ka dhan ah shaqaalaha oo dhacay xilligii Newman\". Soo jeedinta waxaa ka mid ah awood lagu jebiyo shaqo-joojinta shaqaalaha dawladda xaaladaha qaarkood, iyo xeerar adag oo ku saabsan dacwiyada dhaawaca maskaxeed.",
+      "src_hash": "eb312a0ef349"
+    },
+    "qld.other.lab.2": {
+      "text": "Dowladda federaalka ee Labor (majirta ilaha ma muujinayo siyaasad Labor oo Queensland ah oo socdaalka ku saabsan) waxay xaddidday barnaamijka socdaalka joogtada ah ilaa 185,000 meel sannadka 2026-27, iyadoo 132,240 meel (71 boqolkiiba) loo bartilmaameedsaday baahiyaha xirfadaha.",
+      "src_hash": "a3db66a13f3b"
+    },
+    "qld.other.lab.3": {
+      "text": "Dowladda federaalka ee Labor waxay sheegtay inay ujeedinayso in socdaalka shabakadda badda ka baxsan ee dadka ka yimaadda uu noqdo 225,000 qof sannad kasta muddo saddex sano ah oo soo socota.",
+      "src_hash": "b865fbde416b"
+    },
+    "qld.other.grn.1": {
+      "text": "Xaddidaan 20% oo suuqa ah oo lagu soo rogo Coles iyo Woolworths, iyo xaddidaad qiimo oo ku saabsan liis ah 30 alaab oo muhiim ah.",
+      "src_hash": "074dd932f79d"
+    },
+    "qld.other.on.1": {
+      "text": "Xisbiga federaalka ee One Nation, oo ay hogaaminayso Pauline Hanson, wuxuu soo jeedinayaa in la dhimo 750,000 qof muddo saddex sano ah, kuwaas oo laga soo qaadayo dadka haysta fiisooyin ku meel gaarka ah iyo kuwa aan muwaadin ahayn ee ka dhaafay muddada fiisooyinkooda. Hanson wuxuu sheegay in socdaalka saafiga ah ee dalka (net overseas migration) muddadaas oo dhan uu noqon doono mid ka hooseeya eber, ka dibna la xaddido heer ah 130,000 sanadkiiba.",
+      "src_hash": "ed615ef8ea63"
+    },
+    "qld.other.on.2": {
+      "text": "Qorshaha federaalka wuxuu siin doonaa kuwa ka dhaafay fiisooyinkooda saddex bilood oo ay ku baxaan, haddii kale waxay wajahi doonaan mamnuucid weligeed ah, wuxuuna joojin doonaa socdaalka dalalka leh digniin safar oo ku saabsan argagixisada ama khataro kale oo amni oo aad u daran. Wuxuu sidoo kale yareyn doonaa kaalmada sharciga oo canshuurta laga maalgaliyo ee racfaanka fiisooyinka, wuxuuna ilaalin doonaa barnaamijyada shaqaalaha xilliyada ah sida PALM, wuxuuna u oggolaan doonaa jaamacadaha inay diiwaangeliyaan in ka badan 100,000 arday caalami ah sannadkiiba.",
+      "src_hash": "452142fd54c6"
+    },
+    "qld.other.on.3": {
+      "text": "Xildhibaan federaal oo ka tirsan One Nation, David Farley, wuxuu sheegay in kooxo gaar ah, oo ay ku jiraan shaqaalaha barnaamijka Pasifikada iyo kalkaaliyada daryeelka da'da, ay ka baxsan doonaan tirada 130,000 ee socdaalka saafiga ah ee dalka iyo in ay ku dari doonaan qiyaastii 100,000 imaanshe. Hanson wuxuu sheegay in bartilmaameedka siyaasadda uu yahay 130,000, in uu ka yar yahay badhkii heerka hadda ee Labor, iyo in shaqaalaha beeraha ee xilliyada gaaban ah aan lagu tirin socdaalka saafiga ah ee dalka.",
+      "src_hash": "a969e21fc900"
+    },
+    "qld.polls.1": {
+      "text": "DemosAU (22-ka Ogosto ilaa 2-da Sebtembar 2026, 1,291 codsade): LNP 34%, Labor 26%, One Nation 21%, Greens 11%. Labiska laba-xisbi ee doorashada: LNP 56, Labor 44. Ra'iisul wasaare ee la doorbidayo: Crisafulli 45, Miles 33.",
+      "src_hash": "405464e1542d"
+    },
+    "qld.polls.2": {
+      "text": "DemosAU (27-ka Maajo ilaa 3-da Juun 2026, 1,033 codsade): LNP 34%, Labor 25%, One Nation 24%, Greens 10%. Labiska laba-xisbi ee doorashada: LNP 58, Labor 42.",
+      "src_hash": "d63bc69c03f2"
+    },
+    "qld.polls.3": {
+      "text": "Resolve Strategic oo u shaqeysa Brisbane Times (mawjadaha Maarso iyo Abriil 2026 oo isku geeyay, 870 codsade): LNP 30%, Labor 28%, One Nation 17%, Greens 11%.",
+      "src_hash": "e5c4bda49713"
+    },
+    "qld.polls.4": {
+      "text": "Kuraasta Golaha Sharciyeynta ee 93 kuraas: LNP 53, Labor 35, Katter's Australian Party 2, Greens 1, madax-bannaan 1, hal kursi oo banaan (Stafford, ka dib markii xildhibaan madax-bannaan Jimmy Sullivan dhintay 9-da Abriil 2026). LNP waxay ka qaadatay Hinchinbrook KAP doorasho-yar oo lagu qabtay 29-ka Nofeembar 2025.",
+      "src_hash": "8889e556a4bb"
+    }
+  }
+}

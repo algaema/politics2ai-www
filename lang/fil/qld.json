@@ -1,0 +1,246 @@
+{
+  "strings": {
+    "title": {
+      "text": "Halalan sa Queensland 2028: Paghahambing ng Patakaran ng mga Partido",
+      "src_hash": "dc263c598b86"
+    },
+    "sub": {
+      "text": "Liberal National Party, Labor, Greens, One Nation. Ang ginawa o iminungkahi ng bawat partido mula nang halalan noong Oktubre 2024. Bawat punto ay may numerong pinagmulan; ang “hindi natagpuan” ay nangangahulugang hindi binanggit ng mga pinagmulang nabasa. Huling na-update noong 15 Dec 2026.",
+      "src_hash": "d38fbcba9714"
+    },
+    "notice": {
+      "text": "Namamahala ang Liberal National Party sa Queensland mula nang halalan noong 26 Oktubre 2024. Ang mga entry nito ay mga desisyon ng pamahalaan at mga hakbang sa Budget; ang mga entry ng ibang partido ay mga panukala at maaaring magbago bago ang susunod na halalan. Hindi sakop ang Katter's Australian Party (2 upuan) at ang mga independiyente. Walang natagpuang anunsyo ng patakaran ng Labor mula nang halalan, at tumanggi ang website ng One Nation sa Queensland sa awtomatikong pag-access, kaya halos walang laman ang mga column na iyon.",
+      "src_hash": "4ee16d8a76f7"
+    },
+    "cdLabel": {
+      "text": "Bilang pababa sa araw ng botohan, Sabado 28 Oktubre 2028 (8:00 am AEST, ipinapalagay na petsa)",
+      "src_hash": "4fdd016b4d37"
+    },
+    "termLine": {
+      "text": "Termino: 26 Oktubre 2024 hanggang 28 Oktubre 2028 (ipinalagay). {p}% na ang lumipas.",
+      "src_hash": "51399838d323"
+    },
+    "polled": {
+      "text": "Dumating o lumipas na ang araw ng eleksyon. Tingnan ang Electoral Commission of Queensland para sa mga resulta.",
+      "src_hash": "18ef9315c6f0"
+    },
+    "noteB": {
+      "text": "Ang mga entry ng LNP ay mula sa media release ng Premier tungkol sa Budget noong 23 Hunyo 2026; ang mga figure para sa kalusugan, paaralan, Making Queensland Safer, at Games ay mula sa buod ng RSM tungkol sa Budget, dahil hindi nabasa ang mga papel ng Budget. Ang mga pahayag tungkol sa gastos o epekto ay ipinapakita bilang pahayag ng partidong iyon. Ang mga pahina ng Greens na natagpuan ay karamihan walang petsa at itinuturing na nakatayong patakaran. Ang mga poll na ipinapakita ay mula sa DemosAU at Resolve Strategic; hindi nabasa ang iba pang pollster.",
+      "src_hash": "b2267cd717f6"
+    },
+    "pn_lab": {
+      "text": "Queensland Labor",
+      "src_hash": "8410b7e6f659"
+    },
+    "pn_lib": {
+      "text": "Liberal National Party",
+      "src_hash": "e304487721f7"
+    },
+    "pn_grn": {
+      "text": "Queensland Greens",
+      "src_hash": "c21ec07d15e0"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (Queensland)",
+      "src_hash": "9cc0c64371f9"
+    },
+    "pd_lab": {
+      "text": "Oposisyon. Lider si Steven Miles; pangalawang lider si Cameron Dick",
+      "src_hash": "545f28bba841"
+    },
+    "pd_lib": {
+      "text": "Nasa pamahalaan mula noong 28 Oktubre 2024. Premier David Crisafulli",
+      "src_hash": "490c4d0fecc7"
+    },
+    "pd_grn": {
+      "text": "Isang miyembro ng parlamento ng estado, si Michael Berkman (Maiwar)",
+      "src_hash": "fc1dde514a05"
+    },
+    "pd_on": {
+      "text": "Walang puwesto sa parlamento ng estado",
+      "src_hash": "9dbf5a0945f5"
+    },
+    "ctx": {
+      "text": "Ginanap ang huling halalan sa Queensland noong 26 Oktubre 2024{1}. May nakapirming apat na taong termino ang Queensland, na may halalan tuwing huling Sabado ng Oktubre, kaya inaasahang susunod na halalan sa 28 Oktubre 2028{2}. Ipinapalagay ang petsang iyon, hindi ito inihayag; kumpirmahin ito sa site ng Electoral Commission of Queensland.",
+      "src_hash": "94696ce1db9f"
+    }
+  },
+  "bullets": {
+    "qld.energy.lib.1": {
+      "text": "Binawi ng pamahalaang LNP ng Queensland ang mga itinakdang target para sa renewable energy na nakasaad sa batas. Ayon sa plano nito sa enerhiya, mananatiling gumagana ang mga coal plant na pag-aari ng estado hanggang hindi bababa sa 2046, isang dekada na mas matagal kaysa sa plano ng Labor.",
+      "src_hash": "8479cfc2f7fa"
+    },
+    "qld.energy.lib.2": {
+      "text": "Tinawag ni planning minister Jarrod Bleijie ang mga proyekto ng renewables upang suriin kung may lokal na suporta ang mga ito. Kabilang sa mga hakbang para mapanatiling gumagana ang mga coal plant ang pondo para sa maintenance na $1.6bn. Sinabi ng LNP na inalis nito ang paborableng pagtrato sa renewables at tinitiyak nitong sinusuportahan ng mga komunidad ang mga proyekto.",
+      "src_hash": "27a360a0a8d0"
+    },
+    "qld.energy.lib.3": {
+      "text": "Sinabi ng federal Coalition sa pamumuno ni Angus Taylor na itataas nito ang pagbabawal sa nuclear, ibabasura ang mga mandato ng net zero at ang Safeguard Mechanism, at kakanselahin ang apat na offshore wind zone. Ito ay mga federal na panukala, hindi patakaran ng estado ng Queensland.",
+      "src_hash": "3ffc991b5199"
+    },
+    "qld.energy.lab.1": {
+      "text": "Walang patakaran sa enerhiya ng Labor na inanunsyo mula nang halalan noong Oktubre 2024 ang natagpuan sa mga sanggunian na binasa.",
+      "src_hash": "d6fe021f7e81"
+    },
+    "qld.energy.grn.1": {
+      "text": "Elektrisidad na 100% pampubliko ang pagmamay-ari sa pamamagitan ng isang state-owned retailer, at 100% na renewable energy pagsapit ng 2030.",
+      "src_hash": "5b413d7f98a5"
+    },
+    "qld.energy.on.1": {
+      "text": "Sabi ng tagapagsalita ni Pauline Hanson, nagbibigay ang energy policy ng One Nation ng \"in principle\" na suporta sa small-scale renewable energy scheme para sa rooftop solar. Nanawagan din si Hanson na tapusin na ang mga subsidy para sa hangin at solar, at hindi sinabi ng partido kung kasama sa suporta nito ang home battery program.",
+      "src_hash": "7be962267106"
+    },
+    "qld.housing.lib.1": {
+      "text": "Target ng plano ng LNP ang isang milyong bahay sa loob ng 20 taon, kabilang ang $2 bilyong housing infrastructure investment fund at 53,500 karagdagang social at community homes pagsapit ng 2044. Sabi ng pamahalaan ng Queensland, nananatili silang nakatayo sa target na isang milyong bahay.",
+      "src_hash": "c51284a80346"
+    },
+    "qld.housing.lib.2": {
+      "text": "Sa unang dalawang taon nito sa gobyerno, 4,913 social at affordable homes ang naihatid at 6,574 ang kasalukuyang ginagawa. Ang 34,627 bahay na natapos sa huling financial year ay ikinukumpara sa humigit-kumulang 50,000 kada taon na kailangan ng target hanggang 2044.",
+      "src_hash": "431419847607"
+    },
+    "qld.housing.lab.1": {
+      "text": "Sinabi ni Cameron Dick, Deputy Opposition Leader ng Queensland Labor, na pinuputol ng LNP government ang abot-kayang pabahay \"sa gitna ng krisis sa abot-kayang pabahay\". Sinasabi ng gobyerno na ang pagbabago ay tungkol sa pagbabawas ng red tape at pagpapalakas ng lahat ng uri ng suplay ng pabahay.",
+      "src_hash": "a0fdfc8eb930"
+    },
+    "qld.housing.grn.1": {
+      "text": "I-freeze ang renta sa loob ng dalawang taon sa antas nito noong 1 Enero 2023, at pagkatapos ay limitahan ang pagtaas sa 1% kada taon. Mananatili ang limitasyong ito sa ari-arian, hindi sa nangungupahan.",
+      "src_hash": "d286e9599ad1"
+    },
+    "qld.housing.grn.2": {
+      "text": "Dapat i-renew ng may-ari ng ari-arian ang kontrata sa pagupahan maliban kung may balidong dahilan, at ang panahon ng abiso para sa pagtanggi sa pag-renew o pagtatapos ng periodic lease ay tataas mula dalawang buwan patungong anim na buwan.",
+      "src_hash": "f69bb6f3b3dc"
+    },
+    "qld.housing.grn.3": {
+      "text": "Isang pampublikong bangko ng estado na mag-aalok ng rate para sa mga may-ari na sila mismo ang nakatira, na 1.5% na mas mababa kaysa sa Big Four banks, na ayon sa Greens ay makatitipid sa karaniwang unang bumibili ng bahay ng $514 kada buwan. Kasama rin ang isang pampublikong pag-aari na property investor at mas malakas na pampublikong construction company.",
+      "src_hash": "c34efc88cee0"
+    },
+    "qld.housing.grn.4": {
+      "text": "100,000 pampublikong bahay na itatayo sa pamamagitan ng isang pampublikong pag-aari na developer at isang pinalawak na QBuild. Tungkol sa 2032 Olympics, sinabi ng Greens na ang plano para sa Games ay may kasamang \"walang bagong pampublikong o abot-kayang bahay\" at gusto nilang maitayo ang mga bahay sa pampublikong lupa.",
+      "src_hash": "7600202ee211"
+    },
+    "qld.housing.on.1": {
+      "text": "Ayon sa pambansang plataporma ng One Nation, ang mga dayuhang may-ari ng bahay sa Australia ay bibigyan ng dalawang taon para ibenta ito o kunin ng pamahalaan ang ari-arian. Sinabi ni Pauline Hanson na sakop ng patakaran ang mga may pansamantalang visa at mga dayuhang mamamayang naninirahan sa ibang bansa, hindi ang mga permanenteng residente, at na ang mga hindi mamamayan at hindi permanenteng residente ay ipagbabawal na bumili ng ari-arian sa hinaharap.",
+      "src_hash": "d9c11234b2a6"
+    },
+    "qld.transport.lib.1": {
+      "text": "Rekord na $55.9 bilyong puhunan sa imprastraktura ng transportasyon, kabilang ang programa ng pagpapabuti ng Bruce Highway na nagkakahalaga ng $9 bilyon sa ilalim ng naibalik na kasunduan sa pondo na 80:20 kasama ang Commonwealth.",
+      "src_hash": "195217a0abc9"
+    },
+    "qld.transport.lib.2": {
+      "text": "Isang bagong Gold Coast Transport Plan at \"The Wave\" patungo sa Sunshine Coast Airport. Ang permanenteng pamasahe na 50 sentimo ay isasabatas.",
+      "src_hash": "f39685d0f887"
+    },
+    "qld.transport.lib.3": {
+      "text": "$7.1 bilyon para sa Games Delivery Plan, na may pagsisimula ng trabaho sa bagong Brisbane Stadium (buod ng RSM tungkol sa Budget).",
+      "src_hash": "b0f2e82fc738"
+    },
+    "qld.transport.lab.1": {
+      "text": "Walang patakaran sa transportasyon ng Labor na inanunsyo mula nang halalan noong Oktubre 2024 ang natagpuan sa mga sanggunian na binasa.",
+      "src_hash": "f01481095ac5"
+    },
+    "qld.transport.grn.1": {
+      "text": "Bilhin muli ang Airtrain: tapusin nang maaga ang kontrata ng pribatisasyon at ibalik ito sa kamay ng publiko, na may pamasahe na 50 sentimo. Naghain ang Greens ng panukalang batas noong Agosto 2026, na ibinasura ng Speaker dahil wala sa kaayusan.",
+      "src_hash": "402f4c9e69d5"
+    },
+    "qld.transport.grn.2": {
+      "text": "Tungkol sa Olympics ng 2032, sinasabi ng Greens na ang plano ng pamahalaan ay may \"walang dagdag na proyekto ng pampublikong transportasyon\" at nais nilang iwan ng Games ang mas mahusay na pampublikong transportasyon.",
+      "src_hash": "85a69fa31c62"
+    },
+    "qld.transport.on.1": {
+      "text": "Sa kanyang tugon sa pederal na badyet, sinuportahan ng lider ng pederal na partido, si Pauline Hanson, ang pagkukumpleto ng Inland Rail at ang pagpapalawig nito hanggang Gladstone. Walang ibinigay na patakaran sa transportasyon na partikular sa Queensland ang mga sanggunian ng One Nation tungkol dito.",
+      "src_hash": "0f2016be2252"
+    },
+    "qld.budget.lib.1": {
+      "text": "Sinasabi ng Pamahalaan na ang Badyet ay may rekord na paggastos sa imprastraktura na higit sa $119 bilyon sa loob ng apat na taon. Kabilang dito ang $55.9 bilyon para sa transportasyon, ang $9 bilyon na programa sa pagpapaayos ng Bruce Highway sa ilalim ng naibalik na kasunduan sa pondo na 80:20, at ang $2 bilyon na Residential Activation Fund.",
+      "src_hash": "02512f9e4650"
+    },
+    "qld.budget.lab.1": {
+      "text": "Walang natagpuang patakaran sa badyet ng Labor na inihayag mula noong halalan noong Oktubre 2024 sa mga sanggunian na binasa.",
+      "src_hash": "1aa9ba07c086"
+    },
+    "qld.budget.grn.1": {
+      "text": "Libreng almusal at tanghalian sa paaralan na pinondohan mula sa royalty ng pagmimina, at $200 milyon para sa mga palaruan ng isports, kasama ang $150 na rebate para sa kagamitang pampalakasan.",
+      "src_hash": "631e2e1091da"
+    },
+    "qld.budget.on.1": {
+      "text": "Walang patakaran sa badyet ng One Nation Queensland ang nabasa: tinanggihan ng website ng partido sa Queensland ang awtomatikong pag-access.",
+      "src_hash": "d589a7eab10f"
+    },
+    "qld.services.lib.1": {
+      "text": "Ang 2025-26 na badyet ng Queensland, na inihain ng pamahalaang LNP, ay may kasamang $18.5 bilyong Hospital Rescue Plan. Sakop nito ang 3 bagong ospital at 10 inayos na ospital, $1 bilyong dagdag para sa Queensland Ambulance Service, at mahigit 4,500 bagong manggagawang pangkalusugan.",
+      "src_hash": "76170f4b0947"
+    },
+    "qld.services.lib.2": {
+      "text": "Nakalista rin sa parehong badyet ang $5.6 bilyon para sa panlipunan at pangkomunidad na pabahay, na layuning magkaroon ng 53,500 bagong tahanan pagsapit ng 2044. Nakalista rin dito ang 1,600 bagong recruit ng pulis, 15 bagong paaralan kabilang ang 6 na special school, at $560 milyon para sa mga programa ng maagang interbensyon at rehabilitasyon.",
+      "src_hash": "04a7a61196d2"
+    },
+    "qld.services.lab.1": {
+      "text": "Tinawag ng lider ng Labor na si Steven Miles ang iminungkahing pagbabago sa lugar ng trabaho ng pamahalaan ng Queensland na \"atake sa mga manggagawa noong panahon ni Newman\". Papayagan ng mga panukala ang deputy premier na wakasan ang mga welga ng pampublikong sektor sa ilang kalagayan, at gagawing mas mahirap ang mga claim para sa kompensasyon sa psychological injury ng mga kawani ng pampublikong sektor, kabilang ang mga manggagawa sa emergency services.",
+      "src_hash": "8c782c619ff2"
+    },
+    "qld.services.lab.2": {
+      "text": "Binatikos ng Labor at ng kilusang paggawa ang panukalang batas ng pamahalaan tungkol sa relasyong industriyal dahil sa mga bagong kapangyarihang ibinibigay nito sa ministro upang wakasan ang mga welga o aksiyong industriyal sa sektor ng pampublikong serbisyo. Sa Question Time, tinanong ni Miles si Health Minister Tim Nicholls tungkol sa isang kaso na may kinalaman sa isang tawag sa Triple Zero, at inakusahan ni Nicholls ang Labor na naghahangad ng pulitikal na kapital mula sa isang trahedyang pagkawala.",
+      "src_hash": "484bbbb92277"
+    },
+    "qld.services.grn.1": {
+      "text": "200 bagong pampublikong GP clinic sa loob ng apat na taon, 20 libreng sesyon bawat taon kasama ang isang psychologist na empleyado ng estado, at mas maraming pondo para sa mga kama sa pampublikong ospital, mga nars, at mga doktor.",
+      "src_hash": "439d634f171c"
+    },
+    "qld.services.on.1": {
+      "text": "Walang nabasang patakaran ng One Nation Queensland tungkol sa kalusugan o hustisya: tumanggi ang website ng partido sa Queensland sa awtomatikong pag-access.",
+      "src_hash": "eab3d6c6d420"
+    },
+    "qld.other.lib.1": {
+      "text": "Sinasabi ng federal Coalition na kapag sila ang namuno sa pamumuno ni Taylor, bawasan nila ang netong migrasyon mula sa ibang bansa sa 100,000 bawat taon sa loob ng dalawang taon, at pagkatapos ay magpapatatag ito sa humigit-kumulang 160,000 sa ikaapat na taon. Sinasabi rin nila na babawasan nila ng humigit-kumulang 650,000 ang bilang ng mga may pansamantalang visa sa loob ng apat na taon.",
+      "src_hash": "3822cfe1b5f2"
+    },
+    "qld.other.lib.2": {
+      "text": "Sinasabi ng pederal na Coalition na gagawin nilang mandatoryong kondisyon ang pagsunod sa Australian Values Statement para sa pagkuha at pagpapanatili ng visa. Sinasabi rin nilang walang epekto sa badyet ang kanilang migration package, at ayon sa sarili nilang pagtataya, may positibong epekto ito sa badyet na humigit-kumulang $260 milyon sa loob ng apat na taon.",
+      "src_hash": "dc11ac7b291c"
+    },
+    "qld.other.lab.1": {
+      "text": "Tinawag ni Steven Miles, lider ng oposisyon sa Queensland, na \"pag-atake sa mga manggagawa noong panahon ni Newman\" ang iminungkahing pagbabago sa paggawa ng pamahalaang LNP. Kabilang sa mga panukala ang kapangyarihang buwagin ang mga welga sa pampublikong sektor sa ilang sitwasyon, at mas mahigpit na patakaran para sa mga claim ng sikolohikal na pinsala.",
+      "src_hash": "eb312a0ef349"
+    },
+    "qld.other.lab.2": {
+      "text": "Nilimitahan ng pederal na pamahalaang Labor (walang patakaran ng Queensland Labor tungkol sa migrasyon na lumalabas sa mga sanggunian) ang permanenteng programa ng migrasyon sa 185,000 puwesto para sa 2026-27, at 132,240 na puwesto (71 porsyento) ang nakatuon sa kakulangan ng kasanayan.",
+      "src_hash": "a3db66a13f3b"
+    },
+    "qld.other.lab.3": {
+      "text": "Sinasabi ng pederal na pamahalaang Labor na layunin nitong magkaroon ng netong migrasyon mula sa ibang bansa na 225,000 katao bawat taon sa susunod na tatlong taon.",
+      "src_hash": "b865fbde416b"
+    },
+    "qld.other.grn.1": {
+      "text": "Limitasyon na 20% na bahagi sa merkado para sa Coles at Woolworths, at mga takda sa presyo para sa listahan ng 30 pangunahing bilihin.",
+      "src_hash": "074dd932f79d"
+    },
+    "qld.other.on.1": {
+      "text": "Iminumungkahi ng federal na partidong One Nation, na pinamumunuan ni Pauline Hanson, na bawasan ng 750,000 katao sa loob ng tatlong taon. Manggagaling ang mga ito sa mga may pansamantalang visa at sa mga hindi mamamayan na lampas na sa panahon ng kanilang visa. Sinabi ni Hanson na magiging negatibo ang netong overseas migration sa mga taong iyon, at pagkatapos ay panatilihin ito sa tuktok na 130,000 kada taon.",
+      "src_hash": "ed615ef8ea63"
+    },
+    "qld.other.on.2": {
+      "text": "Ayon sa federal na plano, bibigyan ng tatlong buwan ang mga lumampas sa visa para umalis, o haharap sa habambuhay na pagbabawal. Ipapatigil din nito ang migrasyon mula sa mga bansang may babala sa paglalakbay dahil sa terorismo o iba pang matinding panganib sa seguridad. Puputulin din nito ang legal na tulong na pinondohan ng buwis para sa mga apela sa visa, pananatilihin ang mga programang pang-seasonal na manggagawa gaya ng PALM, at papayagan ang mga unibersidad na magpatala ng higit sa 100,000 internasyonal na estudyante kada taon.",
+      "src_hash": "452142fd54c6"
+    },
+    "qld.other.on.3": {
+      "text": "Sinabi ng federal na MP ng One Nation na si David Farley na ang ilang grupo, kabilang ang mga manggagawa sa Pacific scheme at mga nars sa aged care, ay hindi bibilangin sa 130,000 na netong overseas migration at magdaragdag ng humigit-kumulang 100,000 dumating. Sinabi ni Hanson na ang target ng patakaran ay 130,000, na mas mababa sa kalahati ng kasalukuyang antas ng Labor, at na ang mga panandaliang pana-panahong manggagawa sa agrikultura ay hindi binibilang sa netong overseas migration.",
+      "src_hash": "a969e21fc900"
+    },
+    "qld.polls.1": {
+      "text": "DemosAU (22 Agosto hanggang 2 Setyembre 2026, 1,291 botante): LNP 34%, Labor 26%, One Nation 21%, Greens 11%. Dalawang-partidong kagustuhan: LNP 56, Labor 44. Gustong premier: Crisafulli 45, Miles 33.",
+      "src_hash": "405464e1542d"
+    },
+    "qld.polls.2": {
+      "text": "DemosAU (27 Mayo hanggang 3 Hunyo 2026, 1,033 botante): LNP 34%, Labor 25%, One Nation 24%, Greens 10%. Dalawang-partidong kagustuhan: LNP 58, Labor 42.",
+      "src_hash": "d63bc69c03f2"
+    },
+    "qld.polls.3": {
+      "text": "Resolve Strategic para sa Brisbane Times (pinagsamang alon ng Marso at Abril 2026, 870 botante): LNP 30%, Labor 28%, One Nation 17%, Greens 11%.",
+      "src_hash": "e5c4bda49713"
+    },
+    "qld.polls.4": {
+      "text": "Mga upuan sa 93-upuang Legislative Assembly: LNP 53, Labor 35, Katter's Australian Party 2, Greens 1, independent 1, isang bakante (Stafford, matapos mamatay ang independent na MP na si Jimmy Sullivan noong 9 Abril 2026). Nakuha ng LNP ang Hinchinbrook mula sa KAP sa by-election noong 29 Nobyembre 2025.",
+      "src_hash": "8889e556a4bb"
+    }
+  }
+}

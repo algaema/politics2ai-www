@@ -1,0 +1,246 @@
+{
+  "strings": {
+    "title": {
+      "text": "Verkiezingen Queensland 2028: vergelijking van partijstandpunten",
+      "src_hash": "dc263c598b86"
+    },
+    "sub": {
+      "text": "Liberal National Party, Labor, Greens, One Nation. Wat elke partij sinds de verkiezingen van oktober 2024 heeft gedaan of voorgesteld. Elk punt heeft een genummerde bron; „niet gevonden” betekent dat de gelezen bronnen dit niet vermeldden. Laatst bijgewerkt op 15 december 2026.",
+      "src_hash": "d38fbcba9714"
+    },
+    "notice": {
+      "text": "De Liberal National Party regeert Queensland sinds de verkiezingen van 26 oktober 2024. De vermeldingen van deze partij zijn regeringsbeslissingen en begrotingsmaatregelen; de vermeldingen van de andere partijen zijn voorstellen en kunnen vóór de volgende verkiezingen nog veranderen. Katter's Australian Party (2 zetels) en onafhankelijken worden niet behandeld. Er zijn geen aankondigingen van Labor-beleid sinds de verkiezingen gevonden, en de Queenslandse website van One Nation weigerde geautomatiseerde toegang, dus die kolommen zijn grotendeels leeg.",
+      "src_hash": "4ee16d8a76f7"
+    },
+    "cdLabel": {
+      "text": "Aftellen tot de verkiezingsdag, zaterdag 28 oktober 2028 (8:00 uur AEST, aangenomen datum)",
+      "src_hash": "4fdd016b4d37"
+    },
+    "termLine": {
+      "text": "Termijn: 26 oktober 2024 tot 28 oktober 2028 (aangenomen). {p}% verstreken.",
+      "src_hash": "51399838d323"
+    },
+    "polled": {
+      "text": "De verkiezingsdag is aangebroken of voorbij. Raadpleeg de Electoral Commission of Queensland voor de resultaten.",
+      "src_hash": "18ef9315c6f0"
+    },
+    "noteB": {
+      "text": "De vermeldingen van de LNP komen uit het persbericht van de premier over de begroting van 23 juni 2026; de cijfers voor gezondheid, scholen, Making Queensland Safer en de Games komen uit de samenvatting van de begroting door RSM, omdat de begrotingsdocumenten niet konden worden gelezen. Uitspraken over kosten of effecten worden weergegeven als de claim van die partij. De gevonden pagina's van de Greens zijn grotendeels ongedateerd en worden behandeld als vastgesteld beleid. De getoonde peilingen zijn van DemosAU en Resolve Strategic; andere peilingbureaus zijn niet gelezen.",
+      "src_hash": "b2267cd717f6"
+    },
+    "pn_lab": {
+      "text": "Queensland Labor",
+      "src_hash": "8410b7e6f659"
+    },
+    "pn_lib": {
+      "text": "Liberal National Party",
+      "src_hash": "e304487721f7"
+    },
+    "pn_grn": {
+      "text": "Queensland Greens",
+      "src_hash": "c21ec07d15e0"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (Queensland)",
+      "src_hash": "9cc0c64371f9"
+    },
+    "pd_lab": {
+      "text": "Oppositie. Leider Steven Miles; vicevoorzitter Cameron Dick",
+      "src_hash": "545f28bba841"
+    },
+    "pd_lib": {
+      "text": "Sinds 28 oktober 2024 in regering. Premier David Crisafulli",
+      "src_hash": "490c4d0fecc7"
+    },
+    "pd_grn": {
+      "text": "Eén parlementslid in het staatsparlement, Michael Berkman (Maiwar)",
+      "src_hash": "fc1dde514a05"
+    },
+    "pd_on": {
+      "text": "Geen zetels in het staatsparlement",
+      "src_hash": "9dbf5a0945f5"
+    },
+    "ctx": {
+      "text": "De laatste verkiezingen in Queensland werden gehouden op 26 oktober 2024{1}. Queensland kent vaste zittingsperioden van vier jaar, met verkiezingen op de laatste zaterdag van oktober, dus de volgende verkiezingen worden naar verwachting gehouden op 28 oktober 2028{2}. Die datum is een aanname en niet aangekondigd; controleer haar op de website van de Electoral Commission of Queensland.",
+      "src_hash": "94696ce1db9f"
+    }
+  },
+  "bullets": {
+    "qld.energy.lib.1": {
+      "text": "De Queenslandse LNP-regering heeft de wettelijk vastgelegde doelstellingen voor hernieuwbare energie ingetrokken. Haar energieplan laat staatseigen kolencentrales draaien tot minstens 2046, tien jaar langer dan het plan van Labor.",
+      "src_hash": "8479cfc2f7fa"
+    },
+    "qld.energy.lib.2": {
+      "text": "Minister van Ruimtelijke Ordening Jarrod Bleijie heeft projecten voor hernieuwbare energie naar zich toe getrokken om na te gaan of ze lokale steun hebben. Maatregelen om kolencentrales in bedrijf te houden omvatten een onderhoudsfonds van 1,6 miljard dollar. De LNP stelt dat ze de gunstige behandeling van hernieuwbare energie heeft afgeschaft en dat ze ervoor zorgt dat gemeenschappen projecten steunen.",
+      "src_hash": "27a360a0a8d0"
+    },
+    "qld.energy.lib.3": {
+      "text": "De federale Coalitie onder Angus Taylor zegt dat ze het kernenergieverbod zal opheffen, de verplichtingen voor netto nul en het Safeguard Mechanism zal schrappen, en vier zones voor windenergie op zee zal annuleren. Dit zijn federale voorstellen, geen beleid van de deelstaat Queensland.",
+      "src_hash": "3ffc991b5199"
+    },
+    "qld.energy.lab.1": {
+      "text": "In de geraadpleegde bronnen is geen energiebeleid van Labor gevonden dat is aangekondigd sinds de verkiezingen van oktober 2024.",
+      "src_hash": "d6fe021f7e81"
+    },
+    "qld.energy.grn.1": {
+      "text": "100 % openbare elektriciteit via een staatsbedrijf als leverancier, en 100 % hernieuwbare energie tegen 2030.",
+      "src_hash": "5b413d7f98a5"
+    },
+    "qld.energy.on.1": {
+      "text": "Een woordvoerder van Pauline Hanson zegt dat het energiebeleid van One Nation \"in beginsel\" steun geeft aan de regeling voor kleinschalige hernieuwbare energie voor zonnepanelen op daken. Hanson heeft ook opgeroepen om de subsidies voor wind- en zonne-energie af te bouwen, en de partij heeft niet gezegd of haar steun ook het programma voor thuisbatterijen omvat.",
+      "src_hash": "7be962267106"
+    },
+    "qld.housing.lib.1": {
+      "text": "Het plan van de LNP streeft naar één miljoen woningen in 20 jaar, met een investeringsfonds voor woningbouwinfrastructuur van 2 miljard dollar en 53.500 extra sociale en gemeenschapswoningen tegen 2044. De regering van Queensland zegt dat ze achter het doel van één miljoen woningen blijft staan.",
+      "src_hash": "c51284a80346"
+    },
+    "qld.housing.lib.2": {
+      "text": "In de eerste twee jaar van de regering zijn 4.913 sociale en betaalbare woningen opgeleverd en 6.574 zijn in aanbouw. De 34.627 woningen die in het afgelopen boekjaar zijn voltooid, staan tegenover de ongeveer 50.000 per jaar die het doel tot 2044 vereist.",
+      "src_hash": "431419847607"
+    },
+    "qld.housing.lab.1": {
+      "text": "Cameron Dick, adjunct-leider van de oppositie van Queensland Labor, zegt dat de LNP-regering \"betaalbare huisvesting schrapt midden in een crisis rond de betaalbaarheid van wonen\". De regering zegt dat de wijziging gaat over het schrappen van rode tape en het vergroten van alle soorten woningaanbod.",
+      "src_hash": "a0fdfc8eb930"
+    },
+    "qld.housing.grn.1": {
+      "text": "Huren bevriezen gedurende twee jaar op het niveau van 1 januari 2023, daarna verhogingen beperken tot 1% per jaar. De begrenzing zou bij de woning blijven, niet bij de huurder.",
+      "src_hash": "d286e9599ad1"
+    },
+    "qld.housing.grn.2": {
+      "text": "Verhuurders moeten een huurcontract verlengen tenzij er een geldige reden is, en de opzegtermijn voor het weigeren van een verlenging of het beëindigen van een huurcontract van onbepaalde duur stijgt van twee maanden naar zes.",
+      "src_hash": "f69bb6f3b3dc"
+    },
+    "qld.housing.grn.3": {
+      "text": "Een publieke bank van de staat die hypotheektarieven voor eigenaar-bewoners aanbiedt die 1,5% lager liggen dan die van de Big Four-banken, wat de Greens zeggen de gemiddelde eerstekoper $514 per maand zou besparen. Ook een publiek eigendom van een vastgoedbelegger en een sterker publiek bouwbedrijf.",
+      "src_hash": "c34efc88cee0"
+    },
+    "qld.housing.grn.4": {
+      "text": "100.000 openbare woningen gebouwd via een publiek eigendom ontwikkelaar en een uitgebreid QBuild. Over de Olympische Spelen van 2032 zeggen de Greens dat het plan voor de Spelen \"geen nieuwe openbare of betaalbare woningen\" bevat, en willen ze woningen op openbare grond laten bouwen.",
+      "src_hash": "7600202ee211"
+    },
+    "qld.housing.on.1": {
+      "text": "Volgens het federale platform van One Nation zouden buitenlandse eigenaren van woningen in Australië twee jaar de tijd krijgen om te verkopen, anders wordt het pand door de overheid in beslag genomen. Pauline Hanson zei dat de regel geldt voor houders van tijdelijke visa en buitenlandse burgers die in het buitenland wonen, niet voor permanente bewoners, en dat niet-burgers en niet-permanente bewoners geen toekomstig vastgoed meer zouden mogen kopen.",
+      "src_hash": "d9c11234b2a6"
+    },
+    "qld.transport.lib.1": {
+      "text": "Een recordbedrag van 55,9 miljard dollar aan investeringen in transportinfrastructuur, waaronder het programma van 9 miljard dollar voor de upgrade van de Bruce Highway onder een hersteld financieringsakkoord van 80:20 met het Gemenebest.",
+      "src_hash": "195217a0abc9"
+    },
+    "qld.transport.lib.2": {
+      "text": "Een nieuw Gold Coast Transport Plan en \"The Wave\" naar de luchthaven van Sunshine Coast. Permanente tarieven van 50 cent worden wettelijk verankerd.",
+      "src_hash": "f39685d0f887"
+    },
+    "qld.transport.lib.3": {
+      "text": "7,1 miljard dollar voor het Games Delivery Plan, met het begin van de werkzaamheden aan het nieuwe Brisbane Stadium (samenvatting van de begroting door RSM).",
+      "src_hash": "b0f2e82fc738"
+    },
+    "qld.transport.lab.1": {
+      "text": "Er is in de geraadpleegde bronnen geen Labour-transportbeleid gevonden dat is aangekondigd sinds de verkiezingen van oktober 2024.",
+      "src_hash": "f01481095ac5"
+    },
+    "qld.transport.grn.1": {
+      "text": "De Airtrain terugkopen: het privatiseringscontract vroegtijdig beëindigen en de Airtrain in publieke handen brengen, met tarieven van 50 cent. De Greens dienden in augustus 2026 een wetsvoorstel in, dat de Speaker niet-ontvankelijk verklaarde.",
+      "src_hash": "402f4c9e69d5"
+    },
+    "qld.transport.grn.2": {
+      "text": "Over de Olympische Spelen van 2032 zeggen de Greens dat het plan van de regering \"geen extra openbaarvervoerprojecten\" bevat, en willen ze dat de Spelen beter openbaar vervoer achterlaten.",
+      "src_hash": "85a69fa31c62"
+    },
+    "qld.transport.on.1": {
+      "text": "Die landelijke partijleider, Pauline Hanson, steunde in haar reactie op de federale begroting de voltooiing van de Inland Rail en de verlenging ervan tot Gladstone. De bronnen geven voor dit punt geen Queensland-specifiek vervoersbeleid van One Nation.",
+      "src_hash": "0f2016be2252"
+    },
+    "qld.budget.lib.1": {
+      "text": "De regering stelt dat de begroting een recordbedrag van meer dan 119 miljard dollar aan infrastructuurinvesteringen over vier jaar bevat. Dit omvat 55,9 miljard dollar voor vervoer, het Bruce Highway-upgradeprogramma van 9 miljard dollar met een hersteld financieringsakkoord van 80:20, en een Residential Activation Fund van 2 miljard dollar.",
+      "src_hash": "02512f9e4650"
+    },
+    "qld.budget.lab.1": {
+      "text": "In de gelezen bronnen is geen Labour-begrotingsbeleid gevonden dat is aangekondigd sinds de verkiezingen van oktober 2024.",
+      "src_hash": "1aa9ba07c086"
+    },
+    "qld.budget.grn.1": {
+      "text": "Gratis ontbijt en lunch op scholen, betaald uit mijnbouwroyalties, en 200 miljoen dollar voor sportvelden met kortingen van 150 dollar op sportuitrusting.",
+      "src_hash": "631e2e1091da"
+    },
+    "qld.budget.on.1": {
+      "text": "Er is geen beleidsstandpunt van One Nation Queensland over de begroting gelezen: de Queensland-website van de partij weigerde geautomatiseerde toegang.",
+      "src_hash": "d589a7eab10f"
+    },
+    "qld.services.lib.1": {
+      "text": "De begroting 2025-26 van Queensland, gepresenteerd door de LNP-regering, bevat een Hospital Rescue Plan van 18,5 miljard dollar. Het omvat 3 nieuwe en 10 gerenoveerde ziekenhuizen, een extra miljard dollar voor de Queensland Ambulance Service en meer dan 4.500 nieuwe zorgmedewerkers.",
+      "src_hash": "76170f4b0947"
+    },
+    "qld.services.lib.2": {
+      "text": "Dezelfde begroting noemt 5,6 miljard dollar voor sociale en gemeenschapswoningen, met als doel 53.500 nieuwe woningen tegen 2044. Ook vermeldt ze 1.600 nieuwe politieaanwervingen, 15 nieuwe scholen waaronder 6 speciale scholen, en 560 miljoen dollar voor programma's voor vroege interventie en revalidatie.",
+      "src_hash": "04a7a61196d2"
+    },
+    "qld.services.lab.1": {
+      "text": "Labour-leider Steven Miles noemde de voorgestelde werkplekwijzigingen van de Queenslandse regering een \"aanval op werknemers in de Newman-periode\". De voorstellen zouden de vice-premier in bepaalde omstandigheden de mogelijkheid geven stakingen in de publieke sector te beëindigen, en zouden claims voor compensatie bij psychisch letsel moeilijker maken voor ambtenaren, inclusief werknemers van hulpdiensten.",
+      "src_hash": "8c782c619ff2"
+    },
+    "qld.services.lab.2": {
+      "text": "Labor en de vakbeweging hebben kritiek geuit op het wetsvoorstel van de regering over arbeidsverhoudingen vanwege de nieuwe bevoegdheden die het de minister geeft om acties van werknemers in de publieke sector te beëindigen. Tijdens het vragenuur vroeg Miles aan minister van Volksgezondheid Tim Nicholls naar een zaak rond een noodoproep naar 000, en Nicholls beschuldigde Labor ervan politiek kapitaal te willen slaan uit een tragisch verlies.",
+      "src_hash": "484bbbb92277"
+    },
+    "qld.services.grn.1": {
+      "text": "200 nieuwe openbare huisartsenklinieken over vier jaar, 20 gratis sessies per jaar bij een door de staat aangestelde psycholoog, en meer financiering voor bedden, verpleegkundigen en artsen in openbare ziekenhuizen.",
+      "src_hash": "439d634f171c"
+    },
+    "qld.services.on.1": {
+      "text": "Er is geen gezondheids- of justitiebeleid van One Nation Queensland gelezen: de website van de partij in Queensland weigerde geautomatiseerde toegang.",
+      "src_hash": "eab3d6c6d420"
+    },
+    "qld.other.lib.1": {
+      "text": "De federale Coalitie stelt dat een regering onder leiding van Taylor de netto-immigratie over twee jaar zou terugbrengen tot 100.000 per jaar, en daarna in jaar vier zou stabiliseren op ongeveer 160.000. Ook stelt de partij dat zij het aantal houders van tijdelijke visa over vier jaar met ongeveer 650.000 zou verminderen.",
+      "src_hash": "3822cfe1b5f2"
+    },
+    "qld.other.lib.2": {
+      "text": "De federale Coalitie stelt dat naleving van een Australische waardenverklaring een bindende voorwaarde wordt voor het verkrijgen en behouden van een visum. Zij stelt dat haar migratiepakket budgetneutraal is, met een eigen raming van een positief begrotingseffect van ongeveer 260 miljoen dollar over vier jaar.",
+      "src_hash": "dc11ac7b291c"
+    },
+    "qld.other.lab.1": {
+      "text": "Steven Miles, leider van de oppositie in Queensland, noemde de voorgestelde wijzigingen van de LNP-regering op het gebied van werk een \"aanval op werknemers uit de Newman-tijd\". De voorstellen omvatten de bevoegdheid om stakingen in de publieke sector onder bepaalde omstandigheden te breken, en strengere regels voor claims wegens psychisch letsel.",
+      "src_hash": "eb312a0ef349"
+    },
+    "qld.other.lab.2": {
+      "text": "De federale Labor-regering (in de bronnen verschijnt geen Queensland Labor-beleid over migratie) heeft het permanente migratieprogramma voor 2026-27 beperkt tot 185.000 plaatsen, waarvan 132.240 plaatsen (71 procent) gericht zijn op tekorten aan vaardigheden.",
+      "src_hash": "a3db66a13f3b"
+    },
+    "qld.other.lab.3": {
+      "text": "De federale Labor-regering zegt te streven naar een netto migratie van overzee van 225.000 mensen per jaar over de komende drie jaar.",
+      "src_hash": "b865fbde416b"
+    },
+    "qld.other.grn.1": {
+      "text": "Een marktaandeelgrens van 20% voor Coles en Woolworths, en prijsplafonds op een lijst van 30 basisproducten.",
+      "src_hash": "074dd932f79d"
+    },
+    "qld.other.on.1": {
+      "text": "De federale partij One Nation, geleid door Pauline Hanson, stelt voor om in drie jaar 750.000 mensen te laten vertrekken, afkomstig uit houders van tijdelijke visa en niet-burgers die hun visum overschrijden. Hanson zegt dat de netto migratie over die jaren netto-negatief zou zijn, waarna ze wordt beperkt tot een maximum van 130.000 per jaar.",
+      "src_hash": "ed615ef8ea63"
+    },
+    "qld.other.on.2": {
+      "text": "Het federale plan zou visumoverschrijders drie maanden geven om te vertrekken, anders volgt een levenslang verbod, en zou de migratie stilleggen vanuit landen met reisadviezen voor terrorisme of andere extreme veiligheidsrisico's. Ook zouden de uit belastinggeld gefinancierde rechtsbijstand voor visumberoepen worden verminderd, zouden seizoensarbeidsprogramma's zoals PALM blijven bestaan, en zouden universiteiten jaarlijks meer dan 100.000 internationale studenten mogen inschrijven.",
+      "src_hash": "452142fd54c6"
+    },
+    "qld.other.on.3": {
+      "text": "Federaal One Nation-Kamerlid David Farley zei dat bepaalde groepen, waaronder werknemers uit de Pacific-regeling en verpleegkundigen in de ouderenzorg, buiten het cijfer van 130.000 netto migratie zouden vallen en zo'n 100.000 extra aankomsten zouden toevoegen. Hanson zei dat het beleidsdoel 130.000 is, dat dit minder dan de helft is van het huidige niveau van Labor, en dat kortetermijn-seizoensarbeiders in de landbouw niet worden meegeteld in de netto migratie.",
+      "src_hash": "a969e21fc900"
+    },
+    "qld.polls.1": {
+      "text": "DemosAU (22 augustus tot 2 september 2026, 1.291 kiezers): LNP 34%, Labor 26%, One Nation 21%, Groenen 11%. Tweepartijenvoorkeur: LNP 56, Labor 44. Voorkeur als premier: Crisafulli 45, Miles 33.",
+      "src_hash": "405464e1542d"
+    },
+    "qld.polls.2": {
+      "text": "DemosAU (27 mei tot 3 juni 2026, 1.033 kiezers): LNP 34%, Labor 25%, One Nation 24%, Groenen 10%. Tweepartijenvoorkeur: LNP 58, Labor 42.",
+      "src_hash": "d63bc69c03f2"
+    },
+    "qld.polls.3": {
+      "text": "Resolve Strategic voor Brisbane Times (golven van maart en april 2026 samengevoegd, 870 kiezers): LNP 30%, Labor 28%, One Nation 17%, Groenen 11%.",
+      "src_hash": "e5c4bda49713"
+    },
+    "qld.polls.4": {
+      "text": "Zetels in de Legislative Assembly van 93 zetels: LNP 53, Labor 35, Katter's Australian Party 2, Groenen 1, onafhankelijk 1, één vacature (Stafford, nadat onafhankelijk parlementslid Jimmy Sullivan op 9 april 2026 overleed). De LNP won Hinchinbrook van KAP bij een tussentijdse verkiezing op 29 november 2025.",
+      "src_hash": "8889e556a4bb"
+    }
+  }
+}

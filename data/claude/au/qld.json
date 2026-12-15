@@ -3,16 +3,30 @@
   "jurisdiction": "au",
   "election": "qld",
   "election_date": "2028-10-28",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-15",
   "provider": "claude",
   "model": "claude-sonnet-5-5",
   "party_sources": {
     "lib": [
       "qld.premierBudget",
-      "qld.rsmBudget"
+      "qld.rsmBudget",
+      "qld.9d13aa5d",
+      "qld.de103de8",
+      "qld.88786821",
+      "qld.b3813cc2",
+      "qld.e39334e7",
+      "qld.8006ec3c",
+      "qld.c84af06a",
+      "qld.c6738b59",
+      "qld.c18153d8",
+      "qld.ed631be8"
     ],
     "lab": [
-      "qld.milesWiki"
+      "qld.milesWiki",
+      "qld.22c2826c",
+      "qld.e6d92ada",
+      "qld.c4e4b8d8",
+      "qld.52679c52"
     ],
     "grn": [
       "qld.grnHousing",
@@ -20,7 +34,13 @@
       "qld.berkCol"
     ],
     "on": [
-      "qld.wiki2024"
+      "qld.wiki2024",
+      "qld.ef71124d",
+      "qld.4a42c571",
+      "qld.bfe3c3c7",
+      "qld.ed73d0bc",
+      "qld.30e1a71f",
+      "qld.7977d4a7"
     ]
   },
   "date_sources": [
@@ -39,40 +59,41 @@
       "id": "qld.energy.lib.1",
       "topic": "energy",
       "party": "lib",
-      "text": "The Energy Roadmap Price Drop \"passes on lower power prices to Ergon customers in full\" (2026-27 Budget, 23 June 2026).",
+      "text": "The Queensland LNP government repealed the legislated renewable energy targets. Its energy plan has state-owned coal plants running until at least 2046, a decade longer than Labor's plan.",
       "claim_type": "fact",
       "source_ids": [
-        "qld.premierBudget"
+        "qld.9d13aa5d"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-23"
+      "dated": "2026-04-26"
     },
     {
       "id": "qld.energy.lib.2",
       "topic": "energy",
       "party": "lib",
-      "text": "A Fuel Security Plan will fast-track the Taroom Trough Development Plan, with new refinery capability and fuel storage. A Critical Minerals Program will accelerate investment.",
+      "text": "Planning minister Jarrod Bleijie has called in renewables projects to check they have local backing. Steps to keep coal plants running include a $1.6bn maintenance fund. The LNP says it removed favourable treatment for renewables and is making sure communities support projects.",
       "claim_type": "fact",
       "source_ids": [
-        "qld.premierBudget"
+        "qld.9d13aa5d"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-23"
+      "dated": "2026-04-26"
     },
     {
       "id": "qld.energy.lib.3",
       "topic": "energy",
       "party": "lib",
-      "text": "Household electricity rebates continue, according to RSM's summary of the Budget. No dollar amount was given.",
-      "claim_type": "fact",
+      "text": "The federal Coalition under Angus Taylor says it will lift the nuclear ban, scrap net zero mandates and the Safeguard Mechanism, and cancel four offshore wind zones. These are federal proposals, not Queensland state policy.",
+      "claim_type": "party_claim",
       "source_ids": [
-        "qld.rsmBudget"
+        "qld.de103de8",
+        "qld.88786821"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-26"
+      "dated": "2026-07-22"
     },
     {
       "id": "qld.energy.lab.1",
@@ -102,63 +123,54 @@
       "id": "qld.energy.on.1",
       "topic": "energy",
       "party": "on",
-      "text": "No One Nation Queensland energy policy was read: the party's Queensland website refused automated access.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
+      "text": "A spokesperson for Pauline Hanson says One Nation's energy policy gives \"in principle\" support to the small-scale renewable energy scheme for rooftop solar. Hanson has also called for subsidies for wind and solar to be wound up, and the party did not say whether its support covers the home battery program.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.ef71124d"
+      ],
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": null
+      "dated": "2026-03-09"
     },
     {
       "id": "qld.housing.lib.1",
       "topic": "housing",
       "party": "lib",
-      "text": "The $2 billion Residential Activation Fund has been fast-tracked, and Round 2 doubled to $1 billion.",
-      "claim_type": "fact",
+      "text": "The LNP's plan targets one million homes over 20 years, including a $2 billion housing infrastructure investment fund and 53,500 additional social and community homes by 2044. The Queensland government says it is standing by the one million target.",
+      "claim_type": "party_claim",
       "source_ids": [
-        "qld.premierBudget"
+        "qld.b3813cc2",
+        "qld.e39334e7"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-23"
+      "dated": "2026-10-18"
     },
     {
       "id": "qld.housing.lib.2",
       "topic": "housing",
       "party": "lib",
-      "text": "A record $5.7 billion to support the 6,500 homes now underway, with a goal of 53,500 by 2044, and more than $1 billion added for social and community housing.",
+      "text": "In its first two years in government, 4,913 social and affordable homes have been delivered and 6,574 are underway. The 34,627 homes completed in the last financial year compare with the roughly 50,000 a year the target needs until 2044.",
       "claim_type": "fact",
       "source_ids": [
-        "qld.premierBudget"
+        "qld.e39334e7"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-23"
-    },
-    {
-      "id": "qld.housing.lib.3",
-      "topic": "housing",
-      "party": "lib",
-      "text": "Stamp duty abolished for first home buyers of new homes, now locked in law. The $30,000 First Home Owner Grant is extended, and the Budget has $12.3 billion for housing and homelessness (RSM's summary).",
-      "claim_type": "fact",
-      "source_ids": [
-        "qld.premierBudget",
-        "qld.rsmBudget"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-26"
+      "dated": "2026-10-18"
     },
     {
       "id": "qld.housing.lab.1",
       "topic": "housing",
       "party": "lab",
-      "text": "No Labor housing policy announced since the October 2024 election was found in the sources read.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
+      "text": "Queensland Labor's Deputy Opposition Leader Cameron Dick says the LNP government is \"cutting affordable housing in the middle of a housing affordability crisis\". The government says the change is about cutting red tape and boosting all types of housing supply.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.22c2826c"
+      ],
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": null
+      "dated": "2026-03-20"
     },
     {
       "id": "qld.housing.grn.1",
@@ -217,12 +229,14 @@
       "id": "qld.housing.on.1",
       "topic": "housing",
       "party": "on",
-      "text": "No One Nation Queensland housing policy was read: the party's Queensland website refused automated access.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
+      "text": "Under the federal One Nation platform, foreign owners of homes in Australia would have two years to sell or have the property repossessed by the government. Pauline Hanson said the rule covers temporary visa holders and foreign citizens residing overseas, not permanent residents, and that non-citizens and non-permanent residents would be barred from buying future property.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.4a42c571"
+      ],
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": null
+      "dated": "2026-06-05"
     },
     {
       "id": "qld.transport.lib.1",
@@ -304,36 +318,26 @@
       "id": "qld.transport.on.1",
       "topic": "transport",
       "party": "on",
-      "text": "No One Nation Queensland transport policy was read: the party's Queensland website refused automated access.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
+      "text": "The federal party's leader, Pauline Hanson, backed completing Inland Rail and then extending it to Gladstone in her response to the federal budget. The sources give no Queensland-specific transport policy for One Nation on this point.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.bfe3c3c7"
+      ],
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": null
+      "dated": "2026-07-20"
     },
     {
       "id": "qld.budget.lib.1",
       "topic": "budget",
       "party": "lib",
-      "text": "No new or increased taxes, a surplus in 2029-30, and debt \"$73.5 billion lower than it would have been\" by 2029-30, the Government says.",
+      "text": "The Government says the Budget has a record infrastructure spend of more than $119 billion over four years. This includes $55.9 billion for transport, the $9 billion Bruce Highway upgrade program under a restored 80:20 funding agreement, and a $2 billion Residential Activation Fund.",
       "claim_type": "party_claim",
       "source_ids": [
-        "qld.premierBudget"
+        "qld.8006ec3c",
+        "qld.c84af06a"
       ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-23"
-    },
-    {
-      "id": "qld.budget.lib.2",
-      "topic": "budget",
-      "party": "lib",
-      "text": "More than $119 billion of infrastructure spending over four years, and the Patient's Tax axed.",
-      "claim_type": "fact",
-      "source_ids": [
-        "qld.premierBudget"
-      ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
       "dated": "2026-06-23"
     },
@@ -376,54 +380,53 @@
       "id": "qld.services.lib.1",
       "topic": "services",
       "party": "lib",
-      "text": "Hospital Rescue Plan: three new hospitals (Toowoomba, Coomera, Bundaberg), ten hospital expansions and more than 200 new hospital beds in the next year. RSM's summary gives $35.5 billion for health.",
+      "text": "The 2025-26 Queensland Budget, delivered by the LNP government, includes an $18.5 billion Hospital Rescue Plan. It covers 3 new and 10 upgraded hospitals, a $1 billion boost to the Queensland Ambulance Service and more than 4,500 new health workers.",
       "claim_type": "fact",
       "source_ids": [
-        "qld.premierBudget",
-        "qld.rsmBudget"
+        "qld.c6738b59"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-26"
+      "dated": "2025-06-29"
     },
     {
       "id": "qld.services.lib.2",
       "topic": "services",
       "party": "lib",
-      "text": "$23.1 billion for schools, classrooms and teachers and TAFE Centres of Excellence (RSM's summary), and an increased $150 Back to School Boost.",
+      "text": "The same budget lists $5.6 billion for social and community housing, aiming for 53,500 new homes by 2044. It also lists 1,600 new police recruits, 15 new schools including 6 special schools, and $560 million for early intervention and rehabilitation programs.",
       "claim_type": "fact",
       "source_ids": [
-        "qld.premierBudget",
-        "qld.rsmBudget"
+        "qld.c6738b59"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-06-26"
-    },
-    {
-      "id": "qld.services.lib.3",
-      "topic": "services",
-      "party": "lib",
-      "text": "$7.2 billion for \"Making Queensland Safer\" covering police, courts, early intervention and child protection (RSM's summary), and a two-year freeze on bulk water prices saving South East Queensland families around $130.",
-      "claim_type": "fact",
-      "source_ids": [
-        "qld.premierBudget",
-        "qld.rsmBudget"
-      ],
-      "retrieved_at": "2026-12-09",
-      "phase": "since",
-      "dated": "2026-06-26"
+      "dated": "2025-06-29"
     },
     {
       "id": "qld.services.lab.1",
       "topic": "services",
       "party": "lab",
-      "text": "No Labor policy on health, schools or justice announced since the October 2024 election was found in the sources read.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
+      "text": "Labor leader Steven Miles called the Queensland government's proposed workplace changes a \"Newman-era attack on workers\". The proposals would let the deputy premier end public-sector strikes in certain circumstances, and would make psychological injury compensation claims harder for public servants, including emergency services workers.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.e6d92ada"
+      ],
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": null
+      "dated": "2026-10-15"
+    },
+    {
+      "id": "qld.services.lab.2",
+      "topic": "services",
+      "party": "lab",
+      "text": "Labor and the union movement have criticised the government's industrial relations bill for the new powers it gives the minister to end public sector industrial action. In Question Time, Miles asked Health Minister Tim Nicholls about a case involving a Triple Zero call, and Nicholls accused Labor of seeking political capital on tragic loss.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.c4e4b8d8"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-12-03"
     },
     {
       "id": "qld.services.grn.1",
@@ -453,25 +456,68 @@
       "id": "qld.other.lib.1",
       "topic": "other",
       "party": "lib",
-      "text": "No LNP policy outside the Budget measures above was read.",
-      "claim_type": "not_found",
-      "source_ids": [],
-      "retrieved_at": "2026-12-09",
+      "text": "The federal Coalition says a Taylor-led government would cut net overseas migration to 100,000 a year for two years, then level out at around 160,000 in year four. It also says it would reduce temporary visa holders by around 650,000 over four years.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.c18153d8",
+        "qld.ed631be8"
+      ],
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": null
+      "dated": "2026-10-06"
+    },
+    {
+      "id": "qld.other.lib.2",
+      "topic": "other",
+      "party": "lib",
+      "text": "The federal Coalition says it would make compliance with an Australian Values Statement a binding condition for getting and keeping a visa. It says its migration package is budget neutral, with its own estimate of a positive budget impact of around $260 million over four years.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.ed631be8",
+        "qld.c18153d8"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-10-06"
     },
     {
       "id": "qld.other.lab.1",
       "topic": "other",
       "party": "lab",
-      "text": "Steven Miles leads Labor in opposition, with Cameron Dick as deputy.",
+      "text": "Queensland opposition leader Steven Miles called the LNP government's proposed workplace changes a \"Newman-era attack on workers\". The proposals include a power to break public-sector strikes in certain circumstances, and stricter rules for psychological injury claims.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.e6d92ada"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-10-15"
+    },
+    {
+      "id": "qld.other.lab.2",
+      "topic": "other",
+      "party": "lab",
+      "text": "The federal Labor government (no Queensland Labor policy on migration appears in the sources) has capped the permanent migration program at 185,000 places for 2026-27, with 132,240 places (71 per cent) targeted at skills shortages.",
       "claim_type": "fact",
       "source_ids": [
-        "qld.milesWiki"
+        "qld.52679c52"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": null
+      "dated": "2026-06-19"
+    },
+    {
+      "id": "qld.other.lab.3",
+      "topic": "other",
+      "party": "lab",
+      "text": "The federal Labor government says it is aiming for net overseas migration of 225,000 people a year over the next three years.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.52679c52"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-06-19"
     },
     {
       "id": "qld.other.grn.1",
@@ -490,15 +536,41 @@
       "id": "qld.other.on.1",
       "topic": "other",
       "party": "on",
-      "text": "One Nation won no seats at the 2024 election, with 8.00% of first-preference votes, and has none now.",
-      "claim_type": "fact",
+      "text": "The federal One Nation party, led by Pauline Hanson, proposes cutting 750,000 people over three years, drawn from temporary visa holders and non-citizens overstaying their visas. Hanson says net overseas migration would be net-negative over those years, then held to a ceiling of 130,000 a year.",
+      "claim_type": "party_claim",
       "source_ids": [
-        "qld.wiki2024",
-        "qld.wiki58"
+        "qld.ed73d0bc",
+        "qld.30e1a71f"
       ],
-      "retrieved_at": "2026-12-09",
+      "retrieved_at": "2026-12-15",
       "phase": "since",
-      "dated": "2026-11-05"
+      "dated": "2026-09-14"
+    },
+    {
+      "id": "qld.other.on.2",
+      "topic": "other",
+      "party": "on",
+      "text": "The federal plan would give visa overstayers three months to leave or face a lifetime ban, and would pause migration from countries with travel warnings for terrorism or other extreme security risks. It would also cut tax-funded legal aid for visa appeals, keep seasonal worker programs such as PALM, and let universities enrol more than 100,000 international students a year.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.ed73d0bc"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-09-13"
+    },
+    {
+      "id": "qld.other.on.3",
+      "topic": "other",
+      "party": "on",
+      "text": "Federal One Nation MP David Farley said certain groups, including Pacific scheme workers and aged-care nurses, would sit outside the 130,000 net overseas migration figure and add about 100,000 arrivals. Hanson said the policy target is 130,000, that it is less than half Labor's current level, and that short-term seasonal agricultural workers are not counted in net overseas migration.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "qld.7977d4a7"
+      ],
+      "retrieved_at": "2026-12-15",
+      "phase": "since",
+      "dated": "2026-08-23"
     },
     {
       "id": "qld.polls.1",

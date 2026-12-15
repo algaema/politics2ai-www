@@ -1,0 +1,246 @@
+{
+  "strings": {
+    "title": {
+      "text": "Queensland Seçimi 2028: Parti Politikalarının Karşılaştırması",
+      "src_hash": "dc263c598b86"
+    },
+    "sub": {
+      "text": "Liberal National Party, Labor, Greens, One Nation. Her partinin Ekim 2024 seçiminden bu yana yaptıkları veya önerdikleri. Her madde numaralı bir kaynağa dayanır; “bulunamadı”, okunan kaynakların bunu belirtmediği anlamına gelir. Son güncelleme: 15 Ara 2026.",
+      "src_hash": "d38fbcba9714"
+    },
+    "notice": {
+      "text": "Liberal National Party, 26 Ekim 2024 seçiminden bu yana Queensland'i yönetiyor. Bu partinin maddeleri hükümet kararları ve Bütçe tedbirleridir; diğer partilerin maddeleri ise önerilerdir ve bir sonraki seçimden önce değişebilir. Katter's Australian Party (2 sandalye) ve bağımsız adaylar kapsam dışıdır. Seçimden bu yana Labor'un herhangi bir politika açıklaması bulunamadı ve One Nation'ın Queensland web sitesi otomatik erişimi reddetti; bu nedenle bu sütunlar büyük ölçüde boştur.",
+      "src_hash": "4ee16d8a76f7"
+    },
+    "cdLabel": {
+      "text": "Oy verme gününe geri sayım, Cumartesi 28 Ekim 2028 (sabah 8:00 AEST, varsayılan tarih)",
+      "src_hash": "4fdd016b4d37"
+    },
+    "termLine": {
+      "text": "Dönem: 26 Ekim 2024'ten 28 Ekim 2028'e (varsayılan). Geçen süre: %{p}.",
+      "src_hash": "51399838d323"
+    },
+    "polled": {
+      "text": "Seçim günü geldi veya geçti. Sonuçlar için Queensland Seçim Komisyonu'nu (Electoral Commission of Queensland) kontrol edin.",
+      "src_hash": "18ef9315c6f0"
+    },
+    "noteB": {
+      "text": "LNP'nin girdileri Başbakan'ın 23 Haziran 2026 tarihli Bütçe basın bildirisinden alınmıştır; sağlık, okullar, Making Queensland Safer ve Oyunlar rakamları ise Bütçe belgeleri okunamadığı için RSM'in Bütçe özetinden alınmıştır. Maliyet veya etkilere ilişkin ifadeler o partinin iddiası olarak gösterilmektedir. Bulunan Yeşiller sayfalarının çoğu tarihsizdir ve yürürlükteki politika olarak değerlendirilmiştir. Gösterilen anketler DemosAU ve Resolve Strategic anketleridir; diğer anket şirketleri okunmamıştır.",
+      "src_hash": "b2267cd717f6"
+    },
+    "pn_lab": {
+      "text": "Queensland İşçi Partisi",
+      "src_hash": "8410b7e6f659"
+    },
+    "pn_lib": {
+      "text": "Liberal National Party",
+      "src_hash": "e304487721f7"
+    },
+    "pn_grn": {
+      "text": "Queensland Yeşiller Partisi",
+      "src_hash": "c21ec07d15e0"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson'ın Tek Ulusumuz Partisi (Queensland)",
+      "src_hash": "9cc0c64371f9"
+    },
+    "pd_lab": {
+      "text": "Muhalefet. Lider Steven Miles; başkan yardımcısı Cameron Dick",
+      "src_hash": "545f28bba841"
+    },
+    "pd_lib": {
+      "text": "28 Ekim 2024'ten beri iktidarda. Başbakan David Crisafulli",
+      "src_hash": "490c4d0fecc7"
+    },
+    "pd_grn": {
+      "text": "Eyalet parlamentosunda bir milletvekili: Michael Berkman (Maiwar)",
+      "src_hash": "fc1dde514a05"
+    },
+    "pd_on": {
+      "text": "Eyalet parlamentosunda koltuğu yok",
+      "src_hash": "9dbf5a0945f5"
+    },
+    "ctx": {
+      "text": "Son Queensland seçimi 26 Ekim 2024'te yapıldı{1}. Queensland'de sabit dört yıllık görev süreleri vardır ve seçimler Ekim ayının son Cumartesi günü yapılır; bu nedenle bir sonraki seçimin 28 Ekim 2028'de yapılması beklenmektedir{2}. Bu tarih varsayımdır, resmen açıklanmamıştır; Queensland Seçim Komisyonu sitesinden doğrulayın.",
+      "src_hash": "94696ce1db9f"
+    }
+  },
+  "bullets": {
+    "qld.energy.lib.1": {
+      "text": "Queensland'de LNP hükümeti yasal dayanağı olan yenilenebilir enerji hedeflerini yürürlükten kaldırdı. Enerji planı, devlet mülkiyetindeki kömür santrallerinin en az 2046'ya kadar çalışmasını öngörüyor; bu, Labor'ın planından on yıl daha uzun.",
+      "src_hash": "8479cfc2f7fa"
+    },
+    "qld.energy.lib.2": {
+      "text": "Planlama bakanı Jarrod Bleijie, projelerin yerel desteğe sahip olup olmadığını kontrol etmek için yenilenebilir enerji projelerini inceleme altına aldı. Kömür santrallerinin çalışmaya devam etmesini sağlamaya yönelik adımlar arasında 1,6 milyar dolarlık bir bakım fonu yer alıyor. LNP, yenilenebilir enerjiye tanınan avantajlı muamelenin kaldırıldığını ve toplulukların projeleri desteklemesinin sağlandığını söylüyor.",
+      "src_hash": "27a360a0a8d0"
+    },
+    "qld.energy.lib.3": {
+      "text": "Angus Taylor liderliğindeki federal Koalisyon, nükleer yasağı kaldıracağını, net sıfır zorunluluklarını ve Güvenlik Mekanizması'nı kaldıracağını ve dört açık deniz rüzgâr bölgesini iptal edeceğini söylüyor. Bunlar federal öneriler olup Queensland eyalet politikası değildir.",
+      "src_hash": "3ffc991b5199"
+    },
+    "qld.energy.lab.1": {
+      "text": "Okunan kaynaklarda, Ekim 2024 seçiminden bu yana açıklanmış bir Labor enerji politikası bulunamadı.",
+      "src_hash": "d6fe021f7e81"
+    },
+    "qld.energy.grn.1": {
+      "text": "Elektriğin kamu mülkiyetinde, devlete ait bir perakende satıcı aracılığıyla yüzde 100 olması ve 2030 yılına kadar enerjinin yüzde 100 yenilenebilir olması.",
+      "src_hash": "5b413d7f98a5"
+    },
+    "qld.energy.on.1": {
+      "text": "Pauline Hanson'ın bir sözcüsü, One Nation'ın enerji politikasının çatı tipi güneş enerjisi için küçük ölçekli yenilenebilir enerji programına \"ilke olarak\" destek verdiğini söylüyor. Hanson ayrıca rüzgâr ve güneş enerjisine verilen sübvansiyonların sonlandırılmasını istemiş, parti ise bu desteğin ev bataryası programını kapsayıp kapsamadığını belirtmemiştir.",
+      "src_hash": "7be962267106"
+    },
+    "qld.housing.lib.1": {
+      "text": "LNP'nin planı, 20 yıl içinde bir milyon konut hedefliyor; bunun içinde 2 milyar dolarlık bir konut altyapı yatırım fonu ve 2044 yılına kadar 53.500 ek sosyal ve toplumsal konut yer alıyor. Queensland hükümeti, bir milyon konut hedefinin arkasında durduğunu söylüyor.",
+      "src_hash": "c51284a80346"
+    },
+    "qld.housing.lib.2": {
+      "text": "İktidardaki ilk iki yılında 4.913 sosyal ve uygun fiyatlı konut teslim edildi, 6.574 konut ise yapım aşamasında. Son mali yılda tamamlanan 34.627 konut, hedefin 2044 yılına kadar gerektirdiği yıllık yaklaşık 50.000 konutla karşılaştırılıyor.",
+      "src_hash": "431419847607"
+    },
+    "qld.housing.lab.1": {
+      "text": "Queensland Labor'ın Muhalefet Lideri Yardımcısı Cameron Dick, LNP hükümetinin \"konut erişilebilirliği krizinin ortasında uygun fiyatlı konutları kesintiye uğratmakta\" olduğunu söylüyor. Hükümet ise değişikliğin kırmızı bant tasarrufu sağlamak ve her türden konut arzını artırmak ile ilgili olduğunu belirtiyor.",
+      "src_hash": "a0fdfc8eb930"
+    },
+    "qld.housing.grn.1": {
+      "text": "Kiraları 1 Ocak 2023 düzeyinde iki yıl boyunca dondurun, ardından artışları yılda %1 ile sınırlandırın. Bu sınır kiracıya değil, mülkle birlikte devam eder.",
+      "src_hash": "d286e9599ad1"
+    },
+    "qld.housing.grn.2": {
+      "text": "Ev sahipleri, geçerli bir neden olmadıkça kira sözleşmesini yenilemek zorundadır; yenilemeyi reddetme veya süresiz kira sözleşmesini sonlandırma için bildirim süresi iki aydan altı aya çıkar.",
+      "src_hash": "f69bb6f3b3dc"
+    },
+    "qld.housing.grn.3": {
+      "text": "Ev sahibi olarak oturanlar için Dört Büyük bankanın faizlerinin %1,5 altında oranlar sunan bir devlet kamu bankası; Yeşiller’in ortalama ilk ev alıcısının bunun sayesinde ayda 514 $ tasarruf edeceğini söylediği belirtiliyor. Ayrıca kamu mülkiyetinde bir mülk yatırımcısı ve daha güçlü bir kamu inşaat şirketi.",
+      "src_hash": "c34efc88cee0"
+    },
+    "qld.housing.grn.4": {
+      "text": "Kamu sahibi bir geliştirici aracılığıyla ve genişletilmiş bir QBuild eliyle inşa edilecek 100.000 kamu konutu. 2032 Olimpiyatları konusunda Yeşiller, Oyun planının \"yeni kamu veya uygun fiyatlı konut içermediğini\" söylüyor ve konutların kamu arazisinde inşa edilmesini istiyor.",
+      "src_hash": "7600202ee211"
+    },
+    "qld.housing.on.1": {
+      "text": "Federal One Nation platformuna göre, Avustralya'daki yabancı konut sahiplerine konutlarını satmaları veya mülkün hükümet tarafından el konularak geri alınması için iki yıl tanınacak. Pauline Hanson, kuralın geçici vize sahiplerini ve yurtdışında yaşayan yabancı vatandaşları kapsadığını, daimi oturum sahiplerini kapsamadığını ve vatandaş olmayanların ve daimi oturum hakkı olmayanların gelecekte mülk satın almasının yasaklanacağını söyledi.",
+      "src_hash": "d9c11234b2a6"
+    },
+    "qld.transport.lib.1": {
+      "text": "Eyalet ile Commonwealth arasında yeniden getirilen %80:%20 finansman anlaşması kapsamında 9 milyar dolarlık Bruce Highway yükseltme programı dahil olmak üzere rekor 55,9 milyar dolarlık ulaşım altyapı yatırımı.",
+      "src_hash": "195217a0abc9"
+    },
+    "qld.transport.lib.2": {
+      "text": "Yeni bir Gold Coast Ulaşım Planı ve Sunshine Coast Havalimanı'na giden \"The Wave\". Kalıcı 50 sentlik ücretler yasayla güvence altına alınacak.",
+      "src_hash": "f39685d0f887"
+    },
+    "qld.transport.lib.3": {
+      "text": "Oyunların Teslimat Planı için 7,1 milyar dolar; yeni Brisbane Stadyumu üzerindeki çalışmalar başlıyor (RSM'nin bütçe özeti).",
+      "src_hash": "b0f2e82fc738"
+    },
+    "qld.transport.lab.1": {
+      "text": "Okunan kaynaklarda, Ekim 2024 seçiminden bu yana açıklanmış bir İşçi Partisi ulaşım politikasına rastlanmadı.",
+      "src_hash": "f01481095ac5"
+    },
+    "qld.transport.grn.1": {
+      "text": "Airtrain'i geri satın almak: özelleştirme sözleşmesini erken sonlandırıp kamu mülkiyetine almak, 50 sentlik ücretlerle. Yeşiller Ağustos 2026'da bir yasa teklifi sundu; Meclis Başkanı bunu usul dışı bularak reddetti.",
+      "src_hash": "402f4c9e69d5"
+    },
+    "qld.transport.grn.2": {
+      "text": "2032 Olimpiyatları konusunda Yeşiller, hükümet planında \"ek toplu taşıma projesi yok\" dediklerini belirtiyor ve Oyunların daha iyi bir toplu taşıma bırakmasını istiyor.",
+      "src_hash": "85a69fa31c62"
+    },
+    "qld.transport.on.1": {
+      "text": "Federal partiyi lideri Pauline Hanson, federal bütçeye verdiği yanıtta Inland Rail'in tamamlanmasını ve ardından Gladstone'a kadar uzatılmasını destekledi. Kaynaklar, bu konuda One Nation'a ait Queensland'a özgü bir ulaşım politikası vermiyor.",
+      "src_hash": "0f2016be2252"
+    },
+    "qld.budget.lib.1": {
+      "text": "Hükümet, Bütçenin dört yılda 119 milyar doların üzerinde rekor bir altyapı harcaması içerdiğini söylüyor. Bu harcamalara 55,9 milyar dolarlık ulaşım bütçesi, yeniden getirilen %80:%20 finansman anlaşması kapsamında 9 milyar dolarlık Bruce Highway yükseltme programı ve 2 milyar dolarlık Residential Activation Fund dahildir.",
+      "src_hash": "02512f9e4650"
+    },
+    "qld.budget.lab.1": {
+      "text": "Okunan kaynaklarda, Ekim 2024 seçimlerinden bu yana açıklanmış bir İşçi Partisi bütçe politikasına rastlanmadı.",
+      "src_hash": "1aa9ba07c086"
+    },
+    "qld.budget.grn.1": {
+      "text": "Madencilik telifi gelirleriyle finanse edilen ücretsiz okul kahvaltıları ve öğle yemekleri ile spor sahaları için 200 milyon dolar ve 150 dolarlık spor ekipmanı indirimleri.",
+      "src_hash": "631e2e1091da"
+    },
+    "qld.budget.on.1": {
+      "text": "Pauline Hanson'ın One Nation partisinin Queensland bütçe politikası okunamadı: partinin Queensland web sitesi otomatik erişimi reddetti.",
+      "src_hash": "d589a7eab10f"
+    },
+    "qld.services.lib.1": {
+      "text": "LNP hükümeti tarafından sunulan 2025-26 Queensland Bütçesi, 18,5 milyar dolarlık bir Hastane Kurtarma Planı içeriyor. Plan 3 yeni ve 10 yükseltilmiş hastaneyi, Queensland Ambulans Hizmeti'ne 1 milyar dolarlık bir takviyeyi ve 4.500'den fazla yeni sağlık çalışanını kapsıyor.",
+      "src_hash": "76170f4b0947"
+    },
+    "qld.services.lib.2": {
+      "text": "Aynı bütçe, sosyal ve toplumsal konut için 5,6 milyar dolar ayırıyor ve 2044 yılına kadar 53.500 yeni konut hedefliyor. Ayrıca 1.600 yeni polis alımı, 6 özel okul dahil 15 yeni okul ve erken müdahale ile rehabilitasyon programları için 560 milyon dolar öngörülüyor.",
+      "src_hash": "04a7a61196d2"
+    },
+    "qld.services.lab.1": {
+      "text": "İşçi Partisi lideri Steven Miles, Queensland hükümetinin önerdiği iş yeri değişikliklerini \"Newman dönemine ait işçilere yönelik saldırı\" olarak nitelendirdi. Öneriler, başbakan yardımcısının belirli koşullarda kamu sektörü grevlerini sonlandırmasına izin verecek ve acil hizmet çalışanları dahil kamu görevlilerinin psikolojik yaralanma tazminat taleplerini daha zor hale getirecek.",
+      "src_hash": "8c782c619ff2"
+    },
+    "qld.services.lab.2": {
+      "text": "İşçi Partisi ve sendika hareketi, hükümetin kamu sektöründeki endüstriyel eylemleri sona erdirmek için bakana yeni yetkiler veren endüstriyel ilişkiler yasa tasarısını eleştirdi. Soru Saati'nde Miles, Sağlık Bakanı Tim Nicholls'a bir Triple Zero çağrısıyla ilgili bir olayı sordu; Nicholls ise İşçi Partisi'ni trajik bir kayıp üzerinden siyasi çıkar sağlamaya çalışmakla suçladı.",
+      "src_hash": "484bbbb92277"
+    },
+    "qld.services.grn.1": {
+      "text": "Dört yıl içinde 200 yeni kamu aile hekimliği kliniği, yılda 20 ücretsiz seans için devlet tarafından istihdam edilen bir psikologla görüşme imkânı ve kamu hastanelerindeki yatak, hemşire ve doktorlar için daha fazla finansman.",
+      "src_hash": "439d634f171c"
+    },
+    "qld.services.on.1": {
+      "text": "One Nation Queensland'in sağlık veya adalet politikası okunamadı: partinin Queensland web sitesi otomatik erişimi engelledi.",
+      "src_hash": "eab3d6c6d420"
+    },
+    "qld.other.lib.1": {
+      "text": "Federal Koalisyon, Taylor liderliğindeki bir hükümetin net denizaşırı göçü iki yıl boyunca yılda 100.000'e indireceğini, ardından dördüncü yılda yaklaşık 160.000 düzeyinde sabitleyeceğini söylüyor. Ayrıca, dört yıl içinde geçici vize sahibi sayısını yaklaşık 650.000 azaltacaklarını belirtiyor.",
+      "src_hash": "3822cfe1b5f2"
+    },
+    "qld.other.lib.2": {
+      "text": "Federal Koalisyon, Avustralya Değerler Beyanı'na uyumu vize alma ve elinde tutma için bağlayıcı bir koşul haline getirmeyi vaat ediyor. Koalisyon, göç paketinin bütçe açısından nötr olduğunu ve dört yılda yaklaşık 260 milyon dolarlık olumlu bütçe etkisi olacağına dair kendi tahminini belirtiyor.",
+      "src_hash": "dc11ac7b291c"
+    },
+    "qld.other.lab.1": {
+      "text": "Queensland muhalefet lideri Steven Miles, LNP hükümetinin önerdiği işyeri değişikliklerini \"Newman dönemine ait işçilere yönelik bir saldırı\" olarak nitelendirdi. Önerilerin arasında belirli koşullarda kamu sektörü grevlerini kırma yetkisi ve psikolojik yaralanma talepleri için daha katı kurallar yer alıyor.",
+      "src_hash": "eb312a0ef349"
+    },
+    "qld.other.lab.2": {
+      "text": "Federal İşçi Partisi hükümeti (kaynaklarda Queensland Labor'ın göçe ilişkin herhangi bir politikası yer almamaktadır) kalıcı göç programını 2026-27 için 185.000 yerle sınırlandırdı; 132.240 yer (yüzde 71) beceri açıklarını hedefliyor.",
+      "src_hash": "a3db66a13f3b"
+    },
+    "qld.other.lab.3": {
+      "text": "Federal İşçi Partisi hükümeti, önümüzdeki üç yıl boyunca yılda net 225.000 kişilik yurt dışı göç hedeflediğini açıklıyor.",
+      "src_hash": "b865fbde416b"
+    },
+    "qld.other.grn.1": {
+      "text": "Coles ve Woolworths'a yüzde 20'lik bir pazar payı sınırı ve 30 temel ürün listesi için fiyat tavanları.",
+      "src_hash": "074dd932f79d"
+    },
+    "qld.other.on.1": {
+      "text": "Pauline Hanson liderliğindeki federal One Nation partisi, geçici vize sahiplerinden ve vizesi süresini aşan vatandaş olmayanlardan oluşan 750.000 kişinin üç yıl içinde çıkarılmasını öneriyor. Hanson, bu yıllar boyunca net uluslararası göçün net negatif olacağını, ardından yıllık 130.000 ile sınırlanacağını söylüyor.",
+      "src_hash": "ed615ef8ea63"
+    },
+    "qld.other.on.2": {
+      "text": "Federal plan, vize süresini aşanlara ayrılmaları için üç ay süre tanıyıp aksi halde ömür boyu yasak getirecek; terörizm veya diğer aşırı güvenlik riskleri nedeniyle seyahat uyarısı bulunan ülkelerden göçü durduracak. Ayrıca vize itirazları için devlet tarafından finanse edilen hukuki yardımı kesecek, PALM gibi mevsimlik işçi programlarını sürdürecek ve üniversitelerin yılda 100.000'den fazla uluslararası öğrenci kaydetmesine izin verecek.",
+      "src_hash": "452142fd54c6"
+    },
+    "qld.other.on.3": {
+      "text": "Federal One Nation milletvekili David Farley, Pasifik programı işçileri ve bakım evi hemşireleri de dahil belirli grupların 130.000'lik net uluslararası göç rakamının dışında kalacağını ve yaklaşık 100.000 ek gelişe yol açacağını söyledi. Hanson, politika hedefinin 130.000 olduğunu, bunun Labor'ın mevcut seviyesinin yarısından az olduğunu ve kısa vadeli mevsimlik tarım işçilerinin net uluslararası göçte sayılmadığını söyledi.",
+      "src_hash": "a969e21fc900"
+    },
+    "qld.polls.1": {
+      "text": "DemosAU (22 Ağustos – 2 Eylül 2026, 1.291 seçmen): LNP %34, İşçi Partisi %26, One Nation %21, Yeşiller %11. İki partili tercih: LNP 56, İşçi Partisi 44. Tercih edilen başbakan: Crisafulli 45, Miles 33.",
+      "src_hash": "405464e1542d"
+    },
+    "qld.polls.2": {
+      "text": "DemosAU (27 Mayıs – 3 Haziran 2026, 1.033 seçmen): LNP %34, İşçi Partisi %25, One Nation %24, Yeşiller %10. İki partili tercih: LNP 58, İşçi Partisi 42.",
+      "src_hash": "d63bc69c03f2"
+    },
+    "qld.polls.3": {
+      "text": "Brisbane Times için Resolve Strategic (Mart ve Nisan 2026 dalgaları birleştirilmiş, 870 seçmen): LNP %30, İşçi Partisi %28, One Nation %17, Yeşiller %11.",
+      "src_hash": "e5c4bda49713"
+    },
+    "qld.polls.4": {
+      "text": "93 kişilik Yasama Meclisi'ndeki sandalyeler: LNP 53, İşçi Partisi 35, Katter'in Avustralya Partisi 2, Yeşiller 1, bağımsız 1, bir boş sandalye (bağımsız milletvekili Jimmy Sullivan 9 Nisan 2026'da vefat ettikten sonra Stafford). LNP, 29 Kasım 2025'teki ara seçimde Hinchinbrook'u KAP'tan kazandı.",
+      "src_hash": "8889e556a4bb"
+    }
+  }
+}

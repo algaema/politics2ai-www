@@ -1,0 +1,246 @@
+{
+  "strings": {
+    "title": {
+      "text": "Bầu cử Queensland 2028: So sánh chính sách các đảng",
+      "src_hash": "dc263c598b86"
+    },
+    "sub": {
+      "text": "Liberal National Party, Labor, Greens, One Nation. Những gì mỗi đảng đã làm hoặc đề xuất kể từ cuộc bầu cử tháng 10 năm 2024. Mỗi điểm đều có nguồn được đánh số; “không tìm thấy” nghĩa là các nguồn đã đọc không nêu nội dung đó. Cập nhật lần cuối ngày 15 tháng 12 năm 2026.",
+      "src_hash": "d38fbcba9714"
+    },
+    "notice": {
+      "text": "Liberal National Party đã cầm quyền Queensland kể từ cuộc bầu cử ngày 26 tháng 10 năm 2024. Các mục của đảng này là quyết định của chính phủ và các biện pháp trong Ngân sách; các mục của những đảng khác là đề xuất và có thể thay đổi trước cuộc bầu cử tiếp theo. Katter's Australian Party (2 ghế) và các ứng cử viên độc lập không nằm trong phạm vi. Không tìm thấy thông báo chính sách nào của Labor kể từ cuộc bầu cử, và trang web Queensland của One Nation từ chối truy cập tự động, nên các cột này phần lớn còn trống.",
+      "src_hash": "4ee16d8a76f7"
+    },
+    "cdLabel": {
+      "text": "Đếm ngược đến ngày bỏ phiếu, Thứ Bảy, 28 tháng 10 năm 2028 (8:00 sáng AEST, ngày giả định)",
+      "src_hash": "4fdd016b4d37"
+    },
+    "termLine": {
+      "text": "Nhiệm kỳ: từ ngày 26 tháng 10 năm 2024 đến ngày 28 tháng 10 năm 2028 (giả định). Đã trôi qua {p}%.",
+      "src_hash": "51399838d323"
+    },
+    "polled": {
+      "text": "Ngày bầu cử đã đến hoặc đã qua. Hãy kiểm tra kết quả tại Ủy ban Bầu cử Queensland (Electoral Commission of Queensland).",
+      "src_hash": "18ef9315c6f0"
+    },
+    "noteB": {
+      "text": "Các mục của LNP lấy từ thông cáo báo chí về Ngân sách ngày 23 tháng 6 năm 2026 của Thủ hiến; các số liệu về y tế, trường học, Making Queensland Safer và Thế vận hội lấy từ bản tóm tắt Ngân sách của RSM, vì không thể đọc được các tài liệu Ngân sách. Các nhận định về chi phí hoặc tác động được trình bày như tuyên bố của đảng đó. Các trang của Đảng Xanh tìm thấy phần lớn không ghi ngày tháng và được coi là chính sách hiện hành. Các cuộc thăm dò được hiển thị là của DemosAU và Resolve Strategic; các tổ chức thăm dò khác chưa được đọc.",
+      "src_hash": "b2267cd717f6"
+    },
+    "pn_lab": {
+      "text": "Đảng Lao động Queensland",
+      "src_hash": "8410b7e6f659"
+    },
+    "pn_lib": {
+      "text": "Đảng Quốc gia Tự do (Liberal National Party)",
+      "src_hash": "e304487721f7"
+    },
+    "pn_grn": {
+      "text": "Đảng Xanh Queensland",
+      "src_hash": "c21ec07d15e0"
+    },
+    "pn_on": {
+      "text": "Đảng Một Dân tộc của Pauline Hanson (Queensland)",
+      "src_hash": "9cc0c64371f9"
+    },
+    "pd_lab": {
+      "text": "Phe đối lập. Lãnh đạo Steven Miles; phó lãnh đạo Cameron Dick",
+      "src_hash": "545f28bba841"
+    },
+    "pd_lib": {
+      "text": "Nắm chính quyền từ ngày 28 tháng 10 năm 2024. Thủ tướng David Crisafulli",
+      "src_hash": "490c4d0fecc7"
+    },
+    "pd_grn": {
+      "text": "Một nghị sĩ tại quốc hội bang, Michael Berkman (Maiwar)",
+      "src_hash": "fc1dde514a05"
+    },
+    "pd_on": {
+      "text": "Không có ghế tại quốc hội bang",
+      "src_hash": "9dbf5a0945f5"
+    },
+    "ctx": {
+      "text": "Cuộc bầu cử bang Queensland gần nhất được tổ chức vào ngày 26 tháng 10 năm 2024{1}. Queensland có nhiệm kỳ cố định bốn năm, với các cuộc bầu cử vào thứ Bảy cuối cùng của tháng 10, nên cuộc bầu cử tiếp theo dự kiến vào ngày 28 tháng 10 năm 2028{2}. Ngày này là giả định, chưa được công bố; hãy xác nhận trên trang web của Ủy ban Bầu cử Queensland.",
+      "src_hash": "94696ce1db9f"
+    }
+  },
+  "bullets": {
+    "qld.energy.lib.1": {
+      "text": "Chính phủ LNP của Queensland đã bãi bỏ các mục tiêu năng lượng tái tạo được luật định. Kế hoạch năng lượng của bang này để các nhà máy than do nhà nước sở hữu tiếp tục vận hành đến ít nhất năm 2046, muộn hơn kế hoạch của Lao động một thập kỷ.",
+      "src_hash": "8479cfc2f7fa"
+    },
+    "qld.energy.lib.2": {
+      "text": "Bộ trưởng Quy hoạch Jarrod Bleijie đã can thiệp vào các dự án năng lượng tái tạo để kiểm tra xem chúng có được sự ủng hộ của địa phương hay không. Các biện pháp giữ cho nhà máy than tiếp tục hoạt động bao gồm quỹ bảo trì trị giá 1,6 tỷ đô la. LNP cho biết họ đã loại bỏ ưu đãi dành cho năng lượng tái tạo và đang bảo đảm rằng cộng đồng ủng hộ các dự án.",
+      "src_hash": "27a360a0a8d0"
+    },
+    "qld.energy.lib.3": {
+      "text": "Liên minh đối lập liên bang do Angus Taylor dẫn dắt cho biết sẽ dỡ bỏ lệnh cấm điện hạt nhân, hủy bỏ các yêu cầu đạt phát thải ròng bằng không và Cơ chế An toàn, đồng thời hủy bỏ bốn khu vực điện gió ngoài khơi. Đây là các đề xuất liên bang, không phải chính sách của bang Queensland.",
+      "src_hash": "3ffc991b5199"
+    },
+    "qld.energy.lab.1": {
+      "text": "Không tìm thấy chính sách năng lượng nào của Lao động được công bố kể từ cuộc bầu cử tháng 10 năm 2024 trong các nguồn đã đọc.",
+      "src_hash": "d6fe021f7e81"
+    },
+    "qld.energy.grn.1": {
+      "text": "Điện do nhà nước sở hữu 100% thông qua một nhà bán lẻ thuộc sở hữu nhà nước, và năng lượng tái tạo 100% vào năm 2030.",
+      "src_hash": "5b413d7f98a5"
+    },
+    "qld.energy.on.1": {
+      "text": "Người phát ngôn của Pauline Hanson cho biết chính sách năng lượng của One Nation \"về nguyên tắc\" ủng hộ chương trình năng lượng tái tạo quy mô nhỏ dành cho điện mặt trời áp mái. Hanson cũng kêu gọi chấm dứt trợ cấp cho điện gió và điện mặt trời, và đảng này không nói rõ liệu sự ủng hộ của họ có bao gồm chương trình pin lưu trữ tại nhà hay không.",
+      "src_hash": "7be962267106"
+    },
+    "qld.housing.lib.1": {
+      "text": "Kế hoạch của LNP nhắm tới một triệu căn nhà trong 20 năm, bao gồm quỹ đầu tư hạ tầng nhà ở trị giá 2 tỷ đô la và thêm 53.500 căn nhà xã hội và cộng đồng vào năm 2044. Chính quyền Queensland cho biết họ vẫn giữ mục tiêu một triệu căn nhà.",
+      "src_hash": "c51284a80346"
+    },
+    "qld.housing.lib.2": {
+      "text": "Trong hai năm đầu cầm quyền, 4.913 căn nhà xã hội và nhà ở giá phải chăng đã được bàn giao và 6.574 căn đang được xây dựng. Con số 34.627 căn nhà hoàn thành trong năm tài chính vừa qua được so với khoảng 50.000 căn mỗi năm mà mục tiêu cần đến năm 2044.",
+      "src_hash": "431419847607"
+    },
+    "qld.housing.lab.1": {
+      "text": "Phó Lãnh đạo Đối lập Queensland của Đảng Lao động, Cameron Dick, nói chính phủ LNP đang \"cắt giảm nhà ở giá phải chăng giữa lúc khủng hoảng khả năng chi trả nhà ở\". Chính phủ nói thay đổi này nhằm cắt giảm thủ tục rườm rà và thúc đẩy mọi loại nguồn cung nhà ở.",
+      "src_hash": "a0fdfc8eb930"
+    },
+    "qld.housing.grn.1": {
+      "text": "Đóng băng tiền thuê nhà trong hai năm ở mức ngày 1 tháng 1 năm 2023, sau đó giới hạn mức tăng tối đa 1% mỗi năm. Giới hạn này sẽ gắn với bất động sản, không gắn với người thuê.",
+      "src_hash": "d286e9599ad1"
+    },
+    "qld.housing.grn.2": {
+      "text": "Chủ nhà phải gia hạn hợp đồng thuê trừ khi có lý do chính đáng, và thời gian thông báo khi từ chối gia hạn hoặc chấm dứt hợp đồng thuê định kỳ tăng từ hai tháng lên sáu tháng.",
+      "src_hash": "f69bb6f3b3dc"
+    },
+    "qld.housing.grn.3": {
+      "text": "Một ngân hàng công của bang cung cấp lãi suất cho người sở hữu để ở thấp hơn 1,5% so với Bốn ngân hàng lớn, mà Đảng Xanh nói sẽ giúp người mua nhà đầu tiên trung bình tiết kiệm 514 đô la mỗi tháng. Ngoài ra còn có một công ty đầu tư bất động sản thuộc sở hữu công và một công ty xây dựng công mạnh hơn.",
+      "src_hash": "c34efc88cee0"
+    },
+    "qld.housing.grn.4": {
+      "text": "100.000 căn nhà công được xây dựng thông qua một đơn vị phát triển thuộc sở hữu công và QBuild được mở rộng. Về Thế vận hội Olympic 2032, Đảng Xanh cho rằng kế hoạch Thế vận hội bao gồm \"không có nhà ở công hay nhà ở giá rẻ mới\" và muốn xây nhà trên đất công.",
+      "src_hash": "7600202ee211"
+    },
+    "qld.housing.on.1": {
+      "text": "Theo cương lĩnh liên bang của One Nation, chủ sở hữu nước ngoài của nhà ở tại Úc sẽ có hai năm để bán hoặc để chính phủ thu hồi tài sản. Pauline Hanson nói quy định này áp dụng cho người có visa tạm thời và công dân nước ngoài cư trú ở nước ngoài, không áp dụng cho thường trú nhân, và rằng người không phải công dân và không phải thường trú nhân sẽ bị cấm mua bất động sản trong tương lai.",
+      "src_hash": "d9c11234b2a6"
+    },
+    "qld.transport.lib.1": {
+      "text": "Khoản đầu tư hạ tầng giao thông kỷ lục 55,9 tỷ đô la, bao gồm chương trình nâng cấp Xa lộ Bruce trị giá 9 tỷ đô la theo thỏa thuận tài trợ 80:20 đã được khôi phục với Liên bang.",
+      "src_hash": "195217a0abc9"
+    },
+    "qld.transport.lib.2": {
+      "text": "Một Kế hoạch Giao thông Gold Coast mới và \"The Wave\" đến Sân bay Sunshine Coast. Vé 50 xu cố định sẽ được ghi vào luật.",
+      "src_hash": "f39685d0f887"
+    },
+    "qld.transport.lib.3": {
+      "text": "7,1 tỷ đô la cho Kế hoạch Triển khai Thế vận hội, với công việc bắt đầu xây dựng Sân vận động Brisbane mới (bản tóm tắt ngân sách của RSM).",
+      "src_hash": "b0f2e82fc738"
+    },
+    "qld.transport.lab.1": {
+      "text": "Không tìm thấy chính sách giao thông nào của Đảng Lao động được công bố kể từ cuộc bầu cử tháng 10 năm 2024 trong các nguồn đã đọc.",
+      "src_hash": "f01481095ac5"
+    },
+    "qld.transport.grn.1": {
+      "text": "Mua lại Airtrain: chấm dứt sớm hợp đồng tư nhân hóa và đưa dịch vụ này về sở hữu công, với giá vé 50 xu. Đảng Xanh đã đệ trình một dự luật vào tháng 8 năm 2026, nhưng Chủ tịch Quốc hội phán quyết dự luật này không hợp lệ.",
+      "src_hash": "402f4c9e69d5"
+    },
+    "qld.transport.grn.2": {
+      "text": "Về Thế vận hội 2032, Đảng Xanh nói kế hoạch của chính phủ \"không có thêm dự án giao thông công cộng nào\" và muốn Thế vận hội để lại hệ thống giao thông công cộng tốt hơn.",
+      "src_hash": "85a69fa31c62"
+    },
+    "qld.transport.on.1": {
+      "text": "Lãnh đạo đảng liên bang, Pauline Hanson, ủng hộ việc hoàn thành tuyến đường sắt Inland Rail và sau đó mở rộng đến Gladstone trong phản hồi của bà đối với ngân sách liên bang. Các nguồn tin không đưa ra chính sách giao thông riêng cho Queensland của One Nation về vấn đề này.",
+      "src_hash": "0f2016be2252"
+    },
+    "qld.budget.lib.1": {
+      "text": "Chính phủ cho biết Ngân sách có khoản chi hạ tầng kỷ lục hơn 119 tỷ đô la trong bốn năm. Khoản này bao gồm 55,9 tỷ đô la cho giao thông, chương trình nâng cấp Bruce Highway trị giá 9 tỷ đô la theo thỏa thuận tài trợ 80:20 đã được khôi phục, và Quỹ Kích hoạt Nhà ở trị giá 2 tỷ đô la.",
+      "src_hash": "02512f9e4650"
+    },
+    "qld.budget.lab.1": {
+      "text": "Không tìm thấy chính sách ngân sách nào của Đảng Lao động được công bố kể từ cuộc bầu cử tháng 10 năm 2024 trong các nguồn tin đã đọc.",
+      "src_hash": "1aa9ba07c086"
+    },
+    "qld.budget.grn.1": {
+      "text": "Bữa sáng và bữa trưa miễn phí ở trường học, được chi trả từ tiền bản quyền khai khoáng, cùng 200 triệu đô la cho sân thể thao và khoản hoàn tiền 150 đô la cho thiết bị thể thao.",
+      "src_hash": "631e2e1091da"
+    },
+    "qld.budget.on.1": {
+      "text": "Không đọc được chính sách ngân sách Queensland nào của One Nation: trang web Queensland của đảng từ chối truy cập tự động.",
+      "src_hash": "d589a7eab10f"
+    },
+    "qld.services.lib.1": {
+      "text": "Ngân sách Queensland 2025-26 do chính phủ LNP công bố bao gồm Kế hoạch Cứu hộ Bệnh viện trị giá 18,5 tỷ đô la. Kế hoạch này gồm 3 bệnh viện mới và 10 bệnh viện được nâng cấp, khoản bổ sung 1 tỷ đô la cho Dịch vụ Xe cứu thương Queensland và hơn 4.500 nhân viên y tế mới.",
+      "src_hash": "76170f4b0947"
+    },
+    "qld.services.lib.2": {
+      "text": "Cùng ngân sách này liệt kê 5,6 tỷ đô la cho nhà ở xã hội và nhà ở cộng đồng, nhằm đạt 53.500 căn nhà mới vào năm 2044. Ngân sách cũng liệt kê 1.600 tân binh cảnh sát mới, 15 trường học mới trong đó có 6 trường đặc biệt, và 560 triệu đô la cho các chương trình can thiệp sớm và phục hồi chức năng.",
+      "src_hash": "04a7a61196d2"
+    },
+    "qld.services.lab.1": {
+      "text": "Lãnh đạo Đảng Lao động Steven Miles gọi các thay đổi về nơi làm việc mà chính phủ Queensland đề xuất là \"cuộc tấn công vào người lao động thời Newman\". Các đề xuất này sẽ cho phép phó thủ tướng chấm dứt đình công trong khu vực công trong một số trường hợp nhất định, và sẽ khiến các yêu cầu bồi thường chấn thương tâm lý đối với công chức, bao gồm nhân viên dịch vụ khẩn cấp, trở nên khó hơn.",
+      "src_hash": "8c782c619ff2"
+    },
+    "qld.services.lab.2": {
+      "text": "Công Đảng và phong trào công đoàn đã chỉ trích dự luật quan hệ lao động của chính phủ vì những quyền hạn mới mà dự luật trao cho bộ trưởng để chấm dứt các cuộc đình công trong khu vực công. Tại giờ chất vấn, Miles đã hỏi Bộ trưởng Y tế Tim Nicholls về một vụ việc liên quan đến cuộc gọi Triple Zero, và Nicholls cáo buộc Công Đảng tìm kiếm lợi thế chính trị từ một mất mát bi thảm.",
+      "src_hash": "484bbbb92277"
+    },
+    "qld.services.grn.1": {
+      "text": "200 phòng khám đa khoa công lập mới trong bốn năm, 20 buổi miễn phí mỗi năm với một nhà tâm lý do nhà nước tuyển dụng, và tăng thêm kinh phí cho giường bệnh, y tá và bác sĩ tại các bệnh viện công.",
+      "src_hash": "439d634f171c"
+    },
+    "qld.services.on.1": {
+      "text": "Không đọc được chính sách y tế hay tư pháp nào của One Nation Queensland: trang web của đảng tại Queensland từ chối truy cập tự động.",
+      "src_hash": "eab3d6c6d420"
+    },
+    "qld.other.lib.1": {
+      "text": "Liên minh đối lập liên bang cho biết một chính phủ do Taylor lãnh đạo sẽ giảm di cư thuần ròng xuống 100.000 người mỗi năm trong hai năm, sau đó ổn định ở mức khoảng 160.000 người vào năm thứ tư. Liên minh cũng cho biết sẽ giảm khoảng 650.000 người có visa tạm trú trong bốn năm.",
+      "src_hash": "3822cfe1b5f2"
+    },
+    "qld.other.lib.2": {
+      "text": "Liên minh Liên bang cho biết họ sẽ biến việc tuân thủ Tuyên bố Giá trị Úc thành điều kiện ràng buộc để xin và duy trì thị thực. Họ cho rằng gói di trú của mình trung lập về ngân sách, với ước tính riêng là tác động ngân sách tích cực khoảng 260 triệu đô la trong bốn năm.",
+      "src_hash": "dc11ac7b291c"
+    },
+    "qld.other.lab.1": {
+      "text": "Lãnh đạo phe đối lập Queensland Steven Miles gọi các đề xuất thay đổi về nơi làm việc của chính phủ LNP là \"cuộc tấn công vào người lao động thời Newman\". Các đề xuất bao gồm quyền phá vỡ các cuộc đình công khu vực công trong những trường hợp nhất định, và các quy định chặt chẽ hơn đối với yêu cầu bồi thường chấn thương tâm lý.",
+      "src_hash": "eb312a0ef349"
+    },
+    "qld.other.lab.2": {
+      "text": "Chính phủ Lao động Liên bang (các nguồn tin không có chính sách di trú nào của Lao động Queensland) đã giới hạn chương trình di trú thường trú ở mức 185.000 suất cho giai đoạn 2026-27, trong đó 132.240 suất (71%) nhắm vào tình trạng thiếu kỹ năng.",
+      "src_hash": "a3db66a13f3b"
+    },
+    "qld.other.lab.3": {
+      "text": "Chính phủ Lao động Liên bang cho biết họ đặt mục tiêu di cư thuần từ nước ngoài đạt 225.000 người mỗi năm trong ba năm tới.",
+      "src_hash": "b865fbde416b"
+    },
+    "qld.other.grn.1": {
+      "text": "Giới hạn 20% thị phần đối với Coles và Woolworths, cùng mức trần giá cho danh sách 30 mặt hàng thiết yếu.",
+      "src_hash": "074dd932f79d"
+    },
+    "qld.other.on.1": {
+      "text": "Đảng One Nation liên bang, do Pauline Hanson lãnh đạo, đề xuất cắt giảm 750.000 người trong ba năm, nhắm vào người có visa tạm thời và người không có quốc tịch ở lại quá hạn visa. Hanson cho biết di cư thuần từ nước ngoài sẽ ở mức âm ròng trong những năm đó, sau đó được giữ dưới mức trần 130.000 người mỗi năm.",
+      "src_hash": "ed615ef8ea63"
+    },
+    "qld.other.on.2": {
+      "text": "Kế hoạch liên bang sẽ cho những người ở lại quá hạn visa ba tháng để rời đi, nếu không sẽ bị cấm vĩnh viễn. Kế hoạch cũng sẽ tạm dừng di cư từ các quốc gia có cảnh báo du lịch về khủng bố hoặc các rủi ro an ninh cực đoan khác. Ngoài ra, kế hoạch sẽ cắt trợ giúp pháp lý do thuế tài trợ cho các kháng cáo visa, giữ các chương trình lao động thời vụ như PALM, và cho phép các trường đại học tuyển sinh hơn 100.000 sinh viên quốc tế mỗi năm.",
+      "src_hash": "452142fd54c6"
+    },
+    "qld.other.on.3": {
+      "text": "Nghị sĩ liên bang của One Nation David Farley nói rằng một số nhóm, bao gồm lao động theo chương trình Thái Bình Dương và y tá chăm sóc người cao tuổi, sẽ nằm ngoài con số 130.000 của di cư thuần từ nước ngoài và làm tăng khoảng 100.000 người nhập cảnh. Hanson nói mục tiêu chính sách là 130.000, thấp hơn một nửa mức hiện tại của Đảng Lao động, và lao động nông nghiệp thời vụ ngắn hạn không được tính vào di cư thuần từ nước ngoài.",
+      "src_hash": "a969e21fc900"
+    },
+    "qld.polls.1": {
+      "text": "DemosAU (22 tháng 8 đến 2 tháng 9 năm 2026, 1.291 cử tri): LNP 34%, Lao động 26%, One Nation 21%, Xanh 11%. Hai đảng ưu tiên: LNP 56, Lao động 44. Thủ tướng được ưa chuộng: Crisafulli 45, Miles 33.",
+      "src_hash": "405464e1542d"
+    },
+    "qld.polls.2": {
+      "text": "DemosAU (27 tháng 5 đến 3 tháng 6 năm 2026, 1.033 cử tri): LNP 34%, Lao động 25%, One Nation 24%, Xanh 10%. Hai đảng ưu tiên: LNP 58, Lao động 42.",
+      "src_hash": "d63bc69c03f2"
+    },
+    "qld.polls.3": {
+      "text": "Resolve Strategic cho Brisbane Times (các đợt tháng 3 và tháng 4 năm 2026 gộp lại, 870 cử tri): LNP 30%, Lao động 28%, One Nation 17%, Xanh 11%.",
+      "src_hash": "e5c4bda49713"
+    },
+    "qld.polls.4": {
+      "text": "Số ghế trong Hạ viện Bang gồm 93 ghế: LNP 53, Lao động 35, Đảng Australia của Katter 2, Xanh 1, độc lập 1, một ghế trống (Stafford, sau khi nghị sĩ độc lập Jimmy Sullivan qua đời ngày 9 tháng 4 năm 2026). LNP giành Hinchinbrook từ KAP trong cuộc bầu cử phụ ngày 29 tháng 11 năm 2025.",
+      "src_hash": "8889e556a4bb"
+    }
+  }
+}
