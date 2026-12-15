@@ -1,0 +1,246 @@
+{
+  "strings": {
+    "title": {
+      "text": "Uchaguzi wa Queensland 2028: Ulinganisho wa Sera za Vyama",
+      "src_hash": "dc263c598b86"
+    },
+    "sub": {
+      "text": "Chama cha Liberal National, Labor, Greens, One Nation. Kile ambacho kila chama kimefanya au kupendekeza tangu uchaguzi wa Oktoba 2024. Kila hoja ina chanzo chenye namba; “haijapatikana” inamaanisha kwamba vyanzo vilivyosomwa havikueleza hilo. Imesasishwa mara ya mwisho tarehe 15 Desemba 2026.",
+      "src_hash": "d38fbcba9714"
+    },
+    "notice": {
+      "text": "Chama cha Liberal National kimeongoza Queensland tangu uchaguzi wa 26 Oktoba 2024. Maingizo yake ni maamuzi ya serikali na hatua za Bajeti; maingizo ya vyama vingine ni mapendekezo na yanaweza kubadilika kabla ya uchaguzi ujao. Chama cha Katter's Australian (viti 2) na wagombea huru hakijashughulikiwa. Hakuna matangazo ya sera za Labor tangu uchaguzi yaliyopatikana, na tovuti ya One Nation ya Queensland ilikataa ufikiaji wa kiotomatiki, kwa hiyo safu hizo zimebaki tupu kwa kiasi kikubwa.",
+      "src_hash": "4ee16d8a76f7"
+    },
+    "cdLabel": {
+      "text": "Hesabu ya kurudi nyuma hadi siku ya kupiga kura, Jumamosi 28 Oktoba 2028 (saa 8:00 asubuhi AEST, tarehe inayodhaniwa)",
+      "src_hash": "4fdd016b4d37"
+    },
+    "termLine": {
+      "text": "Muhula: 26 Oktoba 2024 hadi 28 Oktoba 2028 (inakadiriwa). {p}% umepita.",
+      "src_hash": "51399838d323"
+    },
+    "polled": {
+      "text": "Siku ya upigaji kura imefika au imepita. Angalia Tume ya Uchaguzi ya Queensland kwa matokeo.",
+      "src_hash": "18ef9315c6f0"
+    },
+    "noteB": {
+      "text": "Maingizo ya LNP yanatokana na taarifa ya vyombo vya habari ya Waziri Mkuu ya Bajeti ya 23 Juni 2026; takwimu za afya, shule, Making Queensland Safer na Michezo zinatokana na muhtasari wa RSM wa Bajeti, kwa sababu hati za Bajeti hazikuweza kusomwa. Kauli kuhusu gharama au athari zinaonyeshwa kama dai la chama hicho. Kurasa za Greens zilizopatikana nyingi hazina tarehe na zinachukuliwa kama sera iliyosimama. Kura za maoni zilizoonyeshwa ni za DemosAU na Resolve Strategic; wapiga kura wengine hawakusomwa.",
+      "src_hash": "b2267cd717f6"
+    },
+    "pn_lab": {
+      "text": "Queensland Labor",
+      "src_hash": "8410b7e6f659"
+    },
+    "pn_lib": {
+      "text": "Chama cha Liberal National (Liberal National Party)",
+      "src_hash": "e304487721f7"
+    },
+    "pn_grn": {
+      "text": "Chama cha Greens cha Queensland",
+      "src_hash": "c21ec07d15e0"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (Queensland)",
+      "src_hash": "9cc0c64371f9"
+    },
+    "pd_lab": {
+      "text": "Upinzani. Kiongozi Steven Miles; naibu wake Cameron Dick",
+      "src_hash": "545f28bba841"
+    },
+    "pd_lib": {
+      "text": "Madarakani tangu 28 Oktoba 2024. Waziri Mkuu David Crisafulli",
+      "src_hash": "490c4d0fecc7"
+    },
+    "pd_grn": {
+      "text": "Mbunge mmoja katika bunge la jimbo, Michael Berkman (Maiwar)",
+      "src_hash": "fc1dde514a05"
+    },
+    "pd_on": {
+      "text": "Hana viti katika bunge la jimbo",
+      "src_hash": "9dbf5a0945f5"
+    },
+    "ctx": {
+      "text": "Uchaguzi wa mwisho wa Queensland ulifanyika tarehe 26 Oktoba 2024{1}. Queensland ina mihula ya miaka minne isiyobadilika, na uchaguzi hufanyika Jumamosi ya mwisho ya Oktoba, kwa hiyo uchaguzi ujao unatarajiwa tarehe 28 Oktoba 2028{2}. Tarehe hiyo ni dhana, haijatangazwa; thibitisha kwenye tovuti ya Tume ya Uchaguzi ya Queensland.",
+      "src_hash": "94696ce1db9f"
+    }
+  },
+  "bullets": {
+    "qld.energy.lib.1": {
+      "text": "Serikali ya LNP ya Queensland ilifuta malengo ya nishati mbadala yaliyowekwa kisheria. Mpango wake wa nishati unaweka mitambo ya makaa ya mawe inayomilikiwa na serikali ikiendelea kufanya kazi hadi angalau mwaka 2046, miaka kumi zaidi ya mpango wa Labor.",
+      "src_hash": "8479cfc2f7fa"
+    },
+    "qld.energy.lib.2": {
+      "text": "Waziri wa mipango Jarrod Bleijie ameingilia miradi ya nishati mbadala ili kuhakiki kama ina uungwaji mkono wa jamii za huko. Hatua za kuendelea kuweka mitambo ya makaa ya mawe ikifanya kazi ni pamoja na mfuko wa matengenezo wa dola bilioni 1.6. LNP inasema iliondoa upendeleo kwa nishati mbadala na inahakikisha jamii zinaunga mkono miradi.",
+      "src_hash": "27a360a0a8d0"
+    },
+    "qld.energy.lib.3": {
+      "text": "Muungano wa shirikisho chini ya Angus Taylor unasema utaondoa marufuku ya nishati ya nyuklia, kufuta mahitaji ya net zero na Utaratibu wa Ulinzi, na kufuta maeneo manne ya upepo wa baharini. Haya ni mapendekezo ya shirikisho, si sera ya jimbo la Queensland.",
+      "src_hash": "3ffc991b5199"
+    },
+    "qld.energy.lab.1": {
+      "text": "Hakuna sera ya nishati ya Labor iliyotangazwa tangu uchaguzi wa Oktoba 2024 iliyopatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "d6fe021f7e81"
+    },
+    "qld.energy.grn.1": {
+      "text": "Umiliki wa umma wa 100% wa umeme kupitia muuzaji wa rejareja anayemilikiwa na serikali ya jimbo, na nishati mbadala ya 100% kufikia 2030.",
+      "src_hash": "5b413d7f98a5"
+    },
+    "qld.energy.on.1": {
+      "text": "Msemaji wa Pauline Hanson anasema sera ya nishati ya One Nation inaunga mkono \"kwa kanuni\" mpango wa nishati mbadala wa kiwango kidogo kwa paneli za jua za paa. Hanson pia ametaka ruzuku za upepo na jua zifutwe, na chama hakikusema kama uungwaji wake mkono unajumuisha mpango wa betri za nyumbani.",
+      "src_hash": "7be962267106"
+    },
+    "qld.housing.lib.1": {
+      "text": "Mpango wa LNP unalenga nyumba milioni moja ndani ya miaka 20, ukiwemo mfuko wa uwekezaji wa miundombinu ya makazi wa dola bilioni 2 na nyumba 53,500 za ziada za kijamii na jamii kufikia 2044. Serikali ya Queensland inasema inashikilia lengo la nyumba milioni moja.",
+      "src_hash": "c51284a80346"
+    },
+    "qld.housing.lib.2": {
+      "text": "Katika miaka yake miwili ya kwanza madarakani, nyumba 4,913 za kijamii na za bei nafuu zimejengwa na 6,574 ziko njiani. Nyumba 34,627 zilizokamilika katika mwaka wa fedha uliopita zinalinganishwa na takriban nyumba 50,000 kwa mwaka ambazo lengo linahitaji hadi 2044.",
+      "src_hash": "431419847607"
+    },
+    "qld.housing.lab.1": {
+      "text": "Naibu Kiongozi wa Upinzani wa Chama cha Labor cha Queensland, Cameron Dick, anasema serikali ya LNP inakata nyumba za bei nafuu \"katikati ya mgogoro wa upatikanaji wa nyumba\". Serikali inasema mabadiliko hayo yanahusu kupunguza urasimu usio wa lazima na kuongeza aina zote za nyumba zinazopatikana.",
+      "src_hash": "a0fdfc8eb930"
+    },
+    "qld.housing.grn.1": {
+      "text": "Kugandisha kodi za pango kwa miaka miwili katika kiwango walichokuwa nacho tarehe 1 Januari 2023, kisha kuweka kikomo cha ongezeko la asilimia 1 kwa mwaka. Kikomo hicho kitabaki na nyumba, si na mpangaji.",
+      "src_hash": "d286e9599ad1"
+    },
+    "qld.housing.grn.2": {
+      "text": "Wenye nyumba lazima wafanye upya mkataba wa pango isipokuwa kuna sababu halali, na muda wa taarifa kwa ajili ya kukataa kufanya upya au kumaliza mkataba wa pango wa kipindi maalum unaongezeka kutoka miezi miwili hadi sita.",
+      "src_hash": "f69bb6f3b3dc"
+    },
+    "qld.housing.grn.3": {
+      "text": "Benki ya umma ya jimbo itakayotoa viwango vya mikopo kwa wamiliki wanaoishi kwenye nyumba zao vilivyo chini kwa asilimia 1.5 kuliko benki kuu nne, ambayo Greens wanasema ingemwokoa mnunuzi wa kwanza wa nyumba wastani dola 514 kwa mwezi. Pia kuna mwekezaji wa mali anayemilikiwa na umma na kampuni ya ujenzi ya umma yenye nguvu zaidi.",
+      "src_hash": "c34efc88cee0"
+    },
+    "qld.housing.grn.4": {
+      "text": "Nyumba 100,000 za umma zitajengwa kupitia msanidi wa umma unaomilikiwa na serikali na QBuild iliyopanuliwa. Kuhusu Michezo ya Olimpiki ya 2032, Greens wanasema mpango wa Michezo hiyo hauna \"nyumba mpya za umma wala za bei nafuu\" na wanataka nyumba zijengwe kwenye ardhi ya umma.",
+      "src_hash": "7600202ee211"
+    },
+    "qld.housing.on.1": {
+      "text": "Chini ya jukwaa la chama cha shirikisho cha One Nation, wamiliki wa kigeni wa nyumba nchini Australia wangepewa miaka miwili ya kuziuza, au serikali ichukue mali hiyo. Pauline Hanson alisema kanuni hiyo inahusu wenye viza za muda na raia wa kigeni wanaoishi ng'ambo, si wakazi wa kudumu, na kwamba wasio raia na wasio wakazi wa kudumu wangezuiwa kununua mali ya baadaye.",
+      "src_hash": "d9c11234b2a6"
+    },
+    "qld.transport.lib.1": {
+      "text": "Uwekezaji wa rekodi wa dola bilioni 55.9 katika miundombinu ya usafiri, ikijumuisha mpango wa uboreshaji wa Bruce Highway wa dola bilioni 9, chini ya makubaliano ya ufadhili ya 80:20 yaliyorejeshwa na Serikali ya Shirikisho la Australia.",
+      "src_hash": "195217a0abc9"
+    },
+    "qld.transport.lib.2": {
+      "text": "Mpango mpya wa Usafiri wa Gold Coast na \"The Wave\" hadi Uwanja wa Ndege wa Sunshine Coast. Nauli za senti 50 za kudumu zitawekwa kwenye sheria.",
+      "src_hash": "f39685d0f887"
+    },
+    "qld.transport.lib.3": {
+      "text": "dola bilioni 7.1 kwa Mpango wa Utekelezaji wa Michezo, huku kazi ya kuanza Uwanja mpya wa Brisbane ikianza (muhtasari wa RSM wa Bajeti).",
+      "src_hash": "b0f2e82fc738"
+    },
+    "qld.transport.lab.1": {
+      "text": "Hakuna sera yoyote ya usafiri ya Chama cha Labor iliyotangazwa tangu uchaguzi wa Oktoba 2024 iliyopatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "f01481095ac5"
+    },
+    "qld.transport.grn.1": {
+      "text": "Nunua tena Airtrain: komesha mkataba wa ubinafsishaji mapema na uirejeshe mikononi mwa umma, kwa nauli ya senti 50. Chama cha Greens kiliwasilisha muswada mnamo Agosti 2026, ambao Spika alitangaza kuwa haukubaliki kwa utaratibu.",
+      "src_hash": "402f4c9e69d5"
+    },
+    "qld.transport.grn.2": {
+      "text": "Kuhusu Michezo ya Olimpiki ya 2032, Chama cha Greens kinasema mpango wa serikali una \"miradi ya ziada ya usafiri wa umma pekee\" na kinataka Michezo iache usafiri wa ummaulioboreshwa zaidi.",
+      "src_hash": "85a69fa31c62"
+    },
+    "qld.transport.on.1": {
+      "text": "Kiongozi wa chama cha kitaifa, Pauline Hanson, aliunga mkono kukamilisha Inland Rail na baadaye kuipanua hadi Gladstone katika jibu lake kwa bajeti ya shirikisho. Vyanzo havitoi sera maalum ya usafiri ya One Nation kwa Queensland kuhusu jambo hili.",
+      "src_hash": "0f2016be2252"
+    },
+    "qld.budget.lib.1": {
+      "text": "Serikali inasema Bajeti ina matumizi ya rekodi ya miundombinu ya zaidi ya $119 bilioni kwa miaka minne. Hii inajumuisha $55.9 bilioni kwa usafiri, mpango wa uboreshaji wa Bruce Highway wa $9 bilioni chini ya makubaliano ya ufadhili wa 80:20 yaliyorejeshwa, na Mfuko wa Uamilishaji wa Makazi wa $2 bilioni.",
+      "src_hash": "02512f9e4650"
+    },
+    "qld.budget.lab.1": {
+      "text": "Hakuna sera ya bajeti ya Labor iliyotangazwa tangu uchaguzi wa Oktoba 2024 iliyopatikana katika vyanzo vilivyosomwa.",
+      "src_hash": "1aa9ba07c086"
+    },
+    "qld.budget.grn.1": {
+      "text": "Chakula cha asubuhi na mchana bure shuleni, kinacholipwa kwa mapato ya migodi, na $200 milioni kwa viwanja vya michezo pamoja na punguzo la $150 kwa vifaa vya michezo.",
+      "src_hash": "631e2e1091da"
+    },
+    "qld.budget.on.1": {
+      "text": "Sera ya bajeti ya One Nation Queensland haikusomwa: tovuti ya chama hicho ya Queensland ilikataa ufikiaji wa kiotomatiki.",
+      "src_hash": "d589a7eab10f"
+    },
+    "qld.services.lib.1": {
+      "text": "Bajeti ya Queensland ya 2025-26, iliyowasilishwa na serikali ya LNP, inajumuisha Mpango wa Uokoaji wa Hospitali wa dola bilioni 18.5. Unahusisha hospitali 3 mpya na 10 zilizoboreshwa, nyongeza ya dola bilioni 1 kwa Huduma ya Ambulensi ya Queensland, na zaidi ya wafanyakazi 4,500 wapya wa afya.",
+      "src_hash": "76170f4b0947"
+    },
+    "qld.services.lib.2": {
+      "text": "Bajeti hiyo hiyo inaorodhesha dola bilioni 5.6 kwa makazi ya kijamii na ya jamii, ikilenga nyumba mpya 53,500 kufikia 2044. Pia inaorodhesha askari polisi wapya 1,600, shule mpya 15 zikiwemo shule maalum 6, na dola milioni 560 kwa programu za kuingilia kati mapema na urekebishaji.",
+      "src_hash": "04a7a61196d2"
+    },
+    "qld.services.lab.1": {
+      "text": "Kiongozi wa Labor Steven Miles aliita mabadiliko ya mahali pa kazi yaliyopendekezwa na serikali ya Queensland \"shambulio dhidi ya wafanyakazi la enzi ya Newman\". Mapendekezo hayo yangeruhusu naibu waziri mkuu kumaliza migomo ya sekta ya umma katika hali fulani, na yangefanya madai ya fidia ya majeraha ya kisaikolojia kuwa magumu zaidi kwa watumishi wa umma, ikiwa ni pamoja na wafanyakazi wa huduma za dharura.",
+      "src_hash": "8c782c619ff2"
+    },
+    "qld.services.lab.2": {
+      "text": "Chama cha Labor na vuguvugu la vyama vya wafanyakazi wamekosoa mswada wa serikali wa mahusiano ya kazini kwa sababu unampa waziri mamlaka mapya ya kusitisha migomo ya sekta ya umma. Katika Kipindi cha Maswali, Miles alimuuliza Waziri wa Afya Tim Nicholls kuhusu kisa kinachohusu simu ya Triple Zero, na Nicholls aliishutumu Labor kwa kutafuta faida ya kisiasa katika msiba mzito.",
+      "src_hash": "484bbbb92277"
+    },
+    "qld.services.grn.1": {
+      "text": "Kliniki 200 mpya za umma za madaktari wa familia katika miaka minne, vikao 20 vya bure kwa mwaka na mwanasaikolojia aliyeajiriwa na serikali, na fedha zaidi kwa vitanda vya hospitali za umma, wauguzi na madaktari.",
+      "src_hash": "439d634f171c"
+    },
+    "qld.services.on.1": {
+      "text": "Hakuna sera ya afya wala ya haki ya One Nation Queensland iliyosomwa: tovuti ya chama hicho ya Queensland ilikataa ufikiaji wa kiotomatiki.",
+      "src_hash": "eab3d6c6d420"
+    },
+    "qld.other.lib.1": {
+      "text": "Muungano wa Coalition wa shirikisho unasema kwamba serikali inayoongozwa na Taylor ingepunguza uhamiaji halisi wa nje hadi watu 100,000 kwa mwaka kwa miaka miwili, kisha kubaki karibu 160,000 mwaka wa nne. Pia unasema ingepunguza idadi ya wenye viza za muda kwa takriban 650,000 katika miaka minne.",
+      "src_hash": "3822cfe1b5f2"
+    },
+    "qld.other.lib.2": {
+      "text": "Muungano wa Coalition wa serikali ya shirikisho unasema ungefanya kufuata Taarifa ya Maadili ya Australia kuwa sharti la lazima la kupata na kuendelea kushikilia viza. Unasema mpango wake wa uhamiaji hauathiri bajeti, na unakadiria athari chanya ya bajeti ya takriban dola milioni 260 kwa miaka minne.",
+      "src_hash": "dc11ac7b291c"
+    },
+    "qld.other.lab.1": {
+      "text": "Kiongozi wa upinzani wa Queensland, Steven Miles, aliita mapendekezo ya mabadiliko ya mahali pa kazi ya serikali ya LNP \"shambulio dhidi ya wafanyakazi la enzi za Newman\". Mapendekezo hayo yanajumuisha mamlaka ya kuvunja migomo ya sekta ya umma katika hali fulani, na sheria kali zaidi za madai ya jeraha la kisaikolojia.",
+      "src_hash": "eb312a0ef349"
+    },
+    "qld.other.lab.2": {
+      "text": "Serikali ya shirikisho ya Labor (hakuna sera ya Labor ya Queensland kuhusu uhamiaji katika vyanzo) imeweka kikomo cha mpango wa uhamiaji wa kudumu kuwa nafasi 185,000 kwa 2026-27, huku nafasi 132,240 (asilimia 71) zikilenga uhaba wa ujuzi.",
+      "src_hash": "a3db66a13f3b"
+    },
+    "qld.other.lab.3": {
+      "text": "Serikali ya shirikisho ya Labor inasema inalenga uhamiaji halisi wa nje ya nchi wa watu 225,000 kwa mwaka katika miaka mitatu ijayo.",
+      "src_hash": "b865fbde416b"
+    },
+    "qld.other.grn.1": {
+      "text": "Kikomo cha asilimia 20 cha sehemu ya soko kwa Coles na Woolworths, na kikomo cha bei kwa orodha ya bidhaa 30 muhimu.",
+      "src_hash": "074dd932f79d"
+    },
+    "qld.other.on.1": {
+      "text": "Chama cha shirikisho cha One Nation, kinachoongozwa na Pauline Hanson, kinapendekeza kupunguza watu 750,000 ndani ya miaka mitatu, kutoka kwa wenye viza za muda na wasio raia wanaokaa nchini baada ya viza zao kuisha. Hanson anasema uhamiaji halisi wa nje ungekuwa hasi katika miaka hiyo, kisha ungedhibitiwa kwa kikomo cha 130,000 kwa mwaka.",
+      "src_hash": "ed615ef8ea63"
+    },
+    "qld.other.on.2": {
+      "text": "Mpango wa shirikisho ungewapa wanaokaa nchini baada ya viza zao kuisha miezi mitatu ya kuondoka au kukabiliwa na marufuku ya maisha yote, na ungesimamisha uhamiaji kutoka nchi zenye tahadhari za usafiri kwa ajili ya ugaidi au hatari nyingine kali za usalama. Pia ungepunguza msaada wa kisheria unaofadhiliwa na kodi kwa rufaa za viza, ungehifadhi programu za wafanyakazi wa msimu kama PALM, na ungeruhusu vyuo vikuu kusajili zaidi ya wanafunzi 100,000 wa kimataifa kwa mwaka.",
+      "src_hash": "452142fd54c6"
+    },
+    "qld.other.on.3": {
+      "text": "Mbunge wa shirikisho wa One Nation, David Farley, alisema makundi fulani, ikiwa ni pamoja na wafanyakazi wa mpango wa Pasifiki na wauguzi wa huduma za wazee, yangebaki nje ya takwimu ya uhamiaji halisi wa nje ya 130,000 na kuongeza takriban wawasili 100,000. Hanson alisema lengo la sera ni 130,000, kwamba ni chini ya nusu ya kiwango cha sasa cha Labor, na kwamba wafanyakazi wa msimu wa kilimo wa muda mfupi hawahesabiwi katika uhamiaji halisi wa nje.",
+      "src_hash": "a969e21fc900"
+    },
+    "qld.polls.1": {
+      "text": "DemosAU (22 Agosti hadi 2 Septemba 2026, wapiga kura 1,291): LNP 34%, Labor 26%, One Nation 21%, Greens 11%. Upendeleo wa vyama viwili: LNP 56, Labor 44. Waziri mkuu anayependelewa: Crisafulli 45, Miles 33.",
+      "src_hash": "405464e1542d"
+    },
+    "qld.polls.2": {
+      "text": "DemosAU (27 Mei hadi 3 Juni 2026, wapiga kura 1,033): LNP 34%, Labor 25%, One Nation 24%, Greens 10%. Upendeleo wa vyama viwili: LNP 58, Labor 42.",
+      "src_hash": "d63bc69c03f2"
+    },
+    "qld.polls.3": {
+      "text": "Resolve Strategic kwa Brisbane Times (mawimbi ya Machi na Aprili 2026 yameunganishwa, wapiga kura 870): LNP 30%, Labor 28%, One Nation 17%, Greens 11%.",
+      "src_hash": "e5c4bda49713"
+    },
+    "qld.polls.4": {
+      "text": "Viti katika Bunge la Jimbo lenye viti 93: LNP 53, Labor 35, Katter's Australian Party 2, Greens 1, mbunge huru 1, kiti kimoja wazi (Stafford, baada ya mbunge huru Jimmy Sullivan kufariki tarehe 9 Aprili 2026). LNP ilinyakua Hinchinbrook kutoka KAP katika uchaguzi mdogo tarehe 29 Novemba 2025.",
+      "src_hash": "8889e556a4bb"
+    }
+  }
+}

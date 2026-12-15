@@ -1,0 +1,246 @@
+{
+  "strings": {
+    "title": {
+      "text": "Queensland-Wahl 2028: Vergleich der Parteiprogramme",
+      "src_hash": "dc263c598b86"
+    },
+    "sub": {
+      "text": "Liberal National Party, Labor, Greens, One Nation. Was jede Partei seit der Wahl vom Oktober 2024 getan oder vorgeschlagen hat. Jeder Punkt trägt eine nummerierte Quelle; „nicht gefunden“ bedeutet, dass die gelesenen Quellen dies nicht angeben. Zuletzt aktualisiert am 15. Dez. 2026.",
+      "src_hash": "d38fbcba9714"
+    },
+    "notice": {
+      "text": "Die Liberal National Party regiert Queensland seit der Wahl vom 26. Oktober 2024. Ihre Einträge sind Regierungsentscheidungen und Haushaltsmaßnahmen; die Einträge der anderen Parteien sind Vorschläge und können sich vor der nächsten Wahl ändern. Katter's Australian Party (2 Sitze) und unabhängige Abgeordnete sind nicht erfasst. Seit der Wahl wurden keine Wahlankündigungen der Labor-Partei gefunden, und die Website von One Nation Queensland verweigerte automatisierten Zugriff, weshalb diese Spalten größtenteils leer sind.",
+      "src_hash": "4ee16d8a76f7"
+    },
+    "cdLabel": {
+      "text": "Countdown bis zum Wahltag, Samstag, 28. Oktober 2028 (8:00 Uhr AEST, angenommenes Datum)",
+      "src_hash": "4fdd016b4d37"
+    },
+    "termLine": {
+      "text": "Legislaturperiode: 26. Oktober 2024 bis 28. Oktober 2028 (angenommen). {p} % abgelaufen.",
+      "src_hash": "51399838d323"
+    },
+    "polled": {
+      "text": "Der Wahltag ist gekommen oder vergangen. Ergebnisse finden Sie bei der Electoral Commission of Queensland.",
+      "src_hash": "18ef9315c6f0"
+    },
+    "noteB": {
+      "text": "Die Einträge der LNP stammen aus der Medienmitteilung des Premiers vom 23. Juni 2026 zum Haushalt; die Zahlen zu Gesundheit, Schulen, Making Queensland Safer und den Spielen stammen aus der Zusammenfassung des Haushalts durch RSM, da die Haushaltsunterlagen nicht gelesen werden konnten. Aussagen zu Kosten oder Wirkungen werden als Behauptung der jeweiligen Partei dargestellt. Die gefundenen Seiten der Grünen sind überwiegend undatiert und werden als geltende Programmatik behandelt. Die angezeigten Umfragen stammen von DemosAU und Resolve Strategic; andere Institute wurden nicht ausgewertet.",
+      "src_hash": "b2267cd717f6"
+    },
+    "pn_lab": {
+      "text": "Queensland Labor",
+      "src_hash": "8410b7e6f659"
+    },
+    "pn_lib": {
+      "text": "Liberal National Party",
+      "src_hash": "e304487721f7"
+    },
+    "pn_grn": {
+      "text": "Queensland Greens",
+      "src_hash": "c21ec07d15e0"
+    },
+    "pn_on": {
+      "text": "Pauline Hansons One Nation (Queensland)",
+      "src_hash": "9cc0c64371f9"
+    },
+    "pd_lab": {
+      "text": "Opposition. Vorsitzender Steven Miles; stellvertretender Vorsitzender Cameron Dick",
+      "src_hash": "545f28bba841"
+    },
+    "pd_lib": {
+      "text": "Seit dem 28. Oktober 2024 an der Regierung. Premierminister David Crisafulli",
+      "src_hash": "490c4d0fecc7"
+    },
+    "pd_grn": {
+      "text": "Ein Abgeordneter im Landesparlament, Michael Berkman (Maiwar)",
+      "src_hash": "fc1dde514a05"
+    },
+    "pd_on": {
+      "text": "Keine Sitze im Landesparlament",
+      "src_hash": "9dbf5a0945f5"
+    },
+    "ctx": {
+      "text": "Die letzte Wahl in Queensland fand am 26. Oktober 2024 statt{1}. Queensland hat feste Amtszeiten von vier Jahren, mit Wahlen am letzten Samstag im Oktober, sodass die nächste voraussichtlich am 28. Oktober 2028 stattfindet{2}. Dieses Datum ist eine Annahme und nicht angekündigt; bitte auf der Website der Electoral Commission of Queensland überprüfen.",
+      "src_hash": "94696ce1db9f"
+    }
+  },
+  "bullets": {
+    "qld.energy.lib.1": {
+      "text": "Die LNP-Regierung von Queensland hat die gesetzlich festgelegten Ziele für erneuerbare Energien aufgehoben. Ihr Energieplan sieht vor, dass staatseigene Kohlekraftwerke mindestens bis 2046 laufen, ein Jahrzehnt länger als im Plan der Labor-Partei.",
+      "src_hash": "8479cfc2f7fa"
+    },
+    "qld.energy.lib.2": {
+      "text": "Planungsminister Jarrod Bleijie hat Projekte für erneuerbare Energien an sich gezogen, um zu prüfen, ob sie vor Ort Unterstützung haben. Zu den Maßnahmen, um Kohlekraftwerke weiterlaufen zu lassen, gehört ein Wartungsfonds über 1,6 Mrd. $. Die LNP erklärt, sie habe die Begünstigung erneuerbarer Energien abgeschafft und sorge dafür, dass die Gemeinden die Projekte unterstützen.",
+      "src_hash": "27a360a0a8d0"
+    },
+    "qld.energy.lib.3": {
+      "text": "Die föderale Koalition unter Angus Taylor erklärt, sie werde das Verbot der Kernenergie aufheben, die Netto-Null-Vorgaben und den Safeguard Mechanism streichen und vier Offshore-Windgebiete absagen. Dabei handelt es sich um Vorschläge auf Bundesebene, nicht um die Politik des Bundesstaates Queensland.",
+      "src_hash": "3ffc991b5199"
+    },
+    "qld.energy.lab.1": {
+      "text": "In den gelesenen Quellen wurde keine energiepolitische Ankündigung der Labor-Partei seit der Wahl im Oktober 2024 gefunden.",
+      "src_hash": "d6fe021f7e81"
+    },
+    "qld.energy.grn.1": {
+      "text": "100 % öffentlich im Besitz befindlicher Strom über einen staatlichen Stromversorger und 100 % erneuerbare Energie bis 2030.",
+      "src_hash": "5b413d7f98a5"
+    },
+    "qld.energy.on.1": {
+      "text": "Ein Sprecher von Pauline Hanson sagt, die Energiepolitik von One Nation unterstütze „grundsätzlich“ das Programm für kleinformatige erneuerbare Energien für Solaranlagen auf Dächern. Hanson hat außerdem gefordert, die Subventionen für Wind- und Solarenergie abzuschaffen, und die Partei hat nicht gesagt, ob ihre Unterstützung auch das Programm für Heimbatteriespeicher umfasst.",
+      "src_hash": "7be962267106"
+    },
+    "qld.housing.lib.1": {
+      "text": "Der Plan der LNP zielt auf eine Million Wohnungen innerhalb von 20 Jahren ab, darunter ein Investitionsfonds für Wohnungsbauinfrastruktur in Höhe von 2 Milliarden $ und bis 2044 zusätzlich 53.500 Sozial- und Gemeinschaftswohnungen. Die Landesregierung von Queensland erklärt, dass sie am Ziel von einer Million Wohnungen festhält.",
+      "src_hash": "c51284a80346"
+    },
+    "qld.housing.lib.2": {
+      "text": "In den ersten zwei Jahren ihrer Regierungszeit wurden 4.913 Sozial- und erschwingliche Wohnungen fertiggestellt, und 6.574 befinden sich im Bau. Den 34.627 im letzten Geschäftsjahr fertiggestellten Wohnungen steht der Bedarf von rund 50.000 pro Jahr gegenüber, den das Ziel bis 2044 erfordert.",
+      "src_hash": "431419847607"
+    },
+    "qld.housing.lab.1": {
+      "text": "Der stellvertretende Oppositionsführer von Queensland Labor, Cameron Dick, sagt, die LNP-Regierung „kürzt bezahlbaren Wohnraum mitten in einer Krise der Wohnungserschwinglichkeit“. Die Regierung erklärt, die Änderung solle Bürokratie abbauen und das Angebot an allen Arten von Wohnraum steigern.",
+      "src_hash": "a0fdfc8eb930"
+    },
+    "qld.housing.grn.1": {
+      "text": "Mieten werden für zwei Jahre auf dem Stand vom 1. Januar 2023 eingefroren und danach Erhöhungen auf 1 % pro Jahr begrenzt. Die Begrenzung würde beim Objekt bleiben, nicht bei der Mieterin oder dem Mieter.",
+      "src_hash": "d286e9599ad1"
+    },
+    "qld.housing.grn.2": {
+      "text": "Vermieter müssen einen Mietvertrag verlängern, sofern kein triftiger Grund besteht. Die Kündigungsfrist für die Ablehnung einer Verlängerung oder die Beendigung eines unbefristeten Mietverhältnisses steigt von zwei auf sechs Monate.",
+      "src_hash": "f69bb6f3b3dc"
+    },
+    "qld.housing.grn.3": {
+      "text": "Eine staatliche öffentliche Bank, die Zinssätze für Selbstnutzer anbietet, die 1,5 % unter denen der Big Four-Banken liegen; die Grünen sagen, Erstkäuferinnen und Erstkäufer würden so im Durchschnitt 514 $ pro Monat sparen. Außerdem ein öffentlich getragener Immobilieninvestor und ein stärkeres öffentliches Bauunternehmen.",
+      "src_hash": "c34efc88cee0"
+    },
+    "qld.housing.grn.4": {
+      "text": "100.000 öffentliche Wohnungen, die über einen öffentlich getragenen Entwickler und einen erweiterten QBuild gebaut werden. Zu den Olympischen Spielen 2032 erklären die Grünen, der Spielplan enthalte „keine neuen öffentlichen oder erschwinglichen Wohnungen“, und sie wollen Wohnungen auf öffentlichem Land bauen.",
+      "src_hash": "7600202ee211"
+    },
+    "qld.housing.on.1": {
+      "text": "Nach der Grundsatzplattform der föderalen One Nation hätten ausländische Eigentümer von Wohnimmobilien in Australien zwei Jahre Zeit, ihre Immobilie zu verkaufen, andernfalls würde die Regierung sie zwangsweise einziehen. Pauline Hanson sagte, die Regel betreffe Inhaber befristeter Visa und ausländische Staatsbürger mit Wohnsitz im Ausland, nicht aber dauerhaft Aufenthaltsberechtigte, und Nicht-Staatsbürger sowie nicht dauerhaft Aufenthaltsberechtigte würden vom Kauf künftiger Immobilien ausgeschlossen.",
+      "src_hash": "d9c11234b2a6"
+    },
+    "qld.transport.lib.1": {
+      "text": "Rekordinvestitionen in Höhe von 55,9 Milliarden australischen Dollar in die Verkehrsinfrastruktur, darunter das Ausbauprogramm für den Bruce Highway im Umfang von 9 Milliarden Dollar auf Grundlage einer wiederhergestellten Finanzierungsvereinbarung mit dem Bund im Verhältnis 80:20.",
+      "src_hash": "195217a0abc9"
+    },
+    "qld.transport.lib.2": {
+      "text": "Ein neuer Verkehrsplan für die Gold Coast und „The Wave“ zum Flughafen Sunshine Coast. Dauerhafte Fahrpreise von 50 Cent werden gesetzlich verankert.",
+      "src_hash": "f39685d0f887"
+    },
+    "qld.transport.lib.3": {
+      "text": "7,1 Milliarden US-Dollar für den Games Delivery Plan, wobei die Arbeiten am neuen Brisbane Stadium beginnen (Zusammenfassung des Haushalts durch RSM).",
+      "src_hash": "b0f2e82fc738"
+    },
+    "qld.transport.lab.1": {
+      "text": "In den gelesenen Quellen wurde keine seit der Wahl im Oktober 2024 verkündete Verkehrspolitik der Labor-Partei gefunden.",
+      "src_hash": "f01481095ac5"
+    },
+    "qld.transport.grn.1": {
+      "text": "Rückkauf des Airtrain: Der Privatisierungsvertrag wird vorzeitig beendet und der Betrieb in öffentliche Hand überführt, mit Fahrpreisen von 50 Cent. Die Grünen brachten im August 2026 einen Gesetzentwurf ein, den der Parlamentspräsident für unzulässig erklärte.",
+      "src_hash": "402f4c9e69d5"
+    },
+    "qld.transport.grn.2": {
+      "text": "Zu den Olympischen Spielen 2032 sagen die Grünen, der Regierungsplan enthalte \"keine zusätzlichen öffentlichen Verkehrsprojekte\", und fordern, dass die Spiele einen besseren öffentlichen Nahverkehr hinterlassen.",
+      "src_hash": "85a69fa31c62"
+    },
+    "qld.transport.on.1": {
+      "text": "Die Bundesparteivorsitzende Pauline Hanson unterstützte in ihrer Reaktion auf den Bundeshaushalt die Fertigstellung der Inland Rail und ihre anschließende Verlängerung bis Gladstone. Die Quellen enthalten zu diesem Punkt keine queensland-spezifische Verkehrspolitik von One Nation.",
+      "src_hash": "0f2016be2252"
+    },
+    "qld.budget.lib.1": {
+      "text": "Die Regierung erklärt, der Haushalt sehe mit mehr als 119 Milliarden $ über vier Jahre die höchsten Infrastrukturausgaben vor. Darin enthalten sind 55,9 Milliarden $ für den Verkehr, das 9-Milliarden-$-Ausbauprogramm für den Bruce Highway auf Grundlage der wiederhergestellten Finanzierungsvereinbarung im Verhältnis 80:20 sowie ein 2-Milliarden-$-Fonds zur Aktivierung von Wohnbauflächen (Residential Activation Fund).",
+      "src_hash": "02512f9e4650"
+    },
+    "qld.budget.lab.1": {
+      "text": "In den gelesenen Quellen wurde keine seit der Wahl im Oktober 2024 verkündete haushaltspolitische Maßnahme der Labor-Partei gefunden.",
+      "src_hash": "1aa9ba07c086"
+    },
+    "qld.budget.grn.1": {
+      "text": "Kostenlose Frühstücke und Mittagessen für Schulen, finanziert aus Bergbauabgaben (Royalties), sowie 200 Millionen $ für Sportplätze mit Zuschüssen von 150 $ für Sportausrüstung.",
+      "src_hash": "631e2e1091da"
+    },
+    "qld.budget.on.1": {
+      "text": "Es wurde keine Haushaltspolitik von One Nation Queensland gelesen: Die Website der Partei in Queensland hat den automatisierten Zugriff verweigert.",
+      "src_hash": "d589a7eab10f"
+    },
+    "qld.services.lib.1": {
+      "text": "Der Haushalt von Queensland für 2025/26, vorgelegt von der LNP-Regierung, umfasst ein Krankenhaus-Rettungspaket („Hospital Rescue Plan“) in Höhe von 18,5 Milliarden US-Dollar. Es deckt 3 neue und 10 modernisierte Krankenhäuser, eine Aufstockung von 1 Milliarde US-Dollar für den Rettungsdienst Queensland (Queensland Ambulance Service) und mehr als 4.500 neue Beschäftigte im Gesundheitswesen ab.",
+      "src_hash": "76170f4b0947"
+    },
+    "qld.services.lib.2": {
+      "text": "Im selben Haushalt sind 5,6 Milliarden US-Dollar für sozialen und gemeinschaftlichen Wohnungsbau vorgesehen, mit dem Ziel von 53.500 neuen Wohnungen bis 2044. Außerdem sind 1.600 neue Polizeirekruten, 15 neue Schulen, darunter 6 Förderschulen, und 560 Millionen US-Dollar für Programme zur frühen Intervention und Rehabilitation aufgeführt.",
+      "src_hash": "04a7a61196d2"
+    },
+    "qld.services.lab.1": {
+      "text": "Labor-Chef Steven Miles bezeichnete die geplanten Arbeitsrechtsänderungen der Regierung von Queensland als „Angriff auf Beschäftigte aus der Newman-Ära“. Die Vorschläge würden es der stellvertretenden Premierministerin erlauben, öffentliche Streiks unter bestimmten Umständen zu beenden, und Ansprüche auf Entschädigung wegen psychischer Verletzungen für Beschäftigte im öffentlichen Dienst, einschließlich Beschäftigter der Rettungsdienste, erschweren.",
+      "src_hash": "8c782c619ff2"
+    },
+    "qld.services.lab.2": {
+      "text": "Labor und die Gewerkschaftsbewegung haben das Arbeitsbeziehungsgesetz der Regierung wegen der neuen Befugnisse kritisiert, die es dem Minister gibt, um Arbeitskampfmaßnahmen im öffentlichen Sektor zu beenden. In der Fragestunde fragte Miles Gesundheitsminister Tim Nicholls nach einem Fall im Zusammenhang mit einem Notruf unter der Nummer 000, und Nicholls warf Labor vor, bei einem tragischen Verlust politisches Kapital schlagen zu wollen.",
+      "src_hash": "484bbbb92277"
+    },
+    "qld.services.grn.1": {
+      "text": "200 neue öffentliche Hausarztpraxen über vier Jahre, 20 kostenlose Sitzungen pro Jahr bei einem landesangestellten Psychologen sowie mehr Mittel für Betten in öffentlichen Krankenhäusern, für Pflegekräfte und für Ärztinnen und Ärzte.",
+      "src_hash": "439d634f171c"
+    },
+    "qld.services.on.1": {
+      "text": "Die Gesundheits- oder Justizpolitik von One Nation Queensland wurde nicht ausgelesen: Die Website der Partei in Queensland verweigerte den automatisierten Zugriff.",
+      "src_hash": "eab3d6c6d420"
+    },
+    "qld.other.lib.1": {
+      "text": "Die föderale Koalition erklärt, eine von Taylor geführte Regierung würde die Netto-Zuwanderung aus dem Ausland zwei Jahre lang auf 100.000 pro Jahr senken und sich dann im vierten Jahr bei rund 160.000 einpendeln lassen. Außerdem sagt sie, sie würde die Zahl der Inhaber befristeter Visa innerhalb von vier Jahren um rund 650.000 verringern.",
+      "src_hash": "3822cfe1b5f2"
+    },
+    "qld.other.lib.2": {
+      "text": "Die föderale Koalition erklärt, sie würde die Einhaltung einer australischen Werteerklärung zu einer verbindlichen Voraussetzung für Erhalt und Fortbestand eines Visums machen. Ihr Migrationspaket sei haushaltsneutral, wobei sie selbst von einer positiven Haushaltswirkung von rund 260 Millionen $ über vier Jahre ausgeht.",
+      "src_hash": "dc11ac7b291c"
+    },
+    "qld.other.lab.1": {
+      "text": "Der Oppositionsführer von Queensland, Steven Miles, bezeichnete die geplanten Arbeitsrechtsänderungen der LNP-Regierung als \"Angriff auf Arbeitnehmer aus der Ära Newman\". Zu den Vorschlägen gehört eine Befugnis, Streiks im öffentlichen Dienst unter bestimmten Umständen zu brechen, sowie strengere Regeln für Ansprüche wegen psychischer Verletzungen.",
+      "src_hash": "eb312a0ef349"
+    },
+    "qld.other.lab.2": {
+      "text": "Die föderale Labor-Regierung (in den Quellen erscheint keine Migrationspolitik der Labor-Partei Queensland) hat das dauerhafte Migrationsprogramm für 2026-27 auf 185.000 Plätze begrenzt, wobei 132.240 Plätze (71 Prozent) auf Engpässe bei Fachkräften ausgerichtet sind.",
+      "src_hash": "a3db66a13f3b"
+    },
+    "qld.other.lab.3": {
+      "text": "Die föderale Labor-Regierung gibt an, in den nächsten drei Jahren eine Netto-Auswanderungsbilanz von 225.000 Menschen pro Jahr anzustreben.",
+      "src_hash": "b865fbde416b"
+    },
+    "qld.other.grn.1": {
+      "text": "Eine Marktanteilsobergrenze von 20 % für Coles und Woolworths sowie Preisobergrenzen für eine Liste von 30 Grundgütern.",
+      "src_hash": "074dd932f79d"
+    },
+    "qld.other.on.1": {
+      "text": "Die bundesweite Partei One Nation unter Pauline Hanson schlägt vor, 750.000 Menschen innerhalb von drei Jahren abzubauen, und zwar aus dem Kreis der Inhaber befristeter Visa und von Nicht-Staatsbürgern, die ihr Visum überziehen. Hanson sagt, die Nettozuwanderung wäre in diesen Jahren negativ, danach würde sie auf eine Obergrenze von 130.000 pro Jahr begrenzt.",
+      "src_hash": "ed615ef8ea63"
+    },
+    "qld.other.on.2": {
+      "text": "Der bundesweite Plan würde Visaüberziehern drei Monate geben, um das Land zu verlassen, andernfalls drohe ein lebenslanges Einreiseverbot. Zudem würde die Zuwanderung aus Ländern mit Reisewarnungen wegen Terrorismus oder anderen extremen Sicherheitsrisiken ausgesetzt. Außerdem würde die steuerfinanzierte Rechtsberatung für Visa-Berufungsverfahren gekürzt, Saisonarbeitsprogramme wie PALM blieben erhalten, und Universitäten dürften jährlich mehr als 100.000 internationale Studierende einschreiben.",
+      "src_hash": "452142fd54c6"
+    },
+    "qld.other.on.3": {
+      "text": "Der bundesweite One-Nation-Abgeordnete David Farley sagte, bestimmte Gruppen, darunter Arbeitskräfte aus dem pazifischen Programm und Pflegekräfte in der Altenpflege, würden außerhalb der Zahl von 130.000 Nettozuwanderung stehen und etwa 100.000 zusätzliche Zuzüge bedeuten. Hanson sagte, das politische Ziel liege bei 130.000, es sei weniger als die Hälfte des derzeitigen Niveaus unter Labor, und kurzfristige saisonale Landarbeiter würden bei der Nettozuwanderung nicht mitgezählt.",
+      "src_hash": "a969e21fc900"
+    },
+    "qld.polls.1": {
+      "text": "DemosAU (22. August bis 2. September 2026, 1.291 Wählerinnen und Wähler): LNP 34 %, Labor 26 %, One Nation 21 %, Greens 11 %. Zweikandidaten-Präferenz: LNP 56, Labor 44. Bevorzugter Premier: Crisafulli 45, Miles 33.",
+      "src_hash": "405464e1542d"
+    },
+    "qld.polls.2": {
+      "text": "DemosAU (27. Mai bis 3. Juni 2026, 1.033 Wählerinnen und Wähler): LNP 34 %, Labor 25 %, One Nation 24 %, Greens 10 %. Zweikandidaten-Präferenz: LNP 58, Labor 42.",
+      "src_hash": "d63bc69c03f2"
+    },
+    "qld.polls.3": {
+      "text": "Resolve Strategic für Brisbane Times (Wellen von März und April 2026 zusammengefasst, 870 Wählerinnen und Wähler): LNP 30 %, Labor 28 %, One Nation 17 %, Greens 11 %.",
+      "src_hash": "e5c4bda49713"
+    },
+    "qld.polls.4": {
+      "text": "Sitze in der Legislativversammlung mit 93 Sitzen: LNP 53, Labor 35, Katter's Australian Party 2, Greens 1, unabhängig 1, ein Sitz vakant (Stafford, nachdem der unabhängige Abgeordnete Jimmy Sullivan am 9. April 2026 verstarb). Die LNP gewann Hinchinbrook bei einer Nachwahl am 29. November 2025 von der KAP.",
+      "src_hash": "8889e556a4bb"
+    }
+  }
+}

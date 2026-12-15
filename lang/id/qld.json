@@ -1,0 +1,246 @@
+{
+  "strings": {
+    "title": {
+      "text": "Pemilihan Queensland 2028: Perbandingan Kebijakan Partai",
+      "src_hash": "dc263c598b86"
+    },
+    "sub": {
+      "text": "Liberal National Party, Labor, Greens, One Nation. Apa yang telah dilakukan atau diusulkan oleh setiap partai sejak pemilihan Oktober 2024. Setiap poin memuat sumber bernomor; “tidak ditemukan” berarti sumber yang dibaca tidak menyebutkannya. Terakhir diperbarui 15 Desember 2026.",
+      "src_hash": "d38fbcba9714"
+    },
+    "notice": {
+      "text": "Liberal National Party telah memerintah Queensland sejak pemilihan 26 Oktober 2024. Entri partai ini adalah keputusan pemerintah dan langkah-langkah dalam Budget; entri partai lain adalah usulan dan dapat berubah sebelum pemilihan berikutnya. Katter's Australian Party (2 kursi) dan calon independen tidak dicakup. Tidak ditemukan pengumuman kebijakan Labor sejak pemilihan, dan situs web One Nation Queensland menolak akses otomatis, sehingga kolom-kolom tersebut sebagian besar kosong.",
+      "src_hash": "4ee16d8a76f7"
+    },
+    "cdLabel": {
+      "text": "Hitung mundur menuju hari pemungutan suara, Sabtu 28 Oktober 2028 (pukul 08.00 AEST, tanggal diasumsikan)",
+      "src_hash": "4fdd016b4d37"
+    },
+    "termLine": {
+      "text": "Masa jabatan: 26 Oktober 2024 hingga 28 Oktober 2028 (diasumsikan). {p}% telah berlalu.",
+      "src_hash": "51399838d323"
+    },
+    "polled": {
+      "text": "Hari pemungutan suara telah tiba atau telah berlalu. Periksa Electoral Commission of Queensland untuk hasilnya.",
+      "src_hash": "18ef9315c6f0"
+    },
+    "noteB": {
+      "text": "Entri LNP berasal dari siaran pers Premier tentang Anggaran tanggal 23 Juni 2026; angka untuk kesehatan, sekolah, Making Queensland Safer dan Games berasal dari ringkasan Anggaran oleh RSM, karena dokumen Anggaran tidak dapat dibaca. Pernyataan tentang biaya atau dampak ditampilkan sebagai klaim partai tersebut. Halaman Partai Hijau yang ditemukan sebagian besar tidak bertanggal dan diperlakukan sebagai kebijakan yang berlaku. Jajak pendapat yang ditampilkan berasal dari DemosAU dan Resolve Strategic; lembaga jajak pendapat lain tidak dibaca.",
+      "src_hash": "b2267cd717f6"
+    },
+    "pn_lab": {
+      "text": "Queensland Labor",
+      "src_hash": "8410b7e6f659"
+    },
+    "pn_lib": {
+      "text": "Partai Nasional Liberal",
+      "src_hash": "e304487721f7"
+    },
+    "pn_grn": {
+      "text": "Partai Hijau Queensland",
+      "src_hash": "c21ec07d15e0"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (Queensland)",
+      "src_hash": "9cc0c64371f9"
+    },
+    "pd_lab": {
+      "text": "Oposisi. Pemimpin Steven Miles; wakil Cameron Dick",
+      "src_hash": "545f28bba841"
+    },
+    "pd_lib": {
+      "text": "Berkuasa sejak 28 Oktober 2024. Premier David Crisafulli",
+      "src_hash": "490c4d0fecc7"
+    },
+    "pd_grn": {
+      "text": "Satu anggota parlemen di parlemen negara bagian, Michael Berkman (Maiwar)",
+      "src_hash": "fc1dde514a05"
+    },
+    "pd_on": {
+      "text": "Tidak memiliki kursi di parlemen negara bagian",
+      "src_hash": "9dbf5a0945f5"
+    },
+    "ctx": {
+      "text": "Pemilihan umum Queensland terakhir diselenggarakan pada 26 Oktober 2024{1}. Queensland memiliki masa jabatan tetap empat tahun, dengan pemilihan pada hari Sabtu terakhir di bulan Oktober, sehingga pemilihan berikutnya diperkirakan pada 28 Oktober 2028{2}. Tanggal tersebut diasumsikan, bukan diumumkan; pastikan di situs Electoral Commission of Queensland.",
+      "src_hash": "94696ce1db9f"
+    }
+  },
+  "bullets": {
+    "qld.energy.lib.1": {
+      "text": "Pemerintah LNP Queensland mencabut target energi terbarukan yang telah diatur dalam undang-undang. Rencana energinya membuat pembangkit batu bara milik negara tetap beroperasi hingga setidaknya 2046, sepuluh tahun lebih lama dibandingkan rencana Partai Buruh.",
+      "src_hash": "8479cfc2f7fa"
+    },
+    "qld.energy.lib.2": {
+      "text": "Menteri Perencanaan Jarrod Bleijie telah menarik proyek-proyek energi terbarukan untuk memeriksa apakah proyek tersebut mendapat dukungan dari masyarakat setempat. Langkah-langkah untuk menjaga pembangkit batu bara tetap beroperasi mencakup dana pemeliharaan sebesar $1,6 miliar. LNP menyatakan bahwa mereka telah menghapus perlakuan istimewa bagi energi terbarukan dan memastikan masyarakat mendukung proyek-proyek tersebut.",
+      "src_hash": "27a360a0a8d0"
+    },
+    "qld.energy.lib.3": {
+      "text": "Koalisi federal di bawah Angus Taylor menyatakan akan mencabut larangan nuklir, menghapus kewajiban nol emisi bersih dan Mekanisme Pengamanan, serta membatalkan empat zona angin lepas pantai. Ini adalah usulan federal, bukan kebijakan negara bagian Queensland.",
+      "src_hash": "3ffc991b5199"
+    },
+    "qld.energy.lab.1": {
+      "text": "Tidak ditemukan kebijakan energi Partai Buruh yang diumumkan sejak pemilihan Oktober 2024 dalam sumber-sumber yang dibaca.",
+      "src_hash": "d6fe021f7e81"
+    },
+    "qld.energy.grn.1": {
+      "text": "Listrik 100% milik publik melalui pengecer milik negara, dan energi terbarukan 100% pada 2030.",
+      "src_hash": "5b413d7f98a5"
+    },
+    "qld.energy.on.1": {
+      "text": "Juru bicara Pauline Hanson mengatakan kebijakan energi One Nation memberikan dukungan \"secara prinsip\" terhadap skema energi terbarukan skala kecil untuk panel surya atap. Hanson juga menyerukan agar subsidi untuk angin dan surya dihentikan, dan partai tersebut tidak menyebutkan apakah dukungannya mencakup program baterai rumah.",
+      "src_hash": "7be962267106"
+    },
+    "qld.housing.lib.1": {
+      "text": "Rencana LNP menargetkan satu juta rumah dalam 20 tahun, termasuk dana investasi infrastruktur perumahan senilai $2 miliar dan 53.500 rumah sosial dan komunitas tambahan pada 2044. Pemerintah Queensland mengatakan tetap berpegang pada target satu juta rumah.",
+      "src_hash": "c51284a80346"
+    },
+    "qld.housing.lib.2": {
+      "text": "Dalam dua tahun pertama menjabat, 4.913 rumah sosial dan terjangkau telah dibangun dan 6.574 sedang dikerjakan. Sebanyak 34.627 rumah yang selesai pada tahun anggaran terakhir dibandingkan dengan sekitar 50.000 rumah per tahun yang dibutuhkan target hingga 2044.",
+      "src_hash": "431419847607"
+    },
+    "qld.housing.lab.1": {
+      "text": "Wakil Pemimpin Oposisi Queensland dari Partai Buruh, Cameron Dick, mengatakan pemerintah LNP sedang \"memangkas perumahan terjangkau di tengah krisis keterjangkauan perumahan\". Pemerintah mengatakan perubahan ini bertujuan memangkas birokrasi yang berbelit dan meningkatkan pasokan semua jenis perumahan.",
+      "src_hash": "a0fdfc8eb930"
+    },
+    "qld.housing.grn.1": {
+      "text": "Membekukan sewa selama dua tahun pada tingkat 1 Januari 2023, lalu membatasi kenaikan sebesar 1% per tahun. Batasan ini tetap melekat pada properti, bukan pada penyewa.",
+      "src_hash": "d286e9599ad1"
+    },
+    "qld.housing.grn.2": {
+      "text": "Pemilik properti wajib memperpanjang sewa kecuali ada alasan yang sah, dan masa pemberitahuan untuk menolak perpanjangan atau mengakhiri sewa berkala naik dari dua bulan menjadi enam bulan.",
+      "src_hash": "f69bb6f3b3dc"
+    },
+    "qld.housing.grn.3": {
+      "text": "Sebuah bank publik negara bagian yang menawarkan suku bunga untuk pemilik-penghuni 1,5% lebih rendah dari Empat Bank Besar, yang menurut Partai Hijau akan menghemat rata-rata pembeli rumah pertama $514 per bulan. Juga sebuah perusahaan investasi properti milik publik dan perusahaan konstruksi publik yang lebih kuat.",
+      "src_hash": "c34efc88cee0"
+    },
+    "qld.housing.grn.4": {
+      "text": "100.000 rumah publik dibangun melalui pengembang milik negara dan QBuild yang diperluas. Mengenai Olimpiade 2032, Partai Hijau menyatakan rencana Pesta Olahraga tersebut mencakup \"tidak ada rumah publik atau terjangkau baru\" dan menginginkan rumah dibangun di atas tanah publik.",
+      "src_hash": "7600202ee211"
+    },
+    "qld.housing.on.1": {
+      "text": "Berdasarkan platform One Nation tingkat federal, pemilik asing atas rumah di Australia akan diberi waktu dua tahun untuk menjual atau properti tersebut disita oleh pemerintah. Pauline Hanson mengatakan aturan ini mencakup pemegang visa sementara dan warga negara asing yang tinggal di luar negeri, bukan penduduk tetap, serta bahwa bukan warga negara dan bukan penduduk tetap akan dilarang membeli properti di masa depan.",
+      "src_hash": "d9c11234b2a6"
+    },
+    "qld.transport.lib.1": {
+      "text": "Rekor investasi infrastruktur transportasi sebesar $55,9 miliar, termasuk program peningkatan Bruce Highway senilai $9 miliar berdasarkan kesepakatan pendanaan 80:20 yang dipulihkan dengan Persemakmuran.",
+      "src_hash": "195217a0abc9"
+    },
+    "qld.transport.lib.2": {
+      "text": "Rencana Transportasi Gold Coast yang baru dan \"The Wave\" menuju Bandara Sunshine Coast. Tarif permanen 50 sen akan dicantumkan dalam undang-undang.",
+      "src_hash": "f39685d0f887"
+    },
+    "qld.transport.lib.3": {
+      "text": "Anggaran $7,1 miliar untuk Rencana Penyelenggaraan Games, dengan pekerjaan Stadion Brisbane yang baru dimulai (ringkasan RSM atas Anggaran).",
+      "src_hash": "b0f2e82fc738"
+    },
+    "qld.transport.lab.1": {
+      "text": "Tidak ditemukan kebijakan transportasi Partai Buruh yang diumumkan sejak pemilihan umum Oktober 2024 dalam sumber yang dibaca.",
+      "src_hash": "f01481095ac5"
+    },
+    "qld.transport.grn.1": {
+      "text": "Membeli kembali Airtrain: mengakhiri kontrak privatisasi lebih awal dan mengembalikannya ke tangan publik, dengan tarif 50 sen. Partai Hijau memperkenalkan rancangan undang-undang pada Agustus 2026, yang oleh Ketua DPR dinyatakan tidak sah sesuai tata tertib.",
+      "src_hash": "402f4c9e69d5"
+    },
+    "qld.transport.grn.2": {
+      "text": "Mengenai Olimpiade 2032, Partai Hijau menyatakan rencana pemerintah tidak memiliki \"proyek transportasi umum tambahan\" dan menginginkan Games meninggalkan transportasi umum yang lebih baik.",
+      "src_hash": "85a69fa31c62"
+    },
+    "qld.transport.on.1": {
+      "text": "Pemimpin partai federal, Pauline Hanson, mendukung penyelesaian Inland Rail dan kemudian memperpanjangnya hingga Gladstone dalam tanggapannya terhadap anggaran federal. Sumber-sumber tidak memberikan kebijakan transportasi khusus Queensland dari One Nation mengenai hal ini.",
+      "src_hash": "0f2016be2252"
+    },
+    "qld.budget.lib.1": {
+      "text": "Pemerintah menyatakan bahwa Anggaran tersebut memiliki belanja infrastruktur rekor lebih dari $119 miliar selama empat tahun. Ini mencakup $55,9 miliar untuk transportasi, program peningkatan Bruce Highway senilai $9 miliar dengan perjanjian pendanaan 80:20 yang dipulihkan, dan Residential Activation Fund senilai $2 miliar.",
+      "src_hash": "02512f9e4650"
+    },
+    "qld.budget.lab.1": {
+      "text": "Tidak ditemukan kebijakan anggaran Partai Buruh yang diumumkan sejak pemilihan umum Oktober 2024 dalam sumber-sumber yang dibaca.",
+      "src_hash": "1aa9ba07c086"
+    },
+    "qld.budget.grn.1": {
+      "text": "Sarapan dan makan siang sekolah gratis yang dibiayai dari royalti pertambangan, serta $200 juta untuk lapangan olahraga dengan potongan harga peralatan olahraga $150.",
+      "src_hash": "631e2e1091da"
+    },
+    "qld.budget.on.1": {
+      "text": "Tidak ada kebijakan anggaran Queensland dari One Nation yang dapat dibacakan: situs web partai di Queensland menolak akses otomatis.",
+      "src_hash": "d589a7eab10f"
+    },
+    "qld.services.lib.1": {
+      "text": "Anggaran Queensland 2025-26, yang disampaikan oleh pemerintah LNP, mencakup Rencana Penyelamatan Rumah Sakit senilai $18,5 miliar. Rencana ini meliputi 3 rumah sakit baru dan 10 rumah sakit yang ditingkatkan, tambahan $1 miliar untuk Layanan Ambulans Queensland, dan lebih dari 4.500 tenaga kesehatan baru.",
+      "src_hash": "76170f4b0947"
+    },
+    "qld.services.lib.2": {
+      "text": "Anggaran yang sama mencantumkan $5,6 miliar untuk perumahan sosial dan komunitas, dengan target 53.500 rumah baru pada 2044. Anggaran ini juga mencantumkan 1.600 rekrutan polisi baru, 15 sekolah baru termasuk 6 sekolah khusus, dan $560 juta untuk program intervensi dini dan rehabilitasi.",
+      "src_hash": "04a7a61196d2"
+    },
+    "qld.services.lab.1": {
+      "text": "Pemimpin Partai Buruh Steven Miles menyebut usulan perubahan ketenagakerjaan pemerintah Queensland sebagai \"serangan terhadap pekerja era Newman\". Usulan tersebut akan memungkinkan wakil premier mengakhiri mogok sektor publik dalam keadaan tertentu, dan akan mempersulit klaim kompensasi cedera psikologis bagi pegawai negeri, termasuk pekerja layanan darurat.",
+      "src_hash": "8c782c619ff2"
+    },
+    "qld.services.lab.2": {
+      "text": "Partai Buruh dan gerakan serikat pekerja mengkritik RUU hubungan industrial pemerintah karena memberi menteri kewenangan baru untuk menghentikan aksi industrial sektor publik. Dalam Question Time, Miles bertanya kepada Menteri Kesehatan Tim Nicholls tentang sebuah kasus yang melibatkan panggilan Triple Zero, dan Nicholls menuduh Partai Buruh mencari keuntungan politik dari kehilangan yang tragis.",
+      "src_hash": "484bbbb92277"
+    },
+    "qld.services.grn.1": {
+      "text": "200 klinik dokter umum publik baru selama empat tahun, 20 sesi gratis per tahun dengan psikolog yang dipekerjakan negara, dan pendanaan tambahan untuk tempat tidur rumah sakit umum, perawat, dan dokter.",
+      "src_hash": "439d634f171c"
+    },
+    "qld.services.on.1": {
+      "text": "Tidak ada kebijakan kesehatan atau peradilan One Nation Queensland yang dapat dibaca: situs web partai di Queensland menolak akses otomatis.",
+      "src_hash": "eab3d6c6d420"
+    },
+    "qld.other.lib.1": {
+      "text": "Koalisi federal menyatakan bahwa pemerintahan yang dipimpin Taylor akan memangkas migrasi bersih luar negeri menjadi 100.000 per tahun selama dua tahun, kemudian mendatar di sekitar 160.000 pada tahun keempat. Koalisi juga menyatakan akan mengurangi pemegang visa sementara sekitar 650.000 selama empat tahun.",
+      "src_hash": "3822cfe1b5f2"
+    },
+    "qld.other.lib.2": {
+      "text": "Koalisi federal menyatakan akan menjadikan kepatuhan terhadap Australian Values Statement sebagai syarat yang mengikat untuk mendapatkan dan mempertahankan visa. Koalisi menyebut paket migrasinya bersifat netral terhadap anggaran, dengan perkiraan sendiri bahwa dampak positifnya terhadap anggaran sekitar 260 juta dolar selama empat tahun.",
+      "src_hash": "dc11ac7b291c"
+    },
+    "qld.other.lab.1": {
+      "text": "Pemimpin oposisi Queensland, Steven Miles, menyebut usulan perubahan ketenagakerjaan dari pemerintah LNP sebagai \"serangan terhadap pekerja era Newman\". Usulan tersebut mencakup kewenangan untuk menghentikan mogok sektor publik dalam keadaan tertentu, serta aturan yang lebih ketat untuk klaim cedera psikologis.",
+      "src_hash": "eb312a0ef349"
+    },
+    "qld.other.lab.2": {
+      "text": "Pemerintah Partai Buruh federal (tidak ada kebijakan migrasi Partai Buruh Queensland dalam sumber-sumber yang ada) telah membatasi program migrasi permanen hingga 185.000 tempat untuk 2026-27, dengan 132.240 tempat (71 persen) ditargetkan untuk mengatasi kekurangan keterampilan.",
+      "src_hash": "a3db66a13f3b"
+    },
+    "qld.other.lab.3": {
+      "text": "Pemerintah Partai Buruh federal menyatakan bertujuan mencapai migrasi bersih dari luar negeri sebanyak 225.000 orang per tahun selama tiga tahun ke depan.",
+      "src_hash": "b865fbde416b"
+    },
+    "qld.other.grn.1": {
+      "text": "Batas pangsa pasar 20% untuk Coles dan Woolworths, serta batas harga untuk daftar 30 kebutuhan pokok.",
+      "src_hash": "074dd932f79d"
+    },
+    "qld.other.on.1": {
+      "text": "Partai One Nation di tingkat federal, yang dipimpin Pauline Hanson, mengusulkan pengurangan 750.000 orang dalam tiga tahun, yang diambil dari pemegang visa sementara dan warga non-warga negara yang melebihi masa berlaku visanya. Hanson mengatakan migrasi bersih luar negeri akan bernilai negatif selama tahun-tahun tersebut, lalu dibatasi pada plafon 130.000 per tahun.",
+      "src_hash": "ed615ef8ea63"
+    },
+    "qld.other.on.2": {
+      "text": "Rencana federal akan memberi pelanggar visa tiga bulan untuk meninggalkan negara atau menghadapi larangan seumur hidup, dan akan menghentikan sementara migrasi dari negara-negara yang memiliki peringatan perjalanan terkait terorisme atau risiko keamanan ekstrem lainnya. Rencana ini juga akan memangkas bantuan hukum yang dibiayai pajak untuk banding visa, mempertahankan program pekerja musiman seperti PALM, dan memungkinkan universitas menerima lebih dari 100.000 mahasiswa internasional per tahun.",
+      "src_hash": "452142fd54c6"
+    },
+    "qld.other.on.3": {
+      "text": "Anggota DPR federal dari One Nation, David Farley, mengatakan kelompok-kelompok tertentu, termasuk pekerja skema Pacific dan perawat perawatan lansia, akan berada di luar angka migrasi bersih luar negeri 130.000 dan menambah sekitar 100.000 kedatangan. Hanson mengatakan target kebijakan adalah 130.000, yang kurang dari setengah tingkat Partai Buruh saat ini, dan bahwa pekerja musiman pertanian jangka pendek tidak dihitung dalam migrasi bersih luar negeri.",
+      "src_hash": "a969e21fc900"
+    },
+    "qld.polls.1": {
+      "text": "DemosAU (22 Agustus hingga 2 September 2026, 1.291 pemilih): LNP 34%, Labor 26%, One Nation 21%, Greens 11%. Preferensi dua partai: LNP 56, Labor 44. Premier pilihan: Crisafulli 45, Miles 33.",
+      "src_hash": "405464e1542d"
+    },
+    "qld.polls.2": {
+      "text": "DemosAU (27 Mei hingga 3 Juni 2026, 1.033 pemilih): LNP 34%, Labor 25%, One Nation 24%, Greens 10%. Preferensi dua partai: LNP 58, Labor 42.",
+      "src_hash": "d63bc69c03f2"
+    },
+    "qld.polls.3": {
+      "text": "Resolve Strategic untuk Brisbane Times (gelombang Maret dan April 2026 digabungkan, 870 pemilih): LNP 30%, Labor 28%, One Nation 17%, Greens 11%.",
+      "src_hash": "e5c4bda49713"
+    },
+    "qld.polls.4": {
+      "text": "Kursi di Majelis Legislatif yang beranggotakan 93 kursi: LNP 53, Labor 35, Katter's Australian Party 2, Greens 1, independen 1, dan satu kursi kosong (Stafford, setelah anggota DPRD independen Jimmy Sullivan meninggal dunia pada 9 April 2026). LNP merebut Hinchinbrook dari KAP dalam pemilihan sela pada 29 November 2025.",
+      "src_hash": "8889e556a4bb"
+    }
+  }
+}

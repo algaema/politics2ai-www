@@ -1,0 +1,246 @@
+{
+  "strings": {
+    "title": {
+      "text": "Izbori u Queenslandu 2028: poređenje politika stranaka",
+      "src_hash": "dc263c598b86"
+    },
+    "sub": {
+      "text": "Liberalno-nacionalna stranka, Laburisti, Zeleni, One Nation. Šta je svaka stranka učinila ili predložila od oktobarskih izbora 2024. Svaka tačka ima numerisani izvor; „nije pronađeno” znači da pregledani izvori to nisu navodili. Posljednje ažuriranje: 15. dec 2026.",
+      "src_hash": "d38fbcba9714"
+    },
+    "notice": {
+      "text": "Liberalno-nacionalna stranka vlada Queenslandom od izbora 26. oktobra 2024. Njeni unosi su vladine odluke i mjere budžeta; unosi ostalih stranaka su prijedlozi i mogu se promijeniti prije sljedećih izbora. Katter's Australian Party (2 mandata) i nezavisni kandidati nisu obuhvaćeni. Nisu pronađene nikakve najave politika Laburista od izbora, a stranička web-stranica One Nationa u Queenslandu odbila je automatizovani pristup, pa su te kolone uglavnom prazne.",
+      "src_hash": "4ee16d8a76f7"
+    },
+    "cdLabel": {
+      "text": "Odbrojavanje do dana glasanja, subota 28. oktobar 2028. (8:00 ujutro AEST, pretpostavljeni datum)",
+      "src_hash": "4fdd016b4d37"
+    },
+    "termLine": {
+      "text": "Mandat: od 26. oktobra 2024. do 28. oktobra 2028. (pretpostavka). Proteklo {p}%.",
+      "src_hash": "51399838d323"
+    },
+    "polled": {
+      "text": "Dan izbora je nastupio ili je prošao. Rezultate provjerite na stranici Izborne komisije Queenslanda.",
+      "src_hash": "18ef9315c6f0"
+    },
+    "noteB": {
+      "text": "Unosi LNP-a potiču iz medijskog saopćenja premijera o budžetu od 23. juna 2026.; brojke o zdravstvu, školama, programu Making Queensland Safer i Igrama potiču iz RSM-ovog sažetka budžeta, jer budžetski dokumenti nisu mogli biti pročitani. Tvrdnje o troškovima ili učincima prikazane su kao tvrdnje te stranke. Pronađene stranice Zelenih uglavnom nemaju datum i tretirane su kao važeća politika. Prikazane ankete su DemosAU i Resolve Strategic; ostale agencije za istraživanje javnog mnijenja nisu pregledane.",
+      "src_hash": "b2267cd717f6"
+    },
+    "pn_lab": {
+      "text": "Queenslandska laburistička stranka",
+      "src_hash": "8410b7e6f659"
+    },
+    "pn_lib": {
+      "text": "Liberalna nacionalna stranka",
+      "src_hash": "e304487721f7"
+    },
+    "pn_grn": {
+      "text": "Zeleni Queenslanda",
+      "src_hash": "c21ec07d15e0"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (Queensland)",
+      "src_hash": "9cc0c64371f9"
+    },
+    "pd_lab": {
+      "text": "Opozicija. Lider Steven Miles; zamjenik Cameron Dick",
+      "src_hash": "545f28bba841"
+    },
+    "pd_lib": {
+      "text": "U vlasti od 28. oktobra 2024. Premijer David Crisafulli",
+      "src_hash": "490c4d0fecc7"
+    },
+    "pd_grn": {
+      "text": "Jedan poslanik u državnom parlamentu, Michael Berkman (Maiwar)",
+      "src_hash": "fc1dde514a05"
+    },
+    "pd_on": {
+      "text": "Nema mjesta u državnom parlamentu",
+      "src_hash": "9dbf5a0945f5"
+    },
+    "ctx": {
+      "text": "Posljednji izbori u Queenslandu održani su 26. oktobra 2024.{1} Queensland ima fiksne četverogodišnje mandate, a izbori se održavaju posljednje subote u oktobru, pa se sljedeći očekuje 28. oktobra 2028.{2} Taj datum je pretpostavljen, nije najavljen; potvrdite ga na web-stranici Izborne komisije Queenslanda.",
+      "src_hash": "94696ce1db9f"
+    }
+  },
+  "bullets": {
+    "qld.energy.lib.1": {
+      "text": "Vladina Queenslandska vlada LNP-a ukinula je zakonom propisane ciljeve za obnovljivu energiju. Njen energetski plan predviđa da državne termoelektrane na ugalj rade najmanje do 2046. godine, što je deset godina duže nego u planu Laburista.",
+      "src_hash": "8479cfc2f7fa"
+    },
+    "qld.energy.lib.2": {
+      "text": "Ministar planiranja Jarrod Bleijie pokrenuo je pregled projekata obnovljivih izvora kako bi provjerio imaju li podršku lokalne zajednice. Mjere za održavanje rada termoelektrana na ugalj uključuju fond za održavanje vrijedan 1,6 milijardi dolara. LNP tvrdi da je ukinuo povoljan tretman za obnovljive izvore i da osigurava podršku zajednica projektima.",
+      "src_hash": "27a360a0a8d0"
+    },
+    "qld.energy.lib.3": {
+      "text": "Savezna koalicija pod vodstvom Angusa Taylora kaže da će ukinuti zabranu nuklearne energije, odbaciti obavezne ciljeve neto nule i Mehanizam sigurnosti te otkazati četiri zone za offshore vjetroelektrane. Riječ je o saveznim prijedlozima, a ne o politici savezne države Queensland.",
+      "src_hash": "3ffc991b5199"
+    },
+    "qld.energy.lab.1": {
+      "text": "U pročitanim izvorima nije pronađena nijedna energetska politika Laburista objavljena od izbora u oktobru 2024. godine.",
+      "src_hash": "d6fe021f7e81"
+    },
+    "qld.energy.grn.1": {
+      "text": "100% električne energije u javnom vlasništvu preko državnog snabdjevača, i 100% obnovljive energije do 2030. godine.",
+      "src_hash": "5b413d7f98a5"
+    },
+    "qld.energy.on.1": {
+      "text": "Glasnogovornik Paulin Hanson kaže da energetska politika stranke One Nation \"principijelno\" podržava shemu malih obnovljivih izvora za solarne panele na krovovima. Hanson je također pozvala na ukidanje subvencija za vjetar i solarnu energiju, a stranka nije rekla da li njena podrška obuhvata program kućnih baterija.",
+      "src_hash": "7be962267106"
+    },
+    "qld.housing.lib.1": {
+      "text": "Plan LNP-a cilja na milion domova u narednih 20 godina, uključujući fond za investicije u stambenu infrastrukturu vrijedan 2 milijarde dolara i 53.500 dodatnih socijalnih i zajedničkih domova do 2044. godine. Vlada Queenslanda kaže da ostaje pri cilju od milion domova.",
+      "src_hash": "c51284a80346"
+    },
+    "qld.housing.lib.2": {
+      "text": "U prve dvije godine na vlasti isporučeno je 4.913 socijalnih i pristupačnih domova, a 6.574 su u izgradnji. Od 34.627 domova završenih u posljednjoj finansijskoj godini, cilj do 2044. zahtijeva otprilike 50.000 godišnje.",
+      "src_hash": "431419847607"
+    },
+    "qld.housing.lab.1": {
+      "text": "Zamjenik lidera opozicije Laburista u Queenslandu Cameron Dick kaže da LNP vlada \"smanjuje pristupačne stanove usred krize stambene pristupačnosti\". Vlada kaže da se promjena odnosi na smanjenje birokratskih prepreka i povećanje ponude svih vrsta stanova.",
+      "src_hash": "a0fdfc8eb930"
+    },
+    "qld.housing.grn.1": {
+      "text": "Zamrznuti stanarine na dvije godine na nivou od 1. januara 2023, a zatim ograničiti povećanja na 1% godišnje. Ograničenje bi ostalo uz nekretninu, a ne uz stanara.",
+      "src_hash": "d286e9599ad1"
+    },
+    "qld.housing.grn.2": {
+      "text": "Iznajmljivači moraju obnoviti ugovor o zakupu osim ako postoji valjan razlog, a rok otkaza za odbijanje obnove ili za okončanje ugovora na neodređeno vrijeme povećava se sa dva mjeseca na šest.",
+      "src_hash": "f69bb6f3b3dc"
+    },
+    "qld.housing.grn.3": {
+      "text": "Državna javna banka koja nudi kamatne stope za vlasnike koji sami stanuju 1,5% niže od četiri velike banke, što Zeleni kažu da bi prosječnom kupcu prvog stana uštedjelo 514 dolara mjesečno. Također javni investitor u nekretnine u državnom vlasništvu i jača javna građevinska kompanija.",
+      "src_hash": "c34efc88cee0"
+    },
+    "qld.housing.grn.4": {
+      "text": "100.000 javnih stanova izgrađenih putem javnog investitora i prošireni QBuild. Što se tiče Olimpijskih igara 2032., Zeleni tvrde da plan Igara uključuje „nijedan novi javni ili pristupačni stan“ i žele da se stanovi grade na javnom zemljištu.",
+      "src_hash": "7600202ee211"
+    },
+    "qld.housing.on.1": {
+      "text": "Prema saveznoj platformi One Nation, strani vlasnici kuća u Australiji imali bi dvije godine da prodaju ili da vlada oduzme nekretninu. Pauline Hanson je rekla da se pravilo odnosi na nosioce privremenih viza i strane državljane koji borave u inostranstvu, a ne na stalne rezidente, te da bi osobama koje nisu državljani i nisu stalni rezidenti bila zabranjena kupovina budućih nekretnina.",
+      "src_hash": "d9c11234b2a6"
+    },
+    "qld.transport.lib.1": {
+      "text": "Rekordnih 55,9 milijardi dolara ulaganja u transportnu infrastrukturu, uključujući program nadogradnje Bruce Highwaya vrijedan 9 milijardi dolara, u okviru obnovljenog sporazuma o finansiranju 80:20 sa Commonwealthom.",
+      "src_hash": "195217a0abc9"
+    },
+    "qld.transport.lib.2": {
+      "text": "Novi Plan transporta Gold Coasta i „The Wave“ do aerodroma Sunshine Coast. Stalne cijene karata od 50 centi bit će zakonski zagarantovane.",
+      "src_hash": "f39685d0f887"
+    },
+    "qld.transport.lib.3": {
+      "text": "7,1 milijarda dolara za Plan isporuke Igara (Games Delivery Plan), uz početak radova na novom Stadionu u Brisbaneu (sažetak budžeta koji daje RSM).",
+      "src_hash": "b0f2e82fc738"
+    },
+    "qld.transport.lab.1": {
+      "text": "U pročitanim izvorima nije pronađena nijedna transportna politika Laburističke stranke objavljena nakon izbora u oktobru 2024.",
+      "src_hash": "f01481095ac5"
+    },
+    "qld.transport.grn.1": {
+      "text": "Otkupiti Airtrain: prijevremeno raskinuti ugovor o privatizaciji i vratiti ga u javne ruke, uz cijene karata od 50 centi. Zeleni su u augustu 2026. uveli prijedlog zakona, koji je predsjedavajući proglasio nedopuštenim.",
+      "src_hash": "402f4c9e69d5"
+    },
+    "qld.transport.grn.2": {
+      "text": "Što se tiče Olimpijskih igara 2032., Zeleni tvrde da vladin plan ne sadrži \"nijedan dodatni projekat javnog prijevoza\" i žele da Igre ostave bolji javni prijevoz.",
+      "src_hash": "85a69fa31c62"
+    },
+    "qld.transport.on.1": {
+      "text": "Savezna liderka stranke, Pauline Hanson, podržala je završetak Inland Raila i njegovo produženje do Gladstonea u svom odgovoru na savezni budžet. Izvori za ovu tačku ne navode nijednu transportnu politiku stranke One Nation specifičnu za Queensland.",
+      "src_hash": "0f2016be2252"
+    },
+    "qld.budget.lib.1": {
+      "text": "Vlada tvrdi da budžet predviđa rekordna ulaganja u infrastrukturu od više od 119 milijardi dolara u narednte četiri godine. Ovo uključuje 55,9 milijardi dolara za transport, program proširenja Bruce Highwaya vrijedan 9 milijardi dolara prema obnovljenom sporazumu o finansiranju 80:20 i fond Residential Activation Fund vrijedan 2 milijarde dolara.",
+      "src_hash": "02512f9e4650"
+    },
+    "qld.budget.lab.1": {
+      "text": "U pregledanim izvorima nije pronađena nijedna budžetska politika Laburističke stranke najavljena od izbora u oktobru 2024. godine.",
+      "src_hash": "1aa9ba07c086"
+    },
+    "qld.budget.grn.1": {
+      "text": "Besplatni doručci i ručkovi u školama finansirani iz rudarskih royalti naknada i 200 miliona dolara za sportska igrališta, uz rabate od 150 dolara za sportsku opremu.",
+      "src_hash": "631e2e1091da"
+    },
+    "qld.budget.on.1": {
+      "text": "Budžetska politika One Nation Queensland nije pročitana: stranačka web-stranica za Queensland odbila je automatizovan pristup.",
+      "src_hash": "d589a7eab10f"
+    },
+    "qld.services.lib.1": {
+      "text": "Budžet Queenslanda za 2025-26, koji je predstavila vlada LNP-a, uključuje Plan spašavanja bolnica vrijedan 18,5 milijardi dolara. Plan obuhvata 3 nove i 10 unaprijeđenih bolnica, povećanje od 1 milijarde dolara za Queensland Ambulance Service i više od 4.500 novih zdravstvenih radnika.",
+      "src_hash": "76170f4b0947"
+    },
+    "qld.services.lib.2": {
+      "text": "Isti budžet predviđa 5,6 milijardi dolara za socijalno i zajedničko stanovanje, s ciljem izgradnje 53.500 novih domova do 2044. godine. Također predviđa 1.600 novih policijskih regruta, 15 novih škola, uključujući 6 specijalnih škola, i 560 miliona dolara za programe rane intervencije i rehabilitacije.",
+      "src_hash": "04a7a61196d2"
+    },
+    "qld.services.lab.1": {
+      "text": "Lider laburista Steven Miles nazvao je predložene promjene radnih uslova vlade Queenslanda \"napadom na radnike iz Newmanove ere\". Prijedlozi bi zamjeniku premijera omogućili da u određenim okolnostima okonča štrajkove u javnom sektoru, a potraživanja za naknadu za psihičke povrede bi za javne službenike, uključujući radnike hitnih službi, bila teža.",
+      "src_hash": "8c782c619ff2"
+    },
+    "qld.services.lab.2": {
+      "text": "Laburisti i sindikalni pokret kritizirali su vladin zakon o industrijskim odnosima zbog novih ovlasti koje daje ministru da okonča industrijske akcije u javnom sektoru. Na Vremenu za pitanja Miles je pitao ministra zdravlja Tima Nichollsa o slučaju povezanom s pozivom na Triple Zero, a Nicholls je optužio laburiste da pokušavaju ostvariti politički kapital na tragičnom gubitku.",
+      "src_hash": "484bbbb92277"
+    },
+    "qld.services.grn.1": {
+      "text": "200 novih javnih ambulanti opće prakse tokom četiri godine, 20 besplatnih termina godišnje kod psihologa zaposlenog u državnoj službi, te više sredstava za javne bolničke krevete, medicinske sestre i ljekare.",
+      "src_hash": "439d634f171c"
+    },
+    "qld.services.on.1": {
+      "text": "Nijedna zdravstvena ili pravosudna politika stranke One Nation Queensland nije pročitana: njihova web-stranica u Queenslandu odbila je automatizirani pristup.",
+      "src_hash": "eab3d6c6d420"
+    },
+    "qld.other.lib.1": {
+      "text": "Savezna koalicija tvrdi da bi vlada predvođena Taylorom smanjila neto migraciju iz inozemstva na 100.000 godišnje tokom dvije godine, a zatim se u četvrtoj godini ustalila na oko 160.000. Također tvrdi da bi se broj privremenih viznih nosilaca smanjio za oko 650.000 tokom četiri godine.",
+      "src_hash": "3822cfe1b5f2"
+    },
+    "qld.other.lib.2": {
+      "text": "Federalna koalicija kaže da bi ispunjavanje Izjave o australijskim vrijednostima učinila obavezujućim uslovom za dobijanje i zadržavanje vize. Kaže da je njen migracijski paket budžetski neutralan, uz vlastitu procjenu pozitivnog uticaja na budžet od oko 260 miliona dolara tokom četiri godine.",
+      "src_hash": "dc11ac7b291c"
+    },
+    "qld.other.lab.1": {
+      "text": "Lider opozicije u Queenslandu Steven Miles nazvao je predložene promjene radnog zakonodavstva vlade LNP-a „napadom na radnike iz ere Newmana\". Prijedlozi uključuju ovlaštenje za prekid štrajkova u javnom sektoru u određenim okolnostima i strože pravila za zahtjeve zbog psihičkih povreda.",
+      "src_hash": "eb312a0ef349"
+    },
+    "qld.other.lab.2": {
+      "text": "Federalna laburistička vlada (u izvorima se ne pojavljuje politika queenslandskih laburista o migracijama) ograničila je stalni migracijski program na 185.000 mjesta za 2026–27, pri čemu je 132.240 mjesta (71 posto) namijenjeno rješavanju nedostatka vještina.",
+      "src_hash": "a3db66a13f3b"
+    },
+    "qld.other.lab.3": {
+      "text": "Federalna laburistička vlada kaže da cilja neto useljavanje iz inostranstva od 225.000 ljudi godišnje tokom sljedeće tri godine.",
+      "src_hash": "b865fbde416b"
+    },
+    "qld.other.grn.1": {
+      "text": "Ograničenje tržišnog udjela od 20% za Coles i Woolworths te ograničenja cijena za spisak od 30 osnovnih proizvoda.",
+      "src_hash": "074dd932f79d"
+    },
+    "qld.other.on.1": {
+      "text": "Federalna stranka One Nation, predvođena Pauline Hanson, predlaže smanjenje za 750.000 ljudi tokom tri godine, i to među nosiocima privremenih viza i osobama bez državljanstva koje su prekoračile boravak na vizi. Hanson kaže da bi neto migracija iz inostranstva tokom tih godina bila negativna, a zatim bi bila ograničena na plafon od 130.000 godišnje.",
+      "src_hash": "ed615ef8ea63"
+    },
+    "qld.other.on.2": {
+      "text": "Federalni plan bi prekoračiocima viza dao tri mjeseca da napuste zemlju ili da se suoče s doživotnom zabranom, te bi obustavio migraciju iz zemalja s upozorenjima o putovanju zbog terorizma ili drugih ekstremnih sigurnosnih rizika. Također bi smanjio pravnu pomoć iz poreskih sredstava za žalbe na vize, zadržao programe sezonskih radnika poput PALM-a i omogućio univerzitetima upis više od 100.000 međunarodnih studenata godišnje.",
+      "src_hash": "452142fd54c6"
+    },
+    "qld.other.on.3": {
+      "text": "Federalni zastupnik One Nationa David Farley rekao je da bi određene grupe, uključujući radnike iz Pacifičke šeme i medicinske sestre u njezi starijih, bile izvan brojke neto migracije iz inostranstva od 130.000 i da bi dodale oko 100.000 dolazaka. Hanson je rekla da je cilj politike 130.000, da je to manje od polovine trenutnog nivoa Laburističke stranke te da se kratkoročni sezonski radnici u poljoprivredi ne broje u neto migraciju iz inostranstva.",
+      "src_hash": "a969e21fc900"
+    },
+    "qld.polls.1": {
+      "text": "DemosAU (22. avgust – 2. septembar 2026, 1.291 birač): LNP 34%, Labor 26%, One Nation 21%, Zeleni 11%. Dvostranačko preferencijalno: LNP 56, Labor 44. Preferirani premijer: Crisafulli 45, Miles 33.",
+      "src_hash": "405464e1542d"
+    },
+    "qld.polls.2": {
+      "text": "DemosAU (27. maj – 3. juni 2026, 1.033 birača): LNP 34%, Labor 25%, One Nation 24%, Zeleni 10%. Dvostranačko preferencijalno: LNP 58, Labor 42.",
+      "src_hash": "d63bc69c03f2"
+    },
+    "qld.polls.3": {
+      "text": "Resolve Strategic za Brisbane Times (kombinovani valovi iz marta i aprila 2026, 870 birača): LNP 30%, Labor 28%, One Nation 17%, Zeleni 11%.",
+      "src_hash": "e5c4bda49713"
+    },
+    "qld.polls.4": {
+      "text": "Mjesta u Zakonodavnoj skupštini sa 93 mjesta: LNP 53, Labor 35, Katter's Australian Party 2, Zeleni 1, nezavisni 1, jedno upražnjeno mjesto (Stafford, nakon što je nezavisni poslanik Jimmy Sullivan preminuo 9. aprila 2026). LNP je na dopunskim izborima 29. novembra 2025. od KAP-a osvojio Hinchinbrook.",
+      "src_hash": "8889e556a4bb"
+    }
+  }
+}
