@@ -63,56 +63,68 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Il-Budget tal-NSW 2026–27 jipprovdi $480.0 miljun f'self mingħajr imgħax u $77.1 miljun f'skontijiet taħt il-programm Home Energy Saver. Jipprovdi wkoll $2.5 biljun ta' finanzjament kontinwu permezz tal-Transmission Acceleration Facility, inklużi $224.8 miljun għal infrastruttura ġdida tat-trasmissjoni, li tappoġġja 2.5 gigawatt ta' kapaċità tan-netwerk sal-2029.",
-      "src_hash": "cbccf338334e"
+      "text": "Il-Gvern Laburista ta' Minns ippreżenta l-Abbozz tal-Liġi dwar l-Emendar tal-Liġi dwar l-Enerġija (Li Jagħti Prijorità lill-Enerġija Rinnovabbli) 2026, li kieku jippermetti lill-Ministru tal-Enerġija jidentifika l-proġetti rinnovabbli bl-ogħla prijorità għal approvazzjoni simplifikata. Il-gvern jgħid li l-liġi ma tneħħix ir-rekwiżiti ta' valutazzjoni ambjentali jew tal-komunità.",
+      "src_hash": "3d4659f269f3"
+    },
+    "nsw.energy.lab.2": {
+      "text": "Il-Baġit tal-2026-27 ta' NSW jinkludi $480.0 miljun f'self mingħajr imgħax u $77.1 miljun f'tnaqqis taħt il-programm Home Energy Saver. Jinkludi wkoll $2.5 biljun ta' finanzjament kontinwu għall-Transmission Acceleration Facility, li jappoġġja 2.5 gigawatt ta' kapaċità tan-netwerk sal-2029.",
+      "src_hash": "9691a16a8799"
+    },
+    "nsw.energy.lab.3": {
+      "text": "Il-baġit jipprovdi $225.0 miljun għal prodotti industrijali b'emissjonijiet baxxi. Jinkludi wkoll dispożizzjoni li permezz tagħha NSW jikkontribwixxi biex il-fabbrika tal-aluminju ta' Tomago tibqa' topera, filwaqt li l-Gvern Awstraljan jispiċċa n-negozjati tiegħu mal-fabbrika.",
+      "src_hash": "39ea2e19fb24"
     },
     "nsw.energy.lib.1": {
-      "text": "Politika proposta mill-oppożizzjoni tal-NSW tnaqqas b'mod drastiku ż-Żona ta' Enerġija Rinnovabbli ta' New England. Din iż-żona hija waħda minn ħamsa iddikjarati fl-NSW u hija mfassla biex tappoġġja sa tmien gigawatt.",
-      "src_hash": "6de83fe3c35c"
+      "text": "Politika proposta mill-oppożizzjoni ta' NSW tnaqqas iż-Zona tal-Enerġija Rinnovabbli ta' New England. Hija waħda minn ħames zoni ddikjarati tal-enerġija mir-riħ u x-xemx f'NSW, u hija mfassla biex tappoġġja sa tmien gigawatt.",
+      "src_hash": "2e31efc56e2d"
     },
     "nsw.energy.lib.2": {
-      "text": "Il-Koalizzjoni federali tgħid li tħassar erba' żoni ta' enerġija eolika offshore, inklużi dawk ta' Hunter u Illawarra, u tħassar l-Att dwar it-Tibdil fil-Klima tal-2022. Tneħħi wkoll il-mekkaniżmu ta' salvagwardja, tħassar l-Istandard ta' Effiċjenza tal-Vetturi l-Ġodda u tħassar il-projbizzjonijiet leġiżlattivi kollha dwar l-enerġija nukleari.",
-      "src_hash": "4adfbceb076d"
+      "text": "Il-Koalizzjoni federali tgħid li Gvern ta' Koalizzjoni ta' Taylor iġib lura l-mandati tan-net zero, ineħħi l-projbizzjoni fuq l-enerġija nukleari u jikkanċella erba' żoni ta' enerġija eolika offshore. Tgħid li tippreżenta leġiżlazzjoni dwar dawn l-objettivi fi żmien 30 jum wara li tiġi eletta.",
+      "src_hash": "a8cd1387b0d1"
     },
     "nsw.energy.lib.3": {
-      "text": "Il-Koalizzjoni federali tgħid li taħdem ma' sidien ta' impjanti tal-enerġija li jaħdmu bil-faħam biex tibqa' din il-produzzjoni tiffunzjona 'l-aktar għal żmien twil u bl-aqwa mod possibbli'. Tgħid ukoll li tappoġġja l-faħam, il-gass, l-idroelettriku, l-enerġija nukleari, il-batteriji u l-enerġija rinnovabbli 'f'l-postijiet xierqa', u li tressaq leġiżlazzjoni fi żmien 30 jum minn meta tiġi eletta.",
-      "src_hash": "fb1167acbd56"
+      "text": "Il-Koalizzjoni federali tgħid li tiddoppja r-riżervi kritiċi tal-fjuwil għal 60 jum u tappoġġja aktar minn 1 biljun litru ta' ħażna ġdida permezz ta' Faċilità Awstraljana għas-Sigurtà tal-Fjuwil ta' $800 miljun. Tipproponi wkoll Skud għall-Prezz tal-Fjuwil li jnaqqas it-taxxa fuq il-fjuwil à metà meta l-prezz globali taż-żejt jibqa' 'l fuq minn US$100 kull barmil għal ġimagħtejn.",
+      "src_hash": "0cef158178bd"
     },
     "nsw.energy.grn.1": {
-      "text": "Il-Greens NSW jipproponu standards minimi obbligatorji ta' effiċjenza enerġetika għad-djar għall-kiri, inklużi d-djar pubbliċi u d-djar tal-komunità. Jipproponu wkoll trigger tal-gassijiet ta' serra, li jeħtieġ li żviluppi b'emissjonijiet relatati mal-enerġija li jaqbżu l-10,000 tunnellata CO2e fis-sena jadottaw miżuri ta' effiċjenza b'payback ta' erba' snin jew anqas.",
-      "src_hash": "8271f9863306"
+      "text": "Il-Greens NSW jgħidu li l-ħruq ta' fjuwils fossili jew ta' injam minn foresti maturi jrid jiġi eliminat malajr. Jappoġġjaw ukoll it-tneħħija tas-sussidji dirett u indirett għall-fjuwils fossili u t-tibdil tas-suq attwali tal-enerġija b'wieħed li jbigħ l-enerġija bi prezzijiet ġusti.",
+      "src_hash": "d7fe395d13ca"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Il-Greens NSW jappoġġjaw standards minimi obbligatorji ta' effiċjenza enerġetika għad-djar kiri, inklużi d-djar pubbliċi u dawk komunitarji. Jappoġġjaw ukoll għajnuna finanzjarja għall-familji b'dħul baxx biex jiffinanzjaw aġġornamenti ta' effiċjenza.",
+      "src_hash": "5cd730200591"
     },
     "nsw.energy.on.1": {
-      "text": "Il-mexxej ta' One Nation NSW, Mike Newman, jgħid li jerġa' jirrevoka l-projbizzjonijiet fuq l-estrazzjoni tal-uranju, u li l-faħam u n-nukleari għandhom ikunu parti mit-taħlita futura tal-enerġija tal-istat. Huwa semma' l-pjan biex jingħalaq l-impjant tal-enerġija li jaħdem bil-faħam ta' Eraring 'suwiċidju ekonomiku'.",
-      "src_hash": "50733b5bea5a"
+      "text": "Il-mexxej ta' NSW tal-One Nation, Mike Newman, jgħid li jrid jirrevoka l-projbizzjonijiet fuq l-estrazzjoni tal-uranju u jinvesti fl-enerġija mill-faħam u fl-enerġija nukleari. Huwa jiddeskrivi l-pjan biex jingħalaq l-impjant tal-enerġija mill-faħam ta' Eraring bħala \"suwiċidju ekonomiku\" u jgħid li jkun kontent li jospita impjant tal-enerġija nukleari u sit tal-iskart fil-Hunter, soġġett għal konsultazzjoni pubblika.",
+      "src_hash": "7e3fdf6fb96a"
     },
     "nsw.energy.on.2": {
-      "text": "Newman jgħid li jkun kuntent li jospita impjant tal-enerġija nukleari u miżbla tal-iskart nukleari fil-Hunter, suġġett għal konsultazzjoni pubblika. Il-partit wiegħed ukoll li jabbanduna ż-zoni tal-enerġija rinnovabbli tal-istat.",
-      "src_hash": "84104d89dad4"
+      "text": "Il-partit wiegħed li se jabbanduna z-zoni tal-enerġija rinnovabbli (REZs) tal-istat. Rapport ieħor jgħid li wiegħed li se jwaqqaf l-enerġija rinnovabbli u jneħħi z-REZs favur l-għażliet tal-faħam, tal-gass u tan-nukleari.",
+      "src_hash": "f0dfc8df7329"
     },
     "nsw.housing.lab.1": {
-      "text": "Il-Baġit tal-2026-27 ta' NSW jinvesti f'faċilità għal Metodi Moderni tal-Kostruzzjoni għal djar prefabbrikati u modulari, b'tender f'żewġ stadji li jiftaħ fl-ġimgħat li ġejjin. Jipprovdi wkoll $32.3 miljun matul erba' snin biex jiġi modernizzat is-sistema tal-approvazzjonijiet tal-bini, inkluż $1.6 miljun għal qafas regolatorju u sistema ta' ċertifikazzjoni nazzjonali għal dawn il-metodi.",
-      "src_hash": "58ac09520f79"
+      "text": "Il-Baġit ta' NSW għall-2026-27 jinkludi $32.3 miljun matul erba' snin biex jimmodernizza s-sistema tal-approvazzjonijiet tal-bini, jintegraha fin-NSW Planning Portal u jipprova għodod tal-AI għall-ipproċessar tal-liċenzji. Jespandi wkoll il-Garanzija ta' Finanzjament Qabel il-Bejgħ, b'$80.0 miljun addizzjonali biex jiggarantixxi proġetti ta' fornituri ta' akkomodazzjoni komunitarja.",
+      "src_hash": "b1e5735ba66f"
     },
     "nsw.housing.lab.2": {
-      "text": "Il-Baġit jinkludi investiment rekord ta' $6.6 biljun f'8,400 dar ġdida ta' akkomodazzjoni soċjali, $80.0 miljun addizzjonali għall-Garanzija ta' Self-Finanzjament qabel il-Bejgħ, u $5.2 biljun f'erba' proġetti ta' infrastruttura tal-ilma biex jinftħu djar fil-Punent ta' Sydney. Jinkludi wkoll $39.0 miljun għall-programm ta' Akkomodazzjoni Temporanja għal persuni li qed jesperjenzaw jew f'riskju li jsiru bla dar.",
-      "src_hash": "3b16d45ca96f"
+      "text": "Il-Gvern se jmexxi tender f'żewġ stadji għal Facilità ta' Innovazzjoni għal Metodi Moderni ta' Kostruzzjoni (MMC) għal djar prefabbrikati u modulari. Fid-29 ta' Ġunju se jiftaħ pakkett ta' għotjiet ta' $4 miljun għas-settur lokali tal-MMC, b'għotjiet minn $20,000 sa $150,000 u sa $250,000.",
+      "src_hash": "69568703ae02"
     },
     "nsw.housing.lab.3": {
-      "text": "Mill-1 ta' Lulju 2026, id-dazju ta' 9% ta' sopraprezz fuq xerrejja barranin ma jibqax jiġi applikat għal investimenti ta' bini għall-kiri (build-to-rent) u għal dawk tal-irtirar b'aktar minn 50 unità abitattiva. Il-Gvern Laburista ta' Minns jgħid li l-approvazzjonijiet tad-djar qed jiżdiedu b'13.5 fil-mija din is-sena u l-approvazzjonijiet tal-ippjanar qed isiru 30 fil-mija aktar malajr.",
-      "src_hash": "0bdd43cbd5b2"
+      "text": "Il-Gvern Laburista ta' Minns jgħid li l-approvazzjonijiet tad-djar qed jiżdiedu b'13.5 fil-mija din is-sena, u li l-approvazzjonijiet tal-ippjanar huma 30 fil-mija aktar mgħaġġlin. Jsemmi investiment ta' $6.6 biljun f'8,400 dar ġdida ta' akkomodazzjoni soċjali u aktar minn 79,300 dar li qed jinbnew.",
+      "src_hash": "d647935d21bb"
     },
     "nsw.housing.lib.1": {
-      "text": "Il-mexxejja tal-Partit Liberali, Kellie Sloane, tgħid li gvern tal-Koalizzjoni jippermetti lill-kunsilli jħassru r-riformi ta' Labour għad-djar ta' altezza baxxa u medja. Dawk ir-riformi jippermettu binjiet sa sitt sulari fi ħdan 800 metru minn 171 ċentru urban u ċentru tat-trasport, u huma mistennija jipprovdu 112,000 dar matul ħames snin.",
-      "src_hash": "fb188a6b9893"
+      "text": "Il-mexxejja Liberali Kellie Sloane tgħid li gvern tal-Koalizzjoni jkollu s-setgħa li jħassar ir-riformi tad-djar b'livell baxx u medju tal-Laburisti. Dawk ir-riformi jippermettu occupazzjonijiet doppji, terraces, townhouses u appartamenti sa sitt sulari, fi ħdan 800 metru minn 171 ċentru urban u ċentru tat-trasport.",
+      "src_hash": "237db05dd631"
     },
     "nsw.housing.lib.2": {
-      "text": "Skont il-politika tal-Koalizzjoni tal-NSW, it-tarġiet tad-djar jibqgħu l-istess. Il-kunsilli jistgħu jfasslu l-pjanijiet prinċipali tagħhom stess jekk juru li jipprovdu l-istess numru ta' djar, u l-impostazzjonijiet eżistenti japplikaw jekk ma tiġi approvata l-ebda pjan alternattiv.",
-      "src_hash": "c90fb501237b"
+      "text": "Taħt il-politika, il-miri tad-djar jibqgħu l-istess. Il-kunsilli jistgħu jagħmlu l-pjanijiet ewlenin tagħhom jekk juru li jipprovdu l-istess numru ta' djar bħar-riformi tad-djar b'livell baxx u medju, u jekk ebda pjan alternattiv ma jiġi approvat, is-settings eżistenti japplikaw.",
+      "src_hash": "8447ded6bf17"
     },
     "nsw.housing.lib.3": {
-      "text": "Il-pakkett tal-Koalizzjoni federali għall-provvista ta' djar jinkludi Fond għall-Infrastruttura tad-Djar ta' $5 biljun, li skontu jista' jiftaħ sa 400,000 dar. Jipproponi wkoll it-tnaqqis tal-National Construction Code, li skontu jnaqqas il-kost tal-bini ta' dar ġdida sa $70,000.",
-      "src_hash": "d5bc1edbf9d3"
+      "text": "Il-Koalizzjoni federali (mhux politika tan-NSW) tipproponi Fond ta' Infrastruttura tad-Djar ta' $5 biljun biex jiftaħ sa 400,000 dar. Tipproponi wkoll it-tnaqqis tan-National Construction Code biex jitnaqqas il-kost tal-bini ta' dar ġdida b'sa $70,000.",
+      "src_hash": "bffaa5327af7"
     },
     "nsw.housing.grn.1": {
       "text": "Il-pjan tal-Greens għall-kiri fl-elezzjoni tal-2027 jipproponi frizar tal-kiri għal 12-il xahar, b'sidien tal-kera obbligati jħallsu lura ż-żidiet imposti mit-30 ta' Ġunju 2026. Imbagħad jillimita ż-żidiet fil-kera għal 2% kull sena, marbuta mal-proprjetà, u jagħmel il-kiri b'żmien fiss ta' 2 snin l-istandard.",
@@ -127,16 +139,16 @@
       "src_hash": "4fda74c53f27"
     },
     "nsw.transport.lab.1": {
-      "text": "Il-Pakkett ta' Affordabbiltà tat-Trasport tal-Gvern tal-NSW jdum 12-il xahar. Jinkludi tnaqqis ta' $100 fuq ir-reġistrazzjoni tal-karozzi, limitu tat-toll mnaqqas għal $50 fil-ġimgħa u tariffi tal-Opal iffriżati fil-prezzijiet tal-2025. Se jmorru wkoll $2.6 miljun għat-titjib tal-FuelCheck u għall-infurzar ta' rappurtar korrett tal-prezzijiet tal-fjuwil.",
-      "src_hash": "721c7f437c60"
+      "text": "Il-Pakkett ta' Affordabbiltà fit-Trasport tal-Gvern ta' NSW, għall-12-il xahar li ġejjin, jinkludi tnaqqis ta' $100 fir-reġistrazzjoni tal-karozzi, limitu tat-tariffi tat-triq imnaqqas għal $50 kull ġimgħa, u prezzijiet tal-vjaġġi Opal iffriżati fil-prezzijiet tal-2025. Jipprovdi wkoll $2.6 miljun biex jittejjeb FuelCheck u jiġi infurzat ir-rappurtar korrett tal-prezzijiet tal-fjuwil.",
+      "src_hash": "7aab809434f1"
     },
     "nsw.transport.lab.2": {
-      "text": "Il-baġit jipprovdi $2.4 biljun ta' investiment ġdid għall-Parramatta Light Rail, stadju 2. Jipprovdi wkoll $6.5 biljun fuq 10 snin għall-programm New Electric Bus, li jkopri karozzi tal-linja elettriċi ġodda u depots għall-karozzi elettriċi.",
-      "src_hash": "4263865ebbf7"
+      "text": "Il-Baġit tal-2026–27 ta' NSW jinkludi investiment ġdid ta' $2.4 biljun għall-fażi 2 tal-Parramatta Light Rail. Jinkludi wkoll $6.5 biljun fuq 10 snin għall-programm New Electric Bus, li jkopri xarabanks elettriċi ġodda u depots għall-ibsin elettriku.",
+      "src_hash": "5c37ba91b3ba"
     },
     "nsw.transport.lab.3": {
-      "text": "Il-baġit jinkludi $2.1 biljun fis-sena għall-manutenzjoni tal-ferrovija tqila, li jiddeskrivi bħala rekord. Jinkludi wkoll $121.6 miljun biex jiġi espanż iċ-Ċentru tal-Operazzjonijiet tal-Ferrovija u jiġu stabbiliti timijiet ta' rispons rapidu għall-inċidenti fuq in-netwerk ta' Sydney Trains.",
-      "src_hash": "cc062cadf48d"
+      "text": "Il-baġit jelenka investiment annwali ta' $2.1 biljun fil-manutenzjoni tal-ferrovija tqila, deskritt bħala rekord, u $121.6 miljun biex issaħħaħ ir-rispons għall-inċidenti fuq in-netwerk ta' Sydney Trains. Il-finanzjament tat-toroq jinkludi $212.5 miljun addizzjonali għas-sigurtà fit-toroq u $400.0 miljun, f'sħubija mal-Gvern Awstraljan, għat-titjib ta' Windsor Road f'Rouse Hill.",
+      "src_hash": "aa534d59ed2c"
     },
     "nsw.transport.lib.1": {
       "text": "Speakman qal li l-Koalizzjoni tagħmel annunċji \"ħafna qabel l-elezzjoni li jmiss\". Huwa ma qalx kif il-proġetti se jiġu ffinanzjati u qal li l-partit se jeżamina \"firxa sħiħa\" ta' għażliet.",
@@ -147,32 +159,32 @@
       "src_hash": "6306dc37fad8"
     },
     "nsw.transport.grn.1": {
-      "text": "L-għanijiet tal-policy tal-Greens jinkludu li jitwaqqaf il-bini ta' awtostradi urbani u li dak il-finanzjament jiġi rindirizzat lejn it-trasport attiv u pubbliku. Huma jimiraw ukoll li jitneħħew gradwalment l-arranġamenti ta' Public Private Partnership għall-proġetti tat-trasport.",
-      "src_hash": "c87248cbe933"
+      "text": "Il-Greens NSW jgħidu li se jaħdmu biex itemmu l-bini ta' awtostradi fiċ-ċittà u jerġgħu jaqsmu l-finanzjament f'trasport attiv u pubbliku. Huma jippjanaw ukoll li jeliminaw gradwalment is-Sħubijiet Pubbliċi-Privati (PPP) għal proġetti tat-trasport u jibdew programm biex jerġgħu jintroduċu servizzi ferrovjarji reġjonali li kienu twaqqfu.",
+      "src_hash": "33a86a79a4de"
     },
     "nsw.transport.on.1": {
       "text": "Ma nstabet ebda politika dwar it-trasport.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "Il-Budget jinkludi żieda ta' $10.3 biljun fil-finanzjament għas-saħħa u $9.2 biljun matul erba' snin għal skejjel ġodda u mtejba. Jinkludi wkoll programm ta' infrastruttura ta' $116.7 biljun, li l-Gvern jgħid li huwa akbar minn kwalunkwe programm ieħor li qatt wettaq Gvern tal-NSW qabel.",
-      "src_hash": "e3d66313ad32"
+      "text": "Il-Budget jinkludi żieda ta' $10.3 biljun fil-finanzjament tas-saħħa, $9.2 biljun għall-iskejjel u żieda ta' 50% fil-finanzjament tas-servizzi ta' quddiem għall-vjolenza domestika u tal-familja. Jelenka wkoll $3.0 biljun għall-isptarijiet reġjonali u l-faċilitajiet tas-saħħa, u $4.1 biljun għall-iskejjel fil-Punent ta' Sydney.",
+      "src_hash": "dfd7db9533d8"
     },
     "nsw.budget.lab.2": {
-      "text": "Pakkett ta' Affordabbiltà tat-Trasport ta' 12-il xahar jammonta għal $561.4m. Jinkludi tnaqqis fil-limitu tat-toll minn $60 għal $50 fil-ġimgħa, fis-seħħ mis-6 ta' Lulju 2026, u skont ta' $100 fir-reġistrazzjoni tal-vetturi privati ($80 għall-motoċiklji).",
-      "src_hash": "ffd2489e48bf"
+      "text": "Il-miżuri tal-għoli tal-ħajja jinkludu Pakkett ta' Affordabilità tat-Trasport ta' 12-il xahar ta' $561.4 miljun, b'skont ta' $100 fir-reġistrazzjoni tal-vetturi privati ($80 għall-mutur), limitu ta' $50 fil-ġimgħa fuq it-tolls u iffriżar tal-ħlas tal-Opal fil-prezzijiet tal-2025. Il-Budget iżomm it-taxxa fuq il-pagi f'rata ta' 5.45 fil-mija u limitu eżenti mit-taxxa ta' $1.2 miljun.",
+      "src_hash": "bdff9c09c591"
     },
     "nsw.budget.lib.1": {
-      "text": "Fir-risposta tagħha dwar il-baġit, il-Koalizzjoni pproponiet li tiżdied il-limitu tat-taxxa fuq il-pagi minn $1.2 miljun għal $1.5 miljun, indiċizzat mal-indiċi tal-prezzijiet tal-konsumatur. Pproponiet ukoll li titnaqqas ir-rata minn 5.45% għal 4.75% għal negozji b'pagi taħt $10 miljun.",
-      "src_hash": "3f1bc99e18b2"
+      "text": "Fir-reply tiegħu għall-budget, il-Koalizzjoni tipproponi li tgħolli l-limitu tat-taxxa fuq il-pagi minn $1.2 miljun għal $1.5 miljun, indiċjat mal-indiċi tal-prezzijiet tal-konsumatur. Tipproponi wkoll li titnaqqas ir-rata minn 5.45% għal 4.75% għal negozji b'pagi taħt $10 miljun.",
+      "src_hash": "edf05d3b4608"
     },
     "nsw.budget.lib.2": {
-      "text": "Skont il-proposta, negozju b'pagi annwali ta' $2 miljun iħallas $23,750 taxxa fuq il-pagi minflok $43,600. Il-Liberali jsostnu li l-bidliet inaqqsu madwar 4000 negozju mis-sistema tat-taxxa fuq il-pagi.",
-      "src_hash": "0101b3a9d074"
+      "text": "Il-Liberali jgħidu li l-bidliet inaqqsu madwar 4000 negozju mis-sistema tat-taxxa fuq il-pagi. Fl-eżempju tal-artiklu, negozju b'pagi ta' $2 miljun iħallas $23,750 minflok $43,600.",
+      "src_hash": "e6d76f8c5fa8"
     },
     "nsw.budget.lib.3": {
-      "text": "Il-Koalizzjoni tgħid li se ssib modi biex tiġbor id-dħul mitluf, imma ma kinitx ipprovdiet dettalji meta l-politika ġiet imħabbra. Id-dokumenti tal-baġit tal-istat jistennew $943 miljun aktar taxxa fuq il-pagi matul l-erba' snin li ġejjin.",
-      "src_hash": "f4eb91f5c55a"
+      "text": "Il-Koalizzjoni tgħid li se ssib modi biex tiġbor id-dħul mitluf, iżda s-sors jgħid li ma ngħatat ebda dettal. Id-dokumenti tal-baġit jistennew $943 miljun aktar fit-taxxa fuq il-pagi matul l-erba' snin li ġejjin.",
+      "src_hash": "f85ef45c569e"
     },
     "nsw.budget.grn.1": {
       "text": "Titneħħa l-limitu tal-pagi fis-settur pubbliku.",
@@ -195,76 +207,80 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "Il-Baġit 2026–27 tal-Gvern tan-NSW jinkludi żieda ta' $10.3 biljun fil-finanzjament għas-saħħa, $9.2 biljun għall-iskejjel u żieda ta' 50% fil-finanzjament għas-servizzi ta' quddiem għall-vjolenza domestika u fuq il-familja.",
-      "src_hash": "de8c3d93ec7d"
+      "text": "Il-Baġit tal-Gvern ta' New South Wales għas-sena 2026–27 jinkludi Dikjarazzjoni dwar l-Infrastruttura li tkopri l-programm ta' investiment fl-infrastruttura tiegħu matul l-erba' snin li ġejjin. Jinkludi wkoll Dikjarazzjoni dwar il-Prestazzjoni u l-Benessere, li tirrapporta dwar il-prestazzjoni tas-servizzi tal-gvern.",
+      "src_hash": "6913768dd4f9"
     },
     "nsw.services.lab.2": {
-      "text": "Il-Budget jinkludi $3.0 biljun għall-isptarijiet u l-faċilitajiet tas-saħħa reġjonali, $2.3 biljun għal skejjel reġjonali ġodda u mtejba, u $910.9 miljun biex jiġu restawrati t-toroq li ġew imħassra minn diżastri naturali. Għal Sydney tal-Punent jinkludi $4.1 biljun għal skejjel, $3.8 biljun għall-isptarijiet u $3.5 biljun għall-infrastruttura tat-trasport u t-toroq.",
-      "src_hash": "aada4e3f2e99"
-    },
-    "nsw.services.lab.3": {
-      "text": "Il-Gvern Laburista ta' Minns jgħid li se jippreżenta leġiżlazzjoni f'Ottubru għal Ordnijiet ta' Protezzjoni fuq il-Post tax-Xogħol, inizjalment għal postijiet tax-xogħol fil-bejgħ bl-imnut. Ksur ta' ordni jġib magħha sa sentejn priġunerija, multa ta' $5,500 jew it-tnejn flimkien, u l-liġijiet jiġu rivedut wara tliet snin.",
-      "src_hash": "7b1b7f655e52"
+      "text": "Il-Gvern Laburista ta' Minns jgħid li se jippreżenta leġiżlazzjoni f'Ottubru għal Ordnijiet ta' Protezzjoni fuq il-Post tax-Xogħol, li l-qrati jistgħu joħorġu biex jipprevjenu lil persuni milli jsegwu b'mod ossessiv, jintimidaw jew jaggredixxu ħaddiema. L-ordnijiet inizjalment japplikaw għall-postijiet tax-xogħol fil-bejgħ bl-imnut, u l-ksur ta' wieħed minnhom iġib magħha sa sentejn priġunerija, multa ta' $5,500, jew it-tnejn flimkien.",
+      "src_hash": "8e53f7bef0f8"
     },
     "nsw.services.lib.1": {
-      "text": "Il-Kap tal-Oppożizzjoni tan-NSW, Kellie Sloane, jgħid li gvern tal-Koalizzjoni jippreżenta leġiżlazzjoni wara l-elezzjoni ta' Marzu biex jipproteġi lill-uffiċjali tal-pulizija involuti f'inseguimenti li jikkawżaw mewt jew korriment. Il-protezzjoni tapplika biss jekk l-uffiċjali aġixxew b'mod onest, legali u mingħajr negliġenza, b'kull responsabbiltà ċivili ttrasferita lill-istat.",
-      "src_hash": "73ad201c5b4d"
+      "text": "Il-Mexxej tal-Partit Liberali Kellie Sloane tgħid li gvern tal-Koalizzjoni jkun jagħmel leġiżlazzjoni wara l-elezzjoni ta' Marzu biex jagħti lill-pulizija f'inseguimenti protezzjoni usa' minn responsabbiltà kriminali u ċivili. Din tapplika għall-uffiċjali li aġixxew b'mod onest, legali u mingħajr negliġenza, u kull responsabbiltà ċivili tiġi trasferita lill-istat, sabiex il-partijiet feruti xorta jkunu jistgħu jfittxu kumpens.",
+      "src_hash": "9b74ff1877ee"
     },
     "nsw.services.lib.2": {
-      "text": "Il-pjan tal-Koalizzjoni federali dwar l-iskejjel (l-ebda politika speċifika għall-iskejjel tan-NSW ma tidher fis-sorsi) jipproponi r-ritorn għall-akkreditazzjoni ta' sena għall-għalliema, dikjarazzjonijiet ta' aspettattivi ta' mġieba għall-istudenti, u mogħdija minn veteran għal għalliem. Jgħid li jonora l-ftehimiet eżistenti ta' finanzjament mal-istati u t-territorji.",
-      "src_hash": "e84f5ebbb669"
+      "text": "Sloane jgħid li l-protezzjonijiet jistgħu jestendu lil hinn mill-inkarigi għal \"id-dmirijiet kollha\", inkluż l-użu tat-taser, b'dettalji li għadhom iridu jiġu elaborati. L-Ministru tal-Pulizija ta' NSW qal li kien hemm bżonn aktar dettalji u li l-pulizija diġà għandhom protezzjoni sħiħa kontra responsabbiltà ċivili.",
+      "src_hash": "5a0e0ffea998"
+    },
+    "nsw.services.lib.3": {
+      "text": "Dwar l-iskejjel, is-sorsi ma jagħtu l-ebda politika tal-Koalizzjoni ta' NSW, iżda l-Koalizzjoni federali tgħid li tneħħi l-prijoritajiet transkurrikulari dwar l-istorja u l-kultura Indiġena, l-involviment mal-Asja u s-sostenibbiltà. Tgħid ukoll li tappoġġja r-ritorn għall-akkreditazzjoni tal-għalliema ta' sena waħda u li tonora l-ftehimiet ta' finanzjament eżistenti mal-istati u t-territorji.",
+      "src_hash": "2ad5d1cef387"
     },
     "nsw.services.grn.1": {
-      "text": "Il-politika tal-Greens NSW tgħid li l-kura primarja għandha tkun disponibbli mingħajr ħlas dirett mill-but, u li s-saħħa tas-snien u s-saħħa mentali għandhom ikunu disponibbli mingħajr ħlas dirett mill-but. Tgħid ukoll li s-sistema privata tas-saħħa m'għandhiex tirċievi sussidji pubbliċi u li s-sussidji għandhom jiġu ridiretti mill-assigurazzjoni privata tas-saħħa lejn is-sistema pubblika tas-saħħa.",
-      "src_hash": "a4daad2d15e0"
+      "text": "Il-politika tas-saħħa tal-Greens NSW tfittex kliniki iffinanzjati pubblikament li joffru kura primarja, speċjalistika u kura alleata tas-saħħa, mingħajr spejjeż minn tasca proprja. Tgħid ukoll li s-servizzi tad-dentist u tas-saħħa mentali għandhom ikunu disponibbli mingħajr spiża minn tasca proprja.",
+      "src_hash": "753682521133"
     },
     "nsw.services.grn.2": {
-      "text": "Il-Greens NSW jgħidu li se jiffinanzjaw l-iskejjel pubbliċi kollha sa mill-inqas 100% tal-Schooling Resource Standard (flimkien mal-kumpens ibbażat fuq il-bżonnijiet). Jgħidu wkoll li se jipprovdu sentejn ta' edukazzjoni prescolastika pubblika b'xejn għat-tfal kollha u li se jneħħu l-ħlasijiet kollha għal studenti tat-TAFE.",
-      "src_hash": "3947f6f7b29c"
+      "text": "Il-Greens NSW jridu jabolixxu l-ko-pagamenti għall-mediċini preskritti elenkati fil-Pharmaceutical Benefits Scheme. Jridu wkoll jittrasferixxu s-sussidji pubbliċi mill-assigurazzjoni privata tas-saħħa lejn is-sistema pubblika tas-saħħa.",
+      "src_hash": "66f9d159ed3b"
+    },
+    "nsw.services.grn.3": {
+      "text": "Il-politika tal-edukazzjoni tal-Greens NSW għandha l-għan li tiffinanzja l-iskejjel pubbliċi kollha għal mill-inqas 100% tal-Schooling Resource Standard flimkien ma' zjieda msejsa fuq il-bżonnijiet. Tipproponi wkoll sentejn ta' prescola pubblika bla ħlas u t-tneħħija tal-ħlasijiet għal studenti tat-TAFE, b'100% tal-finanzjament pubbliku tal-VET jmur lit-TAFE.",
+      "src_hash": "2c596618d761"
     },
     "nsw.services.on.1": {
-      "text": "Il-websajt tal-partit tgħid li sa $3bn jintilfu kull sena minħabba talbiet frodulenti u użu ħażin tal-Medicare. Peter Breadon mill-Grattan Institute qal li l-figura tar-reviżjoni tal-2023 li ġiet imsemmija tirrigwarda nuqqas ta' konformità min-naħa tal-fornituri, mhux frodi min-naħa tal-pubbliku.",
-      "src_hash": "1221172c2f1c"
+      "text": "Il-One Nation Federali ppropona li jiżdied ID b'ritratt mal-kards tal-Medicare, li tiġi abolita t-Therapeutic Goods Administration u li l-funzjonijiet essenzjali tagħha jiġu assorbiti fid-dipartiment tas-saħħa, u li l-pajjiż joħroġ mill-Organizzazzjoni Dinjija tas-Saħħa. Peter Breadon mill-Grattan Institute u Danielle McMullen mill-AMA kritikaw uħud minn dawn il-proposti.",
+      "src_hash": "09e8ea17dc9f"
     },
     "nsw.other.lab.1": {
-      "text": "Il-Pjan Statali ta' Migrazzjoni tan-NSW jistabbilixxi prijoritajiet strateġiċi għall-2024–28, inklużi l-użu tal-migrazzjoni biex jiġu sodisfatti bżonnijiet ta' ħiliet f'oqsma ta' skarsezza kritika. Jisimmen sitt Oqsma ta' Ħiliet Kritiċi: il-kostruzzjoni, in-net zero u t-tranżizzjoni enerġetika, il-kura u l-appoġġ, id-diġitali u ċ-ċibersigurtà, l-agrikoltura u l-agrikoltura-ikel, u l-manifattura avvanzata.",
-      "src_hash": "8c5f3207e901"
+      "text": "Il-Labour tal-NSW jgħid li New South Wales se tibni l-flotta l-ġdida tal-ferroviji lokalment minflok tixtrihom miċ-Ċina jew mill-Korea t'Isfel. Jgħid li dan ifisser 780 impjieg fil-kostruzzjoni u 550 impjieg kontinwu fil-manifattura, f'Teralba jew f'Broadmeadow, b'sit wieħed li għadu ma ntgħażilx.",
+      "src_hash": "7e3f7ddf67f7"
     },
     "nsw.other.lab.2": {
-      "text": "Il-Pjan jgħid li l-bżonnijiet ta' dawk is-sitt oqsma x'aktarx ma jiġux sodisfatti b'mod sħiħ permezz ta' taħriġ ta' ħiliet domestiċi u li l-migrazzjoni tista' tappoġġahom. Jgħid li l-Gvern Awstraljan huwa responsabbli li jmexxi s-sistema tal-immigrazzjoni, u li n-NSW qed jaħdem miegħu fuq prijoritajiet komuni.",
-      "src_hash": "28a495b6a347"
+      "text": "Il-Labour tal-NSW jgħid li l-programm tiegħu ta' $250 miljun biex jaħdem 1,300 apprendist tal-kunsilli laħaqimla l-pożizzjonijiet kollha. Jgħid li se jżid 400 post is-sena d-dieħla.",
+      "src_hash": "8fb4e9e14bd2"
     },
     "nsw.other.lab.3": {
-      "text": "Fir-livelli nazzjonali tal-migrazzjoni, fejn is-sorsi ma jagħtu l-ebda politika speċifika għall-NSW, il-Ministru tal-Immigrazzjoni tal-gvern federali Labor, Tony Burke, jgħid li jixtieq li l-migrazzjoni netta ta' barranin tonqos minn madwar 292,130 għal 225,000 fis-sena sal-2028. Il-pakkett jinkludi wkoll sistema ta' lotterija għall-programm Working Holiday Maker u regoli aktar stretti għal viża ta' studenti.",
-      "src_hash": "ebe36d1b4b4d"
+      "text": "Il-Pjan Statali tal-Migrazzjoni tan-NSW 2024–28 isemmi sitt Oqsma ta' Ħiliet Kritiċi fejn il-migrazzjoni tista' tappoġġa l-ħtiġijiet tal-forza tax-xogħol: il-kostruzzjoni, in-net zero u t-tranżizzjoni enerġetika, il-kura u l-appoġġ, id-diġitali u ċ-ċibersigurtà, l-agrikoltura u l-agri-ikel, u l-manifattura avvanzata. Jgħid li l-Gvern Awstraljan huwa responsabbli għat-twassil tas-sistema tal-immigrazzjoni.",
+      "src_hash": "24c03ac78a6a"
     },
     "nsw.other.lib.1": {
-      "text": "Il-Koalizzjoni federali tipproponi li tnaqqas il-migrazzjoni netta ta' barranin għal 100,000 fis-sena fl-2028-29 u fl-2029-30, sussegwentement għal 130,000 fl-2030-31 u għal 160,000 fl-2031-32. Tipproponi wkoll li tnaqqas l-istokk ta' detenturi ta' viża temporanja b'madwar 650,000 matul erba' snin.",
-      "src_hash": "c8d7d7e28e60"
+      "text": "Il-Koalizzjoni federali (is-sorsi ma jagħtu l-ebda politika speċifika għan-NSW f'dan il-punt) tipproponi li titnaqqas il-migrazzjoni netta ta' barranin għal 100,000 fis-sena għall-ewwel sentejn, imbagħad 130,000 u 160,000 fis-sentejn ta' wara. Tipproponi wkoll li jitnaqqsu b'madwar 650,000 detentur ta' viża temporanja matul erba' snin, filwaqt li l-programm permanenti tal-ħiliet jibqa' limitat għal 185,000 post fis-sena.",
+      "src_hash": "08c592eeea72"
     },
     "nsw.other.lib.2": {
-      "text": "Il-Koalizzjoni federali tipproponi li tabolixxi l-Viżi Temporanji għal Gradwati, ħlief għal studenti ta' PhD, saħħa, edukazzjoni u universitajiet reġjonali. Tillimita d-dħul ġdid ta' studenti internazzjonali għal 240,000 u żżomm il-programm permanenti tal-ħiliet limitat għal 185,000 post fis-sena.",
-      "src_hash": "92db16f05455"
+      "text": "Il-Koalizzjoni federali tipproponi li jitħassru l-Viżi Temporanji għal Gradwati, ħlief għall-istudenti tal-PhD, tas-saħħa, tal-edukazzjoni u tal-universitajiet reġjonali. Tipproponi wkoll li l-bidu tal-istudenti internazzjonali jiġi limitat għal 240,000 u li tiġi restretta l-maġġoranza tal-applikanti sekondarji.",
+      "src_hash": "619b8eaf7423"
     },
     "nsw.other.lib.3": {
-      "text": "Il-Koalizzjoni federali tgħid li ħadmet ma' l-Uffiċċju Parlamentari tal-Baġit u tistma li l-pakkett ikollu impatt pożittiv żgħir fuq il-baġit ta' madwar $260 million matul erba' snin. Tgħid li l-pakkett se jkun inkluż fl-istimi ppubblikati qabel l-elezzjoni li jmiss.",
-      "src_hash": "6b13ebca07ee"
+      "text": "Il-Koalizzjoni federali tgħid li ħadmet ma' l-Uffiċċju Parlamentari tal-Baġit u tistma li l-pakkett tagħha dwar il-migrazzjoni jkollu impatt pożittiv żgħir fuq il-baġit ta' madwar $260 miljun matul erba' snin. Tgħid li l-kostijiet sħaħ se jiġu ppubblikati qabel l-elezzjoni federali li jmiss.",
+      "src_hash": "4b380ce0d75b"
     },
     "nsw.other.grn.1": {
-      "text": "Il-pjan tal-immigrazzjoni tal-Greens federali jestendi l-kwota umanitarja għal 50,000 post fis-sena u jżid programm ta' sponsorship privata bla limitu. Jneħħi wkoll id-detenzjoni offshore, u jġib lil dawk li għadhom f'Papua New Guinea jew Nauru fl-Awstralja, bl-għażla ta' stabbiliment permanenti.",
-      "src_hash": "a57b654a0dae"
-    },
-    "nsw.other.grn.2": {
-      "text": "Il-Greens federali ma jipproponux tnaqqis fin-numri ġenerali tal-migrazzjoni u jgħidu li l-Awstralja \"tibbenefika mill-immigrazzjoni\". Dwar id-djar, jirrifjutaw rabta mal-migrazzjoni u jindikaw protezzjonijiet għall-kerrejja, provvista ta' djar pubbliċi u affordabbli, u taxxa fuq investituri sinjuri ta' proprjetà.",
-      "src_hash": "b3e0a037d998"
+      "text": "Il-pjan tal-immigrazzjoni tal-Greens federali, li ma jingħata l-ebda pożizzjoni speċifika għal NSW f'dawn is-sorsi, jespandi l-intake umanitarju għal 50,000 post kull sena u jżid programm ġdid ta' sponsorship privata bla limitu. Jintroduċi wkoll limitu ta' 7 ijiem fuq il-ħin fid-detenzjoni tal-immigrazzjoni.",
+      "src_hash": "7e34ecda485d"
     },
     "nsw.other.on.1": {
-      "text": "Il-partit federali One Nation jipproponi li jnaqqas il-migrazzjoni b'750,000 post matul tliet snin, b'hekk il-migrazzjoni netta barranija ssir negattiva f'dak il-perjodu. Wara dan iżomm limitu ta' migrazzjoni netta barranija ta' 130,000 fis-sena.",
-      "src_hash": "56b4f767de16"
+      "text": "Il-pjan federali ta' One Nation jnaqqas l-immigrazzjoni b'750,000 post matul tliet snin, bil-migrazzjoni netta ta' barranin negattiva f'dak il-perjodu. Wara dan, jistabbilixxi limitu ta' migrazzjoni netta ta' barranin ta' 130,000 kull sena.",
+      "src_hash": "cd7b820a1df7"
     },
     "nsw.other.on.2": {
-      "text": "Il-partit federali One Nation jipproponi li jnaqqas il-postijiet ta' studenti internazzjonali minn 590,000 għal 350,000, u l-popolazzjoni tal-viża temporanja ta' gradwati minn 270,000 għal 40,000. Jipproponi wkoll li jaqta' l-viżi għall-familji ta' studenti internazzjonali u ta' migranti b'ħiliet għal zero, jipprojbixxi lil min jibqa' wara li tiskadi l-viża għal dejjem, u jżomm il-programmi PALM u working holiday maker.",
-      "src_hash": "6e8e46f71446"
+      "text": "Skont il-pjan federali ta' One Nation, il-viża tal-istudenti tkun limitata għal ftit aktar minn 100,000 kull sena. Il-viżi għall-familji ta' migranti b'ħiliet jitnaqqsu għal zero, u l-familji ta' studenti internazzjonali jiġu wkoll miċħuda, ħlief dawk ta' riċerkaturi fl-istudji ta' wara l-laurea. Dawk li jaqbżu l-perjodu tal-viża jingħataw tliet xhur biex jitilqu, jew jiffaċċjaw projbizzjoni għal dejjem.",
+      "src_hash": "5d119a66e75f"
+    },
+    "nsw.other.on.3": {
+      "text": "Il-pjan federali ta' One Nation iżomm ir-regoli għall-programmi tal-ħaddiema staġjonali, inklużi l-working holiday makers u l-iskema PALM. Jissospendi wkoll il-migrazzjoni minn pajjiżi li d-Department of Foreign Affairs and Trade jikklassifika bħala \"do not travel\" minħabba terroriżmu jew riskji oħra estremi ta' sigurtà.",
+      "src_hash": "a1b4e89c31ef"
     },
     "nsw.polls.1": {
       "text": "Labor għandu 46 mit-93 siġġu, wieħed inqas mill-maġġoranza.",

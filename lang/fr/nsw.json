@@ -63,56 +63,68 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Le budget 2026-2027 de la Nouvelle-Galles du Sud prévoit 480,0 millions de dollars de prêts sans intérêt et 77,1 millions de dollars de remises dans le cadre du programme Home Energy Saver. Il prévoit également 2,5 milliards de dollars de financement continu via le Transmission Acceleration Facility, dont 224,8 millions de dollars pour de nouvelles infrastructures de transport d'électricité, soutenant 2,5 gigawatts de capacité de réseau d'ici 2029.",
-      "src_hash": "cbccf338334e"
+      "text": "Le gouvernement travailliste de Chris Minns a présenté le projet de loi de 2026 modifiant la loi sur l'énergie (donner la priorité aux énergies renouvelables), qui permettrait au ministre de l'Énergie de désigner les projets d'énergies renouvelables les plus prioritaires pour une approbation accélérée. Le gouvernement affirme que la loi ne supprimerait pas les exigences d'évaluation environnementale ou communautaire.",
+      "src_hash": "3d4659f269f3"
+    },
+    "nsw.energy.lab.2": {
+      "text": "Le budget 2026-2027 de la Nouvelle-Galles du Sud comprend 480,0 millions de dollars de prêts sans intérêt et 77,1 millions de dollars de remises dans le cadre du programme Home Energy Saver. Il prévoit également la poursuite du financement de la Transmission Acceleration Facility à hauteur de 2,5 milliards de dollars, permettant d'atteindre 2,5 gigawatts de capacité de réseau d'ici 2029.",
+      "src_hash": "9691a16a8799"
+    },
+    "nsw.energy.lab.3": {
+      "text": "Le budget prévoit 225,0 millions de dollars pour les produits industriels à faibles émissions de carbone. Il comprend également une disposition selon laquelle la Nouvelle-Galles du Sud contribuerait à maintenir en activité la fonderie d'aluminium de Tomago, pendant que le gouvernement australien finalise ses négociations avec la fonderie.",
+      "src_hash": "39ea2e19fb24"
     },
     "nsw.energy.lib.1": {
-      "text": "Une proposition de politique de l'opposition en Nouvelle-Galles du Sud réduirait fortement la New England Renewable Energy Zone. Cette zone est l'une des cinq déclarées en Nouvelle-Galles du Sud et est conçue pour soutenir jusqu'à huit gigawatts.",
-      "src_hash": "6de83fe3c35c"
+      "text": "Une politique proposée par l'opposition en Nouvelle-Galles du Sud réduirait la portée de la zone d'énergies renouvelables de New England. Elle fait partie des cinq zones éoliennes et solaires déclarées en Nouvelle-Galles du Sud et est conçue pour soutenir jusqu'à huit gigawatts.",
+      "src_hash": "2e31efc56e2d"
     },
     "nsw.energy.lib.2": {
-      "text": "La Coalition fédérale affirme qu'elle abrogerait quatre zones éoliennes offshore, dont celles de Hunter et d'Illawarra, et qu'elle abrogerait la Climate Change Act 2022. Elle supprimerait également le mécanisme de sauvegarde, abrogerait la New Vehicle Efficiency Standard et abrogerait toutes les interdictions légales concernant l'énergie nucléaire.",
-      "src_hash": "4adfbceb076d"
+      "text": "La Coalition fédérale affirme qu'un gouvernement de coalition dirigé par Taylor abolirait les obligations de zéro émission nette, lèverait l'interdiction de l'énergie nucléaire et annulerait quatre zones d'éolien en mer. Elle affirme qu'elle présenterait une législation sur ces objectifs dans les 30 jours suivant son élection.",
+      "src_hash": "a8cd1387b0d1"
     },
     "nsw.energy.lib.3": {
-      "text": "La Coalition fédérale affirme qu'elle travaillerait avec les propriétaires des centrales électriques au charbon pour maintenir cette production « aussi longtemps et aussi intensément que possible ». Elle affirme aussi qu'elle soutiendrait le charbon, le gaz, l'hydroélectricité, le nucléaire, les batteries et les énergies renouvelables « aux endroits appropriés », et qu'elle présenterait un projet de loi dans les 30 jours suivant son élection.",
-      "src_hash": "fb1167acbd56"
+      "text": "La Coalition fédérale affirme qu'elle doublerait les réserves critiques de carburant pour les porter à 60 jours et soutiendrait plus de 1 milliard de litres de nouveau stockage grâce à une Australian Fuel Security Facility de 800 millions de dollars. Elle propose aussi un Fuel Price Shield qui réduirait de moitié la taxe sur les carburants lorsque le prix mondial du pétrole reste au-dessus de 100 dollars américains le baril pendant deux semaines.",
+      "src_hash": "0cef158178bd"
     },
     "nsw.energy.grn.1": {
-      "text": "Les Greens NSW proposent des normes minimales obligatoires d'efficacité énergétique pour les logements locatifs, y compris les logements sociaux publics et communautaires. Ils proposent également un seuil d'émissions de gaz à effet de serre fixant l'obligation, pour les projets dont les émissions liées à l'énergie dépassent 10 000 tonnes de CO2e par an, d'adopter des mesures d'efficacité dont le délai de récupération est de quatre ans ou moins.",
-      "src_hash": "8271f9863306"
+      "text": "Les Verts de la Nouvelle-Galles du Sud affirment que la combustion de combustibles fossiles ou de bois provenant de forêts anciennes doit être rapidement abandonnée. Ils soutiennent également la suppression des subventions directes et indirectes aux combustibles fossiles et le remplacement du marché de l'énergie actuel par un marché qui vend l'énergie à des prix équitables.",
+      "src_hash": "d7fe395d13ca"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Les Verts de la Nouvelle-Galles du Sud soutiennent des normes minimales obligatoires d'efficacité énergétique pour les logements locatifs, y compris les logements publics et communautaires. Ils soutiennent également une aide financière aux ménages à faible revenu pour financer des travaux d'amélioration de l'efficacité énergétique.",
+      "src_hash": "5cd730200591"
     },
     "nsw.energy.on.1": {
-      "text": "Le chef de One Nation en Nouvelle-Galles du Sud, Mike Newman, affirme qu'il lèverait les interdictions de l'extraction d'uranium et que le charbon et le nucléaire devraient faire partie du bouquet énergétique futur de l'État. Il a qualifié le projet de fermeture de la centrale au charbon d'Eraring de « suicide économique ».",
-      "src_hash": "50733b5bea5a"
+      "text": "Le chef de One Nation en Nouvelle-Galles du Sud, Mike Newman, affirme qu'il annulerait les interdictions d'exploitation minière de l'uranium et investirait dans l'énergie au charbon et nucléaire. Il qualifie le plan de fermeture de la centrale au charbon d'Eraring de « suicide économique » et affirme qu'il serait heureux d'accueillir une centrale nucléaire et un site d'enfouissement des déchets dans la région de Hunter, sous réserve d'une consultation publique.",
+      "src_hash": "7e3fdf6fb96a"
     },
     "nsw.energy.on.2": {
-      "text": "M. Newman affirme qu'il serait prêt à accueillir une centrale nucléaire et un site de stockage de déchets nucléaires dans la région de Hunter, sous réserve d'une consultation publique. Le parti a également promis d'abandonner les zones d'énergies renouvelables de l'État.",
-      "src_hash": "84104d89dad4"
+      "text": "Le parti a promis d'abandonner les zones d'énergies renouvelables (ZER) de l'État. Un autre rapport indique qu'il a promis de stopper les énergies renouvelables et de supprimer les ZER au profit des options charbon, gaz et nucléaire.",
+      "src_hash": "f0dfc8df7329"
     },
     "nsw.housing.lab.1": {
-      "text": "Le budget 2026-27 de la Nouvelle-Galles du Sud investit dans une installation de méthodes modernes de construction pour le logement préfabriqué et modulaire, avec un appel d'offres en deux étapes qui doit s'ouvrir dans les prochaines semaines. Il prévoit également 32,3 millions de dollars sur quatre ans pour moderniser le système d'approbation des bâtiments, dont 1,6 million de dollars pour un cadre réglementaire et un système national de certification pour ces méthodes.",
-      "src_hash": "58ac09520f79"
+      "text": "Le budget 2026-2027 de la Nouvelle-Galles du Sud prévoit 32,3 millions de dollars sur quatre ans pour moderniser le système d'approbation des permis de construire, l'intégrer au portail de planification de la Nouvelle-Galles du Sud et tester des outils d'IA pour le traitement des licences. Il élargit également la garantie de financement avant vente, avec 80,0 millions de dollars supplémentaires pour garantir les projets des fournisseurs de logements communautaires.",
+      "src_hash": "b1e5735ba66f"
     },
     "nsw.housing.lab.2": {
-      "text": "Le budget comprend un investissement record de 6,6 milliards de dollars dans 8 400 nouveaux logements sociaux, 80,0 millions de dollars supplémentaires pour la garantie de financement de la vente sur plan, et 5,2 milliards de dollars répartis entre quatre projets d'infrastructures hydriques pour débloquer le logement dans l'ouest de Sydney. Il comprend aussi 39,0 millions de dollars pour le programme d'hébergement temporaire destiné aux personnes sans abri ou risquant de l'être.",
-      "src_hash": "3b16d45ca96f"
+      "text": "Le gouvernement lancera un appel d'offres en deux étapes pour une installation d'innovation en méthodes modernes de construction (MMC) destinée aux logements préfabriqués et modulaires. Le 29 juin, il ouvrira un ensemble de subventions de 4 millions de dollars pour le secteur local des MMC, avec des subventions de 20 000 à 150 000 dollars et jusqu'à 250 000 dollars.",
+      "src_hash": "69568703ae02"
     },
     "nsw.housing.lab.3": {
-      "text": "À compter du 1er juillet 2026, le droit de timbre supplémentaire de 9 % applicable aux acheteurs étrangers sera supprimé pour les investissements dans la location construite pour être louée et les résidences pour personnes âgées de plus de 50 logements. Le gouvernement travailliste de Chris Minns affirme que les approbations de logements ont augmenté de 13,5 % cette année et que les approbations d'urbanisme sont 30 % plus rapides.",
-      "src_hash": "0bdd43cbd5b2"
+      "text": "Le gouvernement travailliste de Chris Minns affirme que les autorisations de construire de logements ont augmenté de 13,5 % cette année et que les autorisations d'urbanisme sont 30 % plus rapides. Il cite un investissement de 6,6 milliards de dollars dans 8 400 nouveaux logements sociaux et plus de 79 300 logements en cours de construction.",
+      "src_hash": "d647935d21bb"
     },
     "nsw.housing.lib.1": {
-      "text": "La cheffe de l'opposition libérale, Kellie Sloane, affirme qu'un gouvernement de la Coalition permettrait aux conseils municipaux d'abandonner les réformes travaillistes sur le logement de faible et moyenne hauteur. Ces réformes autorisent des bâtiments allant jusqu'à six étages dans un rayon de 800 mètres autour de 171 centres-villes et pôles de transport, et devraient permettre de construire 112 000 logements sur cinq ans.",
-      "src_hash": "fb188a6b9893"
+      "text": "La cheffe de l'opposition libérale, Kellie Sloane, affirme qu'un gouvernement de la Coalition donnerait aux conseils municipaux le pouvoir d'abandonner les réformes travaillistes sur le logement de faible et moyenne hauteur. Ces réformes autorisent les logements jumelés, les maisons en bande, les maisons de ville et les appartements pouvant atteindre six étages, dans un rayon de 800 mètres autour de 171 centres-villes et pôles de transport.",
+      "src_hash": "237db05dd631"
     },
     "nsw.housing.lib.2": {
-      "text": "Selon la politique de la Coalition libérale-nationale de la Nouvelle-Galles du Sud, les objectifs en matière de logement resteraient les mêmes. Les conseils municipaux pourraient rédiger leurs propres plans directeurs s'ils démontrent qu'ils permettraient de réaliser le même nombre de logements, et les paramètres existants s'appliqueraient si aucun plan de remplacement n'était approuvé.",
-      "src_hash": "c90fb501237b"
+      "text": "Selon cette proposition, les objectifs de construction de logements resteraient inchangés. Les conseils municipaux pourraient élaborer leurs propres plans directeurs s'ils démontrent qu'ils permettraient de réaliser le même nombre de logements que les réformes sur le logement de faible et moyenne hauteur ; si aucun plan de remplacement n'était approuvé, les règles actuelles s'appliqueraient.",
+      "src_hash": "8447ded6bf17"
     },
     "nsw.housing.lib.3": {
-      "text": "Le programme fédéral de la Coalition pour l'offre de logements comprend un Fonds d'infrastructure pour le logement de 5 milliards de dollars, qui, selon elle, permettrait de débloquer jusqu'à 400 000 logements. Elle propose également de réduire le Code national du bâtiment, ce qui, selon elle, diminuerait le coût de construction d'un nouveau logement jusqu'à 70 000 dollars.",
-      "src_hash": "d5bc1edbf9d3"
+      "text": "La Coalition fédérale (et non une politique de la Nouvelle-Galles du Sud) propose un fonds d'infrastructures pour le logement de 5 milliards de dollars afin de débloquer jusqu'à 400 000 logements. Elle propose également de réduire le Code national de la construction afin de diminuer le coût de construction d'un nouveau logement de jusqu'à 70 000 dollars.",
+      "src_hash": "bffaa5327af7"
     },
     "nsw.housing.grn.1": {
       "text": "Le plan des Verts sur les loyers pour les élections de 2027 propose un gel des loyers de 12 mois, les propriétaires étant tenus de rembourser les hausses appliquées depuis le 30 juin 2026. Il plafonnerait ensuite les hausses de loyer à 2 % par an, liées au bien, et ferait des baux à durée déterminée de 2 ans la norme.",
@@ -127,16 +139,16 @@
       "src_hash": "4fda74c53f27"
     },
     "nsw.transport.lab.1": {
-      "text": "Le Forfait d'accessibilité des transports du gouvernement de la Nouvelle-Galles du Sud s'étend sur 12 mois. Il comprend une réduction de 100 dollars sur l'immatriculation des véhicules, un plafond de péage abaissé à 50 dollars par semaine et des tarifs Opal gelés aux prix de 2025. 2,6 millions de dollars seront également consacrés à la modernisation de FuelCheck et à l'application de déclarations exactes des prix des carburants.",
-      "src_hash": "721c7f437c60"
+      "text": "Le paquet d'accessibilité des transports du gouvernement de la Nouvelle-Galles du Sud, pour les 12 prochains mois, comprend une réduction de 100 $ sur l'immatriculation des véhicules, un plafond de péage abaissé à 50 $ par semaine et des tarifs Opal gelés aux prix de 2025. Il prévoit également 2,6 millions de $ pour améliorer FuelCheck et faire respecter la déclaration exacte des prix du carburant.",
+      "src_hash": "7aab809434f1"
     },
     "nsw.transport.lab.2": {
-      "text": "Le budget prévoit 2,4 milliards de dollars australiens d'investissements nouveaux pour la phase 2 du Parramatta Light Rail. Il prévoit également 6,5 milliards de dollars sur 10 ans pour le programme New Electric Bus, qui couvre de nouveaux bus électriques et des dépôts de bus électriques.",
-      "src_hash": "4263865ebbf7"
+      "text": "Le budget 2026-2027 de la Nouvelle-Galles du Sud comprend 2,4 milliards de $ de nouveaux investissements pour la deuxième étape du tramway léger de Parramatta. Il prévoit aussi 6,5 milliards de $ sur 10 ans pour le programme New Electric Bus, couvrant de nouveaux bus électriques et des dépôts pour bus électriques.",
+      "src_hash": "5c37ba91b3ba"
     },
     "nsw.transport.lab.3": {
-      "text": "Le budget comprend 2,1 milliards de dollars par an pour l'entretien du réseau ferroviaire lourd, qu'il présente comme un record. Il prévoit également 121,6 millions de dollars pour agrandir le Centre des opérations ferroviaires et mettre en place des équipes d'intervention rapide en cas d'incident sur le réseau Sydney Trains.",
-      "src_hash": "cc062cadf48d"
+      "text": "Le budget prévoit 2,1 milliards de $ d'investissements annuels dans l'entretien du réseau ferroviaire lourd, présentés comme un record, et 121,6 millions de $ pour renforcer la réponse aux incidents sur le réseau Sydney Trains. Le financement routier comprend 212,5 millions de $ supplémentaires pour la sécurité routière et 400,0 millions de $, en partenariat avec le gouvernement australien, pour les travaux de modernisation de Windsor Road à Rouse Hill.",
+      "src_hash": "aa534d59ed2c"
     },
     "nsw.transport.lib.1": {
       "text": "Speakman a déclaré que la Coalition annoncerait ses décisions « bien avant la prochaine élection ». Il n'a pas précisé comment les projets seraient financés et a indiqué que le parti examinerait « toute une variété » d'options.",
@@ -147,32 +159,32 @@
       "src_hash": "6306dc37fad8"
     },
     "nsw.transport.grn.1": {
-      "text": "Les objectifs de la politique des Verts consistent à mettre fin à la construction d'autoroutes urbaines et à réorienter ces financements vers les transports actifs et les transports en commun. Ils visent également à supprimer progressivement les partenariats public-privé pour les projets de transport.",
-      "src_hash": "c87248cbe933"
+      "text": "Les Verts de la Nouvelle-Galles du Sud affirment qu'ils travailleront à mettre fin à la construction de voies rapides urbaines et à réorienter ces fonds vers les transports actifs et publics. Ils visent également à supprimer progressivement les partenariats public-privé pour les projets de transport et à lancer un programme de rétablissement des services ferroviaires régionaux abandonnés.",
+      "src_hash": "33a86a79a4de"
     },
     "nsw.transport.on.1": {
       "text": "Aucune politique de transport trouvée.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "Le budget prévoit une hausse de 10,3 milliards de dollars des financements de la santé et 9,2 milliards de dollars sur quatre ans pour la construction et la modernisation d'écoles. Il comprend également un programme d'infrastructures de 116,7 milliards de dollars, que le gouvernement affirme être plus important que tout autre programme entrepris par un gouvernement précédent de la Nouvelle-Galles du Sud.",
-      "src_hash": "e3d66313ad32"
+      "text": "Le budget prévoit une hausse de 10,3 milliards de dollars du financement de la santé, 9,2 milliards de dollars pour les écoles et une augmentation de 50 % du financement des services de première ligne en matière de violence domestique et familiale. Il indique également 3,0 milliards de dollars pour les hôpitaux régionaux et les établissements de santé, ainsi que 4,1 milliards de dollars pour les écoles de l'ouest de Sydney.",
+      "src_hash": "dfd7db9533d8"
     },
     "nsw.budget.lab.2": {
-      "text": "Un ensemble d'aide aux transports sur 12 mois, le « Transport Affordability Package », totalise 561,4 millions de dollars. Il comprend une baisse du plafond des péages, qui passe de 60 à 50 dollars par semaine, en vigueur à partir du 6 juillet 2026, ainsi qu'une réduction de 100 dollars de l'immatriculation des véhicules particuliers (80 dollars pour les motos).",
-      "src_hash": "ffd2489e48bf"
+      "text": "Les mesures de lutte contre la hausse du coût de la vie comprennent un ensemble d'aide aux transports de 12 mois de 561,4 millions de dollars, avec une remise de 100 dollars sur l'immatriculation des véhicules particuliers (80 dollars pour les motocyclettes), un plafond hebdomadaire de 50 dollars pour les péages et un gel des tarifs Opal aux prix de 2025. Le budget maintient la taxe sur la masse salariale au taux de 5,45 % et un seuil d'exonération de 1,2 million de dollars.",
+      "src_hash": "bdff9c09c591"
     },
     "nsw.budget.lib.1": {
-      "text": "Dans sa réponse budgétaire, la Coalition a proposé de relever le seuil de la taxe sur la masse salariale de 1,2 million de dollars à 1,5 million de dollars, indexé sur l'indice des prix à la consommation. Elle a également proposé de réduire le taux de 5,45 % à 4,75 % pour les entreprises dont la masse salariale est inférieure à 10 millions de dollars.",
-      "src_hash": "3f1bc99e18b2"
+      "text": "Dans sa réponse budgétaire, la Coalition propose de relever le seuil de la taxe sur la masse salariale de 1,2 million à 1,5 million de dollars, indexé sur l'indice des prix à la consommation. Elle propose également de ramener le taux de 5,45 % à 4,75 % pour les entreprises dont la masse salariale est inférieure à 10 millions de dollars.",
+      "src_hash": "edf05d3b4608"
     },
     "nsw.budget.lib.2": {
-      "text": "Selon la proposition, une entreprise versant 2 millions de dollars de salaires annuels paierait 23 750 $ de taxe sur la masse salariale au lieu de 43 600 $. Les libéraux affirment que ces modifications retireraient environ 4000 entreprises du régime de la taxe sur la masse salariale.",
-      "src_hash": "0101b3a9d074"
+      "text": "Les Libéraux affirment que ces modifications retireraient environ 4 000 entreprises du régime de la taxe sur la masse salariale. Dans l'exemple de l'article, une entreprise dont les salaires s'élèvent à 2 millions de dollars paierait 23 750 dollars au lieu de 43 600 dollars.",
+      "src_hash": "e6d76f8c5fa8"
     },
     "nsw.budget.lib.3": {
-      "text": "La Coalition affirme qu'elle trouvera des moyens de compenser le manque à gagner, mais elle n'avait pas fourni de détails au moment de l'annonce de la mesure. Les documents budgétaires de l'État prévoient 943 millions de dollars de recettes supplémentaires au titre de la taxe sur la masse salariale au cours des quatre prochaines années.",
-      "src_hash": "f4eb91f5c55a"
+      "text": "La Coalition affirme qu'elle trouvera des moyens de compenser le manque à gagner, mais la source indique qu'aucun détail n'a été fourni. Les documents budgétaires prévoient 943 millions de dollars de recettes supplémentaires au titre de la taxe sur la masse salariale sur les quatre prochaines années.",
+      "src_hash": "f85ef45c569e"
     },
     "nsw.budget.grn.1": {
       "text": "Supprimer le plafond salarial du secteur public.",
@@ -195,76 +207,80 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "Le budget 2026-2027 du gouvernement de la Nouvelle-Galles du Sud comprend une hausse de 10,3 milliards de dollars du financement de la santé, 9,2 milliards de dollars pour les écoles et une augmentation de 50 % du financement des services de première ligne en matière de violence domestique et familiale.",
-      "src_hash": "de8c3d93ec7d"
+      "text": "Le budget 2026-2027 du gouvernement de la Nouvelle-Galles du Sud comprend une déclaration sur les infrastructures, qui couvre son programme d'investissement dans les infrastructures pour les quatre prochaines années. Il comprend également une déclaration sur la performance et le bien-être, qui rend compte de la performance des services gouvernementaux.",
+      "src_hash": "6913768dd4f9"
     },
     "nsw.services.lab.2": {
-      "text": "Le budget comprend 3,0 milliards de dollars pour les hôpitaux régionaux et les établissements de santé, 2,3 milliards de dollars pour les écoles régionales neuves et rénovées, et 910,9 millions de dollars pour remettre en état les routes endommagées par les catastrophes naturelles. Pour l'ouest de Sydney, il comprend 4,1 milliards de dollars pour les écoles, 3,8 milliards de dollars pour les hôpitaux et 3,5 milliards de dollars pour les infrastructures de transport et les routes.",
-      "src_hash": "aada4e3f2e99"
-    },
-    "nsw.services.lab.3": {
-      "text": "Le gouvernement travailliste de Chris Minns affirme qu'il présentera en octobre un projet de loi sur les ordonnances de protection des lieux de travail, dans un premier temps pour les lieux de travail du commerce de détail. La violation d'une ordonnance serait passible d'une peine d'emprisonnement pouvant aller jusqu'à deux ans, d'une amende de 5 500 dollars, ou des deux, et les lois feraient l'objet d'un réexamen au bout de trois ans.",
-      "src_hash": "7b1b7f655e52"
+      "text": "Le gouvernement travailliste de Chris Minns affirme qu'il déposera en octobre un projet de loi instaurant des ordonnances de protection des lieux de travail, que les tribunaux pourraient prononcer pour empêcher des personnes de harceler, d'intimider ou d'agresser des travailleurs. Ces ordonnances s'appliqueraient dans un premier temps aux lieux de travail du commerce de détail, et leur violation serait passible d'un maximum de deux ans d'emprisonnement, d'une amende de 5 500 dollars, ou des deux.",
+      "src_hash": "8e53f7bef0f8"
     },
     "nsw.services.lib.1": {
-      "text": "La cheffe de l'opposition de Nouvelle-Galles du Sud, Kellie Sloane, affirme qu'un gouvernement de la Coalition présenterait, après les élections de mars, un projet de loi visant à protéger les policiers impliqués dans des poursuites ayant causé des décès ou des blessures. La protection ne s'appliquerait que si les policiers ont agi honnêtement, légalement et sans négligence, la responsabilité civile éventuelle étant transférée à l'État.",
-      "src_hash": "73ad201c5b4d"
+      "text": "La cheffe du Parti libéral, Kellie Sloane, affirme qu'un gouvernement de la Coalition légiférerait après les élections de mars pour accorder aux policiers engagés dans des poursuites une protection plus large contre la responsabilité pénale et civile. Elle s'appliquerait aux agents ayant agi de bonne foi, légalement et sans négligence, et toute responsabilité civile serait transférée à l'État afin que les personnes blessées puissent toujours demander une indemnisation.",
+      "src_hash": "9b74ff1877ee"
     },
     "nsw.services.lib.2": {
-      "text": "Le plan scolaire de la Coalition fédérale (aucune politique scolaire propre à la Nouvelle-Galles du Sud ne figure dans les sources) propose le retour à une accréditation des enseignants d'une durée d'un an, des déclarations d'attentes en matière de comportement pour les élèves, et une voie d'accès à l'enseignement pour les anciens combattants. Il affirme qu'il honorerait les accords de financement existants conclus avec les États et territoires.",
-      "src_hash": "e84f5ebbb669"
+      "text": "Sloane affirme que ces protections pourraient s'étendre au-delà des poursuites à « tous les devoirs », y compris l'usage du taser, les détails restant à définir. Le ministre de la Police de la Nouvelle-Galles du Sud a déclaré qu'il fallait davantage de précisions et que la police bénéficie déjà d'une protection complète contre la responsabilité civile.",
+      "src_hash": "5a0e0ffea998"
+    },
+    "nsw.services.lib.3": {
+      "text": "En matière d'éducation, les sources ne mentionnent aucune politique de la Coalition libérale-nationale de la Nouvelle-Galles du Sud ; en revanche, la Coalition fédérale indique qu'elle supprimerait les priorités transversales concernant l'histoire et la culture autochtones, l'engagement envers l'Asie et le développement durable. Elle affirme également qu'elle soutiendrait un retour à une accréditation des enseignants d'une durée d'un an et qu'elle honorerait les accords de financement existants conclus avec les États et les territoires.",
+      "src_hash": "2ad5d1cef387"
     },
     "nsw.services.grn.1": {
-      "text": "La politique des Verts de la Nouvelle-Galles du Sud indique que les soins de santé primaires devraient être accessibles sans frais à la charge du patient, de même que les services dentaires et de santé mentale. Elle indique aussi que le système de santé privé ne devrait pas recevoir de subventions publiques et que les subventions versées à l'assurance maladie privée devraient être réorientées vers le système de santé public.",
-      "src_hash": "a4daad2d15e0"
+      "text": "La politique de santé des Verts de la Nouvelle-Galles du Sud vise des cliniques financées par des fonds publics offrant des soins primaires, spécialisés et paramédicaux sans frais directs à la charge des patients. Elle affirme également que les services dentaires et de santé mentale devraient être accessibles sans frais directs à la charge des patients.",
+      "src_hash": "753682521133"
     },
     "nsw.services.grn.2": {
-      "text": "Les Verts de la Nouvelle-Galles du Sud affirment qu'ils financeront toutes les écoles publiques à hauteur d'au moins 100 % de la Norme de ressources scolaires (plus des majorations selon les besoins). Ils affirment également qu'ils offriront deux années de maternelle publique gratuite à tous les enfants et qu'ils supprimeront tous les frais et redevances pour les apprenants du TAFE.",
-      "src_hash": "3947f6f7b29c"
+      "text": "Les Verts de la Nouvelle-Galles du Sud entendent supprimer les tickets modérateurs sur les médicaments prescrits inscrits au Pharmaceutical Benefits Scheme. Ils entendent également réorienter les subventions publiques destinées à l'assurance maladie privée vers le système de santé public.",
+      "src_hash": "66f9d159ed3b"
+    },
+    "nsw.services.grn.3": {
+      "text": "La politique du Parti vert de la Nouvelle-Galles du Sud en matière d'éducation vise à financer toutes les écoles publiques à hauteur d'au moins 100 % du Schooling Resource Standard, auquel s'ajoutent des majorations liées aux besoins. Elle propose aussi deux années de préscolaire public gratuit et la suppression des frais de scolarité pour les apprenants du TAFE, 100 % des fonds publics de la formation professionnelle (VET) étant consacrés au TAFE.",
+      "src_hash": "2c596618d761"
     },
     "nsw.services.on.1": {
-      "text": "Le site web du parti indique que jusqu'à 3 milliards de dollars sont perdus chaque année à cause de demandes frauduleuses et d'un usage abusif de Medicare. Peter Breadon, de l'Institut Grattan, a déclaré que le chiffre de l'examen de 2023 cité concerne la non-conformité des prestataires, et non la fraude commise par le public.",
-      "src_hash": "1221172c2f1c"
+      "text": "One Nation au niveau fédéral a proposé d'ajouter une photo d'identité aux cartes Medicare, de supprimer la Therapeutic Goods Administration et de transférer ses fonctions essentielles au ministère de la Santé, ainsi que de retirer le pays de l'Organisation mondiale de la santé. Peter Breadon, de la Grattan Institute, et Danielle McMullen, de l'AMA, ont critiqué certaines de ces propositions.",
+      "src_hash": "09e8ea17dc9f"
     },
     "nsw.other.lab.1": {
-      "text": "Le Plan migratoire de la Nouvelle-Galles du Sud fixe des priorités stratégiques pour 2024-2028, notamment utiliser la migration pour répondre aux besoins de compétences dans les domaines de pénurie critique. Il désigne six domaines de compétences critiques : la construction, le net zéro et la transition énergétique, les soins et le soutien, le numérique et la cybersécurité, l'agriculture et l'agroalimentaire, ainsi que la fabrication de pointe.",
-      "src_hash": "8c5f3207e901"
+      "text": "Le Parti travailliste de la Nouvelle-Galles du Sud affirme que l'État construira sa nouvelle flotte de trains sur place plutôt que de l'acheter à la Chine ou à la Corée du Sud. Il indique que cela représentera 780 emplois dans la construction et 550 emplois permanents dans la fabrication, à Teralba ou à Broadmeadow, un site restant à choisir.",
+      "src_hash": "7e3f7ddf67f7"
     },
     "nsw.other.lab.2": {
-      "text": "Le Plan indique qu'il est peu probable que les besoins de ces six domaines puissent être entièrement satisfaits par la formation de la main-d'œuvre nationale et qu'ils peuvent être soutenus par la migration. Il précise que le gouvernement australien est responsable de la mise en œuvre du système d'immigration et que la Nouvelle-Galles du Sud collabore avec lui sur des priorités communes.",
-      "src_hash": "28a495b6a347"
+      "text": "Le Parti travailliste de la Nouvelle-Galles du Sud affirme que son programme de 250 millions de dollars visant à recruter 1 300 apprentis dans les conseils locaux a pourvu tous les postes. Il indique qu'il ajoutera 400 places l'année prochaine.",
+      "src_hash": "8fb4e9e14bd2"
     },
     "nsw.other.lab.3": {
-      "text": "En ce qui concerne les niveaux nationaux de migration, pour lesquels les sources ne donnent aucune politique propre à la Nouvelle-Galles du Sud, le ministre de l'Immigration du gouvernement fédéral travailliste, Tony Burke, affirme vouloir faire baisser la migration nette à long terme de quelque 292 130 à 225 000 par an d'ici 2028. Le paquet comprend également un système de tirage au sort pour le programme Working Holiday Maker et des règles plus strictes pour les visas étudiants.",
-      "src_hash": "ebe36d1b4b4d"
+      "text": "Le Plan de migration de l'État de Nouvelle-Galles du Sud 2024–2028 désigne six domaines de compétences critiques où la migration peut répondre aux besoins de main-d'œuvre : construction, carboneutralité et transition énergétique, soins et accompagnement, numérique et cybersécurité, agriculture et agroalimentaire, et fabrication de pointe. Il indique que le gouvernement australien est responsable de la gestion du système d'immigration.",
+      "src_hash": "24c03ac78a6a"
     },
     "nsw.other.lib.1": {
-      "text": "La Coalition fédérale propose de réduire la migration nette à long terme à 100 000 par an en 2028-2029 et 2029-2030, puis à 130 000 en 2030-2031 et à 160 000 en 2031-2032. Elle propose également de réduire de quelque 650 000 sur quatre ans le stock de titulaires de visas temporaires.",
-      "src_hash": "c8d7d7e28e60"
+      "text": "La Coalition fédérale (les sources ne donnent aucune politique propre à la Nouvelle-Galles du Sud sur ce point) propose de réduire l'immigration nette de résidents non permanents à 100 000 par an pendant les deux premières années, puis à 130 000 et 160 000 au cours des deux années suivantes. Elle propose également de réduire d'environ 650 000 le nombre de titulaires de visas temporaires sur quatre ans, tout en maintenant le programme de compétences permanent plafonné à 185 000 places par an.",
+      "src_hash": "08c592eeea72"
     },
     "nsw.other.lib.2": {
-      "text": "La Coalition fédérale propose de supprimer les visas temporaires pour diplômés (Temporary Graduate Visas), à l'exception des étudiants en doctorat, en santé, en éducation et des étudiants des universités régionales. Elle plafonnerait les nouvelles inscriptions d'étudiants internationaux à 240 000 et maintiendrait le programme qualifié permanent plafonné à 185 000 places par an.",
-      "src_hash": "92db16f05455"
+      "text": "La Coalition fédérale propose de supprimer les visas temporaires pour diplômés, à l'exception des étudiants en doctorat, en santé, en éducation et des étudiants des universités régionales. Elle limiterait aussi à 240 000 le nombre d'inscriptions initiales d'étudiants internationaux et restreindrait la plupart des demandes secondaires.",
+      "src_hash": "619b8eaf7423"
     },
     "nsw.other.lib.3": {
-      "text": "La Coalition fédérale affirme avoir travaillé avec le Parliamentary Budget Office et estime que le paquet aurait un faible impact budgétaire positif d'environ 260 millions de dollars sur quatre ans. Elle affirme que le paquet sera inclus dans les chiffrages publiés avant la prochaine élection.",
-      "src_hash": "6b13ebca07ee"
+      "text": "La Coalition fédérale indique avoir travaillé avec le Parlement et le Bureau du budget parlementaire et estime que son paquet migratoire aurait un faible impact budgétaire positif d'environ 260 millions de dollars sur quatre ans. Elle affirme que les chiffrages complets seront publiés avant la prochaine élection fédérale.",
+      "src_hash": "4b380ce0d75b"
     },
     "nsw.other.grn.1": {
-      "text": "Le plan d'immigration des Verts fédéraux élargirait l'accueil humanitaire à 50 000 places par an et ajouterait un programme de parrainage privé sans plafond. Il mettrait également fin à la détention offshore, en ramenant en Australie les personnes encore détenues en Papouasie-Nouvelle-Guinée ou à Nauru, avec la possibilité d'une installation permanente.",
-      "src_hash": "a57b654a0dae"
-    },
-    "nsw.other.grn.2": {
-      "text": "Les Verts fédéraux ne proposent pas de réduire le nombre total de migrants et affirment que l'Australie « profite de l'immigration ». En matière de logement, ils rejettent tout lien avec la migration et mettent en avant la protection des locataires, le développement de logements publics et abordables, et la taxation des investisseurs immobiliers aisés.",
-      "src_hash": "b3e0a037d998"
+      "text": "Le plan des Verts fédéraux en matière d'immigration, qui ne comporte aucune position propre à la Nouvelle-Galles du Sud dans ces sources, augmenterait les admissions humanitaires à 50 000 places par an et ajouterait un nouveau programme de parrainage privé sans plafond. Il introduirait également une limite de 7 jours de détention en centre de rétention pour immigration.",
+      "src_hash": "7e34ecda485d"
     },
     "nsw.other.on.1": {
-      "text": "Le parti One Nation fédéral propose de réduire la migration de 750 000 places sur trois ans, rendant le solde migratoire net négatif sur cette période. Ensuite, il maintiendrait un plafond de solde migratoire net de 130 000 par an.",
-      "src_hash": "56b4f767de16"
+      "text": "Le plan fédéral de One Nation réduirait l'immigration de 750 000 places sur trois ans, avec un solde migratoire net négatif sur cette période. Ensuite, il fixerait un plafond de migration nette de 130 000 personnes par an.",
+      "src_hash": "cd7b820a1df7"
     },
     "nsw.other.on.2": {
-      "text": "Le parti One Nation fédéral propose de réduire les places d'études internationales de 590 000 à 350 000 et la population détentrice d'un visa de diplômé temporaire de 270 000 à 40 000. Il ramènerait à zéro les visas pour les familles d'étudiants internationaux et de migrants qualifiés, interdirait à vie les dépassements de visa, et maintiendrait les programmes PALM et de vacances-travail.",
-      "src_hash": "6e8e46f71446"
+      "text": "Dans le cadre du plan fédéral de One Nation, les visas étudiants seraient plafonnés à un peu plus de 100 000 par an. Les visas accordés aux familles de travailleurs qualifiés seraient réduits à zéro, et les familles d'étudiants internationaux se verraient également refuser un visa, à l'exception de celles des chercheurs de troisième cycle. Les personnes ayant dépassé la durée de leur visa auraient trois mois pour quitter le pays, faute de quoi elles encourraient une interdiction à vie.",
+      "src_hash": "5d119a66e75f"
+    },
+    "nsw.other.on.3": {
+      "text": "Le plan fédéral de One Nation maintiendrait les dispositifs des programmes de travail saisonnier, y compris les vacanciers-travailleurs et le programme PALM. Il suspendrait également l'immigration en provenance des pays que le ministère australien des Affaires étrangères et du Commerce classe « ne pas voyager » en raison du terrorisme ou d'autres risques sécuritaires extrêmes.",
+      "src_hash": "a1b4e89c31ef"
     },
     "nsw.polls.1": {
       "text": "Labor détient 46 des 93 sièges, un de moins que la majorité.",

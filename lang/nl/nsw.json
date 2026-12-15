@@ -63,56 +63,68 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "De NSW-begroting 2026–27 voorziet in 480,0 miljoen dollar aan renteloze leningen en 77,1 miljoen dollar aan kortingen onder het programma Home Energy Saver. Daarnaast voorziet ze in 2,5 miljard dollar aan voortgezette financiering via de Transmission Acceleration Facility, waaronder 224,8 miljoen dollar voor nieuwe transmissie-infrastructuur, ter ondersteuning van 2,5 gigawatt netwerkcapaciteit tegen 2029.",
-      "src_hash": "cbccf338334e"
+      "text": "De Minns Labor-regering heeft het wetsvoorstel Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026 ingediend. Dit zou de minister van Energie in staat stellen de projecten met de hoogste prioriteit voor hernieuwbare energie aan te wijzen, zodat de goedkeuring gestroomlijnd kan verlopen. De regering stelt dat de wet de vereisten voor milieu- en gemeenschapsbeoordelingen niet zou schrappen.",
+      "src_hash": "3d4659f269f3"
+    },
+    "nsw.energy.lab.2": {
+      "text": "De begroting van NSW voor 2026-27 bevat $480,0 miljoen aan renteloze leningen en $77,1 miljoen aan kortingen onder het programma Home Energy Saver. Ook bevat zij voortgezette financiering van $2,5 miljard voor de Transmission Acceleration Facility, die 2,5 gigawatt netwerkcapaciteit tegen 2029 ondersteunt.",
+      "src_hash": "9691a16a8799"
+    },
+    "nsw.energy.lab.3": {
+      "text": "De begroting stelt $225,0 miljoen beschikbaar voor koolstofarme industriële producten. Ze bevat ook een voorziening waarmee NSW kan bijdragen aan het in bedrijf houden van de aluminiumsmelterij Tomago, terwijl de Australische regering haar onderhandelingen met de smelterij afrondt.",
+      "src_hash": "39ea2e19fb24"
     },
     "nsw.energy.lib.1": {
-      "text": "Een voorgesteld beleid van de NSW-oppositie zou de New England Renewable Energy Zone drastisch inperken. De zone is een van vijf aangewezen zones in NSW en is bedoeld om tot acht gigawatt te ondersteunen.",
-      "src_hash": "6de83fe3c35c"
+      "text": "Een voorgesteld beleid van de oppositie in NSW zou de New England Renewable Energy Zone inperken. Het is een van de vijf aangewezen zones voor wind- en zonne-energie in NSW en is ontworpen om tot acht gigawatt te ondersteunen.",
+      "src_hash": "2e31efc56e2d"
     },
     "nsw.energy.lib.2": {
-      "text": "De federale Coalitie zegt dat zij vier offshore windzones zou intrekken, waaronder Hunter en Illawarra, en de Climate Change Act 2022 zou intrekken. Ook zou zij het veiligheidsmechanisme schrappen, de New Vehicle Efficiency Standard intrekken en alle wettelijke verboden op kernenergie opheffen.",
-      "src_hash": "4adfbceb076d"
+      "text": "De federale Coalitie stelt dat een Taylor Coalitieregering de verplichtingen rond netto-nul zou schrappen, het verbod op kernenergie zou opheffen en vier offshore windzones zou annuleren. Zij zegt dat zij binnen 30 dagen na haar verkiezing wetgeving over deze doelen zou indienen.",
+      "src_hash": "a8cd1387b0d1"
     },
     "nsw.energy.lib.3": {
-      "text": "De federale Coalitie zegt dat zij met eigenaren van kolencentrales zou samenwerken om die productie zo lang en zo intensief mogelijk draaiende te houden. Ook zegt zij kolen, gas, waterkracht, kernenergie, batterijen en hernieuwbare energie „op de juiste plaatsen” te willen steunen, en binnen 30 dagen na haar verkiezing wetgeving te willen indienen.",
-      "src_hash": "fb1167acbd56"
+      "text": "De federale Coalitie zegt dat zij de kritieke brandstofreserves zou verdubbelen tot 60 dagen en meer dan 1 miljard liter nieuwe opslagcapaciteit zou steunen via een Australische Brandstofzekerheidsfaciliteit van 800 miljoen Australische dollar. Ook stelt zij een Brandstofprijsschild voor dat de brandstofaccijns halveert wanneer de wereldolieprijs twee weken lang boven US$100 per vat blijft.",
+      "src_hash": "0cef158178bd"
     },
     "nsw.energy.grn.1": {
-      "text": "De Greens NSW stellen verplichte minimumnormen voor energie-efficiëntie voor huurwoningen voor, waaronder sociale huurwoningen en woningen van woningcorporaties. Ook stellen zij een broeikasgasdrempel voor: projecten met energiegerelateerde emissies boven 10.000 ton CO2e per jaar moeten efficiëntiemaatregelen treffen met een terugverdientijd van vier jaar of minder.",
-      "src_hash": "8271f9863306"
+      "text": "De Greens NSW stellen dat het verbranden van fossiele brandstoffen of hout uit oude bossen snel moet worden uitgefaseerd. Zij steunen ook het afschaffen van directe en indirecte subsidies voor fossiele brandstoffen en het vervangen van de huidige energiemarkt door een markt die energie verkoopt tegen eerlijke prijzen.",
+      "src_hash": "d7fe395d13ca"
+    },
+    "nsw.energy.grn.2": {
+      "text": "De Greens NSW steunen verplichte minimumnormen voor energiezuinigheid in huurwoningen, inclusief publieke en gemeenschappelijke huisvesting. Zij steunen ook financiële hulp voor huishoudens met een laag inkomen om verbeteringen aan energiezuinigheid te betalen.",
+      "src_hash": "5cd730200591"
     },
     "nsw.energy.on.1": {
-      "text": "NSW One Nation-leider Mike Newman zegt dat hij verboden op uraniumwinning zou terugdraaien en dat kolen en kernenergie deel moeten uitmaken van de energiemix van de staat in de toekomst. Hij noemde het plan om de kolencentrale Eraring te sluiten „economische zelfmoord”.",
-      "src_hash": "50733b5bea5a"
+      "text": "De leider van One Nation in NSW, Mike Newman, zegt dat hij de verboden op uitwinning van uranium zou terugdraaien en zou investeren in kolen- en kerncentrales. Hij noemt het plan om de kolencentrale Eraring te sluiten \"economische zelfmoord\" en zegt dat hij er niet tegen zou zijn om in de Hunter een kerncentrale en een afvalopslag te huisvesten, onder voorbehoud van openbare raadpleging.",
+      "src_hash": "7e3fdf6fb96a"
     },
     "nsw.energy.on.2": {
-      "text": "Newman zegt dat hij er graag een kerncentrale en een kernafvalberging in de Hunter zou willen huisvesten, mits er openbare consultatie plaatsvindt. De partij heeft ook beloofd de hernieuwbare-energiezones van de staat op te geven.",
-      "src_hash": "84104d89dad4"
+      "text": "De partij heeft beloofd de hernieuwbare energiezones (REZ's) van de staat af te schaffen. Een ander rapport meldt dat zij heeft beloofd hernieuwbare energie te stoppen en de REZ's te schrappen ten gunste van kolen-, gas- en kernenergieopties.",
+      "src_hash": "f0dfc8df7329"
     },
     "nsw.housing.lab.1": {
-      "text": "De begroting van NSW 2026-27 investeert in een faciliteit voor Modern Methods of Construction voor geprefabriceerde en modulaire woningbouw, met een tweefasige aanbesteding die de komende weken van start gaat. Daarnaast wordt 32,3 miljoen dollar over vier jaar uitgetrokken om het systeem voor bouwvergunningen te moderniseren, waaronder 1,6 miljoen dollar voor een regelgevingskader en een nationaal certificeringssysteem voor deze methoden.",
-      "src_hash": "58ac09520f79"
+      "text": "De begroting van NSW voor 2026-27 omvat 32,3 miljoen dollar over vier jaar om het systeem voor bouwvergunningen te moderniseren, het te integreren in het NSW Planning Portal en AI-hulpmiddelen voor de verwerking van vergunningen uit te proberen. Ook wordt de Pre-Sale Finance Guarantee uitgebreid, met extra 80,0 miljoen dollar om projecten van woningcorporaties te garanderen.",
+      "src_hash": "b1e5735ba66f"
     },
     "nsw.housing.lab.2": {
-      "text": "De begroting bevat een recordinvestering van 6,6 miljard dollar in 8.400 nieuwe sociale huurwoningen, een extra 80,0 miljoen dollar voor de Pre-Sale Finance Guarantee, en 5,2 miljard dollar voor vier waterinfrastructuurprojecten om woningbouw in West-Sydney mogelijk te maken. Ook is 39,0 miljoen dollar opgenomen voor het Temporary Accommodation-programma voor mensen die dakloos zijn of het risico lopen dakloos te worden.",
-      "src_hash": "3b16d45ca96f"
+      "text": "De regering organiseert een tweefasige aanbesteding voor een Modern Methods of Construction Innovation Facility voor geprefabriceerde en modulaire woningbouw. Op 29 juni opent zij een subsidiepakket van 4 miljoen dollar voor de lokale MMC-sector, met subsidies van 20.000 tot 150.000 dollar en maximaal 250.000 dollar.",
+      "src_hash": "69568703ae02"
     },
     "nsw.housing.lab.3": {
-      "text": "Vanaf 1 juli 2026 wordt de buitenlandse kopersheffing van 9% opgeheven voor investeringen in build-to-rent- en seniorenwoningen van meer dan 50 woningen. De Minns Labor Government stelt dat het aantal woningbouwvergunningen dit jaar met 13,5 procent is gestegen en dat planningsvergunningen 30 procent sneller worden verleend.",
-      "src_hash": "0bdd43cbd5b2"
+      "text": "De Minns-Labor-regering zegt dat het aantal goedkeuringen voor woningbouw dit jaar met 13,5 procent is gestegen en dat vergunningen voor ruimtelijke ordening 30 procent sneller worden verleend. Ze verwijst naar een investering van 6,6 miljard dollar in 8.400 nieuwe sociale huurwoningen en naar meer dan 79.300 woningen die in aanbouw zijn.",
+      "src_hash": "d647935d21bb"
     },
     "nsw.housing.lib.1": {
-      "text": "Liberal-leider Kellie Sloane zegt dat een Coalition-regering gemeenten de mogelijkheid zou geven Labors hervormingen voor laag- en middelhoogbouw af te schaffen. Deze hervormingen maken gebouwen tot zes verdiepingen mogelijk binnen 800 meter van 171 stadscentra en vervoersknooppunten, en naar verwachting leveren ze over vijf jaar 112.000 woningen op.",
-      "src_hash": "fb188a6b9893"
+      "text": "Liberale leider Kellie Sloane zegt dat een coalitieregering gemeenten de bevoegdheid zou geven om de laag- en middelhoge woningbouwhervormingen van Labor te schrappen. Die hervormingen maken duplexwoningen, rijtjeshuizen, stadswoningen en appartementen tot zes verdiepingen mogelijk binnen 800 meter van 171 stadscentra en vervoersknooppunten.",
+      "src_hash": "237db05dd631"
     },
     "nsw.housing.lib.2": {
-      "text": "Volgens het beleid van de NSW-coalitie blijven de woningdoelstellingen gelijk. Gemeenten zouden hun eigen masterplannen mogen opstellen als ze kunnen aantonen dat ze hetzelfde aantal woningen zouden opleveren, en de bestaande regels zouden gelden als er geen alternatief plan wordt goedgekeurd.",
-      "src_hash": "c90fb501237b"
+      "text": "Onder het beleid zouden de woningbouwdoelstellingen gelijk blijven. Gemeenten zouden hun eigen masterplannen mogen opstellen als ze kunnen aantonen dat ze hetzelfde aantal woningen zouden realiseren als de laag- en middelhoge hervormingen, en als geen alternatief plan wordt goedgekeurd, zouden de bestaande regels gelden.",
+      "src_hash": "8447ded6bf17"
     },
     "nsw.housing.lib.3": {
-      "text": "Het woningaanbodpakket van de federale coalitie omvat een Housing Infrastructure Fund van 5 miljard dollar, waarmee volgens de coalitie tot 400.000 woningen mogelijk worden gemaakt. Ook stelt het voor de National Construction Code te schrappen, wat volgens de coalitie de kosten van de bouw van een nieuwe woning met tot 70.000 dollar zou verlagen.",
-      "src_hash": "d5bc1edbf9d3"
+      "text": "De federale coalitie (geen beleid van NSW) stelt een Housing Infrastructure Fund van 5 miljard dollar voor om tot 400.000 woningen mogelijk te maken. Ook stelt ze voor de National Construction Code te versoepelen om de kosten van de bouw van een nieuwe woning met tot 70.000 dollar te verlagen.",
+      "src_hash": "bffaa5327af7"
     },
     "nsw.housing.grn.1": {
       "text": "Het huurplan van de Groenen voor de verkiezingen van 2027 stelt een huurbevriezing van 12 maanden voor, waarbij verhuurders verplicht worden om verhogingen die sinds 30 juni 2026 zijn doorberekend terug te betalen. Daarna zouden huurverhogingen worden beperkt tot 2% per jaar, gekoppeld aan de woning, en zouden huurcontracten voor vaste duur van 2 jaar de standaard worden.",
@@ -127,16 +139,16 @@
       "src_hash": "4fda74c53f27"
     },
     "nsw.transport.lab.1": {
-      "text": "Het Transport Affordability Package van de NSW-regering loopt 12 maanden. Het omvat 100 dollar korting op de autoregistratie, een tolplafond dat wordt verlaagd naar 50 dollar per week en Opal-tarieven die worden bevroren op de prijzen van 2025. Daarnaast gaat 2,6 miljoen dollar naar de verbetering van FuelCheck en het afdwingen van nauwkeurige rapportage van brandstofprijzen.",
-      "src_hash": "721c7f437c60"
+      "text": "Het Transport Affordability Package van de NSW-regering omvat voor de komende 12 maanden een korting van $100 op de autoregistratie, een verlaging van de tolplafond naar $50 per week en het bevriezen van Opal-tarieven op de prijzen van 2025. Daarnaast wordt $2,6 miljoen uitgetrokken om FuelCheck te verbeteren en te handhaven dat brandstofprijzen correct worden gerapporteerd.",
+      "src_hash": "7aab809434f1"
     },
     "nsw.transport.lab.2": {
-      "text": "De begroting voorziet in 2,4 miljard dollar aan nieuwe investeringen in fase 2 van de Parramatta Light Rail. Ook is er 6,5 miljard dollar over 10 jaar voor het New Electric Bus-programma, dat nieuwe elektrische bussen en elektrische busdepots omvat.",
-      "src_hash": "4263865ebbf7"
+      "text": "De begroting van NSW 2026–27 bevat $2,4 miljard aan nieuwe investeringen voor fase 2 van de Parramatta Light Rail. Ook is er $6,5 miljard over 10 jaar opgenomen voor het New Electric Bus-programma, dat nieuwe elektrische bussen en elektrische busdepots omvat.",
+      "src_hash": "5c37ba91b3ba"
     },
     "nsw.transport.lab.3": {
-      "text": "Het budget omvat 2,1 miljard dollar per jaar voor onderhoud van zware spoorlijnen, wat het als een recordbedrag omschrijft. Het omvat ook 121,6 miljoen dollar om het Rail Operations Centre uit te breiden en snelle incidentresponsteams op te zetten voor het Sydney Trains-netwerk.",
-      "src_hash": "cc062cadf48d"
+      "text": "De begroting vermeldt jaarlijks $2,1 miljard aan investeringen in onderhoud van het zware spoor, omschreven als een record, en $121,6 miljoen om de incidentrespons op het Sydney Trains-netwerk te versterken. Voor wegen is er extra $212,5 miljoen voor verkeersveiligheid en $400,0 miljoen, in samenwerking met de Australische regering, voor verbeteringen aan Windsor Road bij Rouse Hill.",
+      "src_hash": "aa534d59ed2c"
     },
     "nsw.transport.lib.1": {
       "text": "Speakman zei dat de Coalition \"ruim voor de volgende verkiezingen\" aankondigingen zou doen. Hij zei niet hoe de projecten gefinancierd zouden worden en zei dat de partij \"een hele reeks\" opties zou onderzoeken.",
@@ -147,32 +159,32 @@
       "src_hash": "6306dc37fad8"
     },
     "nsw.transport.grn.1": {
-      "text": "De beleidsdoelen van de Groenen omvatten het stopzetten van de aanleg van stadssnelwegen en het herbestemmen van die financiering naar actief en openbaar vervoer. Ze streven er ook naar om de Public Private Partnership-constructies voor vervoersprojecten geleidelijk uit te faseren.",
-      "src_hash": "c87248cbe933"
+      "text": "De Greens NSW zeggen te willen werken aan het beëindigen van de aanleg van stadssnelwegen en de financiering daarvan te herbestemmen voor actief en openbaar vervoer. Ook willen zij Public Private Partnerships voor vervoersprojecten geleidelijk afschaffen en een programma starten om stopgezette regionale spoordiensten te herstellen.",
+      "src_hash": "33a86a79a4de"
     },
     "nsw.transport.on.1": {
       "text": "Geen vervoersbeleid gevonden.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "Het budget omvat een verhoging van de gezondheidsfinanciering met 10,3 miljard dollar en 9,2 miljard dollar over vier jaar voor nieuwe en gerenoveerde scholen. Het omvat ook een infrastructuurprogramma van 116,7 miljard dollar, waarvan de regering zegt dat het groter is dan elk eerder programma van een NSW-regering.",
-      "src_hash": "e3d66313ad32"
+      "text": "De begroting omvat een verhoging van de gezondheidsfinanciering met 10,3 miljard dollar, 9,2 miljard dollar voor scholen en een verhoging van de financiering voor diensten in de frontlinie tegen huiselijk geweld en gezinsgeweld met 50%. Ze vermeldt ook 3,0 miljard dollar voor regionale ziekenhuizen en gezondheidsvoorzieningen en 4,1 miljard dollar voor scholen in West-Sydney.",
+      "src_hash": "dfd7db9533d8"
     },
     "nsw.budget.lab.2": {
-      "text": "Een pakket voor betaalbaar vervoer voor 12 maanden bedraagt in totaal 561,4 miljoen dollar. Het omvat een verlaging van het tolplafond van 60 naar 50 dollar per week, van kracht vanaf 6 juli 2026, en een korting van 100 dollar op de registratie van particuliere voertuigen (80 dollar voor motorfietsen).",
-      "src_hash": "ffd2489e48bf"
+      "text": "Maatregelen tegen de kosten van levensonderhoud omvatten een transportbetaalbaarheidspakket van 12 maanden ter waarde van 561,4 miljoen dollar, met een korting van 100 dollar op de registratie van privévoertuigen (80 dollar voor motorfietsen), een wekelijks tolplafond van 50 dollar en een bevriezing van de Opal-tarieven op de prijzen van 2025. De begroting laat de loonbelasting ongewijzigd op een tarief van 5,45 procent en een belastingvrije drempel van 1,2 miljoen dollar.",
+      "src_hash": "bdff9c09c591"
     },
     "nsw.budget.lib.1": {
-      "text": "In haar begrotingsreactie stelde de Coalitie voor de drempel voor de loonbelasting te verhogen van 1,2 miljoen dollar naar 1,5 miljoen dollar, gekoppeld aan de consumentenprijsindex. Ook stelde zij voor het tarief te verlagen van 5,45% naar 4,75% voor bedrijven met een loonsom van minder dan 10 miljoen dollar.",
-      "src_hash": "3f1bc99e18b2"
+      "text": "In haar begrotingsreactie stelt de Coalitie voor de drempel voor loonbelasting te verhogen van 1,2 miljoen naar 1,5 miljoen dollar, geïndexeerd aan de consumentenprijsindex. Ook stelt ze voor het tarief te verlagen van 5,45% naar 4,75% voor bedrijven met een loonsom onder 10 miljoen dollar.",
+      "src_hash": "edf05d3b4608"
     },
     "nsw.budget.lib.2": {
-      "text": "Onder het voorstel zou een bedrijf met 2 miljoen dollar aan jaarlijkse lonen 23.750 dollar aan loonbelasting betalen in plaats van 43.600 dollar. De Liberals beweren dat de wijzigingen ongeveer 4000 bedrijven uit het loonbelastingstelsel zouden halen.",
-      "src_hash": "0101b3a9d074"
+      "text": "De Liberals zeggen dat de wijzigingen ongeveer 4.000 bedrijven uit het loonbelastingstelsel zouden halen. Volgens het voorbeeld in het artikel zou een bedrijf met 2 miljoen dollar aan lonen 23.750 dollar betalen in plaats van 43.600 dollar.",
+      "src_hash": "e6d76f8c5fa8"
     },
     "nsw.budget.lib.3": {
-      "text": "De Coalitie zegt dat zij manieren zal vinden om de verloren inkomsten te compenseren, maar had op het moment van de aankondiging van het beleid nog geen details gegeven. De begrotingsstukken van de staat rekenen op 943 miljoen dollar meer aan loonbelasting over de komende vier jaar.",
-      "src_hash": "f4eb91f5c55a"
+      "text": "De Coalitie zegt dat zij manieren zal vinden om de gederfde inkomsten te compenseren, maar de bron meldt dat er geen details zijn verstrekt. De begrotingsdocumenten verwachten over de komende vier jaar 943 miljoen dollar meer aan loonbelasting.",
+      "src_hash": "f85ef45c569e"
     },
     "nsw.budget.grn.1": {
       "text": "Het loonplafond in de publieke sector afschaffen.",
@@ -195,76 +207,80 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "De begroting 2026–27 van de regering van New South Wales omvat een stijging van de gezondheidsfinanciering met 10,3 miljard dollar, 9,2 miljard dollar voor scholen en een stijging van 50% van de financiering voor de eerstelijnsdiensten voor huiselijk en gezinsgeweld.",
-      "src_hash": "de8c3d93ec7d"
+      "text": "De begroting 2026–27 van de regering van New South Wales omvat een Infrastructuurverklaring over het infrastructuurinvesteringsprogramma voor de komende vier jaar. Ze bevat ook een Prestatie- en welzijnsverklaring die verslag doet van de prestaties van overheidsdiensten.",
+      "src_hash": "6913768dd4f9"
     },
     "nsw.services.lab.2": {
-      "text": "De begroting omvat 3,0 miljard dollar voor regionale ziekenhuizen en gezondheidsvoorzieningen, 2,3 miljard dollar voor nieuwe en gerenoveerde regionale scholen, en 910,9 miljoen dollar om wegen te herstellen die door natuurrampen beschadigd zijn. Voor West-Sydney omvat zij 4,1 miljard dollar voor scholen, 3,8 miljard dollar voor ziekenhuizen en 3,5 miljard dollar voor vervoersinfrastructuur en wegen.",
-      "src_hash": "aada4e3f2e99"
-    },
-    "nsw.services.lab.3": {
-      "text": "De Minns Labor-regering zegt in oktober wetgeving voor Workplace Protection Orders in te voeren, aanvankelijk voor kleinhandelswerkplekken. Overtreding van een bevel kan leiden tot maximaal twee jaar gevangenisstraf, een boete van 5.500 dollar of beide, en de wetten zouden na drie jaar worden geëvalueerd.",
-      "src_hash": "7b1b7f655e52"
+      "text": "De regering-Minns van Labor zegt in oktober wetgeving te zullen introduceren voor Workplace Protection Orders (beschermingsbevelen op de werkplek), die rechtbanken kunnen opleggen om te voorkomen dat mensen werknemers achtervolgen, intimideren of aanvallen. De bevelen zouden aanvankelijk gelden voor werkplekken in de detailhandel, en overtreding ervan zou leiden tot maximaal twee jaar gevangenisstraf, een boete van 5.500 dollar of beide.",
+      "src_hash": "8e53f7bef0f8"
     },
     "nsw.services.lib.1": {
-      "text": "NSW-oppositieleider Kellie Sloane zegt dat een regering van de Coalitie na de verkiezingen van maart wetgeving zou invoeren ter bescherming van politieagenten die betrokken zijn bij achtervolgingen die doden of gewonden veroorzaken. Bescherming zou alleen gelden als agenten eerlijk, wettig en zonder nalatigheid hebben gehandeld, waarbij eventuele civielrechtelijke aansprakelijkheid naar de staat zou worden overgedragen.",
-      "src_hash": "73ad201c5b4d"
+      "text": "Liberal-leider Kellie Sloane zegt dat een regering van de Coalitie na de verkiezingen van maart wetgeving zal aannemen om agenten bij achtervolgingen bredere bescherming te bieden tegen strafrechtelijke en civielrechtelijke aansprakelijkheid. Dit zou gelden voor agenten die te goeder trouw, rechtmatig en zonder nalatigheid handelden, en eventuele civielrechtelijke aansprakelijkheid zou overgaan op de staat, zodat gewonde partijen nog steeds schadevergoeding kunnen eisen.",
+      "src_hash": "9b74ff1877ee"
     },
     "nsw.services.lib.2": {
-      "text": "Het schoolplan van de federale Coalitie (in de bronnen verschijnt geen NSW-specifiek schoolbeleid) stelt voor om een eenjarige lerarenaccreditatie opnieuw in te voeren, verklaringen van gedragsverwachtingen voor leerlingen, en een route van veteraan naar leraar. Er wordt gesteld dat bestaande financieringsafspraken met de staten en territoria zouden worden gerespecteerd.",
-      "src_hash": "e84f5ebbb669"
+      "text": "Sloane zegt dat de bescherming zich zou kunnen uitstrekken tot \"alle taken\" buiten achtervolgingen, inclusief het gebruik van taser, en dat de details nog moeten worden uitgewerkt. De NSW-minister van Politie zei dat meer details nodig zijn en dat de politie nu al volledige bescherming tegen civiele aansprakelijkheid heeft.",
+      "src_hash": "5a0e0ffea998"
+    },
+    "nsw.services.lib.3": {
+      "text": "Over scholen geven de bronnen geen beleid van de NSW-Coalitie, maar de federale Coalitie zegt de crosscurriculaire prioriteiten voor Indigenous geschiedenis en cultuur, Aziëbetrokkenheid en duurzaamheid te willen schrappen. Ook zegt zij een terugkeer naar eenjarige lerarenaccreditatie te willen steunen en bestaande financieringsafspraken met de staten en territoria te willen respecteren.",
+      "src_hash": "2ad5d1cef387"
     },
     "nsw.services.grn.1": {
-      "text": "Het beleid van de Greens NSW stelt dat eerstelijnszorg beschikbaar moet zijn zonder eigen bijdrage, en dat tandheelkundige en geestelijke gezondheidszorg beschikbaar moeten zijn zonder eigen bijdrage. Er staat ook in dat het particuliere zorgstelsel geen overheidssubsidies mag ontvangen en dat subsidies moeten worden omgeleid van particuliere zorgverzekeringen naar het openbare zorgstelsel.",
-      "src_hash": "a4daad2d15e0"
+      "text": "Het gezondheidsbeleid van de Greens NSW streeft naar door de overheid gefinancierde klinieken die primaire, specialistische en aanverwante gezondheidszorg bieden zonder eigen bijdragen. Ook zegt de partij dat tandheelkundige zorg en geestelijke gezondheidszorg beschikbaar moeten zijn zonder eigen bijdrage.",
+      "src_hash": "753682521133"
     },
     "nsw.services.grn.2": {
-      "text": "De Greens NSW zeggen dat zij alle openbare scholen zullen financieren tot minstens 100% van de Schooling Resource Standard (plus toeslagen op basis van behoeften). Ook zeggen zij dat zij twee jaar gratis openbaar voorschools onderwijs voor alle kinderen zullen aanbieden en alle collegegelden en heffingen voor TAFE-leerlingen zullen afschaffen.",
-      "src_hash": "3947f6f7b29c"
+      "text": "De Greens NSW willen de eigen bijdragen voor voorgeschreven geneesmiddelen op de lijst van de Pharmaceutical Benefits Scheme afschaffen. Ook willen zij overheidssubsidies voor particuliere zorgverzekeringen omleiden naar het openbare gezondheidsstelsel.",
+      "src_hash": "66f9d159ed3b"
+    },
+    "nsw.services.grn.3": {
+      "text": "De onderwijsbeleid van The Greens NSW heeft als doel alle openbare scholen te financieren tot minstens 100% van de Schooling Resource Standard plus behoeftegerichte toeslagen. Ook stelt het voor twee jaar gratis openbaar kleuteronderwijs in te voeren en de collegegelden voor TAFE-leerlingen af te schaffen, waarbij 100% van de openbare VET-financiering naar TAFE gaat.",
+      "src_hash": "2c596618d761"
     },
     "nsw.services.on.1": {
-      "text": "Op de website van de partij staat dat jaarlijks tot 3 miljard dollar verloren gaat aan frauduleuze claims en misbruik van Medicare. Peter Breadon van het Grattan Institute zei dat het genoemde cijfer uit de beoordeling van 2023 betrekking heeft op niet-naleving door zorgaanbieders, niet op fraude door het publiek.",
-      "src_hash": "1221172c2f1c"
+      "text": "Federal One Nation heeft voorgesteld om fotolegitimatie aan Medicare-kaarten toe te voegen, de Therapeutic Goods Administration af te schaffen en de essentiële taken ervan onder het ministerie van Volksgezondheid te brengen, en om zich terug te trekken uit de Wereldgezondheidsorganisatie. Peter Breadon van het Grattan Institute en Danielle McMullen van de AMA hebben enkele van deze voorstellen bekritiseerd.",
+      "src_hash": "09e8ea17dc9f"
     },
     "nsw.other.lab.1": {
-      "text": "Het NSW State Migration Plan stelt strategische prioriteiten voor 2024–28, waaronder het gebruik van migratie om in gebieden met een kritiek tekort aan vaardigheden in de behoefte te voorzien. Het noemt zes Critical Skills Areas: bouw, netto nul en energietransitie, zorg en ondersteuning, digitaal en cyber, landbouw en agrifood, en geavanceerde productie.",
-      "src_hash": "8c5f3207e901"
+      "text": "NSW Labor zegt dat New South Wales de nieuwe treinvloot lokaal zal bouwen in plaats van die uit China of Zuid-Korea te kopen. Volgens de partij betekent dit 780 bouwbanen en 550 structurele productiebanen, in Teralba of Broadmeadow, waarbij nog één locatie moet worden gekozen.",
+      "src_hash": "7e3f7ddf67f7"
     },
     "nsw.other.lab.2": {
-      "text": "Het Plan stelt dat in de behoeften van die zes gebieden waarschijnlijk niet volledig kan worden voorzien via binnenlandse opleiding, en dat migratie kan helpen. Er staat dat de Australische regering verantwoordelijk is voor de uitvoering van het immigratiesysteem en dat NSW met haar samenwerkt aan gedeelde prioriteiten.",
-      "src_hash": "28a495b6a347"
+      "text": "NSW Labor zegt dat zijn programma van $250 miljoen om 1.300 gemeentelijke leerlingen aan te nemen alle plaatsen heeft gevuld. De partij zegt dat er volgend jaar 400 plaatsen bij komen.",
+      "src_hash": "8fb4e9e14bd2"
     },
     "nsw.other.lab.3": {
-      "text": "Wat betreft de nationale migratieniveaus, waar de bronnen geen NSW-specifiek beleid vermelden, zegt de federale minister van Immigratie van de Labor-regering, Tony Burke, dat hij wil dat de netto overzeese migratie tegen 2028 van ongeveer 292.130 naar 225.000 per jaar daalt. Het pakket omvat ook een loterijsysteem voor het Working Holiday Maker-programma en strengere regels voor studentenvisa.",
-      "src_hash": "ebe36d1b4b4d"
+      "text": "Het NSW-migratieplan 2024–28 noemt zes kritieke vakgebieden waarin migratie de personeelsbehoefte kan ondersteunen: bouw, nettonul en energietransitie, zorg en ondersteuning, digitaal en cyber, landbouw en agrifood, en geavanceerde productie. Er wordt gesteld dat de Australische regering verantwoordelijk is voor de uitvoering van het immigratiesysteem.",
+      "src_hash": "24c03ac78a6a"
     },
     "nsw.other.lib.1": {
-      "text": "De federale Coalition stelt voor de netto overzeese migratie terug te brengen tot 100.000 per jaar in 2028-29 en 2029-30, daarna 130.000 in 2030-31 en 160.000 in 2031-32. Ook stelt zij voor het aantal tijdelijke visumhouders met ongeveer 650.000 te verminderen over vier jaar.",
-      "src_hash": "c8d7d7e28e60"
+      "text": "De federale Coalitie (de bronnen geven geen NSW-specifiek beleid op dit punt) stelt voor de netto migratie van overzee terug te brengen naar 100.000 per jaar in de eerste twee jaar, daarna 130.000 en 160.000 in de twee jaar daarop. Ook stelt zij voor het aantal houders van tijdelijke visa met ongeveer 650.000 te verminderen over vier jaar, terwijl het permanente programma voor geschoolde migranten gemaximeerd blijft op 185.000 plaatsen per jaar.",
+      "src_hash": "08c592eeea72"
     },
     "nsw.other.lib.2": {
-      "text": "De federale Coalition stelt voor de Temporary Graduate Visa's af te schaffen, behalve voor studenten van promotie-, gezondheidszorg-, onderwijs- en regionale universitaire opleidingen. Zij zou het aantal nieuwe internationale studenten beperken tot 240.000 en het permanente programma voor geschoolde migratie gemaximeerd houden op 185.000 plaatsen per jaar.",
-      "src_hash": "92db16f05455"
+      "text": "De federale Coalitie stelt voor de Temporary Graduate Visa's af te schaffen, behalve voor studenten die promoveren, en studenten in de gezondheidszorg, het onderwijs en regionale universiteiten. Zij wil ook het aantal nieuwe internationale studenten beperken tot 240.000 en de meeste secundaire aanvragers beperken.",
+      "src_hash": "619b8eaf7423"
     },
     "nsw.other.lib.3": {
-      "text": "De federale Coalition zegt dat zij samenwerkte met het Parliamentary Budget Office en schat dat het pakket over vier jaar een kleine positieve begrotingsimpact heeft van ongeveer $260 miljoen. Zij zegt dat het pakket wordt opgenomen in de kostenramingen die vóór de volgende verkiezingen worden gepubliceerd.",
-      "src_hash": "6b13ebca07ee"
+      "text": "De federale Coalitie zegt samen te hebben gewerkt met het Parlementair Budgetbureau en schat dat haar migratiepakket over vier jaar een klein positief begrotingseffect heeft van ongeveer 260 miljoen dollar. Zij zegt dat volledige kostenramingen worden gepubliceerd vóór de volgende federale verkiezingen.",
+      "src_hash": "4b380ce0d75b"
     },
     "nsw.other.grn.1": {
-      "text": "Het immigratieplan van de federale Groenen zou het humanitaire aanbod uitbreiden naar 50.000 plaatsen per jaar en een onbeperkt particulier sponsorprogramma toevoegen. Ook zou de offshore detentie worden beëindigd, waarbij mensen die nog in Papoea-Nieuw-Guinea of Nauru verblijven naar Australië worden gebracht, met de optie op permanente vestiging.",
-      "src_hash": "a57b654a0dae"
-    },
-    "nsw.other.grn.2": {
-      "text": "De federale Groenen stellen niet voor de totale migratiecijfers te verlagen en stellen dat Australië \"profiteert van immigratie\". Op het gebied van huisvesting wijzen ze een verband met migratie af en wijzen ze op huurdersbescherming, het aanbod van publieke en betaalbare woningen, en het belasten van vermogende vastgoedinvesteerders.",
-      "src_hash": "b3e0a037d998"
+      "text": "Het immigratieplan van de federale Groenen, waarvoor in deze bronnen geen NSW-specifiek standpunt wordt vermeld, zou de humanitaire instroom uitbreiden naar 50.000 plaatsen per jaar en een nieuw particulier sponsorprogramma zonder limiet toevoegen. Ook zou de tijd in immigratiedetentie worden beperkt tot 7 dagen.",
+      "src_hash": "7e34ecda485d"
     },
     "nsw.other.on.1": {
-      "text": "De federale One Nation-partij stelt voor de migratie met 750.000 plaatsen te verminderen over drie jaar, waardoor de netto overzeese migratie in die periode negatief wordt. Daarna zou er een plafond voor netto overzeese migratie van 130.000 per jaar worden gehandhaafd.",
-      "src_hash": "56b4f767de16"
+      "text": "Het federale plan van One Nation zou de immigratie over drie jaar met 750.000 plaatsen verminderen, waarbij de netto migratie vanuit het buitenland in die periode negatief zou zijn. Daarna zou er een plafond voor netto migratie vanuit het buitenland van 130.000 per jaar komen.",
+      "src_hash": "cd7b820a1df7"
     },
     "nsw.other.on.2": {
-      "text": "De federale One Nation-partij stelt voor het aantal internationale studieplaatsen te verlagen van 590.000 naar 350.000 en het aantal tijdelijke afstudeervisa van 270.000 naar 40.000. Ook zouden visa voor gezinsleden van internationale studenten en geschoolde migranten tot nul worden teruggebracht, zouden visumoverschrijders levenslang worden geweerd, en zouden de PALM- en working holiday maker-programma's worden behouden.",
-      "src_hash": "6e8e46f71446"
+      "text": "Onder het federale plan van One Nation zouden studentenvisa worden beperkt tot iets meer dan 100.000 per jaar. Visa voor gezinsleden van geschoolde migranten zouden naar nul worden teruggebracht, en gezinsleden van internationale studenten zouden eveneens worden geweigerd, behalve die van postgraduate-onderzoekers. Visumoverschrijders zouden drie maanden krijgen om te vertrekken, anders volgt een levenslange uitsluiting.",
+      "src_hash": "5d119a66e75f"
+    },
+    "nsw.other.on.3": {
+      "text": "Het federale plan van One Nation zou de regelingen voor seizoenarbeid behouden, waaronder working holiday makers en de PALM-regeling. Ook zou de migratie worden opgeschort vanuit landen die het Department of Foreign Affairs and Trade als \"do not travel\" aanmerkt vanwege terrorisme of andere extreme veiligheidsrisico's.",
+      "src_hash": "a1b4e89c31ef"
     },
     "nsw.polls.1": {
       "text": "Labor heeft 46 van de 93 zetels, één minder dan een meerderheid.",

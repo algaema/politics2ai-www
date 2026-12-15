@@ -63,56 +63,68 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Ua tuʻuina e le Tala Faʻatau a NSW 2026–27 le $480.0 miliona o nama e leai se totogi tupe faʻaopoopo, ma le $77.1 miliona o faʻaitiitiga i lalo o le polokalame Home Energy Saver. Ua tuʻuina foi le $2.5 piliona o tupe faaauau e ala i le Transmission Acceleration Facility, e aofia ai le $224.8 miliona mo fausaga fou o upega eletise, e lagolagoina ai le 2.5 gigawatts o malosiga o upega i le 2029.",
-      "src_hash": "cbccf338334e"
+      "text": "Na tuuina atu e le Malo Leipa a Minns le Pili Teuina o le Tulafono Suiga i Malosi (Faamuamuaina o Malosi Toe Faafouina) 2026, lea e mafai ai e le Minisitaga o Malosi ona faailoa mai galuega malosi toe faafouina e sili ona taua mo le faamaopoopoina o le faatagaga faigofie. Ua fai mai le malo e le aveesea e le tulafono lea ni manaoga o iloiloga o le siosiomaga poo le nuu.",
+      "src_hash": "3d4659f269f3"
+    },
+    "nsw.energy.lab.2": {
+      "text": "O le Tusi Tau Tupe a NSW mo le 2026-27 e aofia ai $480.0 miliona o tupe nofoaga e leai ni totogi ma $77.1 miliona o faitau i lalo o le polokalama Home Energy Saver. E aofia ai foi $2.5 piliona o tupe faaauau mo le Transmission Acceleration Facility, e lagolagoina ai le 2.5 gigawatts o malosiga o le upegatafa e oo atu i le 2029.",
+      "src_hash": "9691a16a8799"
+    },
+    "nsw.energy.lab.3": {
+      "text": "O le tusi tau tupe e tuuina atu ai $225.0 miliona mo oloa industria e faaitiitia ai le carbon. E aofia ai foi se tulaga e fesoasoani ai le NSW e tumau ai le Tomago aluminium smelter e galue ai, a o faaiuina e le Malo o Ausetalia ana feutagaiga ma le smelter.",
+      "src_hash": "39ea2e19fb24"
     },
     "nsw.energy.lib.1": {
-      "text": "O se faamaoniga faafitauli a le itu faafitauli o NSW e faaitiitia tele ai le New England Renewable Energy Zone. O le sone lea e tasi o le lima ua faamaonia i NSW, ma ua faatulagaina e lagolagoina ai e oʻo i le valu gigawatts.",
-      "src_hash": "6de83fe3c35c"
+      "text": "O se faiga faasolosolo a le vaega tetee a NSW e faaitiitia ai le New England Renewable Energy Zone. O se tasi o itu e lima o matagi ma la malosi ua faailoaina i NSW, ma o loo fuafuaina e lagolagoina ai e oo atu i le valu gigawatts.",
+      "src_hash": "2e31efc56e2d"
     },
     "nsw.energy.lib.2": {
-      "text": "Ua fai mai le federal Coalition e faamutaina e ia nofoaga e fa o malosiga matagi i le sami, e aofia ai Hunter ma Illawarra, ma faaleaogaina le Climate Change Act 2022. E aveese foi e ia le safeguard mechanism, faaleaogaina le New Vehicle Efficiency Standard, ma faaleaogaina tulafono uma e taofia ai le malosiga nukelea.",
-      "src_hash": "4adfbceb076d"
+      "text": "Ua fai mai le Coalition a le feterale e faapea o le Malo Taylor Coalition e faaumatia ai tulafono o le net zero, tatalaina ai le faasaina o le malosiaga niukilia ma faaumatia ai faiga e fa o le matagi i le sami. Ua fai mai e tuuina atu e ia se tulafono e faatatau i nei sini i totonu o aso e 30 ina ua filifilia.",
+      "src_hash": "a8cd1387b0d1"
     },
     "nsw.energy.lib.3": {
-      "text": "Ua fai mai le Coalition a le feterale e galulue ma tagata nina o fale gaosi eletise lala ina ia faaauau ona gaosi malosi i lena vaega 'i le umi ma le malosi sili ona mafai'. Ua fai mai foi e lagolagoina le lala, le kasa, le vai, le nukelia, pateri ma malosi e toe faafou 'i nofoaga e sa tatau', ma o le a tuuina atu se tulafono i totonu o aso e 30 pe a filifilia.",
-      "src_hash": "fb1167acbd56"
+      "text": "Ua fai mai le Coalition a le feterale e faadoubleina i le 60 aso oloa pulea o suauu faafuasei, ma lagolagoina le silia ma le 1 piliona lita o teuga fou e ala i le $800 million Australian Fuel Security Facility. Ua fautua foi e le Fuel Price Shield e faaitiitia ai le tatau o suauu i le lua, pe a tumau le tau o suauu o le lalolagi i luga o le US$100 i le pear mo aso e lua vaiaso.",
+      "src_hash": "0cef158178bd"
     },
     "nsw.energy.grn.1": {
-      "text": "Ua fuafua e le Greens NSW ni tulaga maualalo e manaomia mo le faaaogaina o malosi i fale o le faatau, e aofia ai fale a le malo ma fale a le nuu. Ua fuafua foi e se faailoga greenhouse e manaomia ai o galuega e sili atu nei le 10,000 tonnes CO2e i le tausaga mai malosi e tatau ona faaaogaina ni auala faalelei malosi, ma o le toe maua o le tupe e totonu i le 4 tausaga pe laiti atu.",
-      "src_hash": "8271f9863306"
+      "text": "Ua fai mai le Greens NSW e tatau ona faaitiitia vave le tapenaina o suauu fossil poo laau mai vao matua. Ua lagolagoina foi le aveesea o lagolago tupe sili atu ma le tuusaʻo e tuʻuina atu i suauu fossil, ma le suia o le maketi malosiaga i se faiga e faatau ai malosiaga i tau tatau.",
+      "src_hash": "d7fe395d13ca"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Ua lagolagoina e le Greens NSW tulafono e tatau ai ona i ai le tulaga itiiti o malosiaga e tatau ona tausia i fale o nofoaga e nofoia, e aofia ai fale a le malo ma fale a le nuu. Ua lagolagoina foi le fesoasoani tupe mo aiga e laʻititi tupe e faaleleia ai nei faiga.",
+      "src_hash": "5cd730200591"
     },
     "nsw.energy.on.1": {
-      "text": "Ua fai mai le taitai o NSW One Nation, Mike Newman, o le a ia toe liliu ese faasaga i faatapulaaina o le eliina o uranium, ma o le lala ma le nukelia e tatau ona avea ma vaega o le lumanaʻi o malosi a le setete. Na ia taʻua le fuafuaga e tapunia ai le fale gaosi eletise lala o Eraring o le \"fasioti o le tamaoaiga\".",
-      "src_hash": "50733b5bea5a"
+      "text": "Taitai o le pati One Nation i NSW, o Mike Newman, o loo fai mai e toe liliuina ai faasaga i faasaina o le eli uranium ma e faatupuina ai tupe i malamalama eletise e faaaogaina ai koale ma niukilia. Na ia taua ai le fuafuaga e tapunia ai le fale malamalama eletise koale o Eraring o le \"fasiotiga o le tamaoaiga\", ma fai mai e fiafia o ia e talimalo i se fale malamalama eletise niukilia ma se nofoaga teuina oloa faaletonu i le Hunter, e faavae i le faatalanoaga a le nuu.",
+      "src_hash": "7e3fdf6fb96a"
     },
     "nsw.energy.on.2": {
-      "text": "Ua fai mai Newman o le a fiafia o ia e talimalo i se fale gaosi eletise nukelia ma se nofoaga e tuu ai palapala nukelia i Hunter, e faalagolago i le faigaluega a le nuu. Ua folafola foi e le pati e tuua le malosi e toe faafou a le setete.",
-      "src_hash": "84104d89dad4"
+      "text": "Ua folafola e le pati e tuua ai itu malamalama e faafouina (REZs) a le setete. Isi lipoti e fai mai ua folafola e taofia faafouga malamalama ma faaleaogaina REZs ina ia filifilia koale, kesi ma niukilia.",
+      "src_hash": "f0dfc8df7329"
     },
     "nsw.housing.lab.1": {
-      "text": "Ua faaopoopo e le Tohi Tupe 2026-27 a NSW le tupe mo se fale o Metotia Faaonaponei o Fausaga mo fale faapipiiina ma fale faatulagaina muamua, ma o le tauofoga e tatala i vaiaso o le lumana'i. E tuuina atu foi le $32.3 miliona i ni tausaga e fa e faafou ai le faiga o faatagaga o fale, e aofia ai le $1.6 miliona mo se faavae faatonuga ma se faiga faamaonia a le atunuu mo metotia ia.",
-      "src_hash": "58ac09520f79"
+      "text": "O le Tuuga Tupe a NSW 2026-27 e aofia ai $32.3 miliona i le fa tausaga e faafouina ai le faiga o faatagaga fausaga, tuufaatasia i le NSW Planning Portal ma faataitai ai meafaigaluega AI mo le faagasologa o laisene. E faalautele foi le Pre-Sale Finance Guarantee, faaopoopo ai $80.0 miliona e faamautinoa ai galuega a kamupani o fale a le nuu.",
+      "src_hash": "b1e5735ba66f"
     },
     "nsw.housing.lab.2": {
-      "text": "E aofia i le Tohi Tupe le faaopoopoina sili ona maualuga o le $6.6 piliona mo fale fesoasoani a le nuu e 8,400, se $80.0 miliona faaopoopo mo le Faamautinoga o Tupe Muamua o Faatauga, ma le $5.2 piliona mo faapotopotoga e fa o vai e tatala ai fale i Sydney i Sisifo. E aofia foi le $39.0 miliona mo le polokalame o Nofoaga Le Tumau mo tagata o loo lagona le leai o se fale-nofo pe o loo i ai le lamatiaga.",
-      "src_hash": "3b16d45ca96f"
+      "text": "E faia e le Malo se tauvaga e lua vaega mo se Nofoaga Faafouga o Metotia Fausaga Faaonapo mo fale faia muamua ma fale faia i vaega. I le aso 29 o Iuni e tatala ai se polokalama tupe fesoasoani $4 miliona mo le vaega MMC a le itumalo, ma fesoasoani mai $20,000 i le $150,000 ma e oo i le $250,000.",
+      "src_hash": "69568703ae02"
     },
     "nsw.housing.lab.3": {
-      "text": "Mai le aso 1 Iulai 2026, o le totogi faaopoopo 9% mo tagata gaosi fanua mai fafo e faamutaina mo tupe-tuu mo fale faatau-mo-faafaigaluega ma fale mo tagata matua e sili atu i le 50 fale. Ua fai mai le Malo Lipiela a Minns e ua faaopoopo le 13.5 pasene o faatagaga o fale i lenei tausaga, ma e vave le 30 pasene o faatagaga o fuafuaga.",
-      "src_hash": "0bdd43cbd5b2"
+      "text": "Ua fai mai e le Malo Lēbā a Minns e ua siitia le 13.5 pasene le faatagaina o fale i lenei tausaga, ma ua vave atu le 30 pasene le faatagaina o galuega o le fuafuaina. Ua taua ai le tupe faatupe e $6.6 piliona mo fale tau agafesootai fou e 8,400, ma fale e sili atu i le 79,300 o loo faia nei.",
+      "src_hash": "d647935d21bb"
     },
     "nsw.housing.lib.1": {
-      "text": "Ua fai mai le taitai o le Liberal, Kellie Sloane, e faatagaina e se malo a le Coalition nofoaga o le malo itumalo ia faaumatia suiga a Lipiela mo fale maualalo ma faatutusa. O nei suiga e faatagaina ai fale e oo i faaloa e ono i totonu o le 800 mita mai nofoaga tetee e 171 ma nofoaga o feoaiga, ma e fuafua e maua ai fale e 112,000 i ni tausaga e lima.",
-      "src_hash": "fb188a6b9893"
+      "text": "Ua fai mai le taitai o le Liberal o Kellie Sloane e faapea o le malo o le Coalition o le a tuuina atu i faletalimalo le pule e faaumatia ai faiga a le Leipa mo fale maualalo ma o vaega ogatotonu. O nei faiga e faatagaina ai fale e lua aiga, teraki, fale talafaatasi, ma fale o potu i totonu o 6 faaleaogatotonu e latalata i le 800 mita mai i 171 nofoaga o taaloga ma nofoaga o felauaiga.",
+      "src_hash": "237db05dd631"
     },
     "nsw.housing.lib.2": {
-      "text": "I lalo o le faiga a le Coalition a NSW, o sini o fale o le a tumau tutusa. E mafai e kaunisili ona tusia a latou lava fuafuaga autu pe a faaalia e latou o le a maua ai le tutusa numera o fale, ae o faiga o loo iai o le a faaaogaina pe a leai se fuafuaga suia na faatagaina.",
-      "src_hash": "c90fb501237b"
+      "text": "I lalo o le fuafuaga, o sini o fale o le a tumau faapea. E mafai e faletalimalo ona faia a latou lava fuafuaga autu pe a latou faailoa mai o le a latou maua le numera tutusa o fale e pei o faiga a le Leipa mo fale maualalo ma vaega ogatotonu, ma pe a leai se fuafuaga sui na faatagaina, o le a faaaogaina faiga o loo iai.",
+      "src_hash": "8447ded6bf17"
     },
     "nsw.housing.lib.3": {
-      "text": "O le faiga a le Coalition a le feterale mo le tuuina atu o fale e aofia ai le Housing Infrastructure Fund e $5 piliona, lea e fai mai ai o le a mafai ona tatala ai fale e oo i le 400,000. E fai foi ona latou fuafuaina le faaitiitia o le National Construction Code, lea e fai mai ai o le a faaitiitia ai le tau o le fausiaina o se fale fou e oo i le $70,000.",
-      "src_hash": "d5bc1edbf9d3"
+      "text": "O le Coalition a le feterale (e le o se fuafuaga a NSW) o loo fuafua se Faiga Faaupuga Fale o le $5 piliona e faatuwera ai fale e oo atu i le 400,000. E fuafua foi e faaitiitia le Code Faamalosi o Faufale ina ia faaitiitia le tau o le faia o se fale fou e oo atu i le $70,000.",
+      "src_hash": "bffaa5327af7"
     },
     "nsw.housing.grn.1": {
       "text": "O le fuafuaga totogi fale a Greens mo le palota o le 2027 e fautua ai se taofiga o totogi fale mo le 12 masina, ma e manaʻomia ai pule fale ona toe totogi mai siitaga na faia talu ai le 30 Iuni 2026. Ona faatapulaaina lea o siitaga o fale i le 2% i tausaga taʻitasi, faafesoʻotaʻi i le meatotino, ma faia ai faaaiga o fale e 2 tausaga e avea ma tulaga masani.",
@@ -127,16 +139,16 @@
       "src_hash": "4fda74c53f27"
     },
     "nsw.transport.lab.1": {
-      "text": "O le Transport Affordability Package a le Malo o NSW e faagaioi mo le 12 masina. E aofia ai le faaitiitia o $100 mai le tau o le registration o taavale, le faatapulaaina o le toll i le $50 i le vaiaso, ma Opal fares e faamau i tau o le 2025. E $2.6 miliona foi e tuuina atu mo le toe faaleleia o le FuelCheck ma le faamalosia o lipoti sa'o o tau o suauu.",
-      "src_hash": "721c7f437c60"
+      "text": "O le Transport Affordability Package a le Malo o NSW, mo le 12 masina e sosoo mai, e aofia ai le toesea o $100 i le totogi o le enrolment o taavale, le faʻatapulaʻaina o tupe toll i le $50 i le vaiaso, ma le faʻamautinuina o tau o Opal i tau o le 2025. E tuʻuina atu foʻi le $2.6 miliona e faʻaleleia ai le FuelCheck ma faʻamalosia le lipoti saʻo o tau o suauʻu.",
+      "src_hash": "7aab809434f1"
     },
     "nsw.transport.lab.2": {
-      "text": "O le tupe faaupuga e tuuina atu ai le $2.4 piliona o tupe fou mo le Parramatta Light Rail stage 2. E tuuina foi le $6.5 piliona i luga o le 10 tausaga mo le New Electric Bus program, e aofia ai taavale pasi eletise fou ma nofoaga o taavale pasi eletise.",
-      "src_hash": "4263865ebbf7"
+      "text": "O le Tala Faalaua'itele a NSW mo le 2026–27 e aofia ai le $2.4 piliona o tupe faʻafou mo le Parramatta Light Rail vaega 2. E aofia foʻi le $6.5 piliona i le 10 tausaga mo le polokalame New Electric Bus, e aofia ai pasi eletise fou ma nofoaga teuina o pasi eletise.",
+      "src_hash": "5c37ba91b3ba"
     },
     "nsw.transport.lab.3": {
-      "text": "E aofia i le tupe faaaogaina le $2.1 piliona i tausaga uma mo le toe faaleleia o nofoaafi o le tupe mamafa, lea e faamatalaina e pei o se faamaumauga sili. E aofia foi le $121.6 miliona e faalautele ai le Rail Operations Centre ma fausia ai ʻau tali vave i faafitauli i le Sydney Trains network.",
-      "src_hash": "cc062cadf48d"
+      "text": "O le tala faalaua'itele e lisiina ai le $2.1 piliona o tupe mo le tausiga o alavai tetele i tausaga uma, o loo faʻamatalaina o se maualuga o le faʻamaumauga, ma le $121.6 miliona e faʻamalosia ai le tali i faafitauli i le faiga o Sydney Trains. O tupe mo auala e aofia ai le isi $212.5 miliona mo le saogalemu o auala, ma le $400.0 miliona, faatasi ma le Malo Feterale o Ausetalia, mo faaleleiga o Windsor Road i Rouse Hill.",
+      "src_hash": "aa534d59ed2c"
     },
     "nsw.transport.lib.1": {
       "text": "Na fai mai Speakman o le a faasalalau e le Coalition ni faamatalaga \"muamua lava i le palota o le isi\". Na te le fai mai po o le a faapefea ona totogi kaina, ma na fai mai o le a suesueina e le pati \"se vaega tele\" o filifiliga.",
@@ -147,32 +159,32 @@
       "src_hash": "6306dc37fad8"
     },
     "nsw.transport.grn.1": {
-      "text": "O sini o faiga a le Greens e faaiuina ai le fausiaina o alafau tetele i taulaga ma faafoisia lena tupe i felauaiga gaosia ma felauaiga lautele. E faamoemoe foi latou e faaitiitia le faiga Public Private Partnership mo galuega felauaiga.",
-      "src_hash": "c87248cbe933"
+      "text": "Ua fai mai le Greens NSW e latou te galulue i le faʻaiuga o le fausiaina o auala tetele i taulaga ma le toe tuʻuina o tupe i femalagaiga gaosi malosi ma femalagaiga lautele. E faamoemoe foi e faaitiitia le Public Private Partnerships mo galuega o femalagaiga ma amata se polokalame e toe faafoʻi ai auaunaga alavai i itumalo ua faamutaina.",
+      "src_hash": "33a86a79a4de"
     },
     "nsw.transport.on.1": {
       "text": "E leai se faiga faavae o felauaiga na maua.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "O le Tupe Faaaogā e aofia ai le faaopoopoina o le $10.3 piliona i tupe mo soifua maloloina, ma le $9.2 piliona i luga o fa tausaga mo aoga fou ma aoga faaleleia. E aofia foi le polokalame faavae o le $116.7 piliona, lea e fai ai le Malo e sili atu nai lo so o se Malo a NSW muamua na faia.",
-      "src_hash": "e3d66313ad32"
+      "text": "Ua aofia i le Tusigaigoa le faʻateleina o tupe mo le soifua maloloina e $10.3 piliona, $9.2 piliona mo aoga, ma le faʻateleina o 50% o tupe mo auaunaga i luma mo faʻamalosi i le aiga ma le aiga. E lisiina foi $3.0 piliona mo falemaʻi ma nofoaga soifua maloloina i itumalo, ma $4.1 piliona mo aoga i Western Sydney.",
+      "src_hash": "dfd7db9533d8"
     },
     "nsw.budget.lab.2": {
-      "text": "O le Faiga Fesoasoani Felauaiga mo le 12 masina e silia ai le $561.4m. E aofia ai le faaitiitia o le tau toll mai le $60 i le $50 i le vaiaso, e amata ai i le 6 Iulai 2026, ma se faamaʻaʻa o le $100 mo le faamaumauga o taavale tagata lava ia ($80 mo motoka pasi).",
-      "src_hash": "ffd2489e48bf"
+      "text": "O fuafuaga e laveaʻi ai le tau o ola e aofia ai le Transport Affordability Package o $561.4m mo le 12 masina, ma le faʻaitiitia o $100 mo taʻavale faʻapitoa ($80 mo motosaikolo), se tapuaʻiga o $50 i le vaiaso mo toll, ma le taofiofia o tau Opal i tau o le 2025. Ua tuua e le Tusigaigoa le payroll tax i le tau 5.45 pasene, ma le $1.2 miliona e le totogia ai tax.",
+      "src_hash": "bdff9c09c591"
     },
     "nsw.budget.lib.1": {
-      "text": "I le tali a lana Pusaga i le Tala Faaletausaga, na faatalosagaina e le Coalition le faateleina o le tulaga o le totogi tatau o faigaluega mai le $1.2 miliona i le $1.5 miliona, ua faatutusa ai i le consumer price index. Na faatalosagaina foi e faaitiitia le fua mai le 5.45% i le 4.75% mo pisinisi e laiti ifo le totogi o faigaluega i le $10 miliona.",
-      "src_hash": "3f1bc99e18b2"
+      "text": "I lana tali o le tusigaigoa, ua fautua e le Coalition le siitia o le paʻu payroll tax mai $1.2 miliona i $1.5 miliona, faʻafeʻagaʻi i le consumer price index. Ua fautuaina foi le faʻaitiitia o le tau mai 5.45% i 4.75% mo pisinisi e laʻitiiti ifo i le payroll o $10 miliona.",
+      "src_hash": "edf05d3b4608"
     },
     "nsw.budget.lib.2": {
-      "text": "I lalo o le talosaga, o se pisinisi e $2 miliona le totogi o faigaluega i le tausaga e totogi ai $23,750 o le totogi tatau o faigaluega, nai lo le $43,600. Ua fai mai le Liberals e tusa ma le 4000 pisinisi o le a aveesea mai le faiga o le totogi tatau o faigaluega i suiga ia.",
-      "src_hash": "0101b3a9d074"
+      "text": "Ua fai mai le Liberals o suiga o le a aveesea ai pisinisi e tusa ma le 4000 mai le faiga o payroll tax. I le faʻataʻitaʻiga o le tusitusiga, o le pisinisi e $2 miliona tupe totogi o le a totogi $23,750 nai lo $43,600.",
+      "src_hash": "e6d76f8c5fa8"
     },
     "nsw.budget.lib.3": {
-      "text": "Ua fai mai le Coalition o le a latou chuli ni auala e toe maua ai le tupe ua leiloa, ae e leai ni faamatalaga na tuuina atu ina ua faalauiloaina le faiga. O pepa o le Tala Faaletausaga a le setete o loo faamoemoe e $943 miliona sili atu le totogi tatau o faigaluega i tausaga e fa o loo sosoo ai.",
-      "src_hash": "f4eb91f5c55a"
+      "text": "Ua fai mai le Coalition e faia ni auala e toe maua ai le tupe ua leiloa, peitai ua fai mai le punaoa e leai ni faamatalaga na tuuina atu. Ua faamoemoeina e pepa o le tupe a le malo e $943 miliona sili atu le totogi o le tupe o aufaigaluega i tausaga e fa o loo na o mai.",
+      "src_hash": "f85ef45c569e"
     },
     "nsw.budget.grn.1": {
       "text": "Aveese le tapuni o totogi o le matagaluega a le malo.",
@@ -195,76 +207,80 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "O le Tala Faaletausaga 2026–27 a le Malo o NSW e aofia ai le faateleina o tupe mo soifua maloloina e $10.3 piliona, $9.2 piliona mo aoga, ma le faateleina e 50% o tupe mo auaunaga a le aiga ma le faasalaga o le faasavalivali i le aiga e faatino i luma.",
-      "src_hash": "de8c3d93ec7d"
+      "text": "O le Tupe a le Malo o Niu Saute Uelese mo le 2026–27 e aofia ai se Faamatalaga o Atinaʻe o loo faamatalaina ai le polokalame o tupe tuʻufaʻatasia i fanua atinaʻe i tausaga e fa o loo na o mai. E aofia foi ai se Faamatalaga o le Faatinoga ma le Manuia o loo lipotia ai le faatinoga o auaunaga a le malo.",
+      "src_hash": "6913768dd4f9"
     },
     "nsw.services.lab.2": {
-      "text": "O le Budget e aofia ai le $3.0 piliona mo falemai a itumalo ma fale faafoʻi soifua maloloina, le $2.3 piliona mo aoga fou ma aoga toleʻa a itumalo, ma le $910.9 miliona e toe faafoʻi ai auala na faaleagaina e faalavelave natura. Mo Western Sydney, e aofia ai le $4.1 piliona mo aoga, le $3.8 piliona mo falemai, ma le $3.5 piliona mo fausaga o felauaiga ma auala.",
-      "src_hash": "aada4e3f2e99"
-    },
-    "nsw.services.lab.3": {
-      "text": "O le Malo Labour a Minns e fai mai o le a ia tuuina atu se tulafono ia Oketopa mo Poloaiga Puipuiga Nofoaga Galuega, muamua mo nofoaga galuega faatau atoa. O le soliina o se poloaiga e mafai ai ona faasalaina i le falepuipui e oo i le lua tausaga, le faasalaga $5,500, pe ma le lua, ma o tulafono o le a iloiloina ina ua maeʻa tolu tausaga.",
-      "src_hash": "7b1b7f655e52"
+      "text": "Ua fai mai le Malo a le Labor a Minns e faia le tulafono i Oketopa mo Workplace Protection Orders, o ini poloaiga e mafai ona tuuina atu e faamasinoga e taofia ai tagata mai le solia, faamataʻu, poo le osofaʻia o tagata faigaluega. O poloaiga o le a muamua ona faaaogaina i nofoaga faigaluega o faatauga, ma o le soloia o se tasi e mafai ona avea ai le tausaga e lua i le falepuipui, se faasalaga e $5,500, poo le lua uma.",
+      "src_hash": "8e53f7bef0f8"
     },
     "nsw.services.lib.1": {
-      "text": "O le Taitai o le Autu Tetee a NSW, Kellie Sloane, fai mai o le a tuuina atu e se malo a le Coalition se tulafono ina ua maeʻa le palota o Mati e puipuia ai leoleo o loo aafia i solofanua e mafua ai le oti pe manuʻa. O le puipuiga o le a naʻo le tulaga pe ua mateina ma faavae i le tulafono ma aunoa ma le faaseseina, ma o nei tiute faaletulafono a le sosaiete o le a liliu atu i le setete.",
-      "src_hash": "73ad201c5b4d"
+      "text": "Ua fai mai le Taitai o le Liberal, Kellie Sloane, o le a faia e se malo o le Coalition se tulafono ina ua maeʻa le palota o Mati e tuʻuina atu ai i leoleo i solo o tagata solitulafono se puipuiga lautele mai le tiute faaletulafono ma le tiute faaletausaga. O le a faaaogaina lea i leoleo o ē na gaoioi i le faamaoni, le tulafono, ma le leai o se faaletonu, ma o so o se tiute faaletausaga o le a siitia atu i le setete ina ia mafai ai ona saili e tagata ua afaina le totogi.",
+      "src_hash": "9b74ff1877ee"
     },
     "nsw.services.lib.2": {
-      "text": "O le fuafuaga mo aoga a le Coalition a le malo feterale (e leai se faiga mo aoga e faapitoa i NSW o loo aofia i faamatalaga) e faamoemoe e toe faafoʻi le faamaonia o faiaoga mo le tasi tausaga, faamatalaga o faamoemoega amio mo tamaiti aoga, ma se auala mai le autau i le faiaoga. E fai mai o le a faamaoni i feagaiga tupe o loo i ai ma setete ma teritori.",
-      "src_hash": "e84f5ebbb669"
+      "text": "Sloane o loo fai mai e mafai ona faalautele atu puipuiga i faiga o solia tagata i \"tiute uma\", e aofia ai le faaaogaina o taser, ae o loo leai lava se faamatalaga atoa. Na fai mai le Faiaoga Pulega Leoleo a NSW e manaomia ni faamatalaga atili, ma o leoleo o loo i ai ai ese puipuiga atoatoa mai tiute faaletulafono a tagata lautele.",
+      "src_hash": "5a0e0ffea998"
+    },
+    "nsw.services.lib.3": {
+      "text": "I aoga, e leai ni faiga a NSW Coalition ua faamatalaina i faamaumauga, ae fai mai le federal Coalition o le a aveesea faiga faaupuga autu e pei o talafaasolopito ma aganuu o tagata Aborigine, le auai i Asia, ma le faaauauina o le siosiomaga. E fai mai foi o le a lagolagoina le toe foi i le faamaonia o faiaoga i le tasi tausaga, ma o le a faaaloalo i feagaiga o tupe ma setete ma teritori.",
+      "src_hash": "2ad5d1cef387"
     },
     "nsw.services.grn.1": {
-      "text": "Faiga a The Greens NSW e fai mai ai e tatau ona maua le tausiga soifua maloloina autu e aunoa ma se totogi mai le ofu o le tagata, ma e tatau foi ona maua tausiga o niho ma o le mafaufau e aunoa ma se totogi mai le ofu o le tagata. E fai mai foi e le tatau ona maua e le faiga soifua maloloina tumau lagolago a le malo, ma e tatau ona liliu lagolago mai le ufiufi soifua maloloina tumau i le faiga soifua maloloina a le malo.",
-      "src_hash": "a4daad2d15e0"
+      "text": "Faiga soifua maloloina a Greens NSW e manao e fausia kiliniki e tautupu e tupe a le malo, e ofo mai ai soifua maloloina autu, faapitoa, ma fesoasoani e fegalegaleai ai, e aunoa ma totogi mai le tagata lava ia. E fai mai foi e tatau ona avanoa tautua ni nifo ma soifua maloloina o le mafaufau e aunoa ma totogi mai le tagata lava ia.",
+      "src_hash": "753682521133"
     },
     "nsw.services.grn.2": {
-      "text": "E fai mai The Greens NSW e faaputu e latou aoga lautele uma i le 100% o le Schooling Resource Standard (faaopoopo ai faatinoga e faavae i manaoga) i le itiiti ifo. E fai mai foi latou te tuuina atu tausaga e lua o aoga muamua lautele e aunoa ma totogi mo tamaiti uma, ma faaumatia uma totogi ma tau mo tagata aoga TAFE.",
-      "src_hash": "3947f6f7b29c"
+      "text": "O le faamoemoe a Greens NSW o le faaumatia o totogi faatasi mo vaiaso faamalosi i vaiaso fai ma ofuina o loo lisiina i le Pharmaceutical Benefits Scheme. E faamoemoe foi e toe faafoi lagolago a le malo mai inisiua soifua maloloina tumau i le faiga soifua maloloina a le malo.",
+      "src_hash": "66f9d159ed3b"
+    },
+    "nsw.services.grn.3": {
+      "text": "Faamoemoe a le Greens NSW i lana faiga o aoga e faatupe ai aoga lautele uma i le 100% pe sili atu o le Schooling Resource Standard, faatasi ai ma faaopoopoga e fa'avae i manaoga. E fautua foi ona tuuina atu le aoga muamua lautele mo tausaga e lua e aunoa ma totogi, ma aveese totogi mo tauira o le TAFE, ma le 100% o tupe VET lautele e alu i le TAFE.",
+      "src_hash": "2c596618d761"
     },
     "nsw.services.on.1": {
-      "text": "Ua faamatala le upegaga tafaʻilagi a le vaega e $3bn le tupe e leiloa i tausaga uma ona o tagi pepe ma le faaaogaina sese o Medicare. Na fai mai Peter Breadon o le Grattan Institute e faatatau le faamatalaga o le 2023 i le le usiusitaʻia e le au tautua, ae le o le faaseseina e tagata lautele.",
-      "src_hash": "1221172c2f1c"
+      "text": "Ua fautua mai e One Nation a le Feterale ona faaopoopo le ata ID i kata Medicare, faaumatia le Therapeutic Goods Administration ma tuufaatasia ana galuega taua i le matagaluega o soifua maloloina, ma tuu ese mai le World Health Organization. Ua faitioina e Peter Breadon o le Grattan Institute ma Danielle McMullen o le AMA nisi o nei fautuaga.",
+      "src_hash": "09e8ea17dc9f"
     },
     "nsw.other.lab.1": {
-      "text": "O le Fuafuaga Malaga a NSW o loo faatulagaina ai faamuamua faavaomalo mo le 2024–28, e aofia ai le faaaogaina o malaga e faafetaui ai manaoga o poloaiga i itu e tele le manaomia o tagata poto. E ono ituaiga faamuamua poto o loo taua: fausaga, le faaleaogaina o gaosiga o mamafa ma le liliuina o malosiaga, tausiga ma lagolagoga, digital ma cyber, faiga o faatoaga ma agrifood, ma gaosiga maualuga.",
-      "src_hash": "8c5f3207e901"
+      "text": "Ua fai mai le NSW Labor o le a fausia e New South Wales lana laina taavale fou i totonu o le atunuu, nai lo le faatau mai mai Saina poo Korea i Saute. Ua fai mai o lea mea o le a faia ai galuega fausia e 780 ma galuega gaosi tumau e 550, i Teralba poo Broadmeadow, ae o loo leai se nofoaga e filifilia atoatoa.",
+      "src_hash": "7e3f7ddf67f7"
     },
     "nsw.other.lab.2": {
-      "text": "O le Fuafuaga e fai mai e le mautinoa ina atoatoa manaoga o ituaiga e ono ile aoaoina i totonu o le atunuu, ae e mafai ona lagolagoina e ala i malaga. E fai mai o le Malo o Ausetalia o le matafaioi e faatino ai le faiga o malaga i tua, ma o loo galulue faatasi NSW ma ia i faamuamua faatasi.",
-      "src_hash": "28a495b6a347"
+      "text": "Ua fai mai le NSW Labor ua tumau atoatoa tofiga uma o lana polokalama $250 million e faafaigaluega ai 1,300 apprentices a kaunisolo. Ua fai mai o le a faaopoopo atu le 400 nofoaga i le tausaga a sau.",
+      "src_hash": "8fb4e9e14bd2"
     },
     "nsw.other.lab.3": {
-      "text": "Mo le faitau o tagata malaga mai i le atunuu, a o le faʻamatalaga a faʻalapotopotoga e leai se tulafono faʻapitoa mo NSW, ua fai mai le Minisita o Malaga Mai a le malo a le Lipa, o Tony Burke, e manaʻo o le faitau tagata malaga mai e faʻaitiitia mai le 292,130 i le 225,000 i le tausaga e oʻo i le 2028. O le faʻafuaseʻiga e aofia ai foi se faiga o filifiliga mo le polokalame Working Holiday Maker ma tulafono sili ona malosi mo viza a tamaiti aʻoga.",
-      "src_hash": "ebe36d1b4b4d"
+      "text": "O le Fuafuaga a Setete o NSW mo Malaga 2024–28 e faaigoa ai Itu Poto Taua e ono e mafai ai ona malaga lagolagoina manaoga o galuega: faatufatufaina, net zero ma le suiga o malosiaga, tausiga ma lagolago, digital ma cyber, faatoaga ma agrifood, ma gaosiga maualuga. E fai mai foi o le Malo Feterale o Ausetalia o lona tiute le faataunuuina o le faiga o malaga.",
+      "src_hash": "24c03ac78a6a"
     },
     "nsw.other.lib.1": {
-      "text": "O le Kōalisione a le feterale o loo fuafuaina e faʻaitiitia le faitau tagata malaga mai i le 100,000 i le tausaga i le 2028-29 ma le 2029-30, ona sosoʻo ai lea i le 130,000 i le 2030-31 ma le 160,000 i le 2031-32. E fuafuaina foi e faʻaitiitia le aofaʻi o tagata o loo umia viza le tumau e tusa ma le 650,000 i le faasologa o fa tausaga.",
-      "src_hash": "c8d7d7e28e60"
+      "text": "O le Coalition a le feterale (o faamatalaga na tuuina mai e leai ni faiga faapitoa a NSW i lenei mataupu) e fuafua e faaitiitia le faateleina o tagata malaga mai fafo i le 100,000 i le tausaga mo tausaga e lua muamua, ona sosoo ai lea ma le 130,000 ma le 160,000 i tausaga e lua na mulimuli ane. E fuafua foi e faaitiitia le tagata o loo i ai visa faataimu e tusa ma le 650,000 i luga o le fa tausaga, ae faamautu le polokalame paʻu faapitoa i le 185,000 tuʻuga i le tausaga.",
+      "src_hash": "08c592eeea72"
     },
     "nsw.other.lib.2": {
-      "text": "O le Kōalisione a le feterale o loo fuafuaina e faʻaumatia Temporary Graduate Visas, e aofia ai le le tele o tamaiti aʻoga o le PhD, soifua maloloina, aʻoaʻoga ma iunivesite i itumalo. E faʻatapulaʻaina e le Kōalisione le faitau tautinoga o tamaiti aʻoga mai i fafo i le 240,000 ma faʻatumauina le polokalame tumau o tagata poto i le 185,000 nofoaga i le tausaga.",
-      "src_hash": "92db16f05455"
+      "text": "O le Coalition a le feterale e fuafua e aveese ai Temporary Graduate Visas, sei vagana ai tamaiti aoga PhD, soifua maloloina, aoaoga ma iunivesite i itumalo. E faatapulaʻaina foi le faatagaina o tamaiti aoga mai fafo i le 240,000 ma e faatapulaʻaina ai le tele o tagata talosaga lona lua.",
+      "src_hash": "619b8eaf7423"
     },
     "nsw.other.lib.3": {
-      "text": "O le Kōalisione a le feterale o loo fai mai na galulue faʻatasi ma le Parliamentary Budget Office ma tusa ma le $260 miliona le tupe o loo faʻatinoina e le faʻafuaseʻiga i le faasologa o fa tausaga, o se aafiaga laitiiti lelei i le tupe a le malo. O loo fai mai o le faʻafuaseʻiga o le a aofia i faʻatinoga o tupe o loo tatalaina a o leʻi faia le palota a le lumanaʻi.",
-      "src_hash": "6b13ebca07ee"
+      "text": "O le Coalition a le feterale fai mai na galulue faatasi ma le Ofisa o Tupe a Palemene ma fuafua e tusa ma le $260 miliona i luga o le fa tausaga le aafiaga lelei laitiiti o lana faiga malaga i tupe a le malo. Fai mai o faamatalaga atoatoa o tau tupe o le faasologa o le lumanaʻi faatonutonuga feterale o le a tuʻuina atu aʻo leʻi faia le palota feterale a le lumanaʻi.",
+      "src_hash": "4b380ce0d75b"
     },
     "nsw.other.grn.1": {
-      "text": "O le fuafuaga a le Greens a le feterale e faalautele ai le ulufale mai o tagata faalavelave i le 50,000 nofoaga i tausaga uma, ma faaopoopo ai se polokalama o le sponsorship a tagata taitoatasi e leai se tapulaʻa. E faaiuina foi le faasaoina i fafo o tagata, ma o le a aumaia tagata o loo i totonu o Papua New Guinea po o Nauru i Ausetalia ma le filifiliga o le nonofo tumau.",
-      "src_hash": "a57b654a0dae"
-    },
-    "nsw.other.grn.2": {
-      "text": "E le fuafua e le Greens a le feterale e faaitiitia le aofaʻi atoa o malaga mai, ma latou fai mai e \"maua le lelei mai malaga mai\" o Ausetalia. I le mea o fale nofoia, latou te teena le fesootaiga ma malaga mai, ma taulaʻi i puipuiga mo tagata nofoʻa fale, faaopoopoina o fale lautele ma fale tau aogafaʻigofie, ma tuʻuina tupe tau tatau i tagata nofoʻa fale tele ma tagata faʻatau fale.",
-      "src_hash": "b3e0a037d998"
+      "text": "O le faiga a le Greens a le feterale e tusa ai ma le malaga i le atunuu, e leai ni tulaga faapitoa mo NSW i nei punaoa, o le a faalautele le faaofiina o tagata talafeagai mo le aiga i le 50,000 nofoaga i le tausaga, ma faaopoopo ai se polokalame fou o le sponsorship a tagata taitoatasi e leai se tapulaa. O le a faaulu foi se tapulaa e 7 aso mo le taimi i le faletaofiga o malaga.",
+      "src_hash": "7e34ecda485d"
     },
     "nsw.other.on.1": {
-      "text": "O le One Nation a le feterale o loo fuafua e faaitiitia malaga mai e 750,000 nofoaga i tolu tausaga, ma faia ai le net overseas migration e leai i lena vaitaimi. Mulimuli ane, o le a tumau le tapulaʻa o le net overseas migration e 130,000 i tausaga uma.",
-      "src_hash": "56b4f767de16"
+      "text": "O le faiga a One Nation a le feterale o le a faaitiitia le malaga i le 750,000 nofoaga i le tolu tausaga, ma o le net overseas migration o le a faaletonu i lena vaitaimi. Ina ua maeʻa lena vaitaimi, o le a faatulagaina se tapulaa o le net overseas migration e 130,000 i le tausaga.",
+      "src_hash": "cd7b820a1df7"
     },
     "nsw.other.on.2": {
-      "text": "O le One Nation a le feterale o loo fuafua e faaitiitia nofoaga o tamaiti aoga mai fafo mai le 590,000 i le 350,000, ma le aofaʻi o tagata o loo i ai visa o le graduate e nofo ai mai le 270,000 i le 40,000. E faaitiitia i le zero visa mo aiga o tamaiti aoga mai fafo ma tagata faʻapitoa tomai, e faasaina tagata o le a faaleaogaina visa i tausaga uma, ma e tumau le PALM ma le polokalama o working holiday maker.",
-      "src_hash": "6e8e46f71446"
+      "text": "I lalo o le faiga a One Nation a le feterale, o visa a tamaiti aʻoga o le a faatapulaaina i le silia ma le 100,000 i le tausaga. O visa mo aiga o tagata malaga poto o le a faaitiitia i le zero, ma o aiga o tamaiti aʻoga mai fafo o le a teenaina foi, vagana ai aiga o tagata suʻesuʻe postgraduate. O tagata na tumau i totonu o le atunuu ina ua mavae a latou visa o le a tuuina atu le tolu masina e alu ai, po o le a faia ai se faasalaga e le mafai ona toe malaga mo le olaga atoa.",
+      "src_hash": "5d119a66e75f"
+    },
+    "nsw.other.on.3": {
+      "text": "O le faiga a One Nation a le feterale o le a tumau ai tulaga mo polokalame o galuega a le vaitau, e aofia ai tagata malaga o le aoaoina ma le malaga faafiafia ma le polokalame PALM. E faamaaloalo foi lea i le taofiina o malaga mai atunuu e faailoa e le Matagaluega o Feagaiga ma Malo i Fafo o \"e le malaga\" ona o le faamalosiga, poo isi tulaga o lamatiaga ogaoga o le puipuiga.",
+      "src_hash": "a1b4e89c31ef"
     },
     "nsw.polls.1": {
       "text": "O Labor e 46 o le 93 nofoa, e tasi e le atoa le tele.",

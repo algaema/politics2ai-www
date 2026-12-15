@@ -63,56 +63,68 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Ang Badyet ng NSW para sa 2026–27 ay naglalaan ng $480.0 milyon sa mga pautang na walang interes at $77.1 milyon sa mga diskuwento sa ilalim ng programang Home Energy Saver. Naglalaan din ito ng $2.5 bilyon na patuloy na pondo sa pamamagitan ng Transmission Acceleration Facility, kabilang ang $224.8 milyon para sa bagong imprastrakturang pang-transmisyon, na susuporta sa 2.5 gigawatt ng kapasidad ng network pagsapit ng 2029.",
-      "src_hash": "cbccf338334e"
+      "text": "Ipinakilala ng Pamahalaang Minns ng Labor ang Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026, na magpapahintulot sa Ministro ng Enerhiya na tukuyin ang mga proyektong renewable na may pinakamataas na prayoridad para sa pinabilis na pag-apruba. Sinabi ng pamahalaan na hindi aalisin ng batas ang mga kinakailangan sa pagtatasa sa kapaligiran o sa komunidad.",
+      "src_hash": "3d4659f269f3"
+    },
+    "nsw.energy.lab.2": {
+      "text": "Kasama sa Badyet ng NSW para sa 2026-27 ang $480.0 milyon na walang-interes na pautang at $77.1 milyon na diskwento sa ilalim ng programang Home Energy Saver. Kasama rin dito ang $2.5 bilyon na tuloy-tuloy na pondo para sa Transmission Acceleration Facility, na sumusuporta sa 2.5 gigawatt ng kapasidad ng network pagsapit ng 2029.",
+      "src_hash": "9691a16a8799"
+    },
+    "nsw.energy.lab.3": {
+      "text": "Naglalaan ang badyet ng $225.0 milyon para sa mga produktong industriyal na mababa ang carbon. Kasama rin dito ang probisyon para sa pag-aambag ng NSW upang mapanatiling gumagana ang Tomago aluminium smelter habang tinatapos ng Pamahalaang Australian ang mga negosasyon nito sa smelter.",
+      "src_hash": "39ea2e19fb24"
     },
     "nsw.energy.lib.1": {
-      "text": "Isang iminumungkahing patakaran ng oposisyon sa NSW ang magbabawas nang malaki sa New England Renewable Energy Zone. Ang zone ay isa sa limang idineklara sa NSW at idinisenyo upang suportahan ang hanggang walong gigawatt.",
-      "src_hash": "6de83fe3c35c"
+      "text": "Isang iminungkahing patakaran ng oposisyon sa NSW ang magbabawas sa New England Renewable Energy Zone. Isa ito sa limang idineklarang sona ng hangin at solar sa NSW at idinisenyo upang suportahan ang hanggang walong gigawatt.",
+      "src_hash": "2e31efc56e2d"
     },
     "nsw.energy.lib.2": {
-      "text": "Sinasabi ng federal na Coalition na babawiin nito ang apat na offshore wind zone, kabilang ang Hunter at Illawarra, at ibabasura ang Climate Change Act 2022. Aalisin din nito ang safeguard mechanism, ibabasura ang New Vehicle Efficiency Standard, at ibabasura ang lahat ng legal na pagbabawal sa nuclear energy.",
-      "src_hash": "4adfbceb076d"
+      "text": "Sinabi ng federal Coalition na ang isang Taylor Coalition Government ay magbubura ng mga net zero mandate, aalisin ang pagbabawal sa nuclear power, at kakanselahin ang apat na offshore wind zone. Sinabi rin nitong magpapasa ito ng batas para sa mga layuning ito sa loob ng 30 araw matapos mahalal.",
+      "src_hash": "a8cd1387b0d1"
     },
     "nsw.energy.lib.3": {
-      "text": "Sinasabi ng pederal na Coalition na makikipagtulungan sila sa mga may-ari ng planta ng kuryenteng pinapagana ng karbon upang panatilihing tumatakbo ang produksyon nito \"hangga't kaya at sa abot ng makakaya\". Sinasabi rin nilang susuportahan nila ang karbon, gas, hydro, nukleyar, baterya at renewable \"sa mga tamang lugar\", at maghahain ng panukalang batas sa loob ng 30 araw matapos mahalal.",
-      "src_hash": "fb1167acbd56"
+      "text": "Sinabi ng federal Coalition na dodoblehin nito ang mga kritikal na reserbang gasolina tungo sa 60 araw at susuportahan ang mahigit 1 bilyong litro ng bagong imbakan sa pamamagitan ng $800 milyong Australian Fuel Security Facility. Iminumungkahi rin nito ang Fuel Price Shield na magpapababa sa kalahati ng buwis sa gasolina kapag nanatiling higit sa US$100 kada bariles ang presyo ng langis sa buong mundo nang dalawang linggo.",
+      "src_hash": "0cef158178bd"
     },
     "nsw.energy.grn.1": {
-      "text": "Iminumungkahi ng Greens NSW ang sapilitang minimum na pamantayan sa energy efficiency para sa mga inuupahang tirahan, kasama ang pampublikong pabahay at pabahay ng komunidad. Iminumungkahi rin nila ang isang greenhouse trigger na nag-aatas sa mga proyektong may emisyong may kaugnayan sa enerhiya na lampas sa 10,000 tonelada ng CO2e kada taon na magpatupad ng mga hakbang sa efficiency na may payback period na apat na taon o mas maikli.",
-      "src_hash": "8271f9863306"
+      "text": "Sinasabi ng Greens NSW na dapat mabilis na alisin nang paunti-unti ang pagsunog ng fossil fuel o kahoy mula sa mga luma at hinog nang kagubatan. Sinusuportahan din nila ang pagtanggal ng tuwiran at di-tuwirang subsidyo sa fossil fuel, at ang pagpapalit sa kasalukuyang merkado ng enerhiya ng isa na nagbebenta ng enerhiya sa makatarungang presyo.",
+      "src_hash": "d7fe395d13ca"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Sinusuportahan ng Greens NSW ang sapilitang pinakamababang pamantayan sa kahusayan sa enerhiya para sa mga inuupahang tirahan, kabilang ang pampublikong pabahay at pabahay pangkomunidad. Sinusuportahan din nila ang tulong pinansyal para sa mga sambahayang mababa ang kita upang pondohan ang mga pag-upgrade sa kahusayan.",
+      "src_hash": "5cd730200591"
     },
     "nsw.energy.on.1": {
-      "text": "Sinabi ni Mike Newman, lider ng NSW One Nation, na babawiin niya ang mga pagbabawal sa pagmimina ng uranium, at dapat maging bahagi ng hinaharap na energy mix ng estado ang karbon at nukleyar. Tinawag niyang \"economic suicide\" ang plano na isara ang planta ng kuryenteng pinapagana ng karbon sa Eraring.",
-      "src_hash": "50733b5bea5a"
+      "text": "Sinabi ni Mike Newman, lider ng NSW One Nation, na babaliktarin niya ang mga pagbabawal sa pagmimina ng uranium at mamumuhunan sa mga planta ng kuryenteng pinapagana ng karbon at nukleyar. Tinawag niya ang plano na isara ang planta ng kuryenteng pinapagana ng karbon na Eraring na \"pagpapakamatay sa ekonomiya\" at sinabi niyang ikalulugod niyang mag-host ng planta ng nuclear power at tambakan ng basura nito sa Hunter, depende sa konsultasyong pampubliko.",
+      "src_hash": "7e3fdf6fb96a"
     },
     "nsw.energy.on.2": {
-      "text": "Sinabi ni Newman na handa siyang mag-host ng planta ng nuclear power at tambakan ng nuclear waste sa Hunter, depende sa public consultation. Nangako rin ang partido na tatalikuran nila ang mga renewable energy zone ng estado.",
-      "src_hash": "84104d89dad4"
+      "text": "Nangako ang partido na tatalikuran ang mga renewable energy zone (REZ) ng estado. Ayon sa isa pang ulat, nangako ito na ihihinto ang renewables at buburahin ang mga REZ upang pumabor sa karbon, gas at nukleyar na mga opsyon.",
+      "src_hash": "f0dfc8df7329"
     },
     "nsw.housing.lab.1": {
-      "text": "Ang Badyet ng NSW para sa 2026-27 ay naglalaan ng pondo para sa isang pasilidad ng Modern Methods of Construction para sa prefabricated at modular na pabahay, kung saan magbubukas ang dalawang yugtong tender sa mga susunod na linggo. Naglalaan din ito ng $32.3 milyon sa loob ng apat na taon para gawing moderno ang sistema ng pag-apruba ng gusali, kabilang ang $1.6 milyon para sa regulatory framework at national certification system para sa mga pamamaraang ito.",
-      "src_hash": "58ac09520f79"
+      "text": "Kasama sa Badyet ng NSW para sa 2026-27 ang $32.3 milyon sa loob ng apat na taon para gawing moderno ang sistema ng pag-aapruba ng gusali, isama ito sa NSW Planning Portal, at subukan ang mga kasangkapang AI sa pagproseso ng lisensya. Pinalalawak din nito ang Pre-Sale Finance Guarantee, na may dagdag na $80.0 milyon para pondohan ang mga proyekto ng community housing provider.",
+      "src_hash": "b1e5735ba66f"
     },
     "nsw.housing.lab.2": {
-      "text": "Kasama sa Badyet ang rekord na puhunan na $6.6 bilyon para sa 8,400 bagong social housing na bahay, dagdag na $80.0 milyon para sa Pre-Sale Finance Guarantee, at $5.2 bilyon para sa apat na proyekto sa imprastraktura ng tubig upang mabuksan ang pabahay sa Western Sydney. Kasama rin dito ang $39.0 milyon para sa Temporary Accommodation program para sa mga taong walang tirahan o nasa panganib na maging walang tirahan.",
-      "src_hash": "3b16d45ca96f"
+      "text": "Magsasagawa ang Pamahalaan ng dalawang-yugtong tender para sa Modern Methods of Construction Innovation Facility para sa prefabricated at modular na pabahay. Sa Hunyo 29 ay magbubukas ito ng $4 milyong pakete ng grant para sa lokal na sektor ng MMC, na may mga grant na $20,000 hanggang $150,000 at hanggang $250,000.",
+      "src_hash": "69568703ae02"
     },
     "nsw.housing.lab.3": {
-      "text": "Simula 1 Hulyo 2026, hindi na sisingilin ang 9% foreign purchaser surcharge duty para sa mga pamumuhunan sa build-to-rent at retirement na may higit sa 50 yunit ng tirahan. Sinabi ng Minns Labor Government na tumaas ng 13.5 porsiyento ang mga pag-apruba sa pabahay ngayong taon at 30 porsiyentong mas mabilis ang mga pag-apruba sa pagpaplano.",
-      "src_hash": "0bdd43cbd5b2"
+      "text": "Sinabi ng Minns Labor Government na tumaas ng 13.5 porsyento ngayong taon ang mga pag-apruba sa pabahay, at 30 porsyentong mas mabilis na ang mga pag-apruba sa pagpaplano. Binanggit nito ang pamumuhunang $6.6 bilyon para sa 8,400 bagong bahay para sa social housing at higit sa 79,300 bahay na kasalukuyang ginagawa.",
+      "src_hash": "d647935d21bb"
     },
     "nsw.housing.lib.1": {
-      "text": "Sinabi ng lider ng Liberal na si Kellie Sloane na papayagan ng isang pamahalaang Coalition ang mga konseho na ibasura ang low- at mid-rise na reporma sa pabahay ng Labor. Pinapayagan ng mga reporma ang mga gusaling hanggang anim na palapag sa loob ng 800 metro mula sa 171 town centre at transport hub, at inaasahang makapagbibigay ng 112,000 tahanan sa loob ng limang taon.",
-      "src_hash": "fb188a6b9893"
+      "text": "Sinabi ni Liberal leader Kellie Sloane na bibigyan ng Coalition government ang mga konseho ng kapangyarihang ibasura ang low- at mid-rise housing reforms ng Labor. Pinapayagan ng mga reporma ang dual occupancies, terraces, townhouses at apartment na hanggang anim na palapag sa loob ng 800 metro mula sa 171 town centre at transport hub.",
+      "src_hash": "237db05dd631"
     },
     "nsw.housing.lib.2": {
-      "text": "Ayon sa polisiya ng NSW Coalition, mananatiling pareho ang mga target sa pabahay. Maaaring gumawa ang mga konseho ng sarili nilang master plan kung ipapakita nilang maihahatid nito ang parehong bilang ng mga bahay, at ang kasalukuyang mga patakaran ang ipapatupad kung walang aprubadong alternatibong plano.",
-      "src_hash": "c90fb501237b"
+      "text": "Sa ilalim ng patakaran, mananatiling pareho ang mga target sa pabahay. Maaaring gumawa ng sariling master plan ang mga konseho kung maipakikita nilang maihahatid nila ang parehong bilang ng bahay gaya ng low- at mid-rise reforms, at kung walang aprubadong alternatibong plano, ipatutupad ang umiiral na mga setting.",
+      "src_hash": "8447ded6bf17"
     },
     "nsw.housing.lib.3": {
-      "text": "Kasama sa housing supply package ng federal Coalition ang $5 bilyon na Housing Infrastructure Fund, na sinasabi nitong makapagbubukas ng hanggang 400,000 bahay. Iminumungkahi rin nitong bawasan ang National Construction Code, na sinasabi nitong magpapababa ng gastos sa pagtatayo ng bagong bahay ng hanggang $70,000.",
-      "src_hash": "d5bc1edbf9d3"
+      "text": "Iminumungkahi ng federal Coalition (hindi patakaran ng NSW) ang $5 bilyong Housing Infrastructure Fund para mabuksan ang hanggang 400,000 bahay. Iminumungkahi rin nitong bawasan ang National Construction Code upang mabawasan ng hanggang $70,000 ang gastos sa pagtatayo ng bagong bahay.",
+      "src_hash": "bffaa5327af7"
     },
     "nsw.housing.grn.1": {
       "text": "Iminumungkahi ng plano sa renta ng Greens para sa halalan sa 2027 ang 12-buwang pagyelo ng renta, at kinakailangang ibalik ng mga may-ari ng ari-arian ang mga dagdag na sinisingil mula 30 Hunyo 2026. Pagkatapos nito, maglalagay ng limitasyon sa pagtaas ng renta na 2% kada taon, na nakaugnay sa ari-arian, at gagawing pamantayan ang 2 taong nakapirming kontrata ng pag-upa.",
@@ -127,16 +139,16 @@
       "src_hash": "4fda74c53f27"
     },
     "nsw.transport.lab.1": {
-      "text": "Tumatakbo nang 12 buwan ang Transport Affordability Package ng Pamahalaan ng NSW. Kasama rito ang $100 na bawas sa car registration, pagbaba ng toll cap sa $50 kada linggo, at pagyelo ng Opal fares sa presyo ng 2025. Maglalaan din ng $2.6 milyon para sa pag-upgrade ng FuelCheck at pagpapatupad ng tumpak na pag-uulat ng presyo ng gasolina.",
-      "src_hash": "721c7f437c60"
+      "text": "Kasama sa Transport Affordability Package ng NSW Government, para sa susunod na 12 buwan, ang $100 na bawas sa car registration, pagbaba ng toll cap sa $50 kada linggo, at pag-freeze ng Opal fares sa presyo noong 2025. Naglalaan din ito ng $2.6 milyon para pagandahin ang FuelCheck at ipatupad ang tumpak na pag-uulat ng presyo ng gasolina.",
+      "src_hash": "7aab809434f1"
     },
     "nsw.transport.lab.2": {
-      "text": "Naglalaan ang badyet ng $2.4 bilyong bagong pamumuhunan para sa Parramatta Light Rail stage 2. Naglalaan din ito ng $6.5 bilyon sa loob ng 10 taon para sa New Electric Bus program, na sumasaklaw sa mga bagong electric bus at electric bus depot.",
-      "src_hash": "4263865ebbf7"
+      "text": "Kasama sa 2026–27 NSW Budget ang $2.4 bilyong bagong pamumuhunan para sa Parramatta Light Rail stage 2. Kasama rin dito ang $6.5 bilyon sa loob ng 10 taon para sa New Electric Bus program, na sumasaklaw sa mga bagong electric bus at electric bus depot.",
+      "src_hash": "5c37ba91b3ba"
     },
     "nsw.transport.lab.3": {
-      "text": "Kasama sa badyet ang $2.1 bilyon kada taon para sa pagpapanatili ng heavy rail, na inilalarawan nito bilang rekord. Kasama rin dito ang $121.6 milyon para palawakin ang Rail Operations Centre at magtatag ng mabilisang incident response teams sa network ng Sydney Trains.",
-      "src_hash": "cc062cadf48d"
+      "text": "Nakasaad sa badyet ang $2.1 bilyong taunang pamumuhunan sa pagpapanatili ng heavy rail, na inilarawan bilang rekord, at $121.6 milyon para palakasin ang pagtugon sa insidente sa network ng Sydney Trains. Kasama sa pondo para sa kalsada ang dagdag na $212.5 milyon para sa kaligtasan sa kalsada at $400.0 milyon, sa pakikipagtulungan sa Australian Government, para sa pag-upgrade ng Windsor Road sa Rouse Hill.",
+      "src_hash": "aa534d59ed2c"
     },
     "nsw.transport.lib.1": {
       "text": "Sinabi ni Speakman na maglalabas ng mga anunsyo ang Coalition \"nang maaga bago ang susunod na halalan\". Hindi niya sinabi kung paano popondohan ang mga proyekto at sinabing susuriin ng partido ang \"isang buong hanay\" ng mga opsyon.",
@@ -147,32 +159,32 @@
       "src_hash": "6306dc37fad8"
     },
     "nsw.transport.grn.1": {
-      "text": "Kabilang sa mga layunin ng patakaran ng Greens ang pagtigil sa pagtatayo ng city motorways at paglilipat ng pondong iyon sa active at public transport. Layunin din nilang unti-unting alisin ang mga kaayusang Public Private Partnership para sa mga proyekto sa transportasyon.",
-      "src_hash": "c87248cbe933"
+      "text": "Sinasabi ng Greens NSW na magsisikap sila na wakasan ang pagtatayo ng city motorway at ilipat ang pondo sa active at public transport. Layunin din nilang unti-unting alisin ang Public Private Partnerships para sa mga proyekto sa transportasyon at magsimula ng programa para ibalik ang mga dating itinigil na serbisyo ng regional rail.",
+      "src_hash": "33a86a79a4de"
     },
     "nsw.transport.on.1": {
       "text": "Walang patakaran sa transportasyon na natagpuan.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "Kasama sa Badyet ang $10.3 bilyong dagdag na pondo para sa kalusugan at $9.2 bilyon sa loob ng apat na taon para sa bago at inayos na mga paaralan. Kasama rin dito ang $116.7 bilyong infrastructure program, na sinasabi ng Pamahalaan na mas malaki kaysa sa anumang naunang programang isinagawa ng NSW Government.",
-      "src_hash": "e3d66313ad32"
+      "text": "Kasama sa Badyet ang $10.3 bilyong dagdag na pondo para sa kalusugan, $9.2 bilyon para sa mga paaralan, at 50% na dagdag na pondo para sa mga serbisyong pang-unahan sa karahasan sa tahanan at pamilya. Nakalista rin dito ang $3.0 bilyon para sa mga rehiyonal na ospital at pasilidad pangkalusugan, at $4.1 bilyon para sa mga paaralan sa Western Sydney.",
+      "src_hash": "dfd7db9533d8"
     },
     "nsw.budget.lab.2": {
-      "text": "Ang 12-buwang Transport Affordability Package ay may kabuuang $561.4 milyon. Kasama rito ang pagbaba ng toll cap mula $60 patungong $50 kada linggo, na ipatutupad simula 6 Hulyo 2026, at $100 na diskuwento sa pagpaparehistro ng pribadong sasakyan ($80 para sa motorsiklo).",
-      "src_hash": "ffd2489e48bf"
+      "text": "Kabilang sa mga hakbang laban sa mataas na presyo ang 12-buwang Transport Affordability Package na nagkakahalaga ng $561.4m, na may $100 na diskwento sa rehistro ng pribadong sasakyan ($80 para sa motorsiklo), $50 kada linggong limitasyon sa toll, at pagyeyelo ng pamasahe sa Opal sa presyo ng 2025. Pinananatili ng Badyet ang payroll tax sa 5.45 porsyento at ang $1.2 milyong walang-buwis na threshold.",
+      "src_hash": "bdff9c09c591"
     },
     "nsw.budget.lib.1": {
-      "text": "Sa tugon nito sa badyet, iminungkahi ng Coalition na itaas ang threshold ng payroll tax mula $1.2 milyon patungong $1.5 milyon, na naka-index sa consumer price index. Iminungkahi rin nitong ibaba ang rate mula 5.45% patungong 4.75% para sa mga negosyong may payroll na mas mababa sa $10 milyon.",
-      "src_hash": "3f1bc99e18b2"
+      "text": "Sa kanilang tugon sa badyet, iminumungkahi ng Coalition na itaas ang payroll tax threshold mula $1.2 milyon tungo sa $1.5 milyon, na isasaayos batay sa consumer price index. Iminumungkahi rin nilang ibaba ang rate mula 5.45% tungong 4.75% para sa mga negosyong may payroll na wala pang $10 milyon.",
+      "src_hash": "edf05d3b4608"
     },
     "nsw.budget.lib.2": {
-      "text": "Sa ilalim ng panukala, ang negosyong may $2 milyong taunang sahod ay magbabayad ng $23,750 na payroll tax sa halip na $43,600. Sinasabi ng Liberals na aalisin ng mga pagbabago ang humigit-kumulang 4000 negosyo sa sistema ng payroll tax.",
-      "src_hash": "0101b3a9d074"
+      "text": "Sinasabi ng Liberals na aalisin ng mga pagbabago ang humigit-kumulang 4000 negosyo sa sistema ng payroll tax. Ayon sa halimbawa sa artikulo, ang negosyong may $2 milyong sahod ay magbabayad ng $23,750 sa halip na $43,600.",
+      "src_hash": "e6d76f8c5fa8"
     },
     "nsw.budget.lib.3": {
-      "text": "Sinasabi ng Coalition na maghahanap ito ng paraan upang mapunan ang nawalang kita, ngunit hindi pa ito nagbigay ng detalye nang ianunsyo ang patakaran. Inaasahan ng mga papeles ng badyet ng estado ang $943 milyong dagdag na payroll tax sa susunod na apat na taon.",
-      "src_hash": "f4eb91f5c55a"
+      "text": "Sinabi ng Coalition na maghahanap ito ng paraan para mapunan ang nawalang kita, pero ayon sa pinagkunan, walang ibinigay na detalye. Inaasahan sa mga dokumento ng badyet ang karagdagang $943 milyon mula sa buwis sa sahod (payroll tax) sa susunod na apat na taon.",
+      "src_hash": "f85ef45c569e"
     },
     "nsw.budget.grn.1": {
       "text": "Alisin ang limitasyon sa sahod ng sektor publiko.",
@@ -195,76 +207,80 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "Kasama sa 2026–27 Budget ng Pamahalaan ng NSW ang $10.3 bilyong dagdag na pondo para sa kalusugan, $9.2 bilyon para sa mga paaralan, at 50% na dagdag na pondo para sa mga frontline na serbisyo ng domestic at family violence.",
-      "src_hash": "de8c3d93ec7d"
+      "text": "Kasama sa 2026–27 Budget ng NSW Government ang Infrastructure Statement, na sumasaklaw sa programa nitong pamumuhunan sa imprastraktura sa susunod na apat na taon. Kasama rin dito ang Performance and Wellbeing Statement, na nag-uulat tungkol sa pagganap ng mga serbisyo ng pamahalaan.",
+      "src_hash": "6913768dd4f9"
     },
     "nsw.services.lab.2": {
-      "text": "Kasama sa Budget ang $3.0 bilyon para sa mga rehiyonal na ospital at pasilidad pangkalusugan, $2.3 bilyon para sa bago at inayos na rehiyonal na paaralan, at $910.9 milyon para ibalik ang mga kalsadang nasira ng mga natural na sakuna. Para sa Western Sydney, kasama rito ang $4.1 bilyon para sa mga paaralan, $3.8 bilyon para sa mga ospital at $3.5 bilyon para sa imprastruktura ng transportasyon at mga kalsada.",
-      "src_hash": "aada4e3f2e99"
-    },
-    "nsw.services.lab.3": {
-      "text": "Sinasabi ng Minns Labor Government na magpapakilala ito ng batas sa Oktubre para sa Workplace Protection Orders, sa simula ay para sa mga retail na lugar ng trabaho. Ang paglabag sa isang order ay may parusang hanggang dalawang taon ng pagkakakulong, multang $5,500, o pareho, at susuriin muli ang mga batas pagkalipas ng tatlong taon.",
-      "src_hash": "7b1b7f655e52"
+      "text": "Sinabi ng Minns Labor Government na maglalabas ito ng panukalang batas sa Oktubre para sa Workplace Protection Orders, na maaaring ipataw ng mga korte upang pigilan ang mga tao sa pag-stalk, pananakot o pananakit sa mga manggagawa. Sa simula, ang mga kautusang ito ay ipatutupad sa mga lugar ng trabaho sa retail, at ang paglabag dito ay may parusang hanggang dalawang taong pagkakakulong, multang $5,500, o pareho.",
+      "src_hash": "8e53f7bef0f8"
     },
     "nsw.services.lib.1": {
-      "text": "Sinabi ni NSW Opposition Leader Kellie Sloane na magpapakilala ang isang pamahalaang Coalition ng batas pagkatapos ng halalan sa Marso upang protektahan ang mga pulis na sangkot sa mga habulan na nagdudulot ng kamatayan o pinsala. Ilalapat lamang ang proteksyon kung kumilos ang mga pulis nang tapat, ayon sa batas, at walang kapabayaan, at ililipat sa estado ang anumang pananagutang sibil.",
-      "src_hash": "73ad201c5b4d"
+      "text": "Sinabi ni Liberal Leader Kellie Sloane na magpapasa ang isang Coalition government ng batas pagkatapos ng halalan sa Marso upang bigyan ang mga pulis sa mga habulan ng mas malawak na proteksyon laban sa kriminal at sibil na pananagutan. Ipatutupad ito sa mga opisyal na kumilos nang tapat, legal, at walang kapabayaan, at ang anumang sibil na pananagutan ay ililipat sa estado upang makapaghain pa rin ng kompensasyon ang mga nasaktan.",
+      "src_hash": "9b74ff1877ee"
     },
     "nsw.services.lib.2": {
-      "text": "Iminumungkahi ng schools plan ng federal Coalition (walang patakarang partikular sa NSW para sa paaralan na lumalabas sa mga sanggunian) ang pagbabalik sa isang taóng akreditasyon ng guro, mga pahayag ng inaasahang asal ng mga mag-aaral, at isang daan mula sa beterano patungo sa pagiging guro. Sinasabi nitong igagalang nito ang mga umiiral na kasunduan sa pondo sa mga estado at teritoryo.",
-      "src_hash": "e84f5ebbb669"
+      "text": "Sinabi ni Sloane na maaaring lumawak ang mga proteksyon nang lampas sa mga paghabol, at sumasaklaw sa \"lahat ng tungkulin\", kabilang ang paggamit ng taser, habang pinag-uusapan pa ang mga detalye. Sinabi ng Ministro ng Pulisya ng NSW na kailangan pa ng mas maraming detalye at na mayroon nang ganap na proteksyon ang mga pulis laban sa pananagutang sibil.",
+      "src_hash": "5a0e0ffea998"
+    },
+    "nsw.services.lib.3": {
+      "text": "Tungkol sa mga paaralan, walang ibinigay na patakaran ng NSW Coalition ang mga sanggunian, ngunit sinasabi ng federal Coalition na aalisin nito ang mga prayoridad na cross-curricular tungkol sa kasaysayan at kultura ng mga Indigenous, pakikipag-ugnayan sa Asia, at sustainability. Sinasabi rin nito na susuportahan nito ang pagbabalik sa isang taong akreditasyon ng guro at igagalang nito ang mga umiiral na kasunduan sa pondo sa mga estado at teritoryo.",
+      "src_hash": "2ad5d1cef387"
     },
     "nsw.services.grn.1": {
-      "text": "Sinasabi ng Greens NSW na dapat available ang primary care nang walang out-of-pocket na gastos, at gayundin ang dental at mental health services. Sinasabi rin nila na hindi dapat tumanggap ng public subsidies ang pribadong health system, at dapat ilipat ang mga subsidy mula sa pribadong health insurance patungo sa public health system.",
-      "src_hash": "a4daad2d15e0"
+      "text": "Layunin ng patakaran sa kalusugan ng Greens NSW ang mga klinikang pinondohan ng publiko na nag-aalok ng primary, specialist at allied healthcare nang walang gastos mula sa sariling bulsa. Sinasabi rin nito na dapat maging available ang serbisyo sa ngipin at kalusugang pangkaisipan nang walang gastos mula sa sariling bulsa.",
+      "src_hash": "753682521133"
     },
     "nsw.services.grn.2": {
-      "text": "Sinasabi ng Greens NSW na popondohan nila ang lahat ng public schools hanggang sa kahit man lang 100% ng Schooling Resource Standard (dagdag ang needs-based loadings). Sinasabi rin nilang magbibigay sila ng dalawang taong libreng public preschool para sa lahat ng bata at tatanggalin ang lahat ng bayarin at singil para sa mga estudyante ng TAFE.",
-      "src_hash": "3947f6f7b29c"
+      "text": "Layunin ng Greens NSW na alisin ang co-payment para sa mga iniresetang gamot na nakalista sa Pharmaceutical Benefits Scheme. Layunin din nilang ilipat ang mga pampublikong subsidyo mula sa pribadong health insurance patungo sa pampublikong sistema ng kalusugan.",
+      "src_hash": "66f9d159ed3b"
+    },
+    "nsw.services.grn.3": {
+      "text": "Layunin ng patakaran ng NSW Greens sa edukasyon na pondohan ang lahat ng pampublikong paaralan nang hindi bababa sa 100% ng Schooling Resource Standard kasama ang mga karagdagang pondo batay sa pangangailangan. Iminumungkahi rin nito ang dalawang taon ng libreng pampublikong preschool at ang pag-alis ng bayad para sa mga mag-aaral ng TAFE, na may 100% ng pondo ng pampublikong VET na mapupunta sa TAFE.",
+      "src_hash": "2c596618d761"
     },
     "nsw.services.on.1": {
-      "text": "Sinasabi ng website ng partido na hanggang $3 bilyon ang nawawala bawat taon dahil sa mapanlinlang na mga claim at maling paggamit ng Medicare. Sinabi ni Peter Breadon ng Grattan Institute na ang binanggit na pigura mula sa 2023 review ay tumutukoy sa hindi pagsunod ng mga provider, hindi sa panloloko ng publiko.",
-      "src_hash": "1221172c2f1c"
+      "text": "Iminungkahi ng Federal One Nation na lagyan ng photo ID ang mga Medicare card, buwagin ang Therapeutic Goods Administration at ilipat ang mga mahahalagang tungkulin nito sa departamento ng kalusugan, at umatras sa World Health Organization. Pinuna nina Peter Breadon ng Grattan Institute at Danielle McMullen ng AMA ang ilan sa mga panukalang ito.",
+      "src_hash": "09e8ea17dc9f"
     },
     "nsw.other.lab.1": {
-      "text": "Itinatakda ng NSW State Migration Plan ang mga estratehikong prayoridad para sa 2024–28, kabilang ang paggamit ng migrasyon upang matugunan ang pangangailangan sa kasanayan sa mga lugar na may kritikal na kakulangan. Pinangalanan nito ang anim na Critical Skills Areas: konstruksyon, net zero at energy transition, care and support, digital at cyber, agrikultura at agrifood, at advanced manufacturing.",
-      "src_hash": "8c5f3207e901"
+      "text": "Sinabi ng NSW Labor na bubuuin ng New South Wales ang bago nitong fleet ng tren sa loob ng bansa sa halip na bilhin ito mula sa China o South Korea. Ayon dito, magreresulta ito sa 780 trabaho sa konstruksyon at 550 pangmatagalang trabaho sa pagmamanupaktura, alinman sa Teralba o Broadmeadow, at may isang lugar pa ring pipiliin.",
+      "src_hash": "7e3f7ddf67f7"
     },
     "nsw.other.lab.2": {
-      "text": "Sinasabi ng Plan na malabong ganap na matugunan ang pangangailangan ng anim na lugar na ito sa pamamagitan lamang ng domestikong pagsasanay sa kasanayan, at maaari itong suportahan ng migrasyon. Sinasabi rin nitong responsable ang Australian Government sa pagpapatakbo ng sistema ng imigrasyon, at nakikipagtulungan dito ang NSW sa mga ibinahaging prayoridad.",
-      "src_hash": "28a495b6a347"
+      "text": "Sinabi ng NSW Labor na napunan na ang lahat ng posisyon sa kanilang programang $250 milyon para kumuha ng 1,300 council apprentice. Ayon dito, magdadagdag sila ng 400 puwesto sa susunod na taon.",
+      "src_hash": "8fb4e9e14bd2"
     },
     "nsw.other.lab.3": {
-      "text": "Tungkol sa antas ng migrasyon sa buong bansa, kung saan walang patakarang tiyak sa NSW na binanggit ang mga sanggunian, sinabi ng Immigration Minister na si Tony Burke ng federal na pamahalaang Labor na nais niyang bumaba ang netong overseas migration mula sa mga 292,130 tungo sa 225,000 kada taon pagsapit ng 2028. Kasama rin sa pakete ang ballot system para sa programang Working Holiday Maker at mas mahigpit na patakaran sa student visa.",
-      "src_hash": "ebe36d1b4b4d"
+      "text": "Ang NSW State Migration Plan 2024–28 ay nagtatakda ng anim na Critical Skills Areas kung saan maaaring makatulong ang migrasyon sa pangangailangan ng lakas-paggawa: konstruksyon, net zero at energy transition, pangangalaga at suporta, digital at cyber, agrikultura at agrifood, at advanced manufacturing. Sinasabi nito na responsibilidad ng Pamahalaang Australian ang pagpapatakbo ng sistema ng imigrasyon.",
+      "src_hash": "24c03ac78a6a"
     },
     "nsw.other.lib.1": {
-      "text": "Iminumungkahi ng federal Coalition na bawasan ang netong overseas migration sa 100,000 kada taon sa 2028-29 at 2029-30, saka 130,000 sa 2030-31 at 160,000 sa 2031-32. Iminumungkahi rin nilang bawasan ng mga 650,000 sa loob ng apat na taon ang bilang ng mga may hawak ng temporary visa.",
-      "src_hash": "c8d7d7e28e60"
+      "text": "Iminumungkahi ng federal Coalition (walang NSW-specific na patakaran ang mga sanggunian tungkol dito) na bawasan ang net overseas migration sa 100,000 kada taon sa unang dalawang taon, at pagkatapos ay 130,000 at 160,000 sa sumunod na dalawang taon. Iminumungkahi rin nitong bawasan ng humigit-kumulang 650,000 ang mga may temporary visa sa loob ng apat na taon, habang nililimitahan sa 185,000 na puwesto kada taon ang permanent skilled program.",
+      "src_hash": "08c592eeea72"
     },
     "nsw.other.lib.2": {
-      "text": "Iminumungkahi ng federal Coalition na alisin ang Temporary Graduate Visas, maliban sa mga estudyanteng nasa PhD, kalusugan, edukasyon, at mga unibersidad sa rehiyon. Itatakda rin nila ang bilang ng bagong international student sa 240,000 at papanatilihin ang permanent skilled program sa limitasyong 185,000 puwesto kada taon.",
-      "src_hash": "92db16f05455"
+      "text": "Iminumungkahi ng federal Coalition ang pagbuwag sa Temporary Graduate Visas, maliban sa mga estudyante ng PhD, kalusugan, edukasyon, at rehiyonal na unibersidad. Itatakda rin nito ang 240,000 bilang limitasyon sa bagong enrolment ng international students at paghihigpitan ang karamihan sa mga secondary applicant.",
+      "src_hash": "619b8eaf7423"
     },
     "nsw.other.lib.3": {
-      "text": "Sinabi ng federal Coalition na nakipagtulungan sila sa Parliamentary Budget Office at tinatayang magkakaroon ang pakete ng maliit ngunit positibong epekto sa badyet na mga $260 milyon sa loob ng apat na taon. Sinabi rin nilang isasama ang pakete sa mga costing na ilalabas bago ang susunod na eleksyon.",
-      "src_hash": "6b13ebca07ee"
+      "text": "Sinasabi ng federal Coalition na nakipagtulungan ito sa Parliamentary Budget Office at tinatayang magkakaroon ng maliit na positibong epekto sa badyet ang kanilang migration package na humigit-kumulang $260 milyon sa loob ng apat na taon. Sinasabi rin nitong ilalabas ang buong costings bago ang susunod na federal election.",
+      "src_hash": "4b380ce0d75b"
     },
     "nsw.other.grn.1": {
-      "text": "Ang plano ng federal Greens sa imigrasyon ay magpapalawak ng humanitarian intake sa 50,000 puwesto bawat taon at magdaragdag ng pribadong sponsorship program na walang limitasyon. Tatapusin din nito ang offshore detention, at dadalhin sa Australia ang mga taong nasa Papua New Guinea o Nauru pa rin, na may opsyon na permanenteng manirahan.",
-      "src_hash": "a57b654a0dae"
-    },
-    "nsw.other.grn.2": {
-      "text": "Hindi iminumungkahi ng federal Greens na bawasan ang kabuuang bilang ng migrasyon at sinasabi nilang \"nakikinabang ang Australia sa imigrasyon\". Sa pabahay, tinatanggihan nila ang ugnayan nito sa migrasyon at itinuturo ang proteksyon para sa mga nangungupahan, pagdaragdag ng pampubliko at abot-kayang pabahay, at pagbubuwis sa mga mayayamang namumuhunan sa ari-arian.",
-      "src_hash": "b3e0a037d998"
+      "text": "Ang plano ng federal Greens sa imigrasyon, na walang posisyong partikular sa NSW na ibinigay sa mga sanggunian na ito, ay magpapalawak ng humanitarian intake sa 50,000 puwesto bawat taon at magdaragdag ng bagong pribadong programa ng sponsorship na walang takdang bilang. Magpapakilala rin ito ng 7-araw na limitasyon sa panahon ng pagkakakulong sa imigrasyon.",
+      "src_hash": "7e34ecda485d"
     },
     "nsw.other.on.1": {
-      "text": "Iminumungkahi ng federal na partidong One Nation na bawasan ang migrasyon ng 750,000 puwesto sa loob ng tatlong taon, kaya magiging negatibo ang net overseas migration sa panahong iyon. Pagkatapos nito, papanatilihin nito ang limitasyon na 130,000 net overseas migration bawat taon.",
-      "src_hash": "56b4f767de16"
+      "text": "Babawasan ng federal na plano ng One Nation ang imigrasyon ng 750,000 puwesto sa loob ng tatlong taon, at magiging negatibo ang net overseas migration sa panahong iyon. Pagkatapos nito, magtatakda ito ng limitasyon sa net overseas migration na 130,000 kada taon.",
+      "src_hash": "cd7b820a1df7"
     },
     "nsw.other.on.2": {
-      "text": "Iminumungkahi ng federal na partidong One Nation na bawasan ang mga puwesto para sa international student mula 590,000 tungong 350,000, at ang populasyon ng temporary graduate visa mula 270,000 tungong 40,000. Babawasan nito sa zero ang mga visa para sa pamilya ng international student at ng skilled migrant, ipagbabawal habambuhay ang mga visa overstayer, at papanatilihin ang PALM at working holiday maker programs.",
-      "src_hash": "6e8e46f71446"
+      "text": "Sa ilalim ng federal na plano ng One Nation, lilimitahan sa higit lamang sa 100,000 kada taon ang student visa. Babawasan sa zero ang mga visa para sa pamilya ng mga skilled migrant, at tatanggihan din ang mga pamilya ng international students, maliban sa mga pamilya ng postgraduate researchers. Bibigyan ng tatlong buwan ang mga overstayer ng visa para umalis, o haharap sila sa habambuhay na pagbabawal.",
+      "src_hash": "5d119a66e75f"
+    },
+    "nsw.other.on.3": {
+      "text": "Pananatilihin ng federal na plano ng One Nation ang mga patakaran para sa seasonal worker programs, kabilang ang working holiday makers at ang PALM scheme. Ititigil din nito ang migrasyon mula sa mga bansang itinuturing ng Department of Foreign Affairs and Trade na \"do not travel\" dahil sa terorismo o iba pang matinding panganib sa seguridad.",
+      "src_hash": "a1b4e89c31ef"
     },
     "nsw.polls.1": {
       "text": "May hawak ang Labor na 46 sa 93 upuan, isang upuan na kulang sa mayorya.",

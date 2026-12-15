@@ -63,56 +63,68 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Proračun NSW-a za 2026.–27. predviđa 480,0 milijuna $ bezkamatnih zajmova i 77,1 milijun $ popusta u okviru programa Home Energy Saver. Također predviđa nastavak financiranja od 2,5 milijardi $ putem Transmission Acceleration Facility, uključujući 224,8 milijuna $ za novu prijenosnu infrastrukturu, čime se podupire 2,5 gigavata mrežnog kapaciteta do 2029.",
-      "src_hash": "cbccf338334e"
+      "text": "Laburistička vlada Minnsa uvela je Prijedlog zakona o izmjeni Zakona o energetici (određivanje prioriteta obnovljivim izvorima energije) iz 2026., koji bi ministru energetike omogućio da utvrdi projekte obnovljive energije najvišeg prioriteta za ubrzano odobravanje. Vlada tvrdi da zakon ne bi uklonio zahtjeve za procjenu utjecaja na okoliš ili zajednicu.",
+      "src_hash": "3d4659f269f3"
+    },
+    "nsw.energy.lab.2": {
+      "text": "Proračun NSW-a za 2026./27. uključuje 480,0 milijuna $ kamata bez zajmova u okviru programa Home Energy Saver i 77,1 milijun $ popusta u okviru istog programa. Također uključuje nastavak financiranja Transmission Acceleration Facility u iznosu od 2,5 milijardi $, čime se podržava 2,5 gigavata kapaciteta mreže do 2029.",
+      "src_hash": "9691a16a8799"
+    },
+    "nsw.energy.lab.3": {
+      "text": "Proračun predviđa 225,0 milijuna $ za niskougljične industrijske proizvode. Također uključuje odredbu da NSW doprinese održavanju rada taljonice aluminija Tomago dok australska vlada završava pregovore s taljonicom.",
+      "src_hash": "39ea2e19fb24"
     },
     "nsw.energy.lib.1": {
-      "text": "Predložena politika oporbe u NSW-u drastično bi smanjila New England Renewable Energy Zone. Zona je jedna od pet proglašenih u NSW-u i osmišljena je za podršku do osam gigavata.",
-      "src_hash": "6de83fe3c35c"
+      "text": "Predloženo stajalište oporbe NSW-a smanjilo bi opseg zone obnovljivih izvora energije New England Renewable Energy Zone. To je jedna od pet proglašenih zona za vjetar i sunce u NSW-u i namijenjena je podršci do osam gigavata.",
+      "src_hash": "2e31efc56e2d"
     },
     "nsw.energy.lib.2": {
-      "text": "Federalna koalicija kaže da bi poništila četiri zone za offshore vjetroelektrane, uključujući Hunter i Illawarra, te ukinula Climate Change Act 2022. Također bi uklonila safeguard mechanism, ukinula New Vehicle Efficiency Standard i ukinula sve zakonske zabrane nuklearne energije.",
-      "src_hash": "4adfbceb076d"
+      "text": "Savezna koalicija tvrdi da bi Vlada Taylor Coalition ukinula obvezne ciljeve neto nule, ukinula zabranu nuklearne energije i otkazala četiri zone za vjetroelektrane na moru. Tvrdi da bi zakone o tim ciljevima uputila u roku od 30 dana nakon izbora.",
+      "src_hash": "a8cd1387b0d1"
     },
     "nsw.energy.lib.3": {
-      "text": "Federalna Koalicija kaže da bi radila s vlasnicima termoelektrana na ugljen kako bi se ta proizvodnja održavala u radu „što dulje i što intenzivnije“. Također kaže da bi podržala ugljen, plin, hidroenergiju, nuklearnu energiju, baterije i obnovljive izvore „na pravim mjestima“ te da bi u roku od 30 dana od izbora uvela zakonski prijedlog.",
-      "src_hash": "fb1167acbd56"
+      "text": "Savezna koalicija tvrdi da bi udvostručila kritične zalihe goriva na 60 dana i podržala više od 1 milijarde litara novog skladišnog kapaciteta kroz Australian Fuel Security Facility vrijedan 800 milijuna australskih dolara. Također predlaže Fuel Price Shield, koji prepolovljuje porez na gorivo kada globalna cijena nafte ostane iznad 100 američkih dolara po barelu dva tjedna.",
+      "src_hash": "0cef158178bd"
     },
     "nsw.energy.grn.1": {
-      "text": "Greens NSW predlažu obvezne minimalne standarde energetske učinkovitosti za stambene jedinice u najmu, uključujući javno i socijalno stanovanje. Također predlažu „klimatski okidač“ (greenhouse trigger) prema kojem bi projekti s energetski povezanim emisijama većim od 10.000 tona CO2e godišnje morali usvojiti mjere učinkovitosti s razdobljem povrata od četiri godine ili kraćim.",
-      "src_hash": "8271f9863306"
+      "text": "Greens NSW tvrde da se spaljivanje fosilnih goriva ili drva iz starih šuma mora brzo postupno ukinuti. Također podržavaju ukidanje izravnih i neizravnih subvencija za fosilna goriva i zamjenu sadašnjeg energetskog tržišta tržištem koje prodaje energiju po pravednim cijenama.",
+      "src_hash": "d7fe395d13ca"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Greens NSW podržavaju obvezne minimalne standarde energetske učinkovitosti za stambene jedinice u najmu, uključujući javne i zajedničke stanove. Također podržavaju financijsku pomoć za kućanstva s niskim primanjima radi financiranja nadogradnji učinkovitosti.",
+      "src_hash": "5cd730200591"
     },
     "nsw.energy.on.1": {
-      "text": "Vođa stranke One Nation u NSW-u Mike Newman kaže da bi ukinuo zabrane rudarenja urana i da ugljen i nuklearna energija trebaju biti dio buduće energetske strukture države. Plan zatvaranja termoelektrane na ugljen Eraring nazvao je „ekonomskim samoubojstvom“.",
-      "src_hash": "50733b5bea5a"
+      "text": "Lider stranke NSW One Nation Mike Newman kaže da bi preokrenuo zabrane rudarenja uranija te ulagao u termoelektrane na ugljen i nuklearne elektrane. Plan o zatvaranju termoelektrane na ugljen Eraring naziva \"ekonomskim samoubojstvom\" i kaže da bi rado ugostio nuklearnu elektranu i odlagalište otpada u Hunteru, podložno javnim konzultacijama.",
+      "src_hash": "7e3fdf6fb96a"
     },
     "nsw.energy.on.2": {
-      "text": "Newman kaže da bi rado ugostio nuklearnu elektranu i odlagalište nuklearnog otpada u regiji Hunter, uz podložnost javnim konzultacijama. Stranka je također obećala napustiti državne zone obnovljive energije.",
-      "src_hash": "84104d89dad4"
+      "text": "Stranka je obećala napustiti zone obnovljivih izvora energije (REZ) u državi. Drugo izvješće kaže da je obećala zaustaviti obnovljive izvore i ukinuti REZ-ove u korist opcija temeljenih na ugljenu, plinu i nuklearnoj energiji.",
+      "src_hash": "f0dfc8df7329"
     },
     "nsw.housing.lab.1": {
-      "text": "Proračun NSW-a za 2026./27. ulaže u objekt za moderne metode gradnje prefabriciranih i modularnih stanova, a dvostupanjski natječaj otvorit će se u narednim tjednima. Također osigurava 32,3 milijuna dolara kroz četiri godine za modernizaciju sustava izdavanja građevinskih dozvola, uključujući 1,6 milijuna dolara za regulatorni okvir i nacionalni sustav certificiranja za te metode.",
-      "src_hash": "58ac09520f79"
+      "text": "Proračun NSW-a za 2026./27. uključuje 32,3 milijuna dolara tijekom četiri godine za modernizaciju sustava odobravanja gradnje, njegovu integraciju u NSW Planning Portal i pilot-projekte s alatima umjetne inteligencije za obradu dozvola. Također proširuje Pre-Sale Finance Guarantee, uz dodatnih 80,0 milijuna dolara za jamčenje projekata pružatelja stambenih usluga zajednice.",
+      "src_hash": "b1e5735ba66f"
     },
     "nsw.housing.lab.2": {
-      "text": "Proračun uključuje rekordnih 6,6 milijardi dolara ulaganja u 8.400 novih stanova socijalnog stanovanja, dodatnih 80,0 milijuna dolara za Pre-Sale Finance Guarantee te 5,2 milijarde dolara za četiri projekta vodne infrastrukture kako bi se otključala stanogradnja u zapadnom Sydneyu. Također uključuje 39,0 milijuna dolara za program privremenog smještaja za osobe koje su beskućnici ili im prijeti beskućništvo.",
-      "src_hash": "3b16d45ca96f"
+      "text": "Vlada će provesti dvofazni natječaj za Inovacijski centar za moderne metode gradnje (Modern Methods of Construction Innovation Facility) za prefabricirane i modularne stambene objekte. Dana 29. lipnja otvorit će paket bespovratnih potpora od 4 milijuna dolara za lokalni sektor MMC-a, s potporama od 20.000 do 150.000 dolara i do 250.000 dolara.",
+      "src_hash": "69568703ae02"
     },
     "nsw.housing.lab.3": {
-      "text": "Od 1. srpnja 2026. porez na kupnju nekretnina za strane kupce od 9% neće se naplaćivati za ulaganja u gradnju za najam i domove za umirovljenike s više od 50 stanova. Minnsova laburistička vlada tvrdi da su odobrenja za stanogradnju ove godine porasla 13,5 posto, a planska odobrenja su 30 posto brža.",
-      "src_hash": "0bdd43cbd5b2"
+      "text": "Vlada laburista Minnsa tvrdi da su odobrenja za stanogradnju ove godine porasla za 13,5 posto, a planska odobrenja su 30 posto brža. Navodi ulaganje od 6,6 milijardi dolara u 8.400 novih domova za socijalno stanovanje i više od 79.300 domova koji su u gradnji.",
+      "src_hash": "d647935d21bb"
     },
     "nsw.housing.lib.1": {
-      "text": "Voditeljica Liberalne stranke Kellie Sloane kaže da bi koalicijska vlada omogućila općinama da ukinu laburističke reforme stanovanja niske i srednje visine. Te reforme dopuštaju zgrade visine do šest katova unutar 800 metara od 171 gradskog središta i prometnog čvorišta, a procjenjuje se da će u pet godina donijeti 112.000 stanova.",
-      "src_hash": "fb188a6b9893"
+      "text": "Čelnica Liberalne stranke Kellie Sloane kaže da bi vlada Koalicije gradskim vijećima dala ovlast da ukinu laburističke reforme stambene gradnje niske i srednje visine. Te reforme dopuštaju dvojne stambene jedinice, nizove kuća, stambene kuće s manje katova i stanove do šest katova unutar 800 metara od 171 središta naselja i prometnog čvorišta.",
+      "src_hash": "237db05dd631"
     },
     "nsw.housing.lib.2": {
-      "text": "Prema politici NSW koalicije, ciljevi za stanogradnju ostali bi isti. Općine bi mogle izraditi vlastite generalne planove ako pokažu da bi isporučile isti broj domova, a postojeća pravila primjenjivala bi se ako se nijedan alternativni plan ne odobri.",
-      "src_hash": "c90fb501237b"
+      "text": "Prema ovoj politici, ciljevi za izgradnju stanova ostali bi isti. Gradska vijeća mogla bi izraditi vlastite generalne planove ako pokažu da će osigurati isti broj domova kao i reforme stambene gradnje niske i srednje visine. Ako se alternativni plan ne odobri, primjenjivala bi se postojeća pravila.",
+      "src_hash": "8447ded6bf17"
     },
     "nsw.housing.lib.3": {
-      "text": "Paket koalicije na saveznoj razini za povećanje ponude stanova uključuje Fond za stambenu infrastrukturu vrijedan 5 milijardi dolara, za koji tvrde da bi mogao otključati do 400.000 domova. Također predlaže smanjenje Nacionalnog građevinskog kodeksa, za koji tvrde da bi smanjio trošak gradnje novog doma za do 70.000 dolara.",
-      "src_hash": "d5bc1edbf9d3"
+      "text": "Savezna Koalicija (nije politika NSW-a) predlaže Fond za stambenu infrastrukturu vrijedan 5 milijardi dolara kako bi se otključalo do 400.000 domova. Predlaže i izmjene Nacionalnog građevinskog kodeksa kako bi se trošak gradnje novog doma smanjio za do 70.000 dolara.",
+      "src_hash": "bffaa5327af7"
     },
     "nsw.housing.grn.1": {
       "text": "Plan Zelenih za najamnine na izborima 2027. predlaže zamrzavanje najamnina na 12 mjeseci, uz obvezu stanodavaca da vrate povišice naplaćene od 30. lipnja 2026. Nakon toga bi povišice najamnine bile ograničene na 2% godišnje, vezano uz nekretninu, a ugovori o najmu na određeno vrijeme od 2 godine postali bi standard.",
@@ -127,12 +139,12 @@
       "src_hash": "4fda74c53f27"
     },
     "nsw.transport.lab.1": {
-      "text": "U priopćenju od 6. studenoga 2026. Vlada laburista Minnsa izjavila je da bi, ako bude ponovno izabrana, izdala upute kojima bi se općinama omogućilo da potroše više od 900 milijuna dolara već prikupljenih lokalnih doprinosa za infrastrukturu. Navela je da bi to ubrzalo izgradnju lokalnih cesta, parkova i zajedničkih objekata, iz više od 4,6 milijardi dolara koje općine drže.",
-      "src_hash": "fffeed0fb41a"
+      "text": "Paket pristupačnosti prijevoza Vlade NSW-a za sljedećih 12 mjeseci uključuje smanjenje registracije vozila za 100 australskih dolara, sniženje gornje granice naplate cestarina na 50 dolara tjedno i zamrzavanje cijena Opal karata na razini cijena iz 2025. Također osigurava 2,6 milijuna australskih dolara za nadogradnju FuelChecka i provedbu točnog izvještavanja o cijenama goriva.",
+      "src_hash": "7aab809434f1"
     },
     "nsw.transport.lab.3": {
-      "text": "Budžet uključuje 2,1 milijardu dolara godišnje za održavanje teške željeznice, što se opisuje kao rekordno ulaganje. Također uključuje 121,6 milijuna dolara za proširenje Centra za upravljanje željezničkim prometom i uspostavu timova za brzi odgovor na incidente na mreži Sydney Trains.",
-      "src_hash": "cc062cadf48d"
+      "text": "Proračun navodi godišnje ulaganje od 2,1 milijardu australskih dolara u održavanje željezničke infrastrukture za teški promet, što je opisano kao rekordno, te 121,6 milijuna australskih dolara za jačanje odgovora na incidente na mreži Sydney Trains. Sredstva za ceste uključuju dodatnih 212,5 milijuna australskih dolara za sigurnost prometa i 400,0 milijuna australskih dolara, u partnerstvu s australskom vladom, za nadogradnju ceste Windsor Road u Rouse Hillu.",
+      "src_hash": "aa534d59ed2c"
     },
     "nsw.transport.lib.1": {
       "text": "Speakman je rekao da će koalicija objaviti najave \"znatno prije sljedećih izbora\". Nije rekao kako će projekti biti financirani i rekao je da će stranka razmotriti \"cijeli niz\" mogućnosti.",
@@ -143,32 +155,32 @@
       "src_hash": "6306dc37fad8"
     },
     "nsw.transport.grn.1": {
-      "text": "Ciljevi politike Zelenih uključuju prestanak gradnje gradskih autocesta i preusmjeravanje tih sredstava na aktivni i javni prijevoz. Također žele postupno ukinuti aranžmane javno-privatnog partnerstva za prometne projekte.",
-      "src_hash": "c87248cbe933"
+      "text": "Zeleni NSW navode da će raditi na okončanju izgradnje gradskih autocesta i preusmjeravanju tih sredstava u aktivni i javni prijevoz. Također nastoje postupno ukinuti javno-privatna partnerstva za prometne projekte i pokrenuti program za ponovno uspostavljanje ukinutih regionalnih željezničkih linija.",
+      "src_hash": "33a86a79a4de"
     },
     "nsw.transport.on.1": {
       "text": "Nije pronađena prometna politika.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "Proračun uključuje povećanje financiranja zdravstva od 10,3 milijarde dolara i 9,2 milijarde dolara tijekom četiri godine za nove i obnovljene škole. Također uključuje program infrastrukture vrijedan 116,7 milijardi dolara, za koji Vlada kaže da je veći od bilo kojeg dosadašnjeg programa koji je provela Vlada NSW-a.",
-      "src_hash": "e3d66313ad32"
+      "text": "Proračun uključuje povećanje financiranja zdravstva za 10,3 milijarde dolara, 9,2 milijarde dolara za škole i povećanje financiranja usluga podrške žrtvama obiteljskog nasilja na prvoj liniji za 50 %. Također navodi 3,0 milijarde dolara za regionalne bolnice i zdravstvene ustanove te 4,1 milijardu dolara za škole u zapadnom Sydneyu.",
+      "src_hash": "dfd7db9533d8"
     },
     "nsw.budget.lab.2": {
-      "text": "Paket pristupačnog prijevoza na 12 mjeseci ukupno iznosi 561,4 mil. $. Uključuje smanjenje ograničenja cestarine s 60 na 50 $ tjedno, na snazi od 6. srpnja 2026., te popust od 100 $ na registraciju privatnih vozila (80 $ za motocikle).",
-      "src_hash": "ffd2489e48bf"
+      "text": "Mjere za troškove života uključuju 12-mjesečni paket pristupačnosti prijevoza vrijedan 561,4 milijuna dolara, s popustom od 100 dolara pri registraciji privatnog vozila (80 dolara za motocikle), ograničenjem naplate cestarine na 50 dolara tjedno i zamrzavanjem cijena Opal karata na razini cijena iz 2025. Proračun zadržava stopu poreza na plaće od 5,45 posto i neoporezivi prag od 1,2 milijuna dolara.",
+      "src_hash": "bdff9c09c591"
     },
     "nsw.budget.lib.1": {
-      "text": "U svom odgovoru na proračun Koalicija je predložila podizanje praga poreza na plaće s 1,2 milijuna $ na 1,5 milijuna $, uz usklađivanje s indeksom potrošačkih cijena. Predložila je i smanjenje stope s 5,45% na 4,75% za poduzeća s plaćama ispod 10 milijuna $.",
-      "src_hash": "3f1bc99e18b2"
+      "text": "U svom odgovoru na proračun koalicija predlaže podizanje praga poreza na plaće s 1,2 milijuna na 1,5 milijuna dolara, indeksiranog prema indeksu potrošačkih cijena. Također predlaže smanjenje stope s 5,45 % na 4,75 % za poduzeća s fondom plaća ispod 10 milijuna dolara.",
+      "src_hash": "edf05d3b4608"
     },
     "nsw.budget.lib.2": {
-      "text": "Prema prijedlogu, poduzeće s godišnjim plaćama od 2 milijuna $ plaćalo bi 23.750 $ poreza na plaće umjesto 43.600 $. Liberali tvrde da bi promjene izuzele oko 4000 poduzeća iz sustava poreza na plaće.",
-      "src_hash": "0101b3a9d074"
+      "text": "Liberali kažu da bi promjene iz sustava poreza na plaće izuzele oko 4000 poduzeća. Prema primjeru iz članka, poduzeće s plaćama od 2 milijuna dolara plaćalo bi 23.750 dolara umjesto 43.600 dolara.",
+      "src_hash": "e6d76f8c5fa8"
     },
     "nsw.budget.lib.3": {
-      "text": "Koalicija kaže da će pronaći načine da nadoknadi izgubljene prihode, ali pri objavi politike nije dala pojedinosti. Proračunski dokumenti savezne države predviđaju 943 milijuna $ više prihoda od poreza na plaće tijekom sljedeće četiri godine.",
-      "src_hash": "f4eb91f5c55a"
+      "text": "Koalicija kaže da će pronaći načine za nadoknadu izgubljenih prihoda, ali izvor kaže da nisu navedeni nikakvi detalji. Proračunski dokumenti predviđaju 943 milijuna dolara više prihoda od poreza na plaće u sljedeće četiri godine.",
+      "src_hash": "f85ef45c569e"
     },
     "nsw.budget.grn.1": {
       "text": "Ukinuti gornju granicu plaća u javnom sektoru.",
@@ -191,76 +203,80 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "Proračun Vlade NSW-a za 2026./27. uključuje povećanje financiranja zdravstva za 10,3 milijarde $, 9,2 milijarde $ za škole i povećanje financiranja usluga na prvoj liniji za borbu protiv obiteljskog i nasilja u obitelji od 50%.",
-      "src_hash": "de8c3d93ec7d"
+      "text": "Proračun vlade NSW-a za 2026./2027. uključuje Izjavu o infrastrukturi koja obuhvaća njezin program ulaganja u infrastrukturu u sljedeće četiri godine. Također uključuje Izjavu o učinkovitosti i dobrobiti koja izvještava o učinkovitosti državnih usluga.",
+      "src_hash": "6913768dd4f9"
     },
     "nsw.services.lab.2": {
-      "text": "Proračun uključuje 3,0 milijarde dolara za regionalne bolnice i zdravstvene ustanove, 2,3 milijarde dolara za nove i obnovljene regionalne škole te 910,9 milijuna dolara za obnovu cesta oštećenih prirodnim katastrofama. Za Zapadni Sydney uključuje 4,1 milijardu dolara za škole, 3,8 milijardi dolara za bolnice i 3,5 milijardi dolara za prometnu infrastrukturu i ceste.",
-      "src_hash": "aada4e3f2e99"
-    },
-    "nsw.services.lab.3": {
-      "text": "Vlada laburista Minnsa kaže da će u listopadu uvesti zakonodavstvo o nalozima za zaštitu radnih mjesta, u početku za maloprodajna radna mjesta. Kršenje naloga nosi kaznu zatvora do dvije godine, novčanu kaznu od 5.500 dolara ili oboje, a zakoni će se preispitati nakon tri godine.",
-      "src_hash": "7b1b7f655e52"
+      "text": "Minns Labor vlada kaže da će u listopadu uvesti zakonodavstvo o zaštitnim nalozima za radnike, koje bi sudovi mogli izdati kako bi spriječili uhođenje, zastrašivanje ili napad na radnike. Nalozi bi se u početku primjenjivali na maloprodajna radna mjesta, a kršenje bi se kažnjavalo zatvorom do dvije godine, kaznom od 5.500 dolara ili oboje.",
+      "src_hash": "8e53f7bef0f8"
     },
     "nsw.services.lib.1": {
-      "text": "Vođa oporbe u NSW-u Kellie Sloane kaže da bi vlada koalicije nakon ožujskih izbora uvela zakonodavstvo za zaštitu policijskih službenika uključenih u potjere koje dovedu do smrti ili ozljeda. Zaštita bi se primjenjivala samo ako su službenici postupali iskreno, zakonito i bez nemara, pri čemu bi se svaka građanskopravna odgovornost prenijela na državu.",
-      "src_hash": "73ad201c5b4d"
+      "text": "Vođa Liberalne stranke Kellie Sloane kaže da bi koalicijska vlada nakon ožujskih izbora donijela zakon kojim bi policajcima u potjernama pružila širu zaštitu od kaznene i građanskopravne odgovornosti. Odnosilo bi se na službenike koji su postupali iskreno, zakonito i bez nemara, a svaka građanskopravna odgovornost prenijela bi se na državu tako da ozlijeđene strane i dalje mogu tražiti naknadu.",
+      "src_hash": "9b74ff1877ee"
     },
     "nsw.services.lib.2": {
-      "text": "Plan savezne koalicije za škole (u izvorima nema politike za škole specifične za NSW) predlaže povratak jednogodišnjoj akreditaciji nastavnika, izjave o očekivanim ponašanjima učenika i put od veterana do nastavnika. Navodi se da bi poštovala postojeće sporazume o financiranju s državama i teritorijima.",
-      "src_hash": "e84f5ebbb669"
+      "text": "Sloane kaže da bi se zaštita mogla proširiti s potjera na „sve dužnosti“, uključujući upotrebu tasera, a detalji još nisu razrađeni. Ministar policije NSW-a rekao je da su potrebni dodatni detalji te da policija već ima potpunu zaštitu od građanskopravne odgovornosti.",
+      "src_hash": "5a0e0ffea998"
+    },
+    "nsw.services.lib.3": {
+      "text": "Što se tiče škola, izvori ne navode politiku koalicije NSW-a, ali savezna koalicija kaže da bi uklonila međupredmetne prioritete o domorodačkoj povijesti i kulturi, angažmanu prema Aziji i održivosti. Također kaže da bi podržala povratak na jednogodišnju akreditaciju nastavnika te da bi poštovala postojeće ugovore o financiranju s državama i teritorijima.",
+      "src_hash": "2ad5d1cef387"
     },
     "nsw.services.grn.1": {
-      "text": "Zelena stranka NSW tvrdi da bi primarna zdravstvena zaštita trebala biti dostupna bez plaćanja iz vlastitoga džepa, a stomatološke i usluge mentalnoga zdravlja također bi trebale biti dostupne bez plaćanja iz vlastitoga džepa. Ona također tvrdi da privatni zdravstveni sustav ne bi trebao dobivati javne subvencije i da bi se subvencije trebale preusmjeriti s privatnoga zdravstvenoga osiguranja na javni zdravstveni sustav.",
-      "src_hash": "a4daad2d15e0"
+      "text": "Zdravstvena politika stranke Greens NSW cilja na javno financirane klinike koje nude primarnu, specijalističku i srodnu zdravstvenu zaštitu bez doplata iz vlastitog džepa. Također kaže da bi usluge stomatologije i mentalnog zdravlja trebale biti dostupne bez doplata iz vlastitog džepa.",
+      "src_hash": "753682521133"
     },
     "nsw.services.grn.2": {
-      "text": "Zelena stranka NSW kaže da će financirati sve javne škole najmanje na 100% Standarda resursa za školovanje (uz dodatke temeljene na potrebama). Također kažu da će osigurati dvije godine besplatnoga javnoga predškolskog odgoja za svu djecu te ukinuti sve naknade i pristojbe za polaznike TAFE-a.",
-      "src_hash": "3947f6f7b29c"
+      "text": "Greens NSW žele ukinuti doplate za propisane lijekove na popisu Pharmaceutical Benefits Scheme. Također žele preusmjeriti javne subvencije iz privatnog zdravstvenog osiguranja u javni zdravstveni sustav.",
+      "src_hash": "66f9d159ed3b"
+    },
+    "nsw.services.grn.3": {
+      "text": "Zelena stranka NSW-a ima za cilj financirati sve javne škole najmanje na 100 % Schooling Resource Standard-a uz dodatke utemeljene na potrebama. Predlaže i dvije godine besplatnog javnog predškolskog odgoja te ukidanje školarina za polaznike TAFE-a, pri čemu bi 100 % javnog financiranja VET-a išlo u TAFE.",
+      "src_hash": "2c596618d761"
     },
     "nsw.services.on.1": {
-      "text": "Na web-stranici stranke navodi se da se svake godine gubi do 3 milijarde dolara zbog lažnih zahtjeva i zlouporabe programa Medicare. Peter Breadon iz Grattan Institutea rekao je da se navedena brojka iz pregleda iz 2023. odnosi na nepridržavanje propisa među pružateljima usluga, a ne na prijevare građana.",
-      "src_hash": "1221172c2f1c"
+      "text": "Federal One Nation predložio je dodavanje fotografije na kartice Medicare, ukidanje Therapeutic Goods Administration i prebacivanje njezinih bitnih funkcija u ministarstvo zdravstva te izlazak iz Svjetske zdravstvene organizacije. Peter Breadon iz Grattan Institutea i Danielle McMullen iz AMA-e kritizirali su neke od tih prijedloga.",
+      "src_hash": "09e8ea17dc9f"
     },
     "nsw.other.lab.1": {
-      "text": "Državni plan migracija NSW-a postavlja strateške prioritete za razdoblje 2024.–2028., uključujući korištenje migracija za zadovoljavanje potreba za vještinama u područjima kritičnoga manjka. Navodi šest područja kritičnih vještina: građevinarstvo, neto nulu i energetsku tranziciju, skrb i potporu, digitalno i kibernetičko područje, poljoprivredu i agroprehrambeni sektor te napredną proizvodnju.",
-      "src_hash": "8c5f3207e901"
+      "text": "NSW Laburisti kažu da će Novi Južni Wales graditi svoju novu flotu vlakova lokalno, umjesto da je kupuje iz Kine ili Južne Koreje. Kažu da to znači 780 građevinskih radnih mjesta i 550 trajnih radnih mjesta u proizvodnji, u Teralbi ili Broadmeadowu, pri čemu lokacija još nije odabrana.",
+      "src_hash": "7e3f7ddf67f7"
     },
     "nsw.other.lab.2": {
-      "text": "Plan navodi da se potrebe tih šest područja vjerojatno neće u potpunosti zadovoljiti domaćim stjecanjem vještina te da ih migracije mogu podržati. Navodi da je australska vlada odgovorna za provedbu imigracijskoga sustava te da NSW surađuje s njom na zajedničkim prioritetima.",
-      "src_hash": "28a495b6a347"
+      "text": "NSW Laburisti kažu da je njihov program vrijedan 250 milijuna dolara, namijenjen zapošljavanju 1.300 šegrta u lokalnim upravama, popunio svako radno mjesto. Kažu da će iduće godine dodati 400 mjesta.",
+      "src_hash": "8fb4e9e14bd2"
     },
     "nsw.other.lab.3": {
-      "text": "Što se tiče nacionalnih razina migracije, tamo gdje izvori ne navode politiku specifičnu za NSW, ministar imigracije savezne laburističke vlade Tony Burke kaže da želi smanjiti neto useljavanje iz inozemstva s oko 292.130 na 225.000 godišnje do 2028. Paket uključuje i sustav ždrijeba za program Working Holiday Maker te strože pravila za studentske vize.",
-      "src_hash": "ebe36d1b4b4d"
+      "text": "Državni plan za migracije NSW-a 2024.–28. navodi šest područja kritičnih vještina u kojima migracije mogu podržati potrebe tržišta rada: građevinarstvo, neto nulte emisije i energetsku tranziciju, njegu i potporu, digitalne tehnologije i kibernetičku sigurnost, poljoprivredu i agroindustriju te napredna proizvodnja. Navodi da je australska vlada odgovorna za provedbu sustava useljavanja.",
+      "src_hash": "24c03ac78a6a"
     },
     "nsw.other.lib.1": {
-      "text": "Savezna koalicija predlaže smanjenje neto useljavanja iz inozemstva na 100.000 godišnje u 2028.-29. i 2029.-30., zatim na 130.000 u 2030.-31. i 160.000 u 2031.-32. Predlaže i smanjenje ukupnog broja nositelja privremenih viza za oko 650.000 tijekom četiri godine.",
-      "src_hash": "c8d7d7e28e60"
+      "text": "Savezna koalicija (izvori ne navode politiku specifičnu za NSW u ovom pitanju) predlaže smanjenje neto migracije iz inozemstva na 100.000 godišnje u prve dvije godine, zatim na 130.000 i 160.000 u sljedeće dvije godine. Predlaže i smanjenje broja nositelja privremenih viza za oko 650.000 tijekom četiri godine, uz zadržavanje ograničenja trajnog kvalificiranog programa na 185.000 mjesta godišnje.",
+      "src_hash": "08c592eeea72"
     },
     "nsw.other.lib.2": {
-      "text": "Savezna koalicija predlaže ukidanje Temporary Graduate Visas, osim za studente doktorskih studija, zdravstva, obrazovanja i regionalnih sveučilišta. Predlaže ograničavanje broja upisa međunarodnih studenata na 240.000 i zadržavanje programa trajnih kvalificiranih migracija ograničenog na 185.000 mjesta godišnje.",
-      "src_hash": "92db16f05455"
+      "text": "Savezna koalicija predlaže ukidanje viza za diplomirane studente (Temporary Graduate Visa), osim za studente doktorskih studija, zdravstva, obrazovanja i sveučilišta u regijama. Također bi ograničila broj upisa međunarodnih studenata na 240.000 i ograničila većinu sekundarnih podnositelja zahtjeva.",
+      "src_hash": "619b8eaf7423"
     },
     "nsw.other.lib.3": {
-      "text": "Savezna koalicija navodi da je radila s Parliamentary Budget Office i procjenjuje da bi paket imao mali pozitivan učinak na proračun od oko 260 milijuna dolara tijekom četiri godine. Navodi da će paket biti uključen u procjene troškova objavljene prije sljedećih izbora.",
-      "src_hash": "6b13ebca07ee"
+      "text": "Savezna koalicija navodi da je surađivala s Parlamentarnim uredom za proračun i procjenjuje da bi njezin migracijski paket imao mali pozitivan utjecaj na proračun, oko 260 milijuna dolara tijekom četiri godine. Navodi da će cjelovite procjene troškova biti objavljene prije sljedećih saveznih izbora.",
+      "src_hash": "4b380ce0d75b"
     },
     "nsw.other.grn.1": {
-      "text": "Imigracijski plan federalnih Zelenih predviđa proširenje humanitarnih prihvata na 50.000 mjesta godišnje i uvođenje programa privatnog sponzorstva bez ograničenja. Također bi ukinuli offshore pritvaranje, pa bi se osobe koje su još u Papui Novoj Gvineji ili na Nauruu dovele u Australiju uz mogućnost trajnog naseljavanja.",
-      "src_hash": "a57b654a0dae"
-    },
-    "nsw.other.grn.2": {
-      "text": "Federalni Zeleni ne predlažu smanjenje ukupnih brojeva migracija i navode da Australija \"ima koristi od imigracije\". Što se tiče stanovanja, odbacuju povezivanje s migracijom i ističu zaštitu stanara, opskrbu javnim i pristupačnim stanovanjem te oporezivanje bogatih vlasnika nekretnina kao investitora.",
-      "src_hash": "b3e0a037d998"
+      "text": "Imigracijski plan saveznih Zelenih, bez pozicije specifične za NSW u ovim izvorima, proširio bi humanitarni prihvat na 50.000 mjesta godišnje i uveo novi program privatnog sponzorstva bez ograničenja. Također bi uveo ograničenje od 7 dana boravka u imigracijskom pritvoru.",
+      "src_hash": "7e34ecda485d"
     },
     "nsw.other.on.1": {
-      "text": "Federalna stranka One Nation predlaže smanjenje migracije za 750.000 mjesta tijekom tri godine, zbog čega bi neto useljavanje iz inozemstva u tom razdoblju bilo negativno. Nakon toga zadržala bi gornju granicu neto useljavanja iz inozemstva od 130.000 godišnje.",
-      "src_hash": "56b4f767de16"
+      "text": "Saveznim planom One Nation imigracija bi se smanjila za 750.000 mjesta tijekom tri godine, a neto migracija iz inozemstva bi u tom razdoblju bila negativna. Nakon toga uveo bi se gornji limit neto migracije iz inozemstva od 130.000 godišnje.",
+      "src_hash": "cd7b820a1df7"
     },
     "nsw.other.on.2": {
-      "text": "Federalna stranka One Nation predlaže smanjenje broja mjesta za međunarodne studente s 590.000 na 350.000 i broja osoba na privremenoj vizi za diplomante s 270.000 na 40.000. Vize za obitelji međunarodnih studenata i kvalificiranih migranata bile bi smanjene na nulu, vizni prekršitelji bi bili doživotno zabranjeni, a programi PALM i working holiday maker bi se zadržali.",
-      "src_hash": "6e8e46f71446"
+      "text": "Prema saveznom planu One Nation, studentske vize bile bi ograničene na nešto više od 100.000 godišnje. Vize za obitelji kvalificiranih migranata bile bi smanjene na nulu, a obiteljima međunarodnih studenata vize bi se također odbijale, osim obiteljima postdiplomskih istraživača. Osobe koje prekorače boravak na vizi dobile bi tri mjeseca da napuste zemlju ili bi se suočile s doživotnom zabranom.",
+      "src_hash": "5d119a66e75f"
+    },
+    "nsw.other.on.3": {
+      "text": "Saveznim planom One Nation zadržale bi se postavke programa sezonskih radnika, uključujući working holiday makers i shemu PALM. Također bi se obustavila migracija iz zemalja koje Ministarstvo vanjskih poslova i trgovine ocjenjuje kao \"do not travel\" zbog terorizma ili drugih ekstremnih sigurnosnih rizika.",
+      "src_hash": "a1b4e89c31ef"
     },
     "nsw.polls.1": {
       "text": "Laburisti imaju 46 od 93 mjesta, jedno manje od većine.",
