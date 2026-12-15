@@ -8,6 +8,7 @@ providers:
     verify: anthropic/claude-sonnet-5-5
     write: anthropic/claude-haiku-5-5
     translate: anthropic/claude-haiku-5-5
+    compare: anthropic/claude-haiku-5-5   # same.py: do a cell's new bullets add anything? if not, the old ones stay
   gemini:
     verify: gemini/gemini-3.6-flash   # the key must belong to a Google project with billing; send only public text
 verifiers:

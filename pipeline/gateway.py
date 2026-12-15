@@ -14,7 +14,7 @@ from pathlib import Path
 import yaml
 
 MODELS_FILE = Path(__file__).with_name('models.yaml')
-STAGES = ('search', 'research', 'verify', 'write', 'translate')
+STAGES = ('search', 'research', 'verify', 'write', 'translate', 'compare')
 
 
 class BudgetExceeded(RuntimeError):

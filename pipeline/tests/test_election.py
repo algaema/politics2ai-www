@@ -148,3 +148,47 @@ def test_apply_drops_translations_only_for_bullets_that_are_gone(tmp_path):
     assert json.loads((tmp_path / 'lang/it/nsw.json').read_text()) == {'strings': {'s': 'x'}, 'bullets': {'nsw.a.b.1': {'text': 'uno'}}}
     assert (tmp_path / 'lang/mt/nsw.json').read_bytes() == before
     assert 'nsw.a.b.2' in (tmp_path / 'lang/en/nsw.json').read_text()
+
+
+def gw_compare(same, why='w'):
+    """The author proposes TEXT for LNP housing; the compare stage answers `same` (or raises if same is an Exception)."""
+    cfg = {**CFG, 'providers': {**CFG['providers'], 'claude': {**CFG['providers']['claude'], 'compare': 'claude/compare'}}}
+    seen = []
+    def completion(model, messages, **kw):
+        stage = model.split('/')[1]
+        if stage == 'compare':
+            seen.append(json.loads(messages[-1]['content']))
+            if isinstance(same, Exception):
+                raise same
+            reply = json.dumps({'same': same, 'why': why})
+        elif stage == 'research':
+            reply = json.dumps({'bullets': housing_lnp_only(messages[-1]['content'])})
+        else:
+            reply = json.dumps({'verdict': 'supported', 'reason': 'r'})
+        return SimpleNamespace(choices=[SimpleNamespace(message=SimpleNamespace(content=reply))])
+    g = Gateway(config=cfg, completion=completion, cost_fn=lambda completion_response: 0.0)
+    g.seen = seen
+    return g
+
+
+def test_new_bullets_that_say_the_same_keep_the_old_ones():
+    g = gw_compare(True, 'same budget and homes')
+    data, new_sources, report = run(g)
+    assert data == old() and new_sources == {} and 'Changed cells: 0' in report
+    assert 'Previous bullets kept: the verified new ones say the same (same budget and homes)' in report
+    assert len(g.seen) == 1 and g.seen[0]['new'] == [TEXT] and g.seen[0]['old'] and g.seen[0]['party'] == 'Liberal National Party'
+
+
+@pytest.mark.parametrize('answer', [False, 'yes', RuntimeError('provider down')])
+def test_anything_but_a_clear_same_publishes_the_new_bullets(answer):
+    data, _, report = run(gw_compare(answer))
+    cell = [b for b in data['bullets'] if (b['topic'], b['party']) == ('housing', 'lib')]
+    assert [b['text'] for b in cell] == [TEXT] and 'Changed cells: 1' in report and 'Compared with the previous bullets: new or changed' in report
+
+
+def test_every_author_has_a_compare_model_the_gateway_accepts():
+    import yaml
+    cfg = yaml.safe_load((ROOT / 'pipeline/models.yaml').read_text())
+    g = Gateway(config=cfg, completion=None)
+    for author in cfg['verifiers']:
+        assert g.model_for(author, 'compare')

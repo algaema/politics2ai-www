@@ -7,8 +7,8 @@ Writes three files to DIR, and touches nothing in the repo:
   new_sources.json    sources the published bullets cite that data/sources.json does not have yet
   report.md           what was searched, proposed, verified, rejected and kept; becomes the review PR's description
 
-Publish rule (handover section 5): a cell's new bullets replace the old ones only if they pass the checks and the
-panel verifies them (panel.min_verifiers 0 skips the panel: the review PR is then the only check); only those are published. Otherwise the previous bullets stay. A new "not found"
+Publish rule (handover section 5): a cell's new bullets replace the old ones only if they pass the checks, the
+panel verifies them, and they add or correct something (same.py: otherwise the old wording stays) (panel.min_verifiers 0 skips the panel: the review PR is then the only check); only those are published. Otherwise the previous bullets stay. A new "not found"
 replaces nothing that is sourced, because a search that missed a page is not evidence the policy is gone. A cell
 that changes nothing leaves the file byte-for-byte the same, so a run with no news makes no pull request.
 Polling (topic "polls") is not researched yet: those bullets are kept as they are.
@@ -24,6 +24,7 @@ from .config import election as load_election
 from .extract import run_cell
 from .gateway import BudgetExceeded, Gateway
 from .gather import gather
+from .same import same_as_before
 from . import search as search_mod
 from .verify import verify_bullets
 
@@ -83,8 +84,15 @@ def run_election(gw, provider, election_id, today, root=ROOT, searcher=None, fet
                         else 'accepted unverified: no verifier panel' if not r['verdicts'] else 'verified')
                 lines.append(f'- Proposed ({mark}): {b["text"]} [{", ".join(by_id[i].url for i in b["source_ids"])}]')
             new_not_found = all(b['claim_type'] == 'not_found' for b in bullets)
+            kept_same = None
             if verified:
                 pick = [{**b, 'id': f'{election_id}.{topic}.{party}.{n}'} for n, b in enumerate(verified, 1)]
+                if _content(pick) != _content(prev):
+                    same, why = same_as_before(gw, provider, name, labels[f't_{topic}'], prev, pick)
+                    if same:
+                        pick, kept_same = prev, why
+                    elif prev:
+                        lines.append(f'- Compared with the previous bullets: new or changed ({why}).')
             elif new_not_found and not prev:
                 pick = bullets
             else:
@@ -101,6 +109,8 @@ def run_election(gw, provider, election_id, today, root=ROOT, searcher=None, fet
                     ps = data['party_sources'].setdefault(party, [])
                     ps += [i for i in b['source_ids'] if i not in ps]
                 lines.append('- **Published:** the accepted bullets above replace the previous ones.')
+            elif kept_same is not None:
+                lines.append(f'- Previous bullets kept: the verified new ones say the same ({kept_same}).')
             else:
                 lines.append('- Previous bullets kept.')
         if stopped:
