@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Pōtu Palota a Ausetalia i Saute 2030: Faʻatusatusaga o Faiga Faʻatonu a Vaega Faiga",
+      "src_hash": "f22188eba449"
+    },
+    "sub": {
+      "text": "Lepa, Liberal, One Nation, Greens. O mea na faia po o mea na faʻatonuina e tagata taʻitaʻi o vaega ia talu mai palota o Mati 2026, ma mea na folafola a latou aʻo leʻi palota. O nei mea uma e iai se faʻamaoniga e faʻatatau i numera; “leʻi maua” o loʻo uiga o le mea e leʻi taʻuina i faʻamaoniga na faitauina. Faʻafouina mulimuli ane i le 15 Tesema 2026.",
+      "src_hash": "9b7cddeab951"
+    },
+    "notice": {
+      "text": "Lepa o loʻo pule i Saute Ausetalia talu mai palota o le 21 Mati 2026. O mea o loʻo i ai o ana faʻaiuga a le malo ma faʻatinoga o le Tusi Tau Tupe; o mea a vaega isi o Liberal, Greens ma One Nation o ni faʻatinoga o loo faʻatonuina ma e ono suia aʻo leʻi palota le isi. O le tele o mea a Liberal, Greens ma One Nation o folafolaga aʻo leʻi palota, ua faʻailoa o mea na taʻuina aʻo leʻi palota, auā e itiiti mea faʻatonu talu ina na maua.",
+      "src_hash": "f7f41f6dbb2c"
+    },
+    "cdLabel": {
+      "text": "Faitau i luga o aso palota, Aso Gafua 16 Mati 2030 (8:00 i le taeao ACDT, aso ua manatu i ai)",
+      "src_hash": "0430b40d938f"
+    },
+    "termLine": {
+      "text": "Vaitau: 21 Mati 2026 e oo i le 16 Mati 2030 (e manatu ai). {p}% ua pau.",
+      "src_hash": "3c582ac29751"
+    },
+    "polled": {
+      "text": "Ua oo mai po ua mavae le aso palota. Siaki le Komisi Palota a South Australia mo taunuuga.",
+      "src_hash": "b01d65d1ca45"
+    },
+    "noteB": {
+      "text": "O numera o le Tupe a Labor e sau mai le aotelega a InDaily, ona e le o faitauina le itulau a le Palemia ma le Matagaluega o Tupe. O upu e uiga i tau po o aafiaga ua faaalia o le manatu lea o le itu. O le itulau o tupe a Greens e leai se aso ua tusia. O palota tolu uma e sau mai le tasi faletusi palota, DemosAU, ma o loo faaalia ai Labor ma One Nation e pei o le tauvaga palota e lua itu.",
+      "src_hash": "072cfb18cc64"
+    },
+    "pn_lab": {
+      "text": "SA Labor",
+      "src_hash": "a2c2e999c9c0"
+    },
+    "pn_lib": {
+      "text": "Pati Liberal o SA",
+      "src_hash": "f396ab7b5a21"
+    },
+    "pn_grn": {
+      "text": "Pati Greens o SA",
+      "src_hash": "896e7ae417c1"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (SA)",
+      "src_hash": "cdc2bb67db5e"
+    },
+    "pd_lab": {
+      "text": "I le malo talu ai le 21 o Māasina 2026. Palemia Peter Malinauskas",
+      "src_hash": "8344be4ab505"
+    },
+    "pd_lib": {
+      "text": "Faiʻoo. Taitai Ashton Hurn; sui taitai Josh Teague",
+      "src_hash": "578c8d3390a6"
+    },
+    "pd_grn": {
+      "text": "Leai se nofoʻa i le House of Assembly. Robert Simms o loo faamatalaina o le taitai o le SA Greens",
+      "src_hash": "cfc24e0e0ab2"
+    },
+    "pd_on": {
+      "text": "4 nofoʻa i le House of Assembly. Taitai o le setete Cory Bernardi (Legislative Council)",
+      "src_hash": "63c7eb578cdc"
+    },
+    "ctx": {
+      "text": "Na faia le palota faʻapitoa a Saute Ausetalia i le aso 21 Mati 2026{1}. E iai i Saute Ausetalia tausaga e fa faʻatapulaʻa, ma palota i le Toʻonai lona tolu o Mati, o lea e faʻamoemoeina ai le palota sosoo ai i le aso 16 Mati 2030{2}. O lenei aso e manatu ai, ae le o faʻasalalauina; faʻamaonia i le upega tafaʻilagi a le Electoral Commission of South Australia.",
+      "src_hash": "e78f1a3f1636"
+    }
+  },
+  "bullets": {
+    "sa.energy.lab.1": {
+      "text": "O tautinoga a le Labor mo palota e aofia ai le tuʻufaatasia o le SA Water, galuega vai mo pisinisi e aofia ai le Northern Water Project, ma le State Strategic Gas Reserve i lalo o se SA Gas & Water Trust fou. E aofia foi ai se feagaiga umi mo le tuʻuina atu o kasa mo fale i totonu o le atunuʻu ma Santos.",
+      "src_hash": "8beb6b1f37d8"
+    },
+    "sa.energy.lib.1": {
+      "text": "Ua folafola e le SA Liberals le $40 miliona mo polokalama malamalama o le la e lua. O le tasi ose faatinoga o le $20 miliona mo tagata nofosala, o loʻo ofo atu ai se faaleleiga $2,000 ma se faaleleiga e leai se tupe fai o le $2,000 mo fale o loʻo faatautaia; o le isi o le $20 miliona mo pisinisi laiti, ma e mafai ai ona maua le $50,000 mo solar i luga o fale ma bateri.",
+      "src_hash": "bae2ede30fd0"
+    },
+    "sa.energy.lib.2": {
+      "text": "Ua folafola e le SA Liberals e faamautinoa se malamalama fou o le kasa natura ma faamautinoa le faaauauina o le galuega o le Torrens Island Power Station B. Ua fai mai le taitai Ashton Hurn e \"faamautinoa le gaosiga o malamalama mai le kasa mo le lumanaʻi\" pe a avea le malo Liberal.",
+      "src_hash": "2f45eb2b8ac5"
+    },
+    "sa.energy.lib.3": {
+      "text": "Ua folafola foi e le SA Liberals e toe faafoʻi le Home Battery Scheme. Ua taʻu mai e Ashton Hurn e mafai ona liliu ese le pati mai le sini a le setete o le 100 pasene o malosiaga toe faafouina i le 2027, lea na muamua tuʻuina i lalo o le malo Liberal a Marshall i le 2019.",
+      "src_hash": "d2c6b4000eb2"
+    },
+    "sa.energy.on.1": {
+      "text": "O le faiga gaosi kesi a One Nation a le feterale, ua faasalalauina e Hanson, e ofoina ai se faamavae tupe 30 pasene mo suesuega, i sui o se filifiliga a le Commonwealth e faatau ai se vaega 30 pasene i galuega fou. E suia ai le Petroleum Resource Rent Tax mo galuega fou ma se totogi tumau i le gaosiga, ae o galuega o loo iai ua tumau i le faiga o loo iai nei.",
+      "src_hash": "534675ba9c4e"
+    },
+    "sa.energy.grn.1": {
+      "text": "A o le lumana'i le palota (Novema 2025), na fautua ai e le Greens le faasaina o feso'ota'iga kesi fou i fale, ma le tuuina o se tulafono e faamautu ai le net zero i le 2035, i se fuafuaga $382 miliona mo le tau, malosiaga ma le si'osi'omaga, ua fuafuaina mo faa tausaga.",
+      "src_hash": "e8dc02be0c14"
+    },
+    "sa.housing.lab.1": {
+      "text": "Ua fai mai Labor o le a faia se faaupuga e faatau ai fanua e oo i le $500 miliona mo fale, e pulea e Renewal SA. O fanua o le a faatulagaina i se fuafuaga atoa ma faatauina atu i pisinisi tumau pe a latou fausia fale, ma o tupe o faatauga o le a toe tuuina i le faaupuga. Ua fai foi mai Labor o le a ia faamautinoa le fausiaina o fale tele e oo i le $500 miliona.",
+      "src_hash": "a2eaeed2af64"
+    },
+    "sa.housing.lab.2": {
+      "text": "Ua fuafua e Labor le faaumatia o le totogi stamp duty mo tagata e 60 tausaga po o le silia e faatau atu ai a latou fale o loo iai ma faatau se fale fou po o se fale e le'i fausia atoa, e oo i le $2 miliona le tau ma e laʻitiiti atu nai lo le fale o loo iai. Ua fai mai Labor o lenei mea o le a tuu ai le tupe e tusa ma le $103,000 i se fale $2 miliona, ae e $70 miliona le totogaina i tausaga o loo fuafuaina.",
+      "src_hash": "cb9bb6eb289b"
+    },
+    "sa.housing.lab.3": {
+      "text": "Ua folafola e le Labor e fausia le 13,500 fale fou i tausaga uma pe a toe filifilia. E fa'atapula'aina foi e fai se Housing Pattern Book o mamanu ua muamua faatagaina, ma o atinaʻe e faatatau i le fausiaina o fale maualalo i le maualuga ua maua ai \"le faatagaina vave o le fuafuaga\".",
+      "src_hash": "617b30fa85e8"
+    },
+    "sa.housing.lib.1": {
+      "text": "Ua fai mai le SA Liberals e latou te faaumatia le stamp duty mo tagata uma o le muamua fale e faatau ai se fale fou pe se fale ua i ai e laʻititi ifo i le $1 miliona.",
+      "src_hash": "936a3ae82387"
+    },
+    "sa.housing.lib.2": {
+      "text": "Ua fa'atulagaina e le SA Liberals se fa'aitiitiga tasi e $15,000 o le stamp duty mo tagata South Australia matutua e silia ifo i le 55 tausaga o e alu i se fale laʻititi e tau ifo i le $1.2 miliona. Ua fai mai le taitai o Ashton Hurn e tau le $46 miliona i aso e fa tausaga.",
+      "src_hash": "f9ccd3d78f3b"
+    },
+    "sa.housing.on.1": {
+      "text": "E le aofia i le fuafuaga a One Nation le faateleina o fale lautele. Ua fai mai le pati e galulue faatasi ma faalapotopotoga tumau ma faalapotopotoga o le sosaiete, ma e faaopoopo ai fesoasoani mo galuega fau fale e fa'ateleina ai le aofa'i o tagata galue, ina ia faateleina ai le maua o fale.",
+      "src_hash": "998596bd1590"
+    },
+    "sa.housing.on.2": {
+      "text": "I lalo o le faiga a le One Nation a le feterale, o tagata o le atunuu ese e nonofo i fafo ma tagata e maua visa o le taimi puupuu e fa i ai le lua tausaga e faatau atu ai a latou fanua i se Aositeralia. Pauline Hanson e fai mai o le pati e faapena foi ona taofia tagata aoga mai fafo, tagata nonofo e le tumau, ma tagata e le o ni tagata Aositeralia mai le faatauina o fanua i le lumanai, ae o tagata nonofo tumau e le aafiaina.",
+      "src_hash": "e72667b147c9"
+    },
+    "sa.housing.grn.1": {
+      "text": "I le aso 29 Me 2026, na valaau ai le Greens mo le taofiofia o totogi o fale mo le 12 masina ma fale fou e sili atu i le 20,000.",
+      "src_hash": "4b96bfd2eaa8"
+    },
+    "sa.housing.grn.2": {
+      "text": "A o le'i faia le palota, na fautua ai le Greens e fausia ni fale a le malo e 20,000 i le faitau tausaga e fa.",
+      "src_hash": "6fffff88aa19"
+    },
+    "sa.transport.lab.1": {
+      "text": "Na fai mai le Minisita o Transport and Infrastructure, Joe Szakacs, o le polokalame e taulaʻi atu i luʻitauaga e 68 kaunisilo e feagai ma i latou i le pulefaʻatautaiga o le tusa ma 19,000 kilomita o auala ua faapipiʻi.",
+      "src_hash": "8cf9426e0153"
+    },
+    "sa.transport.lib.1": {
+      "text": "O le Liberal a Ausetalia i Saute e fai atu ai le totogi tasi e 50 senisi mo ta'avale lautele uma i taulaga ma auaunaga pasi i itumalo. Latou te fai mai e 240 miliona tala le tau o lenei mea i tagata totogi tax mo sefulu-fa tausaga.",
+      "src_hash": "4c58b361751a"
+    },
+    "sa.transport.lib.2": {
+      "text": "O le Liberal e folafola mai le 211 miliona tala mo le Greater Adelaide Freight Bypass, e aofia ai le Truro township bypass ma le toe faalautele o le Swanport Bridge, ma le 1 piliona tala mo sefulu-fa tausaga mo le toeaina o auala. O le bypass e fa'atatau e fai ma 1.05 piliona tala ma e fa'alagolago i le malo feterale e totogi le 80 pasene, ma e 525 miliona tala ua fa'amautinoaina seia oo i aso nei.",
+      "src_hash": "f4441890667d"
+    },
+    "sa.transport.on.1": {
+      "text": "O punaoa e le o foliga mai ai se faiga a One Nation i Saute Ausetalia mo ta'avale. O le taitai o le pati feterale, Pauline Hanson, na lagolagoina le faauuina o le Inland Rail ona toe faalautele lea i Gladstone, i lana tali i le tusi faatulagaga feterale a Me.",
+      "src_hash": "51a57f8cda23"
+    },
+    "sa.transport.grn.1": {
+      "text": "I le aso 29 o Me 2026, na talosaga ai le Greens mo ta'avale lautele e leai se totogi.",
+      "src_hash": "94b82492dc07"
+    },
+    "sa.transport.grn.2": {
+      "text": "I le taimi aʻo lei palota, na fautua ai le Greens e 50 sene mo malaga uma i auala lautele, ma $12 piliona mo 100 km o laina fou o tram.",
+      "src_hash": "f0d7791e42b2"
+    },
+    "sa.budget.lab.1": {
+      "text": "Tete'a o Tupe 2026-27 (4 Iuni 2026): o le mea e totogi ai i le tausaga lenei ua fuafua e $189 miliona, ona $285 miliona, $348 miliona ma $327 miliona. O le aitalafu tupe ua fuafuaina e oʻo i le 2030 e $53.6 piliona.",
+      "src_hash": "15dc9a7c8a62"
+    },
+    "sa.budget.lib.1": {
+      "text": "I le aso 16 Iuni 2026, na fetalai ai Hurn e 27 o matagaluega e 28 na sili atu le tupe ua faaaogaina, e $1.3 piliona aoga atoa. Na ia fautua le Public Finance Transparency Bill 2026, faaitiitia 4,000 tagata galuega i tua, ma faaliliuina le tulaga o le totogi tupe faigaluega mai $1.5 miliona i le $2.1 miliona.",
+      "src_hash": "916c1d42c63e"
+    },
+    "sa.budget.on.1": {
+      "text": "E leai ni faamatalaga e faaalia ai se faiga tupe a One Nation South Australia. O le pati feterale ua fetalai e faaaveese le GST i oloa fausaga fale mo fale e oo i le $1 miliona mo lima tausaga, ma faaaveese le GST mai i inisiua.",
+      "src_hash": "59e7107de378"
+    },
+    "sa.budget.on.2": {
+      "text": "Ua fai mai le pati feterale o le a fa'atinoina le fa'avasegaina o tupe maua mo aiga e iai fanau e fa'alagolago ai. Ua fuafua e Hanson o le a mafai ona lelei atu le tupe o nisi o aiga e tasi le tupe maua ile tusa ma le $9,500 i le tausaga.",
+      "src_hash": "fdc556550ce4"
+    },
+    "sa.budget.on.3": {
+      "text": "Ua fai mai le pati feterale o le a latou tuua le Feagaiga a Pari ma fa'aumatia le Matagaluega o Suiga o le Tau, lea e fai mai o le a fa'aleleia ai le $30 piliona. E fai mai foi o se faiga fou o kasa e mafai ai ona maua e le malo se vaega i galuega i totonu o le atunuu, ma o tupe maua o le a fa'aaogaina e fa'aitiitia ai le aitalafu o le malo.",
+      "src_hash": "4977cb8f29fc"
+    },
+    "sa.budget.grn.1": {
+      "text": "O le fuafuaga o tupe maua a le Greens e fuafua ai le $13.786 piliona i le fa tausaga, e aofia ai tupe tautua o minerale ile 20% (mai le 3.5% i le 5%), tupe tautua o petroleum ile 25% (mai le 10%) ma se totogi tele o faletupe ile 0.1% i le kuata. E leai se aso o loo tusia i le itulau ma e fa'aaoga ai faamaumauga o le Budget 2025-26.",
+      "src_hash": "580f97f3f14a"
+    },
+    "sa.services.lab.1": {
+      "text": "O tauofo a le SA Labor e aofia ai se polokalame o aitalafu e leai se tupe fa'aopoopo e $250 miliona e lagolagoina ai nofoaga fou e 650 mo le tausiga o toeaina. E aofia foi ni iunite fa'atatauga o soifua maloloina i tafatafa o potu faafuasei o Royal Adelaide, Lyell McEwin ma Noarlunga, ma fale faatau vaila'au e 24/7 i itumalo se tolu o taulaga ($13.2 miliona).",
+      "src_hash": "aa802bf474b8"
+    },
+    "sa.services.lab.2": {
+      "text": "O tiutetauave a Labor i le aoaoga e aofia ai le $148 miliona e faaleaogaina ai totogi a aoga lautele, le $45.5 miliona e avanoa ai tamaiti uma o aoga lautele tulaga muamua i le Outside of School Hours Care, ma le $210 miliona e faafou ai potuaoga ma fale i le faasologa o fa tausaga.",
+      "src_hash": "e484ff43a228"
+    },
+    "sa.services.lib.1": {
+      "text": "O le Liberal a SA e manatu i se falemai $350 miliona i le Barossa Valley ma le tumau o le nofoaga o le Women's and Children's Hospital e avea ma faasologa o falemai. E manatu foi e tuuesea le GP mai le tupe faigaluega (payroll tax).",
+      "src_hash": "7a7724a7128b"
+    },
+    "sa.services.lib.2": {
+      "text": "O le Liberal e manatu i le $162 miliona mo aoga o tausimea ma foma'i fafine, ma mo totogi e nofo ai pe toe auai i le SA Health, pe siitia i SA. E manatu foi i le $37 miliona e faaeleele ai le fuafuaga Patient Assistance Transport Scheme mai le $44 i le $110 mo le nofoaga.",
+      "src_hash": "1655a9d9f42b"
+    },
+    "sa.services.lib.3": {
+      "text": "O le Liberal e manatu i le $240 miliona e faaitiitia ai totogi masani a Adelaide Metro i le 50 cents, ma le $120 miliona mo faaleleiga faavae ma faatapulaaga i aoga a le malo. E manatu foi i le $40 miliona Breaking the Cycle Fund mo lagolago ma toe faaleleia o talavou e maualuga le lamatiaga.",
+      "src_hash": "c6fd0c7c22d8"
+    },
+    "sa.services.on.1": {
+      "text": "Ua folafola e le One Nation a le feterale e toe aveese Ausetalia mai le Faalapotopotoga o Soifua Maloloina o le Lalolagi ma faaumatia le Therapeutic Goods Administration, ma faafeʻaveai ana \"galuega taua\" i le matagaluega o soifua maloloina. Ua ofo foi e faaopoopo ata-faamaonia i kāata a le Medicare.",
+      "src_hash": "bea742b77ca1"
+    },
+    "sa.services.on.2": {
+      "text": "Ua ofo e le One Nation le Komisi Tupu e suesue ai le auala na pulea ai e malo o Ausetalia le COVID-19, ma tetee i faamalosiga o pu'upu'u vaccine COVID-19. Ua ofo foi e toe faafoi i tua le tulafono o tu'ufa'atasiga i le pule a setete, e aofia ai se tapulaa maualalo o le vaitaimi o le mamāina ma faufautua mo tamaitai o loo mafaaaogaina le tu'ufa'atasiga.",
+      "src_hash": "e83025596635"
+    },
+    "sa.services.grn.1": {
+      "text": "A o le lei filifiliga, na ofo e le Greens ni falemai soifua maloloina e 50 e le totogi i le nuu, ambulance e le totogi mo tagata o loo maua penisione ma faʻatagaga, faʻatumuina atoa o aoga a setete e oo i le 2029, ma faamalosia faatonuga a le Komisi Tupu mo sauāga i totonu o le aiga, i le va o aiga ma sauāga faaletino.",
+      "src_hash": "bf111c7ebb5e"
+    },
+    "sa.other.lab.1": {
+      "text": "O le Tala Faʻafuaseʻi e aofia ai le $45.5 miliona i le faʻasologa o fa tausaga mo le Tausiga o Taimi i Fafo o le Aoga i 68 aoga faavaa (2,300 nofoaga).",
+      "src_hash": "3d8d27193982"
+    },
+    "sa.other.lib.1": {
+      "text": "Ua fai mai le Coalition a le feterale e ua latou galulue faatasi ma le Ofisa o Tuatusi Tupe a le Palemene, ma ua latou fuafua e faia e lana faiga o malaga se aafiaga laiti lelei i tupe a le setete, e tusa ma le $260 miliona i le fa tausaga.",
+      "src_hash": "135b5f0aac2e"
+    },
+    "sa.other.lib.2": {
+      "text": "Ua faitioina e le senatoa Liberal o Saute Ostralia, Andrew McLachlan, le leo o le auala a le taitai feterale i faiga o malaga, ua fai mai o le upu \"mass migration\" \"e le talia\". Na ia fai foi e faapea o le taofiofia o tagata e nofo tumau mai le tapuaiga a le setete o le a faia ai \"ituaiga tagata e lua i le sosaiete\", ae ua ia ioe foi e tatau ona talanoaina tulaga o malaga.",
+      "src_hash": "2da8da514f50"
+    },
+    "sa.other.on.1": {
+      "text": "Ua fai mai le One Nation a le feterale (o faamatalaga e leai ni faiga faapitoa a SA i lenei mataupu) e faaitiitia e le silia ma le 750,000 le aofaʻi o tagata malaga o le taimi puupuu i tolu tausaga, aemaise o tagata e maua visa o le taimi puupuu ma tagata e le o ni tagata o le atunuu o loo nofo i tua o la latou visa. Ua latou fai mai o le malaga tuufaatasi o le a avea ma le mea e faaitiitia ai i na tausaga, ona mulimuli ai lea i se tapulaa o le 130,000 i le tausaga.",
+      "src_hash": "76c6b0bbe9a3"
+    },
+    "sa.other.on.2": {
+      "text": "Ua fai mai le itū feterale o tagata o loo nofo i tua o la latou visa o le a tuuina atu ia i latou le tolu masina e alu ai, po o le a faasalaina i se faasalaga e le toe ulufale i agai i le taimi atoa. Ma o malaga mai atunuu o loo i ai lapataiga malaga mo faiga faateroseta po o isi tulaga faalavelave ogaoga, o le a taofia. Ua latou fai foi e faaitiitia le tupe a le setete mo fesoasoani faaletulafono i talosaga o visa, ae o le a mafai e a’oga maualuga ona faaulu i le silia ma le 100,000 tamaiti aoga malaga i tausaga uma.",
+      "src_hash": "b48405a8a178"
+    },
+    "sa.other.on.3": {
+      "text": "O le pati a le feterale e fai mai e faaitiitia ai le polokalame mo tagata sulufaiga mai 20,000 i le tausaga i le 2,000 ma faamuta le polokalame o visa tumau mo matua malaga. O matua malaga o le a avea ma mea e faatautaia e aiga pe asiasi mai i visa faataimi. Ua finau Hanson e faasaoina e lenei mea le tupe a le malo e silia ma le $140bn i le 10 tausaga.",
+      "src_hash": "0329fa594c65"
+    },
+    "sa.other.grn.1": {
+      "text": "O le Greens ua latou fai mai e 65% le totogi tatau i masini taaloga, ma le faamuta o le faatau toe o laisene, ma le faamuta o le toe atiaina o le Golf Club North Adelaide e $50 miliona. E leai se aso o loo faaalia i le itulau.",
+      "src_hash": "b755c4f047f5"
+    },
+    "sa.polls.1": {
+      "text": "DemosAU (3 i le 24 Novema 2026, 975 tagata palota): Labor 33%, One Nation 25%, Liberal 20%, Greens 12%. Palota faavaeluaina ma le pati Labor ouloa One Nation: 55 i le 45, mai le 58 i le 42. Palemia filifilia: Malinauskas 43, Bernardi 20, Hurn 19.",
+      "src_hash": "2eb23f2bb4d5"
+    },
+    "sa.polls.2": {
+      "text": "DemosAU (5 i le 26 Aokuso 2026, 1,012 tagata palota): Labor 37%, One Nation 25%, Liberal 17%, Greens 13%. Palota faavaeluaina ma le pati Labor ouloa One Nation: 58 i le 42.",
+      "src_hash": "42cf8b4ffbf6"
+    },
+    "sa.polls.3": {
+      "text": "DemosAU mo InDaily (29 Me ia 15 Iuni 2026, 931 tagata palota): Labor 35%, One Nation 26%, Liberal 18%, Greens 13%. Filifiliga muamua e lua-pati, Labor ouo ma One Nation: 56 ia 44.",
+      "src_hash": "f78cde28193b"
+    },
+    "sa.polls.4": {
+      "text": "Nofoa i le House of Assembly e 47: Labor 34, Liberal 5, One Nation 4, tagata tutoʻatasi 4, Greens 0. Na manumalo le One Nation i ana nofoa muamua i le palota o le 21 Mati 2026, ma o lana taitai o le setete, Cory Bernardi, o loo nofo i le Legislative Council.",
+      "src_hash": "db27f3fa32b7"
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "strings": {
+    "title": {
+      "text": "Uchaguzi wa Australia Kusini 2030: Ulinganisho wa Sera za Vyama",
+      "src_hash": "f22188eba449"
+    },
+    "sub": {
+      "text": "Labor, Liberal, One Nation, Greens. Kile ambacho kila chama kimefanya au kupendekeza tangu uchaguzi wa Machi 2026, na kile kilichoahidi kabla yake. Kila hoja ina chanzo chenye nambari; “haijapatikana” inamaanisha kwamba vyanzo vilivyosomwa havikutaja jambo hilo. Ilisasishwa mwisho tarehe 15 Desemba 2026.",
+      "src_hash": "9b7cddeab951"
+    },
+    "notice": {
+      "text": "Labor imekuwa ikiongoza Australia Kusini tangu uchaguzi wa 21 Machi 2026. Maingizo yake ni maamuzi ya serikali na hatua za Bajeti; maingizo ya vyama vingine ni mapendekezo na yanaweza kubadilika kabla ya uchaguzi ujao. Maingizo mengi ya Liberal, Greens na One Nation ni ahadi za kabla ya uchaguzi, zilizoandikwa kama zilizotolewa kabla ya uchaguzi, kwa sababu sera chache za baada ya uchaguzi zilipatikana.",
+      "src_hash": "f7f41f6dbb2c"
+    },
+    "termLine": {
+      "text": "Muda: 21 Machi 2026 hadi 16 Machi 2030 (dhania). {p}% umepita.",
+      "src_hash": "3c582ac29751"
+    },
+    "polled": {
+      "text": "Siku ya kupiga kura imefika au imepita. Angalia Tume ya Uchaguzi ya South Australia kwa matokeo.",
+      "src_hash": "b01d65d1ca45"
+    },
+    "noteB": {
+      "text": "Takwimu za Bajeti ya Labor zinatoka kwenye muhtasari wa InDaily, kwa sababu kurasa za Waziri Mkuu na Hazina hazikuweza kusomeka. Kauli kuhusu gharama au athari zinaonyeshwa kama dai la chama hicho. Ukurasa wa mapato wa Greens hauna tarehe. Kura zote tatu ni kutoka kwa taasisi moja ya kura za maoni, DemosAU, na zinaonyesha Labor dhidi ya One Nation kama pambano la wagombea wawili wanaopata kura nyingi zaidi.",
+      "src_hash": "072cfb18cc64"
+    },
+    "pn_lab": {
+      "text": "SA Labor",
+      "src_hash": "a2c2e999c9c0"
+    },
+    "pn_lib": {
+      "text": "SA Liberal Party",
+      "src_hash": "f396ab7b5a21"
+    },
+    "pn_grn": {
+      "text": "SA Greens",
+      "src_hash": "896e7ae417c1"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson's One Nation (SA)",
+      "src_hash": "cdc2bb67db5e"
+    },
+    "pd_lab": {
+      "text": "Madarakani tangu tarehe 21 Machi 2026. Waziri Mkuu Peter Malinauskas",
+      "src_hash": "8344be4ab505"
+    },
+    "pd_lib": {
+      "text": "Upinzani. Kiongozi Ashton Hurn; naibu kiongozi Josh Teague",
+      "src_hash": "578c8d3390a6"
+    },
+    "pd_grn": {
+      "text": "Hana kiti katika House of Assembly. Robert Simms anatajwa kuwa kiongozi wa SA Greens",
+      "src_hash": "cfc24e0e0ab2"
+    },
+    "pd_on": {
+      "text": "Viti 4 katika House of Assembly. Kiongozi wa chama katika jimbo ni Cory Bernardi (Legislative Council)",
+      "src_hash": "63c7eb578cdc"
+    },
+    "ctx": {
+      "text": "Uchaguzi wa mwisho wa South Australia ulifanyika tarehe 21 Machi 2026{1}. South Australia ina mihula ya miaka minne isiyobadilika, na uchaguzi hufanyika Jumamosi ya tatu ya Machi, hivyo uchaguzi unaofuata unatarajiwa tarehe 16 Machi 2030{2}. Tarehe hiyo ni dhana, si tangazo rasmi; thibitisha kwenye tovuti ya Tume ya Uchaguzi ya South Australia.",
+      "src_hash": "e78f1a3f1636"
+    }
+  },
+  "bullets": {
+    "sa.energy.lab.1": {
+      "text": "Ahadi za uchaguzi za Chama cha Labor ni pamoja na kuleta SA Water, miradi ya maji ya viwandani ikiwemo Mradi wa Maji wa Kaskazini, na Hifadhi ya Gesi ya Kimkakati ya Jimbo chini ya Mfuko mpya wa SA Gas & Water Trust. Pia zinajumuisha makubaliano ya muda mrefu ya usambazaji wa gesi ya ndani na Santos.",
+      "src_hash": "8beb6b1f37d8"
+    },
+    "sa.energy.lib.1": {
+      "text": "Chama cha SA Liberals kinaahidi dola milioni 40 kwa programu mbili za nishati ya jua. Moja ni mfuko wa dola milioni 20 kwa wamiliki wa nyumba wanaotoa ruzuku ya dola 2,000 pamoja na mkopo usio na riba wa dola 2,000 kwa mali za kupangisha; nyingine ni dola milioni 20 kwa biashara ndogo, zenye uwezo wa kupata hadi dola 50,000 kwa nishati ya jua ya paa na betri.",
+      "src_hash": "bae2ede30fd0"
+    },
+    "sa.energy.lib.2": {
+      "text": "Chama cha SA Liberals kinaahidi kuhakikisha kituo kipya cha umeme wa gesi asilia kinapatikana na kuhakikisha uendeshaji endelevu wa Kituo cha Umeme cha Torrens Island B. Kiongozi Ashton Hurn amesema serikali ya Liberal itaweza \"kuhakikisha uzalishaji wa umeme wa gesi kwa siku zijazo\".",
+      "src_hash": "2f45eb2b8ac5"
+    },
+    "sa.energy.lib.3": {
+      "text": "Chama cha SA Liberals pia kinaahidi kurejesha Mpango wa Betri za Nyumbani. Ashton Hurn ameashiria kuwa chama hicho kitaachana na lengo la jimbo la kufikia asilimia 100 ya nishati mbadala halisi ifikapo 2027, lengo ambalo liliwekwa kwa mara ya kwanza chini ya serikali ya Liberal ya Marshall mwaka 2019.",
+      "src_hash": "d2c6b4000eb2"
+    },
+    "sa.energy.on.1": {
+      "text": "Sera ya gesi ya Shirikisho ya One Nation, iliyotangazwa na Hanson, inatoa punguzo la kodi la asilimia 30 kwa uchunguzi wa gesi, badala ya chaguo la Jumuiya ya Madola la kununua hisa ya asilimia 30 katika miradi mipya. Ingebadilisha Kodi ya Mapato ya Rasilimali za Petroli kwa miradi mipya kwa malipo ya kudumu ya mrabaha kwa uzalishaji, huku miradi iliyopo ikiendelea chini ya mfumo wa sasa.",
+      "src_hash": "534675ba9c4e"
+    },
+    "sa.energy.grn.1": {
+      "text": "Kabla ya uchaguzi (Novemba 2025), Greens walipendekeza kupiga marufuku miunganisho mipya ya gesi kwa nyumba na kuweka sheria ya kufikia sifuri halisi ifikapo 2035, katika mpango wa dola milioni 382 wa hali ya hewa, nishati na mazingira unaokadiriwa gharama kwa miaka minne.",
+      "src_hash": "e8dc02be0c14"
+    },
+    "sa.housing.lab.1": {
+      "text": "Labor inasema ingeanzisha mfuko wa kununua ardhi yenye thamani ya hadi dola milioni 500 kwa ajili ya makazi, unaosimamiwa na Renewal SA. Ardhi hiyo ingepangwa kwa mpango mkuu na kuuzwa kwa sekta binafsi kwa sharti kwamba wajenge, huku mapato ya mauzo yakiwekezwa tena katika mfuko. Labor pia inasema ingedhamini ujenzi wa vyumba vya ghorofa wa hadi dola milioni 500.",
+      "src_hash": "a2eaeed2af64"
+    },
+    "sa.housing.lab.2": {
+      "text": "Labor inapendekeza kufuta ushuru wa stempu kwa watu wenye umri wa miaka 60 au zaidi wanaouza nyumba yao iliyopo na kununua makazi mapya au ya kuuzwa kabla ya kujengwa yenye thamani ya hadi dola milioni 2 ambayo ni madogo kuliko nyumba yao ya sasa. Labor inasema hii ingeokoa takriban dola 103,000 kwenye nyumba ya dola milioni 2 na kugharimu dola milioni 70 katika makadirio ya mbele.",
+      "src_hash": "cb9bb6eb289b"
+    },
+    "sa.housing.lab.3": {
+      "text": "Chama cha Labor kimeahidi kujenga nyumba mpya 13,500 kila mwaka iwapo kitachaguliwa tena. Pia kinapendekeza Kitabu cha Mifumo ya Nyumba chenye michoro iliyoidhinishwa mapema, ambapo miradi ya majengo ya ghorofa za chini hadi za kati inayofuata kanuni itapata \"idhini ya mipango karibu papo hapo\".",
+      "src_hash": "617b30fa85e8"
+    },
+    "sa.housing.lib.1": {
+      "text": "Chama cha Liberals cha SA kinasema kingeondoa kodi ya stempu kwa wanunuzi wote wa nyumba ya kwanza wanaonunua nyumba mpya au iliyokwishatumika yenye thamani chini ya dola milioni 1.",
+      "src_hash": "936a3ae82387"
+    },
+    "sa.housing.lib.2": {
+      "text": "Chama cha Liberals cha SA kinapendekeza punguzo la mara moja la dola 15,000 la kodi ya stempu kwa wakazi wa South Australia wenye umri wa zaidi ya miaka 55 wanaohamia nyumba ndogo yenye thamani chini ya dola milioni 1.2. Kiongozi Ashton Hurn alisema gharama yake itakuwa dola milioni 46 kwa miaka minne.",
+      "src_hash": "f9ccd3d78f3b"
+    },
+    "sa.housing.on.1": {
+      "text": "Pendekezo la nyumba la One Nation halijumuishi kuongeza idadi ya nyumba za umma. Chama hicho kinasema kingefanya kazi pamoja na mashirika ya kibinafsi na ya kijamii, na kingeongeza motisha za biashara ili kuongeza idadi ya mafundi na hivyo kuongeza upatikanaji wa nyumba.",
+      "src_hash": "998596bd1590"
+    },
+    "sa.housing.on.2": {
+      "text": "Chini ya mpango wa shirikisho wa One Nation, raia wa kigeni wanaoishi nje ya nchi na wamiliki wa viza za muda wangepewa miaka miwili kuuza mali zao kwa raia wa Australia. Pauline Hanson anasema chama hicho pia kingezuia wanafunzi wa kimataifa, wakazi wasio wa kudumu na raia wasio raia wa Australia kununua mali siku zijazo, na kwamba wakazi wa kudumu hawataathiriwa.",
+      "src_hash": "e72667b147c9"
+    },
+    "sa.housing.grn.1": {
+      "text": "Tarehe 29 Mei 2026, chama cha Greens kilitaka kusitishwa kwa kodi ya nyumba kwa miezi 12 na nyumba mpya zaidi ya 20,000.",
+      "src_hash": "4b96bfd2eaa8"
+    },
+    "sa.housing.grn.2": {
+      "text": "Kabla ya uchaguzi, chama cha Greens kilipendekeza nyumba 20,000 za umma ndani ya miaka minne.",
+      "src_hash": "6fffff88aa19"
+    },
+    "sa.transport.lab.1": {
+      "text": "Waziri wa Uchukuzi na Miundombinu Joe Szakacs alisema mpango huo unalenga changamoto ambazo halmashauri 68 zinakabiliana nazo katika kusimamia takriban kilomita 19,000 za barabara zilizowekwa lami.",
+      "src_hash": "8cf9426e0153"
+    },
+    "sa.transport.lib.1": {
+      "text": "Liberals wa SA wanapendekeza nauli ya senti 50 bila kujali umbali kwa usafiri wote wa umma wa jijini na huduma za mabasi ya mikoani. Wanasema hilo lingegharimu walipakodi dola milioni 240 kwa miaka minne.",
+      "src_hash": "4c58b361751a"
+    },
+    "sa.transport.lib.2": {
+      "text": "Liberals wanaahidi dola milioni 211 kwa Greater Adelaide Freight Bypass, ikijumuisha bypass ya mji wa Truro na kupanuliwa kwa Swanport Bridge, na dola bilioni 1 kwa miaka minne kwa matengenezo ya barabara. Bypass hiyo inatarajiwa kugharimu dola bilioni 1.05 na inategemea serikali ya shirikisho kulipa asilimia 80, huku dola milioni 525 zikiwa zimeahidiwa hadi sasa.",
+      "src_hash": "f4441890667d"
+    },
+    "sa.transport.on.1": {
+      "text": "Vyanzo havitoi sera ya usafiri ya One Nation ya South Australia. Kiongozi wa chama cha shirikisho Pauline Hanson aliunga mkono kukamilisha Inland Rail na kisha kuipanua hadi Gladstone, katika jibu lake kwa bajeti ya shirikisho ya Mei.",
+      "src_hash": "51a57f8cda23"
+    },
+    "sa.transport.grn.1": {
+      "text": "Tarehe 29 Mei 2026, Greens waliomba usafiri wa umma bila malipo.",
+      "src_hash": "94b82492dc07"
+    },
+    "sa.transport.grn.2": {
+      "text": "Kabla ya uchaguzi, Chama cha Greens kilipendekeza nauli ya senti 50 kwenye usafiri wote wa umma na dola bilioni 12 kwa kilomita 100 za njia mpya za tramu.",
+      "src_hash": "f0d7791e42b2"
+    },
+    "sa.budget.lab.1": {
+      "text": "Bajeti ya 2026-27 (4 Juni 2026): ziada ya uendeshaji inakadiriwa kuwa dola milioni 189 mwaka huu, kisha dola milioni 285, dola milioni 348 na dola milioni 327. Deni halisi linakadiriwa kufikia dola bilioni 53.6 kufikia 2030.",
+      "src_hash": "15dc9a7c8a62"
+    },
+    "sa.budget.lib.1": {
+      "text": "Tarehe 16 Juni 2026, Hurn alisema idara 27 kati ya 28 zilitumia fedha kupita kiasi, jumla ya dola bilioni 1.3. Alipendekeza Muswada wa Uwazi wa Fedha za Umma wa 2026, kupunguza kazi 4,000 za ofisini nyuma ya pazia, na kupandisha kiwango cha kodi ya mishahara kutoka dola milioni 1.5 hadi dola milioni 2.1.",
+      "src_hash": "916c1d42c63e"
+    },
+    "sa.budget.on.1": {
+      "text": "Vyanzo havitoi sera yoyote ya bajeti ya One Nation South Australia. Chama cha shirikisho kinasema kingeondoa GST kwenye vifaa vya ujenzi wa nyumba zenye thamani ya hadi dola milioni 1 kwa miaka mitano, na kuondoa GST kwenye bima.",
+      "src_hash": "59e7107de378"
+    },
+    "sa.budget.on.2": {
+      "text": "Chama cha shirikisho kinasema kitaanzisha mgawanyo wa mapato kwa familia zenye watoto tegemezi. Hanson anakadiria kwamba hii inaweza kuzipa baadhi ya familia zenye mapato ya mtu mmoja nafuu ya takriban dola 9,500 kwa mwaka.",
+      "src_hash": "fdc556550ce4"
+    },
+    "sa.budget.on.3": {
+      "text": "Chama cha shirikisho kinasema kitajiondoa kwenye Mkataba wa Paris na kufuta Idara ya Mabadiliko ya Tabianchi, jambo ambalo kinasema lingeokoa dola bilioni 30. Pia kinasema sera mpya ya gesi inaweza kuipa serikali hisa katika miradi ya ndani, huku mapato yakitumika kulipa deni la serikali.",
+      "src_hash": "4977cb8f29fc"
+    },
+    "sa.budget.grn.1": {
+      "text": "Mpango wa mapato wa Greens unakadiria dola bilioni 13.786 kwa miaka minne, ukijumuisha mrabaha wa madini wa asilimia 20 (kutoka asilimia 3.5 hadi 5), mrabaha wa petroli wa asilimia 25 (kutoka asilimia 10) na kodi kubwa ya benki ya asilimia 0.1 kwa robo mwaka. Ukurasa huu hauna tarehe na unatumia data ya Bajeti ya 2025-26.",
+      "src_hash": "580f97f3f14a"
+    },
+    "sa.services.lab.2": {
+      "text": "Ahadi za Labor kuhusu elimu ni pamoja na dola milioni 148 za kukomesha ada za shule za umma, dola milioni 45.5 za kuhakikisha kila mtoto wa shule ya msingi ya umma anapata Outside of School Hours Care, na dola milioni 210 za kuboresha madarasa na majengo katika kipindi cha miaka minne.",
+      "src_hash": "e484ff43a228"
+    },
+    "sa.services.lib.1": {
+      "text": "SA Liberals wanapendekeza hospitali ya dola milioni 350 katika Bonde la Barossa, na kuendelea kutumia eneo la Women's and Children's Hospital kama kituo cha huduma za afya. Pia wanapendekeza madaktari wa GP wasamehewe kodi ya mishahara (payroll tax).",
+      "src_hash": "7a7724a7128b"
+    },
+    "sa.services.lib.2": {
+      "text": "Liberals wanapendekeza dola milioni 162 kwa mafunzo ya wauguzi na wakunga, na kwa malipo ya kuwabakiza au kuwarejesha SA Health, au kuwahamisha kwenda SA. Pia wanapendekeza dola milioni 37 za kuongeza kiwango cha malazi cha Patient Assistance Transport Scheme kutoka dola 44 hadi dola 110.",
+      "src_hash": "1655a9d9f42b"
+    },
+    "sa.services.lib.3": {
+      "text": "Liberals wanapendekeza dola milioni 240 za kupunguza nauli za kawaida za Adelaide Metro hadi senti 50, na dola milioni 120 kwa matengenezo ya msingi na miundombinu katika shule za serikali. Pia wanapendekeza Mfuko wa Breaking the Cycle wa dola milioni 40 kwa msaada na urekebishaji wa vijana walio katika hatari kubwa.",
+      "src_hash": "c6fd0c7c22d8"
+    },
+    "sa.services.on.1": {
+      "text": "Chama cha Kitaifa cha One Nation kimeahidi kuiondoa Australia kutoka Shirika la Afya Duniani (WHO) na kufuta Mamlaka ya Bidhaa za Tiba (Therapeutic Goods Administration), huku kikihamisha \"kazi zake muhimu\" hadi wizara ya afya. Pia kimependekeza kuongeza kitambulisho chenye picha kwenye kadi za Medicare.",
+      "src_hash": "bea742b77ca1"
+    },
+    "sa.services.on.2": {
+      "text": "One Nation kinapendekeza tume ya kifalme ichunguze jinsi serikali za Australia zilivyosimamia COVID-19, na kinapinga sheria zinazolazimisha chanjo ya COVID-19. Pia kinapendekeza kurudisha nyuma sheria ya utoaji mimba katika ngazi ya majimbo, ikiwemo kikomo cha chini cha umri wa ujauzito na ushauri kwa wanawake wanaofikiria kutoa mimba.",
+      "src_hash": "e83025596635"
+    },
+    "sa.services.grn.1": {
+      "text": "Kabla ya uchaguzi, Greens walipendekeza kliniki 50 za afya za bure za mitaa, huduma ya gari la wagonjwa bila malipo kwa wenye pensheni na wenye punguzo, ufadhili kamili wa shule za umma za majimbo ifikapo 2029, na utekelezaji wa mapendekezo ya Tume ya Kifalme kuhusu ghasia za nyumbani, za kifamilia na za kingono.",
+      "src_hash": "bf111c7ebb5e"
+    },
+    "sa.other.lab.1": {
+      "text": "Bajeti inajumuisha dola milioni 45.5 kwa miaka minne kwa ajili ya huduma ya Watoto Nje ya Saa za Shule (Out of School Hours Care) katika shule 68 za msingi (nafasi 2,300).",
+      "src_hash": "3d8d27193982"
+    },
+    "sa.other.lib.1": {
+      "text": "Muungano wa Coalition wa serikali ya shirikisho unasema ulifanya kazi pamoja na Ofisi ya Bajeti ya Bunge, na unakadiria kwamba kifurushi chake cha uhamiaji kingekuwa na athari ndogo chanya kwenye bajeti ya dola milioni 260 katika miaka minne.",
+      "src_hash": "135b5f0aac2e"
+    },
+    "sa.other.lib.2": {
+      "text": "Seneta wa Liberal wa South Australia Andrew McLachlan alikosoa mtindo wa njia ya kiongozi wa shirikisho kuhusu uhamiaji, akisema neno \"uhamiaji wa wingi\" si \"linalokubalika\". Pia alisema kuwazuia wakazi wa kudumu kupata huduma za ustawi kungeunda \"aina mbili za wanachama wa jamii\", huku akikubali kwamba viwango vya uhamiaji vinahitaji kujadiliwa.",
+      "src_hash": "2da8da514f50"
+    },
+    "sa.other.on.1": {
+      "text": "One Nation ya shirikisho (vyanzo havitoi sera mahususi ya South Australia kuhusu jambo hili) inasema ingepunguza idadi ya wahamiaji wa muda kwa zaidi ya 750,000 katika miaka mitatu, hasa wenye viza za muda na raia wasio wa nchi wanaokaa zaidi ya muda wa viza zao. Inasema uhamiaji halisi wa nje ya nchi ungekuwa hasi katika miaka hiyo, ukifuatiwa na kikomo cha watu 130,000 kwa mwaka.",
+      "src_hash": "76c6b0bbe9a3"
+    },
+    "sa.other.on.2": {
+      "text": "Chama cha shirikisho kinasema wale wanaokaa zaidi ya muda wa viza wangepewa miezi mitatu ya kuondoka au kukabiliwa na marufuku ya maisha yote, na uhamiaji kutoka nchi zenye tahadhari za usafiri kwa sababu za ugaidi au hatari nyingine kali za kiusalama ungesitishwa. Pia inasema ingepunguza msaada wa kisheria unaofadhiliwa na kodi kwa rufaa za viza, huku vyuo vikuu vikiendelea kudahili zaidi ya wanafunzi 100,000 wa kimataifa kwa mwaka.",
+      "src_hash": "b48405a8a178"
+    },
+    "sa.other.on.3": {
+      "text": "Chama cha shirikisho kinasema kingepunguza mpango wa wakimbizi kutoka nafasi 20,000 kwa mwaka hadi 2,000 na kufuta mpango wa viza ya kudumu ya wazazi, badala yake wazazi wahamiaji wadhaminiwe na familia au waje kwa viza za muda. Hanson anadai hatua hii ingeokoa bajeti zaidi ya dola bilioni 140 kwa miaka 10.",
+      "src_hash": "0329fa594c65"
+    },
+    "sa.other.grn.1": {
+      "text": "Greens wanapendekeza kodi ya 65% kwenye mashine za michezo ya kubahatisha pamoja na kuondoa polepole ununuzi wa leseni, na kufuta ukarabati wa dola milioni 50 wa Klabu ya Gofu ya North Adelaide. Ukurasa huu hauna tarehe.",
+      "src_hash": "b755c4f047f5"
+    },
+    "sa.polls.1": {
+      "text": "DemosAU (3 hadi 24 Novemba 2026, wapiga kura 975): Labor 33%, One Nation 25%, Liberal 20%, Greens 12%. Upendeleo wa vyama viwili, Labor dhidi ya One Nation: 55 kwa 45, kutoka 58 kwa 42. Kiongozi wa serikali ya jimbo anayependelewa: Malinauskas 43, Bernardi 20, Hurn 19.",
+      "src_hash": "2eb23f2bb4d5"
+    },
+    "sa.polls.2": {
+      "text": "DemosAU (5 hadi 26 Agosti 2026, wapiga kura 1,012): Labor 37%, One Nation 25%, Liberal 17%, Greens 13%. Upendeleo wa vyama viwili, Labor dhidi ya One Nation: 58 kwa 42.",
+      "src_hash": "42cf8b4ffbf6"
+    },
+    "sa.polls.3": {
+      "text": "DemosAU kwa InDaily (29 Mei hadi 15 Juni 2026, wapigakura 931): Labor 35%, One Nation 26%, Liberal 18%, Greens 13%. Kura zinazopendelewa kwa vyama viwili, Labor dhidi ya One Nation: 56 kwa 44.",
+      "src_hash": "f78cde28193b"
+    },
+    "sa.polls.4": {
+      "text": "Viti katika Bunge la Wawakilishi lenye viti 47: Labor 34, Liberal 5, One Nation 4, wagombea huru 4, Greens 0. One Nation ilishinda viti vyake vya kwanza vya baraza la chini katika uchaguzi wa 21 Machi 2026, na kiongozi wake wa jimbo, Cory Bernardi, ni mjumbe wa Baraza la Kutunga Sheria.",
+      "src_hash": "db27f3fa32b7"
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "strings": {
+    "title": {
+      "text": "Güney Avustralya Seçimi 2030: Parti Politikası Karşılaştırması",
+      "src_hash": "f22188eba449"
+    },
+    "sub": {
+      "text": "İşçi, Liberal, One Nation, Yeşiller. 21 Mart 2026 seçiminden bu yana her partinin ne yaptığı veya önerdiği ve seçimden önce ne vaat ettiği. Her madde numaralı bir kaynakla desteklenmiştir; “bulunamadı” ifadesi, okunan kaynakların bunu belirtmediği anlamına gelir. Son güncelleme 15 Aralık 2026.",
+      "src_hash": "9b7cddeab951"
+    },
+    "notice": {
+      "text": "İşçi Partisi, 21 Mart 2026 seçiminden bu yana Güney Avustralya'yı yönetiyor. Bu partinin maddeleri hükümet kararları ve Bütçe önlemleridir; diğer partilerin maddeleri ise önerilerdir ve bir sonraki seçimden önce değişebilir. Seçim sonrası politikalara dair çok az bilgi bulunduğundan, Liberal, Yeşiller ve One Nation maddelerinin birçoğu seçimden önce yapılmış vaatlerdir ve seçimden önce söylendiği olarak işaretlenmiştir.",
+      "src_hash": "f7f41f6dbb2c"
+    },
+    "cdLabel": {
+      "text": "Oy verme gününe geri sayım, Cumartesi 16 Mart 2030 (sabah 8:00 ACDT, varsayılan tarih)",
+      "src_hash": "0430b40d938f"
+    },
+    "termLine": {
+      "text": "Dönem: 21 Mart 2026 - 16 Mart 2030 (varsayılan). Sürenin %{p}'si geçti.",
+      "src_hash": "3c582ac29751"
+    },
+    "polled": {
+      "text": "Seçim günü geldi veya geçti. Sonuçlar için Güney Avustralya Seçim Komisyonu'nu kontrol edin.",
+      "src_hash": "b01d65d1ca45"
+    },
+    "noteB": {
+      "text": "Labor'un Bütçe rakamları, Premier'in ve Hazine'nin sayfaları okunamadığı için InDaily'nin özetinden alınmıştır. Maliyetler ya da etkiler hakkındaki açıklamalar o partinin iddiası olarak gösterilmektedir. Yeşiller'in gelir sayfası tarihsizdir. Üç anket de aynı anket şirketine, DemosAU'ya aittir ve iki partili tercih yarışmasını Labor'un One Nation'a karşı olduğu şekilde göstermektedir.",
+      "src_hash": "072cfb18cc64"
+    },
+    "pn_lab": {
+      "text": "SA Labor",
+      "src_hash": "a2c2e999c9c0"
+    },
+    "pn_lib": {
+      "text": "SA Liberal Party",
+      "src_hash": "f396ab7b5a21"
+    },
+    "pn_grn": {
+      "text": "SA Greens",
+      "src_hash": "896e7ae417c1"
+    },
+    "pn_on": {
+      "text": "Pauline Hanson'ın One Nation (SA) partisi",
+      "src_hash": "cdc2bb67db5e"
+    },
+    "pd_lab": {
+      "text": "21 Mart 2026'dan beri iktidarda. Başbakan Peter Malinauskas",
+      "src_hash": "8344be4ab505"
+    },
+    "pd_lib": {
+      "text": "Muhalefet. Lider Ashton Hurn; yardımcısı Josh Teague",
+      "src_hash": "578c8d3390a6"
+    },
+    "pd_grn": {
+      "text": "Temsilciler Meclisi'nde koltuğu yok. Robert Simms, Güney Avustralya Yeşiller lideri olarak tanımlanıyor",
+      "src_hash": "cfc24e0e0ab2"
+    },
+    "pd_on": {
+      "text": "Temsilciler Meclisi'nde 4 koltuk. Eyalet lideri Cory Bernardi (Yasama Konseyi)",
+      "src_hash": "63c7eb578cdc"
+    },
+    "ctx": {
+      "text": "Son Güney Avustralya seçimi 21 Mart 2026{1} tarihinde yapıldı. Güney Avustralya'da sabit dört yıllık dönemler vardır ve seçimler Mart ayının üçüncü Cumartesi günü yapılır; bu nedenle bir sonraki seçimin 16 Mart 2030{2} tarihinde yapılması bekleniyor. Bu tarih varsayımdır, resmi olarak açıklanmamıştır; Güney Avustralya Seçim Komisyonu'nun sitesinden doğrulayın.",
+      "src_hash": "e78f1a3f1636"
+    }
+  },
+  "bullets": {
+    "sa.energy.lab.1": {
+      "text": "Labor'ın seçim taahhütleri arasında SA Water, Kuzey Su Projesi dahil endüstriyel su projeleri ve Devlet Stratejik Gaz Rezervi'nin yeni bir SA Gas & Water Trust altına alınması yer alıyor. Ayrıca Santos ile uzun vadeli bir yerel doğal gaz tedarik anlaşması da bu taahhütler arasında.",
+      "src_hash": "8beb6b1f37d8"
+    },
+    "sa.energy.lib.1": {
+      "text": "SA Liberalleri, iki güneş enerjisi programı için 40 milyon $ vaat ediyor. Bunlardan biri, kiralık mülk sahiplerine yönelik 20 milyon $'lık bir fon; kiralık konutlar için 2.000 $ hibe ile 2.000 $ faizsiz kredi sunuyor. Diğeri ise küçük işletmeler için 20 milyon $'lık bir program; çatı güneş panelleri ve bataryalar için 50.000 $'a kadar erişim sağlıyor.",
+      "src_hash": "bae2ede30fd0"
+    },
+    "sa.energy.lib.2": {
+      "text": "SA Liberalleri, yeni bir doğal gaz santralini garanti altına almayı ve Torrens Island Power Station B'nin kesintisiz işletilmesini sağlamayı vaat ediyor. Lider Ashton Hurn, bir Liberal hükümetin \"gelecek için gaz enerjisi üretimini güvence altına alacağını\" söyledi.",
+      "src_hash": "2f45eb2b8ac5"
+    },
+    "sa.energy.lib.3": {
+      "text": "SA Liberalleri ayrıca Ev Bataryası Programı'nı (Home Battery Scheme) yeniden hayata geçirmeyi vaat ediyor. Ashton Hurn, partinin, ilk kez 2019'da Marshall Liberal hükümeti döneminde belirlenen, 2027'ye kadar yüzde 100 net yenilenebilir enerji hedefinden vazgeçeceğini ima etti.",
+      "src_hash": "d2c6b4000eb2"
+    },
+    "sa.energy.on.1": {
+      "text": "Hanson'ın açıkladığı federal One Nation gaz politikası, Commonwealth'in yeni projelerin yüzde 30'luk hissesini satın alma seçeneği karşılığında, arama faaliyetlerine yüzde 30 vergi indirimi sunuyor. Yeni projelerde Petroleum Resource Rent Tax'in yerine üretim üzerinden sabit bir royalti getirilecek; mevcut projeler ise mevcut düzen altında kalmaya devam edecek.",
+      "src_hash": "534675ba9c4e"
+    },
+    "sa.energy.grn.1": {
+      "text": "Seçimden önce (Kasım 2025), Yeşiller dört yıllık maliyetlendirmesi yapılmış 382 milyon dolarlık bir iklim, enerji ve çevre planı kapsamında evlere yeni gaz bağlantılarını yasaklamayı ve 2035 net sıfır hedefini yasal hale getirmeyi önerdi.",
+      "src_hash": "e8dc02be0c14"
+    },
+    "sa.housing.lab.1": {
+      "text": "İşçi Partisi, konut için 500 milyon dolara kadar arazi satın almak üzere Renewal SA tarafından yönetilecek bir fon kuracağını söylüyor. Arazi ana planla düzenlenip özel sektöre, inşaat yapma koşuluyla satılacak; satış gelirleri fona yeniden yatırılacak. İşçi Partisi ayrıca 500 milyon dolara kadar daire inşaatını garanti edeceğini belirtiyor.",
+      "src_hash": "a2eaeed2af64"
+    },
+    "sa.housing.lab.2": {
+      "text": "İşçi Partisi, mevcut evini satıp değeri 2 milyon dolara kadar olan, mevcut evinden daha küçük yeni veya plan aşamasındaki bir konut alan 60 yaş ve üzeri kişiler için damga vergisini kaldırmayı öneriyor. Partiye göre bu, 2 milyon dolarlık bir evde yaklaşık 103.000 dolar tasarruf sağlayacak ve öngörülen mali dönemde 70 milyon dolara mal olacak.",
+      "src_hash": "cb9bb6eb289b"
+    },
+    "sa.housing.lab.3": {
+      "text": "Labor, yeniden seçilirse her yıl 13.500 yeni konut inşa etmeyi vaat ediyor. Ayrıca önceden onaylanmış tasarımlardan oluşan bir Konut Şablonu Kitabı öneriyor; bu kitaba uygun, düşük ila orta katlı projelere \"neredeyse anında imar onayı\" verilmesi planlanıyor.",
+      "src_hash": "617b30fa85e8"
+    },
+    "sa.housing.lib.1": {
+      "text": "SA Liberals, 1 milyon dolar altındaki yeni veya mevcut konutları satın alan tüm ilk ev alıcıları için damga vergisini kaldıracaklarını söylüyor.",
+      "src_hash": "936a3ae82387"
+    },
+    "sa.housing.lib.2": {
+      "text": "SA Liberals, değeri 1,2 milyon dolar altındaki daha küçük bir eve taşınan 55 yaş üstü Güney Avustralyalılar için tek seferlik 15.000 dolarlık bir damga vergisi indirimi öneriyor. Lider Ashton Hurn, bunun dört yılda 46 milyon dolara mal olacağını söyledi.",
+      "src_hash": "f9ccd3d78f3b"
+    },
+    "sa.housing.on.1": {
+      "text": "One Nation'ın konut önerisi kamu konutu stokunun artırılmasını içermiyor. Parti, özel ve topluluk kuruluşlarıyla birlikte çalışacağını ve konut arzını artırmak için usta sayısını artıracak mesleki teşvikler ekleyeceğini söylüyor.",
+      "src_hash": "998596bd1590"
+    },
+    "sa.housing.on.2": {
+      "text": "Tek Ulus platformuna göre, yurtdışında yaşayan yabancı uyruklu kişilerin ve geçici vize sahiplerinin mülklerini bir Avustralyalıya satmaları için iki yılları olacaktır. Pauline Hanson, partinin ayrıca uluslararası öğrencilerin, daimi ikamet sahibi olmayan kişilerin ve Avustralya vatandaşı olmayanların gelecekte mülk satın almasını durduracağını, daimi ikamet sahiplerinin ise etkilenmeyeceğini söylüyor.",
+      "src_hash": "e72667b147c9"
+    },
+    "sa.housing.grn.1": {
+      "text": "29 Mayıs 2026'da Yeşiller, 12 aylık bir kira dondurulması ve 20.000'den fazla yeni konut çağrısında bulundu.",
+      "src_hash": "4b96bfd2eaa8"
+    },
+    "sa.housing.grn.2": {
+      "text": "Seçimden önce Yeşiller, dört yıl içinde 20.000 kamu konutu önerdi.",
+      "src_hash": "6fffff88aa19"
+    },
+    "sa.transport.lab.1": {
+      "text": "Ulaştırma ve Altyapı Bakanı Joe Szakacs, programın 68 belediyenin neredeyse 19.000 kilometrelik asfalt kaplı yolu yönetirken karşılaştığı sorunları hedeflediğini söyledi.",
+      "src_hash": "8cf9426e0153"
+    },
+    "sa.transport.lib.1": {
+      "text": "Güney Avustralya Liberalleri, tüm metropol toplu taşıma ve bölgesel otobüs hizmetleri için sabit 50 sentlik bir ücret öneriyor. Bunun dört yıl boyunca vergi mükelleflerine 240 milyon dolara mal olacağını söylüyorlar.",
+      "src_hash": "4c58b361751a"
+    },
+    "sa.transport.lib.2": {
+      "text": "Liberaller, Truro kasaba bypass'ı ve Swanport Köprüsü'nün ikinci bir hat olarak çoğaltılmasını da içeren Büyük Adelaide Yük Bypass'ı için 211 milyon dolar, yol bakımı için dört yıl boyunca 1 milyar dolar vaat ediyor. Bypass'ın 1,05 milyar dolara mal olması bekleniyor ve projenin federal hükümetin yüzde 80 ödemesine bağlı olduğu belirtiliyor; şu ana kadar 525 milyon dolar taahhüt edilmiş durumda.",
+      "src_hash": "f4441890667d"
+    },
+    "sa.transport.on.1": {
+      "text": "Kaynaklarda Güney Avustralya One Nation'ın bir ulaşım politikası yer almıyor. Partinin federal lideri Pauline Hanson, federal Mayıs bütçesine verdiği yanıtta Inland Rail'in tamamlanmasını ve ardından Gladstone'a kadar uzatılmasını destekledi.",
+      "src_hash": "51a57f8cda23"
+    },
+    "sa.transport.grn.1": {
+      "text": "29 Mayıs 2026'da Yeşiller, ücretsiz toplu taşıma talep etti.",
+      "src_hash": "94b82492dc07"
+    },
+    "sa.transport.grn.2": {
+      "text": "Seçimden önce Yeşiller, tüm toplu taşımada 50 sent'lik ücret ile 100 km yeni tramvay hattı için 12 milyar dolar önerdi.",
+      "src_hash": "f0d7791e42b2"
+    },
+    "sa.budget.lab.1": {
+      "text": "2026-27 bütçesi (4 Haziran 2026): bu yıl için işletme fazlası 189 milyon dolar, ardından 285 milyon, 348 milyon ve 327 milyon dolar olarak öngörülüyor. Net borcun 2030 yılına kadar 53,6 milyar dolara ulaşması bekleniyor.",
+      "src_hash": "15dc9a7c8a62"
+    },
+    "sa.budget.lib.1": {
+      "text": "16 Haziran 2026'da Hurn, 28 daireden 27'sinin bütçesini aştığını ve toplam aşımın 1,3 milyar dolar olduğunu söyledi. 2026 Kamu Finansmanı Şeffaflığı Yasa Tasarısı'nı önerdi, 4.000 arka ofis işinin kaldırılmasını ve bordro vergisi eşiğinin 1,5 milyon dolardan 2,1 milyon dolara yükseltilmesini önerdi.",
+      "src_hash": "916c1d42c63e"
+    },
+    "sa.budget.on.1": {
+      "text": "Kaynaklarda One Nation Güney Avustralya'nın bir bütçe politikası yer almıyor. Federal parti, değeri 1 milyon dolara kadar olan konutlar için yapı malzemelerindeki GST'yi beş yıl boyunca kaldıracağını ve sigortadaki GST'yi kaldıracağını söylüyor.",
+      "src_hash": "59e7107de378"
+    },
+    "sa.budget.on.2": {
+      "text": "Federal partisi, bağımlı çocuğu olan aileler için gelir bölüşümü (income splitting) uygulamayı önerdiğini söylüyor. Hanson, bu düzenlemenin tek gelirli bazı ailelerin yılda yaklaşık 9.500 dolar daha iyi duruma geçebileceğini tahmin ediyor.",
+      "src_hash": "fdc556550ce4"
+    },
+    "sa.budget.on.3": {
+      "text": "Federal partisi, Paris Anlaşması'ndan çekilip İklim Değişikliği Dairesi'ni kaldıracağını ve bunun 30 milyar dolar tasarruf sağlayacağını söylüyor. Ayrıca yeni bir gaz politikasının hükümete yerli projelerde pay sahipliği verebileceğini ve elde edilen getirilerin hükümet borcunun azaltılmasında kullanılacağını belirtiyor.",
+      "src_hash": "4977cb8f29fc"
+    },
+    "sa.budget.grn.1": {
+      "text": "Yeşiller'in gelir planı, dört yıl boyunca 13,786 milyar dolar tahmin ediyor. Bu tahmine maden telif ücretleri (%3,5'ten %5'e) için %20, petrol telif ücretleri (%10'dan) için %25 ve çeyrek başına %0,1 oranında büyük bir banka vergisi dahil. Sayfada tarih belirtilmemiş ve 2025-26 Bütçe verileri kullanılmış.",
+      "src_hash": "580f97f3f14a"
+    },
+    "sa.services.lab.1": {
+      "text": "SA İşçi Partisi'nin seçim taahhütleri arasında 650 yeni yaşlı bakım yatağını desteklemek için 250 milyon dolarlık faizsiz yaşlı bakım kredisi programı yer alıyor. Ayrıca Royal Adelaide, Lyell McEwin ve Noarlunga hastanelerinin acil servislerinin yanında ruh sağlığı değerlendirme birimleri ve üç büyükşehir bölgesinde 7/24 eczaneler (13,2 milyon dolar) bulunuyor.",
+      "src_hash": "aa802bf474b8"
+    },
+    "sa.services.lab.2": {
+      "text": "Işçi Partisi'nin eğitim taahhütleri arasında devlet okullarındaki okul ücretlerini kaldırmak için 148 milyon dolar, her devlet ilkokulu öğrencisinin Okul Saatleri Dışı Bakım hizmetine erişimini sağlamak için 45,5 milyon dolar ve dört yıl içinde sınıfları ve binaları yükseltmek için 210 milyon dolar yer alıyor.",
+      "src_hash": "e484ff43a228"
+    },
+    "sa.services.lib.1": {
+      "text": "Güney Avustralya Liberalleri, Barossa Vadisi'nde 350 milyon dolarlık bir hastane inşa etmeyi ve Kadın ve Çocuk Hastanesi alanını bir sağlık kampüsü olarak korumayı öneriyor. Ayrıca aile hekimlerini bordro vergisinden muaf tutmayı öneriyor.",
+      "src_hash": "7a7724a7128b"
+    },
+    "sa.services.lib.2": {
+      "text": "Liberaller, hemşire ve ebe eğitimi ile SA Health'te kalan, buraya geri dönen veya Güney Avustralya'ya taşınan personele yapılacak ödemeler için 162 milyon dolar öneriyor. Ayrıca Hasta Yardımı Ulaşım Programı'nın konaklama ödemesini 44 dolardan 110 dolara çıkarmak için 37 milyon dolar öneriyor.",
+      "src_hash": "1655a9d9f42b"
+    },
+    "sa.services.lib.3": {
+      "text": "Liberaller, düzenli Adelaide Metro biletlerini 50 sente indirmek için 240 milyon dolar ve devlet okullarında temel bakım ile altyapı için 120 milyon dolar öneriyor. Ayrıca yüksek riskli gençlerin desteklenmesi ve rehabilitasyonu için 40 milyon dolarlık Döngüyü Kırma Fonu öneriyor.",
+      "src_hash": "c6fd0c7c22d8"
+    },
+    "sa.services.on.1": {
+      "text": "Federal One Nation, Avustralya'yı Dünya Sağlık Örgütü'nden çekilmeye ve Therapeutic Goods Administration'ı kaldırarak \"temel işlevlerini\" sağlık bakanlığına devretmeye söz verdi. Ayrıca Medicare kartlarına fotoğraflı kimlik eklenmesini önerdi.",
+      "src_hash": "bea742b77ca1"
+    },
+    "sa.services.on.2": {
+      "text": "One Nation, Avustralya hükümetlerinin COVID-19'u nasıl yönettiğine dair bir kraliyet komisyonu kurulmasını öneriyor ve COVID-19 aşı zorunluluklarına karşı çıkıyor. Ayrıca eyalet düzeyinde kürtaj yasasını geri almayı öneriyor; bunun içinde daha düşük bir gebelik sınırı ve kürtaj düşünen kadınlar için danışmanlık da yer alıyor.",
+      "src_hash": "e83025596635"
+    },
+    "sa.services.grn.1": {
+      "text": "Seçimden önce Greens, 50 ücretsiz yerel sağlık kliniği, emekli ve sosyal yardım almaya hak kazananlar için ücretsiz ambulans hizmeti, 2029'a kadar devlet okullarının tamamen finanse edilmesi ve ev içi, aile ve cinsel şiddetle ilgili Kraliyet Komisyonu tavsiyelerinin uygulanmasını önermişti.",
+      "src_hash": "bf111c7ebb5e"
+    },
+    "sa.other.lab.1": {
+      "text": "Bütçe, 68 ilkokulda Okul Saatleri Dışı Bakım hizmeti (2.300 yer) için dört yıl boyunca 45,5 milyon $ ayırmayı içeriyor.",
+      "src_hash": "3d8d27193982"
+    },
+    "sa.other.lib.1": {
+      "text": "Federal Koalisyon, Parlamento Bütçe Ofisi ile birlikte çalıştığını ve göç paketinin dört yıl boyunca yaklaşık 260 milyon dolarlık küçük bir olumlu bütçe etkisi olacağını tahmin ettiğini söylüyor.",
+      "src_hash": "135b5f0aac2e"
+    },
+    "sa.other.lib.2": {
+      "text": "Güney Avustralya Liberal senatörü Andrew McLachlan, federal liderin göç yaklaşımının tonunu eleştirerek \"kitlesel göç\" teriminin \"kabul edilemez\" olduğunu söyledi. Ayrıca daimi oturma iznine sahip kişileri sosyal yardımlardan men etmenin toplumda \"iki tür üye\" yaratacağını belirtti; göç seviyelerinin tartışılması gerektiğini ise kabul etti.",
+      "src_hash": "2da8da514f50"
+    },
+    "sa.other.on.1": {
+      "text": "Federal One Nation (kaynaklar bu konuda Güney Avustralya'ya özgü bir politika vermiyor) geçici göçmen nüfusunu üç yıl içinde 750.000'den fazla azaltacağını, bunun başlıca geçici vize sahipleri ve vizesinin süresini aşan vatandaş olmayanlar üzerinde olacağını söylüyor. Partiye göre bu yıllar boyunca net denizaşırı göç negatif olacak, ardından yılda 130.000 kişilik bir tavan uygulanacak.",
+      "src_hash": "76c6b0bbe9a3"
+    },
+    "sa.other.on.2": {
+      "text": "Federal parti, vize süresini aşanlara ülkeyi terk etmeleri için üç ay süre verileceğini, aksi halde ömür boyu yasaklanacaklarını söylüyor; terörizm veya diğer aşırı güvenlik riskleri nedeniyle seyahat uyarısı bulunan ülkelerden yapılan göçün ise durdurulacağını belirtiyor. Ayrıca vize itirazları için devlet tarafından finanse edilen hukuki yardımı keseceğini, üniversitelerin ise yılda 100.000'den fazla uluslararası öğrenci kaydetmeye devam edebileceğini ifade ediyor.",
+      "src_hash": "b48405a8a178"
+    },
+    "sa.other.on.3": {
+      "text": "Federal partinin söylediğine göre yıllık 20.000 olan mülteci programı 2.000'e düşürülecek ve kalıcı ebeveyn vizesi programı kaldırılacaktır; göçmen ebeveynler bunun yerine aileler tarafından desteklenecek ya da geçici vizelerle ziyarete gelecektir. Hanson, bunun 10 yılda bütçeye 140 milyar doların üzerinde tasarruf sağlayacağını iddia ediyor.",
+      "src_hash": "0329fa594c65"
+    },
+    "sa.other.grn.1": {
+      "text": "Yeşiller, oyun makinelerine yüzde 65 vergi getirilmesini ve lisansların geri alınarak aşamalı olarak kaldırılmasını öneriyor; ayrıca 50 milyon dolarlık Kuzey Adelaide Golf Kulübü yenileme projesinin iptal edilmesini istiyor. Sayfada tarih belirtilmemiş.",
+      "src_hash": "b755c4f047f5"
+    },
+    "sa.polls.1": {
+      "text": "DemosAU (3-24 Kasım 2026, 975 seçmen): İşçi Partisi yüzde 33, One Nation yüzde 25, Liberal yüzde 20, Yeşiller yüzde 12. İki partili tercih, İşçi Partisi'ne karşı One Nation: 55'e 45, önceki 58'e 42. Tercih edilen eyalet başbakanı: Malinauskas 43, Bernardi 20, Hurn 19.",
+      "src_hash": "2eb23f2bb4d5"
+    },
+    "sa.polls.2": {
+      "text": "DemosAU (5-26 Ağustos 2026, 1.012 seçmen): İşçi Partisi yüzde 37, One Nation yüzde 25, Liberal yüzde 17, Yeşiller yüzde 13. İki partili tercih, İşçi Partisi'ne karşı One Nation: 58'e 42.",
+      "src_hash": "42cf8b4ffbf6"
+    },
+    "sa.polls.3": {
+      "text": "DemosAU, InDaily için (29 Mayıs - 15 Haziran 2026, 931 seçmen): İşçi Partisi %35, One Nation %26, Liberal %18, Yeşiller %13. İki partili tercih, İşçi Partisi'ne karşı One Nation: 56'ya 44.",
+      "src_hash": "f78cde28193b"
+    },
+    "sa.polls.4": {
+      "text": "47 kişilik Temsilciler Meclisi'ndeki sandalyeler: İşçi Partisi 34, Liberal 5, One Nation 4, bağımsızlar 4, Yeşiller 0. One Nation, 21 Mart 2026 seçiminde alt meclisteki ilk sandalyelerini kazandı; eyalet lideri Cory Bernardi ise Yasama Konseyi'nde yer alıyor.",
+      "src_hash": "db27f3fa32b7"
+    }
+  }
+}
