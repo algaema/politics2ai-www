@@ -29,14 +29,14 @@ function LanguageSwitcher() {
 }
 
 /** Shared by every page: statements, language switcher (web only) and footer. */
-export function Shell({ title, children, home, notesLast }: { title: string; children: ReactNode; home?: boolean; notesLast?: boolean }) {
+export function Shell({ title, children, home }: { title: string; children: ReactNode; home?: boolean }) {
   const t = useTheme();
   const { u, lang, rtl, failed } = useI18n();
   // The static HTML has the English title; this follows language changes and in-page navigation.
   useEffect(() => {
     if (WEB) document.title = title.replace(/[\u2068\u2069]/g, '');
   }, [title]);
-  // The translation note and the statements: at the top of every page, or after the content (the apps' countdown screen).
+  // The translation note and the statements: after the content on every page.
   const statements = (
     <>
       {lang !== 'en' && <Note colour={t.warn}><T>{u('trNote')}</T></Note>}
@@ -56,10 +56,9 @@ export function Shell({ title, children, home, notesLast }: { title: string; chi
           {WEB && <LanguageSwitcher />}
         </View>
         {failed && <Note colour={t.warn}><T>{u('trFailed')}</T></Note>}
-        {!notesLast && statements}
       </View>
       <View role="main">{children}</View>
-      {notesLast && <View style={s.last}>{statements}</View>}
+      <View style={s.last}>{statements}</View>
       <View role="contentinfo" style={[s.footer, { borderColor: t.line }]}>
         <T small muted>
           {SITE.site_name} · {u('contact')}: <A href={`mailto:${SITE.contact_email}`}>{SITE.contact_email}</A>

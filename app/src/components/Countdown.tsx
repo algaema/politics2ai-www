@@ -1,7 +1,5 @@
 import { useEffect, useState } from 'react';
-import { StyleSheet, Text, View } from 'react-native';
-import { useI18n } from '@/i18n';
-import { useTheme } from '@/theme';
+import { FlapCountdown, FlapDays } from '@/components/Flap';
 import type { Election } from '@/types';
 
 /** null until mounted, so static HTML never contains a stale time. */
@@ -27,35 +25,8 @@ export function statusOf(e: Election, now: number | null): 'upcoming' | 'in_prog
   return now < open + POLLING_HOURS * 3600e3 ? 'in_progress' : 'concluded';
 }
 
+/** The split-flap board: days, then hours, minutes and seconds (compact: days only, for list cards). */
 export function Countdown({ target, compact }: { target: string; compact?: boolean }) {
-  const t = useTheme();
-  const { u } = useI18n();
   const now = useNow();
-  const left = now === null ? null : Math.max(0, Math.floor((Date.parse(target) - now) / 1000));
-  const pad = (n: number) => String(n).padStart(2, '0');
-  const parts: [string, string][] = [
-    [left === null ? '–' : String(Math.floor(left / 86400)), u('ud')],
-    [left === null ? '–' : pad(Math.floor((left % 86400) / 3600)), u('uh')],
-    [left === null ? '–' : pad(Math.floor((left % 3600) / 60)), u('um')],
-    [left === null ? '–' : pad(left % 60), u('us')],
-  ];
-  return (
-    <View style={s.row} role="timer" aria-live="off">
-      {parts.map(([n, label], i) => (
-        <View key={i} style={[s.box, compact && s.compact, { borderColor: t.line, backgroundColor: t.bg }]}>
-          <Text style={[compact ? s.numSmall : s.num, { color: t.fg }]}>{n}</Text>
-          <Text style={[s.label, { color: t.mut }]}>{label}</Text>
-        </View>
-      ))}
-    </View>
-  );
+  return compact ? <FlapDays target={target} now={now} /> : <FlapCountdown target={target} now={now} />;
 }
-
-const s = StyleSheet.create({
-  row: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginVertical: 8 },
-  box: { minWidth: 72, alignItems: 'center', borderWidth: 1, borderRadius: 10, paddingVertical: 8, paddingHorizontal: 6 },
-  compact: { minWidth: 54, paddingVertical: 4 },
-  num: { fontSize: 28, fontWeight: '700', fontVariant: ['tabular-nums'] },
-  numSmall: { fontSize: 18, fontWeight: '700', fontVariant: ['tabular-nums'] },
-  label: { fontSize: 11 },
-});
