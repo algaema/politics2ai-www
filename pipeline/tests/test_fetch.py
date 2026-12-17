@@ -197,3 +197,12 @@ def test_request_offers_pdf_so_servers_do_not_answer_406():
     finally:
         F._Pinned = orig
     assert 'application/pdf' in sent[0]['Accept']
+
+
+def test_title_is_the_page_title_not_svg_icon_titles():
+    html = ('<html><head><title>Policy | News</title></head><body>'
+            '<svg><title>externalLink</title></svg><p>Text</p><svg><title>downChevron</title></svg>'
+            '<title>second</title></body></html>')
+    title, text, _ = F.html_to_text(html)
+    assert title == 'Policy | News'
+    assert 'externalLink' not in text and 'downChevron' not in text

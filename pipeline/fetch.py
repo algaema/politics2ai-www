@@ -111,7 +111,7 @@ class _Text(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.skip = 0
-        self.in_title = False
+        self.in_title = self.title_done = False
         self.title, self.parts, self.published = '', [], None
 
     def handle_starttag(self, tag, attrs):
@@ -119,7 +119,8 @@ class _Text(HTMLParser):
         if tag in self.SKIP:
             self.skip += 1
         elif tag == 'title':
-            self.in_title = True
+            # Only the page's own title: icons drawn as inline SVG carry <title>s of their own ("downChevron").
+            self.in_title = not self.skip and not self.title_done
         elif tag == 'meta' and self.published is None:
             key = (a.get('property') or a.get('name') or a.get('itemprop') or '').lower()
             m = re.match(r'\d{4}-\d{2}-\d{2}', a.get('content') or '')
@@ -134,8 +135,8 @@ class _Text(HTMLParser):
     def handle_endtag(self, tag):
         if tag in self.SKIP and self.skip:
             self.skip -= 1
-        elif tag == 'title':
-            self.in_title = False
+        elif tag == 'title' and self.in_title:
+            self.in_title, self.title_done = False, True
         if tag in self.BLOCK:
             self.parts.append('\n')
 
