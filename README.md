@@ -36,7 +36,7 @@ docker build -t politics2ai-www . && docker run --rm -p 8080:8080 politics2ai-ww
 
 ## iOS app ("Election Countdown")
 
-The same Expo project, built in the cloud with EAS: no Mac needed. It opens on a countdown screen (`app/src/components/Home.tsx`: the next election, then every election) instead of `/au`, and links to the same comparison pages.
+The same Expo project, built in the cloud with EAS: no Mac needed. It opens on a countdown screen, "Next Election: When?" (`app/src/components/Home.tsx`), instead of `/au`: the next election on a split-flap board (`app/src/components/Flap.tsx`: days on the first line, hours, minutes and seconds on the second), then the other elections in two columns. Each election's name links to its comparison page, and the statements are at the bottom of this screen.
 
 - **Dates stay current without a release:** the app fetches `https://www.politics2ai.site/api/v1/manifest.json` at launch and when it returns to the foreground (at most hourly), takes only the date fields from it, and caches it for offline use (`app/src/live.ts`). Comparisons and translations are as bundled, plus the translated strings the app already fetches.
 - **Reminders:** for a confirmed or called date only, a "Remind me" switch schedules two local notifications, a week before polls open and when they open (`app/src/reminders.ts`, `app/src/notify.native.ts`). Nothing goes through a server; the schedule follows date and language changes. The web build uses `app/src/notify.ts`, which has none.

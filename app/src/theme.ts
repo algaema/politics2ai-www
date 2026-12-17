@@ -1,7 +1,7 @@
 import { Platform, useColorScheme } from 'react-native';
 
-export const LIGHT = { bg: '#f6f5f1', fg: '#1d1d1b', mut: '#5d5d58', card: '#ffffff', line: '#dcdad2', link: '#1f5fb4', warn: '#e8731a' };
-export const DARK: typeof LIGHT = { bg: '#161615', fg: '#ecebe6', mut: '#a5a39b', card: '#201f1e', line: '#37352f', link: '#8ab4f8', warn: '#e8731a' };
+export const LIGHT = { bg: '#f6f5f1', fg: '#1d1d1b', mut: '#5d5d58', card: '#ffffff', line: '#dcdad2', link: '#1f5fb4', warn: '#e8731a', tile: '#1c1c1c' };
+export const DARK: typeof LIGHT = { bg: '#161615', fg: '#ecebe6', mut: '#a5a39b', card: '#201f1e', line: '#37352f', link: '#8ab4f8', warn: '#e8731a', tile: '#3b3934' };
 
 export const PARTY_COLOUR: Record<string, string> = { lab: '#d6322f', lib: '#1f5fb4', grn: '#1d9a4a', on: '#e8731a' };
 

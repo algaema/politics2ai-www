@@ -29,13 +29,25 @@ function LanguageSwitcher() {
 }
 
 /** Shared by every page: statements, language switcher (web only) and footer. */
-export function Shell({ title, children, home }: { title: string; children: ReactNode; home?: boolean }) {
+export function Shell({ title, children, home, notesLast }: { title: string; children: ReactNode; home?: boolean; notesLast?: boolean }) {
   const t = useTheme();
   const { u, lang, rtl, failed } = useI18n();
   // The static HTML has the English title; this follows language changes and in-page navigation.
   useEffect(() => {
     if (WEB) document.title = title.replace(/[\u2068\u2069]/g, '');
   }, [title]);
+  // The translation note and the statements: at the top of every page, or after the content (the apps' countdown screen).
+  const statements = (
+    <>
+      {lang !== 'en' && <Note colour={t.warn}><T>{u('trNote')}</T></Note>}
+      <Note colour={t.warn}>
+        <T>{u('aiNotice')}</T>
+        <T>{u('sourceGap')}</T>
+        <T>{u('digital')}</T>
+        <T>{u('purpose')}</T>
+      </Note>
+    </>
+  );
   const body = (
     <View style={s.page} {...(WEB ? ({ dir: rtl ? 'rtl' : 'ltr' } as object) : {})}>
       <View role="banner">
@@ -44,15 +56,10 @@ export function Shell({ title, children, home }: { title: string; children: Reac
           {WEB && <LanguageSwitcher />}
         </View>
         {failed && <Note colour={t.warn}><T>{u('trFailed')}</T></Note>}
-        {lang !== 'en' && <Note colour={t.warn}><T>{u('trNote')}</T></Note>}
-        <Note colour={t.warn}>
-          <T>{u('aiNotice')}</T>
-          <T>{u('sourceGap')}</T>
-          <T>{u('digital')}</T>
-          <T>{u('purpose')}</T>
-        </Note>
+        {!notesLast && statements}
       </View>
       <View role="main">{children}</View>
+      {notesLast && <View style={s.last}>{statements}</View>}
       <View role="contentinfo" style={[s.footer, { borderColor: t.line }]}>
         <T small muted>
           {SITE.site_name} · {u('contact')}: <A href={`mailto:${SITE.contact_email}`}>{SITE.contact_email}</A>
@@ -74,4 +81,5 @@ const s = StyleSheet.create({
   top: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 8, marginBottom: 8 },
   lang: { flexDirection: 'row', alignItems: 'center', gap: 8, maxWidth: '100%' },
   footer: { borderTopWidth: 1, marginTop: 28, paddingTop: 12 },
+  last: { marginTop: 24 },
 });

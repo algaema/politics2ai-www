@@ -1,6 +1,6 @@
 import { Pressable, StyleSheet, View } from 'react-native';
-import { Countdown, statusOf, useNow } from '@/components/Countdown';
-import { DateInfo } from '@/components/DateInfo';
+import { statusOf, useNow } from '@/components/Countdown';
+import { FlapCountdown, FlapDays } from '@/components/Flap';
 import { Shell } from '@/components/Shell';
 import { H, Nav, T } from '@/components/ui';
 import { useI18n } from '@/i18n';
@@ -10,6 +10,7 @@ import { useTheme } from '@/theme';
 import type { Election } from '@/types';
 
 const opens = (e: Election) => (e.polls_open ? Date.parse(e.polls_open) : Infinity);
+const BASIS = { official: 'dateOfficial', statutory_assumed: 'dateAssumed', unverified: 'dateUnverified' } as const;
 
 function Remind({ e, on, toggle }: { e: Election; on: boolean; toggle: () => void }) {
   const t = useTheme();
@@ -27,56 +28,63 @@ function Remind({ e, on, toggle }: { e: Election; on: boolean; toggle: () => voi
   );
 }
 
-/** The apps' first screen: the next election's countdown, then every election, each linking to its comparison. */
+/** The apps' first screen: the next election's split-flap countdown, then the other elections in two columns. Each
+ *  election's name links to its party policy comparison. The statements are at the bottom of this screen. */
 export function Home() {
   const t = useTheme();
-  const { u, electionName } = useI18n();
+  const { u, date, electionName, dateNote } = useI18n();
   const now = useNow();
   const elections = useElections();
   const reminders = useReminders(elections);
-  const ahead = [...elections].filter((e) => now === null || opens(e) > now).sort((a, b) => opens(a) - opens(b));
-  const next = ahead[0];
+  const next = [...elections].filter((e) => now === null || opens(e) > now).sort((a, b) => opens(a) - opens(b))[0];
   const rest = [...elections].sort((a, b) => opens(a) - opens(b)).filter((e) => e !== next);
-
-  const card = (e: Election, big: boolean) => {
+  const box = { backgroundColor: t.card, borderColor: t.line };
+  const Tag = ({ e }: { e: Election }) => {
     const status = statusOf(e, now);
-    return (
-      <View key={e.id} role="listitem" style={[s.card, { backgroundColor: t.card, borderColor: t.line }]}>
-        <H level={2} style={big ? s.bigName : s.name}>{electionName(e)}</H>
-        {status && <T small style={[s.badge, { borderColor: t.line }]}>{u(status)}</T>}
-        <DateInfo e={e} />
-        {e.polls_open && <Countdown target={e.polls_open} compact={!big} />}
-        <View style={s.row}>
-          <Remind e={e} on={reminders.on(e.id)} toggle={() => reminders.toggle(e.id)} />
-          <Nav href={`/au/${e.id}`}>{u('comparison')}</Nav>
-        </View>
-      </View>
-    );
+    return status ? <T small style={[s.badge, { borderColor: t.line }]}>{u(status)}</T> : null;
   };
 
   return (
-    <Shell home title={u('hubTitle')}>
-      <H level={1}>{u('hubTitle')}</H>
+    <Shell home title={u('homeTitle')} notesLast>
+      <H level={1}>{u('homeTitle')}</H>
       {reminders.denied && <T small style={{ color: t.warn }}>{u('remindDenied')}</T>}
       {next && (
-        <>
-          <H level={2} style={s.section}>{u('nextElection')}</H>
-          <View role="list">{card(next, true)}</View>
-        </>
+        <View style={[s.card, s.hero, box]}>
+          {next.polls_open && <FlapCountdown target={next.polls_open} now={now} />}
+          <H level={2} style={s.bigName}><Nav href={`/au/${next.id}`} style={s.bigName}>{electionName(next)}</Nav></H>
+          <Tag e={next} />
+          {next.election_date && <T style={s.strong}>{date(next.election_date, true)}</T>}
+          <T small muted>{dateNote(next) ?? u(BASIS[next.date_basis])}</T>
+          <View style={s.row}><Remind e={next} on={reminders.on(next.id)} toggle={() => reminders.toggle(next.id)} /></View>
+        </View>
       )}
       <H level={2} style={s.section}>{u('allElections')}</H>
-      <View role="list" style={s.list}>{rest.map((e) => card(e, false))}</View>
+      <View role="list" style={s.grid}>
+        {rest.map((e) => (
+          <View key={e.id} role="listitem" style={[s.card, s.cell, box]}>
+            <H level={3} style={s.name}><Nav href={`/au/${e.id}`} style={s.name}>{electionName(e)}</Nav></H>
+            <Tag e={e} />
+            {e.election_date && <T small style={s.strong}>{date(e.election_date)}</T>}
+            <T small muted>{u(BASIS[e.date_basis])}</T>
+            {e.polls_open && <FlapDays target={e.polls_open} now={now} />}
+            <Remind e={e} on={reminders.on(e.id)} toggle={() => reminders.toggle(e.id)} />
+          </View>
+        ))}
+      </View>
     </Shell>
   );
 }
 
 const s = StyleSheet.create({
-  section: { marginTop: 16, marginBottom: 8, fontSize: 15, textTransform: 'uppercase', letterSpacing: 0.5 },
-  list: { gap: 12 },
-  card: { borderWidth: 1, borderRadius: 12, padding: 14, gap: 4 },
-  name: { fontSize: 18, lineHeight: 26, marginTop: 0, marginBottom: 0 },
-  bigName: { fontSize: 24, lineHeight: 32, marginTop: 0, marginBottom: 0 },
+  section: { marginTop: 20, marginBottom: 8, fontSize: 15, textTransform: 'uppercase', letterSpacing: 0.5 },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', rowGap: 10 },
+  card: { borderWidth: 1, borderRadius: 12, padding: 12, gap: 4 },
+  hero: { padding: 16, marginTop: 8 },
+  cell: { width: '48.5%' },
+  name: { fontSize: 16, lineHeight: 22, marginTop: 0, marginBottom: 0 },
+  bigName: { fontSize: 22, lineHeight: 30, marginTop: 4, marginBottom: 0 },
+  strong: { fontWeight: '600' },
   badge: { alignSelf: 'flex-start', borderWidth: 1, borderRadius: 10, paddingHorizontal: 8 },
-  row: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 16, marginTop: 6 },
-  remind: { borderWidth: 1, borderRadius: 16, paddingHorizontal: 12, paddingVertical: 6 },
+  row: { flexDirection: 'row', marginTop: 6 },
+  remind: { alignSelf: 'flex-start', borderWidth: 1, borderRadius: 16, paddingHorizontal: 12, paddingVertical: 6, marginTop: 4 },
 });
