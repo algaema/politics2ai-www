@@ -36,14 +36,43 @@ docker build -t politics2ai-www . && docker run --rm -p 8080:8080 politics2ai-ww
 
 ## iOS app ("Election Countdown")
 
-The same Expo project, built in the cloud with EAS: no Mac needed. It opens on a countdown screen, "Next Election: When?" (`app/src/components/Home.tsx`), instead of `/au`: the next election on a split-flap board (`app/src/components/Flap.tsx`: days on the first line, hours, minutes and seconds on the second), then the other elections in two columns. Each election's name links to its comparison page, and the statements are at the bottom of this screen.
+The same Expo project. It builds three ways (below), and none of them needs a paid Expo plan. It opens on a countdown screen, "Next Election: When?" (`app/src/components/Home.tsx`), instead of `/au`: the next election on a split-flap board (`app/src/components/Flap.tsx`: days on the first line, hours, minutes and seconds on the second), then the other elections in two columns. Each election's name links to its comparison page, and the statements are at the bottom of this screen.
 
 - **Dates stay current without a release:** the app fetches `https://www.politics2ai.site/api/v1/manifest.json` at launch and when it returns to the foreground (at most hourly), takes only the date fields from it, and caches it for offline use (`app/src/live.ts`). Comparisons and translations are as bundled, plus the translated strings the app already fetches.
 - **Reminders:** for a confirmed or called date only, a "Remind me" switch schedules two local notifications, a week before polls open and when they open (`app/src/reminders.ts`, `app/src/notify.native.ts`). Nothing goes through a server; the schedule follows date and language changes. The web build uses `app/src/notify.ts`, which has none.
 - **Language:** follows the iPhone's language; there is no switcher.
-- CI builds the iOS JavaScript bundle on every PR (`npm --prefix app run export:ios`). EAS runs `eas-build-post-install` (`app/package.json`) to build `app/src/generated` from `config/`, `data/` and `lang/`, which are gitignored there.
+- CI builds the iOS JavaScript bundle on every PR (`npm --prefix app run export:ios`), and the `ios` workflow compiles the app when `app/` changes. EAS runs `eas-build-post-install` (`app/package.json`) to build `app/src/generated` from `config/`, `data/` and `lang/`, which are gitignored there.
 
-First build and submission (once):
+### Building and uploading
+
+All three ways make the same app; Apple's Developer Program (yearly fee) is needed for each.
+
+**1. GitHub Actions (`.github/workflows/ios.yml`): no Mac, no Expo account.** Free GitHub-hosted Macs (the repo is public). Every PR that touches `app/` gets an unsigned build to prove it compiles. A manual run on main builds, signs and uploads to App Store Connect. One-time setup:
+
+1. In the Apple Developer site, Certificates, IDs & Profiles > Identifiers > +: an App ID `site.politics2ai.app`. Then in App Store Connect, Apps > + > New App with that bundle ID.
+2. App Store Connect > Users and Access > Integrations > App Store Connect API > Team Keys: generate a key with the **Admin** role (it lets Xcode make the distribution certificate and profile). Download the `.p8` (only possible once); note the Key ID and the Issuer ID.
+3. GitHub > Settings > Environments > New environment `app-store`, deployment branches: `main` only. Then, from a terminal (so the key never passes through a browser or chat):
+
+   ```bash
+   gh secret set ASC_KEY_P8 --env app-store < AuthKey_XXXXXXXXXX.p8
+   gh secret set ASC_KEY_ID --env app-store          # paste the Key ID
+   gh secret set ASC_ISSUER_ID --env app-store       # paste the Issuer ID
+   gh variable set APPLE_TEAM_ID --env app-store     # the Team ID from Membership details
+   ```
+
+4. Actions > ios > Run workflow (branch main). Leave the build number empty to use the run number, or give a higher one if a build was uploaded another way. The build appears in TestFlight after Apple's processing.
+
+**2. Your own Mac with Xcode.** Install Xcode and CocoaPods, then:
+
+```bash
+npm ci && npm run content && npm --prefix app ci
+cd app && npx expo prebuild -p ios --clean     # makes app/ios (gitignored)
+open ios/ElectionCountdown.xcworkspace
+```
+
+In Xcode choose your team under Signing & Capabilities, run on a connected iPhone, or Product > Archive > Distribute App to upload. Raise the build number for each upload. `npx eas-cli@latest build -p ios --local` does the same from the command line.
+
+**3. EAS (Expo's cloud).** Its free plan includes a few iOS builds a month:
 
 ```bash
 cd app

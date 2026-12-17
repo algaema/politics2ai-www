@@ -1,0 +1,137 @@
+name: ios
+
+# Builds the iOS app ("Election Countdown") on a GitHub-hosted Mac. No Expo account or EAS.
+# Pull requests that touch the app: an unsigned build, to prove it still compiles. No secrets.
+# Manual run on main (Actions > ios > Run workflow): a signed build, uploaded to App Store Connect (TestFlight).
+# Signing uses an App Store Connect API key kept in the "app-store" environment; see the README.
+on:
+  pull_request:
+    paths:
+      - "app/**"
+      - "package-lock.json"
+      - ".github/workflows/ios.yml"
+  workflow_dispatch:
+    inputs:
+      build_number:
+        description: "Build number (must be higher than any build already uploaded). Empty: this workflow's run number."
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: "**/package-lock.json"
+      - run: xcodebuild -version
+      - name: Content and app dependencies
+        run: npm ci && npm run content && npm --prefix app ci
+      - name: Generate the Xcode project (Expo prebuild, then CocoaPods)
+        working-directory: app
+        env:
+          APPLE_TEAM_ID: ${{ vars.APPLE_TEAM_ID }}
+        run: npx expo prebuild --platform ios --clean
+      - name: Build number
+        env:
+          BUILD_NUMBER: ${{ inputs.build_number || github.run_number }}
+        run: |
+          case "$BUILD_NUMBER" in ''|*[!0-9]*) echo "::error::build number must be digits"; exit 1;; esac
+          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $BUILD_NUMBER" app/ios/ElectionCountdown/Info.plist
+          echo "Version $(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' app/ios/ElectionCountdown/Info.plist) ($BUILD_NUMBER)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Unsigned build
+        working-directory: app/ios
+        run: |
+          set -o pipefail
+          xcodebuild -workspace ElectionCountdown.xcworkspace -scheme ElectionCountdown \
+            -configuration Release -destination 'generic/platform=iOS' \
+            CODE_SIGNING_ALLOWED=NO build | tail -n 40
+
+
+  release:
+    # The app-store environment holds the signing key and is limited to main, so only main can reach it.
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    environment: app-store
+    runs-on: macos-latest
+    timeout-minutes: 60
+    concurrency: ios-release
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: "**/package-lock.json"
+      - run: xcodebuild -version
+      - name: Content and app dependencies
+        run: npm ci && npm run content && npm --prefix app ci
+      - name: Generate the Xcode project (Expo prebuild, then CocoaPods)
+        working-directory: app
+        env:
+          APPLE_TEAM_ID: ${{ vars.APPLE_TEAM_ID }}
+        run: npx expo prebuild --platform ios --clean
+      - name: Build number
+        env:
+          BUILD_NUMBER: ${{ inputs.build_number || github.run_number }}
+        run: |
+          case "$BUILD_NUMBER" in ''|*[!0-9]*) echo "::error::build number must be digits"; exit 1;; esac
+          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $BUILD_NUMBER" app/ios/ElectionCountdown/Info.plist
+          echo "Version $(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' app/ios/ElectionCountdown/Info.plist) ($BUILD_NUMBER)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: App Store Connect key
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          APPLE_TEAM_ID: ${{ vars.APPLE_TEAM_ID }}
+        run: |
+          for v in ASC_KEY_P8 ASC_KEY_ID ASC_ISSUER_ID APPLE_TEAM_ID; do
+            [ -n "${!v}" ] || { echo "::error::$v is not set in the app-store environment"; exit 1; }
+          done
+          umask 077
+          printf '%s\n' "$ASC_KEY_P8" > "$RUNNER_TEMP/AuthKey.p8"
+      - name: Signed archive and upload to App Store Connect
+        working-directory: app/ios
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          APPLE_TEAM_ID: ${{ vars.APPLE_TEAM_ID }}
+        run: |
+          set -o pipefail
+          auth=(-allowProvisioningUpdates
+                -authenticationKeyPath "$RUNNER_TEMP/AuthKey.p8"
+                -authenticationKeyID "$ASC_KEY_ID"
+                -authenticationKeyIssuerID "$ASC_ISSUER_ID")
+          xcodebuild -workspace ElectionCountdown.xcworkspace -scheme ElectionCountdown \
+            -configuration Release -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/app.xcarchive" "${auth[@]}" archive | tail -n 40
+          cat > "$RUNNER_TEMP/export.plist" <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>upload</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>teamID</key><string>$APPLE_TEAM_ID</string>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+          </dict></plist>
+          EOF
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/app.xcarchive" \
+            -exportOptionsPlist "$RUNNER_TEMP/export.plist" -exportPath "$RUNNER_TEMP/export" "${auth[@]}"
+          echo "Uploaded to App Store Connect. It appears in TestFlight after Apple's processing (often 10 to 30 minutes)." >> "$GITHUB_STEP_SUMMARY"
+      - if: always()
+        run: rm -f "$RUNNER_TEMP/AuthKey.p8"

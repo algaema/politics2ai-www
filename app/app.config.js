@@ -22,6 +22,8 @@ module.exports = {
     ios: {
       supportsTablet: true,
       bundleIdentifier: 'site.politics2ai.app',
+      // Set by the ios workflow for signed builds (a GitHub variable); EAS asks for it instead.
+      ...(process.env.APPLE_TEAM_ID ? { appleTeamId: process.env.APPLE_TEAM_ID } : {}),
       // Only HTTPS through the system: no export-compliance paperwork for App Store Connect.
       config: { usesNonExemptEncryption: false },
     },
