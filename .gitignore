@@ -1,5 +1,6 @@
 node_modules/
 /app/dist/
+/app/dist-ios/
 /app/src/generated/
 /app/public/
 /nginx/csp.generated.conf

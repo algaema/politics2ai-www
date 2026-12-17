@@ -7,6 +7,7 @@ import { DateInfo } from '@/components/DateInfo';
 import { Shell } from '@/components/Shell';
 import { A, H, T } from '@/components/ui';
 import { CONTENT, ELECTIONS, electionById } from '@/content';
+import { useElections } from '@/live';
 import { useI18n } from '@/i18n';
 import { pageMetadata } from '@/metadata';
 
@@ -25,7 +26,8 @@ export const generateMetadata: GenerateMetadataFunction = (_request, params) => 
 export default function ElectionPage() {
   const { election } = useLocalSearchParams<{ election: string }>();
   const { u, s } = useI18n(election);
-  const e = electionById(election);
+  // Live dates in the apps (the same as bundled on the web).
+  const e = useElections().find((x) => x.id === election);
   if (!e) return <NotFound />;
   const data = CONTENT[e.id];
   return (
