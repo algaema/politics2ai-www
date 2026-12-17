@@ -29,7 +29,7 @@ function Remind({ e, on, toggle }: { e: Election; on: boolean; toggle: () => voi
 }
 
 /** The apps' first screen: the next election's split-flap countdown, then the other elections in two columns. Each
- *  election's name links to its party policy comparison. The statements are at the bottom of this screen. */
+ *  election's name links to its party policy comparison. */
 export function Home() {
   const t = useTheme();
   const { u, date, electionName, dateNote } = useI18n();
@@ -45,7 +45,7 @@ export function Home() {
   };
 
   return (
-    <Shell home title={u('homeTitle')} notesLast>
+    <Shell home title={u('homeTitle')}>
       <H level={1}>{u('homeTitle')}</H>
       {reminders.denied && <T small style={{ color: t.warn }}>{u('remindDenied')}</T>}
       {next && (
