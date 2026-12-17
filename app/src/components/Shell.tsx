@@ -52,7 +52,7 @@ export function Shell({ title, children, home, notesLast }: { title: string; chi
     <View style={s.page} {...(WEB ? ({ dir: rtl ? 'rtl' : 'ltr' } as object) : {})}>
       <View role="banner">
         <View style={s.top}>
-          {home ? <View /> : <Nav href={WEB ? '/au' : '/'}>{u('allElections')}</Nav>}
+          {home ? <View /> : <Nav href="/">{u('allElections')}</Nav>}
           {WEB && <LanguageSwitcher />}
         </View>
         {failed && <Note colour={t.warn}><T>{u('trFailed')}</T></Note>}
