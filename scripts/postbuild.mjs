@@ -10,14 +10,14 @@ const file = (f) => path.join(DIST, f);
 const notFound = fs.readFileSync(file('+not-found.html'), 'utf8');
 fs.writeFileSync(file('404.html'), notFound.replace('</head>', '<title>Page not found</title><meta name="robots" content="noindex"/></head>'));
 fs.rmSync(file('+not-found.html'));
-for (const f of ['index.html', '_sitemap.html', 'au/[election].html']) fs.rmSync(file(f), { force: true }); // nginx redirects /
+for (const f of ['_sitemap.html', 'au/[election].html']) fs.rmSync(file(f), { force: true });
 
 const pages = fs.readdirSync(DIST, { recursive: true }).filter((f) => f.endsWith('.html'));
 const hubPage = ['au.html', 'au/index.html'].find((f) => pages.includes(f));
 const ui = readJson('lang/en/ui.json');
 const errors = [];
 const text = (f) => fs.readFileSync(file(f), 'utf8');
-for (const f of [hubPage, ...loadElections().map((e) => `au/${e.id}.html`), '404.html']) {
+for (const f of ['index.html', hubPage, ...loadElections().map((e) => `au/${e.id}.html`), '404.html']) {
   if (!f || !pages.includes(f)) { errors.push(`missing page ${f ?? '/au'}`); continue; }
   const html = text(f);
   for (const k of ['aiNotice', 'sourceGap', 'digital', 'purpose']) if (!html.includes(ui[k])) errors.push(`${f}: ${k} is not in the static HTML`);

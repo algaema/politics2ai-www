@@ -69,7 +69,7 @@ const updated = Object.values(bundled).map((b) => b.content.updated_at).sort().a
 write(`${PUB}/api/v1/manifest.json`, { version: 1, updated_at: updated, elections: list, files });
 
 // Pages without a published comparison are noindex, so they stay out of the sitemap.
-const urls = [['/au', updated], ...list.filter((e) => bundled[e.id]).map((e) => [`/au/${e.id}`, bundled[e.id].content.updated_at])];
+const urls = [['/', updated], ['/au', updated], ...list.filter((e) => bundled[e.id]).map((e) => [`/au/${e.id}`, bundled[e.id].content.updated_at])];
 write(`${PUB}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
   .map(([u, d]) => `  <url><loc>${site.site_url}${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 write(`${PUB}/robots.txt`, `User-agent: *\nAllow: /\nSitemap: ${site.site_url}/sitemap.xml\n`);

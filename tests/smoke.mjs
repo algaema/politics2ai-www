@@ -13,12 +13,12 @@ const plain = (s) => s.replace(/[⁨⁩]/g, '');
 
 // Server: redirects, 404 and headers
 const head = async (p) => fetch(BASE + p, { redirect: 'manual' });
-for (const [from, to, code] of [['/', '/au', 302], ['/nsw', '/au/nsw', 301], ['/vic', '/au/vic', 301], ['/au/', '/au', 301]]) {
+for (const [from, to, code] of [['/nsw', '/au/nsw', 301], ['/vic', '/au/vic', 301], ['/au/', '/au', 301]]) {
   const r = await head(from);
   check(r.status === code && r.headers.get('location') === to, `${from}: ${r.status} ${r.headers.get('location')}`);
 }
 check((await head('/au/nope')).status === 404, '/au/nope is not a 404');
-for (const p of ['/au', '/au/nsw', '/api/v1/manifest.json']) {
+for (const p of ['/', '/au', '/au/nsw', '/api/v1/manifest.json']) {
   const r = await head(p);
   check(r.status === 200 && r.headers.get('content-security-policy') && r.headers.get('x-content-type-options')
     && /max-age=\d{7,}/.test(r.headers.get('strict-transport-security') ?? ''), `${p}: status or security headers`);
@@ -33,7 +33,7 @@ const state = () => page.evaluate(() => ({ lang: document.documentElement.lang, 
 
 // Every page: statements, layout and accessibility, on desktop and phone
 const ui = readJson('lang/en/ui.json');
-const paths = ['/au', ...loadElections().map((e) => `/au/${e.id}`), '/au/nope'];
+const paths = ['/', '/au', ...loadElections().map((e) => `/au/${e.id}`), '/au/nope'];
 for (const width of [1280, 375]) {
   await page.setViewport({ width, height: 900 });
   for (const p of paths) {

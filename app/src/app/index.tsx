@@ -1,8 +1,11 @@
-import { Redirect } from 'expo-router';
-import { Platform } from 'react-native';
+import type { Metadata } from 'expo-router/server';
 import { Home } from '@/components/Home';
+import { pageMetadata } from '@/metadata';
 
-// The website: nginx answers / with a 302 to /au, and this covers the dev server. The apps open on the countdown screen.
-export default function Index() {
-  return Platform.OS === 'web' ? <Redirect href="/au" /> : <Home />;
+export function generateMetadata(): Metadata {
+  return pageMetadata('/', 'Next Election: When? Election Countdown for Australia',
+    'Countdown to the next Australian federal, state and territory elections, with AI-generated, sourced comparisons of party policies.');
 }
+
+// The website's home page and the apps' first screen: the split-flap countdown.
+export default Home;
