@@ -5,8 +5,8 @@
       "src_hash": "ba17a56f618e"
     },
     "sub": {
-      "text": "Labor, Liberal-National Coalition, Greens, One Nation. Kila nukta ina chanzo chenye nambari; “not found” inamaanisha kwamba vyanzo vilivyotafutwa havikueleza jambo hilo. Imesasishwa mwisho tarehe 15 Dec 2026.",
-      "src_hash": "ea2d3421555b"
+      "text": "Labor, Liberal-National Coalition, Greens, One Nation. Kila hoja ina chanzo chenye nambari; “haijapatikana” inamaanisha kwamba vyanzo vilivyotafutwa havikulitaja. Imesasishwa mara ya mwisho 20 Dec 2026.",
+      "src_hash": "0931435a07de"
     },
     "cdLabel": {
       "text": "Hesabu ya kurudi nyuma hadi siku ya kupiga kura, Jumamosi 13 Machi 2027 (saa 2:00 asubuhi, majira ya joto Australia Mashariki)",
@@ -63,16 +63,16 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Serikali ya Leba ya Minns iliwasilisha Mswada wa Marekebisho ya Sheria ya Nishati (Kuweka Kipaumbele Nishati Mbadala) wa 2026, ambao ungemruhusu Waziri wa Nishati kutambua miradi ya nishati mbadala yenye kipaumbele cha juu kwa ajili ya idhini iliyorahisishwa. Serikali inasema sheria hiyo haitaondoa mahitaji ya tathmini ya mazingira au ya jamii.",
-      "src_hash": "3d4659f269f3"
+      "text": "Serikali ya Labor ya Minns iliwasilisha Mswada wa Marekebisho ya Sheria ya Nishati (Kuweka Kipaumbele Nishati Mbadala) 2026. Ungemruhusu Waziri wa Nishati kutambua miradi ya nishati mbadala yenye kipaumbele cha juu kwa ajili ya idhini iliyorahisishwa, na serikali inasema haiondoi mahitaji ya tathmini ya mazingira au ya jamii.",
+      "src_hash": "1ef9716cdbdd"
     },
     "nsw.energy.lab.2": {
-      "text": "Bajeti ya NSW ya 2026-27 inajumuisha mikopo isiyo na riba ya $480.0 milioni na punguzo la $77.1 milioni chini ya mpango wa Home Energy Saver. Pia inajumuisha ufadhili endelevu wa $2.5 bilioni kwa Transmission Acceleration Facility, unaounga mkono uwezo wa mtandao wa gigawati 2.5 kufikia 2029.",
-      "src_hash": "9691a16a8799"
+      "text": "Serikali ilitangaza usaidizi kwa gigawati 5.8 za uwezo mpya wa nishati ya upepo, miradi sita ya nishati ya jua ya kiwango cha gridi, betri kubwa tano na mradi mmoja wa umeme wa maji unaosukumwa (pumped hydro), ili kusaidia miradi kufikia hatua ya kufunga ufadhili (financial close). Waziri wa Nishati Penny Sharpe aliita hatua hiyo \"wakati wa mabadiliko makubwa\".",
+      "src_hash": "60abf7b811b7"
     },
     "nsw.energy.lab.3": {
-      "text": "Bajeti hiyo inatoa $225.0 milioni kwa bidhaa za viwandani zenye kaboni ndogo. Pia inajumuisha kipengele cha NSW kuchangia katika kuendelea kuendesha kiwanda cha kuyeyusha alumini cha Tomago wakati Serikali ya Australia ikikamilisha mazungumzo yake na kiwanda hicho.",
-      "src_hash": "39ea2e19fb24"
+      "text": "Taarifa ya Gesi ya NSW inasema vituo vya umeme vinavyotumia gesi vitasaidia gridi inayozidi kutegemea nishati mbadala na hifadhi, huku mitambo ya makaa ya mawe ikibadilishwa. Serikali inasema pia itasaidia umeme wa kutumia nguvu za umeme (electrification) na kuhifadhi gesi kwa matumizi muhimu, na inataja Mradi uliopo wa Gesi wa Narrabri kama sehemu ya kuhakikisha ugavi wa ndani.",
+      "src_hash": "ba6f50b2f6ca"
     },
     "nsw.energy.lib.1": {
       "text": "Sera inayopendekezwa ya upinzani ya NSW ingepunguza Eneo la Nishati Mbadala la New England. Ni mojawapo ya kanda tano zilizotangazwa za upepo na jua NSW na imeundwa kusaidia hadi gigawati nane.",
@@ -87,32 +87,28 @@
       "src_hash": "0cef158178bd"
     },
     "nsw.energy.grn.1": {
-      "text": "Greens NSW wanasema uchomaji wa nishati ya visukuku au kuni kutoka misitu iliyokomaa lazima uondolewe haraka hatua kwa hatua. Pia wanaunga mkono kuondoa ruzuku za moja kwa moja na zisizo za moja kwa moja za nishati ya visukuku, na kubadilisha soko la sasa la nishati kwa soko linalouza nishati kwa bei za haki.",
-      "src_hash": "d7fe395d13ca"
-    },
-    "nsw.energy.grn.2": {
-      "text": "Greens NSW wanaunga mkono viwango vya lazima vya chini vya ufanisi wa nishati kwa nyumba za kupangisha, ikiwa ni pamoja na nyumba za umma na za jamii. Pia wanaunga mkono msaada wa kifedha kwa kaya zenye kipato cha chini ili kufadhili maboresho ya ufanisi.",
-      "src_hash": "5cd730200591"
+      "text": "Mbunge wa Greens Sue Higginson anasema hakupaswi kuwa na miradi mipya ya makaa ya mawe au gesi huko NSW. Anasema serikali inapaswa kupanga kupungua kwa utaratibu kwa uzalishaji wa nishati ya visukuku uliopo na kuelekeza uwekezaji kwenye uzalishaji wa nishati mbadala na uhifadhi wake.",
+      "src_hash": "8a8a1f4c2664"
     },
     "nsw.energy.on.1": {
-      "text": "Kiongozi wa chama cha One Nation cha NSW, Mike Newman, anasema angeondoa marufuku ya uchimbaji wa urani na kuwekeza katika umeme wa makaa ya mawe na wa nyuklia. Anaita mpango wa kufunga kituo cha umeme wa makaa ya mawe cha Eraring \"kujiua kiuchumi\" na anasema angefurahi kukaribisha kituo cha umeme wa nyuklia na jaa la taka zake katika eneo la Hunter, kwa kuzingatia mashauriano ya umma.",
-      "src_hash": "7e3fdf6fb96a"
+      "text": "Kiongozi wa One Nation wa NSW Mike Newman anasema makaa ya mawe na nishati ya nyuklia vinapaswa kuwa sehemu ya mchanganyiko wa nishati wa baadaye wa jimbo. Anaahidi kubatilisha marufuku za uchimbaji wa urani na kuwekeza kwenye umeme wa makaa ya mawe na nyuklia.",
+      "src_hash": "aa6d40225573"
     },
     "nsw.energy.on.2": {
-      "text": "Chama hicho kimeahidi kuachana na maeneo ya nishati mbadala ya jimbo (REZs). Ripoti nyingine inasema kimeahidi kusimamisha nishati mbadala na kufuta REZs kwa ajili ya chaguo za makaa ya mawe, gesi na nyuklia.",
-      "src_hash": "f0dfc8df7329"
+      "text": "Newman anaelezea mpango wa kufunga kituo cha umeme cha makaa ya mawe cha Eraring kama \"kujiua kiuchumi\". Anasema angefurahi kukaribisha kiwanda cha umeme wa nyuklia na jaa la taka za nyuklia katika Hunter, kwa kuzingatia mashauriano ya umma.",
+      "src_hash": "ffb5cd664375"
+    },
+    "nsw.energy.on.3": {
+      "text": "Chama kimeahidi kuachana na kanda za nishati mbadala za jimbo (REZ). Newman anasema lengo ni kurudisha nishati ya bei nafuu, kama ilivyo Florida na Texas, hadi NSW ili kufanya biashara ziwe na ushindani zaidi.",
+      "src_hash": "52766d89bb33"
     },
     "nsw.housing.lab.1": {
-      "text": "Bajeti ya NSW ya 2026-27 inajumuisha $32.3 milioni kwa miaka minne kufanya mfumo wa vibali vya ujenzi kuwa wa kisasa, kuuunganisha na Lango la Mipango la NSW na kujaribu zana za AI kwa ajili ya kuchakata leseni. Pia inapanua Dhamana ya Ufadhili wa Kabla ya Mauzo, kwa $80.0 milioni za ziada za kudhamini miradi ya watoa huduma za makazi ya jamii.",
-      "src_hash": "b1e5735ba66f"
+      "text": "Chama cha Wafanyakazi cha NSW (NSW Labor) kinasema kwamba, endapo kitachaguliwa tena, kitaahirisha michango ya miundombinu ya mitaa kwa miradi ya nyumba kutoka hatua ya cheti cha ujenzi hadi hatua ya cheti cha matumizi. Pia kinasema kingefungua zaidi ya dola milioni 900 za Australia za michango ambazo hazijatumika zilizoshikiliwa na mabaraza ya mitaa, ambazo waziri wa mipango angeziruhusu zitumike kwenye barabara, mbuga na vituo vya jamii.",
+      "src_hash": "9f820dc95065"
     },
     "nsw.housing.lab.2": {
-      "text": "Serikali itaendesha zabuni ya hatua mbili kwa Kituo cha Ubunifu wa Mbinu za Kisasa za Ujenzi (MMC) kwa ajili ya makazi yaliyotengenezwa kabla na ya moduli. Tarehe 29 Juni itafungua kifurushi cha ruzuku cha $4 milioni kwa sekta ya ndani ya MMC, zenye ruzuku za $20,000 hadi $150,000 na hadi $250,000.",
-      "src_hash": "69568703ae02"
-    },
-    "nsw.housing.lab.3": {
-      "text": "Serikali ya Leba ya Minns inasema vibali vya ujenzi wa nyumba vimeongezeka kwa asilimia 13.5 mwaka huu, na vibali vya upangaji miji vimeharakishwa kwa asilimia 30. Inataja uwekezaji wa dola bilioni 6.6 katika nyumba mpya 8,400 za makazi ya kijamii, na zaidi ya nyumba 79,300 zinazojengwa.",
-      "src_hash": "d647935d21bb"
+      "text": "Waziri wa Nyumba Rose Jackson anasema serikali ya Labor inawekeza dola bilioni 6.6 kutoa maelfu ya nyumba za kijamii na za bei nafuu, zikiwemo nyumba 8,400 mpya za umma.",
+      "src_hash": "e4438f993b71"
     },
     "nsw.housing.lib.1": {
       "text": "Kiongozi wa Liberal, Kellie Sloane, anasema serikali ya Muungano ingezipa halmashauri za mitaa mamlaka ya kufuta mageuzi ya Leba ya nyumba za ghorofa chache na za wastani. Mageuzi hayo yanaruhusu nyumba zenye wakaaji wawili, nyumba safu, nyumba za mijini na vyumba vya ghorofa hadi sita ndani ya mita 800 kutoka vituo 171 vya miji na vitovu vya usafiri.",
@@ -135,44 +131,52 @@
       "src_hash": "75feb42698aa"
     },
     "nsw.housing.on.1": {
-      "text": "Shirika la ABC liliripoti tarehe 5 Juni 2026 kwamba chini ya jukwaa la chama, wamiliki wa kigeni wa nyumba wangekuwa na miaka miwili ya kuuza au mali hiyo kurejeshwa na serikali. Pauline Hanson alisema hili linahusu wenye viza ya muda na raia wa kigeni wanaoishi nje ya nchi, si wakazi wa kudumu, na kwamba wasio raia wangezuiwa kununua mali ya baadaye.",
-      "src_hash": "4fda74c53f27"
+      "text": "Jukwaa la chama cha shirikisho la One Nation lingewapa wamiliki wa kigeni wa nyumba nchini Australia miaka miwili ya kuuza au mali hiyo kurejeshwa na serikali. Pauline Hanson alisema hili linahusu wenye viza ya muda na raia wa kigeni wanaoishi nje ya nchi, na si wakazi wa kudumu.",
+      "src_hash": "7e2434239d19"
+    },
+    "nsw.housing.on.2": {
+      "text": "Kuhusu punguzo la kodi la hasara ya mali (negative gearing), One Nation ya shirikisho imetoa misimamo miwili. Hanson aliandika kwamba chama kinaliunga mkono kwa hadi nyumba mbili kwa kila Muaustralia, na baadaye alisema \"Ukifanya mabadiliko kwenye negative gearing, uwekezaji utahama kutoka kwenye nyumba.\"",
+      "src_hash": "f49c6933f0ae"
     },
     "nsw.transport.lab.1": {
-      "text": "Kifurushi cha Uwezo wa Usafiri cha Serikali ya NSW, kwa miezi 12 ijayo, kinajumuisha punguzo la $100 kwenye usajili wa magari, kikomo cha ada za barabara kushushwa hadi $50 kwa wiki, na nauli za Opal kugandishwa kwa bei za 2025. Pia kinatoa $2.6 milioni kuboresha FuelCheck na kutekeleza uripoti sahihi wa bei za mafuta.",
-      "src_hash": "7aab809434f1"
+      "text": "Serikali ya Chama cha Labour ya Minns imetoa Mpango wa Mwisho wa Usafiri wa Kimkakati wa Kikanda wa Illawarra Shoalhaven, dira ya miaka 20 yenye mipango zaidi ya 40. Mwelekeo mkuu ni pamoja na huduma za mabasi ya 'msingi' yenye kasi na za mara kwa mara, barabara na reli salama zaidi na imara zaidi, pamoja na mitandao iliyounganishwa ya baiskeli na watembea kwa miguu.",
+      "src_hash": "391245b74b98"
     },
     "nsw.transport.lab.2": {
-      "text": "Bajeti ya NSW ya 2026–27 inajumuisha uwekezaji mpya wa $2.4 bilioni kwa awamu ya 2 ya Reli Nyepesi ya Parramatta. Pia inajumuisha $6.5 bilioni kwa miaka 10 kwa mpango wa Mabasi Mapya ya Umeme, unaohusisha mabasi mapya ya umeme na vituo vya mabasi ya umeme.",
-      "src_hash": "5c37ba91b3ba"
-    },
-    "nsw.transport.lab.3": {
-      "text": "Bajeti inaorodhesha uwekezaji wa $2.1 bilioni kwa mwaka katika matengenezo ya reli nzito, unaoelezwa kuwa rekodi, na $121.6 milioni kuimarisha mwitikio wa matukio kwenye mtandao wa Sydney Trains. Ufadhili wa barabara unajumuisha $212.5 milioni za ziada kwa usalama barabarani na $400.0 milioni, kwa ushirikiano na Serikali ya Australia, kwa maboresho ya Barabara ya Windsor huko Rouse Hill.",
-      "src_hash": "aa534d59ed2c"
+      "text": "Serikali ya Chama cha Labour ya Minns itawekeza dola milioni 10 katika Utafiti wa Reli wa Hunter na Central Coast. Utachunguza utendaji wa mtandao, uwezekano wa kurejesha reli ya abiria kati ya Cessnock na Maitland, na uwezekano wa kuweka umeme kwenye reli ya Hunter.",
+      "src_hash": "3ed7906d5e8f"
     },
     "nsw.transport.lib.1": {
-      "text": "Speakman alisema Muungano utatoa matangazo \"muda mrefu kabla ya uchaguzi ujao\". Hakusema miradi hiyo itafadhiliwaje na alisema chama kitachunguza chaguzi \"mbalimbali\".",
-      "src_hash": "05af624ed2a7"
+      "text": "Chama cha Liberal na Chama cha Nationals cha NSW wanasema serikali inayoongozwa na Sloane itatoa punguzo la dola 100 la usajili wa gari, na kurejesha Kadi ya Usafiri ya Wazee wa Kikanda.",
+      "src_hash": "9da7bb96aee4"
     },
     "nsw.transport.lib.2": {
-      "text": "Speakman aliorodhesha chaguzi zinazowezekana za ufadhili kuwa ukamataji wa thamani, ubia wa umma na binafsi, mapato ya pamoja na urejeshaji wa mali. Alitetea urejeshaji wa mali, akisema msingi wa mali za jimbo ulikuwa umeongezeka kwa asilimia 50 kufikia wakati Muungano ulipoondoka madarakani, na hakusema ni mali zipi angezingatia kuuza.",
-      "src_hash": "6306dc37fad8"
+      "text": "Muungano wa Coalition unasema utaendelea kujenga Metro kwa kuendeleza Metro ya Kusini-Magharibi mwa Sydney. Pia unasema utajadiliana kuhusu Mkataba mpya wa Jiji la Magharibi mwa Sydney ili kutoa miundombinu kwa jiji linalokua.",
+      "src_hash": "78a70d3b0040"
+    },
+    "nsw.transport.lib.3": {
+      "text": "Muungano (Coalition) unasema utaanzisha Dhamana ya Miundombinu ya Mikoani (Regional Infrastructure Guarantee) ili kuhakikisha angalau asilimia 25 ya matumizi mapya ya miundombinu yanapelekwa NSW ya mikoani.",
+      "src_hash": "3222f9696c49"
     },
     "nsw.transport.grn.1": {
-      "text": "Greens NSW wanasema watafanya kazi kuelekea kukomesha ujenzi wa barabara kuu za mijini na kuelekeza fedha hizo kwenye usafiri amilifu na wa umma. Pia wanalenga kuondoa hatua kwa hatua Ubia wa Sekta ya Umma na Binafsi (PPP) kwa miradi ya usafiri, na kuanzisha mpango wa kurejesha huduma za reli za mikoani zilizositishwa.",
-      "src_hash": "33a86a79a4de"
+      "text": "Mpango wa sera wa Greens unalenga kukomesha ujenzi wa barabara kuu za mijini (city motorways) na kuelekeza fedha hizo kwenye usafiri wa miguu na baiskeli (active transport) pamoja na usafiri wa umma. Pia unalenga kuondoa taratibu Public Private Partnerships (PPPs) kwa miradi ya usafiri, na kubadilisha huduma za usafiri wa umma zinazomilikiwa na binafsi kuwa zinazomilikiwa na umma.",
+      "src_hash": "94237021f4ac"
     },
     "nsw.transport.on.1": {
       "text": "Hakuna sera ya usafiri iliyopatikana.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "Bajeti inajumuisha ongezeko la dola bilioni 10.3 kwa ufadhili wa afya, dola bilioni 9.2 kwa shule na ongezeko la 50% kwa ufadhili wa huduma za mstari wa mbele za unyanyasaji wa nyumbani na wa kifamilia. Pia inaorodhesha dola bilioni 3.0 kwa hospitali za mikoani na vituo vya afya, na dola bilioni 4.1 kwa shule za Western Sydney.",
-      "src_hash": "dfd7db9533d8"
+      "text": "Bajeti ya Serikali ya NSW ya 2026–27 inakadiria nakisi ya dola bilioni 2.3 mwaka 2026/27, ikifuatiwa na ziada tatu hadi 2029/30. Ziada ya kwanza, dola bilioni 1.1, inakadiriwa kwa mwaka 2027/28.",
+      "src_hash": "fdfa49c1a79f"
     },
     "nsw.budget.lab.2": {
-      "text": "Hatua za gharama ya maisha ni pamoja na Transport Affordability Package ya miezi 12 yenye thamani ya $561.4m, ikiwa na punguzo la usajili wa gari binafsi la $100 (na $80 kwa pikipiki), kikomo cha ada ya barabara cha $50 kwa wiki, na kusimamishwa kwa nauli za Opal katika bei za 2025. Bajeti inaacha kodi ya mishahara katika kiwango cha asilimia 5.45 na kiwango kisicho na kodi cha $1.2 milioni.",
-      "src_hash": "bdff9c09c591"
+      "text": "Karatasi za bajeti zinaonyesha madeni ya serikali ya dola bilioni 193.8 mwaka 2026/27, sawa na asilimia 20.5 ya pato la jumla la ndani la jimbo, yakipanda hadi dola bilioni 219.4 katika miaka mitatu ijayo. Kodi ya uhamisho wa mali (property transfer duty) inakadiriwa kushuka kwa karibu dola bilioni 2 hadi dola bilioni 12.6 mwaka 2026/27.",
+      "src_hash": "bb746b73a7b9"
+    },
+    "nsw.budget.lab.3": {
+      "text": "Chama cha Labor kinasema kwamba Serikali ya Minns, ikichaguliwa tena, itapunguza deni jumla kwa dola bilioni 11 nyingine katika muongo ujao. Itaelekeza gawio kutoka Ausgrid na Endeavour Energy kuingia kwenye mfuko wa pensheni wa jimbo, jambo ambalo Labor inasema lingeokoa takriban dola milioni 275 za riba kila mwaka.",
+      "src_hash": "151cce30f085"
     },
     "nsw.budget.lib.1": {
       "text": "Katika jibu lake la bajeti, Coalition inapendekeza kuongeza kizingiti cha kodi ya mishahara kutoka $1.2 milioni hadi $1.5 milioni, kikirekebishwa kulingana na faharasa ya bei za walaji. Pia inapendekeza kupunguza kiwango kutoka 5.45% hadi 4.75% kwa biashara zenye mishahara chini ya $10 milioni.",
@@ -207,12 +211,16 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "Bajeti ya Serikali ya NSW ya 2026–27 inajumuisha Taarifa ya Miundombinu inayohusu mpango wake wa uwekezaji wa miundombinu katika miaka minne ijayo. Pia inajumuisha Taarifa ya Utendaji na Ustawi inayoripoti utendaji wa huduma za serikali.",
-      "src_hash": "6913768dd4f9"
+      "text": "Bajeti ya NSW 2026-27 inajumuisha dola bilioni 11.9 za kujenga na kuboresha hospitali, na dola bilioni 10.3 nyingine za kuongeza huduma za afya na kulipa wafanyakazi. Serikali inaeleza hili kuwa ahadi kubwa zaidi ya afya katika historia ya jimbo.",
+      "src_hash": "d3d101af5d76"
     },
     "nsw.services.lab.2": {
-      "text": "Serikali ya Minns Labor inasema itawasilisha sheria mwezi Oktoba kuhusu Amri za Ulinzi Mahali pa Kazi, ambazo mahakama zinaweza kutoa ili kuzuia watu kuwanyemelea, kuwatisha au kuwashambulia wafanyakazi. Amri hizo zingetumika kwanza kwenye maeneo ya kazi ya rejareja, na kukiuka moja kati ya amri hizo kungebeba kifungo cha hadi miaka miwili jela, faini ya $5,500, au vyote viwili.",
-      "src_hash": "8e53f7bef0f8"
+      "text": "Bajeti inatoa dola bilioni 9.2 kwa miaka minne kwa miundombinu ya shule, ikijumuisha dola bilioni 4.1 za shule mpya na zilizoboreshwa Western Sydney. Pia inafadhili shule za chekechea za umma 49 mpya.",
+      "src_hash": "cbe4915a4820"
+    },
+    "nsw.services.lab.3": {
+      "text": "Serikali inasema maafisa wapya wa polisi 349 wa majaribio waliapishwa tarehe 1 Mei 2026, ambalo inalielezea kuwa darasa kubwa zaidi la polisi katika zaidi ya miaka 13. Bajeti inaongeza dola milioni 126.2 kwa Jeshi la Polisi la NSW na Tume ya Uhalifu ya NSW.",
+      "src_hash": "dd1e1c3d0d8e"
     },
     "nsw.services.lib.1": {
       "text": "Kiongozi wa Liberal Kellie Sloane anasema serikali ya Muungano itatunga sheria baada ya uchaguzi wa Machi ili kuwapa polisi wanaofuatilia washukiwa kwa mwendo wa kasi ulinzi mpana zaidi dhidi ya dhima ya jinai na ya kiraia. Ulinzi huo ungetumika kwa maafisa waliotenda kwa uaminifu, kihalali na bila uzembe, na dhima yoyote ya kiraia ingehamishiwa kwa serikali ili waliojeruhiwa waendelee kudai fidia.",
@@ -227,60 +235,72 @@
       "src_hash": "2ad5d1cef387"
     },
     "nsw.services.grn.1": {
-      "text": "Sera ya afya ya Greens NSW inalenga kuwa na kliniki zinazofadhiliwa na umma zinazotoa huduma za afya ya msingi, za kitaalamu na za washirika wa afya bila gharama za moja kwa moja kutoka mfukoni. Pia inasema huduma za meno na afya ya akili zinapaswa kupatikana bila gharama za moja kwa moja kutoka mfukoni.",
-      "src_hash": "753682521133"
+      "text": "Sera ya afya ya The Greens NSW inasema kwamba ufadhili na usimamizi wa umma ndio njia yenye haki zaidi ya kutoa huduma za afya. Lengo lake ni kuwa na kliniki zinazofadhiliwa na umma zinazotoa huduma za afya ya msingi, ya kibingwa na huduma shirikishi za afya, bila gharama za moja kwa moja kutoka mfukoni.",
+      "src_hash": "e9f5678ecb8c"
     },
     "nsw.services.grn.2": {
-      "text": "Greens NSW wanalenga kukomesha malipo ya pamoja kwa dawa zilizoagizwa zilizoorodheshwa kwenye Pharmaceutical Benefits Scheme. Pia wanalenga kuelekeza ruzuku za umma zinazotolewa kwa bima binafsi ya afya kwenda kwenye mfumo wa afya ya umma.",
-      "src_hash": "66f9d159ed3b"
+      "text": "Sera ya elimu ya The Greens NSW inaahidi kufadhili shule zote za umma kwa kiwango kisichopungua 100% ya Schooling Resource Standard pamoja na nyongeza zinazotegemea mahitaji. Pia inapendekeza miaka miwili ya elimu ya awali ya umma bila malipo, na kufutwa kwa ada kwa wanafunzi wa TAFE, huku 100% ya ufadhili wa VET wa umma ukienda TAFE.",
+      "src_hash": "10cddd7207a4"
     },
     "nsw.services.grn.3": {
-      "text": "Sera ya elimu ya The Greens NSW inalenga kufadhili shule zote za umma kwa angalau asilimia 100 ya Schooling Resource Standard pamoja na nyongeza zinazotegemea mahitaji. Pia inapendekeza miaka miwili ya shule ya awali ya umma bila malipo, na kufuta ada kwa wanafunzi wa TAFE, huku asilimia 100 ya ufadhili wa VET wa umma ukielekezwa TAFE.",
-      "src_hash": "2c596618d761"
+      "text": "The Greens NSW wanasema watapeleka bungeni sheria ya wakala huru wa afya ya kinga katika mwaka wa kwanza baada ya uchaguzi wa Machi 2027 ikiwa Labor haitachukua hatua.",
+      "src_hash": "c5a2bbc408ec"
     },
     "nsw.services.on.1": {
-      "text": "One Nation ya shirikisho imependekeza kuongeza kitambulisho chenye picha kwenye kadi za Medicare, kufuta Therapeutic Goods Administration na kuhamisha majukumu yake muhimu kwenda wizara ya afya, pamoja na kujiondoa kwenye Shirika la Afya Duniani (WHO). Peter Breadon wa Grattan Institute na Danielle McMullen wa AMA wamekosoa baadhi ya mapendekezo haya.",
-      "src_hash": "09e8ea17dc9f"
+      "text": "Newman anasema hospitali mahususi, badala ya afisa wa serikali mjini Sydney, ndizo zinazopaswa kuamua mahali fedha za afya zinapotumika vizuri zaidi. Anasema kuongeza fedha za walipa kodi kwenye bajeti ya afya si suluhisho.",
+      "src_hash": "433ad0c8a894"
+    },
+    "nsw.services.on.2": {
+      "text": "Newman anasema Hospitali ya Cessnock haina chumba cha kujifungulia, kwa hiyo kuzaliwa kunafanyika Maitland, na kwamba madaktari lazima waitwe kwa simu wakati wa dharura. Chanzo kinasema Labor inadai kwamba ukarabati wa dola milioni 138 wenye chumba kikubwa zaidi cha dharura utatatua hili, na NSW Health inasema viwango salama vya wafanyakazi vimepangwa kazini.",
+      "src_hash": "e00035611f01"
+    },
+    "nsw.services.on.3": {
+      "text": "Ahadi za elimu zilizoorodheshwa za One Nation NSW ni kurudi kwenye Rs tatu za msingi (three Rs), walimu kutuzwa kwa matokeo, na kuondolewa kwa Welcome to Country shuleni.",
+      "src_hash": "bb754aa6dc1e"
     },
     "nsw.other.lab.1": {
-      "text": "NSW Labor inasema New South Wales itajenga treni zake mpya hapa nchini badala ya kuzinunua kutoka China au Korea Kusini. Inasema hatua hii itaunda nafasi 780 za kazi za ujenzi na nafasi 550 za kudumu za utengenezaji, katika Teralba au Broadmeadow, huku eneo moja likiwa bado halijachaguliwa.",
-      "src_hash": "7e3f7ddf67f7"
+      "text": "Serikali ya Minns Labor inazindua Kituo cha kwanza kilichojitolea kwa Wafanyakazi Wahamiaji cha jimbo, kwa ahadi ya dola milioni 6.5 kwa miaka minne. Kituo hicho kinatarajiwa kusaidia wafanyakazi 2,000 walio hatarini kwa mwaka, chenye ofisi katika Sydney CBD na huduma za kufikia jimbo zima.",
+      "src_hash": "1083dbd1608c"
     },
     "nsw.other.lab.2": {
-      "text": "NSW Labor inasema mpango wake wa dola milioni 250 wa kuajiri wanafunzi 1,300 wa uanagenzi wa halmashauri umejaza nafasi zote. Inasema itaongeza nafasi 400 mwaka ujao.",
-      "src_hash": "8fb4e9e14bd2"
+      "text": "Waziri Sophie Cotsis anasema Serikali ya NSW imeahidi dola milioni 127.7 kwa miaka minne kwa SafeWork NSW. Anasema hii inajumuisha wakaguzi 20 wa ziada waliojitolea kwa masuala ya kisaikolojia (psychosocial inspectors).",
+      "src_hash": "c919e20bbf10"
     },
     "nsw.other.lab.3": {
-      "text": "Mpango wa Uhamiaji wa Jimbo la NSW wa 2024–28 unataja Maeneo Sita Muhimu ya Ujuzi ambapo uhamiaji unaweza kusaidia mahitaji ya wafanyakazi: ujenzi, utoaji sifuri wa hewa chafu na mpito wa nishati, huduma na msaada, dijitali na usalama wa mtandao, kilimo na kilimo-chakula, na utengenezaji wa hali ya juu. Unasema kwamba Serikali ya Australia ndiyo inayohusika na kuendesha mfumo wa uhamiaji.",
-      "src_hash": "24c03ac78a6a"
+      "text": "Serikali inaorodhesha hatua za awali za mahali pa kazi: kuifanya vifo vya kazini vinavyotokana na uzembe wa viwanda kuwa kosa la jinai, kupiga marufuku mawe yaliyotengenezwa kwa viwanda, na kuzindua daftari la wafanyakazi wanaofanya kazi na silica. Pia inaorodhesha kuanzishwa kwa SafeWork kama mdhibiti anayejitegemea mwenye wakaguzi zaidi, na kuongeza adhabu kwa kutotii maagizo ya SafeWork.",
+      "src_hash": "fea350ea6444"
     },
     "nsw.other.lib.1": {
-      "text": "Muungano wa upinzani wa shirikisho (vyanzo havitoi sera mahsusi ya NSW kuhusu jambo hili) unapendekeza kupunguza uhamiaji halisi wa jumla kutoka nje ya nchi hadi watu 100,000 kwa mwaka katika miaka miwili ya kwanza, kisha 130,000 na 160,000 katika miaka miwili iliyofuata. Pia unapendekeza kupunguza idadi ya wenye viza za muda kwa takriban 650,000 katika miaka minne, huku programu ya wafanyakazi stadi wa kudumu ikibaki na kikomo cha nafasi 185,000 kwa mwaka.",
-      "src_hash": "08c592eeea72"
+      "text": "Muungano wa upinzani wa shirikisho unasema kwamba, ukichaguliwa mwaka 2028, utapunguza uhamiaji halisi wa kigeni hadi watu 100,000 kwa mwaka katika miaka miwili ya kwanza ya serikali. Chanzo kinatoa takwimu ya sasa ya kila mwaka kuwa karibu 292,000.",
+      "src_hash": "5635b50f473c"
     },
     "nsw.other.lib.2": {
-      "text": "Muungano wa shirikisho unapendekeza kufuta Viza za Muda za Wahitimu, isipokuwa kwa wanafunzi wa PhD, afya, elimu na vyuo vikuu vya kikanda. Pia ungeweka kikomo cha wanafunzi wa kimataifa wanaoanza masomo kuwa 240,000 na kuzuia waombaji wengi wa ziada (wa pili).",
-      "src_hash": "619b8eaf7423"
+      "text": "Mpango wa Muungano wa upinzani wa shirikisho pia unajumuisha kudhibiti vikali ubadilishaji wa viza na kukomesha viza za muda za wahitimu. Ungeweka \"kikomo cha uhamiaji halisi wa kigeni kila mwaka chini ya idadi ya nyumba mpya zilizokamilika\".",
+      "src_hash": "f7e01a9258bc"
     },
     "nsw.other.lib.3": {
-      "text": "Muungano unasema ulifanya kazi na Ofisi ya Bajeti ya Bunge na unakadiria kwamba kifurushi chake cha uhamiaji kingekuwa na athari ndogo chanya kwenye bajeti ya takriban dola milioni 260 katika miaka minne. Unasema gharama kamili zitatolewa kabla ya uchaguzi ujao wa shirikisho.",
-      "src_hash": "4b380ce0d75b"
+      "text": "Muungano wa upinzani wa shirikisho ungehitaji wanaowasili wapya kutia saini \"taarifa ya maadili\" kama sharti la lazima la kupata viza.",
+      "src_hash": "b0881714591b"
     },
     "nsw.other.grn.1": {
-      "text": "Mpango wa uhamiaji wa Greens wa shirikisho, ambao hauna msimamo mahususi wa NSW katika vyanzo hivi, ungeongeza idadi ya nafasi za kibinadamu hadi 50,000 kwa mwaka na kuanzisha mpango mpya wa udhamini wa kibinafsi usio na kikomo. Pia ungeweka kikomo cha siku 7 kwa muda wa kuwekwa kizuizini kwa ajili ya uhamiaji.",
-      "src_hash": "7e34ecda485d"
+      "text": "Chama cha Greens cha shirikisho (vyanzo havitoi sera yoyote maalum ya NSW kuhusu jambo hili) kinapendekeza kuongeza idadi ya nafasi za kibinadamu kutoka 20,000 hadi 50,000 kwa mwaka. Pia kinapendekeza njia za kupata ukaazi wa kudumu kwa watu walio na viza za ulinzi wa muda, na kukomesha kuwekwa kizuizini kwa wahamiaji kwa muda usiojulikana na nje ya nchi.",
+      "src_hash": "7e3a21a53f84"
+    },
+    "nsw.other.grn.2": {
+      "text": "Chama cha Greens cha shirikisho hakiweki lengo la jumla la kupunguza uhamiaji wavu. Kinasema uhaba wa nyumba unapaswa kushughulikiwa kwa kuimarisha ulinzi wa wapangaji, kujenga nyumba zaidi za umma na za bei nafuu, na kuongeza ujenzi.",
+      "src_hash": "bcfaecac0600"
+    },
+    "nsw.other.grn.3": {
+      "text": "Chama cha Greens cha shirikisho kinasema kingeondoa mlundikano wa maombi ya viza za familia na za wenza ndani ya miaka mitatu. Pia kingeweka kikomo cha miezi 12 kwa muda wa kusubiri viza za kuungana tena kwa familia.",
+      "src_hash": "40b087238104"
     },
     "nsw.other.on.1": {
-      "text": "Mpango wa shirikisho wa One Nation ungepunguza uhamiaji kwa nafasi 750,000 katika kipindi cha miaka mitatu, huku uhamiaji wavu kutoka nje ya nchi ukiwa hasi katika kipindi hicho. Baada ya hapo, ungeweka dari ya uhamiaji wavu kutoka nje ya nchi ya 130,000 kwa mwaka.",
-      "src_hash": "cd7b820a1df7"
+      "text": "Sera ya shirikisho ya One Nation, ambayo vyanzo vinaitoa badala ya sera ya jimbo, ingepunguza uhamiaji hadi \"hasi wavu\" kwa miaka mitatu na kuimarisha kanuni za viza. One Nation inasema hatua hii ingepunguza shinikizo kwenye nyumba na huduma muhimu, na pia inapendekeza vikwazo zaidi kwa wahamiaji wanaoleta wanafamilia.",
+      "src_hash": "c6d9c78949c8"
     },
     "nsw.other.on.2": {
-      "text": "Chini ya mpango wa shirikisho wa One Nation, viza za wanafunzi zingewekewa kikomo cha kiasi kidogo zaidi ya 100,000 kwa mwaka. Viza za familia za wahamiaji wenye ujuzi zingepunguzwa hadi sifuri, na familia za wanafunzi wa kimataifa pia zingekataliwa, isipokuwa zile za watafiti wa shahada ya uzamili. Wale wanaokaa nchini baada ya viza zao kuisha muda wangepewa miezi mitatu ya kuondoka, la sivyo wakabiliwe na marufuku ya maisha yote.",
-      "src_hash": "5d119a66e75f"
-    },
-    "nsw.other.on.3": {
-      "text": "Mpango wa shirikisho wa One Nation ungeendelea na mipangilio ya mipango ya wafanyakazi wa msimu, ikiwemo wasafiri wa likizo ya kazi na mpango wa PALM. Pia ungesitisha uhamiaji kutoka nchi ambazo Idara ya Mambo ya Nje na Biashara inazikadiria kuwa \"hazipaswi kutembelewa\" kwa sababu ya ugaidi au hatari nyingine kubwa za kiusalama.",
-      "src_hash": "a1b4e89c31ef"
+      "text": "Mpango wa shirikisho wa One Nation ungepunguza idadi ya wanafunzi wa kimataifa kutoka karibu 590,000 hadi 350,000, na idadi ya wenye viza ya muda ya kuhitimu kutoka takriban 270,000 hadi 40,000 ndani ya miaka mitatu. One Nation inasema kwamba punguzo lililounganishwa lingepunguza wahamiaji wa muda kwa zaidi ya 760,000, na kwamba ingeendeleza mpango wa Pacific Australia Labour Mobility pamoja na mpango wa working holiday maker.",
+      "src_hash": "03d2b0d04a06"
     },
     "nsw.polls.1": {
       "text": "Labor ina viti 46 kati ya 93, kimoja pungufu ya wengi.",
