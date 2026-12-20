@@ -5,8 +5,8 @@
       "src_hash": "ba17a56f618e"
     },
     "sub": {
-      "text": "Labor, Liberal-National Coalition, Greens, One Nation. Nuqul kasta waxa uu leeyahay il lambar ah. “Lama helin” macnaheedu waa in ilaha la baadhay aysan sheegin. Waxa la cusbooneysiiyay 15 Dec 2026.",
-      "src_hash": "ea2d3421555b"
+      "text": "Labor, Liberal-National Coalition, Greens, One Nation. Nuqul kasta waxa ku yaal ilaha lambarka leh; \"not found\" macnaheedu waa ilaha la baadhay ma sheegin. Waxa la cusboonaysiiyay 20 Diseembar 2026.",
+      "src_hash": "0931435a07de"
     },
     "cdLabel": {
       "text": "Tirinta dib-u-dhaca ilaa maalinta codbixinta, Sabti 13 Maarso 2027 (8:00 subaxnimo, waqtiga xagaaga ee Bariga Australia)",
@@ -63,16 +63,16 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Dowladda Labour ee Minns waxay soo bandhigtay Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026, taas oo u oggolaan doonta Wasiirka Tamarta inuu aqoonsado mashaariicda tamarta dib loo cusbooneysiin karo ee ugu muhiimsan si loo fudud ogolaanshaha. Dowladdu waxay sheegtay in sharcigan aan ka saari doonin shuruudaha qiimaynta deegaanka ama bulshada.",
-      "src_hash": "3d4659f269f3"
+      "text": "Dowladda Minns ee Labor ayaa soo gudbisay Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026. Waxay siin lahayd Wasiirka Tamarta awoodda inuu aqoonsado mashaariicda tamarta dib-u-cusboonaysiinta ah ee ugu mudnaanta sare leh si loo fudaydiyo ansixinta, dowladduna waxay sheegtaa inaysan ka saarin shuruudaha hubinta deegaanka iyo bulshada.",
+      "src_hash": "1ef9716cdbdd"
     },
     "nsw.energy.lab.2": {
-      "text": "Miisaaniyadda NSW ee 2026-27 waxay ku jirtaa $480.0 milyan oo amaah aan dulsaar lahayn iyo $77.1 milyan oo dhimis ah oo ku saabsan barnaamijka Home Energy Saver. Waxay sidoo kale ku jirtaa $2.5 bilyan oo maalgelin sii socota oo ah Transmission Acceleration Facility, taasoo taageerta 2.5 gigawatt oo awood shabakad ah ilaa 2029.",
-      "src_hash": "9691a16a8799"
+      "text": "Dowladdu waxay ogeysiisay taageero ku saabsan 5.8 gigawatt oo awood dabeylo cusub ah, lix mashruuc qorrax oo shabakad weyn ah, shan batari waaweyn iyo mashruuc biyo-kor-u-qaad ah, si ay mashaariicdu u gaaraan xidhitaanka maaliyadeed. Wasiirka Tamarta Penny Sharpe ayaa tallaabadan ku tilmaamay \"waqti muhiim ah oo jid-jideed\".",
+      "src_hash": "60abf7b811b7"
     },
     "nsw.energy.lab.3": {
-      "text": "Miisaaniyaddu waxay siinaysaa $225.0 milyan alaabta warshadaha ee karbonka hoose. Waxay sidoo kale ku jirtaa qodob ah in NSW ku biirto ilaalinta shaqeynta warshadda aluminiumka ee Tomago, intii Dowladda Australia ay dhammaystirayso wada-xaajoodkeeda warshadda.",
-      "src_hash": "39ea2e19fb24"
+      "text": "NSW Gas Statement wuxuu sheegayaa in warshadaha korontada ee gaaska ku shaqeeya ay taageeri doonaan shabakadda oo mar walba sii kordheysa oo ay tamarta dib-u-cusboonaysiinta iyo kaydinta ka helayso, marka dhuxusha la beddelo. Dowladdu waxay sheegtaa inay sidoo kale taageeri doonto korontaynta (electrification) oo ay gaaska u kaydin doonto isticmaalka muhiimka ah, waxayna ku xusaysaa Mashruuca Gaasta ee Narrabri ee jira inuu qayb ka yahay amniga bixinta gudaha.",
+      "src_hash": "ba6f50b2f6ca"
     },
     "nsw.energy.lib.1": {
       "text": "Siyaasad uu soo jeediyay mucaaradka NSW ayaa dib u yareyn doonta Aagga Tamarta Dib-loo-Cusboonaysiin ee New England. Waa mid ka mid ah shan aag oo la ogaysiiyay oo dabayl iyo qorrax ah oo NSW ah, waxaana loo qorsheeyay inay taageerto ilaa sideed gigawatt.",
@@ -87,32 +87,28 @@
       "src_hash": "0cef158178bd"
     },
     "nsw.energy.grn.1": {
-      "text": "Greens NSW waxay sheegeen in shidaalka dhuxusha, saliida ama alwaax ka yimaada kaymaha waaweyn ay tahay in si degdeg ah loo joojiyo. Waxay sidoo kale taageeraan in la joojiyo gargaarka dhaqaale ee tooska ah iyo ee aan tooska ahayn ee shidaalka dhuxusha iyo saliida, iyo in suuqa tamarta ee hadda jira lagu beddelo mid tamarta ku iibiya qiimo caddaalad ah.",
-      "src_hash": "d7fe395d13ca"
-    },
-    "nsw.energy.grn.2": {
-      "text": "Greens NSW waxay taageeraan in loo dhigo heerar waajib ah oo ugu yar oo hufnaanta tamarta ah guryaha kirada, oo ay ku jiraan guryaha dadweynaha iyo guryaha bulshada. Waxay sidoo kale taageeraan caawinta dhaqaale ee qoysaska dakhligoodu hooseeyo si ay u maalgeliyaan casriyaynta hufnaanta.",
-      "src_hash": "5cd730200591"
+      "text": "Xildhibaan Greens Sue Higginson waxay sheegtay in aysan NSW ku jirin mashaariic cusub oo dhuxul ama gaas ah. Waxay tiri dowladdu waa inay qorshaysaa hoos u dhaca habaysan ee wax soo saarka shidaalka fosiilka ee jira, waana inay maal gelinta u jiheysaa soo saarista tamarta dib loo cusboonayn karo iyo kaydinta.",
+      "src_hash": "8a8a1f4c2664"
     },
     "nsw.energy.on.1": {
-      "text": "Hogaamiyaha NSW ee One Nation, Mike Newman, wuxuu sheegay inuu dib u celin doono mamnuucida macdanta uranium-ka, wuxuuna maal gelin doonaa warshadaha korontada ee dhuxusha iyo nukliyeerka. Wuxuu qorshaha lagu xirayo warshadda korontada dhuxusha ee Eraring ku tilmaamay \"isdilid dhaqaale\", wuxuuna sheegay inuu ku faraxsan lahaa inuu martiqaado warshad korontada nukliyeerka iyo meel lagu tuuro qashinkeeda Hunter, iyadoo ay ku xiran tahay wada-tashiga dadweynaha.",
-      "src_hash": "7e3fdf6fb96a"
+      "text": "Hogaamiyaha One Nation ee NSW, Mike Newman, wuxuu sheegay in dhuxulka iyo nukliyeerka ay qayb ka noqdaan qorshaha tamarta ee mustaqbalka gobolka. Wuxuu ballan qaaday inuu dib u joojin doono mamnuucida macdanta uranium-ka, wuxuuna maal gelin ku sameyn doonaa korontada dhuxulka ku shaqeysa iyo nukliyeerka.",
+      "src_hash": "aa6d40225573"
     },
     "nsw.energy.on.2": {
-      "text": "Xisbigu wuxuu ballan qaaday inuu ka tanaasulo aagagga tamarta dib loo cusboonaysiin karo ee NSW (REZs). Warbixin kale waxay sheegaysaa inuu ballan qaaday inuu joojin doono tamarta dib loo cusboonaysiin karo, oo uu baajin doono aagagga REZs si uu u doorbido dhuxusha, gaasta iyo ikhtiyaarka nukliyeerka.",
-      "src_hash": "f0dfc8df7329"
+      "text": "Newman wuxuu xidhidhka warshadda korontada dhuxulka ee Eraring ku tilmaamay \"is-dilid dhaqaale\". Wuxuu sheegay inuu ku faraxsan lahaa inuu martiyo warshad koronto nukliyeer ah iyo meel lagu rido qashinka nukliyeerka Hunter, iyadoo ku xiran wadahadal dadweyne.",
+      "src_hash": "ffb5cd664375"
+    },
+    "nsw.energy.on.3": {
+      "text": "Xisbigu wuxuu ballan qaaday inuu ka tago aagagga tamarta dib loo cusboonayn karo ee gobolka (REZ). Newman wuxuu sheegay in ujeeddadu tahay in tamar raqiis ah, sida Florida iyo Texas, dib loogu soo celiyo NSW si ganacsatadu u noqdaan kuwo tartan adag leh.",
+      "src_hash": "52766d89bb33"
     },
     "nsw.housing.lab.1": {
-      "text": "Miisaaniyadda NSW ee 2026-27 waxay ku jirtaa $32.3 milyan oo muddo afar sano ah si loo casriyeeyo nidaamka ansixinta dhismaha, loo dhex geliyo Portal-ka Qorshaynta NSW, iyo in lagu tijaabiyo qalabka AI ee farsamaynta liisanka. Sidoo kale wuxuu balaadhinayaa Damaanad-qaadka Maalgelinta Ka Hor Iibinta, oo ay ku jirto $80.0 milyan oo dheeraad ah si loo damaanad qaado mashaariicda bixiyeyaasha guryaha bulshada.",
-      "src_hash": "b1e5735ba66f"
+      "text": "Xisbiga Shaqaalaha ee NSW wuxuu sheegay in haddii dib loo doorto, uu dib u dhigi doono lacag-bixinta kaalmada deegaanka ee mashaariicda guryaha ka bilaabmaysa marxaladda shatiga dhismaha ilaa marxaladda shatiga degista. Waxay sidoo kale sheegtay inay furi doonto in ka badan A$900 million oo lacag-bixinta aan la isticmaalin oo ay haysato degmooyinka, taas oo wasiirka qorshaynta u ogolaan doono inay ku kharash gareeyaan waddooyinka, beeraha iyo xarumaha bulshada.",
+      "src_hash": "9f820dc95065"
     },
     "nsw.housing.lab.2": {
-      "text": "Dowladdu waxay wadi doontaa tender laba marxaladood ah oo loogu talagalay Xarunta Tijaabada Hababka Casriga ee Dhismaha (MMC) ee guryaha la soo dhisay oo qaybo-qaybo loo sameeyay. Taariikhda 29-ka Juun waxay furi doontaa xirmo deeq ah oo $4 milyan ah oo loogu talagalay qaybta MMC ee maxalliga ah, iyadoo deeqaha u dhexeeya $20,000 ilaa $150,000 la siin doono, iyo ilaa $250,000.",
-      "src_hash": "69568703ae02"
-    },
-    "nsw.housing.lab.3": {
-      "text": "Dowladda Shaqaalaha ee Minns waxay sheegaysaa in ansixinta guryaha sannadkan ay kordheen 13.5 boqolkiiba, oo ansixinta qorshaynta ay 30 boqolkiiba ka dhakhsaysay. Waxay tilmaamaysaa maal-gashi $6.6 bilyan ah oo lagu maalgeliyay 8,400 guri oo bulsho cusub, iyo in in ka badan 79,300 guri ay hadda dhisme ku jiraan.",
-      "src_hash": "d647935d21bb"
+      "text": "Wasiirka Guryaha Rose Jackson wuxuu sheegay in dowladda Shaqaalaha ay maalgelinayso $6.6 billion si ay u gaarto kumanaan guryo bulsho iyo kuwo qiimo jaban, oo ay ku jiraan 8,400 guri oo dadweyne oo cusub.",
+      "src_hash": "e4438f993b71"
     },
     "nsw.housing.lib.1": {
       "text": "Hogaamiyaha Liberaalka, Kellie Sloane, wuxuu sheegay in dowlad Isbahaysiga ay siin doonto degmooyinka awoodda ay ku baabi'iyaan dib-u-habeynta guryaha ee hoose iyo dhexe ee Shaqaalaha. Dib-u-habeyntaas waxay ogolaanaysaa guryaha laba-qoys, safafka guryaha isku xiran, guryaha yaryar ee dabaqyada badan, iyo kireyso ilaa 6 dabaq gudaha 800 mitir oo ka mid ah 171 xarun magaalo iyo goobo gaadiid.",
@@ -135,44 +131,52 @@
       "src_hash": "75feb42698aa"
     },
     "nsw.housing.on.1": {
-      "text": "ABC waxay 5 June 2026 ku warisay in hoos yimaada qorshaha xisbiga, milkiilayaasha ajnabiga ah ee guryaha ay yeelan doonaan laba sano si ay u iibiyaan ama guriga dawladdu u qabsato. Pauline Hanson waxay sheegtay in tan ay khusayso dadka haya viisooyin ku-meel-gaar ah iyo muwaadiniinta ajnabiga ah ee ku nool dibadda, ma aha dadka joogtada ah, iyo in aan muwaadiniin ahayn loo mamnuucayo inay iibsadaan guryo mustaqbalka.",
-      "src_hash": "4fda74c53f27"
+      "text": "Qorshaha federaalka ee One Nation wuxuu siinayaa milkiilayaasha ajaanibta ah ee guryaha Australia laba sano oo ay ku iibiyaan, ama dowladdu ay ka qaadato hantida. Pauline Hanson wuxuu sheegay in tan ay khusayso dadka haya viisada ku meel gaarka ah iyo muwaadiniinta ajaanibta ah ee ku nool dibadda, ma aha qofka deggan si joogto ah.",
+      "src_hash": "7e2434239d19"
+    },
+    "nsw.housing.on.2": {
+      "text": "Marka la eego negative gearing (dib-u-soo-celinta khasaaraha maalgelinta guryaha), One Nation federaalka wuxuu soo bandhigay laba mowqif. Hanson wuxuu daabacay in xisbigu taageerayo ilaa laba guri oo Australian kasta leeyahay, kadibna wuxuu yiri \"Haddii aad isbeddel ku samayso negative gearing, maalgelinta ayaa ka guuri doonta guryaha.\"",
+      "src_hash": "f49c6933f0ae"
     },
     "nsw.transport.lab.1": {
-      "text": "Xisbiga Dowladda NSW waxaa ka mid ah Xirmada Caawinta Kharashka Gaadiidka ee 12-ka bilood ee soo socota, taasoo ka dhigaysa $100 oo laga jaraa diiwaangelinta gaariga, xadka lacagta waddooyinka lagu sameeyo oo loo dhimay $50 usbuucii, iyo qiimaha safarrada Opal oo loo joojiyay qiimihii 2025. Waxay sidoo kale siisaa $2.6 milyan si loo cusbooneysiiyo FuelCheck iyo in la xoojiyo in warbixinta qiimaha shidaalka la sax ahaan sameeyo.",
-      "src_hash": "7aab809434f1"
+      "text": "Dowladda Labor ee Minns ayaa soo saartay Qorshaha Gaadiidka Gobolka Istaraatiijiga ah ee Isku-dhafan ee Illawarra Shoalhaven, oo ah aragti 20 sano ah oo leh in ka badan 40 hindise. Jihooyinka muhiimka ah waxaa ka mid ah adeegyo bas oo degdeg ah oo joogto ah oo loo yaqaan 'core', waddooyin iyo tareeno ammaan leh oo adkaysi leh, iyo shabakado isku xidhan oo baaskiil iyo socod-cagta ah.",
+      "src_hash": "391245b74b98"
     },
     "nsw.transport.lab.2": {
-      "text": "Miisaaniyadda NSW ee 2026–27 waxay ku jirtaa $2.4 bilyan oo maal-gashi cusub ah oo loogu talagalay Parramatta Light Rail marxalada 2aad. Waxay sidoo kale ku jirtaa $6.5 bilyan muddo 10 sano ah oo loogu talagalay barnaamijka New Electric Bus, kaas oo ku daboolaya basaskii koronto ee cusbaa iyo xarumaha hayntooda ee basaska korontada.",
-      "src_hash": "5c37ba91b3ba"
-    },
-    "nsw.transport.lab.3": {
-      "text": "Miisaaniyadda waxay soo sheegaysaa $2.1 bilyan oo maal-gashi sannad kasta ah oo loogu talagalay dayactirka tareenada dhulka ee culus, kaas oo loo sheegay inuu yahay rikoor, iyo $121.6 milyan si loo xoojiyo jawaabta dhacdooyinka shabakadda Sydney Trains. Maalgelinta waddooyinka waxaa ku jira $212.5 milyan oo dheeraad ah oo loogu talagalay amniga waddooyinka, iyo $400.0 milyan, oo ku wada shaqeynaya Dowladda Australia, oo loogu talagalay cusboonaysiinta Windsor Road ee Rouse Hill.",
-      "src_hash": "aa534d59ed2c"
+      "text": "Dowladda Labor ee Minns waxay maalgelin doontaa 10 milyan oo dollar oo loogu talagalay Daraasadda Tareenka Hunter iyo Xeebta Dhexe. Waxay baari doontaa waxqabadka shabakadda, suurtagalnimada soo celinta tareenka rakaabka ee u dhexeeya Cessnock iyo Maitland, iyo suurtagalnimada korontada (elektirikada) ee khadka tareenka Hunter.",
+      "src_hash": "3ed7906d5e8f"
     },
     "nsw.transport.lib.1": {
-      "text": "Speakman wuxuu sheegay in Coalition-ku ay ku dhawaaqi doonto \"si hor leh doorashada soo socota\". Ma uusan sheegin sida mashaariicda loo maal-gelin doono, wuxuuna sheegay in xisbigu baari doono \"noocyo badan\" oo ikhtiyaar ah.",
-      "src_hash": "05af624ed2a7"
+      "text": "Xisbiyada Liberal iyo Nationals ee NSW waxay sheegeen in dowlad ay hogaamiso Sloane ay bixin doonto dib-u-celin 100 oo dollar ah oo diiwaangelinta gaariga, waxayna soo celin doonaan Kaarka Safarka Dadka Waaweyn ee Gobollada (Regional Seniors Travel Card).",
+      "src_hash": "9da7bb96aee4"
     },
     "nsw.transport.lib.2": {
-      "text": "Speakman wuxuu liistay doorashooyin maal-gelin oo suurtagal ah: qiimaha-qabashada (value capture), iskaashiga dawladda iyo gaarka (public-private partnerships), dakhliga guud (consolidated revenue) iyo dib-u-warshadaynta hantida (asset recycling). Wuxuu difaacay asset recycling, isagoo sheegay in saldhiga hantida gobolka uu kordhay 50 boqolkiiba markii Coalition-ku ka tagtay xukunka, ma uusan sheegin hantida uu tixgelin doono inuu iibiyo.",
-      "src_hash": "6306dc37fad8"
+      "text": "Iskaashiga (Coalition) ayaa sheegay inuu sii wadi doono dhismaha Metro-yada isagoo horumarinaya Metro for South Western Sydney. Waxa kale oo uu sheegay inuu wada xaajoon doono Heshiis Cusub oo Magaalada Western Sydney ah si loo gaarsiiyo kaabayaasha magaalada sii kortaysa.",
+      "src_hash": "78a70d3b0040"
+    },
+    "nsw.transport.lib.3": {
+      "text": "Ilaalinta Koalishanku waxay sheegtay inay soo bandhigi doonto Dammaanad Kaabayaasha Gobolka, si loo hubiyo in ugu yaraan 25% kharashka kaabayaasha cusub uu u gaho Gobolka NSW.",
+      "src_hash": "3222f9696c49"
     },
     "nsw.transport.grn.1": {
-      "text": "Greens NSW waxay sheegtay inay ka shaqeyn doonaan joojinta dhismaha waddooyinka magaalada ee baabuurta, iyo in lacagtaas dib loo wareejiyo gaadiidka firfircoon iyo gaadiidka dadweynaha. Waxay sidoo kale ujeedadooda ku leeyihiin in si tartiib ah loo joojiyo Iskaashiga Dowladda iyo Ganacsiga Gaarka ah (PPP) ee mashaariicda gaadiidka, iyo in la bilaabo barnaamij lagu soo celinayo adeegyada tareenada gobollada oo la joojiyay.",
-      "src_hash": "33a86a79a4de"
+      "text": "Qorshaha siyaasadda Greens wuxuu ujeedadiisu tahay in la joojiyo dhismaha waddooniyada magaalada, lacagtaas oo loo wareejiyo gaadiidka firfircoon iyo gaadiidka dadweynaha. Waxa kale oo uu ujeedadiisu tahay in si tartiib ah loo joojiyo Iskaashiga Dadweynaha iyo Gaarka ah ee mashaariicda gaadiidka, iyo in adeegyada gaadiidka dadweynaha ee gaarka loo leeyahay lagu beddelo kuwa dawlada loo leeyahay.",
+      "src_hash": "94237021f4ac"
     },
     "nsw.transport.on.1": {
       "text": "Siyaasad gaadiid lama helin.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "Miisaaniyadda waxaa ku jira kor u kac $10.3 bilyan oo lacag caafimaad ah, $9.2 bilyan oo loogu talagalay dugsiyada, iyo kor u kac 50% oo adeegyada hore u joogta ee dhibaatooyinka xadgudubka guriga iyo qoyska. Waxaa kale oo ay ku qortay $3.0 bilyan oo loogu talagalay isbitaalada gobolka iyo xarumaha caafimaadka, iyo $4.1 bilyan oo loogu talagalay dugsiyada Western Sydney.",
-      "src_hash": "dfd7db9533d8"
+      "text": "Miisaaniyadda Dawladda NSW ee 2026–27 waxay saadaalisay khasaare dhan $2.3 bilyan sannadka 2026/27, oo ay ku xigto saddex lacag-dhaaf ilaa 2029/30. Lacag-dhaafka ugu horreeya, oo dhan $1.1 bilyan, waxaa loo saadaalinayaa sannadka 2027/28.",
+      "src_hash": "fdfa49c1a79f"
     },
     "nsw.budget.lab.2": {
-      "text": "Tallaabooyinka kharashka nolosha waxaa ka mid ah Xirmada Awoodda Gaadiidka ee 12 bilood oo $561.4m, oo leh lacag dhimis $100 oo diiwaan-gelinta baabuurta gaarka ah ($80 baabuurta baabuurta yar-yar), xad isbuucii ah oo $50 oo jid-lacageedka ah, iyo joogsiga qiimaha Opal oo ku taal qiimihii 2025. Miisaaniyaddu waxay hareeyaa canshuurta mushaharka heerka 5.45 boqolkiiba iyo xadka canshuur-ka-xoree ee $1.2 milyan.",
-      "src_hash": "bdff9c09c591"
+      "text": "Warqadaha miisaaniyadda ayaa muujinaya in deymaha dawladda ee 2026/27 ay gaareyaan $193.8 bilyan, taas oo ah 20.5 boqolkiiba wax soo saarka guud ee gobolka, iyada oo ay kor u kacaysa ilaa $219.4 bilyan saddexda sano ee soo socota. Canshuurta wareejinta hantida waxaa la saadaalinayaa inay hoos ugu dhacdo ku dhawaad $2 bilyan ilaa $12.6 bilyan sannadka 2026/27.",
+      "src_hash": "bb746b73a7b9"
+    },
+    "nsw.budget.lab.3": {
+      "text": "Xisbiga Labor wuxuu sheegay in dowladda Minns haddii dib loo doorto ay gross debt-ka dhimi doonto $11 bilyan kale tobankii sano ee soo socda. Waxay kaloo u jihayn doontaa dividends-ka ka imanaya Ausgrid iyo Endeavour Energy oo loo geeyo sanduuqa hawlgabnimada ee gobolka, kaas oo Labor sheegtay in sannad kasta ku keydin doono qiyaastii $275 milyan oo ribo ah.",
+      "src_hash": "151cce30f085"
     },
     "nsw.budget.lib.1": {
       "text": "Jawaabta miisaaniyadiisa, Isbahaysiga wuxuu soo jeedinayaa in xadka canshuurta mushaharka laga kordhiyo $1.2 milyan ilaa $1.5 milyan, iyada oo lagu xisaabinayo tirada qiimaha macaamiisha (CPI). Waxaa kale oo uu soo jeedinayaa in heerka laga dhimo 5.45% ilaa 4.75% ganacsatada mushaharkoodu yahay ka yar $10 milyan.",
@@ -207,12 +211,16 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "Miisaaniyadda Dawlad Goboleedka NSW ee 2026–27 waxay ku jirtaa Bayaanka Kaabayaasha oo daboolaya barnaamijka maalgashiga kaabayaasha afar sano ee soo socda. Waxay sidoo kale ku jirtaa Bayaanka Waxqabadka iyo Degenaanshaha oo warbixin ka bixiya waxqabadka adeegyada dawladda.",
-      "src_hash": "6913768dd4f9"
+      "text": "Miisaaniyadda NSW 2026-27 waxay ku jirtaa $11.9 bilyan oo loogu talagalay dhisidda iyo cusboonaysiinta isbitaalada, iyo $10.3 bilyan oo dheeraad ah oo loogu talagalay kordhinta adeegyada caafimaadka iyo mushahar bixinta shaqaalaha. Dowladdu waxay tan ku tilmaamaysaa ballanqaadka caafimaadka ugu weyn taariikhda gobolka.",
+      "src_hash": "d3d101af5d76"
     },
     "nsw.services.lab.2": {
-      "text": "Dawlada Shaqaalaha Minns waxay sheegtay inay soo bandhigi doonto sharci bishii Oktoobar ah oo ku saabsan Amarada Ilaalinta Shaqada, kuwaas oo maxkamadaha ka dhigi kara si loo joojiyo dadka daba socda, cabsi geliya ama weerarta shaqaalaha. Amarada markii hore waxay ku khuseeyaan goobaha shaqada ee ganacsiga tafaariiqda, oo jebinta mid ka mid ah waxay gelin kartaa ilaa laba sano oo xabsi ah, ganaax $5,500 ah ama labadaba.",
-      "src_hash": "8e53f7bef0f8"
+      "text": "Miisaaniyaddu waxay bixinaysaa $9.2 bilyan oo muddo afar sano ah loogu talagalay kaabayaasha dugsiyada, oo ay ku jiraan $4.1 bilyan oo loogu talagalay dugsiyo cusub iyo kuwa la cusboonaysiiyay Galbeedka Sydney. Waxay sidoo kale maalgelinaysaa 49 dugsi oo hore oo dadweyne oo cusub.",
+      "src_hash": "cbe4915a4820"
+    },
+    "nsw.services.lab.3": {
+      "text": "Dowladdu waxay sheegtay in 349 askari booliska tababarka ku jira lagu dhaariyay 1-ka May 2026, taas oo ay ku tilmaamaysaa koox booliis oo ugu weyn in ka badan 13 sano. Miisaaniyaddu waxay kordhinaysaa $126.2m oo loogu talagalay Ciidanka Booliska NSW iyo Guddiga Dambi-baaritaanka Gobolka NSW.",
+      "src_hash": "dd1e1c3d0d8e"
     },
     "nsw.services.lib.1": {
       "text": "Hogaamiyaha Liberal-ka, Kellie Sloane, wuxuu sheegay in dowladda Isbahaysiga ay doorashada Maarso ka dib sharci soo saari doonto si booliska xaaladaha daba-galka ay uga helaan ilaalin ballaaran oo ka dhan ah mas'uuliyadda ciqaabta iyo mas'uuliyadda madaniga ah. Waxay khusaysaa saraakiisha si daacad ah, sharci ahaan, iyo aan dembi-darro lahayn u shaqeeyeen, mas'uuliyadda madaniga ahna waxay u wareegi doontaa dowladda si dadka dhaawacmay ay weli u raadin karaan magdhow.",
@@ -227,60 +235,72 @@
       "src_hash": "2ad5d1cef387"
     },
     "nsw.services.grn.1": {
-      "text": "Siyaasadda caafimaadka ee Greens NSW waxay ujeedadeedu tahay in la helo xarumo dadweyne oo lacag dawladeed lagu maamulo oo bixiya daryeelka caafimaadka aasaasiga ah, takhaatiirta khaaska ah iyo adeegyada xiriira, iyadoo aan bukaanka laga qaadin kharash gacanta ku jira. Waxay sidoo kale sheegaysaa in adeegyada ilkaha iyo caafimaadka maskaxda loo heli karo iyadoo aan bukaanka laga qaadin kharash gacanta ku jira.",
-      "src_hash": "753682521133"
+      "text": "Golaha Greens NSW ee caafimaadka wuxuu sheegayaa in maalgelinta iyo maamulka dadweynuhu yihiin habka ugu cadaalada badan ee loo gudbiyo adeegyada caafimaadka. Ujeedadoodu waa in la furo xarumo dadweyne oo maalgeliyey, oo bixiya daryeelka aasaasiga ah, takhaatiirta khabiirka ah iyo daryeelka caafimaad ee la xiriira, iyadoo aan lacag toos ah laga qaadin bukaanka.",
+      "src_hash": "e9f5678ecb8c"
     },
     "nsw.services.grn.2": {
-      "text": "Greens NSW waxay ujeedadoodu tahay in la joojiyo lacagaha ku-biirka ah ee daawooyinka qoran ee ku liisan Pharmaceutical Benefits Scheme. Waxay sidoo kale ujeedadoodu tahay in gargaarka dadweynaha ee caymiska caafimaadka gaarka ah loo wareejiyo nidaamka caafimaadka dadweynaha.",
-      "src_hash": "66f9d159ed3b"
+      "text": "Siyaasadda waxbarashada ee Greens NSW waxay ballan qaadaysaa in dhammaan dugsiyada dadweynaha lagu maalgeliyo ugu yaraan 100% ee Schooling Resource Standard, oo ku dheeraysa kor u qaadista loogu talagalay baahiyaha. Waxay sidoo kale soo jeedinaysaa laba sano oo dugsiga hore ee dadweynaha oo bilaash ah, iyo in lacagaha ardayda TAFE laga joojiyo, iyadoo 100% maalgelinta dadweynaha ee VET loo gudbinayo TAFE.",
+      "src_hash": "10cddd7207a4"
     },
     "nsw.services.grn.3": {
-      "text": "Nīti-rārīda Greens NSW ee waxbarashada waxay ujeedadeedu tahay in dhammaan dugsiyada dadweynaha lagu maalgeliyo ugu yaraan 100% Heerka Kheyraadka Waxbarashada (Schooling Resource Standard) oo lagu daro kharashka ku salaysan baahiyaha. Waxay sidoo kale soo jeedinaysaa laba sano oo dugsiga hore ee dadweynaha oo bilaash ah iyo in lacagaha wax-barashada ee TAFE loo qaadayo lagu baabi'iyo, iyadoo 100% maalgelinta VET ee dadweynaha loo gudbinayo TAFE.",
-      "src_hash": "2c596618d761"
+      "text": "Greens NSW waxay sheegeen in ay Baarlamaanka u gudbin doonaan sharci loogu talagalay hay'ad caafimaad oo madax-bannaan oo ka hortagta cudurrada, sannadka kowaad ka dib doorashadii Maarch 2027, haddii Labor aysan wax ka qaban.",
+      "src_hash": "c5a2bbc408ec"
     },
     "nsw.services.on.1": {
-      "text": "One Nation oo federaal ah ayaa soo jeediyay in kaarka Medicare lagu daro sawir aqoonsi, in Hay'adda Alaabta Daawada (Therapeutic Goods Administration) la joojiyo oo waxqabadyadeeda muhiimka ah loo wareejiyo wasaaradda caafimaadka, iyo in laga baxo Ururka Caafimaadka Adduunka (World Health Organization). Peter Breadon oo ka tirsan Grattan Institute iyo Danielle McMullen oo ka tirsan AMA ayaa qaar ka mid ah soo jeedimahan dhaleeceeyay.",
-      "src_hash": "09e8ea17dc9f"
+      "text": "Newman wuxuu sheegayaa in isbitaallada gaarka ah, halkii uu go'aan ka qaadan lahaa shaqaale maamul oo Sydney ku sugan, ay tahay inay go'aaminayaan meesha lacagta caafimaadka ugu habboon ee la qoondeeyo. Wuxuu sheegayaa in lacag dheeraad ah oo ka timid cashuur-bixiyayaasha loo gudbiyo miisaaniyadda caafimaadka aysan jawaab ahayn.",
+      "src_hash": "433ad0c8a894"
+    },
+    "nsw.services.on.2": {
+      "text": "Newman wuxuu sheegayaa in Isbitaalka Cessnock aanu lahayn qolka dhalmada, sidaas darteed dhalmadu waxay ka dhacaysaa Maitland, iyo in dhakhaatiirta loo baahan yahay in la soo weeroo xaaladaha degdegga ah. Isha warbaahinta waxay sheegaysaa in Labor ay sheegtay in dib-u-dejinta $138 milyan oo leh qolka degdegga ah ee la ballaadhiyay ay dhibtan xallin doonto, iyo in NSW Health ay sheegtay in heerarka shaqaalaha ammaanka ah la qorsheeyay.",
+      "src_hash": "e00035611f01"
+    },
+    "nsw.services.on.3": {
+      "text": "Ballanqaadyada waxbarashada ee xisbiga One Nation NSW ee liiska ku jira waxay yihiin: dib u soo celinta saddexda R, macallimiinta oo natiijooyinkooda lagu abaalmarinayo, iyo in 'welcome to country' laga saaro dugsiyada.",
+      "src_hash": "bb754aa6dc1e"
     },
     "nsw.other.lab.1": {
-      "text": "NSW Labor waxay tiri New South Wales waxay tababari doontaa tareenadeeda cusub gudaha dalka halkii ay ka iibsan lahayd Shiinaha ama Kuuriya Koonfureed. Waxay sheegtaa in tan ay ka dhigan tahay 780 shaqo dhismeed iyo 550 shaqo wax-soo-saar oo joogto ah, oo lagu sameyn doono Teralba ama Broadmeadow, iyadoo hal goob weli aan la doorten.",
-      "src_hash": "7e3f7ddf67f7"
+      "text": "Dowladda Minns Labor ayaa bilaysa Xarunta Shaqaalaha Haajiriinta ee ugu horeysa ee gobolka, iyadoo loo ballan qaaday $6.5 milyan muddo afar sano ah. Xarunta waxaa la filayaa inay taageero u fidiso 2,000 oo shaqaale halis ku jira sannad kasta, iyadoo leh xafiis ku yaal Sydney CBD iyo shaqo-fidin gobol-ballaadhan.",
+      "src_hash": "1083dbd1608c"
     },
     "nsw.other.lab.2": {
-      "text": "NSW Labor waxay sheegtaa in barnaamijkeeda $250 milyan oo lagu shaqaaleysiinayo 1,300 tababbare oo degmooyin ah uu buuxiyay booska kasta. Waxay sheegtaa inay sanad soo socda ku darsan doonto 400 meel.",
-      "src_hash": "8fb4e9e14bd2"
+      "text": "Wasiir Sophie Cotsis ayaa sheegaysa in Dowladda NSW ay ballan qaadday $127.7 milyan muddo afar sano ah oo loo hodmiyo SafeWork NSW. Waxay sheegaysaa in tan ku jirto 20 kormeeraha dheeriga ah ee gaarka u ah dhibaatooyinka nafsiga-bulshada.",
+      "src_hash": "c919e20bbf10"
     },
     "nsw.other.lab.3": {
-      "text": "Qorshaha Haajirnimada Gobolka NSW ee 2024–28 wuxuu magacaabayaa lix Goobood oo Xirfado Muhiim ah oo haajirnimadu ku caawin karto baahiyaha shaqaalaha: dhismaha, eber-saldhiga iyo gudbinta tamarta, daryeelka iyo taageerada, digital iyo cyber, beeraha iyo beeraha-cunnada, iyo warshadaynta horumarsan. Wuxuu sheegayaa in Dowladda Australia ay mas'uul ka tahay fulinta nidaamka socdaalka.",
-      "src_hash": "24c03ac78a6a"
+      "text": "Dawladdu waxay liistaa tallaabooyinkii hore ee shaqada: in dembi lagu xukumo dilka shaqada warshadaha, in dhagaxa la soo saaray laga mamnuuco, iyo in la bilaabo diiwaanka shaqaalaha silica. Waxay sidoo kale liistaa in la aasaaso SafeWork oo ah hay'ad madax-bannaan oo leh kormeerayaal dheeraad ah, iyo in ciqaabta loogu xadgudbo amarrada SafeWork la kordhiyo.",
+      "src_hash": "fea350ea6444"
     },
     "nsw.other.lib.1": {
-      "text": "Isbahaysiga federaalka ee Coalition (ilaha macluumaadka ma bixinayaan siyaasad gaar u ah NSW oo ku saabsan qodobkan) wuxuu soo jeedinayaa in la hoos u dhigo tirada guud ee dadka dibadda ka soo galaya ee la joogsado 100,000 sannadkiiba muddada laba sano ee hore, ka dibna 130,000 iyo 160,000 laba sano oo xiga. Wuxuu sidoo kale soo jeedinayaa in la yareeyo qaarkood oo ah 650,000 oo qof oo haysta fiisas ku meel gaar ah muddo afar sano ah, isagoo wali xaddidaya barnaamijka xirfadda joogtada ah 185,000 meel sannadkiiba.",
-      "src_hash": "08c592eeea72"
+      "text": "Isbahaysiga federaalka ee Coalition wuxuu sheegay in, haddii la doorto 2028, uu hoos u dhigi doono socdaalka dibadda ee saafiga ah ilaa 100,000 sannadkiiba muddada laba sano ee ugu horeysa ee xukunka. Isha macluumaadka waxay sheegaysaa inay tirada sannadlaha ah ee hadda jirta tahay qiyaastii 292,000.",
+      "src_hash": "5635b50f473c"
     },
     "nsw.other.lib.2": {
-      "text": "Isbahaysiga federaalka ee Coalition wuxuu soo jeedinayaa in la baabi'iyo Fiisaska Ardayda Qalin-jabiyeyaasha ee Ku Meel Gaarka ah, marka laga reebo ardayda PhD, caafimaadka, waxbarashada iyo jaamacadaha gobolada. Wuxuu sidoo kale xaddidi doonaa bilowga ardayda caalamiga ah ee ku biirta 240,000 iyo wuxuu xaddidi doonaa inta badan codsadayaasha labaad.",
-      "src_hash": "619b8eaf7423"
+      "text": "Qorshaha Isbahaysiga federaalka ayaa sidoo kale ku jira xakameynta u dhaqdhaqaaqa fiisooyinka iyo kala-bixinta fiisooyinka shahaadada qalinka ee ku meel gaarka ah. Waxay \"xaddidi doontaa socdaalka dibadda ee saafiga ah sannad kasta si uu uga hooseeyo tirada guryaha cusub ee la dhammeeyay\".",
+      "src_hash": "f7e01a9258bc"
     },
     "nsw.other.lib.3": {
-      "text": "Isbahaysiga federaalka ee Coalition wuxuu sheegayaa inuu la shaqeeyey Xafiiska Miisaaniyadda Baarlamaanka wuxuuna qiyaasayaa in xirmada socdaalkiisu leeyihiin saamayn yar oo wanaagsan oo miisaaniyadda ah oo dhan 260 million oo dollar muddada afar sano ah. Wuxuu sheegayaa in qiimaynta buuxda la sii deyn doono ka hor doorashada federaalka ee xiga.",
-      "src_hash": "4b380ce0d75b"
+      "text": "Isbahaysiga federaalka ee Coalition wuxuu rabaa in soo gaarayaasha cusub saxeexaan \"bayaan qiyam\" oo ah shuruud lagu waajib ah si ay fiiso u helaan.",
+      "src_hash": "b0881714591b"
     },
     "nsw.other.grn.1": {
-      "text": "Qorshaha socdaalka ee federaalka ee Greens, oo aan ilaha ku jirin meel gaar ah oo NSW loogu talagalay, wuxuu kordhin doonaa tirada qaxootiga iyo gargaarka bini'aadamnimada ilaa 50,000 meel sannadkiiba, wuxuuna soo bandhigi doonaa barnaamij cadaalad oo gaar ah oo kafaala ah oo aan xadid lahayn. Waxa kale oo uu soo bandhigi doonaa xad ah 7 maalmood oo ku saabsan wakhtiga lagu jiro xarunta ilaalinta socdaalka.",
-      "src_hash": "7e34ecda485d"
+      "text": "Golaha Greens ee federaalka (ilaha ma bixiyaan siyaasad gaar ah oo NSW ah oo ku saabsan tan) waxay soo jeedinayaan in tirada qaxootiga iyo dadka u baahan ilaalin deg-degga ah la kordhiyo, ka 20,000 ilaa 50,000 meel sannadkiiba. Waxay sidoo kale soo jeedinayaan jid loo maro in qofka haysta viisada ilaalinta ku meel gaar ah loo siiyo joog joogto ah, iyo in xabsiga socdaalka ee aan xadidnayn iyo kan badda ku yaal la joojiyo.",
+      "src_hash": "7e3a21a53f84"
+    },
+    "nsw.other.grn.2": {
+      "text": "Golaha Greens ee federaalka ma dejiyo hadaf guud oo ah in socdaalka dhammaystiran la yareeyo. Waxay sheegaan in dhibaatada guryaha loo tacaalo iyada oo la adkeeyo ilaalinta kirayste, la kordhiyo guryaha dadweynaha iyo kuwa qiimahoodu jaban yahay, iyo in dhismuhu la kordhiyo.",
+      "src_hash": "bcfaecac0600"
+    },
+    "nsw.other.grn.3": {
+      "text": "Golaha Greens waxay sheegaan in ay in saddex sano gudahood nadiifin doonaan tiradii codsiyada viisada qoyska iyo lammaanaha oo dib u dhacday. Waxay sidoo kale xaddidi doonaan waqtiga sugitaanka ee viisada dib-u-midoobidda qoyska ilaa 12 bilood.",
+      "src_hash": "40b087238104"
     },
     "nsw.other.on.1": {
-      "text": "Qorshaha federaalka ee One Nation wuxuu yareyn doonaa socdaalka 750,000 meel saddex sano gudahood, socdaalka dibadda ee saafiga ah (net overseas migration) ayaana xilligaas ku noqon doona mid taban. Ka dib, wuxuu dejin doonaa xad sannadkiiba oo ah 130,000 socdaalka dibadda ee saafiga ah.",
-      "src_hash": "cd7b820a1df7"
+      "text": "Siyaasadda One Nation ee federaalka, oo ilaha ku bixiyaan halkii siyaasad gobol, waxay socdaalka ku hoos dhigi doontaa \"net negative\" muddo saddex sano ah, waxayna adkayn doontaa xeerarka viisada. One Nation waxay sheegtaa in tani ay yareyn doonto cadaadiska guryaha iyo adeegyada muhiimka ah, waxayna sidoo kale soo jeedinaysaa xaddidaad dheeraad ah oo ku saabsan socdaalayaasha keena xubno qoys.",
+      "src_hash": "c6d9c78949c8"
     },
     "nsw.other.on.2": {
-      "text": "Qorshaha federaalka ee One Nation, fiisaha ardayda waxaa lagu xaddidi doonaa wax ka yar 100,000 sannadkiiba. Fiisaha qoysaska shaqaalaha xirfadda leh waxaa loo dhimi doonaa eber, qoysaska ardayda caalamiga ah ayaana la diidi doonaa, marka laga reebo kuwa cilmi-baarista heerka dib-u-dhigga (postgraduate researchers). Dadka dhaafa fiisaha waxay siin doonaan saddex bilood oo ay ka baxaan, haddii kale waxay wajihi doonaan mamnuucid nolosha oo dhan.",
-      "src_hash": "5d119a66e75f"
-    },
-    "nsw.other.on.3": {
-      "text": "Qorshaha federaalka ee One Nation wuxuu ilaalin doonaa dejinta barnaamijyada shaqaalaha xilliyada, oo ay ku jiraan dadka safarka shaqada ee fasaxa (working holiday makers) iyo barnaamijka PALM. Waxa kale oo uu joojin doonaa socdaalka wadamada uu Department of Foreign Affairs and Trade ku qiimeeyo \"ha safrin\" sababta argagixisada ama khataraha kale ee amniga oo aad u daran.",
-      "src_hash": "a1b4e89c31ef"
+      "text": "Qorshaha federaalka ee One Nation wuxuu ku dhici lahaa in tirada ardayda caalamiga ah ay ka hoosaysa 590,000 oo ilaa 350,000, iyo tirada viisada shahaadada dhamaadka ee ku meel gaadhka ah ah ay ka hoosaysa qiyaastii 270,000 oo ilaa 40,000 sadex sano gudahood. One Nation wuxuu sheegay in gearoodka laga jarayo ay yareyn doonaan in ka badan 760,000 oo socdaal ku meel gaadhka ah ah, iyo in ay ilaalin doonaan barnaamijka Pacific Australia Labour Mobility iyo barnaamijka shaqo-safarka ee kuwa u safra fasax shaqo.",
+      "src_hash": "03d2b0d04a06"
     },
     "nsw.polls.1": {
       "text": "Labor wuxuu haystaa 46 kursi 93-ka kursi ka mid ah, mid ka yar inta badan.",

@@ -5,8 +5,8 @@
       "src_hash": "ba17a56f618e"
     },
     "sub": {
-      "text": "Trabalhistas, Coligação Liberal-Nacional, Verdes, One Nation. Cada ponto traz uma fonte numerada; “não encontrado” significa que as fontes consultadas não o afirmam. Última atualização: 15 dez. 2026.",
-      "src_hash": "ea2d3421555b"
+      "text": "Labor, Coligação Liberal-Nacional, Verdes, One Nation. Cada ponto tem uma fonte numerada; «não encontrado» significa que as fontes pesquisadas não o afirmaram. Última atualização: 20 de dezembro de 2026.",
+      "src_hash": "0931435a07de"
     },
     "cdLabel": {
       "text": "Contagem regressiva até o dia da votação, sábado, 13 de março de 2027 (8h00, horário de verão do leste da Austrália)",
@@ -63,16 +63,16 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "O Governo Trabalhista de Minns apresentou o Projeto de Lei de Emenda à Legislação de Energia (Priorização da Energia Renovável) de 2026, que permitiria ao Ministro da Energia identificar os projetos de energia renovável de maior prioridade para aprovação simplificada. O governo afirma que a lei não eliminaria os requisitos de avaliação ambiental ou comunitária.",
-      "src_hash": "3d4659f269f3"
+      "text": "O Governo Labor de Minns apresentou o Projeto de Lei de Alteração da Legislação de Energia (Priorização das Energias Renováveis) de 2026. O projeto permitiria que o ministro da Energia identificasse os projetos renováveis de maior prioridade para aprovação simplificada, e o governo afirma que ele não elimina os requisitos de avaliação ambiental ou comunitária.",
+      "src_hash": "1ef9716cdbdd"
     },
     "nsw.energy.lab.2": {
-      "text": "O Orçamento de NSW 2026-27 inclui US$ 480,0 milhões em empréstimos sem juros e US$ 77,1 milhões em descontos no âmbito do programa Home Energy Saver. Também inclui US$ 2,5 bilhões em financiamento contínuo da Transmission Acceleration Facility, que apoia 2,5 gigawatts de capacidade de rede até 2029.",
-      "src_hash": "9691a16a8799"
+      "text": "O governo anunciou apoio a 5,8 gigawatts de nova capacidade eólica, seis projetos de energia solar em escala de rede, cinco grandes baterias e um projeto de hidrelétrica reversível, para ajudar os projetos a alcançar o fechamento financeiro. A ministra da Energia, Penny Sharpe, classificou a medida como um «momento decisivo».",
+      "src_hash": "60abf7b811b7"
     },
     "nsw.energy.lab.3": {
-      "text": "O orçamento destina US$ 225,0 milhões a produtos industriais de baixo carbono. Também inclui uma previsão de que NSW contribua para manter em funcionamento a fundição de alumínio Tomago enquanto o Governo Australiano finaliza suas negociações com a fundição.",
-      "src_hash": "39ea2e19fb24"
+      "text": "A Declaração de Gás de Nova Gales do Sul afirma que as usinas termelétricas a gás darão suporte a uma rede cada vez mais abastecida por energias renováveis e armazenamento à medida que as usinas a carvão forem substituídas. O governo afirma que também apoiará a eletrificação e preservará o gás para usos essenciais, e cita o Projeto Narrabri Gas existente como parte da garantia do abastecimento interno.",
+      "src_hash": "ba6f50b2f6ca"
     },
     "nsw.energy.lib.1": {
       "text": "Uma proposta de política da oposição em NSW reduziria a Zona de Energia Renovável de New England. Ela é uma das cinco zonas declaradas de energia eólica e solar em NSW e foi concebida para apoiar até oito gigawatts.",
@@ -87,32 +87,28 @@
       "src_hash": "0cef158178bd"
     },
     "nsw.energy.grn.1": {
-      "text": "Os Verdes de Nova Gales do Sul afirmam que a queima de combustíveis fósseis ou de madeira de florestas maduras deve ser eliminada rapidamente. Também apoiam a remoção dos subsídios diretos e indiretos aos combustíveis fósseis e a substituição do atual mercado de energia por um que venda energia a preços justos.",
-      "src_hash": "d7fe395d13ca"
-    },
-    "nsw.energy.grn.2": {
-      "text": "Os Verdes de Nova Gales do Sul apoiam padrões mínimos obrigatórios de eficiência energética para moradias de aluguel, incluindo habitação pública e comunitária. Também apoiam ajuda financeira para famílias de baixa renda financiarem melhorias de eficiência.",
-      "src_hash": "5cd730200591"
+      "text": "A deputada dos Verdes, Sue Higginson, afirma que não deveria haver novos projetos de carvão ou gás em Nova Gales do Sul. Diz que o governo deveria planear o declínio ordenado da produção de combustíveis fósseis existente e direcionar o investimento para a geração renovável e o armazenamento.",
+      "src_hash": "8a8a1f4c2664"
     },
     "nsw.energy.on.1": {
-      "text": "O líder do One Nation de NSW, Mike Newman, afirma que reverteria as proibições à mineração de urânio e investiria em energia a carvão e nuclear. Ele chama o plano de fechar a usina termelétrica a carvão de Eraring de \"suicídio econômico\" e diz que teria prazer em receber uma usina nuclear e um depósito de resíduos no Hunter, sujeito a consulta pública.",
-      "src_hash": "7e3fdf6fb96a"
+      "text": "O líder do One Nation em Nova Gales do Sul, Mike Newman, afirma que o carvão e a energia nuclear deveriam fazer parte do futuro mix energético do estado. Promete reverter as proibições à mineração de urânio e investir em centrais a carvão e nucleares.",
+      "src_hash": "aa6d40225573"
     },
     "nsw.energy.on.2": {
-      "text": "O partido prometeu abandonar as zonas de energia renovável (REZs) do estado. Outro relatório diz que ele prometeu interromper as energias renováveis e extinguir as REZs em favor de opções a carvão, gás e nuclear.",
-      "src_hash": "f0dfc8df7329"
+      "text": "Newman descreve o plano de encerrar a central a carvão de Eraring como \"suicídio económico\". Afirma que teria todo o gosto em acolher uma central nuclear e um depósito de resíduos nucleares em Hunter, sujeito a consulta pública.",
+      "src_hash": "ffb5cd664375"
+    },
+    "nsw.energy.on.3": {
+      "text": "O partido prometeu abandonar as zonas de energia renovável (REZ) do estado. Newman diz que o objetivo é trazer de volta para Nova Gales do Sul energia barata, como na Flórida e no Texas, para tornar as empresas mais competitivas.",
+      "src_hash": "52766d89bb33"
     },
     "nsw.housing.lab.1": {
-      "text": "O Orçamento de NSW 2026-27 inclui US$ 32,3 milhões ao longo de quatro anos para modernizar o sistema de aprovação de obras, integrá-lo ao Portal de Planejamento de NSW e testar ferramentas de IA no processamento de licenças. Também amplia a Garantia de Financiamento Pré-Venda, com US$ 80,0 milhões adicionais para garantir projetos de provedores de habitação comunitária.",
-      "src_hash": "b1e5735ba66f"
+      "text": "O Partido Trabalhista de Nova Gales do Sul afirma que, se for reeleito, adiará as contribuições para infraestruturas locais relativas a empreendimentos habitacionais, passando do estágio do certificado de construção para o estágio do certificado de ocupação. Afirma também que libertaria mais de A$900 milhões em contribuições não gastas, detidas pelos municípios, que o ministro do planeamento permitiria que fossem gastas em estradas, parques e equipamentos comunitários.",
+      "src_hash": "9f820dc95065"
     },
     "nsw.housing.lab.2": {
-      "text": "O Governo realizará uma licitação em duas etapas para um Centro de Inovação em Métodos Modernos de Construção (MMC) voltado à habitação pré-fabricada e modular. Em 29 de junho, abrirá um pacote de subsídios de US$ 4 milhões para o setor local de MMC, com subsídios de US$ 20.000 a US$ 150.000 e até US$ 250.000.",
-      "src_hash": "69568703ae02"
-    },
-    "nsw.housing.lab.3": {
-      "text": "O Governo Trabalhista de Minns afirma que as aprovações de moradias aumentaram 13,5% neste ano e que as aprovações de planejamento estão 30% mais rápidas. Cita um investimento de US$ 6,6 bilhões em 8.400 novas moradias de habitação social e mais de 79.300 moradias em construção.",
-      "src_hash": "d647935d21bb"
+      "text": "A ministra da Habitação, Rose Jackson, afirma que o governo trabalhista está a investir $6,6 mil milhões para entregar dezenas de milhares de habitações sociais e a preços acessíveis, incluindo 8.400 novas habitações públicas.",
+      "src_hash": "e4438f993b71"
     },
     "nsw.housing.lib.1": {
       "text": "A líder liberal Kellie Sloane afirma que um governo da Coalizão daria aos conselhos municipais o poder de cancelar as reformas trabalhistas para habitações de baixa e média altura. Essas reformas permitem duplex, casas geminadas, casas em fileira, sobrados e apartamentos de até seis andares num raio de 800 metros de 171 centros urbanos e polos de transporte.",
@@ -135,44 +131,52 @@
       "src_hash": "75feb42698aa"
     },
     "nsw.housing.on.1": {
-      "text": "A ABC informou em 5 de junho de 2026 que, de acordo com a plataforma do partido, proprietários estrangeiros de imóveis teriam dois anos para vender ou ter o imóvel retomado pelo governo. Pauline Hanson disse que isso se aplica a titulares de vistos temporários e a cidadãos estrangeiros que vivem no exterior, e não a residentes permanentes, e que não cidadãos seriam impedidos de comprar imóveis no futuro.",
-      "src_hash": "4fda74c53f27"
+      "text": "A plataforma federal do One Nation daria aos proprietários estrangeiros de casas na Austrália dois anos para vender o imóvel ou para que o governo o retomasse. Pauline Hanson afirmou que isto se aplica a titulares de vistos temporários e a cidadãos estrangeiros que residem no estrangeiro, e não a residentes permanentes.",
+      "src_hash": "7e2434239d19"
+    },
+    "nsw.housing.on.2": {
+      "text": "Sobre a dedução de prejuízos fiscais com imóveis (negative gearing), o One Nation federal tem duas posições. Hanson publicou que o partido a apoia para até duas casas por australiano e, mais tarde, disse: «Se fizerem alterações à dedução de prejuízos fiscais com imóveis, o investimento vai afastar-se da habitação».",
+      "src_hash": "f49c6933f0ae"
     },
     "nsw.transport.lab.1": {
-      "text": "O Pacote de Acessibilidade nos Transportes do Governo de NSW, para os próximos 12 meses, inclui um desconto de US$ 100 no registo do automóvel, um limite de portagens reduzido para US$ 50 por semana e tarifas Opal congeladas aos preços de 2025. Também disponibiliza US$ 2,6 milhões para atualizar o FuelCheck e garantir que os preços dos combustíveis são comunicados com rigor.",
-      "src_hash": "7aab809434f1"
+      "text": "O Governo Trabalhista de Minns divulgou o Plano Estratégico Regional Integrado de Transportes de Illawarra Shoalhaven, em versão final, uma visão de 20 anos com mais de 40 iniciativas. As principais diretrizes incluem serviços de ônibus rápidos e frequentes, com corredores «centrais», estradas e ferrovias mais seguras e resilientes, e redes interligadas de ciclovias e de calçadas para pedestres.",
+      "src_hash": "391245b74b98"
     },
     "nsw.transport.lab.2": {
-      "text": "O Orçamento de NSW para 2026–27 inclui US$ 2,4 mil milhões de novo investimento na fase 2 do Parramatta Light Rail. Inclui também US$ 6,5 mil milhões ao longo de 10 anos para o programa New Electric Bus, que abrange novos autocarros elétricos e depósitos para autocarros elétricos.",
-      "src_hash": "5c37ba91b3ba"
-    },
-    "nsw.transport.lab.3": {
-      "text": "O orçamento indica um investimento anual de US$ 2,1 mil milhões na manutenção da rede ferroviária pesada, descrito como um recorde, e US$ 121,6 milhões para reforçar a resposta a incidentes na rede da Sydney Trains. O financiamento rodoviário inclui mais US$ 212,5 milhões para a segurança rodoviária e US$ 400,0 milhões, em parceria com o Governo australiano, para melhorias na Windsor Road em Rouse Hill.",
-      "src_hash": "aa534d59ed2c"
+      "text": "O Governo Trabalhista de Minns investirá US$ 10 milhões em um Estudo Ferroviário de Hunter e Central Coast. O estudo analisará o desempenho da rede, a viabilidade de retomar o transporte ferroviário de passageiros entre Cessnock e Maitland e a possível eletrificação da linha ferroviária de Hunter.",
+      "src_hash": "3ed7906d5e8f"
     },
     "nsw.transport.lib.1": {
-      "text": "Speakman afirmou que a Coalizão faria anúncios \"bem antes da próxima eleição\". Ele não disse como os projetos seriam financiados e afirmou que o partido examinaria \"uma grande variedade\" de opções.",
-      "src_hash": "05af624ed2a7"
+      "text": "Os Liberais e os Nacionais de NSW afirmam que um governo liderado por Sloane ofereceria um reembolso de US$ 100 no registro de veículos e restabeleceria o Cartão de Viagens para Idosos Regionais.",
+      "src_hash": "9da7bb96aee4"
     },
     "nsw.transport.lib.2": {
-      "text": "Speakman listou como possíveis opções de financiamento a captura de valor, parcerias público-privadas, a receita consolidada e a reciclagem de ativos. Ele defendeu a reciclagem de ativos, dizendo que a base de ativos do estado havia crescido 50% até o momento em que a Coalizão deixou o governo, e não disse quais ativos consideraria vender.",
-      "src_hash": "6306dc37fad8"
+      "text": "A Coligação afirma que continuaria a construção de Metrôs, dando andamento a um Metrô para o Sudoeste de Sydney. Também afirma que negociaria um novo Acordo da Cidade de Sydney Ocidental para entregar infraestrutura à cidade em crescimento.",
+      "src_hash": "78a70d3b0040"
+    },
+    "nsw.transport.lib.3": {
+      "text": "A Coligação afirma que introduziria uma Garantia de Infraestrutura Regional para assegurar que pelo menos 25% da nova despesa em infraestrutura seja aplicada em zonas regionais de Nova Gales do Sul.",
+      "src_hash": "3222f9696c49"
     },
     "nsw.transport.grn.1": {
-      "text": "Os Verdes de NSW afirmam que vão trabalhar para acabar com a construção de autoestradas urbanas e redirecionar o financiamento para os transportes ativos e públicos. Pretendem também eliminar gradualmente as Parcerias Público-Privadas em projetos de transporte e lançar um programa para repor serviços ferroviários regionais descontinuados.",
-      "src_hash": "33a86a79a4de"
+      "text": "A plataforma de políticas dos Verdes visa pôr fim à construção de autoestradas urbanas e redirecionar o financiamento para transportes ativos e públicos. Pretende também eliminar gradualmente as Parcerias Público-Privadas em projetos de transporte e substituir os serviços de transporte público de propriedade privada por serviços de propriedade pública.",
+      "src_hash": "94237021f4ac"
     },
     "nsw.transport.on.1": {
       "text": "Nenhuma política de transporte encontrada.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "O Orçamento inclui um aumento de US$ 10,3 bilhões no financiamento da saúde, US$ 9,2 bilhões para escolas e um aumento de 50% no financiamento dos serviços de linha de frente contra a violência doméstica e familiar. Também prevê US$ 3,0 bilhões para hospitais regionais e unidades de saúde e US$ 4,1 bilhões para escolas do Oeste de Sydney.",
-      "src_hash": "dfd7db9533d8"
+      "text": "O Orçamento de 2026–27 do Governo de Nova Gales do Sul prevê um défice de 2,3 mil milhões de dólares em 2026/27, seguido de três excedentes até 2029/30. O primeiro excedente, de 1,1 mil milhões de dólares, está previsto para 2027/28.",
+      "src_hash": "fdfa49c1a79f"
     },
     "nsw.budget.lab.2": {
-      "text": "As medidas de custo de vida incluem um Pacote de Acessibilidade de Transporte de 12 meses, de US$ 561,4 milhões, com desconto de US$ 100 no registro de veículos particulares (US$ 80 para motocicletas), um teto semanal de US$ 50 em pedágios e congelamento das tarifas do Opal nos preços de 2025. O Orçamento mantém o imposto sobre a folha de pagamento na alíquota de 5,45% e um limite isento de US$ 1,2 milhão.",
-      "src_hash": "bdff9c09c591"
+      "text": "Os documentos orçamentais indicam passivos estaduais de 193,8 mil milhões de dólares em 2026/27, ou 20,5 por cento do produto interno bruto estadual, subindo para 219,4 mil milhões de dólares nos próximos três anos. O imposto de transmissão de propriedade deverá descer quase 2 mil milhões de dólares, para 12,6 mil milhões de dólares, em 2026/27.",
+      "src_hash": "bb746b73a7b9"
+    },
+    "nsw.budget.lab.3": {
+      "text": "O Partido Trabalhista afirma que um governo Minns reeleito reduziria a dívida bruta em mais 11 mil milhões de dólares ao longo da próxima década. Direcionaria os dividendos da Ausgrid e da Endeavour Energy para o fundo de previdência complementar do estado, o que, segundo o Partido Trabalhista, pouparia cerca de 275 milhões de dólares em juros por ano.",
+      "src_hash": "151cce30f085"
     },
     "nsw.budget.lib.1": {
       "text": "Em sua resposta ao orçamento, a Coalizão propõe elevar o limite do imposto sobre a folha de pagamento de US$ 1,2 milhão para US$ 1,5 milhão, com correção pelo índice de preços ao consumidor. Propõe também reduzir a alíquota de 5,45% para 4,75% para empresas com folha de pagamento inferior a US$ 10 milhões.",
@@ -207,12 +211,16 @@
       "src_hash": "d5df6e0e3532"
     },
     "nsw.services.lab.1": {
-      "text": "O Orçamento 2026–27 do Governo de Nova Gales do Sul inclui uma Declaração de Infraestruturas que abrange o seu programa de investimento em infraestruturas para os próximos quatro anos. Inclui também uma Declaração de Desempenho e Bem-Estar, que apresenta o desempenho dos serviços públicos.",
-      "src_hash": "6913768dd4f9"
+      "text": "O Orçamento de Nova Gales do Sul para 2026-27 inclui 11,9 mil milhões de dólares para construir e modernizar hospitais e mais 10,3 mil milhões de dólares para ampliar os serviços de saúde e pagar os profissionais. O governo descreve isto como o maior compromisso na área da saúde da história do estado.",
+      "src_hash": "d3d101af5d76"
     },
     "nsw.services.lab.2": {
-      "text": "O Governo Trabalhista de Chris Minns diz que apresentará em outubro legislação sobre Ordens de Proteção no Local de Trabalho, que os tribunais poderão aplicar para impedir que as pessoas perseguam, intimidem ou agridam trabalhadores. As ordens aplicar-se-iam inicialmente a locais de trabalho do comércio retalhista, e a violação de uma delas poderá acarretar até dois anos de prisão, uma multa de 5.500 dólares ou ambas.",
-      "src_hash": "8e53f7bef0f8"
+      "text": "O orçamento prevê 9,2 mil milhões de dólares ao longo de quatro anos para infraestrutura escolar, incluindo 4,1 mil milhões de dólares para escolas novas e modernizadas no Oeste de Sydney. Também financia 49 novas pré-escolas públicas.",
+      "src_hash": "cbe4915a4820"
+    },
+    "nsw.services.lab.3": {
+      "text": "O governo afirma que 349 agentes policiais em período probatório tomaram posse em 1 de maio de 2026, o que descreve como a maior turma da polícia em mais de 13 anos. O orçamento acrescenta 126,2 milhões de dólares para a Polícia de Nova Gales do Sul e para a Comissão de Crime de Nova Gales do Sul.",
+      "src_hash": "dd1e1c3d0d8e"
     },
     "nsw.services.lib.1": {
       "text": "A líder liberal Kellie Sloane diz que um governo da Coligação legislaria após as eleições de março para dar à polícia em perseguições uma proteção mais ampla contra responsabilidade criminal e civil. Aplicar-se-ia a agentes que tivessem agido de boa-fé, legalmente e sem negligência, e qualquer responsabilidade civil seria transferida para o Estado, para que as partes lesadas pudessem continuar a pedir indemnização.",
@@ -227,60 +235,72 @@
       "src_hash": "2ad5d1cef387"
     },
     "nsw.services.grn.1": {
-      "text": "A política de saúde dos Verdes de NSW visa clínicas financiadas com recursos públicos que oferecem cuidados de saúde primários, especializados e complementares, sem custos diretos para os utentes. Afirma também que os serviços de saúde oral e de saúde mental devem estar disponíveis sem custos diretos para o utente.",
-      "src_hash": "753682521133"
+      "text": "A política de saúde do Partido Verde de NSW afirma que o financiamento e a gestão públicos são a forma mais equitativa de prestar serviços de saúde. Visa clínicas financiadas publicamente que oferecem cuidados de saúde primários, especializados e complementares, sem custos diretos para os utentes.",
+      "src_hash": "e9f5678ecb8c"
     },
     "nsw.services.grn.2": {
-      "text": "Os Verdes de NSW pretendem abolir as comparticipações nos medicamentos prescritos incluídos no Sistema Nacional de Benefícios Farmacêuticos (Pharmaceutical Benefits Scheme). Pretendem também redirecionar os subsídios públicos dos seguros de saúde privados para o sistema público de saúde.",
-      "src_hash": "66f9d159ed3b"
+      "text": "A política de educação do Partido Verde de NSW compromete-se a financiar todas as escolas públicas com, no mínimo, 100% do Schooling Resource Standard, acrescido de majorações baseadas nas necessidades. Propõe também dois anos de pré-escolar público gratuito e a abolição das propinas para os formandos do TAFE, com 100% do financiamento público do VET destinado ao TAFE.",
+      "src_hash": "10cddd7207a4"
     },
     "nsw.services.grn.3": {
-      "text": "A política de educação do Partido Verde de NSW visa financiar todas as escolas públicas com pelo menos 100% do Schooling Resource Standard, mais adicionais baseados em necessidades. Também propõe dois anos de pré-escola pública gratuita e a abolição das taxas para estudantes do TAFE, com 100% do financiamento público de VET destinado ao TAFE.",
-      "src_hash": "2c596618d761"
+      "text": "Os Verdes de NSW afirmam que, se o Partido Trabalhista não agir, levarão ao Parlamento, no primeiro ano após as eleições de março de 2027, legislação para criar uma agência independente de saúde preventiva.",
+      "src_hash": "c5a2bbc408ec"
     },
     "nsw.services.on.1": {
-      "text": "O One Nation federal propôs acrescentar identificação com foto aos cartões do Medicare, extinguir a Therapeutic Goods Administration e transferir suas funções essenciais para o departamento de saúde, além de retirar-se da Organização Mundial da Saúde. Peter Breadon, do Grattan Institute, e Danielle McMullen, da AMA, criticaram algumas dessas propostas.",
-      "src_hash": "09e8ea17dc9f"
+      "text": "Newman afirma que devem ser os hospitais individuais, e não um burocrata em Sydney, a decidir onde o dinheiro da saúde é melhor alocado. Diz que mais dinheiro dos contribuintes para o orçamento da saúde não é a solução.",
+      "src_hash": "433ad0c8a894"
+    },
+    "nsw.services.on.2": {
+      "text": "Newman diz que o Hospital de Cessnock não tem uma unidade de maternidade, por isso os partos são feitos em Maitland, e que os médicos têm de ser chamados em caso de emergência. A fonte diz que o Partido Trabalhista afirma que uma remodelação de 138 milhões de dólares, com uma sala de emergência ampliada, resolverá isso, e que o NSW Health afirma que os níveis seguros de pessoal são escalados.",
+      "src_hash": "e00035611f01"
+    },
+    "nsw.services.on.3": {
+      "text": "Os compromissos listados pelo One Nation NSW na área da educação são um regresso aos três Rs, professores recompensados com base nos resultados e a remoção do «welcome to country» das escolas.",
+      "src_hash": "bb754aa6dc1e"
     },
     "nsw.other.lab.1": {
-      "text": "O Partido Trabalhista de NSW afirma que New South Wales construirá sua nova frota de trens localmente, em vez de comprá-la da China ou da Coreia do Sul. Diz que isso significa 780 empregos na construção e 550 empregos permanentes na manufatura, em Teralba ou Broadmeadow, com um local ainda a ser escolhido.",
-      "src_hash": "7e3f7ddf67f7"
+      "text": "O Governo Trabalhista de Minns está a lançar o primeiro Centro dedicado aos Trabalhadores Migrantes do estado, com 6,5 milhões de dólares comprometidos ao longo de quatro anos. Espera-se que o centro apoie 2.000 trabalhadores em situação de risco por ano, com um escritório no CBD de Sydney e atividades de proximidade em todo o estado.",
+      "src_hash": "1083dbd1608c"
     },
     "nsw.other.lab.2": {
-      "text": "O Partido Trabalhista de NSW afirma que seu programa de US$ 250 milhões para contratar 1.300 aprendizes municipais preencheu todas as vagas. Diz que acrescentará 400 vagas no próximo ano.",
-      "src_hash": "8fb4e9e14bd2"
+      "text": "A ministra Sophie Cotsis afirma que o Governo de NSW comprometeu 127,7 milhões de dólares ao longo de quatro anos para a SafeWork NSW. Diz que isto inclui 20 inspetores psicossociais adicionais dedicados.",
+      "src_hash": "c919e20bbf10"
     },
     "nsw.other.lab.3": {
-      "text": "O Plano Estadual de Migração de Nova Gales do Sul 2024–28 identifica seis Áreas de Habilidades Críticas em que a migração pode apoiar as necessidades da força de trabalho: construção, emissões líquidas zero e transição energética, cuidados e apoio, digital e cibernética, agricultura e agroalimentar, e manufatura avançada. Afirma que o Governo Australiano é responsável por operar o sistema de imigração.",
-      "src_hash": "24c03ac78a6a"
+      "text": "O governo lista ações anteriores no local de trabalho: criminalização do homicídio industrial, proibição da pedra artificial e lançamento de um registo de trabalhadores expostos à sílica. Também lista a criação do SafeWork como regulador independente, com mais inspetores, e o aumento das sanções por descumprimento das ordens do SafeWork.",
+      "src_hash": "fea350ea6444"
     },
     "nsw.other.lib.1": {
-      "text": "A Coalizão federal (as fontes não apresentam uma política específica para Nova Gales do Sul sobre este ponto) propõe reduzir a migração líquida de longo prazo para 100.000 por ano nos primeiros dois anos, depois para 130.000 e 160.000 nos dois anos seguintes. Propõe também reduzir em cerca de 650.000 o número de titulares de vistos temporários ao longo de quatro anos, mantendo o programa de habilidades permanente limitado a 185.000 vagas por ano.",
-      "src_hash": "08c592eeea72"
+      "text": "A Coalizão federal afirma que, se eleita em 2028, reduziria a migração líquida de longo prazo para 100.000 por ano durante os seus primeiros dois anos de governo. A fonte indica que o valor anual atual é de cerca de 292.000.",
+      "src_hash": "5635b50f473c"
     },
     "nsw.other.lib.2": {
-      "text": "A Coalizão federal propõe extinguir os Vistos Temporários de Graduados, exceto para estudantes de doutorado, saúde, educação e universidades regionais. Também propõe limitar as ingressantes de estudantes internacionais a 240.000 e restringir a maioria dos solicitantes secundários.",
-      "src_hash": "619b8eaf7423"
+      "text": "O plano da Coalizão federal inclui também uma repressão ao \"visa-hopping\" (troca sucessiva de vistos) e a extinção dos vistos temporários para graduados. Limitaria a migração líquida anual a um valor \"abaixo do número de novas casas concluídas\".",
+      "src_hash": "f7e01a9258bc"
     },
     "nsw.other.lib.3": {
-      "text": "A Coalizão federal afirma que trabalhou com o Escritório Parlamentar de Orçamento e estima que seu pacote de migração teria um pequeno impacto orçamentário positivo de cerca de US$ 260 milhões ao longo de quatro anos. Afirma que os cálculos completos serão divulgados antes da próxima eleição federal.",
-      "src_hash": "4b380ce0d75b"
+      "text": "A Coalizão federal exigiria que os novos chegados assinassem uma \"declaração de valores\" como condição vinculativa para obter um visto.",
+      "src_hash": "b0881714591b"
     },
     "nsw.other.grn.1": {
-      "text": "O plano federal dos Verdes sobre imigração, sem posição específica para NSW nestas fontes, aumentaria as vagas humanitárias para 50.000 por ano e acrescentaria um novo programa de patrocínio privado sem limite de vagas. Também introduziria um limite de 7 dias para o tempo em detenção migratória.",
-      "src_hash": "7e34ecda485d"
+      "text": "Os Verdes federais (as fontes não apresentam uma política específica de NSW sobre este tema) propõem aumentar o número de vagas humanitárias de 20.000 para 50.000 por ano. Propõem também caminhos para a residência permanente para pessoas com vistos de proteção temporária e o fim da detenção migratória por tempo indeterminado e em instalações offshore.",
+      "src_hash": "7e3a21a53f84"
+    },
+    "nsw.other.grn.2": {
+      "text": "Os Verdes federais não definem uma meta global de redução da migração líquida. Afirmam que a escassez de habitação deve ser enfrentada com proteções mais fortes para inquilinos, mais habitação pública e acessível e maior construção.",
+      "src_hash": "bcfaecac0600"
+    },
+    "nsw.other.grn.3": {
+      "text": "Os Verdes federais afirmam que eliminariam a fila de pedidos de vistos de família e de parceiros no prazo de três anos. Também limitariam a 12 meses o tempo de espera para vistos de reunificação familiar.",
+      "src_hash": "40b087238104"
     },
     "nsw.other.on.1": {
-      "text": "O plano federal do One Nation cortaria a imigração em 750.000 vagas ao longo de três anos, com a migração líquida externa negativa nesse período. Depois disso, estabeleceria um teto de migração líquida externa de 130.000 por ano.",
-      "src_hash": "cd7b820a1df7"
+      "text": "A política federal do One Nation, que as fontes apresentam em vez de uma política estadual, reduziria a imigração para um saldo \"líquido negativo\" durante três anos e endureceria as regras de vistos. O One Nation afirma que isto reduziria a pressão sobre a habitação e os serviços essenciais, e propõe ainda mais limites para migrantes que tragam familiares.",
+      "src_hash": "c6d9c78949c8"
     },
     "nsw.other.on.2": {
-      "text": "Pelo plano federal do One Nation, os vistos de estudante seriam limitados a pouco mais de 100.000 por ano. Os vistos para familiares de migrantes qualificados seriam reduzidos a zero, e os familiares de estudantes internacionais também seriam recusados, exceto os de investigadores de pós-graduação. Os que ultrapassassem o prazo do visto teriam três meses para sair ou enfrentariam uma proibição vitalícia.",
-      "src_hash": "5d119a66e75f"
-    },
-    "nsw.other.on.3": {
-      "text": "O plano federal do One Nation manteria as regras dos programas de trabalho sazonal, incluindo os titulares de visto de férias e trabalho e o programa PALM. Também suspenderia a migração de países que o Departamento de Relações Exteriores e Comércio classifica como \"não viajar\" por causa de terrorismo ou outros riscos extremos de segurança.",
-      "src_hash": "a1b4e89c31ef"
+      "text": "O plano federal do One Nation cortaria a população de estudantes internacionais de quase 590.000 para 350.000 e a população de titulares de visto temporário de pós-graduação de cerca de 270.000 para 40.000 ao longo de três anos. O One Nation afirma que os cortes combinados reduziriam os migrantes temporários em mais de 760.000 e que manteria o esquema Pacific Australia Labour Mobility e o programa de working holiday maker.",
+      "src_hash": "03d2b0d04a06"
     },
     "nsw.polls.1": {
       "text": "Os Trabalhistas têm 46 das 93 cadeiras, uma a menos que a maioria.",
