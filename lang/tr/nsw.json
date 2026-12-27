@@ -5,8 +5,8 @@
       "src_hash": "ba17a56f618e"
     },
     "sub": {
-      "text": "Labor, Liberal-National Coalition, Greens, One Nation. Her madde, numaralandırılmış bir kaynakla desteklenmektedir; “bulunamadı” ifadesi, aranan kaynakların bunu belirtmediği anlamına gelir. Son güncelleme: 20 Ara 2026.",
-      "src_hash": "0931435a07de"
+      "text": "İşçi Partisi, Liberal-Ulusal Koalisyon, Yeşiller, One Nation. Her madde numaralandırılmış bir kaynağa dayanır; “bulunamadı”, aranan kaynakların bunu belirtmediği anlamına gelir. Son güncelleme: 27 Aralık 2026.",
+      "src_hash": "f38a307f1d88"
     },
     "cdLabel": {
       "text": "Oy verme gününe geri sayım, Cumartesi 13 Mart 2027 (08:00, Doğu Avustralya yaz saati)",
@@ -63,16 +63,12 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Minns Labor Hükümeti, Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026 adlı yasa tasarısını Meclise sundu. Tasarı, Enerji Bakanının kolaylaştırılmış onay için en öncelikli yenilenebilir enerji projelerini belirlemesine olanak tanıyacak. Hükümet, tasarının çevresel veya toplumsal değerlendirme gerekliliklerini kaldırmadığını belirtiyor.",
-      "src_hash": "1ef9716cdbdd"
+      "text": "NSW İşçi Hükümeti, Enerji Mevzuatı Değişikliği (Yenilenebilir Enerjiye Öncelik Verilmesi) Yasa Tasarısı 2026'yı sundu; bu tasarı Enerji Bakanına, onaylarda hızlandırılmış işlem için en yüksek öncelikli yenilenebilir enerji üretimi, depolama ve şebeke projelerini belirleme ve bunlara öncelik verme yetkisi tanıyacaktı. Hükümet, çevresel veya toplumsal değerlendirme gerekliliklerini kaldırmayacağını söylüyor.",
+      "src_hash": "56616f30f3e1"
     },
     "nsw.energy.lab.2": {
-      "text": "Hükümet; 5,8 gigavat yeni rüzgâr kapasitesi, altı şebeke ölçekli güneş projesi, beş büyük batarya ve bir pompaj depolamalı hidroelektrik projesi için destek açıkladı. Amaç, projelerin finansal kapanışa ulaşmasına yardımcı olmak. Enerji Bakanı Penny Sharpe bu adımı “dönüm noktası” olarak nitelendirdi.",
-      "src_hash": "60abf7b811b7"
-    },
-    "nsw.energy.lab.3": {
-      "text": "NSW Gaz Bildirgesi, kömür santralleri yerine geçirildikçe, giderek daha fazla yenilenebilir enerji ve depolama ile beslenen şebekeye gaz yakıtlı santrallerin destek vereceğini belirtiyor. Hükümet ayrıca elektrifikasyonu destekleyeceğini ve gazı kritik kullanımlar için saklayacağını söylüyor. Yerli arzın güvence altına alınmasının bir parçası olarak mevcut Narrabri Gaz Projesi'ni de gösteriyor.",
-      "src_hash": "ba6f50b2f6ca"
+      "text": "Hükümet, yenilenebilirlerin NSW'nin yıllık elektriğinin yaklaşık yüzde 36'sını sağladığını ve Kasım 2024'ten bu yana Fayda Paylaşımı Kılavuzu kapsamında 180 milyon doların üzerinde toplumsal fayda taahhüt edildiğini belirtiyor. Planlama Bakanı Paul Scully, yenilenebilir projeler için değerlendirme sürelerinin 2023'ten bu yana neredeyse yüzde 20 azaldığını ve onayların yüzde 50 arttığını söylüyor.",
+      "src_hash": "86b0a55dbde2"
     },
     "nsw.energy.lib.1": {
       "text": "Önerilen bir NSW muhalefet politikası, NSW'de ilan edilmiş beş rüzgar ve güneş enerjisi bölgesinden biri olan New England Yenilenebilir Enerji Bölgesi'ni küçültmeyi amaçlıyor. Bölge, sekiz gigavata kadar destek sağlamak üzere tasarlanmış durumda.",
@@ -87,8 +83,12 @@
       "src_hash": "0cef158178bd"
     },
     "nsw.energy.grn.1": {
-      "text": "Yeşiller Partisi milletvekili Sue Higginson, NSW'de yeni kömür ya da gaz projelerine izin verilmemesi gerektiğini söylüyor. Hükümetin mevcut fosil yakıt üretiminin düzenli biçimde azalmasını planlaması ve yatırımı yenilenebilir enerji üretimine ve depolamaya yönlendirmesi gerektiğini belirtiyor.",
-      "src_hash": "8a8a1f4c2664"
+      "text": "Yeşiller NSW politikası, kamu ve toplu konutlar da dahil olmak üzere kiralık konutlar için zorunlu asgari enerji verimliliği standartlarını destekliyor. Ayrıca tüm yeni ve esaslı biçimde yenilenen binalar için 2035'e kadar net sıfır emisyonu da destekliyor.",
+      "src_hash": "4e3af334963a"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Yeşiller Partisi milletvekili Sue Higginson, NSW'de yeni kömür ya da gaz projeleri olmaması gerektiğini söylüyor. Hükümetin mevcut fosil yakıt üretiminin düzenli bir şekilde azalmasını planlaması ve yatırımı yenilenebilir enerjiye yönlendirmesi gerektiğini belirtiyor.",
+      "src_hash": "2435bd1d8102"
     },
     "nsw.energy.on.1": {
       "text": "One Nation'ın NSW lideri Mike Newman, kömürün ve nükleer enerjinin eyaletin gelecekteki enerji karmasının parçası olması gerektiğini söylüyor. Uranyum madenciliğine getirilen yasakları geri almayı ve kömürle çalışan ile nükleer santrallere yatırım yapmayı vaat ediyor.",
@@ -103,12 +103,16 @@
       "src_hash": "52766d89bb33"
     },
     "nsw.housing.lab.1": {
-      "text": "NSW İşçi Partisi, yeniden seçilmesi halinde yerel altyapı katkı paylarını konut projeleri için inşaat sertifikası aşamasından iskân sertifikası aşamasına erteleyeceğini söylüyor. Ayrıca, belediyelerin elinde bulunan ve kullanılmamış olan 900 milyon A$'dan fazla katkı payını serbest bırakacağını, planlama bakanının bu paraların yol, park ve toplumsal tesislere harcanmasına izin vereceğini belirtiyor.",
-      "src_hash": "9f820dc95065"
+      "text": "NSW İşçi Partisi hükümeti, yeniden seçilmesi halinde konut projeleri için yerel altyapı katkı paylarının ödenmesini inşaat sertifikası aşamasından iskan sertifikası aşamasına erteleyeceğini söylüyor. Ayrıca, belediyelerin elinde tuttuğu toplam 4,6 milyar A$'dan fazla tutarın içindeki, harcanmamış 900 milyon A$'nin üzerindeki katkı paylarını serbest bırakacağını belirtiyor.",
+      "src_hash": "1b910bb20a86"
     },
     "nsw.housing.lab.2": {
-      "text": "Konut Bakanı Rose Jackson, İşçi hükümetinin on binlerce sosyal ve uygun fiyatlı konut sağlamak için 6,6 milyar $ yatırım yaptığını, bunların arasında 8.400 yeni kamu konutunun da bulunduğunu söylüyor.",
-      "src_hash": "e4438f993b71"
+      "text": "Local Government NSW başkanı Darcy Byrne, erteleme planını \"dürüst olmayan geliştiriciler için dev bir açık kapı\" yaratacağı gerekçesiyle eleştirdi. Property Council ve Housing Industry Association ise bu planı memnuniyetle karşıladı.",
+      "src_hash": "34372109753c"
+    },
+    "nsw.housing.lab.3": {
+      "text": "Sydney Plan 2026, Sydney'deki her belediyeden Yerel Çevre Planı'nda en az 30 yıllık uygulanabilir konut kapasitesini korumasını şart koşuyor. NSW Konut Model Tasarım Kitabı ise uyumlu orta yoğunluklu tasarımlar için 10 günlük hızlandırılmış uygun geliştirme onayı sunuyor.",
+      "src_hash": "474604961317"
     },
     "nsw.housing.lib.1": {
       "text": "Liberal lider Kellie Sloane, bir Koalisyon hükümetinin belediyelere Labor'ın alçak ve orta yüksekliktaki konut reformlarını iptal etme yetkisi vereceğini söylüyor. Bu reformlar, 171 merkez ve ulaşım noktasının 800 metre yarıçapı içinde ikiz konutlara, sıralı evlere, kent evlerine ve altı kata kadar apartmanlara izin veriyor.",
@@ -123,28 +127,20 @@
       "src_hash": "bffaa5327af7"
     },
     "nsw.housing.grn.1": {
-      "text": "Yeşiller'in 2027 seçim kira planı, 12 aylık bir kira dondurması öneriyor; ev sahiplerinin 30 Haziran 2026'dan itibaren aldığı artışları geri ödemesi zorunlu tutuluyor. Ardından kira artışlarını mülke bağlı olarak yılda yüzde 2 ile sınırlamayı ve 2 yıllık sabit süreli kiralamayı standart hale getirmeyi öneriyor.",
-      "src_hash": "305c5541eea4"
-    },
-    "nsw.housing.grn.2": {
-      "text": "Yeşiller Partisi milletvekili Jenny Leong'un Ekim ayında sunulan ve Mart ayının başında görüşülmesi planlanan 2025 İnsan Hakları Yasa Tasarısı, yeterli konut hakkını içermektedir. Bu hak, \"hukuka aykırı veya keyfi tahliyelere\" ve temel kamu hizmetlerinin (elektrik, su gibi) kesilmesine karşı koruma sağlayacaktır.",
-      "src_hash": "75feb42698aa"
+      "text": "Yeşiller Partisi'nin politika programı, yeni özel konut projelerinde en az %30 uzun vadeli uygun fiyatlı konut şartı getirecek kapsayıcı imar düzenlemeleri için çalışacaklarını belirtiyor. Ayrıca hükümetin kamu konutlarını doğrudan inşa etmesini ve kamu konutu alanlarının özelleştirilmemesini istiyor.",
+      "src_hash": "fc14cd0f40a7"
     },
     "nsw.housing.on.1": {
-      "text": "Federal Tek Ulus Partisi (One Nation) platformu, Avustralya'daki yabancı konut sahiplerine satış yapmaları veya mülklerinin hükümet tarafından el konulmasına karşı iki yıl süre tanıyacak. Pauline Hanson, bunun geçici vize sahipleri ile yurt dışında ikamet eden yabancı vatandaşlar için geçerli olduğunu, daimi ikamet sahipleri için geçerli olmadığını söyledi.",
-      "src_hash": "7e2434239d19"
+      "text": "Federal One Nation programı, Avustralya'daki konutların yabancı sahiplerine satış yapmaları veya mülklerine hükümet tarafından el konulması için iki yıl süre tanıyacak. Pauline Hanson, bunun geçici vize sahipleri ve yurt dışında yaşayan yabancı vatandaşlar için geçerli olduğunu, daimi ikametgâhlar için geçerli olmadığını söylüyor.",
+      "src_hash": "3dd08e69c482"
     },
     "nsw.housing.on.2": {
-      "text": "Zarar yazma (negative gearing) konusunda federal Tek Ulus Partisi iki farklı tutum sergiledi. Hanson, partisinin Avustralyalı başına en fazla iki konut için bu uygulamayı desteklediğini paylaştı; daha sonra ise \"Negative gearing'de değişiklik yaparsanız yatırım konuttan uzaklaşır\" dedi.",
-      "src_hash": "f49c6933f0ae"
+      "text": "Hanson, One Nation'ın uluslararası öğrencilerin, daimi ikametgâh sahibi olmayanların ve Avustralya vatandaşı olmayanların Avustralya'da gelecekte mülk satın alma hakkını kaldıracağını söylüyor.",
+      "src_hash": "7a4b401343e3"
     },
     "nsw.transport.lab.1": {
-      "text": "Minns İşçi Hükümeti, 40'tan fazla girişim içeren 20 yıllık vizyonu olan nihai Illawarra Shoalhaven Stratejik Bölgesel Entegre Ulaştırma Planı'nı yayımladı. Temel yönelimler arasında hızlı ve sık işleyen 'çekirdek' otobüs hizmetleri, daha güvenli ve dayanıklı yollar ve demiryolları ile bağlantılı bisiklet ve yaya ağları yer alıyor.",
-      "src_hash": "391245b74b98"
-    },
-    "nsw.transport.lab.2": {
-      "text": "Minns İşçi Hükümeti, Hunter ve Central Coast Demiryolu Çalışması'na 10 milyon $ yatırım yapacak. Çalışma, ağ performansını, Cessnock ile Maitland arasında yolcu demiryolu hizmetinin yeniden başlatılmasının fizibilitesini ve Hunter demiryolu hattının olası elektrifikasyonunu inceleyecek.",
-      "src_hash": "3ed7906d5e8f"
+      "text": "Minns İşçi Partisi Hükümeti, 20 yıllık bir vizyon olan Orta Batı ve Orana Stratejik Bölgesel Entegre Ulaşım Planı'nın son halini yayımladı. Plan, araştırılacak girişimleri sıralıyor: gidiş-dönüş yapılabilen daha fazla otobüs ve otokar seferi, Dubbo, Orange, Bathurst, Lithgow ve Sidney arasında demiryolu iyileştirmeleri ve bir yük taşımacılığı ağı planı.",
+      "src_hash": "8c7ee6dae1dd"
     },
     "nsw.transport.lib.1": {
       "text": "NSW Liberalleri ve Ulusalcıları, Sloane liderliğindeki bir hükümetin 100 $ araç tescil indirimi sağlayacağını ve Bölgesel Yaşlılar Seyahat Kartı'nı yeniden getireceğini söylüyor.",
@@ -159,24 +155,32 @@
       "src_hash": "3222f9696c49"
     },
     "nsw.transport.grn.1": {
-      "text": "Yeşillerin politika programı, şehir otoyollarının inşasına son vermeyi ve bu kaynakları aktif ve toplu taşımaya yönlendirmeyi hedefliyor. Ayrıca ulaşım projelerinde Kamu Özel Sektör Ortaklıklarını kademeli olarak sonlandırmayı ve özel sahipli toplu taşıma hizmetlerini kamu sahipliğindeki hizmetlerle değiştirmeyi amaçlıyor.",
-      "src_hash": "94237021f4ac"
+      "text": "Greens NSW-nin politikası, toplu taşımanın kullanım noktasında herkes için ücretsiz olması amacıyla toplu taşıma ücretlerinin kaldırılmasını hedefliyor. Ücretler kalırsa, işsiz ve düşük gelirli insanlar için engel oluşturmamalı diyorlar.",
+      "src_hash": "8fc83692afc3"
+    },
+    "nsw.transport.grn.2": {
+      "text": "Greens NSW, şehir otoyollarının inşasına son vermeye ve bu finansmanı aktif ve toplu taşıma altyapısına yönlendirmeye yönelik çalışacaklarını söylüyor. Ayrıca ulaşım projeleri için Kamu Özel Sektör Ortaklığı düzenlemelerini kademeli olarak sonlandırmayı ve özel mülkiyetteki toplu taşıma hizmetlerini kamu mülkiyetindekilerle değiştirmeyi hedefliyor.",
+      "src_hash": "d38848f362f2"
+    },
+    "nsw.transport.grn.3": {
+      "text": "Greens NSW politikası, kaldırılmış bölgesel demiryolu hizmetlerini yeniden başlatmak için bir program başlatmayı ve yüksek hızlı ve daha hızlı demiryolu bağlantıları inşa etmeyi hedefliyor. Ayrıca yük taşımacılığında baskın taşıma türü olarak demiryoluna yönelik planlama yapmayı ve yatırım yapmayı amaçlıyor.",
+      "src_hash": "3ba406965b4d"
     },
     "nsw.transport.on.1": {
       "text": "Ulaşım politikası bulunamadı.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "NSW Hükümetinin 2026–27 Bütçesi, 2026/27'de 2,3 milyar dolarlık bir açık öngörüyor; bunu 2029/30'a kadar üç fazla izliyor. İlk fazla olan 1,1 milyar dolarlık fazlanın 2027/28'de gerçekleşmesi bekleniyor.",
-      "src_hash": "fdfa49c1a79f"
+      "text": "Labor, yeniden seçilmesi halinde Minns Hükümetinin önümüzdeki on yılda brüt borcu bir kez daha 11 milyar dolar azaltacağını söylüyor. Borç Azaltma Planının yıllık borçlanmayı ortalama 1,2 milyar dolar azaltacağını ve yılda yaklaşık 275 milyon dolar faiz tasarrufu sağlayacağını belirtiyor.",
+      "src_hash": "da5fa540ce56"
     },
     "nsw.budget.lab.2": {
-      "text": "Bütçe belgeleri, eyalet yükümlülüklerinin 2026/27'de 193,8 milyar dolar, yani eyalet brüt yurt içi hasılasının yüzde 20,5'i olduğunu ve önümüzdeki üç yılda 219,4 milyar dolara yükseleceğini gösteriyor. Mülk devir harcının 2026/27'de neredeyse 2 milyar dolar düşerek 12,6 milyar dolara gerilemesi öngörülüyor.",
-      "src_hash": "bb746b73a7b9"
+      "text": "Labor sagt, es würde Dividenden aus den verbleibenden Beteiligungen des Staates an Ausgrid und Endeavour Energy mindestens sieben Jahre lang in den General Government Liability Management Fund lenken. Danach würde es die Beteiligungen an OneFund übertragen, und es sagt, es würde gesetzlich verhindern, dass sie künftig verkauft werden.",
+      "src_hash": "ee5cc0c63f0b"
     },
     "nsw.budget.lab.3": {
-      "text": "Labor, yeniden seçilmesi hâlinde Minns Hükümetinin önümüzdeki on yılda brüt borcu bir kez daha 11 milyar dolar azaltacağını söylüyor. Ausgrid ve Endeavour Energy'den gelen temettüleri eyaletin emeklilik fonuna yönlendirecek; Labor'a göre bu, her yıl yaklaşık 275 milyon dolar faiz tasarrufu sağlayacak.",
-      "src_hash": "151cce30f085"
+      "text": "Das NSW-Budget 2026–27 wurde am 23. Juni 2026 vorgelegt. Budget Paper No. 3 legt das Infrastrukturinvestitionsprogramm der Regierung für die nächsten vier Jahre dar, einschließlich neuer Vorhaben und laufender Vorhaben.",
+      "src_hash": "a56845a74593"
     },
     "nsw.budget.lib.1": {
       "text": "Koalisyon, bütçe yanıtında bordro vergisi eşiğinin 1,2 milyon $'dan 1,5 milyon $'a yükseltilmesini ve bu eşiğin tüketici fiyat endeksine göre endekslenmesini öneriyor. Ayrıca bordrosu 10 milyon $'ın altında olan işletmeler için oranın %5,45'ten %4,75'e indirilmesini öneriyor.",
@@ -235,52 +239,52 @@
       "src_hash": "2ad5d1cef387"
     },
     "nsw.services.grn.1": {
-      "text": "NSW Yeşiller Partisi'nin sağlık politikasına göre, sağlık hizmetlerini sunmanın en adil yolu kamu finansmanı ve kamu yönetimidir. Politika, birincil, uzman ve yardımcı sağlık hizmetlerini cepten ödeme olmadan sunan kamu finansmanlı klinikleri hedeflemektedir.",
-      "src_hash": "e9f5678ecb8c"
+      "text": "Die Gesundheitspolitik der Greens NSW zielt auf öffentlich finanzierte Kliniken, die Primärversorgung, fachärztliche Versorgung und angrenzende Gesundheitsdienste ohne Zuzahlungen anbieten. Zahnmedizinische und psychische Gesundheitsdienste sollten laut Partei ebenfalls ohne Zuzahlung verfügbar sein.",
+      "src_hash": "753682521133"
     },
     "nsw.services.grn.2": {
-      "text": "NSW Yeşiller Partisi'nin eğitim politikası, tüm devlet okullarını Okul Kaynak Standardı'nın en az yüzde 100'ü artı ihtiyaca dayalı ek ödeneklerle finanse etmeyi taahhüt etmektedir. Ayrıca iki yıllık ücretsiz kamu anaokulu eğitimi ve TAFE öğrencileri için ücretlerin kaldırılmasını önermekte; kamu VET finansmanının yüzde 100'ünün TAFE'ye aktarılmasını savunmaktadır.",
-      "src_hash": "10cddd7207a4"
+      "text": "Die Gesundheitspolitik der Greens NSW besagt, dass das private Gesundheitssystem keine öffentlichen Subventionen erhalten sollte. Ziel ist es, öffentliche Subventionen für private Krankenversicherungen in das öffentliche Gesundheitssystem umzuleiten und die Zuzahlungen für verschreibungspflichtige Arzneimittel auf der Pharmaceutical Benefits Scheme-Liste abzuschaffen.",
+      "src_hash": "ef1ba74937be"
     },
     "nsw.services.grn.3": {
-      "text": "NSW Yeşiller Partisi, Işçi Partisi harekete geçmezse, Mart 2027 seçimlerinden sonraki ilk yıl içinde bağımsız bir koruyucu sağlık ajansı kurulmasına ilişkin yasa tasarısını Parlamento'ya sunacaklarını söylemektedir.",
-      "src_hash": "c5a2bbc408ec"
+      "text": "Greens NSW-nin təhsil siyasəti bütün dövlət məktəblərinin ən azı Məktəb Resurs Standartının 100%-nə, üstəgəl ehtiyaca əsaslanan əlavələrlə maliyyələşdirilməsini hədəfləyir. Həmçinin bütün uşaqlar üçün iki il pulsuz dövlət məktəbəqədər təhsil təmin etməyi və dövlət peşə təhsili (VET) maliyyəsinin 100%-nin TAFE-yə yönəldilməsini nəzərdə tutur.",
+      "src_hash": "744d0f022501"
     },
     "nsw.services.on.1": {
-      "text": "Newman, sağlık bütçesinin en iyi nasıl tahsis edileceğine Sydney'deki bir bürokrat yerine bireysel hastanelerin karar vermesi gerektiğini söylemektedir. Ayrıca sağlık bütçesine daha fazla vergi mükellefi parası ayırmanın çözüm olmadığını belirtmektedir.",
-      "src_hash": "433ad0c8a894"
+      "text": "One Nation NSW lideri Mayk Nyumen deyir ki, One Nation hökuməti dövlət xidməti işçilərinin sayını dondurmaqla və əmək haqqlarını indeksləşdirməklə dörd il ərzində 9,2 milyard dollar qənaət etməyə çalışacaq. O, səhiyyə, təhsil, polis və fövqəladə xidmətlərin bu tədbirlərdən azad olunacağını bildirib, lakin hansı digər departamentlərə təsir ediləcəyini dəqiqləşdirməyib.",
+      "src_hash": "b87a02ca1121"
     },
     "nsw.services.on.2": {
-      "text": "Newman, Cessnock Hastanesi'nde doğum odası bulunmadığını, bu nedenle doğumların Maitland'de yapıldığını ve acil durumlarda doktorların çağrılması gerektiğini söylüyor. Kaynakta, Labor'ın genişletilmiş acil servisin bulunduğu 138 milyon dolarlık yeniden yapılandırma projesinin bu sorunu çözeceğini öne sürdüğü, NSW Health'in ise güvenli personel seviyelerinin nöbet çizelgesine alındığını belirttiği yazıyor.",
-      "src_hash": "e00035611f01"
+      "text": "Xəstəxanalara gəldikdə Nyumen deyir ki, səhiyyə vəsaitinin hara yönəldiləcəyinə \"Sidneydə oturan bürokrat\" yox, ayrı-ayrı xəstəxanalar qərar verməlidir. O, Sessnok Xəstəxanasında doğuş şöbəsinin olmadığını və təcili hallarda həkimləri telefonla çağırmalı olduqlarını deyir.",
+      "src_hash": "77562a806f29"
     },
     "nsw.services.on.3": {
-      "text": "One Nation NSW'nin listelenen eğitim taahhütleri şunlardır: üç R'ye (okuma, yazma, aritmetik) dönüş, öğretmenlerin sonuçlara göre ödüllendirilmesi ve okullardan \"Welcome to Country\" töreninin kaldırılması.",
-      "src_hash": "bb754aa6dc1e"
+      "text": "NSW Tibb Bacıları və Mamaçalar Assosiasiyası deyir ki, Nyumenin kimi siyasətlər \"hesablanmır\" (\"add up\" etməir). Unions NSW isə təklif olunan 9,2 milyard dollarlıq dövlət sektoru qənaətinin \"dərin və amansız kəsintilər\" anlamına gələcəyini bildirir. Nyumen One Nation-un siyasətlərini NSW Parlament Büdcə Ofisinə təqdim etməyib.",
+      "src_hash": "da245c83ecff"
     },
     "nsw.other.lab.1": {
-      "text": "Minns Labor Hükümeti, eyaletin dört yıl boyunca 6,5 milyon dolar taahhüt edilen ilk özel Göçmen İşçi Merkezi'ni başlatıyor. Merkezin, Sydney CBD'deki bir ofis ve eyalet genelinde yürütülen saha çalışmalarıyla yılda 2.000 riskli işçiyi desteklemesi bekleniyor.",
-      "src_hash": "1083dbd1608c"
+      "text": "Minns Labor-hükümeti, dört yıl boyunca 6,5 milyon dolarlık bütçeyle NSW'nin ilk özel Göçmen İşçiler Merkezi'ni kuruyor. Merkezin yılda 2.000 riskli çalışanı desteklemesi bekleniyor; Sydney CBD'de bir ofisi olacak ve eyalet genelinde ulaşım çalışmaları yürütülecek.",
+      "src_hash": "c9f6cdc5459c"
     },
     "nsw.other.lab.2": {
-      "text": "Bakan Sophie Cotsis, NSW Hükümetinin SafeWork NSW'ye dört yıl boyunca 127,7 milyon dolar taahhüt ettiğini söylüyor. Ona göre bu tutara, 20 ek özel psikososyal müfettiş de dahil.",
-      "src_hash": "c919e20bbf10"
+      "text": "Hükümet, SafeWork NSW'ye dört yıl boyunca 127,7 milyon dolar taahhüt ettiğini, bunun 20 ek özel psikososyal müfettiş içerdiğini belirtiyor.",
+      "src_hash": "483100617e4c"
     },
     "nsw.other.lab.3": {
-      "text": "Hükümet, daha önce yapılan iş yeri eylemlerini sıralıyor: endüstriyel ölüme yol açan ihmalin suç sayılması, mühendislik taşı (manufactured stone) kullanımının yasaklanması ve silikoza maruz kalan işçiler için bir kayıt sisteminin başlatılması. Ayrıca SafeWork'ün daha fazla müfettişle bağımsız bir düzenleyici kurum olarak kurulmasını ve SafeWork emirlerine uyulmamasına yönelik cezaların artırılmasını da listeliyor.",
-      "src_hash": "fea350ea6444"
+      "text": "Hükümet önceki iş yeri tedbirlerini sıralıyor: endüstriyel adam öldürmenin suç haline getirilmesi, üretilmiş taşın yasaklanması ve SafeWork'ün bağımsız bir düzenleyici olarak kurulması. Ayrıca Endüstriyel İlişkiler Komisyonu'nda yeni bir Zorbalık ve Cinsel Taciz yargı yetkisi ile SafeWork emirlerine uyulmaması halinde artırılmış cezalar da listeleniyor.",
+      "src_hash": "d61bc6db6821"
     },
     "nsw.other.lib.1": {
-      "text": "Federal Koalisyon, 2028'de seçilmesi hâlinde, iktidardaki ilk iki yılı boyunca net denizaşırı göç sayısını yılda 100.000'e indireceğini söylüyor. Kaynak, mevcut yıllık rakamı yaklaşık 292.000 olarak veriyor.",
-      "src_hash": "5635b50f473c"
+      "text": "Federal Koalisyon, bir Taylor-Canavan Hükümeti'nin ilk iki yıl boyunca net denizaşırı göçü yılda 100.000'e indireceğini, ardından dördüncü yılda yaklaşık 160.000 civarında dengeleyeceğini söylüyor. Ayrıca geçici vize sahiplerinin sayısını dört yıl içinde yaklaşık 650.000 azaltacağını ve kalıcı nitelikli göç programını yılda 185.000 yer ile sınırlı tutacağını belirtiyor.",
+      "src_hash": "1f3b530ca8fe"
     },
     "nsw.other.lib.2": {
-      "text": "Federal Koalisyon'un planı ayrıca vize avcılığına (visa-hopping) karşı sert önlemleri ve geçici mezun vizelerinin kaldırılmasını içeriyor. Plan, \"net denizaşırı göçü her yıl tamamlanan yeni konut sayısının altında tutmak\" için sınırlandırmayı öngörüyor.",
-      "src_hash": "f7e01a9258bc"
+      "text": "Federal Koalisyon, Temporary Graduate Visa'yı kaldırmayı, uluslararası öğrenci kayıtlarını 240.000'e indirmeyi ve insani kabul kontenjanını yılda 10.000 yere düşürmeyi, yani yarıya indirmeyi planladığını söylüyor. Aile birleşimi vizelerinde herhangi bir değişiklik yapılmayacağını belirtiyor.",
+      "src_hash": "e10eaa297d87"
     },
     "nsw.other.lib.3": {
-      "text": "Federal Koalisyon, yeni gelenlerin vize alabilmesinin bağlayıcı bir koşulu olarak bir \"değerler beyanı\" imzalamalarını zorunlu kılacak.",
-      "src_hash": "b0881714591b"
+      "text": "Federal Koalisyon, paketin dört yıl boyunca yaklaşık 260 milyon dolarlık küçük ama olumlu bir bütçe etkisi yaratacağını tahmin ediyor ve bu hesaplamayı Parlamento Bütçe Ofisi ile birlikte yaptığını söylüyor. Paketin, bir sonraki seçimden önce açıklanacak maliyet hesaplamalarına dahil edileceğini belirtiyor.",
+      "src_hash": "cdfefab6df3b"
     },
     "nsw.other.grn.1": {
       "text": "Federal Greens (kaynaklar bu konuda NSW'ye özgü bir politika vermemektedir) insani kabul kontenjanını yılda 20.000'den 50.000 yere çıkarmayı öneriyor. Ayrıca geçici koruma vizesi sahiplerine kalıcı oturum yolları açılmasını ve süresiz ile denizaşırı göçmen gözetiminin sonlandırılmasını öneriyor.",
@@ -295,12 +299,12 @@
       "src_hash": "40b087238104"
     },
     "nsw.other.on.1": {
-      "text": "Kaynakların eyalet politikası yerine verdiği federal One Nation politikası, göçü üç yıl boyunca \"net negatif\" seviyeye indirmeyi ve vize kurallarını sıkılaştırmayı öneriyor. One Nation, bunun konut ve temel hizmetler üzerindeki baskıyı azaltacağını savunuyor; ayrıca göçmenlerin aile üyelerini getirmesine yönelik daha fazla sınırlama öneriyor.",
-      "src_hash": "c6d9c78949c8"
+      "text": "Federal One Nation partisi, üç yıl içinde göçü 750.000 kişi azaltma ve net denizaşırı göçü negatif bölgeye çekme planlarını duyurdu. Bu durumda vizeler yılda 130.000 kişiyle sınırlandırılacak.",
+      "src_hash": "aabe982a0632"
     },
     "nsw.other.on.2": {
-      "text": "Federal One Nation planı, üç yıl içinde uluslararası öğrenci nüfusunu neredeyse 590.000'den 350.000'e ve geçici mezuniyet sonrası vize nüfusunu yaklaşık 270.000'den 40.000'e indirmeyi öneriyor. One Nation, birleşik kesintilerin geçici göçmen sayısını 760.000'den fazla azaltacağını ve Pasifik Avustralya Emek Hareketliliği programı ile çalışma tatili yapan gezgin programını sürdüreceğini söylüyor.",
-      "src_hash": "03d2b0d04a06"
+      "text": "Federal One Nation planına göre uluslararası öğrenci vizesi verilişleri yılda 290.000'in üzerinden 115.000'e düşecek. Aile üyeleri için ikincil vizeler ise kaldırılacak.",
+      "src_hash": "fb9fe0ad339c"
     },
     "nsw.polls.1": {
       "text": "İşçi Partisi 93 sandalyenin 46'sına sahip, çoğunluğun bir eksiği.",

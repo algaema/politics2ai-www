@@ -5,8 +5,8 @@
       "src_hash": "ba17a56f618e"
     },
     "sub": {
-      "text": "Laborista, Coalición Liberal-Nacional, Verdes, One Nation. Cada punto lleva una fuente numerada; «no encontrado» significa que las fuentes consultadas no lo indicaban. Última actualización: 20 dic 2026.",
-      "src_hash": "0931435a07de"
+      "text": "Laboristas, Coalición Liberal-Nacional, Verdes, One Nation. Cada punto tiene una fuente numerada; «no encontrado» significa que las fuentes consultadas no lo establecen. Última actualización: 27 de diciembre de 2026.",
+      "src_hash": "f38a307f1d88"
     },
     "cdLabel": {
       "text": "Cuenta atrás hasta el día de votación, sábado 13 de marzo de 2027 (8:00, hora de verano del este de Australia)",
@@ -63,16 +63,12 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "El Gobierno laborista de Minns presentó el Proyecto de Ley de Enmienda de la Legislación Energética (Priorización de la Energía Renovable) 2026. Permitiría a la ministra de Energía identificar los proyectos renovables de mayor prioridad para una aprobación simplificada, y el Gobierno afirma que no elimina los requisitos de evaluación ambiental o comunitaria.",
-      "src_hash": "1ef9716cdbdd"
+      "text": "El Gobierno Laborista de Nueva Gales del Sur presentó el Proyecto de Ley de Enmienda de la Legislación Energética (Priorización de la Energía Renovable) de 2026, que permitiría a la ministra de Energía identificar y priorizar los proyectos de generación renovable, almacenamiento y redes de mayor prioridad para aprobaciones agilizadas. El gobierno afirma que no eliminará los requisitos de evaluación ambiental o comunitaria.",
+      "src_hash": "56616f30f3e1"
     },
     "nsw.energy.lab.2": {
-      "text": "El Gobierno anunció apoyo para 5,8 gigavatios de nueva capacidad eólica, seis proyectos solares a escala de red, cinco baterías de gran tamaño y un proyecto de bombeo hidroeléctrico, para ayudar a que los proyectos alcancen el cierre financiero. La ministra de Energía, Penny Sharpe, calificó la medida de «momento decisivo».",
-      "src_hash": "60abf7b811b7"
-    },
-    "nsw.energy.lab.3": {
-      "text": "La Declaración de Gas de Nueva Gales del Sur indica que las centrales eléctricas de gas respaldarán una red cada vez más abastecida por energías renovables y almacenamiento, a medida que se reemplazan las centrales de carbón. El Gobierno afirma que también apoyará la electrificación y reservará el gas para usos críticos, y cita el Proyecto de Gas Narrabri existente como parte de la garantía del suministro interno.",
-      "src_hash": "ba6f50b2f6ca"
+      "text": "El gobierno afirma que las energías renovables suministran alrededor del 36 por ciento de la electricidad anual de Nueva Gales del Sur y que se han comprometido más de 180 millones de dólares en beneficios comunitarios en el marco de la Guía de Reparto de Beneficios desde noviembre de 2024. El ministro de Planificación, Paul Scully, afirma que los tiempos de evaluación de los proyectos renovables han disminuido casi un 20 por ciento desde 2023, con un 50 por ciento más de aprobaciones.",
+      "src_hash": "86b0a55dbde2"
     },
     "nsw.energy.lib.1": {
       "text": "Una propuesta de política de la oposición de Nueva Gales del Sur reduciría la Zona de Energía Renovable de New England. Es una de las cinco zonas declaradas de energía eólica y solar en Nueva Gales del Sur y está diseñada para respaldar hasta 8 gigavatios.",
@@ -87,8 +83,12 @@
       "src_hash": "0cef158178bd"
     },
     "nsw.energy.grn.1": {
-      "text": "La diputada de los Verdes Sue Higginson afirma que no debería haber nuevos proyectos de carbón ni de gas en Nueva Gales del Sur. Sostiene que el gobierno debería planificar el declive ordenado de la producción existente de combustibles fósiles y dirigir la inversión hacia la generación y el almacenamiento renovables.",
-      "src_hash": "8a8a1f4c2664"
+      "text": "La política de los Verdes de Nueva Gales del Sur respalda normas mínimas obligatorias de eficiencia energética para las viviendas de alquiler, incluidas las viviendas públicas y comunitarias. También respalda emisiones netas cero para todos los edificios nuevos y sustancialmente renovados para 2035.",
+      "src_hash": "4e3af334963a"
+    },
+    "nsw.energy.grn.2": {
+      "text": "La legisladora de los Verdes Sue Higginson afirma que no debería haber nuevos proyectos de carbón ni de gas en Nueva Gales del Sur. Sostiene que el gobierno debería planificar una reducción ordenada de la producción de combustibles fósiles existente y dirigir la inversión hacia la energía renovable.",
+      "src_hash": "2435bd1d8102"
     },
     "nsw.energy.on.1": {
       "text": "El líder de One Nation en Nueva Gales del Sur, Mike Newman, afirma que el carbón y la energía nuclear deberían formar parte de la combinación energética futura del estado. Promete revertir las prohibiciones a la minería de uranio e invertir en centrales de carbón y nucleares.",
@@ -103,12 +103,16 @@
       "src_hash": "52766d89bb33"
     },
     "nsw.housing.lab.1": {
-      "text": "El Laborismo de Nueva Gales del Sur afirma que, si es reelegido, aplazará las contribuciones para infraestructura local de los proyectos de vivienda, pasando de la etapa del certificado de construcción a la del certificado de ocupación. También afirma que liberaría más de 900 millones de dólares australianos en contribuciones no gastadas que tienen los consejos locales, y que el ministro de Planificación les permitiría gastarlas en carreteras, parques e instalaciones comunitarias.",
-      "src_hash": "9f820dc95065"
+      "text": "El gobierno laborista de Nueva Gales del Sur afirma que, si es reelegido, aplazará las contribuciones locales de infraestructura para proyectos de vivienda desde la etapa del certificado de construcción hasta la del certificado de ocupación. También afirma que liberará más de 900 millones de dólares australianos en contribuciones no gastadas que tienen en su poder los consejos municipales, de un total de más de 4.600 millones de dólares australianos.",
+      "src_hash": "1b910bb20a86"
     },
     "nsw.housing.lab.2": {
-      "text": "La ministra de Vivienda, Rose Jackson, afirma que el gobierno laborista está invirtiendo 6.600 millones de dólares para construir decenas de miles de viviendas sociales y asequibles, incluidas 8.400 nuevas viviendas públicas.",
-      "src_hash": "e4438f993b71"
+      "text": "El presidente de Local Government NSW, Darcy Byrne, criticó el plan de aplazamiento y afirmó que crearía una \"enorme laguna legal para promotores sospechosos\". El Property Council y la Housing Industry Association lo acogieron con agrado.",
+      "src_hash": "34372109753c"
+    },
+    "nsw.housing.lab.3": {
+      "text": "El Sydney Plan 2026 exige que cada consejo municipal de Sídney mantenga al menos 30 años de capacidad viable de vivienda en su Plan Ambiental Local. El NSW Housing Pattern Book ofrece una aprobación acelerada de 10 días para desarrollos de densidad media que cumplan con los diseños establecidos.",
+      "src_hash": "474604961317"
     },
     "nsw.housing.lib.1": {
       "text": "La líder liberal Kellie Sloane afirma que un gobierno de la Coalición daría a los municipios el poder de eliminar las reformas laboristas de viviendas de baja y mediana altura. Dichas reformas permiten dúplex, casas adosadas, casas en hilera y edificios de apartamentos de hasta seis plantas a menos de 800 metros de 171 centros urbanos y nodos de transporte.",
@@ -123,28 +127,20 @@
       "src_hash": "bffaa5327af7"
     },
     "nsw.housing.grn.1": {
-      "text": "El plan de alquileres de los Verdes para las elecciones de 2027 propone un congelamiento del alquiler durante 12 meses, con la obligación para los propietarios de devolver los aumentos cobrados desde el 30 de junio de 2026. Después, limitaría los aumentos de alquiler a un 2% anual, vinculado a la propiedad, y convertiría en estándar los contratos de arrendamiento a plazo fijo de 2 años.",
-      "src_hash": "305c5541eea4"
-    },
-    "nsw.housing.grn.2": {
-      "text": "El proyecto de Ley de Derechos Humanos de 2025 de la diputada de los Verdes Jenny Leong, presentado en octubre y programado para debate a principios de marzo, incluye un derecho a una vivienda adecuada. Protegería contra \"desalojos ilegales o arbitrarios\" y contra la suspensión de los servicios públicos esenciales.",
-      "src_hash": "75feb42698aa"
+      "text": "La plataforma política de los Verdes dice que trabajarán para implementar zonas de inclusión obligatoria que exijan que un mínimo del 30 % de las nuevas promociones residenciales privadas sea vivienda asequible a largo plazo. También pide que el gobierno construya vivienda pública directamente y que los terrenos de vivienda pública no se privaticen.",
+      "src_hash": "fc14cd0f40a7"
     },
     "nsw.housing.on.1": {
-      "text": "La plataforma federal de One Nation daría a los propietarios extranjeros de viviendas en Australia dos años para vender o para que el gobierno les embargue la propiedad. Pauline Hanson dijo que esto se aplica a los titulares de visados temporales y a los ciudadanos extranjeros que residen en el exterior, y no a los residentes permanentes.",
-      "src_hash": "7e2434239d19"
+      "text": "La plataforma federal de One Nation daría a los propietarios extranjeros de viviendas en Australia dos años para vender o para que el gobierno les embargue la propiedad. Pauline Hanson afirma que esto se aplica a los titulares de visados temporales y a los ciudadanos extranjeros que viven en el extranjero, y no a los residentes permanentes.",
+      "src_hash": "3dd08e69c482"
     },
     "nsw.housing.on.2": {
-      "text": "Sobre las deducciones por pérdidas en inversiones inmobiliarias (negative gearing), One Nation a nivel federal ha adoptado dos posturas. Hanson publicó que el partido lo respaldaba para hasta dos viviendas por australiano y, más tarde, dijo: \"Si hacen cambios en el negative gearing, la inversión se alejará de la vivienda\".",
-      "src_hash": "f49c6933f0ae"
+      "text": "Hanson afirma que One Nation eliminaría la posibilidad de que los estudiantes internacionales, los residentes no permanentes y los no ciudadanos australianos compren propiedades en Australia en el futuro.",
+      "src_hash": "7a4b401343e3"
     },
     "nsw.transport.lab.1": {
-      "text": "El Gobierno Laborista de Minns publicó el Plan Integrado de Transporte Estratégico Regional de Illawarra Shoalhaven, definitivo, una visión a 20 años con más de 40 iniciativas. Las direcciones clave incluyen servicios de autobús «núcleo» rápidos y frecuentes, carreteras y vías férreas más seguras y resilientes, y redes conectadas de ciclismo y peatonales.",
-      "src_hash": "391245b74b98"
-    },
-    "nsw.transport.lab.2": {
-      "text": "El Gobierno Laborista de Minns invertirá 10 millones de dólares en un Estudio Ferroviario de Hunter y Central Coast. Examinará el rendimiento de la red, la viabilidad de restablecer el servicio ferroviario de pasajeros entre Cessnock y Maitland, y la posible electrificación de la línea ferroviaria de Hunter.",
-      "src_hash": "3ed7906d5e8f"
+      "text": "El Gobierno Laborista de Minns ha publicado el Plan Estratégico Integrado de Transporte Regional de Central West y Orana, la versión final, una visión a 20 años. Incluye iniciativas que deben investigarse, entre ellas más servicios de autobús y autocar de ida y vuelta en el mismo día, mejoras ferroviarias entre Dubbo, Orange, Bathurst, Lithgow y Sídney, y un plan de red de transporte de mercancías.",
+      "src_hash": "8c7ee6dae1dd"
     },
     "nsw.transport.lib.1": {
       "text": "Los Liberales y Nacionales de Nueva Gales del Sur afirman que un gobierno encabezado por Sloane ofrecería un reembolso de 100 dólares en la matriculación del automóvil y restablecería la Tarjeta Regional de Viajes para Personas Mayores.",
@@ -159,20 +155,28 @@
       "src_hash": "3222f9696c49"
     },
     "nsw.transport.grn.1": {
-      "text": "La plataforma política de los Verdes pretende poner fin a la construcción de autopistas urbanas y destinar esos fondos al transporte activo y público. También pretende eliminar gradualmente las asociaciones público-privadas para proyectos de transporte y sustituir los servicios de transporte público de propiedad privada por servicios de propiedad pública.",
-      "src_hash": "94237021f4ac"
+      "text": "La política de Los Verdes de Nueva Gales del Sur tiene como objetivo eliminar las tarifas del transporte público, de modo que todas las personas viajen gratis en el punto de servicio. Si se mantienen las tarifas, afirman que estas no deberían suponer un obstáculo para las personas desempleadas y de bajos ingresos.",
+      "src_hash": "8fc83692afc3"
+    },
+    "nsw.transport.grn.2": {
+      "text": "Los Verdes de Nueva Gales del Sur afirman que trabajarán para poner fin a la construcción de autopistas urbanas y destinar esa financiación a infraestructuras de transporte activo y público. También pretenden eliminar progresivamente los acuerdos de Asociación Público-Privada (APP) para proyectos de transporte y sustituir los servicios de transporte público de propiedad privada por otros de propiedad pública.",
+      "src_hash": "d38848f362f2"
+    },
+    "nsw.transport.grn.3": {
+      "text": "La política de Los Verdes de Nueva Gales del Sur tiene como objetivo poner en marcha un programa para restablecer los servicios ferroviarios regionales discontinuados y construir enlaces ferroviarios de alta velocidad y más rápidos. También pretende planificar e invertir en el ferrocarril como modo predominante para el transporte de mercancías.",
+      "src_hash": "3ba406965b4d"
     },
     "nsw.transport.on.1": {
       "text": "No se encontró política de transporte.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "El Presupuesto 2026–27 del Gobierno de Nueva Gales del Sur prevé un déficit de 2.300 millones de dólares en 2026/27, seguido de tres superávits hasta 2029/30. Se prevé que el primer superávit, de 1.100 millones de dólares, llegue en 2027/28.",
-      "src_hash": "fdfa49c1a79f"
+      "text": "El Partido Laborista afirma que, si el Gobierno de Minns es reelegido, reducirá la deuda bruta en otros 11.000 millones de dólares a lo largo de la próxima década. Afirma que su Plan de Reducción de la Deuda recortaría los endeudamientos anuales en una media de 1.200 millones de dólares y ahorraría unos 275 millones de dólares al año en intereses.",
+      "src_hash": "da5fa540ce56"
     },
     "nsw.budget.lab.2": {
-      "text": "Los documentos presupuestarios muestran pasivos estatales de 193.800 millones de dólares en 2026/27, o el 20,5 % del producto interior bruto estatal, que aumentarían hasta 219.400 millones de dólares en los próximos tres años. Se prevé que el impuesto de transmisión de propiedades caiga en casi 2.000 millones de dólares, hasta 12.600 millones de dólares, en 2026/27.",
-      "src_hash": "bb746b73a7b9"
+      "text": "El Partido Laborista afirma que destinaría los dividendos de las participaciones restantes del Estado en Ausgrid y Endeavour Energy al Fondo de Gestión de Pasivos del Gobierno General durante al menos siete años. Tras ese periodo, transferiría las participaciones a OneFund, y afirma que legislaría para impedir cualquier venta futura.",
+      "src_hash": "ee5cc0c63f0b"
     },
     "nsw.budget.lab.3": {
       "text": "El Partido Laborista afirma que un Gobierno de Minns reelegido reduciría la deuda bruta en otros 11.000 millones de dólares a lo largo de la próxima década. Destinaría los dividendos de Ausgrid y Endeavour Energy al fondo de pensiones del estado, lo que, según el Partido Laborista, ahorraría unos 275 millones de dólares en intereses cada año.",
@@ -235,52 +239,52 @@
       "src_hash": "2ad5d1cef387"
     },
     "nsw.services.grn.1": {
-      "text": "La política de salud de Los Verdes de Nueva Gales del Sur sostiene que la financiación y la gestión públicas son la forma más equitativa de prestar servicios de salud. Su objetivo es crear clínicas de financiación pública que ofrezcan atención primaria, especializada y de profesiones sanitarias afines, sin gastos de bolsillo para los pacientes.",
-      "src_hash": "e9f5678ecb8c"
+      "text": "La política sanitaria de Los Verdes de Nueva Gales del Sur tiene como objetivo crear clínicas financiadas con fondos públicos que ofrezcan atención primaria, especializada y sanitaria complementaria, sin gastos de bolsillo. También afirma que los servicios odontológicos y de salud mental deberían estar disponibles sin gastos de bolsillo.",
+      "src_hash": "753682521133"
     },
     "nsw.services.grn.2": {
-      "text": "La política educativa de Los Verdes de Nueva Gales del Sur se compromete a financiar todas las escuelas públicas con no menos del 100 % del Estándar de Recursos Escolares más los recargos basados en necesidades. También propone dos años de educación preescolar pública gratuita y la eliminación de las tasas para los estudiantes de TAFE, con el 100 % de la financiación pública de la FP destinada a TAFE.",
-      "src_hash": "10cddd7207a4"
+      "text": "La política sanitaria de Los Verdes de Nueva Gales del Sur afirma que el sistema sanitario privado no debería recibir subsidios públicos. Su objetivo es redirigir los subsidios públicos del seguro médico privado hacia el sistema de salud pública y eliminar los copagos de los medicamentos recetados incluidos en el Programa de Prestaciones Farmacéuticas.",
+      "src_hash": "ef1ba74937be"
     },
     "nsw.services.grn.3": {
-      "text": "Los Verdes de Nueva Gales del Sur afirman que, si el Partido Laborista no actúa, presentarán en el Parlamento, durante el primer año posterior a las elecciones de marzo de 2027, un proyecto de ley para crear una agencia independiente de salud preventiva.",
-      "src_hash": "c5a2bbc408ec"
+      "text": "La política educativa de Los Verdes de Nueva Gales del Sur tiene como objetivo financiar todas las escuelas públicas al menos al 100 % del Estándar de Recursos Escolares más los suplementos basados en necesidades. También se propone ofrecer dos años de educación preescolar pública gratuita para todos los niños y destinar el 100 % de la financiación pública de la FP a los TAFE.",
+      "src_hash": "744d0f022501"
     },
     "nsw.services.on.1": {
-      "text": "Newman sostiene que deberían ser los hospitales individuales, y no un burócrata en Sídney, quienes decidan dónde se asigna mejor el dinero de salud. Afirma que destinar más dinero de los contribuyentes al presupuesto de salud no es la solución.",
-      "src_hash": "433ad0c8a894"
+      "text": "El líder de One Nation en Nueva Gales del Sur, Mike Newman, afirma que un gobierno de One Nation buscaría ahorrar 9.200 millones de dólares en cuatro años congelando el número de empleados públicos e indexando los salarios. Ha dicho que la salud, la educación, la policía y los servicios de emergencia quedarían exentos, y no ha especificado qué otros departamentos se verían afectados.",
+      "src_hash": "b87a02ca1121"
     },
     "nsw.services.on.2": {
-      "text": "Newman dice que el Hospital de Cessnock no tiene sala de maternidad, por lo que los partos se realizan en Maitland, y que hay que llamar a los médicos en caso de emergencia. La fuente dice que el Partido Laborista afirma que una remodelación de 138 millones de dólares con una sala de urgencias ampliada solucionará esto, y que NSW Health dice que los niveles de personal seguro están programados.",
-      "src_hash": "e00035611f01"
+      "text": "Sobre los hospitales, Newman afirma que cada hospital debería decidir en qué se destina el dinero de salud, en lugar de \"un burócrata sentado en Sídney\". Dice que el Hospital de Cessnock no tiene sala de maternidad y debe llamar a médicos para las emergencias.",
+      "src_hash": "77562a806f29"
     },
     "nsw.services.on.3": {
-      "text": "Los compromisos educativos enumerados por One Nation NSW son un regreso a las tres R, maestros recompensados según resultados y la eliminación de la bienvenida a los pueblos originales en las escuelas.",
-      "src_hash": "bb754aa6dc1e"
+      "text": "La Asociación de Enfermeras y Parteras de Nueva Gales del Sur afirma que políticas como la de Newman no \"cuadran\". Unions NSW dice que los 9.200 millones de dólares propuestos en ahorros del sector público supondrían \"recortes profundos y brutales\". Newman no ha presentado las políticas de One Nation a la Oficina Presupuestaria del Parlamento de Nueva Gales del Sur.",
+      "src_hash": "da245c83ecff"
     },
     "nsw.other.lab.1": {
-      "text": "El Gobierno Laborista de Minns lanza el primer Centro para Trabajadores Migrantes del estado, con 6,5 millones de dólares comprometidos durante cuatro años. Se espera que el centro apoye a 2.000 trabajadores en situación de riesgo por año, con una oficina en el CBD de Sídney y alcance a todo el estado.",
-      "src_hash": "1083dbd1608c"
+      "text": "El Gobierno laborista de Minns está lanzando el primer Centro para Trabajadores Migrantes de Nueva Gales del Sur, respaldado con 6,5 millones de dólares durante cuatro años. Se espera que atienda a 2.000 trabajadores en situación de riesgo al año, con una oficina en el distrito central de negocios de Sídney y alcance en todo el estado.",
+      "src_hash": "c9f6cdc5459c"
     },
     "nsw.other.lab.2": {
-      "text": "La ministra Sophie Cotsis dice que el Gobierno de NSW ha comprometido 127,7 millones de dólares durante cuatro años para SafeWork NSW. Afirma que esto incluye 20 inspectores psicosociales adicionales dedicados.",
-      "src_hash": "c919e20bbf10"
+      "text": "El gobierno afirma que ha comprometido 127,7 millones de dólares durante cuatro años para SafeWork NSW, incluidos 20 inspectores psicosociales adicionales dedicados.",
+      "src_hash": "483100617e4c"
     },
     "nsw.other.lab.3": {
-      "text": "El gobierno enumera acciones anteriores en el lugar de trabajo: la tipificación como delito del homicidio industrial, la prohibición de la piedra artificial y el lanzamiento de un registro de trabajadores expuestos a la sílice. También enumera la creación de SafeWork como regulador independiente, con más inspectores, y el aumento de las sanciones por incumplimiento de las órdenes de SafeWork.",
-      "src_hash": "fea350ea6444"
+      "text": "El gobierno enumera medidas laborales anteriores: la tipificación como delito del homicidio industrial, la prohibición de la piedra artificial y el establecimiento de SafeWork como regulador independiente. También menciona una nueva jurisdicción sobre acoso laboral y acoso sexual en la Comisión de Relaciones Laborales y el aumento de las sanciones por incumplimiento de las órdenes de SafeWork.",
+      "src_hash": "d61bc6db6821"
     },
     "nsw.other.lib.1": {
-      "text": "La Coalición federal afirma que, si gana las elecciones de 2028, reduciría la migración neta de ultramar a 100.000 personas al año durante sus dos primeros años de gobierno. La fuente indica que la cifra anual actual ronda las 292.000.",
-      "src_hash": "5635b50f473c"
+      "text": "La Coalición federal afirma que un Gobierno de Taylor-Canavan reduciría la migración neta de ultramar a 100.000 personas al año durante los dos primeros años, para después estabilizarse en torno a 160.000 en el cuarto año. También afirma que reduciría el stock de titulares de visados temporales en unos 650.000 durante cuatro años y mantendría el programa de habilidades permanente limitado a 185.000 plazas al año.",
+      "src_hash": "1f3b530ca8fe"
     },
     "nsw.other.lib.2": {
-      "text": "El plan de la Coalición federal también incluye una medida contra el cambio sucesivo de visado (visa-hopping) y la eliminación de los visados temporales para graduados. Propondría \"limitar cada año la migración neta de ultramar por debajo del número de viviendas nuevas terminadas\".",
-      "src_hash": "f7e01a9258bc"
+      "text": "La Coalición federal afirma que eliminaría las visas temporales para graduados, reduciría las nuevas matrículas de estudiantes internacionales a 240.000 y reduciría a la mitad el cupo humanitario, hasta 10.000 plazas al año. Dice que no habría cambios en las visas de reagrupación familiar.",
+      "src_hash": "e10eaa297d87"
     },
     "nsw.other.lib.3": {
-      "text": "La Coalición federal exigiría a los nuevos llegados que firmen una \"declaración de valores\" como condición vinculante para obtener un visado.",
-      "src_hash": "b0881714591b"
+      "text": "La Coalición federal calcula que el paquete tendría un pequeño impacto presupuestario positivo de alrededor de 260 millones de dólares en cuatro años, y afirma que trabajó con la Oficina Presupuestaria Parlamentaria. Dice que el paquete se incluirá en las estimaciones de costos que se publiquen antes de las próximas elecciones.",
+      "src_hash": "cdfefab6df3b"
     },
     "nsw.other.grn.1": {
       "text": "Los Verdes federales (las fuentes no dan una política específica para Nueva Gales del Sur sobre este tema) proponen aumentar el cupo humanitario de 20.000 a 50.000 plazas al año. También proponen vías hacia la residencia permanente para personas con visados de protección temporal y el fin de la detención migratoria indefinida y en el extranjero.",
@@ -295,12 +299,12 @@
       "src_hash": "40b087238104"
     },
     "nsw.other.on.1": {
-      "text": "La política federal de One Nation, que las fuentes presentan en lugar de una política estatal, reduciría la inmigración a un saldo \"neto negativo\" durante tres años y endurecería las normas de visado. One Nation afirma que esto reduciría la presión sobre la vivienda y los servicios esenciales, y también propone nuevas limitaciones para que los migrantes traigan a familiares.",
-      "src_hash": "c6d9c78949c8"
+      "text": "El partido federal One Nation ha anunciado planes para reducir la inmigración en 750.000 personas durante tres años y llevar la migración neta de ultramar a un saldo negativo. Las visas quedarían limitadas a 130.000 personas por año.",
+      "src_hash": "aabe982a0632"
     },
     "nsw.other.on.2": {
-      "text": "El plan federal de One Nation reduciría la población de estudiantes internacionales de casi 590.000 a 350.000, y la población con visado temporal de posgrado de unos 270.000 a 40.000 en tres años. One Nation afirma que los recortes combinados reducirían en más de 760.000 los migrantes temporales, y que mantendría el esquema Pacific Australia Labour Mobility y el programa de vacaciones con trabajo (working holiday maker).",
-      "src_hash": "03d2b0d04a06"
+      "text": "Según el plan federal de One Nation, las concesiones de visas de estudiante internacional bajarían de más de 290.000 a 115.000 por año. Las visas secundarias para familiares se eliminarían.",
+      "src_hash": "fb9fe0ad339c"
     },
     "nsw.polls.1": {
       "text": "Laboristas tiene 46 de los 93 escaños, uno menos que la mayoría.",

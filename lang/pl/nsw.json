@@ -5,8 +5,8 @@
       "src_hash": "ba17a56f618e"
     },
     "sub": {
-      "text": "Labor, Liberal-National Coalition, Zieloni, One Nation. Każdy punkt ma ponumerowane źródło; „nie znaleziono” oznacza, że przeszukane źródła tego nie podawały. Ostatnia aktualizacja: 20 grudnia 2026.",
-      "src_hash": "0931435a07de"
+      "text": "Partia Pracy, Koalicja Liberalno-Narodowa, Zieloni, One Nation. Każdy punkt ma ponumerowane źródło; „nie znaleziono” oznacza, że przeszukane źródła tego nie podawały. Ostatnia aktualizacja: 27 grudnia 2026.",
+      "src_hash": "f38a307f1d88"
     },
     "cdLabel": {
       "text": "Odliczanie do dnia głosowania, sobota 13 marca 2027 (8:00, czas letni wschodniej Australii)",
@@ -63,16 +63,12 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Rząd Labor Minnsa wniósł projekt Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026. Umożliwiłby on ministrowi energii wskazywanie projektów odnawialnych o najwyższym priorytecie, aby przyspieszyć ich zatwierdzanie. Rząd twierdzi, że nie znosi wymogów dotyczących oceny środowiskowej ani oceny wpływu na społeczności lokalne.",
-      "src_hash": "1ef9716cdbdd"
+      "text": "Rząd Partii Pracy w Nowej Południowej Walii przedstawił projekt ustawy o nowelizacji ustawy o energetyce (Priorytetyzacja energii odnawialnej) z 2026 roku, który pozwoliłby ministrowi energetyki wskazywać i nadawać priorytet najważniejszym projektom w zakresie produkcji energii odnawialnej, magazynowania i sieci, aby przyspieszyć procedury zatwierdzania. Rząd zapewnia, że nie zlikwiduje wymogów dotyczących oceny środowiskowej ani oceny wpływu na społeczności.",
+      "src_hash": "56616f30f3e1"
     },
     "nsw.energy.lab.2": {
-      "text": "Rząd ogłosił wsparcie dla 5,8 gigawata nowych mocy wiatrowych, sześciu wielkoskalowych projektów fotowoltaicznych, pięciu dużych magazynów energii i projektu elektrowni szczytowo-pompowej, aby pomóc projektom osiągnąć zamknięcie finansowe. Minister energii Penny Sharpe nazwała to posunięcie „przełomowym momentem”.",
-      "src_hash": "60abf7b811b7"
-    },
-    "nsw.energy.lab.3": {
-      "text": "Gazowy plan NSW (NSW Gas Statement) zakłada, że elektrownie gazowe będą zabezpieczać sieć, którą coraz częściej zasilają odnawialne źródła energii i magazyny, w miarę zastępowania elektrowni węglowych. Rząd twierdzi, że wesprze również elektryfikację i zachowa gaz dla krytycznych zastosowań, a jako część zapewnienia krajowych dostaw powołuje się na istniejący projekt Narrabri Gas Project.",
-      "src_hash": "ba6f50b2f6ca"
+      "text": "Rząd podaje, że odnawialne źródła energii dostarczają około 36 procent rocznej energii elektrycznej w Nowej Południowej Walii oraz że od listopada 2024 roku w ramach wytycznych dotyczących podziału korzyści zobowiązano ponad 180 milionów dolarów na korzyści dla społeczności. Minister planowania Paul Scully twierdzi, że czas oceny projektów odnawialnych skrócił się od 2023 roku o niemal 20 procent, a liczba zatwierdzeń wzrosła o 50 procent.",
+      "src_hash": "86b0a55dbde2"
     },
     "nsw.energy.lib.1": {
       "text": "Proponowana polityka opozycji w NSW ograniczyłaby strefę odnawialnych źródeł energii New England Renewable Energy Zone. Jest to jedna z pięciu wyznaczonych w NSW stref energetyki wiatrowej i słonecznej, zaprojektowana tak, aby wspierać do ośmiu gigawatów mocy.",
@@ -87,8 +83,12 @@
       "src_hash": "0cef158178bd"
     },
     "nsw.energy.grn.1": {
-      "text": "Posłanka Partii Zielonych Sue Higginson twierdzi, że w Nowej Południowej Walii nie powinno być nowych projektów węglowych ani gazowych. Uważa, że rząd powinien planować uporządkowany spadek istniejącej produkcji paliw kopalnych i kierować inwestycje do wytwarzania energii odnawialnej oraz magazynowania energii.",
-      "src_hash": "8a8a1f4c2664"
+      "text": "Polityka Zielonych w Nowej Południowej Walii popiera obowiązkowe minimalne standardy efektywności energetycznej dla lokali mieszkalnych na wynajem, w tym w mieszkaniach publicznych i komunalnych. Popiera także osiągnięcie zerowej emisji netto we wszystkich nowych budynkach oraz budynkach poddanych gruntownej modernizacji do 2035 roku.",
+      "src_hash": "4e3af334963a"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Posłanka Zielonych Sue Higginson twierdzi, że w Nowej Południowej Walii nie powinno powstawać żadnych nowych projektów węglowych ani gazowych. Uważa, że rząd powinien zaplanować uporządkowany spadek wydobycia istniejących paliw kopalnych i kierować inwestycje do energii odnawialnej.",
+      "src_hash": "2435bd1d8102"
     },
     "nsw.energy.on.1": {
       "text": "Lider partii One Nation w Nowej Południowej Walii Mike Newman twierdzi, że węgiel i energetyka jądrowa powinny być częścią przyszłego miksu energetycznego stanu. Obiecuje znieść zakazy wydobycia uranu i inwestować w elektrownie węglowe oraz jądrowe.",
@@ -103,12 +103,16 @@
       "src_hash": "52766d89bb33"
     },
     "nsw.housing.lab.1": {
-      "text": "Labor w Nowej Południowej Walii twierdzi, że w przypadku ponownego wyboru przesunie pobieranie lokalnych opłat na infrastrukturę za inwestycje mieszkaniowe z etapu zaświadczenia o pozwoleniu na budowę na etap zaświadczenia o użytkowaniu. Partia zapowiada także uwolnienie ponad 900 mln AUD niewykorzystanych opłat, które samorządy mają w swoich zasobach; minister planowania pozwoliłby im wydać te środki na drogi, parki i obiekty społeczne.",
-      "src_hash": "9f820dc95065"
+      "text": "Rząd Partii Pracy w Nowej Południowej Walii zapowiada, że w razie reelekcji przesunie pobór lokalnych opłat infrastrukturalnych od inwestycji mieszkaniowych z etapu zaświadczenia o pozwoleniu na budowę do etapu zaświadczenia o użytkowaniu. Zapowiada też uwolnienie ponad 900 mln dolarów australijskich niewykorzystanych opłat przechowywanych przez samorządy, spośród łącznie ponad 4,6 mld dolarów australijskich.",
+      "src_hash": "1b910bb20a86"
     },
     "nsw.housing.lab.2": {
-      "text": "Minister ds. mieszkalnictwa Rose Jackson twierdzi, że rząd Labour inwestuje 6,6 mld USD, aby dostarczyć dziesiątki tysięcy mieszkań socjalnych i przystępnych cenowo, w tym 8400 nowych mieszkań publicznych.",
-      "src_hash": "e4438f993b71"
+      "text": "Prezes Local Government NSW Darcy Byrne skrytykował plan odroczenia, stwierdzając, że stworzy on \"gigantyczną furtkę dla nieuczciwych deweloperów\". Property Council oraz Housing Industry Association przyjęły go z zadowoleniem.",
+      "src_hash": "34372109753c"
+    },
+    "nsw.housing.lab.3": {
+      "text": "Sydney Plan 2026 wymaga, aby każda rada miejska w Sydney utrzymywała w swoim planie zagospodarowania lokalnego co najmniej 30 lat wykonalnej pojemności mieszkaniowej. NSW Housing Pattern Book oferuje 10-dniową przyspieszoną procedurę zatwierdzania zgodnej z przepisami zabudowy o średniej gęstości, o ile projekty spełniają wymogi.",
+      "src_hash": "474604961317"
     },
     "nsw.housing.lib.1": {
       "text": "Liderka Partii Liberalnej Kellie Sloane twierdzi, że rząd koalicji dałby samorządom lokalnym uprawnienia do zniesienia reform Laborystów dotyczących budownictwa niskiego i średniego. Reformy te pozwalają na budowę domów bliźniaczych, szeregowców, domów w zabudowie szeregowej i apartamentów o wysokości do sześciu kondygnacji w promieniu 800 metrów od 171 centrów miejskich i węzłów transportowych.",
@@ -123,28 +127,20 @@
       "src_hash": "bffaa5327af7"
     },
     "nsw.housing.grn.1": {
-      "text": "Plan Zielonych dotyczący czynszów w wyborach w 2027 roku zakłada zamrożenie czynszów na 12 miesięcy, z obowiązkiem zwrotu przez wynajmujących podwyżek pobranych od 30 czerwca 2026 roku. Następnie ograniczyłby wzrost czynszów do 2% rocznie, powiązanego z nieruchomością, oraz uczyniłby standardem umowy najmu na czas określony wynoszący 2 lata.",
-      "src_hash": "305c5541eea4"
-    },
-    "nsw.housing.grn.2": {
-      "text": "Projekt Ustawy o prawach człowieka 2025 posłanki Partii Zielonych Jenny Leong, złożony w październiku i zaplanowany do debaty na początku marca, zawiera prawo do odpowiednich warunków mieszkaniowych. Chroniłoby ono przed „bezprawnym lub arbitralnym eksmitowaniem” oraz przed odcinaniem podstawowych usług komunalnych.",
-      "src_hash": "75feb42698aa"
+      "text": "Program Zielonych zakłada, że dążą do wprowadzenia obowiązkowego włączania (inclusionary zoning) co najmniej 30% długoterminowych, przystępnych cenowo mieszkań w nowych prywatnych inwestycjach mieszkaniowych. Partia postuluje również, aby rząd bezpośrednio budował mieszkania publiczne oraz by lokalizacje mieszkań publicznych nie były prywatyzowane.",
+      "src_hash": "fc14cd0f40a7"
     },
     "nsw.housing.on.1": {
-      "text": "Federalna platforma One Nation przewidywałaby, że zagraniczni właściciele nieruchomości w Australii mieliby dwa lata na sprzedaż lub do czasu, aż rząd przejmie nieruchomość. Pauline Hanson powiedziała, że dotyczy to posiadaczy wiz czasowych i obywateli zagranicznych mieszkających za granicą, a nie stałych rezydentów.",
-      "src_hash": "7e2434239d19"
+      "text": "Federalny program One Nation przewiduje, że zagraniczni właściciele nieruchomości w Australii będą mieli dwa lata na ich sprzedaż lub przejęcie przez rząd. Pauline Hanson twierdzi, że dotyczy to posiadaczy wiz czasowych oraz obywateli zagranicznych mieszkających za granicą, a nie stałych rezydentów.",
+      "src_hash": "3dd08e69c482"
     },
     "nsw.housing.on.2": {
-      "text": "W sprawie ujemnego obciążenia podatkowego (negative gearing) federalne One Nation przedstawiło dwa stanowiska. Hanson napisała, że partia popiera je dla do dwóch nieruchomości na jednego Australijczyka, a później powiedziała: „Jeśli wprowadzi się zmiany w ujemnym obciążeniu podatkowym, inwestycje odpłyną z rynku mieszkaniowego.”",
-      "src_hash": "f49c6933f0ae"
+      "text": "Hanson mówi, że One Nation odebrałaby międzynarodowym studentom, rezydentom niestałym i nieposiadającym obywatelstwa australijskiego możliwość kupowania nieruchomości w Australii w przyszłości.",
+      "src_hash": "7a4b401343e3"
     },
     "nsw.transport.lab.1": {
-      "text": "Rząd Labor pod kierownictwem Minnsa opublikował ostateczny Zintegrowany Regionalny Plan Transportu Strategicznego Illawarra Shoalhaven, będący 20-letnią wizją z ponad 40 inicjatywami. Do kluczowych kierunków należą szybkie, częste usługi autobusowe typu „core”, bezpieczniejsze i bardziej odporne drogi oraz kolej, a także spójne sieci połączeń rowerowych i pieszych.",
-      "src_hash": "391245b74b98"
-    },
-    "nsw.transport.lab.2": {
-      "text": "Rząd Labor pod kierownictwem Minnsa zainwestuje 10 mln dolarów w Studium Kolei w regionach Hunter i Central Coast. Zbada ono wydajność sieci, wykonalność przywrócenia kolei pasażerskiej między Cessnock a Maitland oraz ewentualną elektryfikację linii kolejowej Hunter.",
-      "src_hash": "3ed7906d5e8f"
+      "text": "Rząd Laburzystów Minnsa opublikował ostateczny Regionalny Zintegrowany Plan Transportu Strategicznego dla Central West i Orana, będący 20-letnią wizją. Zawiera on inicjatywy do zbadania, w tym większą liczbę autobusowych i autokarowych połączeń w obie strony w ciągu jednego dnia, modernizację linii kolejowych między Dubbo, Orange, Bathurst, Lithgow a Sydney oraz plan sieci przewozów towarowych.",
+      "src_hash": "8c7ee6dae1dd"
     },
     "nsw.transport.lib.1": {
       "text": "Liberałowie i Nacjonaliści z NSW twierdzą, że rząd prowadzony przez Sloane zapewni zwrot 100 dolarów z tytułu opłaty za rejestrację pojazdu oraz przywróci Regional Seniors Travel Card.",
@@ -159,24 +155,32 @@
       "src_hash": "3222f9696c49"
     },
     "nsw.transport.grn.1": {
-      "text": "Program Zielonych zakłada zakończenie budowy miejskich autostrad i przekierowanie tych środków na transport aktywny i publiczny. Zakłada też stopniowe wycofanie partnerstw publiczno-prywatnych (PPP) w projektach transportowych oraz zastąpienie prywatnie należących usług transportu publicznego usługami będącymi własnością publiczną.",
-      "src_hash": "94237021f4ac"
+      "text": "Polityka Zielonych NSW zakłada zniesienie opłat za publiczny transport, tak aby każdy mógł korzystać z bezpłatnego transportu publicznego w miejscu świadczenia usługi. Jeśli opłaty pozostaną, twierdzą, że nie powinny one stanowić bariery dla osób bezrobotnych i o niskich dochodach.",
+      "src_hash": "8fc83692afc3"
+    },
+    "nsw.transport.grn.2": {
+      "text": "Zieloni NSW deklarują, że będą dążyć do zakończenia budowy miejskich autostrad i przekierowania tych środków na infrastrukturę transportu aktywnego i publicznego. Chcą również stopniowo wycofać z projektów transportowych modele partnerstwa publiczno-prywatnego oraz zastąpić prywatnie należące usługi transportu publicznego usługami będącymi własnością publiczną.",
+      "src_hash": "d38848f362f2"
+    },
+    "nsw.transport.grn.3": {
+      "text": "Polityka Zielonych NSW zakłada uruchomienie programu przywracania zlikwidowanych regionalnych połączeń kolejowych oraz budowę linii kolejowych dużych prędkości i szybszych połączeń. Zakłada także planowanie i inwestowanie w kolej jako dominujący środek transportu towarów.",
+      "src_hash": "3ba406965b4d"
     },
     "nsw.transport.on.1": {
       "text": "Nie znaleziono polityki transportowej.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "Budżet rządu NSW na lata 2026–27 przewiduje deficyt w wysokości 2,3 miliarda dolarów w roku 2026/27, a następnie trzy nadwyżki do roku 2029/30. Pierwsza nadwyżka, w wysokości 1,1 miliarda dolarów, ma wystąpić w roku 2027/28.",
-      "src_hash": "fdfa49c1a79f"
+      "text": "Partia Pracy twierdzi, że ponownie wybrany rząd Minnsa obniży dług brutto o kolejne 11 mld dolarów w ciągu najbliższej dekady. Plan redukcji długu partii zakłada obniżenie rocznych pożyczek średnio o 1,2 mld dolarów i oszczędności rzędu 275 mln dolarów rocznie na odsetkach.",
+      "src_hash": "da5fa540ce56"
     },
     "nsw.budget.lab.2": {
-      "text": "Dokumenty budżetowe pokazują zobowiązania stanu w wysokości 193,8 miliarda dolarów w roku 2026/27, czyli 20,5 proc. produktu brutto stanu, z wzrostem do 219,4 miliarda dolarów w ciągu kolejnych trzech lat. Wpływy z podatku od przeniesienia własności nieruchomości mają spaść o prawie 2 miliardy dolarów, do 12,6 miliarda dolarów w roku 2026/27.",
-      "src_hash": "bb746b73a7b9"
+      "text": "Partia Pracy twierdzi, że kieruje dywidendy z pozostałych udziałów państwa w Ausgrid i Endeavour Energy do Funduszu Zarządzania Zobowiązaniami Administracji Rządowej (General Government Liability Management Fund) na co najmniej siedem lat. Po tym okresie przekazałaby udziały do OneFund i zapowiada, że wprowadzi przepisy zapobiegające ich przyszłej sprzedaży.",
+      "src_hash": "ee5cc0c63f0b"
     },
     "nsw.budget.lab.3": {
-      "text": "Partia Pracy twierdzi, że ponownie wybrany rząd Minnsa obniżyłby dług brutto o kolejne 11 miliardów dolarów w ciągu następnej dekady. Kierowałby on dywidendy z Ausgrid i Endeavour Energy do stanowego funduszu emerytalnego (superannuation fund), co według Partii Pracy pozwoliłoby oszczędzić około 275 milionów dolarów odsetek rocznie.",
-      "src_hash": "151cce30f085"
+      "text": "Budżet Nowej Południowej Walii na lata 2026–27 został przedstawiony 23 czerwca 2026 roku. Dokument Budget Paper No. 3 przedstawia program inwestycji infrastrukturalnych rządu na następne cztery lata, w tym nowe przedsięwzięcia oraz prace w toku.",
+      "src_hash": "a56845a74593"
     },
     "nsw.budget.lib.1": {
       "text": "W odpowiedzi budżetowej koalicja proponuje podniesienie progu podatku od wynagrodzeń z 1,2 mln $ do 1,5 mln $, indeksowanego do wskaźnika cen konsumenckich. Proponuje także obniżenie stawki z 5,45% do 4,75% dla firm z funduszem płac poniżej 10 mln $.",
@@ -235,52 +239,52 @@
       "src_hash": "2ad5d1cef387"
     },
     "nsw.services.grn.1": {
-      "text": "Polityka zdrowotna Zielonych NSW zakłada, że publiczne finansowanie i zarządzanie to najbardziej sprawiedliwy sposób świadczenia usług zdrowotnych. Celem jest publicznie finansowane przychodnie oferujące podstawową, specjalistyczną i pomocniczą opiekę zdrowotną bez wydatków ponoszonych z własnej kieszeni.",
-      "src_hash": "e9f5678ecb8c"
+      "text": "Polityka zdrowotna Zielonych NSW zakłada publicznie finansowane kliniki oferujące opiekę podstawową, specjalistyczną i usługi pokrewne bez kosztów ponoszonych bezpośrednio przez pacjenta. Partia twierdzi również, że usługi stomatologiczne i zdrowia psychicznego powinny być dostępne bez kosztów ponoszonych bezpośrednio przez pacjenta.",
+      "src_hash": "753682521133"
     },
     "nsw.services.grn.2": {
-      "text": "Polityka edukacyjna Zielonych NSW zobowiązuje się do finansowania wszystkich publicznych szkół na poziomie co najmniej 100% Standardu Zasobów Edukacyjnych plus dodatki uzależnione od potrzeb. Partia proponuje również dwa lata bezpłatnego publicznego przedszkola oraz zniesienie opłat dla uczniów TAFE, a także przeznaczenie 100% publicznego finansowania kształcenia zawodowego VET na TAFE.",
-      "src_hash": "10cddd7207a4"
+      "text": "Polityka zdrowotna Zielonych NSW zakłada, że prywatny system opieki zdrowotnej nie powinien otrzymywać publicznych dotacji. Partia chce przekierować publiczne dopłaty do prywatnych ubezpieczeń zdrowotnych na publiczny system ochrony zdrowia oraz zlikwidować dopłaty pacjentów do leków na receptę objętych Programem Refundacji Leków (Pharmaceutical Benefits Scheme).",
+      "src_hash": "ef1ba74937be"
     },
     "nsw.services.grn.3": {
-      "text": "Zieloni NSW zapowiadają, że jeśli Partia Pracy nie podejmie działań, w pierwszym roku po wyborach z marca 2027 roku wniosą do parlamentu ustawę o utworzeniu niezależnej agencji zdrowia prewencyjnego.",
-      "src_hash": "c5a2bbc408ec"
+      "text": "Polityka Zielonych w zakresie edukacji w NSW zakłada finansowanie wszystkich szkół publicznych na poziomie co najmniej 100% Schooling Resource Standard wraz z dodatkami uzależnionymi od potrzeb. Zakłada też zapewnienie dwóch lat bezpłatnego publicznego przedszkola dla wszystkich dzieci oraz przeznaczenie 100% publicznego finansowania kształcenia zawodowego (VET) na TAFE.",
+      "src_hash": "744d0f022501"
     },
     "nsw.services.on.1": {
-      "text": "Newman twierdzi, że to poszczególne szpitale, a nie urzędnik w Sydney, powinny decydować, gdzie pieniądze na zdrowie są najlepiej wydane. Uważa, że większe nakłady z podatków na budżet zdrowia nie są rozwiązaniem.",
-      "src_hash": "433ad0c8a894"
+      "text": "Lider One Nation NSW Mike Newman twierdzi, że rząd One Nation chciałby zaoszczędzić 9,2 mld dolarów w ciągu czterech lat, zamrażając zatrudnienie w administracji publicznej i indeksując wynagrodzenia. Stwierdził, że ochrona zdrowia, edukacja, policja i służby ratownicze zostaną oszczędzone, i nie określił, jakie inne resorty zostałyby objęte cięciami.",
+      "src_hash": "b87a02ca1121"
     },
     "nsw.services.on.2": {
-      "text": "Newman twierdzi, że w szpitalu Cessnock nie ma oddziału położniczego, więc porody odbywają się w Maitland, a w nagłych przypadkach trzeba wezwać lekarzy. Źródło podaje, że Labor twierdzi, iż przebudowa o wartości 138 mln dolarów wraz z rozbudowanym oddziałem ratunkowym rozwiąże ten problem, a NSW Health informuje, że bezpieczne poziomy obsady personelu są zaplanowane w grafiku.",
-      "src_hash": "e00035611f01"
+      "text": "Mówiąc o szpitalach, Newman twierdzi, że poszczególne szpitale powinny same decydować o przeznaczeniu środków na zdrowie, a nie \"urzędnik siedzący w Sydney\". Stwierdza, że szpital w Cessnock nie ma oddziału położniczego i musi dzwonić po lekarzy w nagłych przypadkach.",
+      "src_hash": "77562a806f29"
     },
     "nsw.services.on.3": {
-      "text": "Zobowiązania One Nation NSW w dziedzinie edukacji obejmują powrót do „trzech R”, nagradzanie nauczycieli za wyniki oraz usunięcie „welcome to country” ze szkół.",
-      "src_hash": "bb754aa6dc1e"
+      "text": "Stowarzyszenie pielęgniarek i położnych NSW (NSW Nurses and Midwives Association) twierdzi, że polityki takie jak ta Newmana nie \"się zgadzają\" w rachunku. Unions NSW stwierdza, że proponowane oszczędności w sektorze publicznym na poziomie 9,2 mld dolarów oznaczałyby \"głębokie i brutalne cięcia\". Newman nie przedstawił polityk One Nation do oceny Parlamentarnemu Biuru Budżetowemu NSW (NSW Parliamentary Budget Office).",
+      "src_hash": "da245c83ecff"
     },
     "nsw.other.lab.1": {
-      "text": "Rząd Minns Labor uruchamia pierwsze w stanie dedykowane Centrum Pracowników Migrujących, na które zarezerwowano 6,5 mln dolarów w ciągu czterech lat. Centrum ma wspierać 2000 pracowników znajdujących się w trudnej sytuacji rocznie, a jego siedziba znajdzie się w Sydney CBD, z działaniami informacyjnymi w całym stanie.",
-      "src_hash": "1083dbd1608c"
+      "text": "Rząd Labor Minnsa uruchamia pierwsze w NSW dedykowane Centrum Pracowników Migrujących, na które przeznaczono 6,5 mln dolarów przez cztery lata. Ma ono wspierać 2000 pracowników zagrożonych rocznie, z biurem w centrum Sydney i działaniami informacyjnymi w całym stanie.",
+      "src_hash": "c9f6cdc5459c"
     },
     "nsw.other.lab.2": {
-      "text": "Minister Sophie Cotsis twierdzi, że rząd NSW zobowiązał się przeznaczyć 127,7 mln dolarów w ciągu czterech lat na SafeWork NSW. Według niej obejmuje to dodatkowych 20 wyspecjalizowanych inspektorów ds. czynników psychospołecznych.",
-      "src_hash": "c919e20bbf10"
+      "text": "Rząd twierdzi, że zobowiązał się przeznaczyć 127,7 mln dolarów przez cztery lata na SafeWork NSW, w tym na 20 dodatkowych, wyspecjalizowanych inspektorów psychospołecznych.",
+      "src_hash": "483100617e4c"
     },
     "nsw.other.lab.3": {
-      "text": "Rząd wymienia wcześniejsze działania na rzecz bezpieczeństwa w miejscu pracy: kryminalizację śmierci przy pracy wynikającej z naruszeń przepisów BHP, zakaz produkcji kamienia inżynieryjnego oraz uruchomienie rejestru pracowników narażonych na pylicę krzemową. Wymienia też ustanowienie SafeWork jako samodzielnego regulatora z większą liczbą inspektorów oraz podwyższenie kar za niestosowanie się do nakazów SafeWork.",
-      "src_hash": "fea350ea6444"
+      "text": "Rząd wymienia wcześniejsze działania dotyczące miejsc pracy: kryminalizację nieumyślnego spowodowania śmierci w miejscu pracy, zakaz kamienia inżynieryjnego oraz ustanowienie SafeWork jako niezależnego regulatora. Wymienia też nową jurysdykcję ds. mobbingu i molestowania seksualnego w Komisji ds. Stosunków Przemysłowych oraz wyższe kary za niestosowanie się do nakazów SafeWork.",
+      "src_hash": "d61bc6db6821"
     },
     "nsw.other.lib.1": {
-      "text": "Federalna koalicja opozycyjna (Coalition) twierdzi, że w razie wygranej w wyborach w 2028 roku ograniczy netto napływ migrantów zagranicznych do 100 000 rocznie w pierwszych dwóch latach rządów. Źródło podaje, że obecna roczna liczba wynosi około 292 000.",
-      "src_hash": "5635b50f473c"
+      "text": "Federalna koalicja twierdzi, że rząd Taylor-Canavan ograniczy saldo migracji zagranicznej netto do 100 000 rocznie w pierwszych dwóch latach, a w czwartym roku ustabilizuje je na poziomie około 160 000. Twierdzi także, że zmniejszy liczbę posiadaczy wiz tymczasowych o około 650 000 w ciągu czterech lat i utrzyma program stałej migracji zawodowej na poziomie 185 000 miejsc rocznie.",
+      "src_hash": "1f3b530ca8fe"
     },
     "nsw.other.lib.2": {
-      "text": "Plan federalnej koalicji obejmuje także walkę z przeskakiwaniem między wizami oraz zniesienie tymczasowych wiz dla absolwentów. Zakłada on, aby \"co roku ograniczać netto napływ migrantów zagranicznych do liczby nowych domów oddanych do użytku\".",
-      "src_hash": "f7e01a9258bc"
+      "text": "Federalna Koalicja zapowiada zniesienie wiz dla absolwentów (Temporary Graduate Visa), ograniczenie liczby rozpoczynających studia cudzoziemców do 240 000 oraz zmniejszenie przyjęć w ramach programu humanitarnego o połowę, do 10 000 miejsc rocznie. Twierdzi, że wizy łączeniowe dla rodzin nie zostałyby zmienione.",
+      "src_hash": "e10eaa297d87"
     },
     "nsw.other.lib.3": {
-      "text": "Federalna koalicja wymagałaby od nowo przybyłych podpisania \"deklaracji wartości\" jako wiążącego warunku uzyskania wizy.",
-      "src_hash": "b0881714591b"
+      "text": "Federalna Koalicja szacuje, że pakiet miałby niewielki pozytywny wpływ na budżet, rzędu 260 milionów dolarów w ciągu czterech lat, i podaje, że pracowała nad tym z Parlamentarnym Biurem Budżetowym. Zapowiada, że pakiet zostanie uwzględniony w wyliczeniach kosztów opublikowanych przed następnymi wyborami.",
+      "src_hash": "cdfefab6df3b"
     },
     "nsw.other.grn.1": {
       "text": "Federalni Zieloni (źródła nie podają żadnej polityki specyficznej dla NSW w tej kwestii) proponują zwiększenie przyjęć humanitarnych z 20 000 do 50 000 miejsc rocznie. Proponują także ścieżki do stałego pobytu dla osób objętych tymczasowymi wizami ochronnymi oraz zakończenie nieokreślonego i pozaterytorialnego zatrzymywania imigrantów.",
@@ -295,12 +299,12 @@
       "src_hash": "40b087238104"
     },
     "nsw.other.on.1": {
-      "text": "Federalna polityka One Nation, którą źródła podają zamiast polityki stanowej, obniżyłaby imigrację do \"ujemnego salda netto\" na okres trzech lat i zaostrzyła zasady wizowe. One Nation twierdzi, że pozwoliłoby to zmniejszyć presję na mieszkalnictwo i podstawowe usługi; partia proponuje również dalsze ograniczenia dla migrantów sprowadzających członków rodziny.",
-      "src_hash": "c6d9c78949c8"
+      "text": "Federalna partia One Nation zapowiedziała plany ograniczenia imigracji o 750 000 osób w ciągu trzech lat i doprowadzenia salda migracji netto do wartości ujemnych. Liczba wiz byłaby następnie ograniczona do 130 000 osób rocznie.",
+      "src_hash": "aabe982a0632"
     },
     "nsw.other.on.2": {
-      "text": "Federalny plan One Nation zakłada zmniejszenie liczby studentów zagranicznych z prawie 590 000 do 350 000 oraz liczby osób na tymczasowych wizach absolwenckich z około 270 000 do 40 000 w ciągu trzech lat. One Nation twierdzi, że połączone cięcia zmniejszyłyby liczbę migrantów tymczasowych o ponad 760 000, oraz że utrzymałaby program Pacific Australia Labour Mobility i program working holiday maker.",
-      "src_hash": "03d2b0d04a06"
+      "text": "Zgodnie z federalnym planem One Nation liczba wydawanych wiz studenckich spadłaby z ponad 290 000 do 115 000 rocznie. Wizy wtórne dla członków rodzin zostałyby zlikwidowane.",
+      "src_hash": "fb9fe0ad339c"
     },
     "nsw.polls.1": {
       "text": "Partia Pracy ma 46 z 93 mandatów, o jeden mniej niż większość.",

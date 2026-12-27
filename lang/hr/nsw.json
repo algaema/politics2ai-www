@@ -5,8 +5,8 @@
       "src_hash": "ba17a56f618e"
     },
     "sub": {
-      "text": "Labor, Liberalno-nacionalna koalicija, Zeleni, One Nation. Svaka tvrdnja ima numerirani izvor; „nije pronađeno“ znači da pretraženi izvori to nisu navodili. Posljednje ažuriranje: 20. prosinca 2026.",
-      "src_hash": "0931435a07de"
+      "text": "Laburisti, Liberalno-nacionalna koalicija, Zeleni, One Nation. Svaka točka ima numerirani izvor; „nije pronađeno” znači da pretraženi izvori to nisu navodili. Posljednje ažuriranje 27. prosinca 2026.",
+      "src_hash": "f38a307f1d88"
     },
     "cdLabel": {
       "text": "Odbrojavanje do dana glasovanja, subota 13. ožujka 2027. (8:00, ljetno vrijeme istočne Australije)",
@@ -63,16 +63,12 @@
   },
   "bullets": {
     "nsw.energy.lab.1": {
-      "text": "Vlada Minnsa (Labor) uvela je Zakon o izmjenama i dopunama zakona o energetici (određivanje prioriteta obnovljivoj energiji) 2026. Njime bi ministar energetike mogao odrediti projekte obnovljive energije najvišeg prioriteta za ubrzano odobravanje, a vlada tvrdi da time ne uklanja zahtjeve za procjenom utjecaja na okoliš ili zajednicu.",
-      "src_hash": "1ef9716cdbdd"
+      "text": "Laburistička vlada Novog Južnog Walesa uvela je Zakon o izmjenama i dopunama energetskog zakonodavstva (određivanje prioriteta obnovljive energije) iz 2026., kojim bi ministar energetike mogao utvrditi i odrediti prioritet za projekte obnovljive proizvodnje, pohrane i mreža najvišeg prioriteta radi ubrzanih odobrenja. Vlada tvrdi da neće ukloniti zahtjeve za procjenu utjecaja na okoliš ili zajednicu.",
+      "src_hash": "56616f30f3e1"
     },
     "nsw.energy.lab.2": {
-      "text": "Vlada je najavila podršku za 5,8 gigavata novog kapaciteta vjetroelektrana, šest solarnih projekata velikih razmjera, pet velikih baterija i projekt reverzibilne hidroelektrane, kako bi projekti došli do financijskog zaključenja. Ministrica energetike Penny Sharpe nazvala je taj potez „prekretnicom“.",
-      "src_hash": "60abf7b811b7"
-    },
-    "nsw.energy.lab.3": {
-      "text": "NSW Gas Statement navodi da će plinske elektrane služiti kao rezerva mreži koju sve više opskrbljuju obnovljivi izvori i spremnici energije, dok se ugljenske elektrane zamjenjuju. Vlada kaže da će također podupirati elektrifikaciju i sačuvati plin za ključne namjene te kao dio osiguravanja domaće opskrbe navodi postojeći projekt Narrabri Gas Project.",
-      "src_hash": "ba6f50b2f6ca"
+      "text": "Vlada navodi da obnovljivi izvori opskrbljuju oko 36 posto godišnje električne energije u Novom Južnom Walesu te da je od studenoga 2024. u okviru Smjernica o podjeli koristi za zajednice obećano više od 180 milijuna dolara. Ministar prostornog planiranja Paul Scully tvrdi da se vrijeme procjene za projekte obnovljive energije od 2023. skratilo za gotovo 20 posto, uz 50 posto više odobrenja.",
+      "src_hash": "86b0a55dbde2"
     },
     "nsw.energy.lib.1": {
       "text": "Predloženo stajalište oporbe NSW-a smanjilo bi opseg zone obnovljivih izvora energije New England Renewable Energy Zone. To je jedna od pet proglašenih zona za vjetar i sunce u NSW-u i namijenjena je podršci do osam gigavata.",
@@ -87,8 +83,12 @@
       "src_hash": "0cef158178bd"
     },
     "nsw.energy.grn.1": {
-      "text": "Zastupnica Zelenih Sue Higginson kaže da u NSW-u ne bi trebalo biti novih projekata za ugljen ili plin. Kaže da bi vlada trebala planirati uredan pad postojeće proizvodnje fosilnih goriva i usmjeriti ulaganja u proizvodnju energije iz obnovljivih izvora i pohranu energije.",
-      "src_hash": "8a8a1f4c2664"
+      "text": "Politika Zelenih u Novom Južnom Walesu podržava obvezne minimalne standarde energetske učinkovitosti za stambene jedinice u najamu, uključujući javne i zajedničke stambene objekte. Također podržava nulte neto emisije za sve nove i temeljito obnovljene zgrade do 2035.",
+      "src_hash": "4e3af334963a"
+    },
+    "nsw.energy.grn.2": {
+      "text": "Zastupnica Zelenih Sue Higginson kaže da u NSW-u ne bi trebalo biti novih projekata ugljena ili plina. Kaže da bi vlada trebala planirati uređeno smanjenje postojeće proizvodnje fosilnih goriva i usmjeriti ulaganja u obnovljivu energiju.",
+      "src_hash": "2435bd1d8102"
     },
     "nsw.energy.on.1": {
       "text": "Vođa stranke One Nation u NSW-u Mike Newman kaže da bi ugljen i nuklearna energija trebali biti dio budućeg energetskog miksa države. Obećava ukidanje zabrana rudarenja uranija te ulaganje u termoelektrane na ugljen i nuklearne elektrane.",
@@ -103,12 +103,16 @@
       "src_hash": "52766d89bb33"
     },
     "nsw.housing.lab.1": {
-      "text": "NSW Labor tvrdi da će, ako bude ponovno izabran, odgoditi plaćanje lokalnih infrastrukturnih doprinosa za stambene projekte s faze građevinske dozvole na fazu uporabne dozvole. Također tvrdi da bi oslobodio više od 900 milijuna australskih dolara neiskorištenih doprinosa koje drže lokalne samouprave, a ministar za planiranje bi im to dopustio potrošiti na ceste, parkove i objekte za zajednicu.",
-      "src_hash": "9f820dc95065"
+      "text": "Laburistička vlada NSW-a kaže da će, ako bude ponovno izabrana, odgoditi plaćanje lokalnih infrastrukturnih doprinosa za stambene projekte s faze potvrde o građenju na fazu potvrde o uporabi. Također kaže da će osloboditi više od 900 milijuna A$ neiskorištenih doprinosa koje drže lokalne samouprave, od ukupno više od 4,6 milijardi A$.",
+      "src_hash": "1b910bb20a86"
     },
     "nsw.housing.lab.2": {
-      "text": "Ministrica za stanovanje Rose Jackson kaže da laburistička vlada ulaže 6,6 milijardi dolara kako bi se izgradile desetci tisuća socijalnih i pristupačnih domova, uključujući 8.400 novih javnih domova.",
-      "src_hash": "e4438f993b71"
+      "text": "Predsjednik Local Government NSW Darcy Byrne kritizirao je plan odgode, kažući da bi stvorio „ogromnu pravnu rupu za nepoštene investitore”. Property Council i Housing Industry Association pozdravili su ga.",
+      "src_hash": "34372109753c"
+    },
+    "nsw.housing.lab.3": {
+      "text": "Sydney Plan 2026 zahtijeva da svako sydneyjsko vijeće u svom Local Environmental Plan (lokalnom planu zaštite okoliša) zadrži najmanje 30 godina izvedivog stambenog kapaciteta. NSW Housing Pattern Book nudi ubrzano odobrenje u roku od 10 dana za usklađena projekta srednje gustoće (complying development).",
+      "src_hash": "474604961317"
     },
     "nsw.housing.lib.1": {
       "text": "Čelnica Liberalne stranke Kellie Sloane kaže da bi vlada Koalicije gradskim vijećima dala ovlast da ukinu laburističke reforme stambene gradnje niske i srednje visine. Te reforme dopuštaju dvojne stambene jedinice, nizove kuća, stambene kuće s manje katova i stanove do šest katova unutar 800 metara od 171 središta naselja i prometnog čvorišta.",
@@ -123,28 +127,20 @@
       "src_hash": "bffaa5327af7"
     },
     "nsw.housing.grn.1": {
-      "text": "Plan Zelenih za najamnine na izborima 2027. predlaže zamrzavanje najamnina na 12 mjeseci, uz obvezu stanodavaca da vrate povišice naplaćene od 30. lipnja 2026. Nakon toga bi povišice najamnine bile ograničene na 2% godišnje, vezano uz nekretninu, a ugovori o najmu na određeno vrijeme od 2 godine postali bi standard.",
-      "src_hash": "305c5541eea4"
-    },
-    "nsw.housing.grn.2": {
-      "text": "Zakon o ljudskim pravima iz 2025., koji je zastupnica Zelenih Jenny Leong podnijela u listopadu, a čija je rasprava zakazana za početak ožujka, uključuje pravo na adekvatno stanovanje. Štitio bi od „nezakonitog ili proizvoljnog iseljenja” i od uskraćivanja osnovnih komunalnih usluga.",
-      "src_hash": "75feb42698aa"
+      "text": "Politička platforma Zelenih navodi da će raditi na obveznom uključivanju stanova po pristupačnim cijenama, s najmanje 30% dugoročno pristupačnih stanova u novim privatnim stambenim projektima. Također traže da vlada izravno gradi javne stanove i da lokacije javnih stanova ne budu privatizirane.",
+      "src_hash": "fc14cd0f40a7"
     },
     "nsw.housing.on.1": {
-      "text": "Savezna platforma stranke One Nation predviđa da bi strani vlasnici nekretnina u Australiji imali dvije godine da prodaju nekretninu ili da im je vlada oduzme. Pauline Hanson kaže da se to odnosi na nositelje privremenih viza i strane državljane koji borave u inozemstvu, a ne na stalne stanovnike.",
-      "src_hash": "7e2434239d19"
+      "text": "Savezna platforma One Nation predviđa da strani vlasnici nekretnina u Australiji imaju dvije godine da ih prodaju ili da ih vlada oduzme. Pauline Hanson kaže da se to odnosi na imatelje privremenih viza i strane državljane koji žive u inozemstvu, a ne na stalne stanovnike.",
+      "src_hash": "3dd08e69c482"
     },
     "nsw.housing.on.2": {
-      "text": "Što se tiče negativnog poreznog priznavanja (negative gearing), savezna One Nation ima dva stava. Hanson je objavila da stranka to podržava za najviše dva doma po Australcu, a kasnije je rekla: \"Ako napravite promjene u negativnom poreznom priznavanju, ulaganja će otići iz stanovanja.\"",
-      "src_hash": "f49c6933f0ae"
+      "text": "Hanson kaže da bi One Nation ukinuo mogućnost da međunarodni studenti, nestalni stanovnici i ne-australski državljani kupuju buduće nekretnine u Australiji.",
+      "src_hash": "7a4b401343e3"
     },
     "nsw.transport.lab.1": {
-      "text": "Vlada laburista Minnsa objavila je konačni Integrirani strateški regionalni plan prometa Illawarra Shoalhaven, viziju za 20 godina s više od 40 inicijativa. Ključni pravci uključuju brze i česte autobusne usluge „core“, sigurnije i otpornije ceste i željeznicu te povezane mreže za bicikliste i pješake.",
-      "src_hash": "391245b74b98"
-    },
-    "nsw.transport.lab.2": {
-      "text": "Vlada laburista Minnsa uložit će 10 milijuna dolara u Studiju željezničkog prometa Hunter i Central Coast. Ispitat će učinkovitost mreže, izvedivost ponovnog uvođenja putničkog željezničkog prometa između Cessnocka i Maitlanda te moguću elektrifikaciju željezničke pruge Hunter.",
-      "src_hash": "3ed7906d5e8f"
+      "text": "Vlada Minnsa iz Laburističke stranke objavila je konačni Strateški regionalni integrirani prometni plan za Središnji zapad i Oranu, viziju za 20 godina. Plan navodi inicijative koje treba istražiti, uključujući više autobusnih i autobusnih usluga s povratnim putovanjem istog dana, nadogradnje željeznice između Dubboa, Oranga, Bathursta, Lithgowa i Sydneyja te plan mreže za teret.",
+      "src_hash": "8c7ee6dae1dd"
     },
     "nsw.transport.lib.1": {
       "text": "Liberali i Nacionalisti NSW-a kažu da bi vlada na čelu sa Sloaneom osigurala povrat od 100 dolara pri registraciji automobila i ponovno uvela Regional Seniors Travel Card.",
@@ -159,24 +155,32 @@
       "src_hash": "3222f9696c49"
     },
     "nsw.transport.grn.1": {
-      "text": "Program Zelenih ima za cilj prekinuti izgradnju gradskih autocesta i preusmjeriti sredstva na aktivni i javni prijevoz. Također želi postupno ukinuti javno-privatna partnerstva (JPP) za prometne projekte i zamijeniti usluge javnog prijevoza u privatnom vlasništvu onima u javnom vlasništvu.",
-      "src_hash": "94237021f4ac"
+      "text": "Politika Zelenih NSW-a ima za cilj ukinuti naknade za javni prijevoz kako bi svi besplatno koristili javni prijevoz na mjestu usluge. Ako naknade ostanu, kažu da naknade ne bi smjele biti prepreka za nezaposlene i osobe s niskim primanjima.",
+      "src_hash": "8fc83692afc3"
+    },
+    "nsw.transport.grn.2": {
+      "text": "Zeleni NSW kažu da će raditi na tome da se prekine izgradnja gradskih autocesta i da se taj novac preusmjeri na infrastrukturu za aktivni i javni prijevoz. Također žele postupno ukinuti aranžmane javno-privatnog partnerstva za prijevozne projekte i zamijeniti usluge javnog prijevoza u privatnom vlasništvu onima u javnom vlasništvu.",
+      "src_hash": "d38848f362f2"
+    },
+    "nsw.transport.grn.3": {
+      "text": "Politika Zelenih NSW-a ima za cilj pokrenuti program ponovnog uspostavljanja ukinutih regionalnih željezničkih usluga i izgradnje brzih i bržih željezničkih veza. Također želi planirati i ulagati u željeznicu kao prevladavajući način prijevoza tereta.",
+      "src_hash": "3ba406965b4d"
     },
     "nsw.transport.on.1": {
       "text": "Nije pronađena prometna politika.",
       "src_hash": "abeaf705615b"
     },
     "nsw.budget.lab.1": {
-      "text": "Proračun vlade NSW-a za 2026–27. predviđa manjak od 2,3 milijarde $ u 2026/27., nakon kojeg slijede tri viška do 2029/30. Prvi višak, 1,1 milijarda $, predviđen je za 2027/28.",
-      "src_hash": "fdfa49c1a79f"
+      "text": "Laburisti kažu da bi ponovno izabrana Vlada Minnsa u sljedećih deset godina smanjila bruto dug za dodatnih 11 milijardi dolara. Kažu da bi njihov Plan smanjenja duga godišnje smanjio zaduživanje u prosjeku za 1,2 milijarde dolara i uštedio oko 275 milijuna dolara godišnje na kamatama.",
+      "src_hash": "da5fa540ce56"
     },
     "nsw.budget.lab.2": {
-      "text": "Proračunski dokumenti pokazuju da državne obveze iznose 193,8 milijardi $ u 2026/27., odnosno 20,5 posto bruto domaćeg proizvoda države, te da će do sljedeće tri godine porasti na 219,4 milijarde $. Porez na prijenos vlasništva nekretnina predviđa se da će se u 2026/27. smanjiti za gotovo 2 milijarde $, na 12,6 milijardi $.",
-      "src_hash": "bb746b73a7b9"
+      "text": "Laburisti kažu da bi dividende iz preostalih državnih udjela u Ausgridu i Endeavour Energyju usmjerili u Fond za upravljanje obvezama opće države (General Government Liability Management Fund) najmanje sedam godina. Nakon tog razdoblja prenijeli bi udjele u OneFund i kažu da bi donijeli zakon kojim bi spriječili bilo kakvu buduću prodaju.",
+      "src_hash": "ee5cc0c63f0b"
     },
     "nsw.budget.lab.3": {
-      "text": "Laburisti tvrde da bi ponovno izabrana vlada Chrisa Minnsa dodatno smanjila bruto dug za još 11 milijardi dolara tijekom sljedećeg desetljeća. Dividende Ausgrida i Endeavour Energy usmjerile bi se u državni mirovinski fond, što bi, prema tvrdnjama Laburista, uštedjelo oko 275 milijuna dolara kamata godišnje.",
-      "src_hash": "151cce30f085"
+      "text": "Proračun Novog Južnog Walesa za 2026.–27. predstavljen je 23. lipnja 2026. Proračunski dokument br. 3 utvrđuje program ulaganja Vlade u infrastrukturu za sljedeće četiri godine, uključujući nove radove i radove u tijeku.",
+      "src_hash": "a56845a74593"
     },
     "nsw.budget.lib.1": {
       "text": "U svom odgovoru na proračun koalicija predlaže podizanje praga poreza na plaće s 1,2 milijuna na 1,5 milijuna dolara, indeksiranog prema indeksu potrošačkih cijena. Također predlaže smanjenje stope s 5,45 % na 4,75 % za poduzeća s fondom plaća ispod 10 milijuna dolara.",
@@ -235,52 +239,52 @@
       "src_hash": "2ad5d1cef387"
     },
     "nsw.services.grn.1": {
-      "text": "Zelena stranka NSW smatra da je javno financiranje i upravljanje najpravedniji način pružanja zdravstvenih usluga. Cilj joj je javno financirane klinike koje nude primarnu, specijalističku i srodnu zdravstvenu skrb bez ikakvih troškova koje pacijent plaća iz vlastitog džepa.",
-      "src_hash": "e9f5678ecb8c"
+      "text": "Zelena stranka Novog Južnog Walesa (Greens NSW) u svojoj zdravstvenoj politici predlaže javno financirane klinike koje nude primarnu, specijalističku i srodnu zdravstvenu skrb bez troškova koje pacijenti plaćaju iz vlastitog džepa. Također kažu da bi stomatološke usluge i usluge mentalnog zdravlja trebale biti dostupne bez troškova iz vlastitog džepa.",
+      "src_hash": "753682521133"
     },
     "nsw.services.grn.2": {
-      "text": "Obrazovna politika Zelene stranke NSW obvezuje se financirati sve javne škole najmanje 100% Standarda resursa za školovanje uz dodatke prema potrebama. Predlaže i dvije godine besplatnog javnog predškolskog odgoja te ukidanje školarina za polaznike TAFE-a, uz to da 100% javnih sredstava za VET ide u TAFE.",
-      "src_hash": "10cddd7207a4"
+      "text": "Zelena stranka Novog Južnog Walesa u svojoj zdravstvenoj politici kaže da privatni zdravstveni sustav ne bi trebao primati javne subvencije. Cilj im je preusmjeriti javne subvencije s privatnog zdravstvenog osiguranja na javni zdravstveni sustav i ukinuti doplate za propisane lijekove na listi Programa farmaceutskih naknada (Pharmaceutical Benefits Scheme).",
+      "src_hash": "ef1ba74937be"
     },
     "nsw.services.grn.3": {
-      "text": "Zelena stranka NSW kaže da će u prvoj godini nakon izbora u ožujku 2027. u Parlament uputiti zakon o neovisnoj agenciji za preventivno zdravstvo ako Laburisti to ne učine.",
-      "src_hash": "c5a2bbc408ec"
+      "text": "Obrazovna politika Zelenih u NSW-u ima za cilj financirati sve javne škole najmanje na 100% Standarda za resurse u školstvu uz dodatke temeljene na potrebama. Također želi osigurati dvije godine besplatnog javnog predškolskog odgoja za svu djecu i usmjeriti 100% javnih sredstava za strukovno obrazovanje i osposobljavanje (VET) u TAFE ustanove.",
+      "src_hash": "744d0f022501"
     },
     "nsw.services.on.1": {
-      "text": "Newman kaže da bi pojedine bolnice, a ne birokrat u Sydneyju, trebale odlučivati o tome gdje se zdravstveni novac najbolje troši. Smatra da veća izdvajanja poreznih obveznika za zdravstveni proračun nisu rješenje.",
-      "src_hash": "433ad0c8a894"
+      "text": "Vođa One Nation u NSW-u Mike Newman kaže da bi One Nation vlada nastojala uštedjeti 9,2 milijarde dolara tijekom četiri godine zamrzavanjem broja zaposlenih u javnoj službi i indeksiranjem plaća. Rekao je da će zdravstvo, obrazovanje, policija i hitne službe biti pošteđeni, ali nije naveo koji bi drugi resori bili pogođeni.",
+      "src_hash": "b87a02ca1121"
     },
     "nsw.services.on.2": {
-      "text": "Newman kaže da bolnica Cessnock nema porodajno odjeljenje, pa se porođaji obavljaju u Maitlandu, te da se liječnici moraju pozivati u slučaju hitne pomoći. Izvor navodi da laburisti tvrde kako će to riješiti rekonstrukcija vrijedna 138 milijuna $ s proširenom hitnom službom, a NSW Health navodi da su raspoređene sigurne razine osoblja.",
-      "src_hash": "e00035611f01"
+      "text": "Što se tiče bolnica, Newman kaže da bi pojedinačne bolnice trebale odlučivati o raspodjeli zdravstvenog novca, a ne \"birokrat koji sjedi u Sydneyju\". Kaže da bolnica Cessnock nema porodilište i da mora zvati liječnike za hitne slučajeve.",
+      "src_hash": "77562a806f29"
     },
     "nsw.services.on.3": {
-      "text": "Među obrazovnim obvezama stranke One Nation NSW navedeni su povratak na tri R, nagrađivanje učitelja prema rezultatima te uklanjanje welcome to country iz škola.",
-      "src_hash": "bb754aa6dc1e"
+      "text": "Udruga medicinskih sestara i primalja NSW-a kaže da politike poput Newmanove ne \"štimaju\". Unions NSW kaže da predložene uštede u javnom sektoru od 9,2 milijarde dolara znače \"duboka i brutalna rezanja\". Newman nije dostavio politike One Nation Uredu za parlamentarni proračun NSW-a.",
+      "src_hash": "da245c83ecff"
     },
     "nsw.other.lab.1": {
-      "text": "Vlada laburista Minnsa pokreće prvi namjenski Centar za radnike migrante u državi, uz 6,5 milijuna $ izdvojenih na četiri godine. Očekuje se da će centar podržati 2.000 radnika u riziku godišnje, uz ured u središnjem poslovnom dijelu Sydneyja i terensku podršku diljem države.",
-      "src_hash": "1083dbd1608c"
+      "text": "Laburistička vlada Minnsa pokreće prvi namjenski Centar za radnike migrante u NSW-u, uz potporu od 6,5 milijuna dolara tijekom četiri godine. Očekuje se da će podržati 2000 radnika u riziku godišnje, s uredom u poslovnoj četvrti Sydneyja (CBD) i terenskim radom na razini cijele savezne države.",
+      "src_hash": "c9f6cdc5459c"
     },
     "nsw.other.lab.2": {
-      "text": "Ministrica Sophie Cotsis kaže da je Vlada NSW-a na četiri godine izdvojila 127,7 milijuna $ za SafeWork NSW. Kaže da to uključuje dodatnih 20 namjenskih inspektora za psihosocijalne rizike.",
-      "src_hash": "c919e20bbf10"
+      "text": "Vlada tvrdi da je tijekom četiri godine obvezala 127,7 milijuna dolara za SafeWork NSW, uključujući 20 dodatnih namjenskih inspektora za psihosocijalne rizike.",
+      "src_hash": "483100617e4c"
     },
     "nsw.other.lab.3": {
-      "text": "Vlada navodi ranije radne mjere: kriminalizaciju industrijskog ubojstva na radnom mjestu, zabranu proizvedenog kamena i pokretanje registra radnika izloženih silicijevoj prašini. Također navodi uspostavu SafeWorka kao samostalnog regulatora s više inspektora te povećanje kazni za nepoštivanje naloga SafeWorka.",
-      "src_hash": "fea350ea6444"
+      "text": "Vlada navodi ranije mjere u području rada: kriminalizaciju industrijskog ubojstva iz nehaja, zabranu kamenog proizvoda (umjetnog kamena) i osnivanje SafeWorka kao samostalnog regulatora. Navodi i novu nadležnost za mobing i seksualno uznemiravanje u Komisiji za industrijske odnose te više kazne za nepoštivanje naloga SafeWorka.",
+      "src_hash": "d61bc6db6821"
     },
     "nsw.other.lib.1": {
-      "text": "Savezna koalicija kaže da bi, ako bude izabrana 2028., neto useljavanje iz inozemstva smanjila na 100.000 godišnje tijekom prve dvije godine vlasti. Izvor navodi da je sadašnja godišnja brojka oko 292.000.",
-      "src_hash": "5635b50f473c"
+      "text": "Savezna koalicija tvrdi da bi vlada Taylor-Canavan smanjila neto useljavanje iz inozemstva na 100.000 godišnje u prve dvije godine, a zatim se u četvrtoj godini ustalila na oko 160.000. Navodi i da bi smanjila broj osoba s privremenim vizama za oko 650.000 tijekom četiri godine te zadržala program trajnih kvalificiranih migracija ograničen na 185.000 mjesta godišnje.",
+      "src_hash": "1f3b530ca8fe"
     },
     "nsw.other.lib.2": {
-      "text": "Plan savezne koalicije također uključuje suzbijanje prebacivanja između viza i ukidanje privremenih viza za diplomirane. Neto useljavanje iz inozemstva bi se \"svake godine ograničilo ispod broja novih domova dovršenih u toj godini\".",
-      "src_hash": "f7e01a9258bc"
+      "text": "Federalna koalicija tvrdi da bi ukinula privremene vize za diplomante, smanjila broj upisa međunarodnih studenata na 240.000 i prepolovila humanitarni prihvat na 10.000 mjesta godišnje. Navodi da ne bi bilo promjena vizama za spajanje obitelji.",
+      "src_hash": "e10eaa297d87"
     },
     "nsw.other.lib.3": {
-      "text": "Savezna koalicija bi zahtijevala da novi doseljenici potpišu \"izjavu o vrijednostima\" kao obvezan uvjet za dobivanje vize.",
-      "src_hash": "b0881714591b"
+      "text": "Federalna koalicija procjenjuje da bi paket imao mali pozitivan utjecaj na proračun, oko 260 milijuna dolara u četiri godine, te navodi da je surađivala s Parlamentarnim uredom za proračun. Tvrdi da će paket biti uključen u procjene troškova koje će se objaviti prije sljedećih izbora.",
+      "src_hash": "cdfefab6df3b"
     },
     "nsw.other.grn.1": {
       "text": "Savezni Zeleni (izvori ne navode nikakvu politiku specifičnu za NSW o ovom pitanju) predlažu povećanje humanitarnog prihvata sa 20.000 na 50.000 mjesta godišnje. Također predlažu put do trajnog boravka za osobe s privremenim vizama za zaštitu te prestanak neodređenog i offshore zadržavanja imigranata.",
@@ -295,12 +299,12 @@
       "src_hash": "40b087238104"
     },
     "nsw.other.on.1": {
-      "text": "Savezna politika stranke One Nation, koju izvori navode umjesto državne politike, uključivala bi smanjenje imigracije na \"negativnu neto\" razinu na tri godine i strože pravilo za vize. One Nation kaže da bi to smanjilo pritisak na stanovanje i osnovne usluge, a predlažu i dodatna ograničenja za migrante koji dovode članove obitelji.",
-      "src_hash": "c6d9c78949c8"
+      "text": "Federalna stranka One Nation najavila je planove za smanjenje useljavanja za 750.000 osoba tijekom tri godine i za dovođenje neto useljavanja iz inozemstva u negativno područje. Vize bi tada bile ograničene na 130.000 osoba godišnje.",
+      "src_hash": "aabe982a0632"
     },
     "nsw.other.on.2": {
-      "text": "Savezni plan stranke One Nation predviđa smanjenje broja međunarodnih studenata s gotovo 590.000 na 350.000 te broja osoba s privremenom vizom za diplomante s oko 270.000 na 40.000 tijekom tri godine. One Nation tvrdi da bi ukupna smanjenja smanjila broj privremenih migranata za više od 760.000 i da bi zadržala program Pacific Australia Labour Mobility te program working holiday maker.",
-      "src_hash": "03d2b0d04a06"
+      "text": "Prema federalnom planu stranke One Nation, broj izdanih viza za međunarodne studente pao bi s više od 290.000 na 115.000 godišnje. Sekundarne vize za članove obitelji bile bi ukinute.",
+      "src_hash": "fb9fe0ad339c"
     },
     "nsw.polls.1": {
       "text": "Laburisti imaju 46 od 93 mjesta, jedno manje od većine.",

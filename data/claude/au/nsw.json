@@ -3,7 +3,7 @@
   "jurisdiction": "au",
   "election": "nsw",
   "election_date": "2027-03-13",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-27",
   "provider": "claude",
   "model": "claude-sonnet-5-5",
   "party_sources": {
@@ -38,7 +38,9 @@
       "nsw.2fcadde8",
       "nsw.46490c5f",
       "nsw.08ae25fd",
-      "nsw.8933de58"
+      "nsw.8933de58",
+      "nsw.3e69bb25",
+      "nsw.c452e9a3"
     ],
     "lib": [
       "nsw.sloaneLead",
@@ -92,7 +94,10 @@
       "nsw.c215cfee",
       "nsw.cca842bf",
       "nsw.6cbdb2d8",
-      "nsw.3a869e35"
+      "nsw.3a869e35",
+      "nsw.f1d5caea",
+      "nsw.516c34da",
+      "nsw.bbb90a30"
     ]
   },
   "date_sources": [
@@ -113,12 +118,12 @@
       "id": "nsw.energy.lab.1",
       "topic": "energy",
       "party": "lab",
-      "text": "The Minns Labor Government introduced the Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026. It would let the Energy Minister identify the highest-priority renewable projects for streamlined approval, and the government says it does not remove environmental or community assessment requirements.",
-      "claim_type": "fact",
+      "text": "The NSW Labor Government introduced the Energy Legislation Amendment (Prioritising Renewable Energy) Bill 2026, which would let the Energy Minister identify and prioritise the highest-priority renewable generation, storage and network projects for streamlined approvals. The government says it will not remove environmental or community assessment requirements.",
+      "claim_type": "party_claim",
       "source_ids": [
         "nsw.a1ba8436"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
       "dated": "2026-05-06"
     },
@@ -126,27 +131,14 @@
       "id": "nsw.energy.lab.2",
       "topic": "energy",
       "party": "lab",
-      "text": "The government announced support for 5.8 gigawatts of new wind capacity, six grid-scale solar projects, five big batteries and a pumped hydro project, to help projects reach financial close. Energy Minister Penny Sharpe called the move a \"watershed moment\".",
-      "claim_type": "fact",
-      "source_ids": [
-        "nsw.d32ba707"
-      ],
-      "retrieved_at": "2026-12-20",
-      "phase": "since",
-      "dated": "2026-12-10"
-    },
-    {
-      "id": "nsw.energy.lab.3",
-      "topic": "energy",
-      "party": "lab",
-      "text": "The NSW Gas Statement says gas-fired power stations will back up a grid increasingly supplied by renewables and storage as coal plants are replaced. The government says it will also support electrification and preserve gas for critical uses, and it cites the existing Narrabri Gas Project as part of securing domestic supply.",
+      "text": "The government says renewables supply about 36 per cent of NSW's annual electricity, and that more than $180 million in community benefits has been committed under the Benefit-Sharing Guideline since November 2024. Planning Minister Paul Scully says assessment times for renewable projects have fallen by almost 20 per cent since 2023, with 50 per cent more approvals.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.3be5278a"
+        "nsw.a1ba8436"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
-      "dated": "2026-10-07"
+      "dated": "2026-05-06"
     },
     {
       "id": "nsw.energy.lib.1",
@@ -191,12 +183,25 @@
       "id": "nsw.energy.grn.1",
       "topic": "energy",
       "party": "grn",
-      "text": "Greens MP Sue Higginson says there should be no new coal or gas projects in NSW. She says the government should plan for the orderly decline of existing fossil fuel production and direct investment to renewable generation and storage.",
+      "text": "The Greens NSW policy supports mandatory minimum energy efficiency standards for rental dwellings, including public and community housing. It also supports net zero emissions for all new and substantially renovated buildings by 2035.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.8d8f6db1"
+      ],
+      "retrieved_at": "2026-12-27",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nsw.energy.grn.2",
+      "topic": "energy",
+      "party": "grn",
+      "text": "Greens MP Sue Higginson says there should be no new coal or gas projects in NSW. She says the government should plan for an orderly decline of existing fossil fuel production and direct investment to renewable energy.",
       "claim_type": "party_claim",
       "source_ids": [
         "nsw.1b8b56b7"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
       "dated": "2026-10-07"
     },
@@ -243,12 +248,12 @@
       "id": "nsw.housing.lab.1",
       "topic": "housing",
       "party": "lab",
-      "text": "NSW Labor says that if re-elected it will defer local infrastructure contributions for housing developments from the construction certificate stage to the occupation certificate stage. It also says it would unlock more than A$900 million in unspent contributions held by councils, which the planning minister would allow them to spend on roads, parks and community facilities.",
+      "text": "The NSW Labor government says that if re-elected it will defer local infrastructure contributions for housing developments from the construction certificate stage to the occupation certificate stage. It also says it will unlock more than A$900 million in unspent contributions held by councils, from more than A$4.6 billion held in total.",
       "claim_type": "party_claim",
       "source_ids": [
         "nsw.c3aea6c5"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
       "dated": "2026-11-06"
     },
@@ -256,14 +261,27 @@
       "id": "nsw.housing.lab.2",
       "topic": "housing",
       "party": "lab",
-      "text": "Housing Minister Rose Jackson says the Labor government is investing $6.6 billion to deliver tens of thousands of social and affordable homes, including 8,400 new public homes.",
+      "text": "Local Government NSW president Darcy Byrne criticised the deferral plan, saying it would create a \"giant loophole for dodgy developers\". The Property Council and the Housing Industry Association welcomed it.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.b603a1d3"
+        "nsw.c3aea6c5"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
-      "dated": "2026-11-03"
+      "dated": "2026-11-06"
+    },
+    {
+      "id": "nsw.housing.lab.3",
+      "topic": "housing",
+      "party": "lab",
+      "text": "The Sydney Plan 2026 requires each Sydney council to maintain at least 30 years of feasible housing capacity in its Local Environmental Plan. The NSW Housing Pattern Book offers 10-day fast-track complying development approval for compliant medium-density designs.",
+      "claim_type": "fact",
+      "source_ids": [
+        "nsw.3e69bb25"
+      ],
+      "retrieved_at": "2026-12-27",
+      "phase": "since",
+      "dated": "2026-08-23"
     },
     {
       "id": "nsw.housing.lib.1",
@@ -308,39 +326,25 @@
       "id": "nsw.housing.grn.1",
       "topic": "housing",
       "party": "grn",
-      "text": "The Greens' 2027 election rent plan proposes a 12-month rent freeze, with landlords required to repay increases charged since 30 June 2026. It would then cap rent rises at 2% per year, linked to the property, and make 2-year fixed-term leases the standard.",
+      "text": "The Greens' policy platform says they will work towards inclusionary zoning for a minimum of 30% long-term affordable housing in new private residential developments. It also calls for government to build public housing directly and for public housing sites not to be privatised.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.a0197582",
-        "nsw.e5498344"
+        "nsw.038b5c2c"
       ],
-      "retrieved_at": "2026-12-14",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
-      "dated": "2026-10-23"
-    },
-    {
-      "id": "nsw.housing.grn.2",
-      "topic": "housing",
-      "party": "grn",
-      "text": "Greens MP Jenny Leong's Human Rights Bill 2025, tabled in October and scheduled for debate in early March, includes a right to adequate housing. It would protect against \"unlawful or arbitrary eviction\" and the withdrawal of essential utility services.",
-      "claim_type": "party_claim",
-      "source_ids": [
-        "nsw.d8dbab6f"
-      ],
-      "retrieved_at": "2026-12-14",
-      "phase": "since",
-      "dated": "2026-02-23"
+      "dated": null
     },
     {
       "id": "nsw.housing.on.1",
       "topic": "housing",
       "party": "on",
-      "text": "The federal One Nation platform would give foreign owners of homes in Australia two years to sell or have the property repossessed by the government. Pauline Hanson said this applies to temporary visa holders and foreign citizens residing overseas, and not to permanent residents.",
+      "text": "The federal One Nation platform would give foreign owners of homes in Australia two years to sell or have the property repossessed by the government. Pauline Hanson says this applies to temporary visa holders and foreign citizens living overseas, and not to permanent residents.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.c215cfee"
+        "nsw.f1d5caea"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
       "dated": "2026-06-05"
     },
@@ -348,40 +352,27 @@
       "id": "nsw.housing.on.2",
       "topic": "housing",
       "party": "on",
-      "text": "On negative gearing, federal One Nation has put two positions. Hanson posted that the party backed it for up to two homes per Australian, and later said \"If you make changes to negative gearing, investment will move away from housing.\"",
+      "text": "Hanson says One Nation would remove the ability for international students, non-permanent residents and non-Australian citizens to buy future property in Australia.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.cca842bf"
+        "nsw.f1d5caea"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
-      "dated": "2026-07-04"
+      "dated": "2026-06-05"
     },
     {
       "id": "nsw.transport.lab.1",
       "topic": "transport",
       "party": "lab",
-      "text": "The Minns Labor Government released the final Illawarra Shoalhaven Strategic Regional Integrated Transport Plan, a 20-year vision with more than 40 initiatives. Key directions include rapid, frequent 'core' bus services, safer and more resilient roads and rail, and connected cycling and pedestrian networks.",
+      "text": "The Minns Labor Government has released the final Central West and Orana Strategic Regional Integrated Transport Plan, a 20-year vision. It lists initiatives to investigate, including more day-return bus and coach services, rail upgrades between Dubbo, Orange, Bathurst, Lithgow and Sydney, and a freight network plan.",
       "claim_type": "fact",
       "source_ids": [
-        "nsw.5b597568"
+        "nsw.c452e9a3"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
-      "dated": "2026-09-01"
-    },
-    {
-      "id": "nsw.transport.lab.2",
-      "topic": "transport",
-      "party": "lab",
-      "text": "The Minns Labor Government will invest $10 million in a Hunter and Central Coast Rail Study. It will examine network performance, the feasibility of returning passenger rail between Cessnock and Maitland, and possible electrification of the Hunter rail line.",
-      "claim_type": "fact",
-      "source_ids": [
-        "nsw.628f943c"
-      ],
-      "retrieved_at": "2026-12-20",
-      "phase": "since",
-      "dated": "2026-12-18"
+      "dated": "2026-08-26"
     },
     {
       "id": "nsw.transport.lib.1",
@@ -426,12 +417,38 @@
       "id": "nsw.transport.grn.1",
       "topic": "transport",
       "party": "grn",
-      "text": "The Greens' policy platform aims to end construction of city motorways and redirect the funding to active and public transport. It also aims to phase out Public Private Partnerships for transport projects and replace privately-owned public transport services with publicly-owned ones.",
+      "text": "The Greens NSW policy aims to abolish public transport fares so that everyone gets free public transport at the point of service. If fares remain, they say fares should not create a barrier for unemployed and low-income people.",
       "claim_type": "party_claim",
       "source_ids": [
         "nsw.43da93a6"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nsw.transport.grn.2",
+      "topic": "transport",
+      "party": "grn",
+      "text": "The Greens NSW say they will work towards ending the construction of city motorways and redirecting that funding to active and public transport infrastructure. They also aim to phase out Public Private Partnership arrangements for transport projects and to replace privately-owned public transport services with publicly-owned ones.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.43da93a6"
+      ],
+      "retrieved_at": "2026-12-27",
+      "phase": "since",
+      "dated": null
+    },
+    {
+      "id": "nsw.transport.grn.3",
+      "topic": "transport",
+      "party": "grn",
+      "text": "The Greens NSW policy aims to start a program to reinstate discontinued regional rail services and to build high speed and faster rail links. It also aims to plan and invest in rail as the predominant mode for freight transport.",
+      "claim_type": "party_claim",
+      "source_ids": [
+        "nsw.43da93a6"
+      ],
+      "retrieved_at": "2026-12-27",
       "phase": "since",
       "dated": null
     },
@@ -450,40 +467,40 @@
       "id": "nsw.budget.lab.1",
       "topic": "budget",
       "party": "lab",
-      "text": "The NSW Government's 2026–27 Budget forecasts a $2.3 billion deficit in 2026/27, followed by three surpluses to 2029/30. The first surplus, $1.1 billion, is forecast for 2027/28.",
+      "text": "Labor says a re-elected Minns Government would cut gross debt by another $11 billion over the next decade. It says its Debt Reduction Plan would cut annual borrowings by an average $1.2 billion and save around $275 million a year in interest.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.2fcadde8"
+        "nsw.46490c5f"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
-      "dated": "2026-06-23"
+      "dated": "2026-10-16"
     },
     {
       "id": "nsw.budget.lab.2",
       "topic": "budget",
       "party": "lab",
-      "text": "Budget papers show state liabilities of $193.8 billion in 2026/27, or 20.5 per cent of state gross domestic product, rising to $219.4 billion over the next three years. Property transfer duty is forecast to fall by nearly $2 billion to $12.6 billion in 2026/27.",
-      "claim_type": "fact",
+      "text": "Labor says it would direct dividends from the state's remaining Ausgrid and Endeavour Energy stakes into the General Government Liability Management Fund for at least seven years. After that period it would transfer the stakes to OneFund, and it says it would legislate to prevent any future sale.",
+      "claim_type": "party_claim",
       "source_ids": [
-        "nsw.2fcadde8"
+        "nsw.46490c5f"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
-      "dated": "2026-06-23"
+      "dated": "2026-10-16"
     },
     {
       "id": "nsw.budget.lab.3",
       "topic": "budget",
       "party": "lab",
-      "text": "Labor says a re-elected Minns Government would cut gross debt by another $11 billion over the next decade. It would direct dividends from Ausgrid and Endeavour Energy into the state's superannuation fund, which Labor says would save about $275 million in interest each year.",
-      "claim_type": "party_claim",
+      "text": "The NSW 2026–27 Budget was handed down on 23 June 2026. Budget Paper No. 3 sets out the Government's infrastructure investment program over the next four years, including new works and works in progress.",
+      "claim_type": "fact",
       "source_ids": [
-        "nsw.46490c5f"
+        "nsw.2616841d"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
-      "dated": "2026-10-16"
+      "dated": "2026-06-10"
     },
     {
       "id": "nsw.budget.lib.1",
@@ -674,12 +691,12 @@
       "id": "nsw.services.grn.1",
       "topic": "services",
       "party": "grn",
-      "text": "The Greens NSW health policy says public funding and management is the most equitable way to deliver health services. It aims for publicly-funded clinics offering primary, specialist and allied healthcare with no out-of-pocket costs.",
+      "text": "The Greens NSW health policy aims for publicly-funded clinics offering primary, specialist and allied healthcare with no out-of-pocket costs. It also says dental and mental health services should be available at no out-of-pocket cost.",
       "claim_type": "party_claim",
       "source_ids": [
         "nsw.532158bf"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
       "dated": null
     },
@@ -687,12 +704,12 @@
       "id": "nsw.services.grn.2",
       "topic": "services",
       "party": "grn",
-      "text": "The Greens NSW education policy commits to funding all public schools at no less than 100% of the Schooling Resource Standard plus needs-based loadings. It also proposes two years of free public preschool, and the abolition of fees for TAFE learners, with 100% of public VET funding going to TAFE.",
+      "text": "The Greens NSW health policy says the private health system should not receive public subsidies. It aims to redirect public subsidies from private health insurance to the public health system and to abolish co-payments for prescribed medicines listed on the Pharmaceutical Benefits Scheme.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.416545f4"
+        "nsw.532158bf"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
       "dated": null
     },
@@ -700,38 +717,38 @@
       "id": "nsw.services.grn.3",
       "topic": "services",
       "party": "grn",
-      "text": "The NSW Greens say they will take legislation for an independent preventive health agency to Parliament in the first year after the March 2027 election if Labor does not act.",
+      "text": "The Greens NSW education policy aims to fund all public schools to at least 100% of the Schooling Resource Standard plus needs-based loadings. It also aims to provide two years of free public preschool for all children and to direct 100% of public VET funding to TAFE.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.45d9312d"
+        "nsw.416545f4"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
-      "dated": "2026-10-02"
+      "dated": null
     },
     {
       "id": "nsw.services.on.1",
       "topic": "services",
       "party": "on",
-      "text": "Newman says individual hospitals, rather than a bureaucrat in Sydney, should decide where health money is best allocated. He says more taxpayer money for the health budget is not the answer.",
+      "text": "One Nation NSW leader Mike Newman says a One Nation government would seek to save $9.2bn over four years by freezing public service numbers and indexing wages. He has said health, education, police and emergency services would be spared, and has not specified which other departments would be affected.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.6cbdb2d8"
+        "nsw.516c34da"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
-      "dated": "2026-09-07"
+      "dated": "2026-11-15"
     },
     {
       "id": "nsw.services.on.2",
       "topic": "services",
       "party": "on",
-      "text": "Newman says Cessnock Hospital has no maternity suite, so births are in Maitland, and that doctors must be rung in for emergency. The source says Labor claims a $138 million redevelopment with an expanded emergency room will fix this, and NSW Health says safe staffing levels are rostered on.",
+      "text": "On hospitals, Newman says individual hospitals should decide where health money is allocated, rather than \"a bureaucrat sitting in Sydney\". He says Cessnock Hospital has no maternity suite and has to ring in doctors for emergency.",
       "claim_type": "party_claim",
       "source_ids": [
         "nsw.6cbdb2d8"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
       "dated": "2026-09-07"
     },
@@ -739,25 +756,25 @@
       "id": "nsw.services.on.3",
       "topic": "services",
       "party": "on",
-      "text": "One Nation NSW's listed education commitments are a return to the three Rs, teachers rewarded on results, and welcome to country removed from schools.",
+      "text": "The NSW Nurses and Midwives Association says policies like Newman's do not \"add up\". Unions NSW says the proposed $9.2bn in public sector savings would mean \"deep and savage cuts\". Newman has not submitted One Nation's policies to the NSW Parliamentary Budget Office.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.6cbdb2d8"
+        "nsw.516c34da"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
-      "dated": "2026-09-07"
+      "dated": "2026-11-15"
     },
     {
       "id": "nsw.other.lab.1",
       "topic": "other",
       "party": "lab",
-      "text": "The Minns Labor Government is launching the state's first dedicated Migrant Workers Centre, with $6.5 million committed over four years. The centre is expected to support 2,000 at-risk workers per year, with a Sydney CBD office and statewide outreach.",
+      "text": "The Minns Labor Government is launching NSW's first dedicated Migrant Workers Centre, backed by $6.5 million over four years. It is expected to support 2,000 at-risk workers per year, with a Sydney CBD office and statewide outreach.",
       "claim_type": "fact",
       "source_ids": [
         "nsw.8933de58"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
       "dated": "2026-05-21"
     },
@@ -765,12 +782,12 @@
       "id": "nsw.other.lab.2",
       "topic": "other",
       "party": "lab",
-      "text": "Minister Sophie Cotsis says the NSW Government has committed $127.7 million over four years to SafeWork NSW. She says this includes an additional 20 dedicated psychosocial inspectors.",
+      "text": "The government says it has committed $127.7 million over four years to SafeWork NSW, including 20 additional dedicated psychosocial inspectors.",
       "claim_type": "party_claim",
       "source_ids": [
         "nsw.8933de58"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
       "dated": "2026-05-21"
     },
@@ -778,12 +795,12 @@
       "id": "nsw.other.lab.3",
       "topic": "other",
       "party": "lab",
-      "text": "The government lists earlier workplace actions: criminalising industrial manslaughter, banning manufactured stone, and launching a silica worker register. It also lists establishing SafeWork as a standalone regulator with more inspectors, and increasing penalties for non-compliance with SafeWork orders.",
+      "text": "The government lists earlier workplace measures: criminalising industrial manslaughter, banning manufactured stone, and establishing SafeWork as a standalone regulator. It also lists a new Bullying and Sexual Harassment jurisdiction in the Industrial Relations Commission and increased penalties for non-compliance with SafeWork orders.",
       "claim_type": "fact",
       "source_ids": [
         "nsw.8933de58"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
       "dated": "2026-05-21"
     },
@@ -791,12 +808,12 @@
       "id": "nsw.other.lib.1",
       "topic": "other",
       "party": "lib",
-      "text": "The federal Coalition says that, if elected in 2028, it would cut net overseas migration to 100,000 a year for its first two years of government. The source gives the current annual figure as around 292,000.",
+      "text": "The federal Coalition says a Taylor-Canavan Government would cut net overseas migration to 100,000 a year for the first two years, then level out at around 160,000 in year four. It also says it would reduce the stock of temporary visa holders by around 650,000 over four years and keep the permanent skilled program capped at 185,000 places a year.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.2ec731e7"
+        "nsw.c18153d8"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
       "dated": "2026-10-06"
     },
@@ -804,12 +821,12 @@
       "id": "nsw.other.lib.2",
       "topic": "other",
       "party": "lib",
-      "text": "The federal Coalition's plan also includes a crackdown on visa-hopping and abolishing temporary graduate visas. It would \"cap net overseas migration each year below the number of new homes completed\".",
+      "text": "The federal Coalition says it would abolish Temporary Graduate Visas, cut international student commencements to 240,000, and halve the humanitarian intake to 10,000 places a year. It says there would be no changes to family reunion visas.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.2ec731e7"
+        "nsw.c18153d8"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
       "dated": "2026-10-06"
     },
@@ -817,12 +834,12 @@
       "id": "nsw.other.lib.3",
       "topic": "other",
       "party": "lib",
-      "text": "The federal Coalition would require new arrivals to sign a \"values statement\" as a binding condition of getting a visa.",
+      "text": "The federal Coalition estimates the package would have a small positive budget impact of around $260 million over four years, and says it worked with the Parliamentary Budget Office. It says the package will be included in the costings released before the next election.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.2ec731e7"
+        "nsw.c18153d8"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
       "dated": "2026-10-06"
     },
@@ -871,27 +888,27 @@
       "id": "nsw.other.on.1",
       "topic": "other",
       "party": "on",
-      "text": "The federal One Nation policy, which the sources give in place of a state policy, would cut immigration to \"net negative\" for three years and tighten visa rules. One Nation says this would reduce pressure on housing and essential services, and it also proposes further limits on migrants bringing family members.",
+      "text": "The federal One Nation party has flagged plans to cut immigration by 750,000 people over three years and take net overseas migration into negative territory. Visas would then be capped at 130,000 people per year.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.3a869e35"
+        "nsw.bbb90a30"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
-      "dated": "2026-09-15"
+      "dated": "2026-10-06"
     },
     {
       "id": "nsw.other.on.2",
       "topic": "other",
       "party": "on",
-      "text": "The federal One Nation plan would cut the international student population from almost 590,000 to 350,000 and the temporary graduate visa population from about 270,000 to 40,000 over three years. One Nation says combined cuts would reduce temporary migrants by more than 760,000, and that it would keep the Pacific Australia Labour Mobility scheme and the working holiday maker program.",
+      "text": "Under the federal One Nation plan, international student visa grants would fall from more than 290,000 to 115,000 per year. Secondary visas for family members would be eliminated.",
       "claim_type": "party_claim",
       "source_ids": [
-        "nsw.3a869e35"
+        "nsw.bbb90a30"
       ],
-      "retrieved_at": "2026-12-20",
+      "retrieved_at": "2026-12-27",
       "phase": "since",
-      "dated": "2026-09-15"
+      "dated": "2026-10-06"
     },
     {
       "id": "nsw.polls.1",
