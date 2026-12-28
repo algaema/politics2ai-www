@@ -3,4 +3,4 @@ litellm==1.113.0
 pyyaml==6.0.5
 jsonschema==4.26.0
 tenacity==9.2.1  # litellm needs it for num_retries
-pypdf==7.3.1
+pypdf==7.4.2
